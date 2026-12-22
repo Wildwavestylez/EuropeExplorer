@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-appenzell",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "Saint-Gall",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "San Gallo",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ]
+  }
+}

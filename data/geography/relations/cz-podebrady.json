@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-podebrady",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-cesky-brod",
+        "name": "Český Brod",
+        "route": "/places/czechia/cesky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-nad-labem",
+        "name": "Lysá nad Labem",
+        "route": "/places/czechia/lysa-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-cesky-brod",
+        "name": "Böhmisch Brod",
+        "route": "/places/czechia/cesky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-nad-labem",
+        "name": "Lysá nad Labem",
+        "route": "/places/czechia/lysa-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kuttenberg",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Neubidschow",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Tschaslau",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-cesky-brod",
+        "name": "Český Brod",
+        "route": "/places/czechia/cesky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-nad-labem",
+        "name": "Lysá nad Labem",
+        "route": "/places/czechia/lysa-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-cesky-brod",
+        "name": "Český Brod",
+        "route": "/places/czechia/cesky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-nad-labem",
+        "name": "Lysá nad Labem",
+        "route": "/places/czechia/lysa-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-cesky-brod",
+        "name": "Český Brod",
+        "route": "/places/czechia/cesky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-nad-labem",
+        "name": "Lysá nad Labem",
+        "route": "/places/czechia/lysa-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-cesky-brod",
+        "name": "Český Brod",
+        "route": "/places/czechia/cesky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-nad-labem",
+        "name": "Lysá nad Labem",
+        "route": "/places/czechia/lysa-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-cesky-brod",
+        "name": "Český Brod",
+        "route": "/places/czechia/cesky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-nad-labem",
+        "name": "Lysá nad Labem",
+        "route": "/places/czechia/lysa-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}

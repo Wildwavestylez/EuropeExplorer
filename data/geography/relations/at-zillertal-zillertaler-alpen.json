@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-zillertal-zillertaler-alpen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmelské vodopády a Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      }
+    ],
+    "de": [
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle und Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      }
+    ],
+    "en": [
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimml Waterfalls and Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubai Valley",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      }
+    ],
+    "es": [
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascadas de Krimml y Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Valle de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascades de Krimml et Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Vallée de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      }
+    ],
+    "it": [
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascate di Krimml e Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Valle dello Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle en Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 42
+      }
+    ]
+  }
+}

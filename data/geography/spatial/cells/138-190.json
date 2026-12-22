@@ -1,0 +1,569 @@
+{
+  "cell_id": "138-190",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "de-aalen",
+      "name": "Aalen",
+      "route": "/places/germany/aalen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8379,
+        "lon": 10.093
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aalen",
+        "de": "Aalen",
+        "en": "Aalen",
+        "es": "Aalen",
+        "fr": "Aalen",
+        "it": "Aalen",
+        "nl": "Aalen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-augsburg",
+      "name": "Augsburg",
+      "route": "/places/germany/augsburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3686,
+        "lon": 10.897
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Augsburg",
+        "de": "Augsburg",
+        "en": "Augsburg",
+        "es": "Augsburg",
+        "fr": "Augsburg",
+        "it": "Augsburg",
+        "nl": "Augsburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-bad-woerishofen",
+      "name": "Bad Wörishofen",
+      "route": "/places/germany/bad-woerishofen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0068,
+        "lon": 10.5927
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Wörishofen",
+        "de": "Bad Wörishofen",
+        "en": "Bad Wörishofen",
+        "es": "Bad Wörishofen",
+        "fr": "Bad Wörishofen",
+        "it": "Bad Wörishofen",
+        "nl": "Bad Wörishofen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-dillingen-an-der-donau",
+      "name": "Dillingen an der Donau",
+      "route": "/places/germany/dillingen-an-der-donau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5816,
+        "lon": 10.4952
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dillingen an der Donau",
+        "de": "Dillingen an der Donau",
+        "en": "Dillingen an der Donau",
+        "es": "Dillingen an der Donau",
+        "fr": "Dillingen an der Donau",
+        "it": "Dillingen an der Donau",
+        "nl": "Dillingen an der Donau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-donauwoerth",
+      "name": "Donauwörth",
+      "route": "/places/germany/donauwoerth",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7182,
+        "lon": 10.78089
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Donauwörth",
+        "de": "Donauwörth",
+        "en": "Donauwörth",
+        "es": "Donauwörth",
+        "fr": "Donauwörth",
+        "it": "Donauwörth",
+        "nl": "Donauwörth"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-friedberg",
+      "name": "Friedberg",
+      "route": "/places/germany/friedberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3552,
+        "lon": 10.9784
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friedberg",
+        "de": "Friedberg",
+        "en": "Friedberg",
+        "es": "Friedberg",
+        "fr": "Friedberg",
+        "it": "Friedberg",
+        "nl": "Friedberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-gersthofen",
+      "name": "Gersthofen",
+      "route": "/places/germany/gersthofen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.417,
+        "lon": 10.8792
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gersthofen",
+        "de": "Gersthofen",
+        "en": "Gersthofen",
+        "es": "Gersthofen",
+        "fr": "Gersthofen",
+        "it": "Gersthofen",
+        "nl": "Gersthofen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-giengen-an-der-brenz",
+      "name": "Giengen an der Brenz",
+      "route": "/places/germany/giengen-an-der-brenz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.6209,
+        "lon": 10.2448
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Giengen an der Brenz",
+        "de": "Giengen an der Brenz",
+        "en": "Giengen an der Brenz",
+        "es": "Giengen an der Brenz",
+        "fr": "Giengen an der Brenz",
+        "it": "Giengen an der Brenz",
+        "nl": "Giengen an der Brenz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-guenzburg",
+      "name": "Günzburg",
+      "route": "/places/germany/guenzburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.4558,
+        "lon": 10.2767
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Günzburg",
+        "de": "Günzburg",
+        "en": "Günzburg",
+        "es": "Günzburg",
+        "fr": "Günzburg",
+        "it": "Günzburg",
+        "nl": "Günzburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-heidenheim-an-der-brenz",
+      "name": "Heidenheim an der Brenz",
+      "route": "/places/germany/heidenheim-an-der-brenz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.6781,
+        "lon": 10.1517
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heidenheim an der Brenz",
+        "de": "Heidenheim an der Brenz",
+        "en": "Heidenheim an der Brenz",
+        "es": "Heidenheim an der Brenz",
+        "fr": "Heidenheim an der Brenz",
+        "it": "Heidenheim an der Brenz",
+        "nl": "Heidenheim an der Brenz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-illertissen",
+      "name": "Illertissen",
+      "route": "/places/germany/illertissen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2228,
+        "lon": 10.107
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Illertissen",
+        "de": "Illertissen",
+        "en": "Illertissen",
+        "es": "Illertissen",
+        "fr": "Illertissen",
+        "it": "Illertissen",
+        "nl": "Illertissen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-koenigsbrunn",
+      "name": "Königsbrunn",
+      "route": "/places/germany/koenigsbrunn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2697,
+        "lon": 10.891
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Königsbrunn",
+        "de": "Königsbrunn",
+        "en": "Königsbrunn",
+        "es": "Königsbrunn",
+        "fr": "Königsbrunn",
+        "it": "Königsbrunn",
+        "nl": "Königsbrunn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-krumbach-schwaben",
+      "name": "Krumbach (Schwaben)",
+      "route": "/places/germany/krumbach-schwaben",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2445,
+        "lon": 10.3633
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krumbach (Schwaben)",
+        "de": "Krumbach (Schwaben)",
+        "en": "Krumbach (Swabia)",
+        "es": "Krumbach (Suabia)",
+        "fr": "Krumbach (Souabe)",
+        "it": "Krumbach (Svevia)",
+        "nl": "Krumbach (Zwaben)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-landsberg-am-lech",
+      "name": "Landsberg am Lech",
+      "route": "/places/germany/landsberg-am-lech",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0482,
+        "lon": 10.8798
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Landsberg am Lech",
+        "de": "Landsberg am Lech",
+        "en": "Landsberg am Lech",
+        "es": "Landsberg am Lech",
+        "fr": "Landsberg am Lech",
+        "it": "Landsberg am Lech",
+        "nl": "Landsberg am Lech"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lauingen-donau",
+      "name": "Lauingen (Donau)",
+      "route": "/places/germany/lauingen-donau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5676,
+        "lon": 10.4286
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lauingen (Donau)",
+        "de": "Lauingen (Donau)",
+        "en": "Lauingen (Donau)",
+        "es": "Lauingen (Donau)",
+        "fr": "Lauingen (Donau)",
+        "it": "Lauingen (Donau)",
+        "nl": "Lauingen (Donau)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-mindelheim",
+      "name": "Mindelheim",
+      "route": "/places/germany/mindelheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0458,
+        "lon": 10.4922
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mindelheim",
+        "de": "Mindelheim",
+        "en": "Mindelheim",
+        "es": "Mindelheim",
+        "fr": "Mindelheim",
+        "it": "Mindelheim",
+        "nl": "Mindelheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-neu-ulm",
+      "name": "Neu-Ulm",
+      "route": "/places/germany/neu-ulm",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3931,
+        "lon": 10.0044
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neu-Ulm",
+        "de": "Neu-Ulm",
+        "en": "Neu-Ulm",
+        "es": "Neu-Ulm",
+        "fr": "Neu-Ulm",
+        "it": "Neu-Ulm",
+        "nl": "Neu-Ulm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-noerdlingen",
+      "name": "Nördlingen",
+      "route": "/places/germany/noerdlingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8516,
+        "lon": 10.4945
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nördlingen",
+        "de": "Nördlingen",
+        "en": "Nördlingen",
+        "es": "Nördlingen",
+        "fr": "Nördlingen",
+        "it": "Nördlingen",
+        "nl": "Nördlingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

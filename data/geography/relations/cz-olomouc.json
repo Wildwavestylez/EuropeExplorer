@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-olomouc",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-sternberk",
+        "name": "Sternberg",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Proßnitz",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Littau",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Prerau",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Mährisch Neustadt",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-mohelnice",
+        "name": "Müglitz",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

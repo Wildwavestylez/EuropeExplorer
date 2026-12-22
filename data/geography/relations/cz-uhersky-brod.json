@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-uhersky-brod",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Wessely an der March",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlin",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Wisowitz",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Walachisch Klobouk",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-hodonin",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednicko-valtický areál",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Gaya",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Lundenburg",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Wessely an der March",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Kulturlandschaft Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednice-Valtice Cultural Landscape",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paisaje cultural de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paysage culturel de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paesaggio culturale di Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ]
+  }
+}

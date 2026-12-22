@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-bezdez",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Máchovo jezero",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Mácha-See",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Münchengrätz",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Jungbunzlau",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Böhmisch Leipa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Haida",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Melnik",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnau",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratowitz",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lake Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lago Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lac Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lago Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Mácha-meer",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ]
+  }
+}

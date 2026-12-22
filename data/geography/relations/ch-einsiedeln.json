@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-einsiedeln",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos a Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Urnersee a Weg der Schweiz",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos und Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Urnersee und Weg der Schweiz",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos and Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lake Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Lake Uri and the Swiss Path",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos y Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Lago de Uri y Camino de Suiza",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos et Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zoug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lac de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Lac d’Uri et Voie suisse",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glaris",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos e Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zugo",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago di Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Lago di Uri e Sentiero della Svizzera",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarona",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "ch-schwyz",
+        "name": "Schwyz",
+        "route": "/places/switzerland/schwyz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos en Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Urnersee en Weg der Schweiz",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-glarus",
+        "name": "Glarus",
+        "route": "/places/switzerland/glarus",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      }
+    ]
+  }
+}

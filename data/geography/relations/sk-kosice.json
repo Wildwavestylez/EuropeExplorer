@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-kosice",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Herlianský gejzír",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-moldava-nad-bodvou",
+        "name": "Moldava nad Bodvou",
+        "route": "/places/slovakia/moldava-nad-bodvou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Opálové bane Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Zádielská tiesňava",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-trebisov",
+        "name": "Trebišov",
+        "route": "/places/slovakia/trebisov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Geysir von Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-moldava-nad-bodvou",
+        "name": "Moldava nad Bodvou",
+        "route": "/places/slovakia/moldava-nad-bodvou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Opalbergwerk Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Zádiel-Schlucht",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-trebisov",
+        "name": "Trebišov",
+        "route": "/places/slovakia/trebisov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Herľany Geyser",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-moldava-nad-bodvou",
+        "name": "Moldava nad Bodvou",
+        "route": "/places/slovakia/moldava-nad-bodvou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Dubník Opal Mines",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Zádiel Gorge",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-trebisov",
+        "name": "Trebišov",
+        "route": "/places/slovakia/trebisov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Géiser de Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-moldava-nad-bodvou",
+        "name": "Moldava nad Bodvou",
+        "route": "/places/slovakia/moldava-nad-bodvou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Minas de ópalo de Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Garganta de Zádiel",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-trebisov",
+        "name": "Trebišov",
+        "route": "/places/slovakia/trebisov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Geyser de Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-moldava-nad-bodvou",
+        "name": "Moldava nad Bodvou",
+        "route": "/places/slovakia/moldava-nad-bodvou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Mines d’opale de Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Gorge de Zádiel",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-trebisov",
+        "name": "Trebišov",
+        "route": "/places/slovakia/trebisov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Geyser di Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-moldava-nad-bodvou",
+        "name": "Moldava nad Bodvou",
+        "route": "/places/slovakia/moldava-nad-bodvou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Miniere di opale di Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Gola di Zádiel",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-trebisov",
+        "name": "Trebišov",
+        "route": "/places/slovakia/trebisov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Geiser van Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-moldava-nad-bodvou",
+        "name": "Moldava nad Bodvou",
+        "route": "/places/slovakia/moldava-nad-bodvou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-opalove-bane-dubnik",
+        "name": "Opalenmijnen van Dubník",
+        "route": "/places/slovakia/opalove-bane-dubnik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Zádiel-kloof",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-trebisov",
+        "name": "Trebišov",
+        "route": "/places/slovakia/trebisov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-vranov-nad-toplou",
+        "name": "Vranov nad Topľou",
+        "route": "/places/slovakia/vranov-nad-toplou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      }
+    ]
+  }
+}

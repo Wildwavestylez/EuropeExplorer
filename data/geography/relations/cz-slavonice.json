@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-slavonice",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-dacice",
+        "name": "Datschitz",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-telc",
+        "name": "Teltsch",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ]
+  }
+}

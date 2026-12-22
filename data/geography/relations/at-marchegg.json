@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-marchegg",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Římské město Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Römerstadt Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Roman City of Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Ciudad romana de Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Ville romaine de Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Città romana di Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-stupava",
+        "name": "Stupava",
+        "route": "/places/slovakia/stupava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Romeinse stad Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ]
+  }
+}

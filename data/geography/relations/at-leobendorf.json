@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-leobendorf",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-stockerau",
+        "name": "Stockerau",
+        "route": "/places/austria/stockerau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-tulln-an-der-donau",
+        "name": "Tulln an der Donau",
+        "route": "/places/austria/tulln-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "de": [
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-stockerau",
+        "name": "Stockerau",
+        "route": "/places/austria/stockerau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-tulln-an-der-donau",
+        "name": "Tulln an der Donau",
+        "route": "/places/austria/tulln-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "en": [
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-stockerau",
+        "name": "Stockerau",
+        "route": "/places/austria/stockerau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-tulln-an-der-donau",
+        "name": "Tulln an der Donau",
+        "route": "/places/austria/tulln-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "es": [
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-stockerau",
+        "name": "Stockerau",
+        "route": "/places/austria/stockerau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-tulln-an-der-donau",
+        "name": "Tulln an der Donau",
+        "route": "/places/austria/tulln-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-stockerau",
+        "name": "Stockerau",
+        "route": "/places/austria/stockerau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-tulln-an-der-donau",
+        "name": "Tulln an der Donau",
+        "route": "/places/austria/tulln-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "it": [
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-stockerau",
+        "name": "Stockerau",
+        "route": "/places/austria/stockerau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-tulln-an-der-donau",
+        "name": "Tulln an der Donau",
+        "route": "/places/austria/tulln-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-stockerau",
+        "name": "Stockerau",
+        "route": "/places/austria/stockerau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-deutsch-wagram",
+        "name": "Deutsch-Wagram",
+        "route": "/places/austria/deutsch-wagram",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-tulln-an-der-donau",
+        "name": "Tulln an der Donau",
+        "route": "/places/austria/tulln-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      }
+    ]
+  }
+}

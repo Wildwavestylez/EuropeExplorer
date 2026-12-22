@@ -1,0 +1,27 @@
+import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
+installRelationAssetFetch()
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
+
+test('Poysdorf localized editorial stories, map focus and church photo meet destination requirements', async () => {
+  const route = await import(new URL('../../seo-pages/places/austria/poysdorf.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, locale + ' route responds successfully')
+    const html = await response.text()
+    const storyStart = html.indexOf('<section class="story"')
+    const headingEnd = html.indexOf('</h2>', storyStart)
+    const storyParagraph = '<p class="story-text">'
+    const paragraphStart = html.indexOf(storyParagraph, headingEnd)
+    const paragraphEnd = html.indexOf('</p>', paragraphStart)
+    assert.ok(paragraphStart >= 0 && paragraphEnd > paragraphStart, locale + ' editorial story is rendered')
+    const story = html.slice(paragraphStart + storyParagraph.length, paragraphEnd)
+      .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    assert.ok(html.includes('Poysdorf_-_Kirche_%283%29.JPG'), locale + ' church hero photo is present')
+    assert.ok(html.includes('C.Stadler/Bwag') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution and license are present')
+    assert.ok(html.includes('lat=48.66902') && html.includes('lon=16.62958') && html.includes('zoom=17'), locale + ' map deep link focuses the town centre')
+    assert.ok(html.includes('1338'), locale + ' vineyard history fact is present')
+  }
+})

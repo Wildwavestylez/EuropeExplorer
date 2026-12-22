@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-sabinov",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-sarissky-hrad",
+        "name": "Šarišský hrad",
+        "route": "/places/slovakia/sarissky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-zla-diera",
+        "name": "Jeskyně Zlá diera",
+        "route": "/places/slovakia/zla-diera",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Kapušiansky hrad",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Dřevěný kostel v Hervartově",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spišský hrad a Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-sarissky-hrad",
+        "name": "Burg Šariš",
+        "route": "/places/slovakia/sarissky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-zla-diera",
+        "name": "Höhle Zlá diera",
+        "route": "/places/slovakia/zla-diera",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Burg Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Holzkirche von Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Zipser Burg und Zipser Kapitel",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-sarissky-hrad",
+        "name": "Šariš Castle",
+        "route": "/places/slovakia/sarissky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-zla-diera",
+        "name": "Zlá diera Cave",
+        "route": "/places/slovakia/zla-diera",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Kapušany Castle",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Wooden Church of St Francis of Assisi in Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spiš Castle and Spiš Chapter",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-sarissky-hrad",
+        "name": "Castillo de Šariš",
+        "route": "/places/slovakia/sarissky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-zla-diera",
+        "name": "Cueva Zlá diera",
+        "route": "/places/slovakia/zla-diera",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Castillo de Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Iglesia de madera de San Francisco de Asís en Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castillo de Spiš y Capítulo de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-sarissky-hrad",
+        "name": "Château de Šariš",
+        "route": "/places/slovakia/sarissky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-zla-diera",
+        "name": "Grotte Zlá diera",
+        "route": "/places/slovakia/zla-diera",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Château de Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Église en bois Saint-François-d’Assise de Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Château de Spiš et Chapitre de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-sarissky-hrad",
+        "name": "Castello di Šariš",
+        "route": "/places/slovakia/sarissky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-zla-diera",
+        "name": "Grotta Zlá diera",
+        "route": "/places/slovakia/zla-diera",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Castello di Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Chiesa lignea di San Francesco d’Assisi a Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castello di Spiš e Capitolo di Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-sarissky-hrad",
+        "name": "Kasteel Šariš",
+        "route": "/places/slovakia/sarissky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-zla-diera",
+        "name": "Grot Zlá diera",
+        "route": "/places/slovakia/zla-diera",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Kasteel Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Houten kerk van Sint-Franciscus van Assisi in Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Burcht van Spiš en Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 27
+      }
+    ]
+  }
+}

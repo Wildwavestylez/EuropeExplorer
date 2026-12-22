@@ -1,0 +1,411 @@
+{
+  "destination_id": "cz-prague-strahov-monastery",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-prague-loreta",
+        "name": "Pražská Loreta",
+        "route": "/places/czechia/prague/loreta",
+        "type": "landmark",
+        "distance_km": 0.41
+      },
+      {
+        "id": "cz-prague-petrin-lookout-tower",
+        "name": "Petřínská rozhledna",
+        "route": "/places/czechia/prague/petrin-lookout-tower",
+        "type": "landmark",
+        "distance_km": 0.49
+      },
+      {
+        "id": "cz-prague-st-vitus-cathedral",
+        "name": "Katedrála sv. Víta, Václava a Vojtěcha",
+        "route": "/places/czechia/prague/st-vitus-cathedral",
+        "type": "landmark",
+        "distance_km": 0.9
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Pražský hrad",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 0.97
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Karlův most",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 1.58
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Národní divadlo",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 1.82
+      },
+      {
+        "id": "cz-prague-klementinum",
+        "name": "Klementinum",
+        "route": "/places/czechia/prague/klementinum",
+        "type": "landmark",
+        "distance_km": 1.96
+      },
+      {
+        "id": "cz-prague-old-town",
+        "name": "Staroměstské náměstí",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 2.24
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-prague-loreta",
+        "name": "Prager Loreto",
+        "route": "/places/czechia/prague/loreta",
+        "type": "landmark",
+        "distance_km": 0.41
+      },
+      {
+        "id": "cz-prague-petrin-lookout-tower",
+        "name": "Aussichtsturm Petřín",
+        "route": "/places/czechia/prague/petrin-lookout-tower",
+        "type": "landmark",
+        "distance_km": 0.49
+      },
+      {
+        "id": "cz-prague-st-vitus-cathedral",
+        "name": "Veitsdom",
+        "route": "/places/czechia/prague/st-vitus-cathedral",
+        "type": "landmark",
+        "distance_km": 0.9
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Prager Burg",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 0.97
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Karlsbrücke",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 1.58
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Nationaltheater Prag",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 1.82
+      },
+      {
+        "id": "cz-prague-klementinum",
+        "name": "Klementinum",
+        "route": "/places/czechia/prague/klementinum",
+        "type": "landmark",
+        "distance_km": 1.96
+      },
+      {
+        "id": "cz-prague-old-town",
+        "name": "Altstädter Ring",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 2.24
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-prague-loreta",
+        "name": "Prague Loreto",
+        "route": "/places/czechia/prague/loreta",
+        "type": "landmark",
+        "distance_km": 0.41
+      },
+      {
+        "id": "cz-prague-petrin-lookout-tower",
+        "name": "Petřín Lookout Tower",
+        "route": "/places/czechia/prague/petrin-lookout-tower",
+        "type": "landmark",
+        "distance_km": 0.49
+      },
+      {
+        "id": "cz-prague-st-vitus-cathedral",
+        "name": "St. Vitus Cathedral",
+        "route": "/places/czechia/prague/st-vitus-cathedral",
+        "type": "landmark",
+        "distance_km": 0.9
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Prague Castle",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 0.97
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Charles Bridge",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 1.58
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "National Theatre",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 1.82
+      },
+      {
+        "id": "cz-prague-klementinum",
+        "name": "Clementinum",
+        "route": "/places/czechia/prague/klementinum",
+        "type": "landmark",
+        "distance_km": 1.96
+      },
+      {
+        "id": "cz-prague-old-town",
+        "name": "Old Town Square",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 2.24
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-prague-loreta",
+        "name": "Loreto de Praga",
+        "route": "/places/czechia/prague/loreta",
+        "type": "landmark",
+        "distance_km": 0.41
+      },
+      {
+        "id": "cz-prague-petrin-lookout-tower",
+        "name": "Torre mirador de Petřín",
+        "route": "/places/czechia/prague/petrin-lookout-tower",
+        "type": "landmark",
+        "distance_km": 0.49
+      },
+      {
+        "id": "cz-prague-st-vitus-cathedral",
+        "name": "Catedral de San Vito",
+        "route": "/places/czechia/prague/st-vitus-cathedral",
+        "type": "landmark",
+        "distance_km": 0.9
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Castillo de Praga",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 0.97
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Puente de Carlos",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 1.58
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Teatro Nacional",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 1.82
+      },
+      {
+        "id": "cz-prague-klementinum",
+        "name": "Clementinum",
+        "route": "/places/czechia/prague/klementinum",
+        "type": "landmark",
+        "distance_km": 1.96
+      },
+      {
+        "id": "cz-prague-old-town",
+        "name": "Plaza de la Ciudad Vieja",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 2.24
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-prague-loreta",
+        "name": "Lorette de Prague",
+        "route": "/places/czechia/prague/loreta",
+        "type": "landmark",
+        "distance_km": 0.41
+      },
+      {
+        "id": "cz-prague-petrin-lookout-tower",
+        "name": "Tour d’observation de Petřín",
+        "route": "/places/czechia/prague/petrin-lookout-tower",
+        "type": "landmark",
+        "distance_km": 0.49
+      },
+      {
+        "id": "cz-prague-st-vitus-cathedral",
+        "name": "Cathédrale Saint-Guy",
+        "route": "/places/czechia/prague/st-vitus-cathedral",
+        "type": "landmark",
+        "distance_km": 0.9
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Château de Prague",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 0.97
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Pont Charles",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 1.58
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Théâtre national",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 1.82
+      },
+      {
+        "id": "cz-prague-klementinum",
+        "name": "Clementinum",
+        "route": "/places/czechia/prague/klementinum",
+        "type": "landmark",
+        "distance_km": 1.96
+      },
+      {
+        "id": "cz-prague-old-town",
+        "name": "Place de la Vieille-Ville",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 2.24
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-prague-loreta",
+        "name": "Loreto di Praga",
+        "route": "/places/czechia/prague/loreta",
+        "type": "landmark",
+        "distance_km": 0.41
+      },
+      {
+        "id": "cz-prague-petrin-lookout-tower",
+        "name": "Torre panoramica di Petřín",
+        "route": "/places/czechia/prague/petrin-lookout-tower",
+        "type": "landmark",
+        "distance_km": 0.49
+      },
+      {
+        "id": "cz-prague-st-vitus-cathedral",
+        "name": "Cattedrale di San Vito",
+        "route": "/places/czechia/prague/st-vitus-cathedral",
+        "type": "landmark",
+        "distance_km": 0.9
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Castello di Praga",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 0.97
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Ponte Carlo",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 1.58
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Teatro Nazionale",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 1.82
+      },
+      {
+        "id": "cz-prague-klementinum",
+        "name": "Clementinum",
+        "route": "/places/czechia/prague/klementinum",
+        "type": "landmark",
+        "distance_km": 1.96
+      },
+      {
+        "id": "cz-prague-old-town",
+        "name": "Piazza della Città Vecchia",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 2.24
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-prague-loreta",
+        "name": "Loreto van Praag",
+        "route": "/places/czechia/prague/loreta",
+        "type": "landmark",
+        "distance_km": 0.41
+      },
+      {
+        "id": "cz-prague-petrin-lookout-tower",
+        "name": "Uitkijktoren van Petřín",
+        "route": "/places/czechia/prague/petrin-lookout-tower",
+        "type": "landmark",
+        "distance_km": 0.49
+      },
+      {
+        "id": "cz-prague-st-vitus-cathedral",
+        "name": "Sint-Vituskathedraal",
+        "route": "/places/czechia/prague/st-vitus-cathedral",
+        "type": "landmark",
+        "distance_km": 0.9
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Praagse Burcht",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 0.97
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Karelsbrug",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 1.58
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Nationaal Theater",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 1.82
+      },
+      {
+        "id": "cz-prague-klementinum",
+        "name": "Clementinum",
+        "route": "/places/czechia/prague/klementinum",
+        "type": "landmark",
+        "distance_km": 1.96
+      },
+      {
+        "id": "cz-prague-old-town",
+        "name": "Oudestadsplein",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 2.24
+      }
+    ]
+  }
+}

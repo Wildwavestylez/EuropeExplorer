@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-191",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "at-soelden",
+      "name": "Sölden",
+      "route": "/places/austria/soelden",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.9667,
+        "lon": 11.01
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sölden",
+        "de": "Sölden",
+        "en": "Sölden",
+        "es": "Sölden",
+        "fr": "Sölden",
+        "it": "Sölden",
+        "nl": "Sölden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

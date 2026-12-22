@@ -1,0 +1,42 @@
+{
+  "cell_id": "132-192",
+  "bounds": {
+    "minLat": 42,
+    "maxLat": 43,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "it-bracciano",
+      "name": "Bracciano",
+      "route": "/places/italy/bracciano",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.10305,
+        "lon": 12.176
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bracciano",
+        "de": "Bracciano",
+        "en": "Bracciano",
+        "es": "Bracciano",
+        "fr": "Bracciano",
+        "it": "Bracciano",
+        "nl": "Bracciano"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

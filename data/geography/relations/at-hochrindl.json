@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-hochrindl",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiašské jezero a klášter Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See und Stift Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lake Ossiach and Ossiach Abbey",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lake Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago Ossiach y abadía de Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Mont Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lac d’Ossiach et abbaye d’Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lac Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago di Ossiach e abbazia di Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-turracher-hoehe",
+        "name": "Turracher Höhe",
+        "route": "/places/austria/turracher-hoehe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See en abdij van Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-sankt-veit-an-der-glan",
+        "name": "Sankt Veit an der Glan",
+        "route": "/places/austria/sankt-veit-an-der-glan",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ]
+  }
+}

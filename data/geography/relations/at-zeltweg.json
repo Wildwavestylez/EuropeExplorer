@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-zeltweg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-spielberg",
+        "name": "Spielberg",
+        "route": "/places/austria/spielberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-knittelfeld",
+        "name": "Knittelfeld",
+        "route": "/places/austria/knittelfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-seckau",
+        "name": "Seckau",
+        "route": "/places/austria/seckau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-bad-st-leonhard-im-lavanttal",
+        "name": "Bad St. Leonhard im Lavanttal",
+        "route": "/places/austria/bad-st-leonhard-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-maria-lankowitz",
+        "name": "Maria Lankowitz",
+        "route": "/places/austria/maria-lankowitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-klippitztoerl",
+        "name": "Klippitztörl",
+        "route": "/places/austria/klippitztoerl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-koflach",
+        "name": "Köflach",
+        "route": "/places/austria/koflach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "at-spielberg",
+        "name": "Spielberg",
+        "route": "/places/austria/spielberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-knittelfeld",
+        "name": "Knittelfeld",
+        "route": "/places/austria/knittelfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-seckau",
+        "name": "Seckau",
+        "route": "/places/austria/seckau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-bad-st-leonhard-im-lavanttal",
+        "name": "Bad St. Leonhard im Lavanttal",
+        "route": "/places/austria/bad-st-leonhard-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-maria-lankowitz",
+        "name": "Maria Lankowitz",
+        "route": "/places/austria/maria-lankowitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-klippitztoerl",
+        "name": "Klippitztörl",
+        "route": "/places/austria/klippitztoerl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-koflach",
+        "name": "Köflach",
+        "route": "/places/austria/koflach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "at-spielberg",
+        "name": "Spielberg",
+        "route": "/places/austria/spielberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-knittelfeld",
+        "name": "Knittelfeld",
+        "route": "/places/austria/knittelfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-seckau",
+        "name": "Seckau",
+        "route": "/places/austria/seckau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-bad-st-leonhard-im-lavanttal",
+        "name": "Bad St. Leonhard im Lavanttal",
+        "route": "/places/austria/bad-st-leonhard-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-maria-lankowitz",
+        "name": "Maria Lankowitz",
+        "route": "/places/austria/maria-lankowitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-klippitztoerl",
+        "name": "Klippitztörl",
+        "route": "/places/austria/klippitztoerl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-koflach",
+        "name": "Köflach",
+        "route": "/places/austria/koflach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "at-spielberg",
+        "name": "Spielberg",
+        "route": "/places/austria/spielberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-knittelfeld",
+        "name": "Knittelfeld",
+        "route": "/places/austria/knittelfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-seckau",
+        "name": "Seckau",
+        "route": "/places/austria/seckau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-bad-st-leonhard-im-lavanttal",
+        "name": "Bad St. Leonhard im Lavanttal",
+        "route": "/places/austria/bad-st-leonhard-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-maria-lankowitz",
+        "name": "Maria Lankowitz",
+        "route": "/places/austria/maria-lankowitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-klippitztoerl",
+        "name": "Klippitztörl",
+        "route": "/places/austria/klippitztoerl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-koflach",
+        "name": "Köflach",
+        "route": "/places/austria/koflach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-spielberg",
+        "name": "Spielberg",
+        "route": "/places/austria/spielberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-knittelfeld",
+        "name": "Knittelfeld",
+        "route": "/places/austria/knittelfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-seckau",
+        "name": "Seckau",
+        "route": "/places/austria/seckau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-bad-st-leonhard-im-lavanttal",
+        "name": "Bad St. Leonhard im Lavanttal",
+        "route": "/places/austria/bad-st-leonhard-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-maria-lankowitz",
+        "name": "Maria Lankowitz",
+        "route": "/places/austria/maria-lankowitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-klippitztoerl",
+        "name": "Klippitztörl",
+        "route": "/places/austria/klippitztoerl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-koflach",
+        "name": "Köflach",
+        "route": "/places/austria/koflach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "at-spielberg",
+        "name": "Spielberg",
+        "route": "/places/austria/spielberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-knittelfeld",
+        "name": "Knittelfeld",
+        "route": "/places/austria/knittelfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-seckau",
+        "name": "Seckau",
+        "route": "/places/austria/seckau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-bad-st-leonhard-im-lavanttal",
+        "name": "Bad St. Leonhard im Lavanttal",
+        "route": "/places/austria/bad-st-leonhard-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-maria-lankowitz",
+        "name": "Maria Lankowitz",
+        "route": "/places/austria/maria-lankowitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-klippitztoerl",
+        "name": "Klippitztörl",
+        "route": "/places/austria/klippitztoerl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-koflach",
+        "name": "Köflach",
+        "route": "/places/austria/koflach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-spielberg",
+        "name": "Spielberg",
+        "route": "/places/austria/spielberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "at-knittelfeld",
+        "name": "Knittelfeld",
+        "route": "/places/austria/knittelfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-judenburg",
+        "name": "Judenburg",
+        "route": "/places/austria/judenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-seckau",
+        "name": "Seckau",
+        "route": "/places/austria/seckau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-bad-st-leonhard-im-lavanttal",
+        "name": "Bad St. Leonhard im Lavanttal",
+        "route": "/places/austria/bad-st-leonhard-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-maria-lankowitz",
+        "name": "Maria Lankowitz",
+        "route": "/places/austria/maria-lankowitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-klippitztoerl",
+        "name": "Klippitztörl",
+        "route": "/places/austria/klippitztoerl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-koflach",
+        "name": "Köflach",
+        "route": "/places/austria/koflach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ]
+  }
+}

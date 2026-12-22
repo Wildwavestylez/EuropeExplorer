@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-luenersee-raetikon",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 13
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Hrad Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 13
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burg Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 13
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Gutenberg Castle",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 13
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castillo de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 13
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Château de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 13
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castello di Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-bludenz",
+        "name": "Bludenz",
+        "route": "/places/austria/bludenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 13
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burcht Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "li-vaduz",
+        "name": "Vaduz",
+        "route": "/places/liechtenstein/vaduz",
+        "country_code": "LI",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 29
+      }
+    ]
+  }
+}

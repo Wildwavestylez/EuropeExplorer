@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-banovce-nad-bebravou",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Hrad Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Hrad Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Burg Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Burg Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trentschin",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Uhrovec Castle",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Tematín Castle",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Castillo de Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Castillo de Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Château d’Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Château de Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Castello di Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Castello di Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Kasteel Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Kasteel Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      }
+    ]
+  }
+}

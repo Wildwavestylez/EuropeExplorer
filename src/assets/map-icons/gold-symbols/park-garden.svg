@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 270" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer Gold Symbols — Park and garden</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".24" stop-color="#ffd83d"/><stop offset=".62" stop-color="#f2a900"/><stop offset="1" stop-color="#a95c00"/></linearGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d8e56a"/><stop offset=".55" stop-color="#86a832"/><stop offset="1" stop-color="#476b22"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8bd4e6"/><stop offset="1" stop-color="#17415d"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe98a"/><stop offset="1" stop-color="#b96b00"/></linearGradient>
+</defs>
+<!-- ornamental garden badge -->
+<path d="M128 8C61 8 12 57 12 128c0 67 43 114 116 134 73-20 116-67 116-134C244 57 195 8 128 8z" fill="#10243a" stroke="#10243a" stroke-width="8"/>
+<!-- golden-leaved tree -->
+<g stroke="#10243a" stroke-width="4" stroke-linejoin="round">
+ <path d="M47 148q15-29 10-53l16-12 11 19q-4 26 9 46l-17 10z" fill="url(#stone)"/>
+ <g fill="url(#gold)">
+  <circle cx="49" cy="72" r="20"/><circle cx="72" cy="57" r="25"/><circle cx="95" cy="75" r="20"/><circle cx="58" cy="99" r="22"/><circle cx="87" cy="101" r="22"/>
+ </g>
+</g>
+<g fill="none" stroke="#fff0a0" stroke-width="3" stroke-linecap="round"><path d="M37 68q12-12 24 0M63 51q14-13 27 1M83 73q12-10 22 1M48 98q13-11 24 1"/></g>
+<!-- distant garden pavilion -->
+<g stroke="#10243a" stroke-width="4" stroke-linejoin="round" fill="url(#gold)">
+ <path d="M177 83q0-24 23-31 23 7 23 31z"/>
+ <path d="M174 83h52v7h-52zM180 91h7v36h-7zM213 91h7v36h-7zM172 127h56v8h-56z"/>
+ <path d="M169 82h62" stroke="#fff0a0" stroke-width="3"/>
+</g>
+<!-- topiary and hedges -->
+<g stroke="#10243a" stroke-width="3">
+ <path d="M22 146q10-21 20-2v28H22zM217 147q10-21 20-2v28h-20z" fill="url(#leaf)"/>
+ <path d="M19 175h54v24H19zM183 175h54v24h-54z" fill="url(#leaf)"/>
+ <path d="M21 184h49M187 184h48" stroke="#c7d86a" stroke-width="3"/>
+</g>
+<!-- central path -->
+<path d="M104 153h48l28 99H76z" fill="#e9c66c" stroke="#10243a" stroke-width="4"/>
+<path d="M128 159v85M111 185h34M101 215h54" stroke="#fff0a0" stroke-width="3" fill="none"/>
+<!-- flower beds -->
+<g stroke="#10243a" stroke-width="2">
+ <path d="M18 202q27-13 53 0l-7 32H25zM185 202q27-13 53 0l-7 32h-39z" fill="url(#leaf)"/>
+ <g fill="#f3a5a0"><circle cx="33" cy="210" r="5"/><circle cx="48" cy="218" r="5"/><circle cx="60" cy="208" r="5"/><circle cx="198" cy="211" r="5"/><circle cx="214" cy="218" r="5"/><circle cx="228" cy="208" r="5"/></g>
+ <g fill="#ffd83d"><circle cx="33" cy="210" r="2"/><circle cx="48" cy="218" r="2"/><circle cx="60" cy="208" r="2"/><circle cx="198" cy="211" r="2"/><circle cx="214" cy="218" r="2"/><circle cx="228" cy="208" r="2"/></g>
+</g>
+<!-- tiered fountain -->
+<g stroke="#10243a" stroke-width="5" stroke-linejoin="round">
+ <path d="M121 105q-12-13 0-22 7-5 7-14 7 9 7 16 11 10 0 20z" fill="url(#water)"/>
+ <path d="M113 111h30l-5 9h-20z" fill="url(#gold)"/>
+ <path d="M101 128q27-18 54 0l-8 12h-38z" fill="url(#stone)"/>
+ <path d="M88 146q40-20 80 0l-11 15H99z" fill="url(#gold)"/>
+ <path d="M76 164q52-18 104 0l-8 13H84z" fill="url(#stone)"/>
+ <ellipse cx="128" cy="179" rx="60" ry="12" fill="url(#water)"/>
+ <path d="M78 178q50 14 100 0" fill="none" stroke="#fff0a0" stroke-width="3"/>
+</g>
+<g fill="none" stroke="#bcecf2" stroke-width="3" stroke-linecap="round"><path d="M117 103q-8 13-7 25M139 103q8 13 7 25M101 132l-7 21M155 132l7 21"/></g>
+<!-- benches -->
+<g fill="url(#gold)" stroke="#10243a" stroke-width="3" stroke-linejoin="round">
+ <path d="M20 155h39v6H20zM23 145h33v7H23zM25 161l-3 15M53 161l4 15"/>
+ <path d="M197 155h39v6h-39zM200 145h33v7h-33zM202 161l-3 15M230 161l4 15"/>
+</g>
+<!-- urns -->
+<g fill="url(#gold)" stroke="#10243a" stroke-width="3">
+ <path d="M12 222h22l-3 7q-8 8-16 0zM15 217h16v5H15zM14 234h18v5H14z"/>
+ <path d="M222 222h22l-3 7q-8 8-16 0zM225 217h16v5h-16zM224 234h18v5h-18z"/>
+</g>
+<!-- decorative frame -->
+<path d="M24 244q104 36 208 0" fill="none" stroke="#ffd83d" stroke-width="5" stroke-linecap="round"/>
+</svg>

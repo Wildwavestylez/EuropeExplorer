@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-bad-waltersdorf",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-bad-blumau",
+        "name": "Bad Blumau",
+        "route": "/places/austria/bad-blumau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-fuerstenfeld",
+        "name": "Fürstenfeld",
+        "route": "/places/austria/fuerstenfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-loipersdorf",
+        "name": "Bad Loipersdorf",
+        "route": "/places/austria/bad-loipersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Hrad Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-poellau",
+        "name": "Pöllau",
+        "route": "/places/austria/poellau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      }
+    ],
+    "de": [
+      {
+        "id": "at-bad-blumau",
+        "name": "Bad Blumau",
+        "route": "/places/austria/bad-blumau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-fuerstenfeld",
+        "name": "Fürstenfeld",
+        "route": "/places/austria/fuerstenfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-loipersdorf",
+        "name": "Bad Loipersdorf",
+        "route": "/places/austria/bad-loipersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Burg Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-poellau",
+        "name": "Pöllau",
+        "route": "/places/austria/poellau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      }
+    ],
+    "en": [
+      {
+        "id": "at-bad-blumau",
+        "name": "Bad Blumau",
+        "route": "/places/austria/bad-blumau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-fuerstenfeld",
+        "name": "Fürstenfeld",
+        "route": "/places/austria/fuerstenfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-loipersdorf",
+        "name": "Bad Loipersdorf",
+        "route": "/places/austria/bad-loipersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Riegersburg Castle",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-poellau",
+        "name": "Pöllau",
+        "route": "/places/austria/poellau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      }
+    ],
+    "es": [
+      {
+        "id": "at-bad-blumau",
+        "name": "Bad Blumau",
+        "route": "/places/austria/bad-blumau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-fuerstenfeld",
+        "name": "Fürstenfeld",
+        "route": "/places/austria/fuerstenfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-loipersdorf",
+        "name": "Bad Loipersdorf",
+        "route": "/places/austria/bad-loipersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Castillo de Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-poellau",
+        "name": "Pöllau",
+        "route": "/places/austria/poellau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-bad-blumau",
+        "name": "Bad Blumau",
+        "route": "/places/austria/bad-blumau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-fuerstenfeld",
+        "name": "Fürstenfeld",
+        "route": "/places/austria/fuerstenfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-loipersdorf",
+        "name": "Bad Loipersdorf",
+        "route": "/places/austria/bad-loipersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Château de Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-poellau",
+        "name": "Pöllau",
+        "route": "/places/austria/poellau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      }
+    ],
+    "it": [
+      {
+        "id": "at-bad-blumau",
+        "name": "Bad Blumau",
+        "route": "/places/austria/bad-blumau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-fuerstenfeld",
+        "name": "Fürstenfeld",
+        "route": "/places/austria/fuerstenfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-loipersdorf",
+        "name": "Bad Loipersdorf",
+        "route": "/places/austria/bad-loipersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Castello di Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-poellau",
+        "name": "Pöllau",
+        "route": "/places/austria/poellau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-bad-blumau",
+        "name": "Bad Blumau",
+        "route": "/places/austria/bad-blumau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-stegersbach",
+        "name": "Stegersbach",
+        "route": "/places/austria/stegersbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-fuerstenfeld",
+        "name": "Fürstenfeld",
+        "route": "/places/austria/fuerstenfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-loipersdorf",
+        "name": "Bad Loipersdorf",
+        "route": "/places/austria/bad-loipersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Burcht Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-poellau",
+        "name": "Pöllau",
+        "route": "/places/austria/poellau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      }
+    ]
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "cell_id": "137-188",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "ch-aarau",
+      "name": "Aarau",
+      "route": "/places/switzerland/aarau",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3925,
+        "lon": 8.0406
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aarau",
+        "de": "Aarau",
+        "en": "Aarau",
+        "es": "Aarau",
+        "fr": "Aarau",
+        "it": "Aarau",
+        "nl": "Aarau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-baden-aargau",
+      "name": "Baden (Aargau)",
+      "route": "/places/switzerland/baden-aargau",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.47345,
+        "lon": 8.31069
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baden (Aargau)",
+        "de": "Baden (Aargau)",
+        "en": "Baden (Aargau)",
+        "es": "Baden (Argovia)",
+        "fr": "Baden (Argovie)",
+        "it": "Baden (Argovia)",
+        "nl": "Baden (Aargau)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-buergenstock-felsenweg-hammetschwand",
+      "name": "Bürgenstock, Felsenweg and Hammetschwand Lift",
+      "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.001,
+        "lon": 8.3961
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bürgenstock, Felsenweg a Hammetschwand-Lift",
+        "de": "Bürgenstock, Felsenweg und Hammetschwand-Lift",
+        "en": "Bürgenstock, Felsenweg and Hammetschwand Lift",
+        "es": "Bürgenstock, Felsenweg y ascensor Hammetschwand",
+        "fr": "Bürgenstock, Felsenweg et ascenseur du Hammetschwand",
+        "it": "Bürgenstock, Felsenweg e ascensore Hammetschwand",
+        "nl": "Bürgenstock, Felsenweg en Hammetschwand-lift"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-einsiedeln",
+      "name": "Einsiedeln",
+      "route": "/places/switzerland/einsiedeln",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1269,
+        "lon": 8.7513
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Einsiedeln",
+        "de": "Einsiedeln",
+        "en": "Einsiedeln",
+        "es": "Einsiedeln",
+        "fr": "Einsiedeln",
+        "it": "Einsiedeln",
+        "nl": "Einsiedeln"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-grosser-mythen",
+      "name": "Grosser Mythen",
+      "route": "/places/switzerland/grosser-mythen",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.018,
+        "lon": 8.675
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grosser Mythen",
+        "de": "Grosser Mythen",
+        "en": "Grosser Mythen",
+        "es": "Grosser Mythen",
+        "fr": "Grosser Mythen",
+        "it": "Grosser Mythen",
+        "nl": "Grosser Mythen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-kanton-thurgau",
+      "name": "Kanton Thurgau",
+      "route": "/places/switzerland/kanton-thurgau",
+      "country_code": "CH",
+      "type": "region",
+      "coordinates": {
+        "lat": 47.555515,
+        "lon": 8.897778
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Thurgau",
+        "de": "Kanton Thurgau",
+        "en": "Canton of Thurgau",
+        "es": "Cantón de Turgovia",
+        "fr": "Canton de Thurgovie",
+        "it": "Cantone di Turgovia",
+        "nl": "Kanton Thurgau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-kloentalersee",
+      "name": "Klöntalersee",
+      "route": "/places/switzerland/kloentalersee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.0259,
+        "lon": 8.9889
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klöntalersee",
+        "de": "Klöntalersee",
+        "en": "Lake Klöntal",
+        "es": "Lago de Klöntal",
+        "fr": "Lac de Klöntal",
+        "it": "Lago di Klöntal",
+        "nl": "Klöntalersee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-lenzburg",
+      "name": "Lenzburg",
+      "route": "/places/switzerland/lenzburg",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3886,
+        "lon": 8.1764
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lenzburg",
+        "de": "Lenzburg",
+        "en": "Lenzburg",
+        "es": "Lenzburg",
+        "fr": "Lenzburg",
+        "it": "Lenzburg",
+        "nl": "Lenzburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-luzern",
+      "name": "Luzern",
+      "route": "/places/switzerland/luzern",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0523,
+        "lon": 8.3089
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Luzern",
+        "de": "Luzern",
+        "en": "Lucerne",
+        "es": "Lucerna",
+        "fr": "Lucerne",
+        "it": "Lucerna",
+        "nl": "Luzern"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-rapperswil-jona",
+      "name": "Rapperswil-Jona",
+      "route": "/places/switzerland/rapperswil-jona",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2273,
+        "lon": 8.8165
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rapperswil-Jona",
+        "de": "Rapperswil-Jona",
+        "en": "Rapperswil-Jona",
+        "es": "Rapperswil-Jona",
+        "fr": "Rapperswil-Jona",
+        "it": "Rapperswil-Jona",
+        "nl": "Rapperswil-Jona"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-schaffhausen",
+      "name": "Schaffhausen",
+      "route": "/places/switzerland/schaffhausen",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6965,
+        "lon": 8.634
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schaffhausen",
+        "de": "Schaffhausen",
+        "en": "Schaffhausen",
+        "es": "Schaffhausen",
+        "fr": "Schaffhouse",
+        "it": "Sciaffusa",
+        "nl": "Schaffhausen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-schwyz",
+      "name": "Schwyz",
+      "route": "/places/switzerland/schwyz",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0209,
+        "lon": 8.6532
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwyz",
+        "de": "Schwyz",
+        "en": "Schwyz",
+        "es": "Schwyz",
+        "fr": "Schwyz",
+        "it": "Schwyz",
+        "nl": "Schwyz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-stein-am-rhein",
+      "name": "Stein am Rhein",
+      "route": "/places/switzerland/stein-am-rhein",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6594,
+        "lon": 8.8595
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stein am Rhein",
+        "de": "Stein am Rhein",
+        "en": "Stein am Rhein",
+        "es": "Stein am Rhein",
+        "fr": "Stein am Rhein",
+        "it": "Stein am Rhein",
+        "nl": "Stein am Rhein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-winterthur",
+      "name": "Winterthur",
+      "route": "/places/switzerland/winterthur",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4992,
+        "lon": 8.729
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Winterthur",
+        "de": "Winterthur",
+        "en": "Winterthur",
+        "es": "Winterthur",
+        "fr": "Winterthour",
+        "it": "Winterthur",
+        "nl": "Winterthur"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-zug",
+      "name": "Zug",
+      "route": "/places/switzerland/zug",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1668,
+        "lon": 8.5155
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zug",
+        "de": "Zug",
+        "en": "Zug",
+        "es": "Zug",
+        "fr": "Zoug",
+        "it": "Zugo",
+        "nl": "Zug"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-zurich",
+      "name": "Zürich",
+      "route": "/places/switzerland/zurich",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3769,
+        "lon": 8.5417
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zürich",
+        "de": "Zürich",
+        "en": "Zürich",
+        "es": "Zúrich",
+        "fr": "Zurich",
+        "it": "Zurigo",
+        "nl": "Zürich"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

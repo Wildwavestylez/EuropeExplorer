@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-groppensteinschlucht",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-raggaschlucht",
+        "name": "Raggaschlucht",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße a Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnské Alpy",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "at-raggaschlucht",
+        "name": "Raggaschlucht",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße und Kölnbreinsperre",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnische Alpen",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "at-raggaschlucht",
+        "name": "Ragga Gorge (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta High Alpine Road and Kölnbrein Dam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Carnic Alps Geopark",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "at-raggaschlucht",
+        "name": "Garganta de Ragga (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Carretera alpina de Malta y presa de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geoparque de los Alpes Cárnicos",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-raggaschlucht",
+        "name": "Gorge de la Ragga (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Route alpine de Malta et barrage de Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Géoparc des Alpes carniques",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "at-raggaschlucht",
+        "name": "Gola della Ragga (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Strada alpina di Malta e diga di Kölnbrein",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geoparco delle Alpi Carniche",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-raggaschlucht",
+        "name": "Raggakloof (Raggaschlucht)",
+        "route": "/places/austria/raggaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-malta-hochalmstrasse-koelnbreinsperre",
+        "name": "Malta Hochalmstraße en Kölnbreindam",
+        "route": "/places/austria/malta-hochalmstrasse-koelnbreinsperre",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnische Alpen",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      }
+    ]
+  }
+}

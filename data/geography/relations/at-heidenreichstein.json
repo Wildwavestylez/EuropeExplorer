@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-heidenreichstein",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-raabs-an-der-thaya",
+        "name": "Raabs an der Thaya",
+        "route": "/places/austria/raabs-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ]
+  }
+}

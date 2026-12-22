@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-scheibbs",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-gaming",
+        "name": "Gaming",
+        "route": "/places/austria/gaming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-poechlarn",
+        "name": "Pöchlarn",
+        "route": "/places/austria/poechlarn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "at-gaming",
+        "name": "Gaming",
+        "route": "/places/austria/gaming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-poechlarn",
+        "name": "Pöchlarn",
+        "route": "/places/austria/poechlarn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "at-gaming",
+        "name": "Gaming",
+        "route": "/places/austria/gaming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-poechlarn",
+        "name": "Pöchlarn",
+        "route": "/places/austria/poechlarn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lake Erlauf",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "at-gaming",
+        "name": "Gaming",
+        "route": "/places/austria/gaming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-poechlarn",
+        "name": "Pöchlarn",
+        "route": "/places/austria/poechlarn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lago Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-gaming",
+        "name": "Gaming",
+        "route": "/places/austria/gaming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-poechlarn",
+        "name": "Pöchlarn",
+        "route": "/places/austria/poechlarn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lac Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "at-gaming",
+        "name": "Gaming",
+        "route": "/places/austria/gaming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-poechlarn",
+        "name": "Pöchlarn",
+        "route": "/places/austria/poechlarn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Lago Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-gaming",
+        "name": "Gaming",
+        "route": "/places/austria/gaming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-lunz-am-see",
+        "name": "Lunz am See",
+        "route": "/places/austria/lunz-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-mitterbach-am-erlaufsee",
+        "name": "Mitterbach am Erlaufsee",
+        "route": "/places/austria/mitterbach-am-erlaufsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-poechlarn",
+        "name": "Pöchlarn",
+        "route": "/places/austria/poechlarn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-erlaufsee",
+        "name": "Erlaufsee",
+        "route": "/places/austria/erlaufsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ]
+  }
+}

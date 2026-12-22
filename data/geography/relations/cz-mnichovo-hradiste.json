@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-mnichovo-hradiste",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Hrad Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prachovske-skaly",
+        "name": "Prachovské skály",
+        "route": "/places/czechia/prachovske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Máchovo jezero",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Jungbunzlau",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnau",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Burg Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prachovske-skaly",
+        "name": "Prachauer Felsen",
+        "route": "/places/czechia/prachovske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Mácha-See",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Eisenbrod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Gablonz an der Neiße",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Bezděz Castle",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prachovske-skaly",
+        "name": "Prachov Rocks",
+        "route": "/places/czechia/prachovske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lake Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Castillo de Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prachovske-skaly",
+        "name": "Rocas de Prachov",
+        "route": "/places/czechia/prachovske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lago Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Château de Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prachovske-skaly",
+        "name": "Rochers de Prachov",
+        "route": "/places/czechia/prachovske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lac Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Castello di Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prachovske-skaly",
+        "name": "Rocce di Prachov",
+        "route": "/places/czechia/prachovske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lago Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Kasteel Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prachovske-skaly",
+        "name": "Rotsen van Prachov",
+        "route": "/places/czechia/prachovske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Mácha-meer",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ]
+  }
+}

@@ -1,0 +1,3969 @@
+{
+  "registry_version": 977,
+  "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
+  "updated_at": "2026-12-19",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "region_types": [
+    "administrative",
+    "geographic",
+    "tourism",
+    "cultural",
+    "natural"
+  ],
+  "lifecycle_states": [
+    "candidate",
+    "active",
+    "paused",
+    "archived"
+  ],
+  "publication_states": [
+    "not_started",
+    "in_progress",
+    "source_implemented",
+    "published",
+    "retired"
+  ],
+  "regions": [
+    {
+      "id": "cz-west-bohemia",
+      "name": "Západní Čechy",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-as",
+        "cz-cheb",
+        "cz-domazlice",
+        "cz-horsovsky-tyn",
+        "cz-karlovy-vary",
+        "cz-kraslice",
+        "cz-klatovy",
+        "cz-horazdovice",
+        "cz-marianske-lazne",
+        "cz-plasy",
+        "cz-plzen",
+        "cz-prestice",
+        "cz-rokycany",
+        "cz-sokolov",
+        "cz-tachov",
+        "cz-ostrov",
+        "cz-kralovice",
+        "cz-stribro",
+        "cz-susice",
+        "cz-kasperske-hory",
+        "cz-zelezna-ruda"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Západní Čechy",
+        "de": "Westböhmen",
+        "en": "West Bohemia",
+        "es": "Bohemia Occidental",
+        "fr": "Bohême occidentale",
+        "it": "Boemia occidentale",
+        "nl": "West-Bohemen"
+      },
+      "aliases": [
+        "Západní Čechy"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Turisticko-geografický region, nikoli současná správní jednotka. Stránka propojuje Plzeň, lázeňská města, historická sídla a vybrané okresní reprezentanty včetně Rokycan, Sokolova, Tachova, Přeštic, Plas, Klatov a Horažďovic. Nově je zařazena také Sušice, královské město na Otavě a tradiční brána Šumavy. Šumavskou část oblasti doplňují Kašperské Hory, historické královské horní město spojené se zlatem, Zlatou stezkou a hradem Kašperk.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/west-bohemia",
+      "source_file": "seo-pages/places/czechia/west-bohemia.js"
+    },
+    {
+      "id": "cz-north-bohemia",
+      "name": "Severní Čechy",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-bilina",
+        "cz-ceska-lipa",
+        "cz-chomutov",
+        "cz-decin",
+        "cz-duchcov",
+        "cz-frydlant",
+        "cz-jablonec-nad-nisou",
+        "cz-kadan",
+        "cz-liberec",
+        "cz-litomerice",
+        "cz-litvinov",
+        "cz-louny",
+        "cz-lovosice",
+        "cz-most",
+        "cz-novy-bor",
+        "cz-podborany",
+        "cz-roudnice-nad-labem",
+        "cz-rumburk",
+        "cz-semily",
+        "cz-tanvald",
+        "cz-turnov",
+        "cz-usti-nad-labem",
+        "cz-varnsdorf",
+        "cz-zatec",
+        "cz-zelezny-brod",
+        "cz-jilemnice",
+        "cz-klasterec-nad-ohri",
+        "cz-terezin",
+        "cz-hrensko",
+        "cz-pravcicka-brana",
+        "cz-bezdez",
+        "cz-rip",
+        "cz-harrachov",
+        "cz-krkonose"
+      ],
+      "child_region_ids": [
+        "cz-ceske-svycarsko"
+      ],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Severní Čechy",
+        "de": "Nordböhmen",
+        "en": "Northern Bohemia",
+        "es": "Bohemia del Norte",
+        "fr": "Bohême du Nord",
+        "it": "Boemia settentrionale",
+        "nl": "Noord-Bohemen"
+      },
+      "aliases": [
+        "Severní Čechy",
+        "Northern Bohemia",
+        "Nordböhmen"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          12,
+          50.4,
+          15.6,
+          51.1
+        ]
+      },
+      "editorial_notes": "Turisticko-geografická oblast spojující Ústecký a Liberecký kraj; nejde o správní jednotku. Zahrnuje České Švýcarsko, Labské pískovce, České středohoří, Krušné hory, Lužické a Jizerské hory, Ještěd, Máchův kraj a Křišťálové údolí. V destination_ids jsou pouze aktuálně implementované průvodce; další města a cíle se přidávají po ověření a vytvoření vlastních stránek. Nově je zařazen také Žatec, královské město s více než sedmisetletou chmelařskou tradicí, jehož historické centrum a Pražské předměstí jsou součástí památky UNESCO Žatec a krajina žateckého chmele. Nově je zařazeno také královské město Louny na Ohři s pozdně gotickým chrámem sv. Mikuláše a dochovanou Žateckou branou. Nově je zařazen také Liberec, historické textilní centrum pod Ještědem s novorenesanční radnicí a výrazným moderním architektonickým odkazem. Nově je zařazen také Frýdlant, historické město s hradem a renesančním zámkem, valdštejnskou Terra Felix a nejstarším hradním muzeem ve střední Evropě. Nově je zařazen také Jablonec nad Nisou, mezinárodně proslulé centrum sklářství a bižuterie s Novou radnicí a přehradou Mšeno. Nově je zařazen také Turnov, historické město na Jizeře a brána do Českého ráje, proslulé broušením drahokamů, českými granáty a tradičním šperkařstvím. Nově je zařazeno také Semily, město v Horním Pojizeří s novorománským kostelem, Jíloveckými roubenkami a kulturním dědictvím Riegra a Olbrachta. Nově je zařazen také Rumburk, historické město ve Šluknovském výběžku s barokní Loretou, tkalcovskou tradicí a rozhlednou na Dymníku. Nově je zařazen také Varnsdorf, pohraniční město s textilní minulostí, hudebním dědictvím a rozhlednou Hrádek. Nově je zařazena také Roudnice nad Labem, historické město na Labi se zámkem Lobkowicz, věží Hláska a vazbou na horu Říp. Nově je zařazen také Nový Bor, město skla v podhůří Lužických hor se Sklářským muzeem a historickým náměstím Míru. Nově je zařazen také Tanvald, horské průmyslové město na soutoku Kamenice a Desné se secesní radnicí, textilní historií a ozubnicovou železnicí přes Kořenov. Nově je zařazen také Železný Brod, město v údolí Jizery proslulé sklářstvím, roubenou památkovou rezervací Trávníky a kostelním areálem sv. Jakuba s dřevěnou zvonicí. Nově je zařazena také Jilemnice, historické město v západním podhůří Krkonoš a kolébka českého lyžování se Zvědavou uličkou, Harrachovským zámkem a unikátními radničními opakovacími hodinami. Nově je zařazen také Klášterec nad Ohří, město na Ohři s novogotickým zámkem a muzeem českého porcelánu, zámeckým parkem se Sala Terrenou a lázněmi Evženie. Nově je zařazen také Terezín, mezinárodně významné pevnostní město a místo paměti s Památníkem Terezín; jeho historická pevnostní soustava je od 18. 11. 2026 spolu s Josefovem na předběžném seznamu UNESCO. Nově je zařazena také hora Říp, výrazná čedičová kupa v Polabí s románskou rotundou sv. Jiří a sv. Vojtěcha a ústřední pověstí o praotci Čechovi.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/north-bohemia",
+      "source_file": "seo-pages/places/czechia/north-bohemia.js"
+    },
+    {
+      "id": "cz-south-bohemia",
+      "name": "Jižní Čechy",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-ceske-budejovice",
+        "cz-hluboka-nad-vltavou",
+        "cz-cesky-krumlov",
+        "cz-trebon",
+        "cz-pisek",
+        "cz-strakonice",
+        "cz-prachatice",
+        "cz-holasovice",
+        "cz-tabor",
+        "cz-jindrichuv-hradec",
+        "cz-slavonice",
+        "cz-vimperk",
+        "cz-blatna",
+        "cz-vodnany",
+        "cz-milevsko",
+        "cz-sobeslav",
+        "cz-veseli-nad-luznici",
+        "cz-bechyne",
+        "cz-tyn-nad-vltavou",
+        "cz-kaplice",
+        "cz-trhove-sviny",
+        "cz-dacice",
+        "cz-schwarzenbersky-plavebni-kanal"
+      ],
+      "child_region_ids": [
+        "cz-lipensko"
+      ],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jižní Čechy",
+        "de": "Südböhmen",
+        "en": "South Bohemia",
+        "es": "Bohemia del Sur",
+        "fr": "Bohême du Sud",
+        "it": "Boemia meridionale",
+        "nl": "Zuid-Bohemen"
+      },
+      "aliases": [
+        "Jižní Čechy",
+        "South Bohemia",
+        "Südböhmen"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Turisticko-geografická oblast, nikoli přesně vymezená správní jednotka. Stránka propojuje významná jihočeská města a samostatné návštěvnické cíle. Mezi šumavská města regionu patří také Vimperk, historické sídlo na Zlaté stezce s renesančním zámkem.",
+      "created_from": "regional_hub_pilot",
+      "route": "/places/czechia/south-bohemia",
+      "source_file": "seo-pages/places/czechia/south-bohemia.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "cz-lipensko",
+      "name": "Lipensko",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "tourism",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-lipensko"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lipensko",
+        "de": "Lipno-Gebiet",
+        "en": "Lipno Region",
+        "es": "Región de Lipno",
+        "fr": "Région de Lipno",
+        "it": "Regione di Lipno",
+        "nl": "Lipno-regio"
+      },
+      "aliases": [
+        "Lipno",
+        "Lipno Reservoir",
+        "Lipno-Stausee"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy. Výchozí mapový pohled používá střed 48.745, 14.107 u Černé v Pošumaví a zoom 9, aby zůstal viditelný širší rozsah přehrady; detailní místa se otevírají samostatně při zoomu 13.",
+      "created_from": "new_tourism_region_page",
+      "route": "/places/czechia/lipensko",
+      "source_file": "seo-pages/places/czechia/lipensko.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "parent_region_id": "cz-south-bohemia"
+    },
+    {
+      "id": "de-bavaria",
+      "name": "Bavorsko",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "candidate",
+      "publication_status": "not_started",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [],
+      "localized_names": {
+        "de": "Bayern",
+        "en": "Bavaria"
+      },
+      "aliases": [
+        "Bayern"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země. Destinace, přesné mapové vymezení a obsah se doplní v navazující fázi.",
+      "created_from": "regional_hub_pilot"
+    },
+    {
+      "id": "fr-provence",
+      "name": "Provence",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "tourism",
+      "record_status": "candidate",
+      "publication_status": "not_started",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [],
+      "localized_names": {
+        "fr": "Provence",
+        "en": "Provence"
+      },
+      "aliases": [
+        "Provence-Alpes-Côte d’Azur (část regionu)"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "FR"
+        ]
+      },
+      "editorial_notes": "Turisticko-kulturní oblast; nesmí být zaměňována za administrativní region Provence-Alpes-Côte d’Azur. Přesný rozsah vyžaduje redakční vymezení.",
+      "created_from": "regional_hub_pilot"
+    },
+    {
+      "id": "cz-central-bohemia",
+      "name": "Středočeský kraj",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-brandys-nad-labem-stara-boleslav",
+        "cz-breznice",
+        "cz-caslav",
+        "cz-cernosice",
+        "cz-cesky-brod",
+        "cz-dobris",
+        "cz-horovice",
+        "cz-kladno",
+        "cz-kolin",
+        "cz-kralupy-nad-vltavou",
+        "cz-kutna-hora",
+        "cz-lysa-nad-labem",
+        "cz-melnik",
+        "cz-mlada-boleslav",
+        "cz-neratovice",
+        "cz-nymburk",
+        "cz-podebrady",
+        "cz-rakovnik",
+        "cz-ricany",
+        "cz-sedlcany",
+        "cz-slany",
+        "cz-vlasim",
+        "cz-votice",
+        "cz-mnichovo-hradiste"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Středočeský kraj",
+        "de": "Mittelböhmische Region",
+        "en": "Central Bohemian Region",
+        "es": "Región de Bohemia Central",
+        "fr": "Région de Bohême centrale",
+        "it": "Regione della Boemia centrale",
+        "nl": "Midden-Boheemse Regio"
+      },
+      "aliases": [
+        "Střední Čechy",
+        "Středočeský kraj",
+        "Central Bohemia",
+        "Mittelböhmen"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kraj, který ze všech stran obklopuje Hlavní město Praha; Praha sama do jeho území nepatří. Průvodce se postupně rozšiřuje o ověřené destinace, nyní Kutnou Horu, Kolín, Poděbrady a Nymburk. Nově je zařazena také Mladá Boleslav, historické město s hradem a počátky značky Laurin & Klement. Nově je zařazen také Mělník, historické věnné město nad soutokem Labe a Vltavy s vinařskou tradicí. Nově je zařazeno také Kladno, město s barokním zámkem a průmyslovým dědictvím spojeným s těžbou uhlí a hutnictvím. Nově je zařazena také Příbram, královské horní město s bohatou stříbrnou a uranovou historií a barokním poutním areálem Svatá Hora. Nově je zařazen také Benešov, historické město na Karlově s gotickými pozůstatky, piaristickou tradicí a vazbou na Konopiště. Nově je zařazena také Březnice, město s renesančním zámkem, Lokšanskou knihovnou, židovskou čtvrtí Lokšany a příběhem Filipíny Welserové. Nově je zařazena také Dobříš, město s rokokovým zámkem, francouzskou zahradou, anglickým parkem, hradem Vargač a židovským hřbitovem. Nově je zařazeno také historické město Sedlčany s opevněným gotickým kostelem sv. Martina, morovým sloupem, městským muzeem a příběhem Jakuba Krčína. Nově je zařazeno také Votice, město s františkánským klášterem, kostelem sv. Václava a židovským hřbitovem na prahu České Sibiře. Nově je zařazena také Čáslav, královské město s gotickým půdorysem, chrámem sv. Petra a Pavla, Otakarovou věží a husitským sněmem z roku 1421. Nově je zařazen také Český Brod, starobylé gotické město na Trstenické stezce s kostelem sv. Gotharda, středověkým opevněním, historickým podzemím a vazbou na bitvu u Lipan. Nově je zařazeno také Říčany, historické město s raně gotickou zříceninou hradu, kostelem sv. Petra a Pavla a městskými privilegii potvrzenými roku 1575. Nově je zařazeno také město Černošice s vilovou architekturou, letními rezidencemi pražské společnosti, kostelem Nanebevzetí Panny Marie a vazbou na údolí Berounky. Nově je zařazeno také královské město Slaný pod Slánskou horou, s Velvarskou branou, husitskou historií a čedičovou přírodní dominantou. Nově je zařazeno také město Kralupy nad Vltavou, jehož moderní rozvoj odstartovala železnice roku 1851; městem se stalo roku 1902. Významnou dominantou je Masarykův most přes Vltavu a lesopark Hostibejk. Nově je zařazeno také město Neratovice na Labi, jehož dějiny sahají k roku 1227; jeho součástí jsou historické Lobkovice se zámkem spojeným s Františkem Palackým a průmyslová historie Spolany. Nově je zařazeno také souměstí Brandýs nad Labem-Stará Boleslav, jehož dvě historická centra spojuje Labe: renesanční zámek v Brandýse a svatováclavské poutní místo ve Staré Boleslavi. Nově je zařazena také Lysá nad Labem, barokní město Šporků se zámkem, parkem s 55 alegorickými sochami a kostelem sv. Jana Křtitele. Nově je zařazeno také Mnichovo Hradiště, historické město s barokním zámkem Valdštejnů, kapucínským klášterem, hrobkou Albrechta z Valdštejna a příběhem setkání tří evropských panovníků roku 1833.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/central-bohemia",
+      "source_file": "seo-pages/places/czechia/central-bohemia.js"
+    },
+    {
+      "id": "cz-east-bohemia",
+      "name": "Východní Čechy",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-ceska-trebova",
+        "cz-chrudim",
+        "cz-dobruska",
+        "cz-dvur-kralove-nad-labem",
+        "cz-hlinsko",
+        "cz-holice",
+        "cz-hradec-kralove",
+        "cz-jaromer",
+        "cz-jicin",
+        "cz-kostelec-nad-orlici",
+        "cz-kraliky",
+        "cz-litomysl",
+        "cz-nachod",
+        "cz-nove-mesto-nad-metuji",
+        "cz-pardubice",
+        "cz-prelouc",
+        "cz-rychnov-nad-kneznou",
+        "cz-svitavy",
+        "cz-trutnov",
+        "cz-usti-nad-orlici",
+        "cz-vysoke-myto",
+        "cz-zamberk",
+        "cz-dolni-morava",
+        "cz-kladruby-nad-labem",
+        "cz-adrspasske-skaly",
+        "cz-prachovske-skaly",
+        "cz-teplicke-skaly",
+        "cz-kuks"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Východní Čechy",
+        "de": "Ostböhmen",
+        "en": "East Bohemia",
+        "es": "Bohemia Oriental",
+        "fr": "Bohême orientale",
+        "it": "Boemia orientale",
+        "nl": "Oost-Bohemen"
+      },
+      "aliases": [
+        "Východní Čechy",
+        "East Bohemia",
+        "Ostböhmen"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          14.8,
+          49.5,
+          16.9,
+          51.2
+        ]
+      },
+      "editorial_notes": "Společná turisticko-geografická oblast zahrnující části Královéhradeckého a Pardubického kraje; nejde o samostatnou správní jednotku. Rozcestník propojuje všechny aktuálně implementované průvodce okresních center i dalších historických a kulturně významných měst v oblasti.",
+      "created_from": "regional_hub_pilot",
+      "route": "/places/czechia/east-bohemia",
+      "source_file": "seo-pages/places/czechia/east-bohemia.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "cz-vysocina",
+      "name": "Vysočina",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-jihlava",
+        "cz-trebic",
+        "cz-telc",
+        "cz-nove-mesto-na-morave",
+        "cz-pelhrimov",
+        "cz-humpolec",
+        "cz-havlickuv-brod",
+        "cz-zdar-nad-sazavou",
+        "cz-zelena-hora",
+        "cz-chotebor",
+        "cz-svetla-nad-sazavou",
+        "cz-pacov",
+        "cz-moravske-budejovice",
+        "cz-namest-nad-oslavou",
+        "cz-velke-mezirici",
+        "cz-bystrice-nad-pernstejnem",
+        "cz-lipnice-nad-sazavou",
+        "cz-jaromerice-nad-rokytnou",
+        "cz-zeliv",
+        "cz-dalesicka-prehrada",
+        "cz-mohelenska-hadcova-step",
+        "cz-zdarske-vrchy"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vysočina",
+        "de": "Vysočina",
+        "en": "Vysočina",
+        "es": "Vysočina",
+        "fr": "Vysočina",
+        "it": "Vysočina",
+        "nl": "Vysočina"
+      },
+      "aliases": [
+        "Vysočina",
+        "Českomoravská vrchovina",
+        "Bohemian-Moravian Highlands",
+        "Böhmisch-Mährische Höhe"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          14.8,
+          48.8,
+          16.4,
+          49.9
+        ]
+      },
+      "editorial_notes": "Širší turisticko-geografická oblast na pomezí historických Čech a Moravy, nikoli pouze administrativní Kraj Vysočina. Zahrnuje vrchovinnou krajinu, lesy, rybníky, Žďárské vrchy a významná kulturní centra včetně Jihlavy, Telče, Třebíče a poutní krajiny Zelené hory. destination_ids obsahují aktuálně implementované městské průvodce Jihlavy, Telče, Třebíče a Nového Města na Moravě i Pelhřimova; další cíle se přidávají po ověření a vytvoření vlastních stránek. Nově je zařazen také Humpolec, historické soukenické a pivovarnické město s čtvrtí Zichpil a hradem Orlík. Do severní části oblasti je nově zařazen Havlíčkův Brod, historické město stříbrných dolů na řece Sázavě s vazbou na Karla Havlíčka Borovského. Nově je přidán také Žďár nad Sázavou, historické město na řece Sázavě s dochovaným jádrem, Starou radnicí, kostelem sv. Prokopa a městskou tvrzí. Samostatně je evidována také Zelená hora, poutní kostel sv. Jana Nepomuckého od Jana Blažeje Santiniho, památka UNESCO. Nově je zařazena také Světlá nad Sázavou, historické město na Sázavě s renesančním zámkem, sklářskou tradicí a dědictvím broušení českých granátů. Nově je zařazena také Náměšť nad Oslavou, město s renesančním zámkem Žerotínů a barokním mostem přes Oslavu zdobeným dvaceti sochami. Nově je zařazeno také Velké Meziříčí, historické město na soutoku Oslavy a Balinky s renesančním jádrem, zámkem a dálničním mostem Vysočina. Nově je zařazeno také město Jaroměřice nad Rokytnou, jehož barokní zámek, chrám sv. Markéty a zahrady podél Rokytné tvoří významný kulturně-historický celek. Samostatnou přírodní destinací je také Dalešická přehrada na řece Jihlavě, rozsáhlá vodní nádrž s přečerpávací elektrárnou, rekreačními břehy a skalnatými zátokami. Samostatnou přírodní destinací je také Mohelenská hadcová step, národní přírodní rezervace na hadcovém podloží nad meandrem Jihlavy u Mohelna. Samostatnou přírodní destinací je také CHKO Žďárské vrchy, rozsáhlá chráněná krajinná oblast s centrem v Kraji Vysočina a přesahem do Pardubického kraje.",
+      "created_from": "new_tourism_region_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vysocina",
+      "source_file": "seo-pages/places/czechia/vysocina.js"
+    },
+    {
+      "id": "cz-north-moravia-silesia",
+      "name": "Severní Morava a Slezsko",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-bilovec",
+        "cz-bohumin",
+        "cz-bruntal",
+        "cz-cesky-tesin",
+        "cz-frenstat-pod-radhostem",
+        "cz-frydek-mistek",
+        "cz-havirov",
+        "cz-hlucin",
+        "cz-jablunkov",
+        "cz-karvina",
+        "cz-koprivnice",
+        "cz-kravare",
+        "cz-krnov",
+        "cz-novy-jicin",
+        "cz-odry",
+        "cz-opava",
+        "cz-orlova",
+        "cz-ostrava",
+        "cz-rymarov",
+        "cz-trinec",
+        "cz-vitkov"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Severní Morava a Slezsko",
+        "de": "Nordmähren und Schlesien",
+        "en": "North Moravia and Silesia",
+        "es": "Moravia del Norte y Silesia",
+        "fr": "Moravie du Nord et Silésie",
+        "it": "Moravia settentrionale e Slesia",
+        "nl": "Noord-Moravië en Silezië"
+      },
+      "aliases": [
+        "Severní Morava a Slezsko",
+        "North Moravia and Silesia",
+        "Nordmähren und Schlesien"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Zavedený turisticko-geografický region zaměřený především na severovýchod Česka a území Moravskoslezského kraje. Není totožný s přesnou správní hranicí kraje; oficiální turistické členění zahrnuje šest oblastí: Beskydy, Jeseníky, Poodří, Ostravsko, Opavské Slezsko a Těšínské Slezsko. Členství destinací je redakční a může se překrývat s jinými regiony. Rozcestník zobrazuje pouze města s existujícími vlastními průvodci Europe Exploreru: Bruntál, Bohumín, Český Těšín, Frýdek-Místek, Havířov, Karviná, Kopřivnice, Krnov, Nový Jičín, Opava, Ostrava a Třinec a Bílovec. Rozcestník nově propojuje také Bílovec, slezské město s renesančním zámkem, historickým Slezským náměstím a tradicí textilní výroby. Další města a cíle budou doplněny až po vytvoření a ověření jejich vlastních destination pages. Rozcestník nově propojuje také Frenštát pod Radhoštěm, beskydské město s historickým náměstím, radnicí a tradicí tkalcovství, známé také díky olympijskému vítězi Jiřímu Raškovi. Nově je zařazen také Hlučín, historické centrum Hlučínska s renesančním zámkem, dochovanými částmi opevnění a svébytným pohraničním příběhem. Nově je zařazen také Jablunkov, historické město na trase přes Jablunkovský průsmyk s Mariánským náměstím a živou goralskou kulturou. Nově je zařazeno také město Kravaře, jehož barokní zámek a svébytný hlučínský příběh doplňují poznávání českého Slezska. Nově je zařazeno také město Odry, historické centrum Oderska s městskou památkovou zónou, středověkou baštou a kostelem sv. Bartoloměje. Nově je zařazena také Orlová, slezské město s novogotickým kostelem Narození Panny Marie, historickou radnicí a příběhem proměněným těžbou uhlí. Nově je zařazen také Rýmařov, historické město na prahu Jeseníků s archeologickou lokalitou Hrádek, hornickou minulostí a barokní kaplí V Lipkách. Nově je zařazen také Vítkov, historické město ve Vítkovské vrchovině s novogotickým kostelem Nanebevzetí Panny Marie a vazbou na hrad Vikštejn. Nově je zařazen také Štramberk, historické město pod Beskydami s věží Trúba, roubenou zástavbou a jeskyní Šipka.",
+      "created_from": "regional_hub_2026",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/north-moravia-silesia",
+      "source_file": "seo-pages/places/czechia/north-moravia-silesia.js"
+    },
+    {
+      "id": "cz-central-moravia",
+      "name": "Střední Morava",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "tourism",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/central-moravia",
+      "source_file": "seo-pages/places/czechia/central-moravia.js",
+      "destination_ids": [
+        "cz-holesov",
+        "cz-hranice",
+        "cz-jesenik",
+        "cz-kromeriz",
+        "cz-lipnik-nad-becvou",
+        "cz-litovel",
+        "cz-luhacovice",
+        "cz-mohelnice",
+        "cz-olomouc",
+        "cz-prerov",
+        "cz-prostejov",
+        "cz-roznov-pod-radhostem",
+        "cz-sternberk",
+        "cz-sumperk",
+        "cz-uherske-hradiste",
+        "cz-uhersky-brod",
+        "cz-unicov",
+        "cz-valasske-mezirici",
+        "cz-vizovice",
+        "cz-vsetin",
+        "cz-zabreh",
+        "cz-zlin",
+        "cz-bystrice-pod-hostynem",
+        "cz-otrokovice",
+        "cz-valasske-klobouky"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Střední Morava",
+        "de": "Mittelmähren",
+        "en": "Central Moravia",
+        "es": "Moravia Central",
+        "fr": "Moravie centrale",
+        "it": "Moravia centrale",
+        "nl": "Centraal-Moravië"
+      },
+      "aliases": [
+        "Central Moravia",
+        "Mittelmähren"
+      ],
+      "editorial_notes": "Redakčně vymezený turisticko-geografický celek zahrnující Olomoucký a Zlínský kraj. Nejde o historickou zemi ani samostatnou správní jednotku. Rozcestník propojuje Hanou, Olomouc, Litovel a Uničov, Prostějov, Přerov a Hranice v Moravské bráně, severní podhůří Jeseníků, Hostýnské vrchy, Valašsko, Slovácko a Bílé Karpaty. Aktuálně odkazuje na všech 25 dokončených městských průvodců z obou krajů; další města lze přidávat podle dokončení jejich samostatných stránek. Nově je zařazena také Bystřice pod Hostýnem, město pod Hostýnskými vrchy spojené se zámkem, platanovou alejí a tradicí ohýbaného nábytku Michaela Thoneta. Nově je zařazeno také Otrokovice, baťovské průmyslové město na soutoku Moravy a Dřevnice se Společenským domem Vladimíra Karfíka. Nově je zařazeno také Valašské Klobouky, historické centrum jižního Valašska s dochovanými roubenými domy, soukenickou tradicí a secesní architekturou Huberta Gessnera."
+    },
+    {
+      "id": "cz-south-moravia",
+      "name": "Jižní Morava",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-brno",
+        "cz-spilberk",
+        "cz-blansko",
+        "cz-moravian-karst",
+        "cz-boskovice",
+        "cz-vyskov",
+        "cz-slavkov-u-brna",
+        "cz-bitva-u-slavkova",
+        "cz-zidlochovice",
+        "cz-ivancice",
+        "cz-rosice",
+        "cz-tisnov",
+        "cz-hustopece",
+        "cz-znojmo",
+        "cz-mikulov",
+        "cz-lednicko-valticky-areal",
+        "cz-breclav",
+        "cz-hodonin",
+        "cz-kyjov",
+        "cz-bucovice",
+        "cz-kurim",
+        "cz-moravsky-krumlov",
+        "cz-pohorelice",
+        "cz-slapanice",
+        "cz-veseli-nad-moravou"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jižní Morava",
+        "de": "Südmähren",
+        "en": "South Moravia",
+        "es": "Moravia del Sur",
+        "fr": "Moravie du Sud",
+        "it": "Moravia meridionale",
+        "nl": "Zuid-Moravië"
+      },
+      "aliases": [
+        "Jižní Morava",
+        "South Moravia",
+        "Südmähren",
+        "Moravia del Sur",
+        "Moravie du Sud",
+        "Moravia meridionale",
+        "Zuid-Moravië"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          15.8,
+          48.6,
+          17.6,
+          49.6
+        ]
+      },
+      "editorial_notes": "Širší turisticko-geografická oblast jižní Moravy, nikoli přesně vymezená správní jednotka. Rozcestník propojuje městské průvodce pro Brno, Blansko, Hustopeče, Židlochovice, Ivančice, Rosice, Tišnov a Znojmo; další významná místa regionu zůstávají redakčními tipy, dokud pro ně nebude ověřena samostatná route. Mapový výřez je orientační a nepředstavuje přesnou hranici regionu.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/south-moravia",
+      "source_file": "seo-pages/places/czechia/south-moravia.js"
+    },
+    {
+      "id": "cz-moravian-karst",
+      "name": "Moravský kras",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "natural",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moravský kras",
+        "de": "Mährischer Karst",
+        "en": "Moravian Karst",
+        "es": "Karst de Moravia",
+        "fr": "Karst morave",
+        "it": "Carso moravo",
+        "nl": "Moravische Karst"
+      },
+      "aliases": [
+        "Moravian Karst",
+        "Mährischer Karst",
+        "Karst de Moravie",
+        "Carso moravo"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          16.55,
+          49.25,
+          16.85,
+          49.47
+        ]
+      },
+      "editorial_notes": "Přírodní oblast a chráněná krajinná oblast; nejde o správní region. Stránka představuje krajinu jako celek a návštěvnické body nechává na existující interaktivní mapové/PSČ vrstvě.",
+      "created_from": "regional_hub_landing_page",
+      "route": "/places/czechia/moravsky-kras",
+      "source_file": "seo-pages/places/czechia/moravsky-kras.js"
+    },
+    {
+      "id": "sk-bratislava-region",
+      "name": "Bratislavský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-bratislava",
+        "sk-malacky",
+        "sk-pezinok",
+        "sk-senec",
+        "sk-modra",
+        "sk-svaty-jur",
+        "sk-stupava",
+        "sk-maly-dunaj-vodne-mlyny"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bratislavský kraj",
+        "de": "Bratislavaer Region",
+        "en": "Bratislava Region",
+        "es": "Región de Bratislava",
+        "fr": "Région de Bratislava",
+        "it": "Regione di Bratislava",
+        "nl": "Regio Bratislava"
+      },
+      "aliases": [
+        "Bratislavský samosprávny kraj",
+        "Bratislava Region",
+        "Bratislavaer Landschaftsverband"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          16.8,
+          48,
+          17.6,
+          48.6
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na jihozápadě Slovenska při hranicích s Rakouskem a Maďarskem. Zahrnuje hlavní město Bratislavu, Malé Karpaty, Záhorie, Podunajskou nížinu a část Žitného ostrova. Do destination_ids jsou zařazeny pouze existující a implementované průvodce; aktuálně zahrnují Bratislavu, Malacky, Pezinok, Senec, Modru, Svätý Jur a Stupavu. Další města a cíle se připojí po dokončení vlastních stránek.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/bratislava-region",
+      "source_file": "seo-pages/places/slovakia/bratislava-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-trnava-region",
+      "name": "Trnavský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-trnava",
+        "sk-senica",
+        "sk-skalica",
+        "sk-piestany",
+        "sk-sastin-straze",
+        "sk-velky-meder",
+        "sk-vodne-dielo-gabcikovo",
+        "sk-slnava",
+        "sk-maly-dunaj-vodne-mlyny",
+        "sk-hrad-dobra-voda"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trnavský kraj",
+        "de": "Region Trnava",
+        "en": "Trnava Region",
+        "es": "Región de Trnava",
+        "fr": "Région de Trnava",
+        "it": "Regione di Trnava",
+        "nl": "Regio Trnava"
+      },
+      "aliases": [
+        "Trnavský samosprávny kraj",
+        "Trnava Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          16.8,
+          47.7,
+          18.5,
+          48.8
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na západě Slovenska se sedmi okresy: Dunajská Streda, Galanta, Hlohovec, Piešťany, Senica, Skalica a Trnava. Kraj propojuje historickou Trnavu, lázeňské Piešťany, Malé Karpaty a jeskyni Driny, Záhoří, Skalici, Podunajskou nížinu a Žitný ostrov. Regionální landing page je implementována v sedmi jazycích; dokončené městské destinace jsou Trnava, Senica, Skalica, Piešťany a Šaštín-Stráže a Veľký Meder. Další města se budou do destination_ids doplňovat po dokončení jejich landing pages.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/trnava-region",
+      "source_file": "seo-pages/places/slovakia/trnava-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-trencin-region",
+      "name": "Trenčianský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-trencin",
+        "sk-nove-mesto-nad-vahom",
+        "sk-prievidza",
+        "sk-bojnice",
+        "sk-myjava",
+        "sk-ilava",
+        "sk-povazska-bystrica",
+        "sk-banovce-nad-bebravou",
+        "sk-partizanske",
+        "sk-puchov",
+        "sk-trencianske-teplice",
+        "sk-dubnica-nad-vahom",
+        "sk-mohyla-milana-rastislava-stefanika"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trenčianský kraj",
+        "de": "Region Trenčín",
+        "en": "Trenčín Region",
+        "es": "Región de Trenčín",
+        "fr": "Région de Trenčín",
+        "it": "Regione di Trenčín",
+        "nl": "Regio Trenčín"
+      },
+      "aliases": [
+        "Trenčiansky samosprávny kraj",
+        "Trenčín Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          17.2,
+          48.5,
+          18.9,
+          49.6
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na severozápadě Slovenska s devíti okresy: Bánovce nad Bebravou, Ilava, Myjava, Nové Mesto nad Váhom, Partizánske, Považská Bystrica, Prievidza, Púchov a Trenčín. Přirozenou osou je údolí Váhu; kraj zahrnuje Bílé Karpaty, Javorníky, Strážovské vrchy i hornonitranskou oblast. Výraznými cíli jsou Trenčín, hrady Beckov a Čachtice, Bojnický zámek, historická Prievidza a lázeňská místa. Sedmijazyčný regionální rozcestník propojuje dokončené městské průvodce Trenčínem, Novým Mestom nad Váhom, Prievidzou, Bojnicemi, Myjavou, Ilavou, Považskou Bystricí, Bánovcemi nad Bebravou, Partizánským, Púchovem, Trenčianskými Teplicemi a Dubnicí nad Váhom. Další města a cíle kraje budou doplněny po vzniku samostatných průvodců.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/trencin-region",
+      "source_file": "seo-pages/places/slovakia/trencin-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-nitra-region",
+      "name": "Nitriansky kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-maly-dunaj-vodne-mlyny",
+        "sk-nitra",
+        "sk-komarno",
+        "sk-levice",
+        "sk-nove-zamky",
+        "sk-sala",
+        "sk-topolcany",
+        "sk-zlate-moravce",
+        "sk-sturovo",
+        "sk-kolarovo",
+        "sk-surany",
+        "sk-sahy"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nitrianský kraj",
+        "de": "Region Nitra",
+        "en": "Nitra Region",
+        "es": "Región de Nitra",
+        "fr": "Région de Nitra",
+        "it": "Regione di Nitra",
+        "nl": "Regio Nitra"
+      },
+      "aliases": [
+        "Nitriansky samosprávny kraj",
+        "Nitra Self-Governing Region",
+        "Nitra Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          17.6,
+          47.7,
+          19.1,
+          48.7
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na jihozápadě Slovenska o rozloze přibližně 6 343,7 km², rozdělený do sedmi okresů: Komárno, Levice, Nitra, Nové Zámky, Šaľa, Topoľčany a Zlaté Moravce. Přirozenou osou je řeka Nitra; kraj zahrnuje převážně Podunajskou nížinu, pohoří Tribeč, okraj Štiavnických vrchů a povodí Dunaje, Hronu a Ipeľu. Výraznými cíli jsou historická Nitra, pevnostní Komárno, skalní obydlí v Brhlovcích, Topoľčianky, termální areály a přírodní území Podunají. Regionální rozcestník je vytvořen v sedmi jazycích. Samostatný sedmijazyčný průvodce Nitrou je nyní součástí regionálního rozcestníku; další městské průvodce budou doplňovány postupně.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/nitra-region",
+      "source_file": "seo-pages/places/slovakia/nitra-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-zilina-region",
+      "name": "Žilinský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-zilina",
+        "sk-bytca",
+        "sk-cadca",
+        "sk-dolny-kubin",
+        "sk-kysucke-nove-mesto",
+        "sk-liptovsky-mikulas",
+        "sk-martin",
+        "sk-namestovo",
+        "sk-ruzomberok",
+        "sk-turcianske-teplice",
+        "sk-tvrdosin",
+        "sk-krasno-nad-kysucou",
+        "sk-liptovsky-hradok",
+        "sk-rajec",
+        "sk-rajecke-teplice",
+        "sk-trstena",
+        "sk-turany",
+        "sk-turzovka",
+        "sk-vrutky"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žilinský kraj",
+        "de": "Region Žilina",
+        "en": "Žilina Region",
+        "es": "Región de Žilina",
+        "fr": "Région de Žilina",
+        "it": "Regione di Žilina",
+        "nl": "Regio Žilina"
+      },
+      "aliases": [
+        "Žilinský samosprávny kraj",
+        "Žilina Region",
+        "Region Žilina"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          18,
+          48.7,
+          20,
+          49.6
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na severozápadě Slovenska o rozloze 6 808,4 km² s 11 okresy: Žilina, Bytča, Kysucké Nové Mesto, Čadca, Martin, Turčianske Teplice, Dolný Kubín, Námestovo, Tvrdošín, Ružomberok a Liptovský Mikuláš. Zahrnuje pět historických oblastí Horní Pováží, Kysuce, Turiec, Liptov a Orava. Výrazné krajinné celky tvoří Malá a Velká Fatra, Západní a Nízké Tatry, Chočské vrchy, Javorníky a Strážovské vrchy; hlavními řekami jsou Váh, Kysuca, Turiec a Orava. Mezi významné cíle patří Oravský hrad, Strečno, Budatín, Čičmany, skanzeny ve Vychylovce, Zuberci a Pribylině, lázně Rajecké a Turčianske Teplice a lokalita UNESCO Vlkolínec. Regionální rozcestník propojuje dokončené městské průvodce Žilinou, Bytčou, Čadcou, Dolným Kubínem a Kysuckým Novým Mestem; další odkazy se přidají po dokončení příslušných stránek. Liptovský Mikuláš je doplněn jako samostatná městská landing page pro historický Liptov. Liptovský Mikuláš je městským centrem historického Liptova a důležitým výchozím bodem k Nízkým a Západním Tatrám. Martin je doplněn jako samostatná městská destinace historického Turce, spojená s Memorandem národa slovenského, Maticí slovenskou a Martinskou deklarací. Námestovo je doplněno jako samostatná městská destinace historické Oravy, jejíž příběh zásadně změnila Oravská přehrada a zachovaný Slanický ostrov umění. Ružomberok je doplněn jako samostatná městská destinace historického Liptova; jeho příběh propojuje středověké městské výsady, papírenskou a průmyslovou tradici, historické náměstí Andreje Hlinky a městskou část Vlkolínec zapsanou na seznamu UNESCO. Turčianske Teplice jsou doplněny jako samostatná městská destinace historického Turce, známá lázeňskou tradicí spojenou s prameny doloženými od roku 1281, historickým Modrým kúpeľem a lázeňským parkem. Tvrdošín je doplněn jako samostatná městská destinace historické Horní Oravy, doložená jako mýtnice roku 1265 a s městskými právy od roku 1369; jeho centrum se soustředí kolem Trojičného náměstí a obec zahrnuje i horské Oravice. Krásno nad Kysucou je doplněno jako samostatná městská destinace historických Kysuc, ležící na soutoku Kysuce a Bystrice; jeho příběh spojuje první písemnou zmínku z roku 1325, kostel sv. Ondřeje, dva historické mosty a rozhlednu U Jantov. Liptovský Hrádok je doplněn jako samostatná městská destinace historického Liptova na soutoku Váhu a Belej; jeho příběh spojuje gotický hrad střežící cestu Via Magna, renesanční kaštieľ, lesnickou tradici a arboretum. Rajec je doplněn jako samostatná městská destinace historické Rajecké doliny, nejstaršího sídla údolí doloženého roku 1193; jeho historické jádro tvoří čtvercové Náměstí SNP s renesanční radnicí, kostelem sv. Ladislava a tradicí kožedělných řemesel. Rajecké Teplice jsou doplněny jako samostatná městská destinace lázeňského charakteru v Rajecké dolině, doložená roku 1376; jejich příběh spojuje termální prameny, thurzovské lázeňství, rozvoj po roce 1882 a dnešní komplex Spa Aphrodite. Trstená je doplněna jako samostatná městská destinace historické Oravy, založená roku 1371 jako privilegované tržní městečko; její příběh propojuje čtyři výroční jarmarky povolené roku 1609, historické náměstí, kostely sv. Martina a sv. Juraja a tradici keramiky s červeným střepem a bílou hlinkou. Turany jsou doplněny jako samostatná městská destinace historického Turce, doložená písemně roku 1319 a obdařená krupinskými městskými privilegii roku 1397; její dominantou je raně gotický kostel sv. Gála a poloha mezi rameny Váhu pod Malou Fatrou. Turzovka je doplněna jako samostatná městská destinace historických Kysuc, založená Jurajem Turzem roku 1598; její příběh spojuje privilegium z roku 1602, barokní kostel Nanebevzetí Panny Marie, tradici drotářství a krajinu horní Kysuce mezi Javorníky a Turzovskou vrchovinou. Vrútky jsou doplněny jako samostatná městská destinace historického Turce na soutoku Váhu a Turce; jejich novodobý růst zásadně ovlivnil železniční uzel Košicko-bohumínské dráhy a trať směrem k Budapešti.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/zilina-region",
+      "source_file": "seo-pages/places/slovakia/zilina-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-banska-bystrica-region",
+      "name": "Banskobystrický kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-banska-bystrica",
+        "sk-banska-stiavnica",
+        "sk-brezno",
+        "sk-detva",
+        "sk-donovaly",
+        "sk-hrinova",
+        "sk-kremnica",
+        "sk-krupina",
+        "sk-lucenec",
+        "sk-muranska-planina",
+        "sk-nova-bana",
+        "sk-polana",
+        "sk-poltar",
+        "sk-revuca",
+        "sk-rimavska-sobota",
+        "sk-spania-dolina",
+        "sk-velky-krtis",
+        "sk-zarnovica",
+        "sk-ziar-nad-hronom",
+        "sk-zvolen"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Banskobystrický kraj",
+        "de": "Region Banská Bystrica",
+        "en": "Banská Bystrica Region",
+        "es": "Región de Banská Bystrica",
+        "fr": "Région de Banská Bystrica",
+        "it": "Regione di Banská Bystrica",
+        "nl": "Regio Banská Bystrica"
+      },
+      "aliases": [
+        "Banskobystrický samosprávny kraj",
+        "Banská Bystrica Region",
+        "Region Banská Bystrica"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          18.2,
+          47.7,
+          20.5,
+          49.1
+        ]
+      },
+      "editorial_notes": "Administrativní kraj ve středním a jižním Slovensku, největší slovenský kraj podle rozlohy (přibližně 9 454 km²), s 13 okresy: Banská Bystrica, Banská Štiavnica, Brezno, Detva, Krupina, Lučenec, Poltár, Revúca, Rimavská Sobota, Veľký Krtíš, Zvolen, Žarnovica a Žiar nad Hronom. Území zahrnuje horní Pohroní a Horehroní, Poľanu a Podpoľanie, historický Gemer a Malohont i jižní Novohrad, Poiplí a Hont. Významné jsou hornické městské dědictví Banské Štiavnice a Kremnice, Nízké Tatry, Muránská planina, dřevěný artikulární kostel v Hronseku zapsaný v UNESCO a geopark Novohrad–Nógrád. Regionální rozcestník je vytvořen v sedmi jazycích; samostatné městské průvodce se připojují po dokončení; samostatné průvodce mají také Banská Bystrica, Banská Štiavnica, Brezno a Detva. Samostatný průvodce městem Zvolen je dostupný v sedmi jazycích. Samostatný průvodce městem Žarnovica je dostupný v sedmi jazycích. Samostatný průvodce městem Žiar nad Hronom je dostupný v sedmi jazycích. Samostatný průvodce městem Kremnica je dostupný v sedmi jazycích. Samostatný sedmijazyčný průvodce městem Nová Baňa představuje historické svobodné královské horní město, těžbu zlata a stříbra, výrobu mlýnských kamenů a Potterův atmosférický stroj z roku 1722. Samostatný sedmijazyčný průvodce městem Hriňová představuje rozptýlené lazy, tradiční lidovou architekturu, kulturní krajinu Podpoľania a Vodopád Bystrô.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/banska-bystrica-region",
+      "source_file": "seo-pages/places/slovakia/banska-bystrica-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-presov-region",
+      "name": "Prešovský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-bardejov",
+        "sk-belianska-jaskyna",
+        "sk-cerveny-klastor",
+        "sk-hrad-jasenov",
+        "sk-hrebienok",
+        "sk-humenne",
+        "sk-kezmarok",
+        "sk-kezmarsky-hrad",
+        "sk-levoca",
+        "sk-lipany",
+        "sk-lomnicky-stit",
+        "sk-lubovniansky-hrad-a-skanzen",
+        "sk-medzilaborce",
+        "sk-opalove-bane-dubnik",
+        "sk-pieniny-prielom-dunajca",
+        "sk-podolinec",
+        "sk-poloniny-karpatske-bukove-pralesy",
+        "sk-poprad",
+        "sk-popradske-pleso-symbolicky-cintorin",
+        "sk-presov",
+        "sk-sabinov",
+        "sk-sarissky-hrad",
+        "sk-snina",
+        "sk-spisska-bela",
+        "sk-spisska-stara-ves",
+        "sk-spisske-podhradie",
+        "sk-spissky-hrad-spisska-kapitula",
+        "sk-stara-lubovna",
+        "sk-strbske-pleso",
+        "sk-stropkov",
+        "sk-svidnik",
+        "sk-svit",
+        "sk-vranov-nad-toplou",
+        "sk-vysoke-tatry",
+        "sk-zla-diera",
+        "sk-duklianske-bojiste"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prešovský kraj",
+        "de": "Region Prešov",
+        "en": "Prešov Region",
+        "es": "Región de Prešov",
+        "fr": "Région de Prešov",
+        "it": "Regione di Prešov",
+        "nl": "Regio Prešov"
+      },
+      "aliases": [
+        "Prešovský samosprávny kraj",
+        "Prešov Region",
+        "Presov Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          19,
+          48.5,
+          22.6,
+          49.6
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na severovýchodě Slovenska s 13 okresy a rozlohou přibližně 8 974 km². Na severu sousedí s Polskem, na východě s Ukrajinou. Zahrnuje Vysoké Tatry a historický Spiš, Šariš s Bardejovem, Pieniny, severní pohraničí a Horný Zemplín s Poloninami. Kraj je známý památkami UNESCO v Levoči, na Spiši a v historickém Bardejově, dřevěnými chrámy a bukovými pralesy Polonin. Samostatný městský průvodce Bardejovem je zařazen do destination_ids; další městské průvodce budou doplňovány po dokončení jednotlivých stránek. Samostatný městský průvodce Humenným je doplněn jako destinace Horního Zemplína s renesančním kaštieľem, Vihorlatským muzeem a skanzenem lidové architektury. Samostatný městský průvodce Kežmarkem doplňuje historický Spiš pod Tatrami, renesanční hrad a evangelický artikulární kostel Nejsvětější Trojice zapsaný na seznamu UNESCO. Samostatný městský průvodce Levočou doplňuje historický Spiš, opevněné středověké jádro a baziliku sv. Jakuba s oltářem Mistra Pavla. Samostatný průvodce Medzilaborci doplňuje Horný Zemplín o Muzeum moderního umění Andyho Warhola, rusínské dědictví a krajinu Laborecké vrchoviny. Samostatný městský průvodce Popradem představuje historické centrum kolem náměstí sv. Egídia, městskou památkovou rezervaci Spišská Sobota a Poprad jako vstupní bránu do Vysokých Tater. Samostatný městský průvodce Prešovem doplňuje krajské centrum Šariše: královská privilegia, historické jádro na Hlavní ulici, konkatedrála sv. Mikuláše a sakrální památky města. Samostatný městský průvodce Sabinovem doplňuje Šariš o čočkovité Námestie slobody, gotický kostel sv. Jana Křtitele, renesanční zvonici a filmové dědictví snímku Obchod na korze. Samostatný městský průvodce Sninou doplňuje Horný Zemplín o klasicistní kaštieľ, historický park a Herkulovu sochu odlitou roku 1841; město leží u soutoku Cirochy a Pčolinky na prahu Vihorlatu a Polonin. Samostatný městský průvodce Starou Ľubovňou doplňuje severní Spiš o královskou historii města, Ľubovňanský hrad, ukryté polské korunovační klenoty a skanzen tradiční lidové architektury. Samostatný městský průvodce Stropkovem doplňuje Horný Zemplín o gotický kostel Nejsvětějšího Těla a Krve Kristovy, renesanční kaštieľ na místě někdejšího hradu a františkánský klášter založený roku 1616. Samostatný městský průvodce Svidníkem doplňuje severovýchod kraje o rusínské a ukrajinské kulturní dědictví, Muzeum ukrajinské kultury se skanzenem a paměť Karpatsko-dukelské operace. Samostatný městský průvodce Vranovem nad Topľou doplňuje Horný Zemplín o pozdně gotickou baziliku Narození Panny Marie s barokním interiérem, paulínský klášter a vazbu na hrad Čičva, Domašu a Slanské vrchy. Samostatný městský průvodce Vysokými Tatrami doplňuje západní část kraje o město patnácti horských osad, jehož správním centrem je Starý Smokovec; zahrnuje také Tatranskou Lomnici a Štrbské Pleso. Samostatný městský průvodce Svitem doplňuje podtatranské průmyslové dědictví o baťovské urbanistické plánování, Červenou kolónii a počátky výroby viskózových vláken v roce 1934. Samostatný městský průvodce Spišským Podhradím doplňuje historický Spiš o město pod královským hradem, Mariánské a Palešovo náměstí a Spišskou Kapitulu. Samostatný městský průvodce Spišskou Belou doplňuje historický Spiš o středověké obchodní město, renesanční zvonici, odkaz J. M. Petzvala a historický areál Strážek. Samostatný městský průvodce Lipany doplňuje Šariš o historické městečko na horní Toryse, první písemnou zmínku z roku 1312, symbol sedmi lip a kostel sv. Martina s pozdně gotickým oltářem z dílny Mistra Pavla z Levoče. Samostatný městský průvodce Podolíncem doplňuje severní Spiš o středověké Mariánské náměstí, kostel Nanebevzetí Panny Marie s renesanční zvonicí, městské opevnění a piaristické školské dědictví; město získalo privilegia roku 1292 a status svobodného královského města roku 1412. Samostatný městský průvodce Spišskou Starou Vsí doplňuje Zamagurie o středověké tržní dějiny doložené listinou z roku 1308, gotický kostel Nanebevzetí Panny Marie a Muzeum pieninské přírody; město je výchozím bodem k Pieninám a Dunajci. Samostatná přírodní stránka Štrbského plesa doplňuje vysokotatranskou část kraje o ledovcové jezero a historické horské středisko v místní části obce Štrba. Samostatná horská stránka Lomnického štítu doplňuje vysokotatranskou část kraje o druhý nejvyšší vrchol Vysokých Tater s vyhlídkovou terasou, lanovkou a astronomickým i meteorologickým pracovištěm. Samostatná stránka Hrebienku doplňuje vysokotatranskou část kraje o horské turistické středisko nad Starým Smokovcem, historickou pozemní lanovku z roku 1908 a výchozí bod tras k vodopádům Studeného potoka a do tatranských dolin. Samostatná přírodní stránka Belianské jeskyně doplňuje vysokotatranskou část kraje o národní přírodní památku ve východní části Belianských Tater, zpřístupněnou roku 1882 a proslulou sintrovými vodopády, pagodovitými stalagmity a Hudební síní. Samostatná společná historická stránka Spišského hradu a Spišské Kapituly rozšiřuje přehled památek UNESCO na Spiši o hradní areál a opevněné církevní městečko s katedrálou sv. Martina a související památkovou krajinou. Samostatná přírodní destinace Pieniny a Prielom Dunajca představuje východní pohraniční krajinu, vápencovou soutěsku Dunajce a tradiční plavení na vorech. Samostatná globální památková destinace Duklianske bojiště a památník připomíná Karpatsko-dukelskou operaci roku 1944, památník československého armádního sboru, vojenský hřbitov a venkovní vojenskou expozici u Vyšného Komárniku.",
+      "created_from": "slovakia_regional_hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/presov-region",
+      "source_file": "seo-pages/places/slovakia/presov-region.js"
+    },
+    {
+      "id": "sk-kosice-region",
+      "name": "Košický kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-kosice",
+        "sk-gelnica",
+        "sk-michalovce",
+        "sk-roznava",
+        "sk-sobrance",
+        "sk-spisska-nova-ves",
+        "sk-trebisov",
+        "sk-moldava-nad-bodvou",
+        "sk-dobsina",
+        "sk-velke-kapusany",
+        "sk-cierna-nad-tisou",
+        "sk-slovensky-raj",
+        "sk-zadielska-tiesnava",
+        "sk-zemplinska-sirava",
+        "sk-slovensky-tokaj",
+        "sk-herliansky-gejzir",
+        "sk-morske-oko"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Košický kraj",
+        "de": "Region Košice",
+        "en": "Košice Region",
+        "es": "Región de Košice",
+        "fr": "Région de Košice",
+        "it": "Regione di Košice",
+        "nl": "Regio Košice"
+      },
+      "aliases": [
+        "Košický samosprávny kraj",
+        "Košice Region",
+        "Kosice Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          20,
+          47.5,
+          22.6,
+          49
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na jihovýchodě Slovenska s 11 okresy a rozlohou přibližně 6 754,3 km². Na jihu sousedí s Maďarskem, na východě s Ukrajinou, na severu s Prešovským a na západě s Banskobystrickým krajem. Zahrnuje historické oblasti Abov, Gemer, Spiš a Zemplín. Významné přírodní a kulturní oblasti zahrnují Košice, Slovenský kras s jeskyněmi UNESCO, Slovenský ráj, Dobšinskou ledovou jeskyni, Zemplínskou šíravu, Vihorlat, Tokajskou vinařskou oblast a historické sídlo Betliar. Zatím je v registru dokončených městských průvodců v regionu Košice dostupná samostatná stránka Košic. Samostatné městské stránky Gelnice a Michalovců rozšiřují pokrytí kraje od hornické Hnilecké doliny po Dolní Zemplín. Michalovce představují historické tržní centrum na Laborci s kaštieľem Sztárayů a Zemplínským muzeem. Samostatná městská stránka Rožňavy doplňuje pokrytí historického Gemeru o někdejší významné hornické a biskupské centrum na řece Slané. Samostatná městská destinace Sobrance doplňuje pokrytí Dolního Zemplína a jeho přihraničního prostoru u Vihorlatu. Samostatná městská destinace Spišská Nová Ves rozšiřuje pokrytí historického Spiše o významné středověké tržní město s čočkovitým Radničným námestím a 87metrovou neogotickou kostelní věží. Samostatná městská stránka Trebišova rozšiřuje pokrytí jižního Zemplína o historické město s hradem Parič, parkem a mauzoleem Júliuse Andrássyho. Samostatná městská destinace Moldava nad Bodvou rozšiřuje pokrytí Abova a údolí Bodvy o historické obchodní město na prahu Slovenského krasu. Samostatná městská destinace Dobšiná rozšiřuje pokrytí historického Gemeru o hornické město v údolí Dobšinského potoka, jeho evangelický kostel a blízkou ledovou jeskyni UNESCO. Samostatná městská destinace Veľké Kapušany rozšiřuje pokrytí východního Zemplína o historické město na někdejších cestách Užské stolice, s reformovaným kostelem a mokřady chráněné oblasti Latorica. Samostatná městská destinace Čierna nad Tisou doplňuje pokrytí jihovýchodního Zemplína o mladé železniční město, které vzniklo kolem mezinárodního překladiště a hostilo jednání roku 1968. Samostatná vinařská oblast Slovenský Tokaj je doplněna jako globální kulturně-krajinná destinace se sedmi vinařskými obcemi, tufovými sklepy a vyhlídkovou věží mezi Malou Tŕňou a Černochovem.",
+      "created_from": "slovakia_regional_hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kosice-region",
+      "source_file": "seo-pages/places/slovakia/kosice-region.js"
+    },
+    {
+      "id": "at-steiermark",
+      "name": "Steiermark",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "at-aflenz",
+        "at-bad-gleichenberg",
+        "at-bad-loipersdorf",
+        "at-bad-radkersburg",
+        "at-bruck-an-der-mur",
+        "at-fehring",
+        "at-feldbach",
+        "at-graz",
+        "at-judenburg",
+        "at-kapfenberg",
+        "at-koflach",
+        "at-leibnitz",
+        "at-leoben",
+        "at-liezen",
+        "at-mariazell",
+        "at-muerzzuschlag",
+        "at-murau",
+        "at-mureck",
+        "at-seckau",
+        "at-straden",
+        "at-stubenberg-am-see",
+        "at-voitsberg",
+        "at-vorau",
+        "at-weiz",
+        "at-baernbach",
+        "at-ligist",
+        "at-maria-lankowitz",
+        "at-gleisdorf",
+        "at-sankt-ruprecht-an-der-raab",
+        "at-katerloch-grasslhoehle"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Štýrsko",
+        "de": "Steiermark",
+        "en": "Styria",
+        "es": "Estiria",
+        "fr": "Styrie",
+        "it": "Stiria",
+        "nl": "Stiermarken"
+      },
+      "aliases": [
+        "Steiermark",
+        "Styria",
+        "Štýrsko",
+        "Estiria",
+        "Styrie",
+        "Stiria",
+        "Stiermarken"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          13.55,
+          46.6,
+          16.2,
+          47.85
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země na jihovýchodě Rakouska, jedna z devíti rakouských spolkových zemí. Hlavním městem je Graz; zahrnuje 13 okresů. Krajinné celky zahrnují severní Alpy s Dachsteinem, Gesäuse a Hochschwabem, údolí řek Mur a Mürz, Ennstal a Ausseerland, Grazer Becken, jihovýchodní Vulkanland a jižní vinařské oblasti při hranici se Slovinskem. Samostatná destination stránka je zatím dostupná pro Graz; další města a cíle se připojí po dokončení vlastních průvodců. Samostatná městská landing page Bruck an der Mur je nyní dostupná v sedmi jazycích. Samostatná městská landing page Judenburg je dostupná v sedmi jazycích. Samostatná městská landing page Leibnitz je dostupná v sedmi jazycích. Samostatná městská landing page Leoben je nyní dostupná v sedmi jazycích. Samostatná městská landing page Liezen je nyní dostupná v sedmi jazycích. Samostatná městská landing page Murau je nyní dostupná v sedmi jazycích. Samostatná městská landing page Feldbach je nyní dostupná v sedmi jazycích. Samostatná městská landing page Voitsberg je nyní dostupná v sedmi jazycích. Samostatná městská landing page Weiz je připravena v sedmi jazycích. Samostatná městská landing page Aflenz je připravena v sedmi jazycích. Samostatná městská landing page Kapfenberg je připravena v sedmi jazycích. Samostatná městská landing page Mariazell je připravena v sedmi jazycích. Samostatná městská landing page Seckau je připravena v sedmi jazycích. Samostatná městská landing page Bad Radkersburg je nyní připravena v sedmi jazycích. Samostatná městská landing page Fehring je připravena v sedmi jazycích. Samostatná městská landing page Mureck je připravena v sedmi jazycích. Samostatná městská landing page Bad Gleichenberg je připravena v sedmi jazycích. Samostatná městská landing page Straden je připravena v sedmi jazycích. Samostatná městská landing page Ligist je připravena v sedmi jazycích. Samostatná městská landing page Maria Lankowitz je připravena v sedmi jazycích. Samostatná městská landing page Sankt Ruprecht an der Raab je připravena v sedmi jazycích.",
+      "created_from": "austria_regional_hub",
+      "route": "/places/austria/steiermark",
+      "source_file": "seo-pages/places/austria/steiermark.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "at-salzburg-region",
+      "name": "Salzburg",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "at-salzburg"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salcbursko",
+        "de": "Salzburg",
+        "en": "Salzburg",
+        "es": "Salzburgo",
+        "fr": "Salzbourg",
+        "it": "Salisburghese",
+        "nl": "Salzburg"
+      },
+      "aliases": [
+        "Land Salzburg",
+        "SalzburgerLand",
+        "Salcbursko",
+        "Salzburg",
+        "Salzburgo",
+        "Salzbourg",
+        "Salisburghese"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          12.35,
+          46.9,
+          13.85,
+          48.05
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země v západní části Rakouska. Má šest politických okresů včetně statutárního města Salcburk, 119 obcí a rozlohu přibližně 7 154,5 km². Tradiční krajinné oblasti tvoří Flachgau, Tennengau, Pongau, Pinzgau a Lungau; zahrnují jezerní sever, solnou historii Halleinu, údolí Salzachu, Vysoké Taury a biosférickou rezervaci Lungau. Regionální stránka představuje geografické a kulturní celky spolkové země; samostatné destination průvodce se doplňují nezávisle.",
+      "created_from": "austria_regional_hub",
+      "route": "/places/austria/salzburg-region",
+      "source_file": "seo-pages/places/austria/salzburg-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "cz-ceske-svycarsko",
+      "name": "České Švýcarsko",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "natural",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-ceske-svycarsko"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "České Švýcarsko",
+        "de": "Böhmische Schweiz",
+        "en": "Bohemian Switzerland",
+        "es": "Suiza de Bohemia",
+        "fr": "Suisse bohémienne",
+        "it": "Svizzera Boema",
+        "nl": "Boheems Zwitserland"
+      },
+      "aliases": [
+        "Národní park České Švýcarsko",
+        "Bohemian Switzerland National Park",
+        "Nationalpark Böhmische Schweiz"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Přírodní regionální průvodce věnovaný Národnímu parku České Švýcarsko, nikoli celé širší oblasti Českosaského Švýcarska. Reprezentativní mapový bod u Na Zámečku (50.85865, 14.348877) je orientačním středem pro široký pohled, ne hranicí parku. Nadřazeným turisticko-geografickým regionem jsou Severní Čechy. Hlavní témata: křídové pískovce, skalní města, kaňony Labe a Kamenice, lesní ekosystémy a přeshraniční návaznost na Saské Švýcarsko.",
+      "created_from": "new_natural_region_page",
+      "route": "/places/czechia/ceske-svycarsko",
+      "source_file": "seo-pages/places/czechia/ceske-svycarsko.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "parent_region_id": "cz-north-bohemia"
+    },
+    {
+      "id": "at-lower-austria",
+      "name": "Lower Austria",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "published",
+      "destination_ids": [
+        "at-amstetten",
+        "at-annaberg",
+        "at-baden",
+        "at-bruck-an-der-leitha",
+        "at-drosendorf-zissersdorf",
+        "at-bad-fischau-brunn",
+        "at-bad-schoenau",
+        "at-ebenfurth",
+        "at-eggenburg",
+        "at-gaming",
+        "at-ganserndorf",
+        "at-gars-am-kamp",
+        "at-geras",
+        "at-gmuend",
+        "at-gross-siegharts",
+        "at-gutenstein",
+        "at-haag",
+        "at-hainfeld",
+        "at-heidenreichstein",
+        "at-herzogenburg",
+        "at-hollabrunn",
+        "at-horn",
+        "at-kirchschlag-in-der-buckligen-welt",
+        "at-klosterneuburg",
+        "at-korneuburg",
+        "at-krems-an-der-donau",
+        "at-laa-an-der-thaya",
+        "at-lilienfeld",
+        "at-litschau",
+        "at-lunz-am-see",
+        "at-maria-taferl",
+        "at-mautern-an-der-donau",
+        "at-melk",
+        "at-mitterbach-am-erlaufsee",
+        "at-neunkirchen",
+        "at-poechlarn",
+        "at-puchberg-am-schneeberg",
+        "at-pulkau",
+        "at-raabs-an-der-thaya",
+        "at-reichenau-an-der-rax",
+        "at-schlosspark-laxenburg",
+        "at-schrems",
+        "at-semmering",
+        "at-spitz-an-der-donau",
+        "at-st-poelten",
+        "at-st-valentin",
+        "at-traisen",
+        "at-traismauer",
+        "at-wachau-cultural-landscape",
+        "at-weissenkirchen-in-der-wachau",
+        "at-weitra",
+        "at-ybbs-an-der-donau",
+        "at-myrafaelle",
+        "at-naturpark-hohe-wand",
+        "at-gross-gerungs"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolní Rakousko",
+        "de": "Niederösterreich",
+        "en": "Lower Austria",
+        "es": "Baja Austria",
+        "fr": "Basse-Autriche",
+        "it": "Bassa Austria",
+        "nl": "Neder-Oostenrijk"
+      },
+      "aliases": [
+        "Niederösterreich",
+        "Lower Austria",
+        "Dolní Rakousko",
+        "Baja Austria",
+        "Basse-Autriche",
+        "Bassa Austria",
+        "Neder-Oostenrijk"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          14.45,
+          47.45,
+          17.15,
+          49.05
+        ]
+      },
+      "editorial_notes": "Největší rakouská spolková země podle rozlohy (přibližně 19 180 km²), s hlavním městem Sankt Pölten od roku 1986. Zahrnuje 20 politických okresů a 573 obcí. Tradiční historicko-geografické krajiny tvoří Waldviertel, Weinviertel, Mostviertel a Industrieviertel; turistická organizace používá šest návštěvnických oblastí včetně Dunajského Dolního Rakouska, Vídeňského lesa a Vídeňských Alp. Regionální stránka výslovně odlišuje tradiční krajinné členění od turistických oblastí a od správních jednotek.",
+      "created_from": "austria_regional_hub",
+      "route": "/places/austria/lower-austria",
+      "source_file": "seo-pages/places/austria/lower-austria.js",
+      "deployment_verified": true,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "at-burgenland",
+      "name": "Burgenland",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/austria/burgenland",
+      "source_file": "seo-pages/places/austria/burgenland.js",
+      "destination_ids": [
+        "at-neusiedl-am-see",
+        "at-eisenstadt",
+        "at-mattersburg",
+        "at-oberpullendorf",
+        "at-podersdorf-am-see",
+        "at-lockenhaus",
+        "at-lutzmannsburg",
+        "at-bad-tatzmannsdorf",
+        "at-pinkafeld",
+        "at-stadtschlaining"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Burgenlandsko",
+        "de": "Burgenland",
+        "en": "Burgenland",
+        "es": "Burgenland",
+        "fr": "Burgenland",
+        "it": "Burgenland",
+        "nl": "Burgenland"
+      },
+      "aliases": [
+        "Burgenland",
+        "Burgenlandsko",
+        "Land Burgenland",
+        "Nordburgenland",
+        "Mittelburgenland",
+        "Südburgenland"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          16,
+          46.8,
+          17.2,
+          48.1
+        ]
+      },
+      "editorial_notes": "Nejvýchodnější rakouská spolková země, přibližně 3 965 km². Podle aktuálních údajů Statistik Austria má 9 politických okresů (včetně statutárních měst Eisenstadt a Rust) a 171 obcí; hlavním městem je Eisenstadt. Oficiální turistické členění rozlišuje Severní, Střední a Jižní Burgenlandsko, což není totožné se správní strukturou. Sever charakterizuje Neziderské jezero a kulturní krajina UNESCO včetně národního parku Neusiedler See–Seewinkel; střed vinařské oblasti a Blaufränkischland; jih lesnaté pahorkatiny a termální prameny. Zdroje: Land Burgenland https://www.burgenland.at/verwaltung/land-burgenland/ ; Statistik Austria https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Burgenland Tourismus https://www.burgenland.info/en/planning/regions."
+    },
+    {
+      "id": "at-kaernten",
+      "name": "Kärnten",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kaernten",
+      "source_file": "seo-pages/places/austria/kaernten.js",
+      "destination_ids": [
+        "at-bodental-meerauge",
+        "at-feldkirchen-in-kaernten",
+        "at-friesach",
+        "at-hermagor-pressegger-see",
+        "at-klagenfurt-am-woerthersee",
+        "at-maria-woerth",
+        "at-millstaetter-see-stift-millstatt",
+        "at-ossiacher-see-stift-ossiach",
+        "at-sankt-veit-an-der-glan",
+        "at-spittal-an-der-drau",
+        "at-villach",
+        "at-volkermarkt",
+        "at-woerthersee",
+        "at-wolfsberg",
+        "at-weissensee",
+        "at-bad-kleinkirchheim",
+        "at-gmuend-in-kaernten",
+        "at-malta-hochalmstrasse-koelnbreinsperre",
+        "at-raggaschlucht",
+        "at-groppensteinschlucht",
+        "at-heiligenblut-am-grossglockner",
+        "at-faaker-see",
+        "at-gerlitzen-alpe",
+        "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "at-dreilaendereck",
+        "at-terra-mystica-terra-montana",
+        "at-bunkermuseum-wurzenpass",
+        "at-rosegg",
+        "at-bleiburg",
+        "at-eberndorf",
+        "at-bad-eisenkappel",
+        "at-bad-st-leonhard-im-lavanttal",
+        "at-st-andrae-im-lavanttal",
+        "at-st-paul-im-lavanttal",
+        "at-lavamund"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Korutany",
+        "de": "Kärnten",
+        "en": "Carinthia",
+        "es": "Carintia",
+        "fr": "Carinthie",
+        "it": "Carinzia",
+        "nl": "Karinthië"
+      },
+      "aliases": [
+        "Kärnten",
+        "Carinthia",
+        "Korutany",
+        "Carintia",
+        "Carinthie",
+        "Carinzia",
+        "Karinthië",
+        "Land Kärnten"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          12.6,
+          46.4,
+          15.1,
+          47.1
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země na jihu Rakouska. Hlavním městem je Klagenfurt am Wörthersee; rozloha přibližně 9 537 km², deset politických okresů včetně dvou statutárních měst a 132 obcí. Statistik Austria uvádí předběžně 569 990 obyvatel k 1. 1. 2026. Krajinu utvářejí údolí Drávy, Wörthersee, Millstätter See, Ossiacher See, Faaker See a Weissensee, národní park Vysoké Taury, Nockberge, Karavanky a Karnské Alpy. Regionální průvodce představuje geografické a kulturní celky; samostatné městské a přírodní destination stránky se doplňují podle SEO sekvence. Zdroje: Statistik Austria https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Austria Tourism https://www.austria.info/en-us/provinces/carinthia/ ; Kärnten Card https://www.kaerntencard.at/sommer/en/regionen/.",
+      "created_from": "austria_regional_hub"
+    },
+    {
+      "id": "at-upper-austria",
+      "name": "Oberösterreich",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "at-aschach-an-der-donau",
+        "at-bad-goisern-am-hallstaettersee",
+        "at-bad-ischl",
+        "at-bad-kreuzen",
+        "at-bad-schallerbach",
+        "at-braunau-am-inn",
+        "at-burg-clam",
+        "at-dachstein-krippenstein",
+        "at-ebensee-am-traunsee",
+        "at-freistadt",
+        "at-gmunden",
+        "at-haag-am-hausruck",
+        "at-hallstatt",
+        "at-linz",
+        "at-obernberg-am-inn",
+        "at-peuerbach",
+        "at-schloegener-schlinge",
+        "at-schloss-hartheim",
+        "at-st-wolfgang-im-salzkammergut",
+        "at-steyr",
+        "at-traunkirchen",
+        "at-wels",
+        "at-aurolzmunster",
+        "at-haslach-an-der-muehl",
+        "at-aigen-schlaegl",
+        "at-ulrichsberg",
+        "at-engelhartszell",
+        "at-andorf",
+        "at-bad-hall",
+        "at-weyer",
+        "at-losenstein"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horní Rakousko",
+        "de": "Oberösterreich",
+        "en": "Upper Austria",
+        "es": "Alta Austria",
+        "fr": "Haute-Autriche",
+        "it": "Alta Austria",
+        "nl": "Opper-Oostenrijk"
+      },
+      "aliases": [
+        "Oberösterreich",
+        "Upper Austria",
+        "Horní Rakousko",
+        "Alta Austria",
+        "Haute-Autriche",
+        "Opper-Oostenrijk"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          12.75,
+          47.4,
+          14.95,
+          48.8
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země na severu Rakouska. Hlavním městem je Linz; rozloha 11 982,97 km², 18 politických okresů (včetně statutárních měst Linz, Steyr a Wels) a 438 obcí. Předběžný počet obyvatel k 1. 1. 2026: 1 537 159 (Statistik Austria). Tradiční krajinné celky jsou Innviertel, Hausruckviertel, Mühlviertel a Traunviertel; nejde o dnešní správní jednotky. Významné geografické prvky: Dunaj, Schlögener Schlinge, žulová vrchovina Mühlviertelu, jezera Traunsee a Attersee, Solná komora, Hallstatt-Dachstein / Salzkammergut UNESCO a národní park Kalkalpen. Reprezentativní mapový střed: 48.15, 13.95, zoom 8. Hero fotografie: Traunsee, Traunstein, Schloss Ort.jpg, autor Malephi, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Statistik Austria, https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Land Oberösterreich, https://www.land-oberoesterreich.gv.at/files/publikationen/ooe_in_zahlen_en.pdf ; UNESCO Hallstatt-Dachstein / Salzkammergut, https://whc.unesco.org/en/list/806/ ; Oberösterreich Tourismus, https://www.upperaustria.com/en/regions-/-towns.html ; Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Traunsee,_Traunstein,_Schloss_Ort.jpg",
+      "created_from": "SEO_SEQUENCE.md item 483",
+      "route": "/places/austria/upper-austria",
+      "source_file": "seo-pages/places/austria/upper-austria.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "at-tirol",
+      "name": "Tirol",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tyrolsko",
+        "de": "Tirol",
+        "en": "Tyrol",
+        "es": "Tirol",
+        "fr": "Tyrol",
+        "it": "Tirolo",
+        "nl": "Tirol"
+      },
+      "aliases": [
+        "Tirol",
+        "Tyrol",
+        "Tyrolsko",
+        "Tirolo",
+        "Land Tirol",
+        "Bundesland Tirol"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          10.1,
+          46.7,
+          12.95,
+          47.75
+        ]
+      },
+      "editorial_notes": "Rakouská spolková země v centrálních Alpách, hlavní město Innsbruck. Statistik Austria uvádí rozlohu 12 648,52 km², 9 okresů, 277 obcí a k 1. 1. 2026 předběžně 779 060 obyvatel. Přibližně 85 % území leží nad 1 000 m n. m.; krajinu určují údolí Innu, Severní vápencové Alpy, Ötztalské, Stubaiské a Zillertalské Alpy a Vysoké Taury. Osttirol je geograficky oddělené od hlavní části země územím Salcburska. Historie průsmykového regionu sahá k římské Via Claudia Augusta; Meinhard II. ve 13. století spojil území severně a jižně od Brenneru do hrabství Tyrolsko. Margareta Maultasch předala hrabství Habsburkům roku 1363. Po první světové válce připadla historická jižní část Tyrolska Itálii. Turistický rok 2024/25 přinesl 49,6 milionu přenocování. Reprezentativní mapový střed 47.25, 11.35, zoom 8. Hero fotografie: Nordkette.jpg, autor Blommetjie1, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Land Tirol https://www.tirol.gv.at/en/facts-figures/ ; Statistik Austria https://www.statistik.at/en/services/tools/regional-international-data/regional-information/regional-divisions ; Land Tirol history https://www.tirol.gv.at/en/history/ ; Tirol Werbung https://presse.tirol.at/en/figures-about-tourism/117314/ ; Tirol Tourism regions https://en.tiroltourismus.com/regionen/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Nordkette.jpg",
+      "created_from": "SEO_SEQUENCE.md item 620; seven-language regional landing page",
+      "route": "/places/austria/tirol-region",
+      "source_file": "seo-pages/places/austria/tirol-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "at-vorarlberg",
+      "name": "Vorarlberg",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/vorarlberg",
+      "source_file": "seo-pages/places/austria/vorarlberg.js",
+      "parent_region_id": null,
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vorarlbersko",
+        "de": "Vorarlberg",
+        "en": "Vorarlberg",
+        "es": "Vorarlberg",
+        "fr": "Vorarlberg",
+        "it": "Vorarlberg",
+        "nl": "Vorarlberg"
+      },
+      "aliases": [
+        "Vorarlbersko",
+        "Vorarlberg",
+        "Vorarlberg State"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ]
+      },
+      "editorial_notes": "Regionální rozcestník nejzápadnější rakouské spolkové země: Bodensee-Vorarlberg, Bregenzerwald, Kleinwalsertal, Lech Zürs/Arlberg, Alpenregion Bludenz a Montafon. Stránka uvádí 7 lokalizací, mapový deep link, ověřenou fotografii Bregenzu a licenční atribuci; destination_ids se doplní až po vytvoření konkrétních destinací Vorarlberska.",
+      "created_from": "regional_hub_landing_page"
+    },
+    {
+      "id": "ch-kanton-zurich",
+      "name": "Kanton Zürich",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Zürich",
+        "de": "Kanton Zürich",
+        "en": "Canton of Zurich",
+        "es": "Cantón de Zúrich",
+        "fr": "Canton de Zurich",
+        "it": "Cantone di Zurigo",
+        "nl": "Kanton Zürich"
+      },
+      "aliases": [
+        "Canton of Zurich",
+        "Kanton Zürich",
+        "Zurich Canton"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.35,
+          47.15,
+          8.98,
+          47.7
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton severního Švýcarska. Stránka představuje město Zürich, Winterthur, Zürichsee, Limmattal a Zürcher Oberland; samostatné destination_ids se doplní až po vytvoření a registraci vlastních landing pages. Mapa je záměrně zaměřena na celý kanton.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-zurich",
+      "source_file": "seo-pages/places/switzerland/kanton-zurich.js"
+    },
+    {
+      "id": "ch-kanton-bern",
+      "name": "Kanton Bern",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "ch-bern"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Bern",
+        "de": "Kanton Bern",
+        "en": "Canton of Bern",
+        "es": "Cantón de Berna",
+        "fr": "Canton de Berne",
+        "it": "Cantone di Berna",
+        "nl": "Kanton Bern"
+      },
+      "aliases": [
+        "Kanton Bern",
+        "Canton of Bern",
+        "Canton de Berne",
+        "Cantón de Berna",
+        "Cantone di Berna"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          5,
+          46.1,
+          8.5,
+          47.6
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton západního a středního Švýcarska. K 1. 1. 2026 má 334 obcí, na konci 2024 přibližně 1 053 963 obyvatel; nejvyšším bodem je Finsteraarhorn (4 274 m). Stránka představuje Bern a Bern-Mittelland, Berner Oberland s jezery Thun a Brienz, oblast Jungfrau s Grindelwaldem a Lauterbrunnen, Emmental, Oberaargau, Seeland a Biel/Bienne. Mapový střed 46.75, 7.65, zoom 8 zobrazuje široký kantonální kontext. Hero fotografie: Bern Panorama 01.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: kantonální statistika a obecní struktura https://www.gemeinden.dij.be.ch/content/dam/gemeinden_dij/dokumente/fr/gemeindedaten--infos/gemeindedaten/gemeindedaten%20karte%20verwaltungskreise-fr.pdf ; kantonální přehledy https://www.fin.be.ch/content/dam/fin/dokumente/de/finanzverwaltung/statistik/kennzahlen-und-portr%C3%A4t/Kennzahlen_BE_gesamt_2014-2024_de.pdf ; fotografie https://commons.wikimedia.org/wiki/File:Bern_Panorama_01.jpg. City destination page added: Bern, /places/switzerland/bern, seven languages; the region remains a broad canton overview.",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-bern",
+      "source_file": "seo-pages/places/switzerland/kanton-bern.js"
+    },
+    {
+      "id": "ch-kanton-luzern",
+      "name": "Kanton Luzern",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Luzern",
+        "de": "Kanton Luzern",
+        "en": "Canton of Lucerne",
+        "es": "Cantón de Lucerna",
+        "fr": "Canton de Lucerne",
+        "it": "Canton Lucerna",
+        "nl": "Kanton Luzern"
+      },
+      "aliases": [
+        "Kanton Luzern",
+        "Canton of Lucerne",
+        "Canton de Lucerne",
+        "Cantón de Lucerna",
+        "Canton Lucerna"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.85,
+          46.55,
+          8.65,
+          47.25
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton ve středním Švýcarsku. Stránka představuje Luzern s Kapellbrücke, vodárenskou věží, starým městem a Museggmauer, Vierwaldstättersee, Rigi, Pilatus, Sempachersee a biosféru UNESCO Entlebuch. Reprezentativní mapový střed města Luzern 47.0523, 8.3089; zoom 15. Hero fotografie Kapellbrücke, CulturedWatermelons, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-luzern",
+      "source_file": "seo-pages/places/switzerland/kanton-luzern.js"
+    },
+    {
+      "id": "ch-kanton-uri",
+      "name": "Kanton Uri",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Uri",
+        "de": "Kanton Uri",
+        "en": "Canton of Uri",
+        "es": "Cantón de Uri",
+        "fr": "Canton d’Uri",
+        "it": "Canton Uri",
+        "nl": "Kanton Uri"
+      },
+      "aliases": [
+        "Kanton Uri",
+        "Canton of Uri",
+        "Canton d’Uri",
+        "Cantón de Uri",
+        "Chantun Uri"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.35,
+          46.55,
+          9.65,
+          47.05
+        ]
+      },
+      "editorial_notes": "Kanton ve středním Švýcarsku v údolí Reussu mezi Urnersee a Gotthardským průsmykem. Přibližně 1 077 km², 19 obcí, hlavní město Altdorf, vstup do konfederace roku 1291, nejvyšší bod Dammastock 3 630 m. Reprezentativní mapový střed 46.88, 8.64 zoom 9. Hero photo Urnersee UR.jpg, author Daniel Reust, Wikimedia Commons, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Urnersee_UR.jpg",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-uri",
+      "source_file": "seo-pages/places/switzerland/kanton-uri.js"
+    },
+    {
+      "id": "ch-kanton-schwyz",
+      "name": "Kanton Schwyz",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Schwyz",
+        "de": "Kanton Schwyz",
+        "en": "Canton of Schwyz",
+        "es": "Cantón de Schwyz",
+        "fr": "Canton de Schwytz",
+        "it": "Cantone di Svitto",
+        "nl": "Kanton Schwyz"
+      },
+      "aliases": [
+        "Kanton Schwyz",
+        "Canton of Schwyz",
+        "Canton de Schwytz",
+        "Cantón de Schwyz",
+        "Cantone di Svitto"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.35,
+          46.75,
+          9.05,
+          47.25
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton středního Švýcarska, který dal zemi své jméno. Hlavní město Schwyz s Bundesbriefmuseum a listinou z roku 1291, historické spojení s počátky konfederace a bitvou u Morgartenu 1315. Oblasti: Mythen, Einsiedeln a benediktinské opatství, Zürichsee, Vierwaldstättersee, Brunnen, Gersau, Rothenthurm a Muotathal. 30 obcí. Reprezentativní mapový střed 47.02, 8.72, zoom 9. Hero image Mythen Schwyz, Commons asset metadata to be validated; source content researched using Switzerland Tourism, Canton Schwyz official information and highlights-schwyz.ch.",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-schwyz",
+      "source_file": "seo-pages/places/switzerland/kanton-schwyz.js"
+    },
+    {
+      "id": "ch-kanton-obwalden",
+      "name": "Kanton Obwalden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Obwalden",
+        "de": "Kanton Obwalden",
+        "en": "Canton of Obwalden",
+        "es": "Cantón de Obwalden",
+        "fr": "Canton d’Obwald",
+        "it": "Canton Obvaldo",
+        "nl": "Kanton Obwalden"
+      },
+      "aliases": [
+        "Kanton Obwalden",
+        "Canton of Obwalden",
+        "Canton d’Obwald",
+        "Cantón de Obwalden",
+        "Canton Obvaldo"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.85,
+          46.7,
+          8.65,
+          47.15
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton středního Švýcarska. Má přibližně 490 km², sedm obcí a asi 39 tisíc obyvatel; hlavním městem je Sarnen. Sarneraatal spojuje Sarnersee a další jezera s Alpnach, Sachseln, Giswil, Kerns a Lungern. Melchsee-Frutt je vysokohorská plošina, Flüeli-Ranft připomíná Niklause von Flüe a Älggialp v Sachselnu je geografickým středem Švýcarska. Engelberg je kantonální enkláva obklopená Nidwaldenem a sousedními kantony, s benediktinským opatstvím a horskou oblastí Titlis (3 230 m). Langis-Glaubenberg chrání rozsáhlou mokřadní krajinu. Mapový střed Sarnen 46.896, 8.243, zoom 9. Hero fotografie Sarnersee OW.jpg, Beneaththeroses, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ow.ch/willkommen/4463 ; https://www.ow.ch/gemeindenmain ; https://www.obwalden-tourismus.ch/en/excursion-destinations/ ; https://www.integration.ow.ch/en/schweiz/kanton-obwalden/ ; https://commons.wikimedia.org/wiki/File:Sarnersee_OW.jpg",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-obwalden",
+      "source_file": "seo-pages/places/switzerland/kanton-obwalden.js"
+    },
+    {
+      "id": "ch-kanton-nidwalden",
+      "name": "Kanton Nidwalden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Nidwalden",
+        "de": "Kanton Nidwalden",
+        "en": "Canton of Nidwalden",
+        "es": "Cantón de Nidwalden",
+        "fr": "Canton de Nidwald",
+        "it": "Canton Nidvaldo",
+        "nl": "Kanton Nidwalden"
+      },
+      "aliases": [
+        "Kanton Nidwalden",
+        "Canton of Nidwalden",
+        "Canton de Nidwald",
+        "Cantón de Nidwalden",
+        "Canton Nidvaldo"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.25,
+          46.8,
+          8.55,
+          47.05
+        ]
+      },
+      "editorial_notes": "Samostatný kanton ve středním Švýcarsku u Vierwaldstättersee. Přibližně 276 km², 11 obcí a 43 tisíc obyvatel; hlavním městem je Stans. Krajinu tvoří jezerní pobřeží, Buochs, Beckenried, Ennetbürgen, údolí Engelberg a horský hřeben Stanserhorn. Sousedí s Obwaldenem, Uri, Schwyzem a Luzernem. Mapový střed Stans 46.958, 8.366 zoom 10. Hero fotografie Vierwaldstättersee; zdroje: https://www.nw.ch/ ; https://www.nidwalden-tourismus.ch/",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-nidwalden",
+      "source_file": "seo-pages/places/switzerland/kanton-nidwalden.js"
+    },
+    {
+      "id": "ch-kanton-glarus",
+      "name": "Kanton Glarus",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Glarus",
+        "de": "Kanton Glarus",
+        "en": "Canton of Glarus",
+        "es": "Cantón de Glaris",
+        "fr": "Canton de Glaris",
+        "it": "Cantone di Glarona",
+        "nl": "Kanton Glarus"
+      },
+      "aliases": [
+        "Kanton Glarus",
+        "Canton of Glarus",
+        "Canton de Glaris",
+        "Cantón de Glaris",
+        "Cantone di Glarona",
+        "Glarnerland"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.85,
+          46.75,
+          9.25,
+          47.15
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton východního Švýcarska v povodí řeky Linth. Přibližně 685 km², přes 40 tisíc obyvatel a od roku 2011 tři obce: Glarus Nord, Glarus a Glarus Süd. Hlavní město Glarus, nejvyšší vrchol Tödi (3 612 m). Krajinu charakterizují Klöntalersee, Walensee, horské údolí Sernftal s Elm, bezautové Braunwald a UNESCO Tektonikarena Sardona s geologickou lokalitou Lochsite. Tradice Landsgemeinde na Zaunplatz a vítězství u Näfels roku 1388 jsou důležitými prvky regionální historie. Mapový střed 47.02, 9.07, zoom 9. Hero fotografie Stadt Glarus mit Glärnisch, Samuel Trümpy Photography, Wikimedia Commons, CC BY 2.0. Zdroje: https://www.gl.ch/portrait.html/208 ; https://www.gl.ch/portrait/geschichte.html/202 ; https://www.gl.ch/portrait/bevoelkerung.html/201 ; https://www.myswitzerland.com/en-se/destinations/glarus/ ; https://commons.wikimedia.org/wiki/File:Stadt_Glarus_mit_Gl%C3%A4rnisch,_Kanton_Glarus.jpg",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-glarus",
+      "source_file": "seo-pages/places/switzerland/kanton-glarus.js"
+    },
+    {
+      "id": "ch-kanton-zug",
+      "name": "Kanton Zug",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Zug",
+        "de": "Kanton Zug",
+        "en": "Canton of Zug",
+        "es": "Cantón de Zug",
+        "fr": "Canton de Zoug",
+        "it": "Cantone di Zugo",
+        "nl": "Kanton Zug"
+      },
+      "aliases": [
+        "Kanton Zug",
+        "Canton of Zug",
+        "Cantón de Zug",
+        "Canton de Zoug",
+        "Cantone di Zugo",
+        "Zugerland"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.35,
+          47.08,
+          8.75,
+          47.28
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton středního Švýcarska, 239 km² a 11 obcí; hlavním městem je Zug. Krajinu charakterizuje jezero Zug, Zugerberg a předalpské kopce. Historické město má Zytturm (52 m), Landsgemeindeplatz, staré uličky a hrad Zug. Kanton je známý jako Chriesiland: třešňová tradice přes 600 let, Chriesimärt poprvé doložen 1627, Chriesisturm, Zuger Kirsch a Zuger Kirschtorte. Höllgrotten u Baaru jsou přírodní vápencové jeskyně. Mapový střed 47.1667, 8.5167, zoom 9. Hero fotografie Zug Altstadt 8.JPG, Zairon, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://zg.ch/en/migration-integration/neu-in-zug/kanton-zug ; https://www.myswitzerland.com/en-ch/destinations/zug/ ; https://www.zug-tourismus.ch/en/sights-old-town/ ; https://commons.wikimedia.org/wiki/File:Zug_Altstadt_8.JPG",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-zug",
+      "source_file": "seo-pages/places/switzerland/kanton-zug.js"
+    },
+    {
+      "id": "ch-kanton-fribourg",
+      "name": "Kanton Fribourg",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-fribourg",
+      "source_file": "seo-pages/places/switzerland/kanton-fribourg.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Fribourg",
+        "de": "Kanton Freiburg",
+        "en": "Canton of Fribourg",
+        "es": "Cantón de Friburgo",
+        "fr": "Canton de Fribourg",
+        "it": "Cantone di Friburgo",
+        "nl": "Kanton Fribourg"
+      },
+      "aliases": [
+        "Kanton Fribourg",
+        "Kanton Freiburg",
+        "Canton of Fribourg",
+        "Canton de Fribourg",
+        "Cantone di Friburgo",
+        "Cantón de Friburgo"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ]
+      },
+      "editorial_notes": "Kantonální administrativní hub ve frankofonní a německojazyčné části Švýcarska. Historické město Fribourg/Freiburg založené roku 1157 nad řekou Sarine, gotická katedrála sv. Mikuláše, zachovalé opevnění a mosty; další klíčové oblasti Gruyères s hradem ze 13. století a Gruyère AOP, Murten/Morat s hradbami a jezerem, Romont a Bulle, předalpská krajina Moléson. Dvojjazyčný kanton se sedmi okresy. Mapový bod reprezentuje hlavní město Fribourg: 46.8065,7.1619, mapový výřez kantonu zoom 9. Hero fotografie má být ověřený pohled na staré město Fribourg a katedrálu; ověřit Commons asset/license před publikací.",
+      "created_from": "SEO_SEQUENCE item 719; seven-language canton hub"
+    },
+    {
+      "id": "ch-kanton-solothurn",
+      "name": "Kanton Solothurn",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Solothurn",
+        "de": "Kanton Solothurn",
+        "en": "Canton of Solothurn",
+        "es": "Cantón de Soleura",
+        "fr": "Canton de Soleure",
+        "it": "Cantone di Soletta",
+        "nl": "Kanton Solothurn"
+      },
+      "aliases": [
+        "Kanton Solothurn",
+        "Canton of Solothurn",
+        "Cantón de Soleura",
+        "Canton de Soleure",
+        "Cantone di Soletta"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          5.8,
+          47.1,
+          8.1,
+          47.6
+        ]
+      },
+      "editorial_notes": "Kantonální hub severozápadního Švýcarska, 790 km², hlavní město Solothurn, největší město Olten, vstup do konfederace 1481. Rozmanitý region na obou stranách Jury: řeka Aare a její údolí, kopcovitý Bucheggberg, pět jurských hřebenů, Schwarzbubenland, přírodní park Thal, Solothurnská barokní metropole s katedrálou sv. Ursena a tradicí čísla 11, Weissenstein (1 291 m), Verenaschlucht a Olten. Mapový střed Solothurn 47.2088, 7.5370, zoom 9. Hero foto historické Solothurn/Aare; ověřený Wikimedia Commons asset/license.",
+      "created_from": "SEO_SEQUENCE item 720; seven-language canton hub",
+      "route": "/places/switzerland/kanton-solothurn",
+      "source_file": "seo-pages/places/switzerland/kanton-solothurn.js"
+    },
+    {
+      "id": "ch-kanton-basel-stadt",
+      "name": "Kanton Basel-Stadt",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Basel-Stadt",
+        "de": "Kanton Basel-Stadt",
+        "en": "Canton of Basel-Stadt",
+        "es": "Cantón de Basilea-Ciudad",
+        "fr": "Canton de Bâle-Ville",
+        "it": "Cantone di Basilea Città",
+        "nl": "Kanton Basel-Stadt"
+      },
+      "aliases": [
+        "Kanton Basel-Stadt",
+        "Basel-Stadt",
+        "Canton of Basel-Stadt",
+        "Cantón de Basilea-Ciudad",
+        "Canton de Bâle-Ville",
+        "Cantone di Basilea Città"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.55,
+          47.52,
+          7.72,
+          47.6
+        ]
+      },
+      "editorial_notes": "Kantonální hub severozápadního Švýcarska na trojmezí CH-FR-DE, založený při rozdělení kantonu Basel roku 1833. Rozloha přibližně 37 km², tři obce Basel, Riehen a Bettingen; nejmenší švýcarský kanton. Basilej na Rýnu: Münster vysvěcený 1019, historické centrum, Münsterplatz, radnice, Mittlere Brücke s tradicí od 13. století, Grossbasel a Kleinbasel, univerzita založená 1460 (nejstarší ve Švýcarsku), humanismus, knihtisk, Kunstmuseum a Fondation Beyeler v Riehenu. Mapový střed Basel 47.5574, 7.5886, zoom 12. Hero foto Basler Münster; Wikimedia Commons file Basel Muenster.jpg, Wladyslaw Sojka, CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE item 721; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-basel-stadt",
+      "source_file": "seo-pages/places/switzerland/kanton-basel-stadt.js"
+    },
+    {
+      "id": "ch-kanton-basel-landschaft",
+      "name": "Kanton Basel-Landschaft",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Basel-Landschaft",
+        "de": "Kanton Basel-Landschaft",
+        "en": "Canton of Basel-Landschaft",
+        "es": "Cantón de Basilea-Campiña",
+        "fr": "Canton de Bâle-Campagne",
+        "it": "Cantone di Basilea Campagna",
+        "nl": "Kanton Basel-Landschaft"
+      },
+      "aliases": [
+        "Basel-Landschaft",
+        "Baselland",
+        "Baselbiet",
+        "Canton of Basel-Landschaft",
+        "Cantón de Basilea-Campiña",
+        "Canton de Bâle-Campagne",
+        "Cantone di Basilea Campagna"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.35,
+          47.35,
+          7.98,
+          47.56
+        ]
+      },
+      "editorial_notes": "Administrativní kanton severozápadního Švýcarska, 518 km², pět okresů a 86 obcí; hlavním městem je Liestal. Kanton vznikl při oddělení města a venkova roku 1832; po konfliktu u Hülftenschanz v roce 1833 následovalo předběžné úplné rozdělení od Basel-Stadt. Území sousedí s kantony Basel-Stadt, Aargau, Solothurn a Jura a s Německem a Francií. Augusta Raurica u Augstu: římský opěrný bod založený roku 44 př. n. l. Luciem Munatiem Plancem, později regionální centrum s divadly, lázněmi a chrámy; ve vrcholném období přes 10 000 obyvatel. Liestal s historickým centrem a branou Törli; Laufen; Arlesheim s katedrálou a krajinářskou zahradou Ermitage; hrady a zříceniny včetně Wildensteinu, Jura a Wasserfallen. Reprezentativní mapový střed 47.45, 7.72, zoom 9. Hero foto: Augst Augusta Raurica.jpg, Uwelino, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.baselland.ch/politik-und-behorden/besondere-behorden/landeskanzlei/kanton-in-kuerze/unser-kanton-ein-uberblick/ ; https://www.baselland-tourismus.ch/en/ ; https://commons.wikimedia.org/wiki/File:Augst_Augusta_Raurica.jpg",
+      "created_from": "SEO_SEQUENCE item 722; seven-language canton hub",
+      "route": "/places/switzerland/kanton-basel-landschaft",
+      "source_file": "seo-pages/places/switzerland/kanton-basel-landschaft.js"
+    },
+    {
+      "id": "ch-kanton-schaffhausen",
+      "name": "Kanton Schaffhausen",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Schaffhausen",
+        "de": "Kanton Schaffhausen",
+        "en": "Canton of Schaffhausen",
+        "es": "Cantón de Schaffhausen",
+        "fr": "Canton de Schaffhouse",
+        "it": "Cantone di Sciaffusa",
+        "nl": "Kanton Schaffhausen"
+      },
+      "aliases": [
+        "Schaffhausen",
+        "Kanton Schaffhausen",
+        "Schaffhauserland",
+        "Canton of Schaffhausen",
+        "Canton de Schaffhouse",
+        "Cantón de Schaffhausen",
+        "Cantone di Sciaffusa"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.45,
+          47.57,
+          8.9,
+          47.82
+        ]
+      },
+      "editorial_notes": "Nejsevernější švýcarský kanton na horním Rýnu, jehož severní a východní hranice z větší části sousedí s německým Bádensko-Württemberskem; 298 km², 26 politických obcí. Hlavním městem je Schaffhausen s historickým jádrem, 171 arkýři, nástěnnými malbami a pevností Munot (1564–1589). Na jižním okraji regionu leží Neuhausen am Rheinfall s Rýnskými vodopády, dále město Stein am Rhein při horním toku Rýna. Západní a jihozápadní část tvoří Klettgau s vinicemi Blauburgunderland, na severu a východě leží Reiat a rozptýlené vesnice. Kanton má také samostatnou jižní část kolem Rüdlingenu a Buchbergu. Oficiální kantonální statistika uvádí 90 285 obyvatel k 31. 12. 2025. Mapový střed Schaffhausen 47.6965, 8.6363, zoom 9. Hero foto: Schaffhausen - Munot 01.jpg, H. Zell, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Services/Gemeinde-Portal-1668759-DE.html ; https://www.myswitzerland.com/en-ch/destinations/schaffhausen/ ; https://en.schaffhauserland.ch/region/schaffhauserland-im-ueberblick.html ; https://commons.wikimedia.org/wiki/File:Schaffhausen_-_Munot_01.jpg",
+      "created_from": "SEO_SEQUENCE item 723; seven-language canton hub",
+      "route": "/places/switzerland/kanton-schaffhausen",
+      "source_file": "seo-pages/places/switzerland/kanton-schaffhausen.js"
+    },
+    {
+      "id": "ch-kanton-appenzell-ausserrhoden",
+      "name": "Kanton Appenzell Ausserrhoden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Appenzell Ausserrhoden",
+        "de": "Kanton Appenzell Ausserrhoden",
+        "en": "Canton of Appenzell Ausserrhoden",
+        "es": "Cantón de Appenzell Ausserrhoden",
+        "fr": "Canton d’Appenzell Rhodes-Extérieures",
+        "it": "Canton Appenzello Esterno",
+        "nl": "Kanton Appenzell Ausserrhoden"
+      },
+      "aliases": [
+        "Appenzell Ausserrhoden",
+        "Kanton Appenzell Ausserrhoden",
+        "Appenzellerland",
+        "Appenzell Outer Rhodes"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          9.12,
+          47.23,
+          9.58,
+          47.52
+        ]
+      },
+      "editorial_notes": "Northeastern Swiss canton, historically the Reformed outer part of Appenzell; 242.9 km² and 20 municipalities. Herisau is the seat of government and largest municipality; Trogen preserves the representative Zellweger merchant-house ensemble around Landsgemeindeplatz; Heiden is a historic spa resort overlooking Lake Constance; Hundwil preserves the Landsgemeinde tradition and Urnäsch is known for Silvesterchlausen. Rolling hills, scattered farmsteads and pastures rise toward the Alpstein and Säntis. Population 57,221 at 31 December 2025 according to the cantonal government. Map center 47.37, 9.35, zoom 10.",
+      "created_from": "SEO_SEQUENCE item 724; seven-language canton hub",
+      "route": "/places/switzerland/kanton-appenzell-ausserrhoden",
+      "source_file": "seo-pages/places/switzerland/kanton-appenzell-ausserrhoden.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "ch-kanton-appenzell-innerrhoden",
+      "name": "Kanton Appenzell Innerrhoden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Appenzell Innerrhoden",
+        "de": "Kanton Appenzell Innerrhoden",
+        "en": "Canton of Appenzell Innerrhoden",
+        "es": "Cantón de Appenzell Innerrhoden",
+        "fr": "Canton d’Appenzell Rhodes-Intérieures",
+        "it": "Canton Appenzello Interno",
+        "nl": "Kanton Appenzell Innerrhoden"
+      },
+      "aliases": [
+        "Appenzell Innerrhoden",
+        "Kanton Appenzell Innerrhoden",
+        "Appenzell Rhodes-Intérieures",
+        "Appenzello Interno",
+        "Innerrhoden"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          9.25,
+          47.23,
+          9.55,
+          47.43
+        ]
+      },
+      "editorial_notes": "Eastern Swiss canton separated from the common Land Appenzell in 1597; official canton name adopted in 1873. Appenzell is the cantonal capital and seat of the authorities. Six districts: Appenzell, Schwende-Rüte, Schlatt-Haslen, Gonten and Oberegg (current administrative structure uses six, with Schwende-Rüte consolidated). Area 172.5 km². Cantonal statistical overview 2025/26 reports 16,795 residents (population at 31 December 2024). Strong rural traditions, cattle and dairy farming, painted historic houses along Hauptgasse, Landsgemeinde tradition and Alpstein with Säntis (2,502 m). Map center 47.308, 9.407, zoom 13. Official tourism hero photo Hauptgasse 13 credited to Kanton Appenzell Innerrhoden. Sources: https://ai.ch/land-und-leute ; https://www.ai-statistik.ch/overview ; https://hls-dhs-dss.ch/de/articles/007475/2019-10-25/ ; https://www.ai.ch/themen/wirtschaft-und-arbeit/tourismus.",
+      "created_from": "SEO_SEQUENCE item 725; seven-language canton hub",
+      "route": "/places/switzerland/kanton-appenzell-innerrhoden",
+      "source_file": "seo-pages/places/switzerland/kanton-appenzell-innerrhoden.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "ch-kanton-st-gallen",
+      "name": "Kanton St. Gallen",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton St. Gallen",
+        "de": "Kanton St. Gallen",
+        "en": "Canton of St. Gallen",
+        "es": "Cantón de San Galo",
+        "fr": "Canton de Saint-Gall",
+        "it": "Cantone di San Gallo",
+        "nl": "Kanton Sankt Gallen"
+      },
+      "aliases": [
+        "St. Gallen canton",
+        "Kanton Sankt Gallen",
+        "Canton of Saint Gall"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.85,
+          46.85,
+          9.7,
+          47.55
+        ]
+      },
+      "editorial_notes": "Správní kanton ve východním Švýcarsku, ustavený v roce 1803. Zahrnuje odlišné krajiny kolem Bodamského jezera a Rýnského údolí, Toggenburg, Werdenberg, Sarganserland, See-Gaster a Wil. Hlavním městem je St. Gallen. Reprezentativní bod stránky 47.423547, 9.375987 leží u klášterního areálu sv. Havla; mapový deep link používá širší výřez vhodný pro celý kanton. Opatství bylo významným benediktinským centrem od raného středověku do sekularizace v roce 1805; areál je na seznamu UNESCO od roku 1983. Zdroje: UNESCO World Heritage Centre, Switzerland Tourism, kantonální statistika St. Gallen a Wikimedia Commons.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-st-gallen",
+      "source_file": "seo-pages/places/switzerland/kanton-st-gallen.js"
+    },
+    {
+      "id": "ch-kanton-graubunden",
+      "name": "Kanton Graubünden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Graubünden",
+        "de": "Kanton Graubünden",
+        "en": "Canton of Graubünden",
+        "es": "Cantón de los Grisones",
+        "fr": "Canton des Grisons",
+        "it": "Cantone dei Grigioni",
+        "nl": "Kanton Graubünden"
+      },
+      "aliases": [
+        "Graubünden",
+        "Grisons",
+        "Grigioni"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ]
+      }
+    },
+    {
+      "id": "ch-kanton-aargau",
+      "name": "Kanton Aargau",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Aargau",
+        "de": "Kanton Aargau",
+        "en": "Canton of Aargau",
+        "es": "Cantón de Argovia",
+        "fr": "Canton d’Argovie",
+        "it": "Cantone di Argovia",
+        "nl": "Kanton Aargau"
+      },
+      "aliases": [
+        "Kanton Aargau",
+        "Canton of Aargau",
+        "Cantón de Argovia",
+        "Canton d’Argovie",
+        "Cantone di Argovia"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          7.7,
+          47.15,
+          8.5,
+          47.65
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton severního Švýcarska. Stránka představuje Aarau s historickým starým městem, římské Vindonissa ve Windischu, hrady Lenzburg a Habsburg, termální Baden, Rheinfelden a krajinu řek Aary, Reussu a Limmatu. Kanton vznikl roku 1803; oficiální přehled pro 2026 uvádí 196 politických obcí, 11 okresů a rozlohu přibližně 1 404 km². Mapový střed 47.3925, 8.0442, zoom 8. Hero fotografie Aarau Altstadt 2015-03-12 02.jpg, Lutz Fischer, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ag.ch/en/ueber-uns/ueber-den-kanton/our-canton-of-aargau/history ; https://www.ag.ch/media/kanton-aargau/portal/leporello-kanton-aargau-kurz-erklaert/leporello-2026.pdf ; https://commons.wikimedia.org/wiki/File:Aarau_Altstadt_2015-03-12_02.jpg",
+      "created_from": "SEO_SEQUENCE item 728; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-aargau",
+      "source_file": "seo-pages/places/switzerland/kanton-aargau.js"
+    },
+    {
+      "id": "ch-kanton-thurgau",
+      "name": "Kanton Thurgau",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-thurgau",
+      "source_file": "seo-pages/places/switzerland/kanton-thurgau.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Thurgau",
+        "de": "Kanton Thurgau",
+        "en": "Canton of Thurgau",
+        "es": "Cantón de Turgovia",
+        "fr": "Canton de Thurgovie",
+        "it": "Cantone di Turgovia",
+        "nl": "Kanton Thurgau"
+      },
+      "aliases": [
+        "Kanton Thurgau",
+        "Canton of Thurgau",
+        "Cantón de Turgovia",
+        "Canton de Thurgovie",
+        "Cantone di Turgovia"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.55,
+          47.35,
+          9.45,
+          47.7
+        ]
+      },
+      "editorial_notes": "Kanton severovýchodního Švýcarska mezi Bodamským jezerem a předalpskou krajinou. Frauenfeld, Bodamské jezero, Untersee, ovocné sady, Ittingen a Arenenberg. Mapový střed 47.555515, 8.897778, zoom 9. Fotografie Kantonsbibliothek Thurgau ve Frauenfeldu, JoachimKohler-HB, CC BY-SA 3.0. Oficiální kantonální statistika 2026.",
+      "created_from": "SEO_SEQUENCE item 729; seven-language canton hub"
+    },
+    {
+      "id": "ch-kanton-ticino",
+      "name": "Kanton Ticino",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-thurgau",
+      "source_file": "seo-pages/places/switzerland/kanton-thurgau.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Ticino",
+        "de": "Kanton Tessin",
+        "en": "Canton of Ticino",
+        "es": "Cantón del Tesino",
+        "fr": "Canton du Tessin",
+        "it": "Cantone Ticino",
+        "nl": "Kanton Ticino"
+      },
+      "aliases": [
+        "Ticino",
+        "Tessin",
+        "Cantone Ticino",
+        "Canton of Ticino"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          8.4,
+          45.8,
+          10.5,
+          46.6
+        ]
+      },
+      "editorial_notes": "Jižní švýcarský kanton na jižní straně Alp, jediný kanton s italštinou jako jediným úředním jazykem. Bellinzona je hlavním městem a její tři hrady s hradbami jsou na seznamu UNESCO od roku 2000. Regionální motivy zahrnují Lugano a Lago di Lugano, Locarno a Lago Maggiore, horská údolí a vinice Mendrisiotta. Rozloha 2 812 km², populace 359 783 v roce 2025. Mapový střed 46.195, 9.02, zoom 9. Fotografie Castelgrande in Bellinzona TI (2015).jpg, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroje: ticino.ch, Switzerland Tourism, UNESCO, kantonální statistika a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 730; seven-language canton hub"
+    },
+    {
+      "id": "ch-kanton-vaud",
+      "name": "Kanton Vaud",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Vaud",
+        "de": "Kanton Waadt",
+        "en": "Canton of Vaud",
+        "es": "Cantón de Vaud",
+        "fr": "Canton de Vaud",
+        "it": "Cantone di Vaud",
+        "nl": "Kanton Vaud"
+      },
+      "aliases": [
+        "Kanton Vaud",
+        "Canton of Vaud",
+        "Kanton Waadt",
+        "Cantón de Vaud",
+        "Canton de Vaud",
+        "Cantone di Vaud"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          5.9,
+          46.1,
+          7.2,
+          47
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton západního Švýcarska. Stránka představuje Lausanne jako kantonální centrum a olympijské město, terasové vinice Lavaux UNESCO, hrad Chillon, Montreux, Ženevské jezero, Vallée de Joux a Vaudské Alpy. Kanton leží mezi Ženevským a Neuchâtelským jezerem, Jurou a Alpami; statistický přehled kantonu uvádí 2 821,1 km² a 855 749 obyvatel k 31. 12. 2024. Mapový střed 46.5219, 6.6323, zoom 8. Hero fotografie Lausanne Panorama 1.JPG, Zairon, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.vaud.ch/en/practical-tips/ ; https://www.myswitzerland.com/en-us/destinations/canton-of-vaud/ ; https://whc.unesco.org/en/list/1243 ; https://www.vd.ch/fileadmin/user_upload/organisation/dfin/statvd/Publications/Autres/VD-chiffres2025par2pages.pdf ; https://commons.wikimedia.org/wiki/File:Lausanne_Panorama_1.JPG",
+      "created_from": "SEO_SEQUENCE item 731; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-vaud",
+      "source_file": "seo-pages/places/switzerland/kanton-vaud.js"
+    },
+    {
+      "id": "ch-kanton-valais",
+      "name": "Kanton Valais",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Valais",
+        "de": "Kanton Wallis",
+        "en": "Canton of Valais",
+        "es": "Cantón del Valais",
+        "fr": "Canton du Valais",
+        "it": "Canton Vallese",
+        "nl": "Kanton Wallis"
+      },
+      "aliases": [
+        "Kanton Valais",
+        "Canton of Valais",
+        "Kanton Wallis",
+        "Cantón del Valais",
+        "Canton du Valais",
+        "Canton Vallese"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          6,
+          45.8,
+          8.5,
+          47.6
+        ]
+      },
+      "editorial_notes": "Administrativní kanton jihozápadního Švýcarska podél horní Rhôny, s hlavním městem Sion. Krajinu charakterizují Matterhorn, Zermatt, Velký Aletschský ledovec, vysoké alpské štíty, slunné údolí Rhôny s vinicemi a meruňkovými sady, Brig a průsmyk Simplon a boční údolí Goms, Saas, Lötschental a Binn. Kanton je dvojjazyčný, francouzština a němčina; 13 okresů a plocha přibližně 5 225 km². Mapový střed 46.23, 7.36, zoom 8. Hero fotografie Matterhorn Suisse.jpg, Madalinclr, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.valais.ch/en/information/facts-and-figures ; https://www.myswitzerland.com/en-gb/destinations/valais/ ; https://www.valais.ch/en/explore/inspiration/must-see-sights-in-valais ; https://commons.wikimedia.org/wiki/File:Matterhorn_Suisse.jpg",
+      "created_from": "SEO_SEQUENCE item 732; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-valais",
+      "source_file": "seo-pages/places/switzerland/kanton-valais.js"
+    },
+    {
+      "id": "ch-kanton-neuchatel",
+      "name": "Kanton Neuchâtel",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Neuchâtel",
+        "de": "Kanton Neuenburg",
+        "en": "Canton of Neuchâtel",
+        "es": "Cantón de Neuchâtel",
+        "fr": "Canton de Neuchâtel",
+        "it": "Cantone di Neuchâtel",
+        "nl": "Kanton Neuchâtel"
+      },
+      "aliases": [
+        "Neuchâtel",
+        "Neuenburg",
+        "Canton of Neuchâtel",
+        "Cantón de Neuchâtel",
+        "Canton de Neuchâtel",
+        "Cantone di Neuchâtel"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          6.4,
+          46.7,
+          7.2,
+          47.1
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton západního Švýcarska při jezeře Neuchâtel a v pohoří Jura. Kantonální metropole Neuchâtel má historické centrum, hrad a kolegiátní kostel; La Chaux-de-Fonds a Le Locle jsou hodinářská města zapsaná na seznam UNESCO. Dalšími charakteristickými motivy jsou vinice nad jezerem, soutěska Areuse, skalní amfiteátr Creux du Van a lesnatá krajina Jury. Mapový střed 46.99, 6.93, zoom 8. Hero fotografie Lake Neuchâtel.jpg, Zacharie Grossen, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.myswitzerland.com/en-ie/destinations/neuchatel/ ; https://www.myswitzerland.com/en-gb/destinations/lake-neuchatel ; https://www.j3l.ch/en/Z10735/destinations/cities/la-chaux-de-fonds ; https://whc.unesco.org/en/list/1302 ; https://commons.wikimedia.org/wiki/File:Lake_Neuch%C3%A2tel.jpg",
+      "created_from": "SEO_SEQUENCE item 733; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-neuchatel",
+      "source_file": "seo-pages/places/switzerland/kanton-neuchatel.js"
+    },
+    {
+      "id": "ch-kanton-geneve",
+      "name": "Kanton Genève",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Genève",
+        "de": "Kanton Genf",
+        "en": "Canton of Geneva",
+        "es": "Cantón de Ginebra",
+        "fr": "Canton de Genève",
+        "it": "Canton Ginevra",
+        "nl": "Kanton Genève"
+      },
+      "aliases": [
+        "Genève",
+        "Geneva",
+        "Genf",
+        "Ginebra",
+        "Ginevra",
+        "Canton of Geneva",
+        "Cantón de Ginebra"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          5.95,
+          46.1,
+          6.35,
+          46.35
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kanton západního Švýcarska kolem města Genève a Ženevského jezera. Jet d’Eau, Vieille Ville a katedrála sv. Petra, Carouge s arkádami, Palais des Nations a CERN. Mapový bod 46.2044, 6.1432, zoom 12. Hero Jet d’Eau in Geneva.jpg, Oleg.o.lyamin, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.geneve.com/en/see-do/attractions/top-10-things-to-do ; https://www.geneve.com/en/see-do/attractions/the-old-town ; https://commons.wikimedia.org/wiki/File:Jet_d%27Eau_in_Geneva.jpg",
+      "created_from": "SEO_SEQUENCE item 734; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-geneve",
+      "source_file": "seo-pages/places/switzerland/kanton-geneve.js"
+    },
+    {
+      "id": "ch-kanton-jura",
+      "name": "Kanton Jura",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Jura",
+        "de": "Kanton Jura",
+        "en": "Canton of Jura",
+        "es": "Cantón del Jura",
+        "fr": "Canton du Jura",
+        "it": "Canton Giura",
+        "nl": "Kanton Jura"
+      },
+      "aliases": [
+        "Kanton Jura",
+        "Canton of Jura",
+        "Canton du Jura",
+        "Cantón del Jura",
+        "Canton Giura",
+        "Jura Switzerland"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ],
+        "bbox": [
+          6.5,
+          46.8,
+          7.7,
+          47.6
+        ]
+      },
+      "editorial_notes": "Francouzsky mluvící kanton severozápadního Švýcarska při hranici s Francií, samostatný od roku 1979. Delémont je hlavním městem; charakteristická jsou středověká Saint-Ursanne nad řekou Doubs, Porrentruy s hradem a věží Réfous, plošina Franches-Montagnes s chovem koní Freiberger a chráněné rašeliniště Étang de la Gruère. Mapový střed 47.35, 7.15, zoom 8. Hero fotografie Étang de la Gruère 6.jpg, Roland Zumbühl, Wikimedia Commons, CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE item 735; seven-language canton hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/switzerland/kanton-jura",
+      "source_file": "seo-pages/places/switzerland/kanton-jura.js"
+    },
+    {
+      "id": "de-bayern",
+      "name": "Freistaat Bayern",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bavorsko",
+        "de": "Bayern",
+        "en": "Bavaria",
+        "es": "Baviera",
+        "fr": "Bavière",
+        "it": "Baviera",
+        "nl": "Beieren"
+      },
+      "aliases": [
+        "Bayern",
+        "Bavaria",
+        "Baviera",
+        "Bavière",
+        "Beieren",
+        "Freistaat Bayern",
+        "Free State of Bavaria"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          8.97,
+          47.27,
+          13.84,
+          50.56
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země Německa, největší podle rozlohy. Mnichov je hlavním městem. Sedm vládních okrsků: Oberbayern, Niederbayern, Oberpfalz, Oberfranken, Mittelfranken, Unterfranken a Schwaben. Hlavní krajinné a kulturní motivy: Franky a jejich historická města, Dunaj, Bavorský les, švábská krajina, Allgäu, jezera pod Alpami a Zugspitze. Mapa je celostátní rozcestník, nikoli tvrzení o úplném pokrytí POI. Mapový střed 48.15, 11.55, zoom 7. Hero fotografie Lake Eibsee and Zugspitze.jpg, Sameed Tehami, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.bayern.de/der-freistaat/the-free-state-of-bavaria/ ; https://www.statistik.bayern.de/mam/produkte/jahrbuch/z22011_202600_bayern_kompakt_2026.pdf ; https://bavaria.travel/guide/ ; https://www.schloesser.bayern.de/deutsch/service/tourismus/Besucherinformation2026.pdf ; https://commons.wikimedia.org/wiki/File:Lake_Eibsee_and_Zugspitze.jpg",
+      "created_from": "SEO_SEQUENCE item 1001; seven-language Bavaria regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bayern",
+      "source_file": "seo-pages/places/germany/bayern.js"
+    },
+    {
+      "id": "de-oberbayern",
+      "name": "Regierungsbezirk Oberbayern",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horní Bavorsko",
+        "de": "Oberbayern",
+        "en": "Upper Bavaria",
+        "es": "Alta Baviera",
+        "fr": "Haute-Bavière",
+        "it": "Alta Baviera",
+        "nl": "Opper-Beieren"
+      },
+      "aliases": [
+        "Oberbayern",
+        "Upper Bavaria",
+        "Alta Baviera",
+        "Haute-Bavière",
+        "Baviera Alta",
+        "Opper-Beieren",
+        "Regierungsbezirk Oberbayern"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          10.85,
+          47.25,
+          12.95,
+          49.25
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek Bavorska; 17 529 km² a 4 767 226 obyvatel k 31.12.2025. Zahrnuje 20 okresů a tři samostatná města Mnichov, Ingolstadt a Rosenheim. Krajinné oblasti: Mnichov a jeho zázemí, jezerní předhůří, alpský jih, Dunaj a severní krajina. Zugspitze 2 962 m je nejvyšší horou Německa; Chiemsee největším bavorským jezerem. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí. Mapový střed 48.12,11.55 zoom 8. Zdroje: Regierung von Oberbayern Zahlenspiegel https://www.regierung.oberbayern.bayern.de/regierungsbezirk/zahlenspiegel/index.html ; https://www.regierung.oberbayern.bayern.de/regierungsbezirk/ ; https://www.bezirk-oberbayern.de/Der-Bezirk-Oberbayern/Aktuelles-Presse/Terminhinweise-f%C3%BCr-die-Presse/Oberbayern-Wissenswertes-Bezirk.php ; https://bavaria.travel/guide/",
+      "created_from": "SEO_SEQUENCE item 1002; seven-language Upper Bavaria regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberbayern",
+      "source_file": "seo-pages/places/germany/oberbayern.js"
+    },
+    {
+      "id": "de-niederbayern",
+      "name": "Regierungsbezirk Niederbayern",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolní Bavorsko",
+        "de": "Niederbayern",
+        "en": "Lower Bavaria",
+        "es": "Baja Baviera",
+        "fr": "Basse-Bavière",
+        "it": "Bassa Baviera",
+        "nl": "Neder-Beieren"
+      },
+      "aliases": [
+        "Niederbayern",
+        "Lower Bavaria",
+        "Dolní Bavorsko",
+        "Baja Baviera",
+        "Basse-Bavière",
+        "Bassa Baviera",
+        "Neder-Beieren",
+        "Regierungsbezirk Niederbayern"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          11.3,
+          48.4,
+          14,
+          49.2
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek jihovýchodního Bavorska; 10 325,96 km² a přibližně 1,25 milionu obyvatel. Zahrnuje devět okresů a tři samostatná města Landshut, Passau a Straubing. Krajinu tvoří Dunajské údolí, Weltenburger Enge u Kelheimu, úrodný Gäuboden, zvlněná krajina mezi Isarem a Innem a Bavorský les s národním parkem. Passau leží na soutoku Dunaje, Innu a Ilzu; Landshut je sídlem vlády okrsku. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí. Mapový střed 48.57, 13.46, zoom 8. Hero fotografie Passau - three rivers.jpg, Pudelek (Marcin Szala), Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.regierung.niederbayern.bayern.de/regierungsbezirk/portraet/index.html ; https://regierung.niederbayern.bayern.de/mam/regierungsbezirkportraet/strukturdaten2025_2026.pdf ; https://www.regierung.niederbayern.bayern.de/regierungsbezirk/erleben/index.html ; https://commons.wikimedia.org/wiki/File:Passau_-_three_rivers.jpg",
+      "created_from": "SEO_SEQUENCE item 1003; seven-language Lower Bavaria regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/niederbayern",
+      "source_file": "seo-pages/places/germany/niederbayern.js"
+    },
+    {
+      "id": "de-oberpfalz",
+      "name": "Regierungsbezirk Oberpfalz",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horní Falc",
+        "de": "Oberpfalz",
+        "en": "Upper Palatinate",
+        "es": "Alto Palatinado",
+        "fr": "Haut-Palatinat",
+        "it": "Alto Palatinato",
+        "nl": "Opper-Palts"
+      },
+      "aliases": [
+        "Oberpfalz",
+        "Upper Palatinate",
+        "Horní Falc",
+        "Alto Palatinado",
+        "Haut-Palatinat",
+        "Alto Palatinato",
+        "Opper-Palts",
+        "Regierungsbezirk Oberpfalz"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          11.5,
+          48.9,
+          13.9,
+          50.7
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek severovýchodního Bavorska; 9 688 km² a přibližně 1,1 milionu obyvatel. Zahrnuje sedm okresů, tři samostatná města Regensburg, Amberg a Weiden i 223 obcí. Regensburg je historické centrum s UNESCO starým městem a římskými kořeny; nad Dunajem u Donaustaufu stojí neoklasicistní Walhalla. Severovýchod charakterizují žulové lesy Oberpfälzer Wald, rybníky kolem Tirschenreuthu („Land der 1000 Teiche“), Zoigl a české pohraničí. Amberg uchovává středověké centrum a hornické dědictví. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí. Mapový střed 49.02,12.10 zoom 8. Hero fotografie Walhalla Luftaufnahme (2020).jpg, HaSe, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.regierung.oberpfalz.bayern.de/regierungsbezirk/index.html ; https://www.regierung.oberpfalz.bayern.de/regierungsbezirk/statistische_daten/index.html ; https://www.oberpfalz.de/region/ ; https://www.regierung.oberpfalz.bayern.de/regierungsbezirk/kultur_tourismus_freizeit/r/index.html ; https://commons.wikimedia.org/wiki/File:Walhalla_Luftaufnahme_(2020).jpg",
+      "created_from": "SEO_SEQUENCE item 1004; seven-language Upper Palatinate regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberpfalz",
+      "source_file": "seo-pages/places/germany/oberpfalz.js"
+    },
+    {
+      "id": "de-oberfranken",
+      "name": "Regierungsbezirk Oberfranken",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Horní Franky",
+        "de": "Oberfranken",
+        "en": "Upper Franconia",
+        "es": "Alta Franconia",
+        "fr": "Haute-Franconie",
+        "it": "Alta Franconia",
+        "nl": "Opper-Franken"
+      },
+      "aliases": [
+        "Oberfranken",
+        "Upper Franconia",
+        "Horní Franky",
+        "Alta Franconia",
+        "Haute-Franconie",
+        "Opper-Franken",
+        "Regierungsbezirk Oberfranken"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          10.4,
+          49.7,
+          12.3,
+          50.7
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek severního Bavorska; přibližně 7 200 km² a 1,1 milionu obyvatel. Zahrnuje 9 okresů, 4 samostatná města Bamberg, Bayreuth, Coburg a Hof a 210 obcí. Bamberg má historické centrum UNESCO z roku 1993; Bayreuth je známý Markraběcí operou UNESCO a Wagnerovým festivalem; Coburg uchovává vévodské dědictví a pevnost Veste Coburg. Krajinu tvoří Fichtelgebirge, Frankenwald, Fränkische Schweiz, Obermain a říční údolí. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí. Mapový střed 50.05, 11.35, zoom 8. Hero fotografie Bamberg - Altes Rathaus - Panorama (tone-mapping).jpg, Guido Radig, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.bezirk-oberfranken.de/bezirk/ueber-den-bezirk/einwohner-kommunen-und-geografie/ ; https://www.regierung.oberfranken.bayern.de/regierungsbezirk_oberfranken/landkreise_kreisfreie_staedte/ ; https://regierung.oberfranken.bayern.de/regierungsbezirk_oberfranken/index.html ; https://commons.wikimedia.org/wiki/File:Bamberg_-_Altes_Rathaus_-_Panorama_(tone-mapping).jpg",
+      "created_from": "SEO_SEQUENCE item 1005; seven-language Upper Franconia regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberfranken",
+      "source_file": "seo-pages/places/germany/oberfranken.js"
+    },
+    {
+      "id": "de-mittelfranken",
+      "name": "Regierungsbezirk Mittelfranken",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Střední Franky",
+        "de": "Mittelfranken",
+        "en": "Middle Franconia",
+        "es": "Franconia Media",
+        "fr": "Franconie moyenne",
+        "it": "Media Franconia",
+        "nl": "Midden-Franken"
+      },
+      "aliases": [
+        "Mittelfranken",
+        "Middle Franconia",
+        "Střední Franky",
+        "Franconia Media",
+        "Franconie moyenne",
+        "Media Franconia",
+        "Midden-Franken",
+        "Regierungsbezirk Mittelfranken"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          9.5,
+          48.8,
+          11.8,
+          50
+        ]
+      },
+      "editorial_notes": "Administrativní vládní okrsek severozápadního Bavorska, jehož hlavním městským centrem je Norimberk. Výrazné destinace: Norimberk s císařským hradem a historickým centrem; Rothenburg ob der Tauber a Dinkelsbühl s dochovanými středověkými ulicemi a hradbami; univerzitní Erlangen; rezidenční Ansbach; Fränkisches Seenland a údolí Altmühlu. Regionální rozcestník, nikoli tvrzení o úplném mapovém pokrytí POI. Mapový střed 49.45, 11.05, zoom 8. Hero fotografie Nuernberg Panorama Nuremberg.jpg, Philipp Guttmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.statistik.bayern.de/ ; https://www.nuernberg.de/internet/tourismus/ ; https://www.rothenburg.de/ ; https://www.fraenkisches-seenland.de/ ; https://commons.wikimedia.org/wiki/File:Nuernberg_Panorama_Nuremberg.jpg",
+      "created_from": "SEO_SEQUENCE item 1006; seven-language Middle Franconia regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mittelfranken",
+      "source_file": "seo-pages/places/germany/mittelfranken.js"
+    },
+    {
+      "id": "de-unterfranken",
+      "name": "Regierungsbezirk Unterfranken",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolní Franky",
+        "de": "Unterfranken",
+        "en": "Lower Franconia",
+        "es": "Franconia Baja",
+        "fr": "Basse-Franconie",
+        "it": "Bassa Franconia",
+        "nl": "Neder-Franken"
+      },
+      "aliases": [
+        "Unterfranken",
+        "Lower Franconia",
+        "Dolní Franky",
+        "Franconia Baja",
+        "Basse-Franconie",
+        "Bassa Franconia",
+        "Neder-Franken",
+        "Regierungsbezirk Unterfranken"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          8.9,
+          49.5,
+          10.8,
+          50.7
+        ]
+      },
+      "editorial_notes": "Unterfranken, nordwestlicher bayerischer Regierungsbezirk mit rund 8.530 km² und 1,3 Millionen Einwohnern, neun Landkreisen und den kreisfreien Städten Würzburg, Aschaffenburg und Schweinfurt. Charakter prägen Main und Flusstäler, Weinlagen des Fränkischen Weinlands, Würzburgs Residenz und Hofgarten (UNESCO), Bad Kissingen als Teil der Great Spa Towns of Europe, Aschaffenburg mit Schloss Johannisburg und Pompejanum, das Fachwerkstädtchen Miltenberg sowie Spessart, Rhön, Steigerwald, Odenwald und Haßberge. Regionale Übersichtsseite, keine Behauptung vollständiger POI-Abdeckung. Kartenmittelpunkt 49.75, 9.85, Zoom 8. Foto: Residenz und Hofgarten Würzburg.jpg, Weinig1, Wikimedia Commons, CC BY-SA 4.0. Quellen: Regierung von Unterfranken, Tourismusseite Unterfranken, FrankenTourismus Würzburg, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1007; seven-language Lower Franconia regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/unterfranken",
+      "source_file": "seo-pages/places/germany/unterfranken.js"
+    },
+    {
+      "id": "de-schwaben",
+      "name": "Regierungsbezirk Schwaben",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Švábsko",
+        "de": "Schwaben",
+        "en": "Swabia",
+        "es": "Suabia",
+        "fr": "Souabe",
+        "it": "Svevia",
+        "nl": "Zwaben"
+      },
+      "aliases": [
+        "Schwaben",
+        "Swabia",
+        "Suabia",
+        "Souabe",
+        "Svevia",
+        "Zwaben",
+        "Regierungsbezirk Schwaben",
+        "Bayerisch-Schwaben"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          9.5,
+          47.25,
+          12.2,
+          49.8
+        ]
+      },
+      "editorial_notes": "Bayerischer Regierungsbezirk im Südwesten mit rund 9.992 km² und etwa 1,93 Millionen Einwohnern (2024); zehn Landkreise und vier kreisfreie Städte Augsburg, Kaufbeuren, Kempten und Memmingen. Augsburg ist das urbane Zentrum und besitzt ein seit 2019 UNESCO-gelistetes historisches Wassermanagement-System aus Kanälen, Wassertürmen, Brunnen und technischen Anlagen. Im Norden liegt das Ries mit seiner Meteoriteneinschlagstruktur und Nördlingens begehbarer mittelalterlicher Stadtmauer; die Donau durchzieht die nördlichen Landschaften. Südlich prägen Lech und Iller, Voralpenland, Seen und Allgäu den Bezirk. Füssen, Kempten, Oberstdorf, Lindau am Bodensee und weitere Orte zeigen die Vielfalt zwischen Stadtgeschichte und Alpenlandschaft. Regionale Übersichtsseite, keine Behauptung vollständiger POI-Abdeckung. Kartenmittelpunkt 48.37, 10.90, Zoom 8. Hero-Foto Wassertürme am Roten Tor in Augsburg, Regio Augsburg Tourismus GmbH, Fotograf Christine Pemsl, VRT Wikimedia freier Nutzung. Quellen: Regierung von Schwaben https://www.regierung.schwaben.bayern.de/regierungsbezirk/ ; https://www.bezirk-schwaben.de/bezirk/bezirk-schwaben-was-ist-das/gebiet-und-behoerde ; https://www.bayerisch-schwaben.de/region-highlights/region-naturraeume ; https://erlebe.bayern/guide/allgaeu-bayerisch-schwaben ; https://commons.wikimedia.org/wiki/File:Wassert%C3%BCrme3,_Foto_Christine_Pemsl.jpg",
+      "created_from": "SEO_SEQUENCE item 1008; seven-language Swabia regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwaben",
+      "source_file": "seo-pages/places/germany/schwaben.js"
+    },
+    {
+      "id": "de-baden-wuerttemberg",
+      "name": "Baden-Württemberg",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bádensko-Württembersko",
+        "de": "Baden-Württemberg",
+        "en": "Baden-Württemberg",
+        "es": "Baden-Württemberg",
+        "fr": "Bade-Wurtemberg",
+        "it": "Baden-Württemberg",
+        "nl": "Baden-Württemberg"
+      },
+      "aliases": [
+        "Baden-Württemberg",
+        "Baden-Wuerttemberg"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          7.5,
+          47.5,
+          10.5,
+          49.8
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země jihozápadního Německa, zahrnující metropolitní Stuttgart a Karlsruhe, historická města Heidelberg a Freiburg, Schwarzwald, Švábskou Albu, údolí Neckaru, Hohenlohe, Oberschwaben a Bodamské jezero. Stránka používá geografické a kulturní oblasti jako orientační rámec, nikoli jako správní členění.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/baden-wuerttemberg",
+      "source_file": "seo-pages/places/germany/baden-wuerttemberg.js"
+    }
+  ]
+}

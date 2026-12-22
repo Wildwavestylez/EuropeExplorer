@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-seefeld-in-tirol",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnachklamm",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnachklamm",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnach Gorge",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubai Valley",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Garganta de Partnach",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Valle de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Gorge de la Partnach",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Vallée de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Gola della Partnach",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Valle dello Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-partnachklamm",
+        "name": "Partnachklamm",
+        "route": "/places/germany/partnachklamm",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

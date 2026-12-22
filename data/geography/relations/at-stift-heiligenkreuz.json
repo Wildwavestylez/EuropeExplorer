@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-stift-heiligenkreuz",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-baden",
+        "name": "Baden",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Hrad Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      }
+    ],
+    "de": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Wien",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Burg Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      }
+    ],
+    "en": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Liechtenstein Castle",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      }
+    ],
+    "es": [
+      {
+        "id": "at-baden",
+        "name": "Baden bei Viena",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Castillo de Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-baden",
+        "name": "Baden près de Vienne",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Château de Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      }
+    ],
+    "it": [
+      {
+        "id": "at-baden",
+        "name": "Baden presso Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Castello di Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-baden",
+        "name": "Baden bij Wenen",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Kasteel Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      }
+    ]
+  }
+}

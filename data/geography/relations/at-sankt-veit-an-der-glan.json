@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-sankt-veit-an-der-glan",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-althofen",
+        "name": "Althofen",
+        "route": "/places/austria/althofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-saualpe",
+        "name": "Saualpe",
+        "route": "/places/austria/saualpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-althofen",
+        "name": "Althofen",
+        "route": "/places/austria/althofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-saualpe",
+        "name": "Saualpe",
+        "route": "/places/austria/saualpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-althofen",
+        "name": "Althofen",
+        "route": "/places/austria/althofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lake Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-saualpe",
+        "name": "Saualpe",
+        "route": "/places/austria/saualpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-althofen",
+        "name": "Althofen",
+        "route": "/places/austria/althofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-saualpe",
+        "name": "Saualpe",
+        "route": "/places/austria/saualpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-althofen",
+        "name": "Althofen",
+        "route": "/places/austria/althofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lac Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-saualpe",
+        "name": "Saualpe",
+        "route": "/places/austria/saualpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-althofen",
+        "name": "Althofen",
+        "route": "/places/austria/althofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-saualpe",
+        "name": "Saualpe",
+        "route": "/places/austria/saualpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-althofen",
+        "name": "Althofen",
+        "route": "/places/austria/althofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-friesach",
+        "name": "Friesach",
+        "route": "/places/austria/friesach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-saualpe",
+        "name": "Saualpe",
+        "route": "/places/austria/saualpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      }
+    ]
+  }
+}

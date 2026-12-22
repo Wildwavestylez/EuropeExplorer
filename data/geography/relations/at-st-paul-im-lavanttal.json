@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-st-paul-im-lavanttal",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-koralpe",
+        "name": "Koralpe",
+        "route": "/places/austria/koralpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "de": [
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-koralpe",
+        "name": "Koralpe",
+        "route": "/places/austria/koralpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "en": [
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-koralpe",
+        "name": "Koralpe",
+        "route": "/places/austria/koralpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "es": [
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-koralpe",
+        "name": "Koralpe",
+        "route": "/places/austria/koralpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-koralpe",
+        "name": "Koralpe",
+        "route": "/places/austria/koralpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "it": [
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-koralpe",
+        "name": "Koralpe",
+        "route": "/places/austria/koralpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-koralpe",
+        "name": "Koralpe",
+        "route": "/places/austria/koralpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ]
+  }
+}

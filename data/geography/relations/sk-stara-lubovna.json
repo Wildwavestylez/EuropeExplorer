@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-stara-lubovna",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-pieniny-prielom-dunajca",
+        "name": "Pieniny a Prielom Dunajca",
+        "route": "/places/slovakia/pieniny-prielom-dunajca",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-cerveny-klastor",
+        "name": "Červený kláštor",
+        "route": "/places/slovakia/cerveny-klastor",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Belianská jeskyně",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-pieniny-prielom-dunajca",
+        "name": "Pieninen und Dunajec-Durchbruch",
+        "route": "/places/slovakia/pieniny-prielom-dunajca",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-cerveny-klastor",
+        "name": "Rotes Kloster Červený Kláštor",
+        "route": "/places/slovakia/cerveny-klastor",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Belaer Tropfsteinhöhle",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-pieniny-prielom-dunajca",
+        "name": "Pieniny and the Dunajec Gorge",
+        "route": "/places/slovakia/pieniny-prielom-dunajca",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-cerveny-klastor",
+        "name": "Červený Kláštor Monastery",
+        "route": "/places/slovakia/cerveny-klastor",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Belianska Cave",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-pieniny-prielom-dunajca",
+        "name": "Pieniny y el desfiladero del Dunajec",
+        "route": "/places/slovakia/pieniny-prielom-dunajca",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-cerveny-klastor",
+        "name": "Monasterio de Červený Kláštor",
+        "route": "/places/slovakia/cerveny-klastor",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Cueva de Belianska",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-pieniny-prielom-dunajca",
+        "name": "Pieniny et les gorges du Dunajec",
+        "route": "/places/slovakia/pieniny-prielom-dunajca",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-cerveny-klastor",
+        "name": "Monastère de Červený Kláštor",
+        "route": "/places/slovakia/cerveny-klastor",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Grotte de Belianska",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-pieniny-prielom-dunajca",
+        "name": "Pieniny e gola del Dunajec",
+        "route": "/places/slovakia/pieniny-prielom-dunajca",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-cerveny-klastor",
+        "name": "Monastero di Červený Kláštor",
+        "route": "/places/slovakia/cerveny-klastor",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Grotta di Belianska",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-pieniny-prielom-dunajca",
+        "name": "Pieniny en de Dunajec-kloof",
+        "route": "/places/slovakia/pieniny-prielom-dunajca",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-cerveny-klastor",
+        "name": "Klooster Červený Kláštor",
+        "route": "/places/slovakia/cerveny-klastor",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Belianska-grot",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 29
+      }
+    ]
+  }
+}

@@ -1,0 +1,313 @@
+name: Validate Europe Explorer
+# Workflow changes are validated against the selector, Pages runtime smoke test, and production build.
+on:
+  push:
+    branches: [main, 'feature/**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      build_artifact: ${{ steps.plan.outputs.run_build }}
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Select tests affected by this change
+        id: plan
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          PULL_REQUEST_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+          HEAD_COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
+          GITHUB_REF: ${{ github.ref }}
+        run: |
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            node scripts/testing/select-tests.mjs "$PULL_REQUEST_BASE_SHA" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
+          elif [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "workflow_dispatch" ] || { [ "$EVENT_NAME" = "push" ] && [ "$GITHUB_REF" = "refs/heads/main" ] && { [ -z "$PUSH_BEFORE" ] || [ "$PUSH_BEFORE" = "0000000000000000000000000000000000000000" ]; }; }; then
+            {
+              echo "test_files="
+              echo "contract_slugs="
+              echo "run_spatial=true"
+              echo "run_spatial_tests=true"
+              echo "run_full_geography=true"
+              echo "run_build=true"
+              echo "skip_application_checks=false"
+              echo "reasons=scheduled, manually requested, or initial main-branch audit"
+            } >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT_NAME" = "push" ] && [ "$GITHUB_REF" != "refs/heads/main" ] && { [ -z "$PUSH_BEFORE" ] || [ "$PUSH_BEFORE" = "0000000000000000000000000000000000000000" ]; }; then
+            git fetch origin main
+            BASE_SHA="$(git merge-base origin/main "$HEAD_SHA")"
+            node scripts/testing/select-tests.mjs "$BASE_SHA" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
+          else
+            node scripts/testing/select-tests.mjs "$PUSH_BEFORE" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
+          fi
+          if [ "$EVENT_NAME" = "push" ] && [ "$GITHUB_REF" = "refs/heads/main" ] && [[ "$HEAD_COMMIT_MESSAGE" == *"Regenerate global nearest-eight network"* ]]; then
+            {
+              echo "run_spatial=true"
+              echo "run_spatial_tests=true"
+              echo "run_build=true"
+              echo "skip_application_checks=false"
+              echo "reasons=explicit global nearest-eight regeneration from current spatial shards; run network integrity checks and production build without unrelated full editorial audit"
+            } >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Regenerate sitemap from current destination registry
+        run: node scripts/generate-sitemap.mjs
+
+      - name: Validate sitemap XML and production URLs
+        if: steps.plan.outputs.run_build == 'true' || steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != ''
+        run: node scripts/generate-sitemap.mjs --check
+
+      - name: Install dependencies
+        if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != '' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_build == 'true'
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --before=2026-12-10T00:00:00Z
+          fi
+
+      - name: Synchronize spatial shards with destination registry
+        id: sync
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'
+          import { execFileSync } from 'node:child_process'
+
+          const read = path => JSON.parse(fs.readFileSync(path, 'utf8'))
+          const setIncremental = value => fs.appendFileSync(process.env.GITHUB_OUTPUT, 'incremental=' + value + '\n')
+          const registry = read('data/geography/registry.json')
+          const spatial = read('data/geography/spatial/manifest.json')
+          const sourceIndex = read('data/geography/spatial/source-index/manifest.json')
+          const eligible = registry.destinations.filter(destination =>
+            destination.record_status === 'active'
+            && ['source_implemented', 'published'].includes(destination.publication_status)
+            && destination.discovery_scope !== 'local_cluster'
+          )
+
+          if (process.env.GITHUB_EVENT_NAME === 'push' && process.env.GITHUB_REF !== 'refs/heads/main') {
+            console.log('Rebuilding all generated geography data on the feature branch before validation.')
+            execFileSync('npm', ['run', 'geography:spatial:build'], {stdio: 'inherit'})
+            execFileSync('npm', ['run', 'geography:source-index:build'], {stdio: 'inherit'})
+            execFileSync('npm', ['run', 'geography:generate'], {stdio: 'inherit'})
+            setIncremental('false')
+            process.exit(0)
+          }
+
+          if (
+            spatial.source_registry_version === registry.registry_version
+            && sourceIndex.source_registry_version === registry.registry_version
+            && spatial.destination_count === eligible.length
+            && sourceIndex.source_count === eligible.length
+          ) {
+            console.log('Spatial and source-index manifests already match the registry.')
+            setIncremental('false')
+            process.exit(0)
+          }
+
+          const missing = eligible.filter(destination => {
+            const cellId = (Math.floor(destination.coordinates.lat + 90)) + '-' + (Math.floor(destination.coordinates.lon + 180))
+            const cell = spatial.cells.find(item => item.id === cellId)
+            if (!cell) return true
+            const shard = read(cell.file)
+            return !shard.destinations.some(item => item.id === destination.id)
+          })
+
+          const isSingleAdd = missing.length === 1
+            && spatial.source_registry_version === registry.registry_version - 1
+            && sourceIndex.source_registry_version === registry.registry_version - 1
+            && spatial.destination_count === eligible.length - 1
+            && sourceIndex.source_count === eligible.length - 1
+
+          if (!isSingleAdd) {
+            console.log(
+              'The spatial baseline is not immediately before a single addition. '
+              + 'Running the approved full spatial and source-index rebuild.'
+            )
+            execFileSync('npm', ['run', 'geography:spatial:build'], {stdio: 'inherit'})
+            execFileSync('npm', ['run', 'geography:source-index:build'], {stdio: 'inherit'})
+            setIncremental('false')
+            process.exit(0)
+          }
+
+          console.log('Incrementally integrating ' + missing[0].id + ' into the spatial network.')
+          execFileSync('node', ['scripts/geography/generate-relations.mjs', '--add', missing[0].id], {stdio: 'inherit'})
+          setIncremental('true')
+          NODE
+
+      - name: Verify spatial and source-index shard data
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: npm run geography:spatial:check && npm run geography:source-index:check
+
+      - name: Regenerate full nearest-eight network from spatial shards
+        if: (steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')) && steps.sync.outputs.incremental != 'true'
+        run: npm run geography:generate
+
+      - name: Generate isolated local landmark nearest-eight graph
+        if: steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: npm run geography:local:generate
+
+      - name: Test spatial-shard migration and incremental updates
+        if: steps.plan.outputs.run_spatial == 'true' && steps.plan.outputs.run_spatial_tests == 'true' && steps.plan.outputs.run_full_geography != 'true'
+        run: >
+          node --test
+          tests/geography/spatial-shards.test.mjs
+          tests/geography/build-spatial-shards.test.mjs
+          tests/geography/find-nearest-spatial.test.mjs
+          tests/geography/build-source-index.test.mjs
+          tests/geography/source-index-data-parity.test.mjs
+          tests/geography/litomysl-spatial-parity.test.mjs
+          tests/geography/plan-incremental-update.test.mjs
+          tests/geography/real-data-incremental-plan.test.mjs
+          tests/geography/write-incremental-plan.test.mjs
+          tests/geography/spatial-full-generation.test.mjs
+
+      - name: Generate destination photo index before geography audit
+        if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: npm run geography:photos:generate
+
+      - name: Run complete geography audit
+        # Full editorial audit is reserved for scheduled/manual runs or explicit selector decisions.
+        if: steps.plan.outputs.run_full_geography == 'true'
+        run: npm run test:geography
+
+      - name: Run only tests selected by changed dependencies
+        if: steps.plan.outputs.run_full_geography != 'true' && steps.plan.outputs.test_files != ''
+        env:
+          EE_CONTRACT_SLUGS: ${{ steps.plan.outputs.contract_slugs }}
+          SELECTED_TEST_FILES: ${{ steps.plan.outputs.test_files }}
+        run: |
+          node --test $SELECTED_TEST_FILES
+
+      - name: Build production application
+        if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: npm run build
+
+      - name: Upload production build artifact
+        if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        uses: actions/upload-artifact@v4
+        with:
+          name: europe-explorer-dist
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+
+      - name: Verify generated destination and SEO map data
+        if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: npm run geography:photos:check && npm run geography:seo-map:check
+
+      - name: Commit generated geography shards
+        if: ((steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.run_build == 'true') && github.event_name != 'pull_request') || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/geography/relations/ data/geography/spatial/ data/geography/local-relations/ data/geography/destination-photos.json functions/_lib/relations-loader.js
+          git add seo-pages/_lib/local-relations-loader.js
+          git add public/sitemap.xml
+          git add package-lock.json
+          if git diff --cached --quiet; then
+            echo "Generated geography shards already match the committed files."
+          else
+            git commit -m "Regenerate generated geography discovery shards"
+            # Build/prebuild steps may leave tracked generated outputs dirty; clean the
+            # runner workspace so the generated commit can be rebased and pushed safely.
+            git reset --hard HEAD
+            # The branch may advance while geography generation runs. Rebase the
+            # generated commit onto the latest branch before pushing, retrying
+            # if another concurrent commit wins the race.
+            for attempt in 1 2 3; do
+              git fetch origin "${GITHUB_REF_NAME}"
+              if ! git rebase "origin/${GITHUB_REF_NAME}"; then
+                echo "::error::Generated geography changes conflict with newer branch content."
+                exit 1
+              fi
+              if git push origin HEAD:"${GITHUB_REF_NAME}"; then
+                exit 0
+              fi
+              echo "Push attempt ${attempt} lost a branch-update race; retrying."
+            done
+            echo "::error::Could not push generated geography changes after three attempts."
+            exit 1
+          fi
+
+      - name: Verify local landmark relation artifacts are committed
+        if: steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: git diff --exit-code -- data/geography/local-relations seo-pages/_lib/local-relations-loader.js
+
+      - name: Verify generated network is committed
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: git diff --exit-code -- data/geography/relations.json data/geography/relations-data.js data/geography/relations functions/_lib/relations-loader.js
+
+
+  deploy:
+    name: Deploy production to Cloudflare Pages
+    runs-on: ubuntu-latest
+    needs: build
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    timeout-minutes: 15
+    steps:
+      - name: Checkout latest main (including generated geography shards)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Download production build artifact
+        if: needs.build.outputs.build_artifact == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: europe-explorer-dist
+          path: dist
+
+      - name: Install dependencies
+        if: needs.build.outputs.build_artifact != 'true'
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --before=2026-12-10T00:00:00Z
+          fi
+
+      - name: Build production application
+        if: needs.build.outputs.build_artifact != 'true'
+        run: npm run build
+
+      - name: Deploy to Cloudflare Pages via Wrangler
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::Cloudflare direct deployment skipped: add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID as GitHub Actions secrets."
+            exit 0
+          fi
+          npx --yes wrangler@4 pages deploy dist --project-name=europe-explorer --branch=main
+
+      - name: Notify IndexNow about newly published destination URLs
+        env:
+          INDEXNOW_BASE_SHA: ${{ github.event.before }}
+        run: npm run indexnow:submit

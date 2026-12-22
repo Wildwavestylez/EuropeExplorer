@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-trebic",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Groß Meseritsch",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Mährisch-Budwitz",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Namiest an der Oslawa",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Iglau",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-telc",
+        "name": "Teltsch",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Datschitz",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Mährisch Kromau",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ]
+  }
+}

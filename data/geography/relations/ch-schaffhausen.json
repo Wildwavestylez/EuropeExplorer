@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-schaffhausen",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zúrich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthour",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovie)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zurich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zurigo",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "ch-lenzburg",
+        "name": "Lenzburg",
+        "route": "/places/switzerland/lenzburg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      }
+    ]
+  }
+}

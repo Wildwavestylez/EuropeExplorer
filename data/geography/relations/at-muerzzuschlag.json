@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-muerzzuschlag",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringská železnice – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Raxalpe",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-vorau",
+        "name": "Vorau",
+        "route": "/places/austria/vorau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-birkfeld",
+        "name": "Birkfeld",
+        "route": "/places/austria/birkfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mariazell",
+        "name": "Mariazell",
+        "route": "/places/austria/mariazell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringbahn – UNESCO-Welterbe",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Raxalpe",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-vorau",
+        "name": "Vorau",
+        "route": "/places/austria/vorau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-birkfeld",
+        "name": "Birkfeld",
+        "route": "/places/austria/birkfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mariazell",
+        "name": "Mariazell",
+        "route": "/places/austria/mariazell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmering Railway – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Rax Alps",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-vorau",
+        "name": "Vorau",
+        "route": "/places/austria/vorau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-birkfeld",
+        "name": "Birkfeld",
+        "route": "/places/austria/birkfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mariazell",
+        "name": "Mariazell",
+        "route": "/places/austria/mariazell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Ferrocarril de Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Macizo del Rax",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-vorau",
+        "name": "Vorau",
+        "route": "/places/austria/vorau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-birkfeld",
+        "name": "Birkfeld",
+        "route": "/places/austria/birkfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mariazell",
+        "name": "Mariazell",
+        "route": "/places/austria/mariazell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Chemin de fer de Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Massif du Rax",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-vorau",
+        "name": "Vorau",
+        "route": "/places/austria/vorau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-birkfeld",
+        "name": "Birkfeld",
+        "route": "/places/austria/birkfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mariazell",
+        "name": "Mariazell",
+        "route": "/places/austria/mariazell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Ferrovia del Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Massiccio del Rax",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-vorau",
+        "name": "Vorau",
+        "route": "/places/austria/vorau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-birkfeld",
+        "name": "Birkfeld",
+        "route": "/places/austria/birkfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mariazell",
+        "name": "Mariazell",
+        "route": "/places/austria/mariazell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringspoorweg – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Raxmassief",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-vorau",
+        "name": "Vorau",
+        "route": "/places/austria/vorau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-birkfeld",
+        "name": "Birkfeld",
+        "route": "/places/austria/birkfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-mariazell",
+        "name": "Mariazell",
+        "route": "/places/austria/mariazell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}

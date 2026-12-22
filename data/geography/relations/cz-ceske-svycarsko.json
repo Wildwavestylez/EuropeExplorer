@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-ceske-svycarsko",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Prebischtor",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Herrnskretschen",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-decin",
+        "name": "Tetschen",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburg",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Haida",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Warnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Böhmisch Leipa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

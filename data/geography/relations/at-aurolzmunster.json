@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-aurolzmunster",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-ried-im-innkreis",
+        "name": "Ried im Innkreis",
+        "route": "/places/austria/ried-im-innkreis",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-obernberg-am-inn",
+        "name": "Obernberg am Inn",
+        "route": "/places/austria/obernberg-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Klášter Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-bad-fuessing",
+        "name": "Bad Füssing",
+        "route": "/places/germany/bad-fuessing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-andorf",
+        "name": "Andorf",
+        "route": "/places/austria/andorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Schloss Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "de": [
+      {
+        "id": "at-ried-im-innkreis",
+        "name": "Ried im Innkreis",
+        "route": "/places/austria/ried-im-innkreis",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-obernberg-am-inn",
+        "name": "Obernberg am Inn",
+        "route": "/places/austria/obernberg-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Stift Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-bad-fuessing",
+        "name": "Bad Füssing",
+        "route": "/places/germany/bad-fuessing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-andorf",
+        "name": "Andorf",
+        "route": "/places/austria/andorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Schloss Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "en": [
+      {
+        "id": "at-ried-im-innkreis",
+        "name": "Ried im Innkreis",
+        "route": "/places/austria/ried-im-innkreis",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-obernberg-am-inn",
+        "name": "Obernberg am Inn",
+        "route": "/places/austria/obernberg-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Reichersberg Abbey",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-bad-fuessing",
+        "name": "Bad Füssing",
+        "route": "/places/germany/bad-fuessing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-andorf",
+        "name": "Andorf",
+        "route": "/places/austria/andorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Aistersheim Castle",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "es": [
+      {
+        "id": "at-ried-im-innkreis",
+        "name": "Ried im Innkreis",
+        "route": "/places/austria/ried-im-innkreis",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-obernberg-am-inn",
+        "name": "Obernberg am Inn",
+        "route": "/places/austria/obernberg-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abadía de Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-bad-fuessing",
+        "name": "Bad Füssing",
+        "route": "/places/germany/bad-fuessing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-andorf",
+        "name": "Andorf",
+        "route": "/places/austria/andorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Castillo de Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-ried-im-innkreis",
+        "name": "Ried im Innkreis",
+        "route": "/places/austria/ried-im-innkreis",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-obernberg-am-inn",
+        "name": "Obernberg am Inn",
+        "route": "/places/austria/obernberg-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abbaye de Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-bad-fuessing",
+        "name": "Bad Füssing",
+        "route": "/places/germany/bad-fuessing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-andorf",
+        "name": "Andorf",
+        "route": "/places/austria/andorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Château d’Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "it": [
+      {
+        "id": "at-ried-im-innkreis",
+        "name": "Ried im Innkreis",
+        "route": "/places/austria/ried-im-innkreis",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-obernberg-am-inn",
+        "name": "Obernberg am Inn",
+        "route": "/places/austria/obernberg-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abbazia di Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-bad-fuessing",
+        "name": "Bad Füssing",
+        "route": "/places/germany/bad-fuessing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-andorf",
+        "name": "Andorf",
+        "route": "/places/austria/andorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Castello di Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-ried-im-innkreis",
+        "name": "Ried im Innkreis",
+        "route": "/places/austria/ried-im-innkreis",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-obernberg-am-inn",
+        "name": "Obernberg am Inn",
+        "route": "/places/austria/obernberg-am-inn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-stift-reichersberg",
+        "name": "Abdij Reichersberg",
+        "route": "/places/austria/stift-reichersberg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-bad-fuessing",
+        "name": "Bad Füssing",
+        "route": "/places/germany/bad-fuessing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-andorf",
+        "name": "Andorf",
+        "route": "/places/austria/andorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-altheim",
+        "name": "Altheim",
+        "route": "/places/austria/altheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Kasteel Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ]
+  }
+}

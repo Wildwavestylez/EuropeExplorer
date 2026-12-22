@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-moerbisch-am-see",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-sankt-margarethen-im-burgenland",
+        "name": "Sankt Margarethen im Burgenland",
+        "route": "/places/austria/sankt-margarethen-im-burgenland",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "de": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-sankt-margarethen-im-burgenland",
+        "name": "Sankt Margarethen im Burgenland",
+        "route": "/places/austria/sankt-margarethen-im-burgenland",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "en": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-sankt-margarethen-im-burgenland",
+        "name": "Sankt Margarethen im Burgenland",
+        "route": "/places/austria/sankt-margarethen-im-burgenland",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "es": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-sankt-margarethen-im-burgenland",
+        "name": "Sankt Margarethen im Burgenland",
+        "route": "/places/austria/sankt-margarethen-im-burgenland",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-sankt-margarethen-im-burgenland",
+        "name": "Sankt Margarethen im Burgenland",
+        "route": "/places/austria/sankt-margarethen-im-burgenland",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "it": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-sankt-margarethen-im-burgenland",
+        "name": "Sankt Margarethen im Burgenland",
+        "route": "/places/austria/sankt-margarethen-im-burgenland",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-sankt-margarethen-im-burgenland",
+        "name": "Sankt Margarethen im Burgenland",
+        "route": "/places/austria/sankt-margarethen-im-burgenland",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ]
+  }
+}

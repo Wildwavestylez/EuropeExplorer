@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-hrad-beckov",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Hrad Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Hrad Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Neustadt an der Waag",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Burg Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Burg Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trentschin",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piestany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Stausee Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Čachtice Castle",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Tematín Castle",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Sĺňava Reservoir",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Castillo de Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Castillo de Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Embalse de Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Château de Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Château de Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Réservoir de Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Castello di Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Castello di Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Bacino di Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Kasteel Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Kasteel Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Stuwmeer Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      }
+    ]
+  }
+}

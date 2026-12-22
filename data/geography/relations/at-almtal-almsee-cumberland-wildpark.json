@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-almtal-almsee-cumberland-wildpark",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Cisterciácký klášter Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Stift Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Schlierbach Abbey",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abadía de Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abbaye de Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abbazia di Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-ebensee-am-traunsee",
+        "name": "Ebensee am Traunsee",
+        "route": "/places/austria/ebensee-am-traunsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-traunkirchen",
+        "name": "Traunkirchen",
+        "route": "/places/austria/traunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-gmunden",
+        "name": "Gmunden",
+        "route": "/places/austria/gmunden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-schlierbach",
+        "name": "Abdij van Schlierbach",
+        "route": "/places/austria/stift-schlierbach",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-laakirchen",
+        "name": "Laakirchen",
+        "route": "/places/austria/laakirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

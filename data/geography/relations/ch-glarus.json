@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-glarus",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee a Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rheinschlucht",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee und Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rheinschlucht",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lake Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Sardona Tectonic Arena",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee and Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rhine Gorge",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arena tectónica de Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee y Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – garganta del Rin",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lac de Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arène tectonique de Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee et Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – gorges du Rhin",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-kloentalersee",
+        "name": "Lago di Klöntal",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Arena tettonica Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee e Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – gola del Reno",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-kloentalersee",
+        "name": "Klöntalersee",
+        "route": "/places/switzerland/kloentalersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-tektonikarena-sardona",
+        "name": "Tektonikarena Sardona",
+        "route": "/places/switzerland/tektonikarena-sardona",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-grosser-mythen",
+        "name": "Grosser Mythen",
+        "route": "/places/switzerland/grosser-mythen",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-caumasee-flims",
+        "name": "Caumasee en Flims",
+        "route": "/places/switzerland/caumasee-flims",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-ruinaulta-rheinschlucht",
+        "name": "Ruinaulta – Rijnkloof",
+        "route": "/places/switzerland/ruinaulta-rheinschlucht",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ]
+  }
+}

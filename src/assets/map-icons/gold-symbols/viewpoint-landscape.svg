@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 270" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer Gold Symbols — Viewpoint and landscape</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".24" stop-color="#ffd83d"/><stop offset=".62" stop-color="#f2a900"/><stop offset="1" stop-color="#a95c00"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe98a"/><stop offset="1" stop-color="#b96b00"/></linearGradient>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2a5875"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7bc4dc"/><stop offset="1" stop-color="#17415d"/></linearGradient>
+</defs>
+<!-- panorama badge -->
+<path d="M128 8C61 8 12 57 12 128c0 67 43 114 116 134 73-20 116-67 116-134C244 57 195 8 128 8z" fill="url(#sky)" stroke="#10243a" stroke-width="8"/>
+<!-- radiant sun -->
+<g fill="url(#gold)" stroke="#10243a" stroke-width="4" stroke-linejoin="round">
+ <path d="M168 17l8 29 20-20-5 31 30-2-24 20 23 19-31-3-3 30-18-23-18 22-2-31-30 4 22-22-23-18 31 1z"/>
+ <circle cx="168" cy="82" r="29"/>
+</g>
+<!-- layered mountains -->
+<path d="M22 151l43-59 24 31 39-59 43 57 24-31 42 61z" fill="url(#stone)" stroke="#10243a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M49 113l16-21 17 22-15-6-8 9zM111 99l17-35 22 34-18-9-10 12zM178 113l17-23 18 27-19-9-8 9z" fill="#fff3c5" stroke="#10243a" stroke-width="3"/>
+<path d="M23 151q48-25 91-4t119 0v34H23z" fill="#b9a33b" stroke="#10243a" stroke-width="4"/>
+<!-- valley river -->
+<path d="M30 174q42-19 72 0t59-1 67 0v37H30z" fill="#285c43" stroke="#10243a" stroke-width="3"/>
+<path d="M174 174q-25 9-17 19t-24 17" fill="none" stroke="url(#water)" stroke-width="10" stroke-linecap="round"/>
+<path d="M178 176q-24 8-14 17t-30 17" fill="none" stroke="#d8f6f1" stroke-width="2"/>
+<!-- distant pines -->
+<g fill="url(#gold)" stroke="#10243a" stroke-width="2.5" stroke-linejoin="round">
+ <path d="M27 169l10-20 11 20h-6l8 12H25l8-12zM55 170l9-18 10 18h-6l8 11H52l8-11zM202 169l10-21 11 21h-6l8 12h-25l8-12zM224 174l8-17 9 17h-5l7 10h-21l7-10z"/>
+</g>
+<!-- lookout stone platform -->
+<path d="M19 207l24-20h170l24 20-19 43H38z" fill="url(#stone)" stroke="#10243a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M34 211h188M43 225h170M53 238h150" fill="none" stroke="#a95c00" stroke-width="3"/>
+<!-- railing -->
+<g fill="none" stroke="#10243a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M39 195v-38M73 195v-38M108 195v-38M143 195v-38M178 195v-38M213 195v-38"/>
+ <path d="M35 162h182M39 177h174" stroke="url(#gold)" stroke-width="8"/>
+</g>
+<g fill="url(#gold)" stroke="#10243a" stroke-width="3">
+ <path d="M31 151h16v9H31zM65 151h16v9H65zM100 151h16v9h-16zM135 151h16v9h-16zM170 151h16v9h-16zM205 151h16v9h-16z"/>
+</g>
+<!-- observation telescope -->
+<g stroke="#10243a" stroke-width="4" stroke-linejoin="round">
+ <path d="M91 125l42-12 8 16-43 13z" fill="url(#gold)"/>
+ <path d="M87 123l10-5 7 19-10 4z" fill="#173c58"/>
+ <path d="M132 113l9-3 8 18-9 4z" fill="url(#stone)"/>
+ <path d="M115 139v31M105 170h21l7 8h-35z" fill="url(#gold)"/>
+</g>
+<!-- information board -->
+<g stroke="#10243a" stroke-width="4" stroke-linejoin="round">
+ <path d="M24 113h42v40H24z" fill="url(#gold)"/>
+ <path d="M31 121l14-10 14 10" fill="none" stroke="#fff0a0" stroke-width="3"/>
+ <path d="M45 153v24M36 177h18" fill="none"/>
+ <path d="M32 133h26M32 140h26" stroke="#10243a" stroke-width="2"/>
+</g>
+<!-- bench -->
+<g stroke="#10243a" stroke-width="4" stroke-linejoin="round" fill="url(#gold)">
+ <path d="M20 197h47v7H20zM23 187h43v7H23zM27 204l-3 15M60 204l4 15"/>
+</g>
+<!-- foreground rocks -->
+<g fill="url(#stone)" stroke="#10243a" stroke-width="4" stroke-linejoin="round">
+ <path d="M14 229l15-18 20 7 10 22-37 8zM196 235l17-23 22 9 8 22-40 8z"/>
+</g>
+</svg>

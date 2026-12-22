@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-dreveny-chram-ladomirova",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-svidnik",
+        "name": "Svidník",
+        "route": "/places/slovakia/svidnik",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-dreveny-chram-bodruzal",
+        "name": "Dřevěný chrám v Bodružalu",
+        "route": "/places/slovakia/dreveny-chram-bodruzal",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-medzilaborce",
+        "name": "Medzilaborce",
+        "route": "/places/slovakia/medzilaborce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-hrad-zborov",
+        "name": "Hrad Zborov",
+        "route": "/places/slovakia/hrad-zborov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Dřevěný kostel v Hervartově",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Kapušiansky hrad",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 38
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-svidnik",
+        "name": "Svidník",
+        "route": "/places/slovakia/svidnik",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-dreveny-chram-bodruzal",
+        "name": "Holzkirche von Bodružal",
+        "route": "/places/slovakia/dreveny-chram-bodruzal",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-medzilaborce",
+        "name": "Medzilaborce",
+        "route": "/places/slovakia/medzilaborce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-hrad-zborov",
+        "name": "Burg Zborov",
+        "route": "/places/slovakia/hrad-zborov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Holzkirche von Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Burg Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 38
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-svidnik",
+        "name": "Svidník",
+        "route": "/places/slovakia/svidnik",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-dreveny-chram-bodruzal",
+        "name": "Wooden Church of Bodružal",
+        "route": "/places/slovakia/dreveny-chram-bodruzal",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-medzilaborce",
+        "name": "Medzilaborce",
+        "route": "/places/slovakia/medzilaborce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-hrad-zborov",
+        "name": "Zborov Castle",
+        "route": "/places/slovakia/hrad-zborov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Wooden Church of St Francis of Assisi in Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Kapušany Castle",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 38
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-svidnik",
+        "name": "Svidník",
+        "route": "/places/slovakia/svidnik",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-dreveny-chram-bodruzal",
+        "name": "Iglesia de madera de Bodružal",
+        "route": "/places/slovakia/dreveny-chram-bodruzal",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-medzilaborce",
+        "name": "Medzilaborce",
+        "route": "/places/slovakia/medzilaborce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-hrad-zborov",
+        "name": "Castillo de Zborov",
+        "route": "/places/slovakia/hrad-zborov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Iglesia de madera de San Francisco de Asís en Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Castillo de Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 38
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-svidnik",
+        "name": "Svidník",
+        "route": "/places/slovakia/svidnik",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-dreveny-chram-bodruzal",
+        "name": "Église en bois de Bodružal",
+        "route": "/places/slovakia/dreveny-chram-bodruzal",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-medzilaborce",
+        "name": "Medzilaborce",
+        "route": "/places/slovakia/medzilaborce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-hrad-zborov",
+        "name": "Château de Zborov",
+        "route": "/places/slovakia/hrad-zborov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Église en bois Saint-François-d’Assise de Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Château de Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 38
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-svidnik",
+        "name": "Svidník",
+        "route": "/places/slovakia/svidnik",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-dreveny-chram-bodruzal",
+        "name": "Chiesa lignea di Bodružal",
+        "route": "/places/slovakia/dreveny-chram-bodruzal",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-medzilaborce",
+        "name": "Medzilaborce",
+        "route": "/places/slovakia/medzilaborce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-hrad-zborov",
+        "name": "Castello di Zborov",
+        "route": "/places/slovakia/hrad-zborov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Chiesa lignea di San Francesco d’Assisi a Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Castello di Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 38
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-svidnik",
+        "name": "Svidník",
+        "route": "/places/slovakia/svidnik",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-dreveny-chram-bodruzal",
+        "name": "Houten kerk van Bodružal",
+        "route": "/places/slovakia/dreveny-chram-bodruzal",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-medzilaborce",
+        "name": "Medzilaborce",
+        "route": "/places/slovakia/medzilaborce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-hrad-zborov",
+        "name": "Kasteel Zborov",
+        "route": "/places/slovakia/hrad-zborov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-dreveny-kostol-hervartov",
+        "name": "Houten kerk van Sint-Franciscus van Assisi in Hervartov",
+        "route": "/places/slovakia/dreveny-kostol-hervartov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kapusiansky-hrad",
+        "name": "Kasteel Kapušany",
+        "route": "/places/slovakia/kapusiansky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 38
+      }
+    ]
+  }
+}

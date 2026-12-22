@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-zlin",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holleschau",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Wisowitz",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kremsier",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Ungarisch Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      }
+    ]
+  }
+}

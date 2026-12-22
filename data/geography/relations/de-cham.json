@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-cham",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bodenmais",
+        "name": "Bodenmais",
+        "route": "/places/germany/bodenmais",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber (Velký Javor)",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "de-straubing",
+        "name": "Straubing",
+        "route": "/places/germany/straubing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-walhalla",
+        "name": "Walhalla",
+        "route": "/places/germany/walhalla",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-schwandorf",
+        "name": "Schwandorf",
+        "route": "/places/germany/schwandorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-domazlice",
+        "name": "Taus",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bodenmais",
+        "name": "Bodenmais",
+        "route": "/places/germany/bodenmais",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "de-straubing",
+        "name": "Straubing",
+        "route": "/places/germany/straubing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-walhalla",
+        "name": "Walhalla",
+        "route": "/places/germany/walhalla",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Bischofteinitz",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-schwandorf",
+        "name": "Schwandorf",
+        "route": "/places/germany/schwandorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Markt Eisenstein",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bodenmais",
+        "name": "Bodenmais",
+        "route": "/places/germany/bodenmais",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "de-straubing",
+        "name": "Straubing",
+        "route": "/places/germany/straubing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-walhalla",
+        "name": "Walhalla",
+        "route": "/places/germany/walhalla",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-schwandorf",
+        "name": "Schwandorf",
+        "route": "/places/germany/schwandorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bodenmais",
+        "name": "Bodenmais",
+        "route": "/places/germany/bodenmais",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "de-straubing",
+        "name": "Straubing",
+        "route": "/places/germany/straubing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-walhalla",
+        "name": "Walhalla",
+        "route": "/places/germany/walhalla",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-schwandorf",
+        "name": "Schwandorf",
+        "route": "/places/germany/schwandorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bodenmais",
+        "name": "Bodenmais",
+        "route": "/places/germany/bodenmais",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "de-straubing",
+        "name": "Straubing",
+        "route": "/places/germany/straubing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-walhalla",
+        "name": "Walhalla",
+        "route": "/places/germany/walhalla",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-schwandorf",
+        "name": "Schwandorf",
+        "route": "/places/germany/schwandorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bodenmais",
+        "name": "Bodenmais",
+        "route": "/places/germany/bodenmais",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "de-straubing",
+        "name": "Straubing",
+        "route": "/places/germany/straubing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-walhalla",
+        "name": "Walhalla",
+        "route": "/places/germany/walhalla",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-schwandorf",
+        "name": "Schwandorf",
+        "route": "/places/germany/schwandorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-bodenmais",
+        "name": "Bodenmais",
+        "route": "/places/germany/bodenmais",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "de-straubing",
+        "name": "Straubing",
+        "route": "/places/germany/straubing",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-walhalla",
+        "name": "Walhalla",
+        "route": "/places/germany/walhalla",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-schwandorf",
+        "name": "Schwandorf",
+        "route": "/places/germany/schwandorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ]
+  }
+}

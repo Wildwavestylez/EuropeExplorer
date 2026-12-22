@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-schrems",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gross-gerungs",
+        "name": "Groß Gerungs",
+        "route": "/places/austria/gross-gerungs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gross-gerungs",
+        "name": "Groß Gerungs",
+        "route": "/places/austria/gross-gerungs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gross-gerungs",
+        "name": "Groß Gerungs",
+        "route": "/places/austria/gross-gerungs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gross-gerungs",
+        "name": "Groß Gerungs",
+        "route": "/places/austria/gross-gerungs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gross-gerungs",
+        "name": "Groß Gerungs",
+        "route": "/places/austria/gross-gerungs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gross-gerungs",
+        "name": "Groß Gerungs",
+        "route": "/places/austria/gross-gerungs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-weitra",
+        "name": "Weitra",
+        "route": "/places/austria/weitra",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-gross-siegharts",
+        "name": "Groß-Siegharts",
+        "route": "/places/austria/gross-siegharts",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gross-gerungs",
+        "name": "Groß Gerungs",
+        "route": "/places/austria/gross-gerungs",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

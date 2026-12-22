@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-feldkirchen-in-kaernten",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiašské jezero a klášter Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 12
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      }
+    ],
+    "de": [
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See und Stift Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 12
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      }
+    ],
+    "en": [
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lake Ossiach and Ossiach Abbey",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 12
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lake Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      }
+    ],
+    "es": [
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago Ossiach y abadía de Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 12
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lac d’Ossiach et abbaye d’Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 12
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lac Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Mont Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      }
+    ],
+    "it": [
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago di Ossiach e abbazia di Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 12
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Lago Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See en abdij van Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 12
+      },
+      {
+        "id": "at-woerthersee",
+        "name": "Wörthersee",
+        "route": "/places/austria/woerthersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-maria-woerth",
+        "name": "Maria Wörth",
+        "route": "/places/austria/maria-woerth",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-maria-saal",
+        "name": "Maria Saal",
+        "route": "/places/austria/maria-saal",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      }
+    ]
+  }
+}

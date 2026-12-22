@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-vlasim",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-ricany",
+        "name": "Říčany",
+        "route": "/places/czechia/ricany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-benesov",
+        "name": "Beneschau",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-votice",
+        "name": "Wotitz",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Seltschan",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-ricany",
+        "name": "Říčany",
+        "route": "/places/czechia/ricany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Swietla an der Sasau",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kuttenberg",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-ricany",
+        "name": "Říčany",
+        "route": "/places/czechia/ricany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-ricany",
+        "name": "Říčany",
+        "route": "/places/czechia/ricany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-ricany",
+        "name": "Říčany",
+        "route": "/places/czechia/ricany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-ricany",
+        "name": "Říčany",
+        "route": "/places/czechia/ricany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-ricany",
+        "name": "Říčany",
+        "route": "/places/czechia/ricany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      }
+    ]
+  }
+}

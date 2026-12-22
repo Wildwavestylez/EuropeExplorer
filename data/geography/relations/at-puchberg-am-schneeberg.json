@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-puchberg-am-schneeberg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Přírodní park Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Raxalpe",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-myrafaelle",
+        "name": "Myrafälle",
+        "route": "/places/austria/myrafaelle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringská železnice – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "de": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Naturpark Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Raxalpe",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-myrafaelle",
+        "name": "Myrafälle",
+        "route": "/places/austria/myrafaelle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringbahn – UNESCO-Welterbe",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "en": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Hohe Wand Nature Park",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Rax Alps",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-myrafaelle",
+        "name": "Myra Waterfalls",
+        "route": "/places/austria/myrafaelle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmering Railway – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "es": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parque natural Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Macizo del Rax",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-myrafaelle",
+        "name": "Cascadas de Myra",
+        "route": "/places/austria/myrafaelle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Ferrocarril de Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parc naturel Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Massif du Rax",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-myrafaelle",
+        "name": "Cascades de la Myra",
+        "route": "/places/austria/myrafaelle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Chemin de fer de Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "it": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parco naturale Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Massiccio del Rax",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-myrafaelle",
+        "name": "Cascate della Myra",
+        "route": "/places/austria/myrafaelle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Ferrovia del Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Natuurpark Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-raxalpe",
+        "name": "Raxmassief",
+        "route": "/places/austria/raxalpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-myrafaelle",
+        "name": "Myrawatervallen",
+        "route": "/places/austria/myrafaelle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringspoorweg – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ]
+  }
+}

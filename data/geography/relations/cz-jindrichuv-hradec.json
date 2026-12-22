@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-jindrichuv-hradec",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-sobeslav",
+        "name": "Sobieslau",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Datschitz",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-telc",
+        "name": "Teltsch",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}

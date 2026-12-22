@@ -1,0 +1,1091 @@
+{
+  "cell_id": "139-198",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 18,
+    "maxLon": 19
+  },
+  "destinations": [
+    {
+      "id": "cz-bilovec",
+      "name": "Bílovec",
+      "route": "/places/czechia/bilovec",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.756267,
+        "lon": 18.015792
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bílovec",
+        "de": "Bílovec",
+        "en": "Bílovec",
+        "es": "Bílovec",
+        "fr": "Bílovec",
+        "it": "Bílovec",
+        "nl": "Bílovec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-bohumin",
+      "name": "Bohumín",
+      "route": "/places/czechia/bohumin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.903203,
+        "lon": 18.357958
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bohumín",
+        "de": "Oderberg",
+        "en": "Bohumín",
+        "es": "Bohumín",
+        "fr": "Bohumín",
+        "it": "Bohumín",
+        "nl": "Bohumín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-cesky-tesin",
+      "name": "Český Těšín",
+      "route": "/places/czechia/cesky-tesin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.746317,
+        "lon": 18.625572
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Český Těšín",
+        "de": "Český Těšín",
+        "en": "Český Těšín",
+        "es": "Český Těšín",
+        "fr": "Český Těšín",
+        "it": "Český Těšín",
+        "nl": "Český Těšín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-frenstat-pod-radhostem",
+      "name": "Frenštát pod Radhoštěm",
+      "route": "/places/czechia/frenstat-pod-radhostem",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.548347,
+        "lon": 18.2107806
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frenštát pod Radhoštěm",
+        "de": "Frenštát pod Radhoštěm",
+        "en": "Frenštát pod Radhoštěm",
+        "es": "Frenštát pod Radhoštěm",
+        "fr": "Frenštát pod Radhoštěm",
+        "it": "Frenštát pod Radhoštěm",
+        "nl": "Frenštát pod Radhoštěm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-frydek-mistek",
+      "name": "Frýdek-Místek",
+      "route": "/places/czechia/frydek-mistek",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.685816,
+        "lon": 18.345829
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frýdek-Místek",
+        "de": "Friedeck-Mistek",
+        "en": "Frýdek-Místek",
+        "es": "Frýdek-Místek",
+        "fr": "Frýdek-Místek",
+        "it": "Frýdek-Místek",
+        "nl": "Frýdek-Místek"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-havirov",
+      "name": "Havířov",
+      "route": "/places/czechia/havirov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.78,
+        "lon": 18.430064
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Havířov",
+        "de": "Havířov",
+        "en": "Havířov",
+        "es": "Havířov",
+        "fr": "Havířov",
+        "it": "Havířov",
+        "nl": "Havířov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-hlucin",
+      "name": "Hlučín",
+      "route": "/places/czechia/hlucin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8965,
+        "lon": 18.18747
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hlučín",
+        "de": "Hultschin",
+        "en": "Hlučín",
+        "es": "Hlučín",
+        "fr": "Hlučín",
+        "it": "Hlučín",
+        "nl": "Hlučín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-jablunkov",
+      "name": "Jablunkov",
+      "route": "/places/czechia/jablunkov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.576883,
+        "lon": 18.764517
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jablunkov",
+        "de": "Jablunkau",
+        "en": "Jablunkov",
+        "es": "Jablunkov",
+        "fr": "Jablunkov",
+        "it": "Jablunkov",
+        "nl": "Jablunkov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-karvina",
+      "name": "Karviná",
+      "route": "/places/czechia/karvina",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.853958,
+        "lon": 18.541442
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karviná",
+        "de": "Karwin",
+        "en": "Karviná",
+        "es": "Karviná",
+        "fr": "Karviná",
+        "it": "Karviná",
+        "nl": "Karviná"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-koprivnice",
+      "name": "Kopřivnice",
+      "route": "/places/czechia/koprivnice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.59323,
+        "lon": 18.14439
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kopřivnice",
+        "de": "Nesselsdorf",
+        "en": "Kopřivnice",
+        "es": "Kopřivnice",
+        "fr": "Kopřivnice",
+        "it": "Kopřivnice",
+        "nl": "Kopřivnice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-kravare",
+      "name": "Kravaře",
+      "route": "/places/czechia/kravare",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9325,
+        "lon": 18.004166667
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Krawarn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-lysa-hora",
+      "name": "Lysá hora",
+      "route": "/places/czechia/lysa-hora",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.5459758,
+        "lon": 18.4472775
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lysá hora",
+        "de": "Lysá hora",
+        "en": "Lysá hora",
+        "es": "Lysá hora",
+        "fr": "Lysá hora",
+        "it": "Lysá hora",
+        "nl": "Lysá hora"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "cz-novy-jicin",
+      "name": "Nový Jičín",
+      "route": "/places/czechia/novy-jicin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.595,
+        "lon": 18.0105
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nový Jičín",
+        "de": "Neu Titschein",
+        "en": "Nový Jičín",
+        "es": "Nový Jičín",
+        "fr": "Nový Jičín",
+        "it": "Nový Jičín",
+        "nl": "Nový Jičín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-orlova",
+      "name": "Orlová",
+      "route": "/places/czechia/orlova",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8453,
+        "lon": 18.4295
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Orlau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-ostrava",
+      "name": "Ostrava",
+      "route": "/places/czechia/ostrava",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.835894,
+        "lon": 18.292448
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-roznov-pod-radhostem",
+      "name": "Rožnov pod Radhoštěm",
+      "route": "/places/czechia/roznov-pod-radhostem",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.45811369127332,
+        "lon": 18.142359272300606
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rožnov pod Radhoštěm",
+        "de": "Rožnov pod Radhoštěm",
+        "en": "Rožnov pod Radhoštěm",
+        "es": "Rožnov pod Radhoštěm",
+        "fr": "Rožnov pod Radhoštěm",
+        "it": "Rožnov pod Radhoštěm",
+        "nl": "Rožnov pod Radhoštěm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-trinec",
+      "name": "Třinec",
+      "route": "/places/czechia/trinec",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6775,
+        "lon": 18.6708
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Třinec",
+        "de": "Trzynietz",
+        "en": "Třinec",
+        "es": "Třinec",
+        "fr": "Třinec",
+        "it": "Třinec",
+        "nl": "Třinec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-valasske-klobouky",
+      "name": "Valašské Klobouky",
+      "route": "/places/czechia/valasske-klobouky",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.140181,
+        "lon": 18.007964
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Valašské Klobouky",
+        "de": "Walachisch Klobouk",
+        "en": "Valašské Klobouky",
+        "es": "Valašské Klobouky",
+        "fr": "Valašské Klobouky",
+        "it": "Valašské Klobouky",
+        "nl": "Valašské Klobouky"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-budatinsky-hrad",
+      "name": "Budatínský hrad",
+      "route": "/places/slovakia/budatinsky-hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.2363036,
+        "lon": 18.7347203
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Budatínský hrad",
+        "de": "Burg Budatín",
+        "en": "Budatín Castle",
+        "es": "Castillo de Budatín",
+        "fr": "Château de Budatín",
+        "it": "Castello di Budatín",
+        "nl": "Kasteel Budatín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-bytca",
+      "name": "Bytča",
+      "route": "/places/slovakia/bytca",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2233,
+        "lon": 18.55883
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-cadca",
+      "name": "Čadca",
+      "route": "/places/slovakia/cadca",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4408191,
+        "lon": 18.788221
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Čadca",
+        "de": "Čadca",
+        "en": "Čadca",
+        "es": "Čadca",
+        "fr": "Čadca",
+        "it": "Čadca",
+        "nl": "Čadca"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hrad-lednica",
+      "name": "Hrad Lednica",
+      "route": "/places/slovakia/hrad-lednica",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.110556,
+        "lon": 18.211389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Lednica",
+        "de": "Burg Lednica",
+        "en": "Lednica Castle",
+        "es": "Castillo de Lednica",
+        "fr": "Château de Lednica",
+        "it": "Castello di Lednica",
+        "nl": "Kasteel Lednica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hrad-lietava",
+      "name": "Hrad Lietava",
+      "route": "/places/slovakia/hrad-lietava",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.16076,
+        "lon": 18.68481
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Lietava",
+        "de": "Burg Lietava",
+        "en": "Lietava Castle",
+        "es": "Castillo de Lietava",
+        "fr": "Château de Lietava",
+        "it": "Castello di Lietava",
+        "nl": "Kasteel Lietava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hrad-strecno",
+      "name": "Hrad Strečno",
+      "route": "/places/slovakia/hrad-strecno",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.1745631,
+        "lon": 18.8621633
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Strečno",
+        "de": "Burg Strečno",
+        "en": "Strečno Castle",
+        "es": "Castillo de Strečno",
+        "fr": "Château de Strečno",
+        "it": "Castello di Strečno",
+        "nl": "Kasteel Strečno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hrad-vrsatec",
+      "name": "Hrad Vršatec",
+      "route": "/places/slovakia/hrad-vrsatec",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.064444,
+        "lon": 18.153333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Vršatec",
+        "de": "Burg Vršatec",
+        "en": "Vršatec Castle",
+        "es": "Castillo de Vršatec",
+        "fr": "Château de Vršatec",
+        "it": "Castello di Vršatec",
+        "nl": "Kasteel Vršatec"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "sk-krasno-nad-kysucou",
+      "name": "Krásno nad Kysucou",
+      "route": "/places/slovakia/krasno-nad-kysucou",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.39572,
+        "lon": 18.83431
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krásno nad Kysucou",
+        "de": "Krásno nad Kysucou",
+        "en": "Krásno nad Kysucou",
+        "es": "Krásno nad Kysucou",
+        "fr": "Krásno nad Kysucou",
+        "it": "Krásno nad Kysucou",
+        "nl": "Krásno nad Kysucou"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-kysucke-nove-mesto",
+      "name": "Kysucké Nové Mesto",
+      "route": "/places/slovakia/kysucke-nove-mesto",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.305,
+        "lon": 18.788
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kysucké Nové Mesto",
+        "de": "Kysucké Nové Mesto",
+        "en": "Kysucké Nové Mesto",
+        "es": "Kysucké Nové Mesto",
+        "fr": "Kysucké Nové Mesto",
+        "it": "Kysucké Nové Mesto",
+        "nl": "Kysucké Nové Mesto"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-maninska-tiesnava",
+      "name": "Manínska tiesňava",
+      "route": "/places/slovakia/maninska-tiesnava",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.13972,
+        "lon": 18.5075
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Manínska tiesňava",
+        "de": "Manínska tiesňava",
+        "en": "Manínska Gorge",
+        "es": "Garganta de Manín",
+        "fr": "Gorges de Manín",
+        "it": "Gola di Manín",
+        "nl": "Manín-kloof"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-martin",
+      "name": "Martin",
+      "route": "/places/slovakia/martin",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.065278,
+        "lon": 18.921944
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Martin",
+        "de": "Martin",
+        "en": "Martin",
+        "es": "Martin",
+        "fr": "Martin",
+        "it": "Martin",
+        "nl": "Martin"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-povazska-bystrica",
+      "name": "Považská Bystrica",
+      "route": "/places/slovakia/povazska-bystrica",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.116944,
+        "lon": 18.448333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Považská Bystrica",
+        "de": "Waagbistritz",
+        "en": "Považská Bystrica",
+        "es": "Považská Bystrica",
+        "fr": "Považská Bystrica",
+        "it": "Považská Bystrica",
+        "nl": "Považská Bystrica"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "sk-puchov",
+      "name": "Púchov",
+      "route": "/places/slovakia/puchov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1198,
+        "lon": 18.32523
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Púchov",
+        "de": "Púchov",
+        "en": "Púchov",
+        "es": "Púchov",
+        "fr": "Púchov",
+        "it": "Púchov",
+        "nl": "Púchov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-rajec",
+      "name": "Rajec",
+      "route": "/places/slovakia/rajec",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.088608,
+        "lon": 18.635217
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rajec",
+        "de": "Rajec",
+        "en": "Rajec",
+        "es": "Rajec",
+        "fr": "Rajec",
+        "it": "Rajec",
+        "nl": "Rajec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-rajecke-teplice",
+      "name": "Rajecké Teplice",
+      "route": "/places/slovakia/rajecke-teplice",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.12833,
+        "lon": 18.68278
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rajecké Teplice",
+        "de": "Rajecké Teplice",
+        "en": "Rajecké Teplice",
+        "es": "Rajecké Teplice",
+        "fr": "Rajecké Teplice",
+        "it": "Rajecké Teplice",
+        "nl": "Rajecké Teplice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-turzovka",
+      "name": "Turzovka",
+      "route": "/places/slovakia/turzovka",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.40515,
+        "lon": 18.6263
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turzovka",
+        "de": "Turzovka",
+        "en": "Turzovka",
+        "es": "Turzovka",
+        "fr": "Turzovka",
+        "it": "Turzovka",
+        "nl": "Turzovka"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-vrutky",
+      "name": "Vrútky",
+      "route": "/places/slovakia/vrutky",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1138027,
+        "lon": 18.9201716
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vrútky",
+        "de": "Vrútky",
+        "en": "Vrútky",
+        "es": "Vrútky",
+        "fr": "Vrútky",
+        "it": "Vrútky",
+        "nl": "Vrútky"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-zilina",
+      "name": "Žilina",
+      "route": "/places/slovakia/zilina",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2231,
+        "lon": 18.7394
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

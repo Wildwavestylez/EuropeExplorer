@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-matrei-in-osttirol",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-kalser-tal-grossglockner",
+        "name": "Kalser Tal a Großglockner",
+        "route": "/places/austria/kalser-tal-grossglockner",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 11
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Vysokohorské přehrady Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmelské vodopády a Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "de": [
+      {
+        "id": "at-kalser-tal-grossglockner",
+        "name": "Kalser Tal und Großglockner",
+        "route": "/places/austria/kalser-tal-grossglockner",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 11
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kapruner Hochgebirgsstauseen",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle und Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "en": [
+      {
+        "id": "at-kalser-tal-grossglockner",
+        "name": "Kalser Tal and Großglockner",
+        "route": "/places/austria/kalser-tal-grossglockner",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 11
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Kaprun High Alpine Reservoirs",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimml Waterfalls and Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "es": [
+      {
+        "id": "at-kalser-tal-grossglockner",
+        "name": "Kalser Tal y Großglockner",
+        "route": "/places/austria/kalser-tal-grossglockner",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 11
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Embalses alpinos de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascadas de Krimml y Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-kalser-tal-grossglockner",
+        "name": "Kalser Tal et Großglockner",
+        "route": "/places/austria/kalser-tal-grossglockner",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 11
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Retenues alpines de Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascades de Krimml et Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "it": [
+      {
+        "id": "at-kalser-tal-grossglockner",
+        "name": "Kalser Tal e Großglockner",
+        "route": "/places/austria/kalser-tal-grossglockner",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 11
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Bacini alpini di Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascate di Krimml e Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-kalser-tal-grossglockner",
+        "name": "Kalser Tal en Großglockner",
+        "route": "/places/austria/kalser-tal-grossglockner",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 11
+      },
+      {
+        "id": "at-heiligenblut-am-grossglockner",
+        "name": "Heiligenblut am Großglockner",
+        "route": "/places/austria/heiligenblut-am-grossglockner",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-hochgebirgsstauseen-kaprun",
+        "name": "Hoogalpiene stuwmeren van Kaprun",
+        "route": "/places/austria/hochgebirgsstauseen-kaprun",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-kaprun",
+        "name": "Kaprun",
+        "route": "/places/austria/kaprun",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle en Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-st-georgen-im-attergau",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-attersee",
+        "name": "Attersee – jezero a kulturní krajina Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-mondsee-lake",
+        "name": "Mondsee – jezero a přírodní krajina",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      }
+    ],
+    "de": [
+      {
+        "id": "at-attersee",
+        "name": "Attersee – See und Kulturlandschaft des Attergaus",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-mondsee-lake",
+        "name": "Mondsee – See und Naturlandschaft",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      }
+    ],
+    "en": [
+      {
+        "id": "at-attersee",
+        "name": "Attersee – lake and cultural landscape of Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-mondsee-lake",
+        "name": "Lake Mondsee and its natural landscape",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Lake Fuschl",
+        "route": "/places/austria/fuschlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      }
+    ],
+    "es": [
+      {
+        "id": "at-attersee",
+        "name": "Attersee – lago y paisaje cultural de Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-mondsee-lake",
+        "name": "Lago Mondsee y su paisaje natural",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-attersee",
+        "name": "Attersee – lac et paysage culturel de l’Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-mondsee-lake",
+        "name": "Lac de Mondsee et paysage naturel",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      }
+    ],
+    "it": [
+      {
+        "id": "at-attersee",
+        "name": "Attersee – lago e paesaggio culturale dell’Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-mondsee-lake",
+        "name": "Lago Mondsee e paesaggio naturale",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-attersee",
+        "name": "Attersee – meer en cultuurlandschap van Attergau",
+        "route": "/places/austria/attersee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 4
+      },
+      {
+        "id": "at-frankenmarkt",
+        "name": "Frankenmarkt",
+        "route": "/places/austria/frankenmarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-voecklamarkt",
+        "name": "Vöcklamarkt",
+        "route": "/places/austria/voecklamarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-mondsee",
+        "name": "Mondsee",
+        "route": "/places/austria/mondsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-mondsee-lake",
+        "name": "Mondsee en het natuurlijke landschap",
+        "route": "/places/austria/mondsee-lake",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "at-voecklabruck",
+        "name": "Vöcklabruck",
+        "route": "/places/austria/voecklabruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-attnang-puchheim",
+        "name": "Attnang-Puchheim",
+        "route": "/places/austria/attnang-puchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-fuschlsee",
+        "name": "Fuschlsee",
+        "route": "/places/austria/fuschlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 21
+      }
+    ]
+  }
+}

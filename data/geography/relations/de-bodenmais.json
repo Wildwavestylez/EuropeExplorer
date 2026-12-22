@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-bodenmais",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber (Velký Javor)",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "de": [
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Markt Eisenstein",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Bergreichenstein",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-susice",
+        "name": "Schüttenhofen",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "en": [
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "es": [
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "it": [
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-grosser-arber",
+        "name": "Großer Arber",
+        "route": "/places/germany/grosser-arber",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 6
+      },
+      {
+        "id": "de-regen",
+        "name": "Regen",
+        "route": "/places/germany/regen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-zwiesel",
+        "name": "Zwiesel",
+        "route": "/places/germany/zwiesel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-zelezna-ruda",
+        "name": "Železná Ruda",
+        "route": "/places/czechia/zelezna-ruda",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-deggendorf",
+        "name": "Deggendorf",
+        "route": "/places/germany/deggendorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-grafenau",
+        "name": "Grafenau",
+        "route": "/places/germany/grafenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ]
+  }
+}

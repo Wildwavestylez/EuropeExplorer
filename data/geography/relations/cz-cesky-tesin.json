@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-cesky-tesin",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-orlova",
+        "name": "Orlová",
+        "route": "/places/czechia/orlova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-trinec",
+        "name": "Trzynietz",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karwin",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-orlova",
+        "name": "Orlau",
+        "route": "/places/czechia/orlova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Friedeck-Mistek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkau",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-orlova",
+        "name": "Orlová",
+        "route": "/places/czechia/orlova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-orlova",
+        "name": "Orlová",
+        "route": "/places/czechia/orlova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-orlova",
+        "name": "Orlová",
+        "route": "/places/czechia/orlova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-orlova",
+        "name": "Orlová",
+        "route": "/places/czechia/orlova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-orlova",
+        "name": "Orlová",
+        "route": "/places/czechia/orlova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ]
+  }
+}

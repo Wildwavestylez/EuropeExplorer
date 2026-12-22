@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-slnava",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Hrad Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Hrad Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Hrad Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-mohyla-milana-rastislava-stefanika",
+        "name": "Mohyla Milana Rastislava Štefánika",
+        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-piestany",
+        "name": "Piestany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Burg Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Burg Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Neustadt an der Waag",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Burg Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-mohyla-milana-rastislava-stefanika",
+        "name": "Mausoleum von Milan Rastislav Štefánik",
+        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Tematín Castle",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Čachtice Castle",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Dobrá Voda Castle",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-mohyla-milana-rastislava-stefanika",
+        "name": "Milan Rastislav Štefánik Mausoleum",
+        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Castillo de Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Castillo de Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Castillo de Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-mohyla-milana-rastislava-stefanika",
+        "name": "Mausoleo de Milan Rastislav Štefánik",
+        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Château de Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Château de Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Château de Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-mohyla-milana-rastislava-stefanika",
+        "name": "Mausolée de Milan Rastislav Štefánik",
+        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Castello di Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Castello di Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Castello di Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-mohyla-milana-rastislava-stefanika",
+        "name": "Mausoleo di Milan Rastislav Štefánik",
+        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Kasteel Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-cachtice",
+        "name": "Kasteel Čachtice",
+        "route": "/places/slovakia/hrad-cachtice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Kasteel Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-mohyla-milana-rastislava-stefanika",
+        "name": "Mausoleum van Milan Rastislav Štefánik",
+        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-topolcany",
+        "name": "Topoľčany",
+        "route": "/places/slovakia/topolcany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ]
+  }
+}

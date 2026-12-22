@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-zistersdorf",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-poysdorf",
+        "name": "Poysdorf",
+        "route": "/places/austria/poysdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednicko-valtický areál",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-poysdorf",
+        "name": "Poysdorf",
+        "route": "/places/austria/poysdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Lundenburg",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Kulturlandschaft Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-poysdorf",
+        "name": "Poysdorf",
+        "route": "/places/austria/poysdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednice-Valtice Cultural Landscape",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-poysdorf",
+        "name": "Poysdorf",
+        "route": "/places/austria/poysdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paisaje cultural de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-poysdorf",
+        "name": "Poysdorf",
+        "route": "/places/austria/poysdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paysage culturel de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-poysdorf",
+        "name": "Poysdorf",
+        "route": "/places/austria/poysdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paesaggio culturale di Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-poysdorf",
+        "name": "Poysdorf",
+        "route": "/places/austria/poysdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-strasshof-an-der-nordbahn",
+        "name": "Strasshof an der Nordbahn",
+        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-sastin-straze",
+        "name": "Šaštín-Stráže",
+        "route": "/places/slovakia/sastin-straze",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ]
+  }
+}

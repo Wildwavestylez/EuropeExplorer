@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 160" role="img" aria-labelledby="title desc">
+  <title id="title">Neighbourhood map marker</title>
+  <desc id="desc">Gold map pin with a small group of modern homes and a central community house on a deep navy field.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff5b5"/><stop offset=".27" stop-color="#ffdc58"/><stop offset=".62" stop-color="#efa600"/><stop offset="1" stop-color="#a95b00"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#15528c"/><stop offset=".55" stop-color="#062b55"/><stop offset="1" stop-color="#03152e"/></linearGradient>
+    <linearGradient id="house" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1a0"/><stop offset=".38" stop-color="#ffc82e"/><stop offset="1" stop-color="#ce7100"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <path d="M64 5C31.5 5 7 29.5 7 60c0 39 39 76 54 94 1.7 2 4.3 2 6 0 15-18 54-55 54-94C121 29.5 96.5 5 64 5Z" fill="#000" opacity=".42" filter="url(#shadow)"/>
+  <path d="M64 3C31 3 5 28 5 60c0 39 40 77 55 95 2.2 2.7 6.8 2.7 9 0 15-18 54-56 54-95C123 28 97 3 64 3Z" fill="url(#gold)" stroke="#ffe98a" stroke-width="2"/>
+  <path d="M64 12C36 12 14 33 14 60c0 34 35 68 50 86 15-18 50-52 50-86 0-27-22-48-50-48Z" fill="url(#blue)" stroke="#8b4b00" stroke-width="2"/>
+  <path d="M64 17C38 17 19 36 19 60c0 30 30 61 45 78 15-17 45-48 45-78 0-24-19-43-45-43Z" fill="none" stroke="#4c9bd5" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <!-- Neighbourhood homes: intentionally residential, not monumental -->
+  <g stroke="#8c4a00" stroke-width="1.35" stroke-linejoin="round">
+    <path d="M20 75 37 60l17 15v31H20Z" fill="url(#house)"/>
+    <path d="M18 75 37 57l19 18Z" fill="url(#gold)"/>
+    <path d="M58 67 78 49l20 18v39H58Z" fill="url(#house)"/>
+    <path d="M56 67 78 45l22 22Z" fill="url(#gold)"/>
+    <path d="M86 79 101 66l15 13v27H86Z" fill="url(#house)"/>
+    <path d="M84 79 101 63l17 16Z" fill="url(#gold)"/>
+  </g>
+
+  <!-- Windows and doors -->
+  <g fill="#08284c" stroke="#f8d45c" stroke-width="1">
+    <rect x="27" y="81" width="7" height="8" rx="1"/><rect x="41" y="81" width="7" height="8" rx="1"/>
+    <rect x="66" y="72" width="8" height="9" rx="1"/><rect x="82" y="72" width="8" height="9" rx="1"/>
+    <rect x="92" y="86" width="6" height="8" rx="1"/>
+    <path d="M33 106V92a5 5 0 0 1 10 0v14Z" />
+    <path d="M74 106V88a6 6 0 0 1 12 0v18Z"/>
+  </g>
+
+  <!-- Small shared green space -->
+  <path d="M20 108c8-8 16-8 23-3 8-7 16-5 21 3 7-6 15-5 22 0h27v6H20Z" fill="#6eae22" stroke="#315c14" stroke-width="1.2"/>
+  <path d="M51 111v-9m-5 4 5-6 5 6" fill="none" stroke="#d7f06c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m64 117 3.8 8 8.8.9-6.5 6 1.8 8.7-7.9-4.4-7.9 4.4 1.8-8.7-6.5-6 8.8-.9Z" fill="url(#gold)" stroke="#9b5600" stroke-width="1.1" stroke-linejoin="round"/>
+</svg>

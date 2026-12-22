@@ -1,0 +1,11 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
+const route=await import('../../seo-pages/places/austria/imst.js')
+const registry=JSON.parse(readFileSync(new URL('../../data/geography/registry.json',import.meta.url),'utf8'))
+const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'utf8')
+const PAGE={file:'austria/imst.js',slug:'/places/austria/imst',name:'Imst',lat:'47.2404',lon:'10.7394',mapLat:'47.2404',mapLon:'10.7394'}
+function storyText(html){const m=html.match(/<section class="story"[^>]*>\s*<article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/);assert.ok(m,'Imst story rendered');return m[1].replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')}
+test('Imst renders localized story, destination contract and photo attribution in seven locales',async()=>{for(const locale of SUPPORTED_DESTINATION_LOCALES){const response=await route.onRequestGet({params:{lang:locale}});assert.equal(response.status,200,locale);const html=await response.text();assert.deepEqual(inspectDestinationHtml(html,{...PAGE,locale}),[],locale+' contract');assert.ok(html.includes('Imst_from_Platteinspitze.jpg'),locale+' hero photo');assert.ok(html.includes('Wualex'),locale+' author');assert.ok(html.includes('Public domain'),locale+' license');const story=storyText(html);assert.ok(story.length>=700&&story.length<=800,locale+' story length '+story.length);assert.ok(html.includes('Schemenlaufen'),locale+' local heritage')}})
+test('Imst registry and seven localized sitemap routes are unique and complete',()=>{const items=registry.destinations.filter(d=>d.id==='at-imst'||d.route===PAGE.slug);assert.equal(items.length,1);const item=items[0];assert.equal(item.country_code,'AT');assert.equal(item.route,PAGE.slug);assert.equal(item.source_file,'seo-pages/places/austria/imst.js');assert.equal(item.publication_status,'source_implemented');assert.equal(item.deployment_verified,false);assert.deepEqual(item.coordinates,{lat:47.2404,lon:10.7394});for(const locale of SUPPORTED_DESTINATION_LOCALES)assert.ok(sitemap.includes('https://europe-explorer.org/'+locale+PAGE.slug),locale+' sitemap')})

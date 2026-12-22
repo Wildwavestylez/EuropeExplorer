@@ -1,0 +1,22 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import registry from "../../data/geography/registry.json" with { type: "json" };
+import relations from "../../data/geography/local-relations/at-museumsquartier.json" with { type: "json" };
+import {getLocalLandmarkRelations} from "../../seo-pages/_lib/local-relations-loader.js";
+import {localLandmarkDiscoveryHtml} from "../../seo-pages/_lib/local-cluster-discovery.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
+import {inspectDestinationHtml} from "./destination-page-contract.mjs";
+import {readFileSync} from "node:fs";
+const locales=["cs","de","en","es","fr","it","nl"];
+const route=await import("../../seo-pages/places/austria/museumsquartier.js");
+const destination=registry.destinations.find(d=>d.id==="at-museumsquartier");
+const localIds=registry.destinations.filter(d=>d.parent_id==="at-vienna"&&d.discovery_scope==="local_cluster"&&d.local_discovery_mode==="nearest_eight"&&d.local_discovery_group==="landmarks").map(d=>d.id).sort();
+const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
+test("MuseumsQuartier has seven localized SSR pages and valid local landmark membership",async()=>{
+ assert.ok(destination);assert.equal(destination.type,"landmark");assert.equal(destination.parent_id,"at-vienna");assert.equal(destination.discovery_scope,"local_cluster");assert.equal(destination.local_discovery_mode,"nearest_eight");assert.equal(destination.local_discovery_group,"landmarks");assert.deepEqual(destination.coordinates,{lat:48.20358,lon:16.35808});assert.deepEqual(destination.supported_languages,locales);
+ for(const lang of locales){const response=await route.onRequestGet({params:{lang}});assert.equal(response.status,200,lang);const html=await response.text();const failures=inspectDestinationHtml(html,{locale:lang,slug:destination.route,name:destination.localized_names[lang],lat:"48.20358",lon:"16.35808",entityType:"TouristAttraction"});assert.deepEqual(failures,[],lang+" page contract: "+failures.join(", "));const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];assert.ok(story,lang+" story exists");assert.ok(story.length>=700&&story.length<=800,lang+" story length "+story.length);assert.ok(html.includes("MrPanyGoff"),lang+" photo author");assert.ok(html.includes("CC BY-SA 3.0"),lang+" photo licence");assert.ok(html.includes('width="2795" height="1900"'),lang+" uncropped image dimensions");assert.ok(html.includes("https://commons.wikimedia.org/wiki/File:Museumsquartier_courtyard.jpg"),lang+" photo file page");assert.ok(html.includes("https://www.mqw.at/en/"),lang+" official link");assert.ok(html.includes("view=map")&&html.includes("country=AT")&&html.includes("lat=48.20358")&&html.includes("lon=16.35808")&&html.includes("zoom=17"),lang+" map deep link");assert.ok(html.includes('href="/'+lang+'/places/austria/vienna"'),lang+" parent breadcrumb");assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+destination.route),lang+" sitemap URL");const rendered=await onRequest({request:new Request("https://europe-explorer.org/"+lang+destination.route),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});const finalHtml=await rendered.text();assert.match(finalHtml,/id="destination-local-landmarks"/,lang+" local navigation");assert.ok(finalHtml.includes('href="/'+lang+'/places/austria/vienna"'),lang+" parent link");assert.doesNotMatch(finalHtml,/id="destination-discovery"/,lang+" no global discovery");}
+});
+test("MuseumsQuartier belongs to Vienna's local landmark index and nearest-eight graph",async()=>{
+ assert.deepEqual(await getLocalLandmarkRelations("at-museumsquartier"),relations.locales);
+ for(const lang of locales){const peers=relations.locales[lang];assert.equal(peers.length,Math.min(8,localIds.length-1),lang+" peer count");assert.ok(peers.every(item=>localIds.includes(item.id)&&item.id!=="at-museumsquartier"),lang+" local-only candidates");assert.equal(new Set(peers.map(item=>item.id)).size,peers.length,lang+" no duplicates");assert.deepEqual(peers.map(item=>item.distance_km),[...peers.map(item=>item.distance_km)].sort((a,b)=>a-b),lang+" nearest-first");const hub=await localLandmarkDiscoveryHtml(lang,"at-vienna");assert.ok(hub.includes('href="/'+lang+'/places/austria/museumsquartier"'),lang+" Vienna hub index link");assert.ok(hub.includes("Museumsquartier_courtyard.jpg"),lang+" hub photo thumbnail");assert.ok(hub.includes("MrPanyGoff"),lang+" hub photo attribution");}
+});

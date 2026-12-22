@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-abtenau",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen a Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "de": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen und Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "en": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosau Lakes and Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "es": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lagos de Gosau y Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lacs de Gosau et Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "it": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Laghi di Gosau e Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen en Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-golling-an-der-salzach",
+        "name": "Golling an der Salzach",
+        "route": "/places/austria/golling-an-der-salzach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-werfen",
+        "name": "Werfen",
+        "route": "/places/austria/werfen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-bischofshofen",
+        "name": "Bischofshofen",
+        "route": "/places/austria/bischofshofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-st-wolfgang-im-salzkammergut",
+        "name": "St. Wolfgang im Salzkammergut",
+        "route": "/places/austria/st-wolfgang-im-salzkammergut",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-radstadt",
+        "name": "Radstadt",
+        "route": "/places/austria/radstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-gilgen-am-wolfgangsee",
+        "name": "St. Gilgen am Wolfgangsee",
+        "route": "/places/austria/st-gilgen-am-wolfgangsee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      }
+    ]
+  }
+}

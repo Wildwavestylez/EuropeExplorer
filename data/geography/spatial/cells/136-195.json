@@ -1,0 +1,538 @@
+{
+  "cell_id": "136-195",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 15,
+    "maxLon": 16
+  },
+  "destinations": [
+    {
+      "id": "at-bad-gleichenberg",
+      "name": "Bad Gleichenberg",
+      "route": "/places/austria/bad-gleichenberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8729,
+        "lon": 15.90916
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Gleichenberg",
+        "de": "Bad Gleichenberg",
+        "en": "Bad Gleichenberg",
+        "es": "Bad Gleichenberg",
+        "fr": "Bad Gleichenberg",
+        "it": "Bad Gleichenberg",
+        "nl": "Bad Gleichenberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-bad-radkersburg",
+      "name": "Bad Radkersburg",
+      "route": "/places/austria/bad-radkersburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.68773,
+        "lon": 15.98644
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Radkersburg",
+        "de": "Bad Radkersburg",
+        "en": "Bad Radkersburg",
+        "es": "Bad Radkersburg",
+        "fr": "Bad Radkersburg",
+        "it": "Bad Radkersburg",
+        "nl": "Bad Radkersburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-bad-schwanberg",
+      "name": "Bad Schwanberg",
+      "route": "/places/austria/bad-schwanberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.756483,
+        "lon": 15.199771
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Schwanberg",
+        "de": "Bad Schwanberg",
+        "en": "Bad Schwanberg",
+        "es": "Bad Schwanberg",
+        "fr": "Bad Schwanberg",
+        "it": "Bad Schwanberg",
+        "nl": "Bad Schwanberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-deutschlandsberg",
+      "name": "Deutschlandsberg",
+      "route": "/places/austria/deutschlandsberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.81561,
+        "lon": 15.21351
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Deutschlandsberg",
+        "de": "Deutschlandsberg",
+        "en": "Deutschlandsberg",
+        "es": "Deutschlandsberg",
+        "fr": "Deutschlandsberg",
+        "it": "Deutschlandsberg",
+        "nl": "Deutschlandsberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-ehrenhausen-an-der-weinstrasse",
+      "name": "Ehrenhausen an der Weinstraße",
+      "route": "/places/austria/ehrenhausen-an-der-weinstrasse",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.7255,
+        "lon": 15.5865
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ehrenhausen an der Weinstraße",
+        "de": "Ehrenhausen an der Weinstraße",
+        "en": "Ehrenhausen an der Weinstraße",
+        "es": "Ehrenhausen an der Weinstraße",
+        "fr": "Ehrenhausen an der Weinstraße",
+        "it": "Ehrenhausen an der Weinstraße",
+        "nl": "Ehrenhausen an der Weinstraße"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-eibiswald",
+      "name": "Eibiswald",
+      "route": "/places/austria/eibiswald",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.68616,
+        "lon": 15.2435
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eibiswald",
+        "de": "Eibiswald",
+        "en": "Eibiswald",
+        "es": "Eibiswald",
+        "fr": "Eibiswald",
+        "it": "Eibiswald",
+        "nl": "Eibiswald"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-feldbach",
+      "name": "Feldbach",
+      "route": "/places/austria/feldbach",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.9545,
+        "lon": 15.88845
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Feldbach",
+        "de": "Feldbach",
+        "en": "Feldbach",
+        "es": "Feldbach",
+        "fr": "Feldbach",
+        "it": "Feldbach",
+        "nl": "Feldbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-flavia-solva",
+      "name": "Flavia Solva",
+      "route": "/places/austria/flavia-solva",
+      "country_code": "AT",
+      "type": "archaeological_site",
+      "coordinates": {
+        "lat": 46.768972,
+        "lon": 15.568722
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Flavia Solva",
+        "de": "Flavia Solva",
+        "en": "Flavia Solva",
+        "es": "Flavia Solva",
+        "fr": "Flavia Solva",
+        "it": "Flavia Solva",
+        "nl": "Flavia Solva"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-gamlitz",
+      "name": "Gamlitz",
+      "route": "/places/austria/gamlitz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.72,
+        "lon": 15.553
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gamlitz",
+        "de": "Gamlitz",
+        "en": "Gamlitz",
+        "es": "Gamlitz",
+        "fr": "Gamlitz",
+        "it": "Gamlitz",
+        "nl": "Gamlitz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-gross-sankt-florian",
+      "name": "Groß Sankt Florian",
+      "route": "/places/austria/gross-sankt-florian",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.82265,
+        "lon": 15.31735
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Groß Sankt Florian",
+        "de": "Groß Sankt Florian",
+        "en": "Groß Sankt Florian",
+        "es": "Groß Sankt Florian",
+        "fr": "Groß Sankt Florian",
+        "it": "Groß Sankt Florian",
+        "nl": "Groß Sankt Florian"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-leibnitz",
+      "name": "Leibnitz",
+      "route": "/places/austria/leibnitz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.781637,
+        "lon": 15.539059
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leibnitz",
+        "de": "Leibnitz",
+        "en": "Leibnitz",
+        "es": "Leibnitz",
+        "fr": "Leibnitz",
+        "it": "Leibnitz",
+        "nl": "Leibnitz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-leutschach-an-der-weinstrasse",
+      "name": "Leutschach an der Weinstraße",
+      "route": "/places/austria/leutschach-an-der-weinstrasse",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.66778,
+        "lon": 15.46842
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leutschach an der Weinstraße",
+        "de": "Leutschach an der Weinstraße",
+        "en": "Leutschach an der Weinstraße",
+        "es": "Leutschach an der Weinstraße",
+        "fr": "Leutschach an der Weinstraße",
+        "it": "Leutschach an der Weinstraße",
+        "nl": "Leutschach an der Weinstraße"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-ligist",
+      "name": "Ligist",
+      "route": "/places/austria/ligist",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.99309,
+        "lon": 15.20795
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ligist",
+        "de": "Ligist",
+        "en": "Ligist",
+        "es": "Ligist",
+        "fr": "Ligist",
+        "it": "Ligist",
+        "nl": "Ligist"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-mureck",
+      "name": "Mureck",
+      "route": "/places/austria/mureck",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.7075,
+        "lon": 15.77472
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mureck",
+        "de": "Mureck",
+        "en": "Mureck",
+        "es": "Mureck",
+        "fr": "Mureck",
+        "it": "Mureck",
+        "nl": "Mureck"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-stainz",
+      "name": "Stainz",
+      "route": "/places/austria/stainz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.894006,
+        "lon": 15.263567
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stainz",
+        "de": "Stainz",
+        "en": "Stainz",
+        "es": "Stainz",
+        "fr": "Stainz",
+        "it": "Stainz",
+        "nl": "Stainz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-straden",
+      "name": "Straden",
+      "route": "/places/austria/straden",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.80591,
+        "lon": 15.87064
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Straden",
+        "de": "Straden",
+        "en": "Straden",
+        "es": "Straden",
+        "fr": "Straden",
+        "it": "Straden",
+        "nl": "Straden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-wildon",
+      "name": "Wildon",
+      "route": "/places/austria/wildon",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8838,
+        "lon": 15.5145
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wildon",
+        "de": "Wildon",
+        "en": "Wildon",
+        "es": "Wildon",
+        "fr": "Wildon",
+        "it": "Wildon",
+        "nl": "Wildon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

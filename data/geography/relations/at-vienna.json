@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-vienna",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Hrad Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      }
+    ],
+    "de": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Burg Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      }
+    ],
+    "en": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Liechtenstein Castle",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      }
+    ],
+    "es": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Castillo de Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Château de Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      }
+    ],
+    "it": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Castello di Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-schwechat",
+        "name": "Schwechat",
+        "route": "/places/austria/schwechat",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-klosterneuburg",
+        "name": "Klosterneuburg",
+        "route": "/places/austria/klosterneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Kasteel Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      }
+    ]
+  }
+}

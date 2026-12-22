@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-janosikove-diery",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Hrad Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-vrutky",
+        "name": "Vrútky",
+        "route": "/places/slovakia/vrutky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Oravský hrad",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Burg Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-vrutky",
+        "name": "Vrútky",
+        "route": "/places/slovakia/vrutky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Burg Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Strečno Castle",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-vrutky",
+        "name": "Vrútky",
+        "route": "/places/slovakia/vrutky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Orava Castle",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Castillo de Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-vrutky",
+        "name": "Vrútky",
+        "route": "/places/slovakia/vrutky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Castillo de Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Château de Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-vrutky",
+        "name": "Vrútky",
+        "route": "/places/slovakia/vrutky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Château d’Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Castello di Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-vrutky",
+        "name": "Vrútky",
+        "route": "/places/slovakia/vrutky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Castello di Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Kasteel Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-vrutky",
+        "name": "Vrútky",
+        "route": "/places/slovakia/vrutky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Kasteel van Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ]
+  }
+}

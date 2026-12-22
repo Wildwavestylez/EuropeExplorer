@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-koprivnice",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Neu Titschein",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Friedeck-Mistek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odrau",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-lysa-hora",
+        "name": "Lysá hora",
+        "route": "/places/czechia/lysa-hora",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ]
+  }
+}

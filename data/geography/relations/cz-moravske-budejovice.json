@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-moravske-budejovice",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-trebic",
+        "name": "Trebitsch",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Datschitz",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znaim",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-telc",
+        "name": "Teltsch",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Namiest an der Oslawa",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-hardegg",
+        "name": "Hardegg",
+        "route": "/places/austria/hardegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-drosendorf-zissersdorf",
+        "name": "Drosendorf-Zissersdorf",
+        "route": "/places/austria/drosendorf-zissersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

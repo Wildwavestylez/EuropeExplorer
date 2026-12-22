@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-eberndorf",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-andrae-im-lavanttal",
+        "name": "St. Andrä im Lavanttal",
+        "route": "/places/austria/st-andrae-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ]
+  }
+}

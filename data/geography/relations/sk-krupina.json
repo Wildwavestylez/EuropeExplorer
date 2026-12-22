@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-krupina",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Klášter Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-modry-kamen",
+        "name": "Hrad Modrý Kameň",
+        "route": "/places/slovakia/hrad-modry-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Vígľašský zámek",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Kloster Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Schemnitz",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-modry-kamen",
+        "name": "Burg Modrý Kameň",
+        "route": "/places/slovakia/hrad-modry-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Altsohl",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Schloss Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Bzovík Monastery",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-modry-kamen",
+        "name": "Modrý Kameň Castle",
+        "route": "/places/slovakia/hrad-modry-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Vígľaš Castle",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Monasterio de Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-modry-kamen",
+        "name": "Castillo de Modrý Kameň",
+        "route": "/places/slovakia/hrad-modry-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Castillo de Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Monastère de Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-modry-kamen",
+        "name": "Château de Modrý Kameň",
+        "route": "/places/slovakia/hrad-modry-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Château de Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Monastero di Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-modry-kamen",
+        "name": "Castello di Modrý Kameň",
+        "route": "/places/slovakia/hrad-modry-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Castello di Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Klooster van Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrad-modry-kamen",
+        "name": "Kasteel Modrý Kameň",
+        "route": "/places/slovakia/hrad-modry-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Kasteel Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      }
+    ]
+  }
+}

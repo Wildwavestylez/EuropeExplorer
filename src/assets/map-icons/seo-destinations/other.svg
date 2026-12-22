@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 160" role="img" aria-labelledby="title desc">
+  <title id="title">Other destination map marker</title>
+  <desc id="desc">Gold map pin with a universal compass rose and central star on a deep navy field.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff5b5"/><stop offset=".27" stop-color="#ffdc58"/><stop offset=".62" stop-color="#efa600"/><stop offset="1" stop-color="#a95b00"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#15528c"/><stop offset=".55" stop-color="#062b55"/><stop offset="1" stop-color="#03152e"/></linearGradient>
+    <linearGradient id="compass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1a0"/><stop offset=".38" stop-color="#ffc82e"/><stop offset="1" stop-color="#ce7100"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <path d="M64 5C31.5 5 7 29.5 7 60c0 39 39 76 54 94 1.7 2 4.3 2 6 0 15-18 54-55 54-94C121 29.5 96.5 5 64 5Z" fill="#000" opacity=".42" filter="url(#shadow)"/>
+  <path d="M64 3C31 3 5 28 5 60c0 39 40 77 55 95 2.2 2.7 6.8 2.7 9 0 15-18 54-56 54-95C123 28 97 3 64 3Z" fill="url(#gold)" stroke="#ffe98a" stroke-width="2"/>
+  <path d="M64 12C36 12 14 33 14 60c0 34 35 68 50 86 15-18 50-52 50-86 0-27-22-48-50-48Z" fill="url(#blue)" stroke="#8b4b00" stroke-width="2"/>
+  <path d="M64 17C38 17 19 36 19 60c0 30 30 61 45 78 15-17 45-48 45-78 0-24-19-43-45-43Z" fill="none" stroke="#4c9bd5" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <!-- Compass ring -->
+  <circle cx="64" cy="69" r="37" fill="#06284e" fill-opacity=".55" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="64" cy="69" r="29" fill="none" stroke="#ffd85a" stroke-width="1.4" stroke-dasharray="2.5 3.5"/>
+  <!-- Cardinal points -->
+  <g fill="url(#compass)" stroke="#8c4a00" stroke-width="1" stroke-linejoin="round">
+    <path d="M64 28 71 61 64 56 57 61Z"/>
+    <path d="M105 69 72 76 77 69 72 62Z"/>
+    <path d="M64 110 57 77 64 82 71 77Z"/>
+    <path d="M23 69 56 62 51 69 56 76Z"/>
+  </g>
+  <!-- Diagonal compass points -->
+  <g fill="#eaa20b" stroke="#8c4a00" stroke-width=".9" stroke-linejoin="round">
+    <path d="m35 40 23 22-9-2-2-9Z"/>
+    <path d="m93 40-22 23 2-9 9-2Z"/>
+    <path d="m93 98-22-22 9 2 2 9Z"/>
+    <path d="m35 98 22-22-2 9-9 2Z"/>
+  </g>
+  <!-- Central star / discovery point -->
+  <circle cx="64" cy="69" r="13" fill="url(#gold)" stroke="#8c4a00" stroke-width="1.5"/>
+  <path d="m64 57 3.7 8.2 9 1-6.7 6.1 1.9 9-7.9-4.5-7.9 4.5 1.9-9-6.7-6.1 9-1Z"
+        fill="#fff1a0" stroke="#a85b00" stroke-width="1.1" stroke-linejoin="round"/>
+  <circle cx="64" cy="69" r="3" fill="#d47a00"/>
+</svg>

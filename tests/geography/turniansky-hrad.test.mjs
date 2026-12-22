@@ -1,0 +1,57 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import registry from "../../data/geography/registry.json" with {type:"json"};
+import relations from "../../data/geography/local-relations/sk-turniansky-hrad.json" with {type:"json"};
+import {getLocalLandmarkRelations} from "../../seo-pages/_lib/local-relations-loader.js";
+import {localLandmarkDiscoveryHtml} from "../../seo-pages/_lib/local-cluster-discovery.js";
+import {onRequest} from "../../seo-pages/places/_middleware.js";
+import {inspectDestinationHtml} from "./destination-page-contract.mjs";
+import {readFileSync} from "node:fs";
+const locales=["cs","de","en","es","fr","it","nl"];
+const route=await import("../../seo-pages/places/slovakia/turniansky-hrad.js");
+const destination=registry.destinations.find(d=>d.id==="sk-turniansky-hrad");
+const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
+const photo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Turniansky_hrad_-a.jpg/1280px-Turniansky_hrad_-a.jpg";
+test("Turniansky Castle has seven localized SSR pages in the Moldava nad Bodvou landmark cluster",async()=>{
+ assert.ok(destination);
+ assert.equal(destination.type,"landmark");
+ assert.equal(destination.parent_id,"sk-moldava-nad-bodvou");
+ assert.ok(destination.editorial_notes.includes("48.610970,20.874540"),"registry records the verified monument location");
+ assert.ok(destination.editorial_notes.includes("806-449/1"),"protected monument inventory number is documented");
+ assert.ok(destination.editorial_notes.includes("volný vstup")&&destination.editorial_notes.includes("45 minut"),"official visitor access details are recorded");
+ assert.equal(destination.discovery_scope,"local_cluster");
+ assert.equal(destination.local_discovery_mode,"nearest_eight");
+ assert.equal(destination.local_discovery_group,"landmarks");
+ assert.equal(destination.route,"/places/slovakia/turniansky-hrad");
+ assert.deepEqual(destination.coordinates,{lat:48.61097,lon:20.87454});
+ for(const lang of locales){
+  const response=await route.onRequestGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:destination.route,name:destination.localized_names[lang],lat:"48.610970",lon:"20.874540",entityType:"TouristAttraction"}),[],lang+" page contract");
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)?.[1];
+  assert.ok(story&&story.length>=700&&story.length<=800,lang+" story length "+(story?.length||0));
+  assert.ok(html.includes("Ladislav Luppa")&&html.includes("CC BY-SA 4.0"),lang+" verified photo attribution");
+  assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+" photo licence URL");
+  assert.ok(html.includes("turnanadbodvou.sk/zivot-v-obci/historia")&&html.includes("slovakia.travel/turniansky-hrad"),lang+" verified visitor and history links");
+  assert.ok(html.includes('href="/'+lang+'/places/slovakia/moldava-nad-bodvou"'),lang+" parent city link");
+  assert.ok(html.includes("view=map")&&html.includes("country=SK")&&html.includes("lat=48.610970")&&html.includes("lon=20.874540")&&html.includes("zoom=15"),lang+" map deep link");
+  assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+destination.route),lang+" sitemap URL");
+  const rendered=await onRequest({request:new Request("https://europe-explorer.org/"+lang+destination.route),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
+  const finalHtml=await rendered.text();
+  assert.match(finalHtml,/id="destination-local-landmarks"/,lang+" local landmark navigation");
+  assert.ok(finalHtml.includes('href="/'+lang+'/places/slovakia/moldava-nad-bodvou"'),lang+" separate parent-city navigation");
+  assert.ok(finalHtml.includes(photo),lang+" verified Turniansky Castle card photo");
+  assert.doesNotMatch(finalHtml,/id="destination-discovery"/,lang+" no global city graph");
+ }
+});
+test("Turniansky Castle is listed by its Moldava nad Bodvou hub and has no invented local peers",async()=>{
+ for(const lang of locales)assert.deepEqual(relations.locales[lang],[],lang+" no other eligible landmarks in this parent group");
+ assert.deepEqual(await getLocalLandmarkRelations("sk-turniansky-hrad"),relations.locales);
+ const hub=await localLandmarkDiscoveryHtml("cs","sk-moldava-nad-bodvou");
+ assert.ok(hub.includes('href="/cs/places/slovakia/turniansky-hrad"'));
+ assert.ok(hub.includes(photo),"Moldava nad Bodvou hub card uses the castle photo");
+ const member=await localLandmarkDiscoveryHtml("cs","sk-turniansky-hrad");
+ assert.ok(member.includes('href="/cs/places/slovakia/moldava-nad-bodvou"'));
+ assert.doesNotMatch(member,/destination-discovery/);
+});

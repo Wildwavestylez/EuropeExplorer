@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-kanton-geneve",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Jezero Neuchâtel a vinařská krajina",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 88
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-geneve",
+        "name": "Genf",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères / Greyerz",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Neuenburgersee und Weinlandschaft",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 88
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-geneve",
+        "name": "Geneva",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lake Neuchâtel and wine country",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 88
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-geneve",
+        "name": "Ginebra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausana",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lago de Neuchâtel y paisaje vitícola",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 88
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lac de Neuchâtel et paysage viticole",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 88
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-geneve",
+        "name": "Ginevra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Losanna",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lago di Neuchâtel e paesaggio viticolo",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 88
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Meer van Neuchâtel en wijnlandschap",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 88
+      }
+    ]
+  }
+}

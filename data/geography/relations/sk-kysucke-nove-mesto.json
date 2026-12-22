@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-kysucke-nove-mesto",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-budatinsky-hrad",
+        "name": "Budatínský hrad",
+        "route": "/places/slovakia/budatinsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Hrad Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-turzovka",
+        "name": "Turzovka",
+        "route": "/places/slovakia/turzovka",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-lietava",
+        "name": "Hrad Lietava",
+        "route": "/places/slovakia/hrad-lietava",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bytca",
+        "name": "Bytča",
+        "route": "/places/slovakia/bytca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-budatinsky-hrad",
+        "name": "Burg Budatín",
+        "route": "/places/slovakia/budatinsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Burg Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-turzovka",
+        "name": "Turzovka",
+        "route": "/places/slovakia/turzovka",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-lietava",
+        "name": "Burg Lietava",
+        "route": "/places/slovakia/hrad-lietava",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bytca",
+        "name": "Bytča",
+        "route": "/places/slovakia/bytca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-budatinsky-hrad",
+        "name": "Budatín Castle",
+        "route": "/places/slovakia/budatinsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Strečno Castle",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-turzovka",
+        "name": "Turzovka",
+        "route": "/places/slovakia/turzovka",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-lietava",
+        "name": "Lietava Castle",
+        "route": "/places/slovakia/hrad-lietava",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bytca",
+        "name": "Bytča",
+        "route": "/places/slovakia/bytca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-budatinsky-hrad",
+        "name": "Castillo de Budatín",
+        "route": "/places/slovakia/budatinsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Castillo de Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-turzovka",
+        "name": "Turzovka",
+        "route": "/places/slovakia/turzovka",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-lietava",
+        "name": "Castillo de Lietava",
+        "route": "/places/slovakia/hrad-lietava",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bytca",
+        "name": "Bytča",
+        "route": "/places/slovakia/bytca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-budatinsky-hrad",
+        "name": "Château de Budatín",
+        "route": "/places/slovakia/budatinsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Château de Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-turzovka",
+        "name": "Turzovka",
+        "route": "/places/slovakia/turzovka",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-lietava",
+        "name": "Château de Lietava",
+        "route": "/places/slovakia/hrad-lietava",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bytca",
+        "name": "Bytča",
+        "route": "/places/slovakia/bytca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-budatinsky-hrad",
+        "name": "Castello di Budatín",
+        "route": "/places/slovakia/budatinsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Castello di Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-turzovka",
+        "name": "Turzovka",
+        "route": "/places/slovakia/turzovka",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-lietava",
+        "name": "Castello di Lietava",
+        "route": "/places/slovakia/hrad-lietava",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bytca",
+        "name": "Bytča",
+        "route": "/places/slovakia/bytca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-budatinsky-hrad",
+        "name": "Kasteel Budatín",
+        "route": "/places/slovakia/budatinsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-krasno-nad-kysucou",
+        "name": "Krásno nad Kysucou",
+        "route": "/places/slovakia/krasno-nad-kysucou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrad-strecno",
+        "name": "Kasteel Strečno",
+        "route": "/places/slovakia/hrad-strecno",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-turzovka",
+        "name": "Turzovka",
+        "route": "/places/slovakia/turzovka",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-hrad-lietava",
+        "name": "Kasteel Lietava",
+        "route": "/places/slovakia/hrad-lietava",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-bytca",
+        "name": "Bytča",
+        "route": "/places/slovakia/bytca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      }
+    ]
+  }
+}

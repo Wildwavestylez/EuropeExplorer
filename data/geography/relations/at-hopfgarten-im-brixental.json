@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-hopfgarten-im-brixental",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal a Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "de": [
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal und Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "en": [
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal and Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "es": [
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal y Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal et Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "it": [
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal e Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 12
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal en Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ]
+  }
+}

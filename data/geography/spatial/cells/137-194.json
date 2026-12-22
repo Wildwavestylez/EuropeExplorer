@@ -1,0 +1,724 @@
+{
+  "cell_id": "137-194",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "at-admont",
+      "name": "Admont",
+      "route": "/places/austria/admont",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.575176,
+        "lon": 14.463254
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Admont",
+        "de": "Admont",
+        "en": "Admont",
+        "es": "Admont",
+        "fr": "Admont",
+        "it": "Admont",
+        "nl": "Admont"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-basilika-sonntagberg",
+      "name": "Basilika Sonntagberg",
+      "route": "/places/austria/basilika-sonntagberg",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.99626,
+        "lon": 14.76262
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bazilika Sonntagberg",
+        "de": "Basilika Sonntagberg",
+        "en": "Sonntagberg Basilica",
+        "es": "Basílica de Sonntagberg",
+        "fr": "Basilique de Sonntagberg",
+        "it": "Basilica di Sonntagberg",
+        "nl": "Basiliek Sonntagberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-eisenerz",
+      "name": "Eisenerz",
+      "route": "/places/austria/eisenerz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5587,
+        "lon": 14.8832
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenerz",
+        "de": "Eisenerz",
+        "en": "Eisenerz",
+        "es": "Eisenerz",
+        "fr": "Eisenerz",
+        "it": "Eisenerz",
+        "nl": "Eisenerz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-gesaeuse",
+      "name": "Nationalpark Gesäuse",
+      "route": "/places/austria/gesaeuse",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.5834,
+        "lon": 14.635
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nationalpark Gesäuse",
+        "de": "Nationalpark Gesäuse",
+        "en": "Gesäuse National Park",
+        "es": "Parque Nacional de Gesäuse",
+        "fr": "Parc national du Gesäuse",
+        "it": "Parco nazionale del Gesäuse",
+        "nl": "Nationaal Park Gesäuse"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-judenburg",
+      "name": "Judenburg",
+      "route": "/places/austria/judenburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.168233,
+        "lon": 14.661336
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Judenburg",
+        "de": "Judenburg",
+        "en": "Judenburg",
+        "es": "Judenburg",
+        "fr": "Judenburg",
+        "it": "Judenburg",
+        "nl": "Judenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-kirchdorf-an-der-krems",
+      "name": "Kirchdorf an der Krems",
+      "route": "/places/austria/kirchdorf-an-der-krems",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.905901,
+        "lon": 14.123402
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kirchdorf an der Krems",
+        "de": "Kirchdorf an der Krems",
+        "en": "Kirchdorf an der Krems",
+        "es": "Kirchdorf an der Krems",
+        "fr": "Kirchdorf an der Krems",
+        "it": "Kirchdorf an der Krems",
+        "nl": "Kirchdorf an der Krems"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-knittelfeld",
+      "name": "Knittelfeld",
+      "route": "/places/austria/knittelfeld",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.214528,
+        "lon": 14.829627
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Knittelfeld",
+        "de": "Knittelfeld",
+        "en": "Knittelfeld",
+        "es": "Knittelfeld",
+        "fr": "Knittelfeld",
+        "it": "Knittelfeld",
+        "nl": "Knittelfeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-liezen",
+      "name": "Liezen",
+      "route": "/places/austria/liezen",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.56667,
+        "lon": 14.23333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liezen",
+        "de": "Liezen",
+        "en": "Liezen",
+        "es": "Liezen",
+        "fr": "Liezen",
+        "it": "Liezen",
+        "nl": "Liezen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-losenstein",
+      "name": "Losenstein",
+      "route": "/places/austria/losenstein",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.92597,
+        "lon": 14.43223
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Losenstein",
+        "de": "Losenstein",
+        "en": "Losenstein",
+        "es": "Losenstein",
+        "fr": "Losenstein",
+        "it": "Losenstein",
+        "nl": "Losenstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-murau",
+      "name": "Murau",
+      "route": "/places/austria/murau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1106,
+        "lon": 14.1694
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Murau",
+        "de": "Murau",
+        "en": "Murau",
+        "es": "Murau",
+        "fr": "Murau",
+        "it": "Murau",
+        "nl": "Murau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-nationalpark-kalkalpen",
+      "name": "Nationalpark Kalkalpen",
+      "route": "/places/austria/nationalpark-kalkalpen",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.79,
+        "lon": 14.3736
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Národní park Kalkalpen",
+        "de": "Nationalpark Kalkalpen",
+        "en": "Kalkalpen National Park",
+        "es": "Parque nacional Kalkalpen",
+        "fr": "Parc national des Kalkalpen",
+        "it": "Parco nazionale Kalkalpen",
+        "nl": "Nationaal Park Kalkalpen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-radmer",
+      "name": "Radmer",
+      "route": "/places/austria/radmer",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.545898,
+        "lon": 14.760582
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Radmer",
+        "de": "Radmer",
+        "en": "Radmer",
+        "es": "Radmer",
+        "fr": "Radmer",
+        "it": "Radmer",
+        "nl": "Radmer"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-rottenmann",
+      "name": "Rottenmann",
+      "route": "/places/austria/rottenmann",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.52334,
+        "lon": 14.35851
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rottenmann",
+        "de": "Rottenmann",
+        "en": "Rottenmann",
+        "es": "Rottenmann",
+        "fr": "Rottenmann",
+        "it": "Rottenmann",
+        "nl": "Rottenmann"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-seckau",
+      "name": "Seckau",
+      "route": "/places/austria/seckau",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.274635,
+        "lon": 14.787885
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seckau",
+        "de": "Seckau",
+        "en": "Seckau",
+        "es": "Seckau",
+        "fr": "Seckau",
+        "it": "Seckau",
+        "nl": "Seckau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-spielberg",
+      "name": "Spielberg",
+      "route": "/places/austria/spielberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.216667,
+        "lon": 14.783333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spielberg",
+        "de": "Spielberg",
+        "en": "Spielberg",
+        "es": "Spielberg",
+        "fr": "Spielberg",
+        "it": "Spielberg",
+        "nl": "Spielberg"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "at-spital-am-pyhrn",
+      "name": "Spital am Pyhrn",
+      "route": "/places/austria/spital-am-pyhrn",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.66638,
+        "lon": 14.34141
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spital am Pyhrn",
+        "de": "Spital am Pyhrn",
+        "en": "Spital am Pyhrn",
+        "es": "Spital am Pyhrn",
+        "fr": "Spital am Pyhrn",
+        "it": "Spital am Pyhrn",
+        "nl": "Spital am Pyhrn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-stift-schlierbach",
+      "name": "Stift Schlierbach",
+      "route": "/places/austria/stift-schlierbach",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.936111,
+        "lon": 14.126944
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cisterciácký klášter Schlierbach",
+        "de": "Stift Schlierbach",
+        "en": "Schlierbach Abbey",
+        "es": "Abadía de Schlierbach",
+        "fr": "Abbaye de Schlierbach",
+        "it": "Abbazia di Schlierbach",
+        "nl": "Abdij van Schlierbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-trieben",
+      "name": "Trieben",
+      "route": "/places/austria/trieben",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.48716,
+        "lon": 14.47186
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trieben",
+        "de": "Trieben",
+        "en": "Trieben",
+        "es": "Trieben",
+        "fr": "Trieben",
+        "it": "Trieben",
+        "nl": "Trieben"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-vordernberg",
+      "name": "Vordernberg",
+      "route": "/places/austria/vordernberg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4869,
+        "lon": 14.9946
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vordernberg",
+        "de": "Vordernberg",
+        "en": "Vordernberg",
+        "es": "Vordernberg",
+        "fr": "Vordernberg",
+        "it": "Vordernberg",
+        "nl": "Vordernberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-waidhofen-an-der-ybbs",
+      "name": "Waidhofen an der Ybbs",
+      "route": "/places/austria/waidhofen-an-der-ybbs",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.96,
+        "lon": 14.77453
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waidhofen an der Ybbs",
+        "de": "Waidhofen an der Ybbs",
+        "en": "Waidhofen an der Ybbs",
+        "es": "Waidhofen an der Ybbs",
+        "fr": "Waidhofen an der Ybbs",
+        "it": "Waidhofen an der Ybbs",
+        "nl": "Waidhofen an der Ybbs"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-weyer",
+      "name": "Weyer",
+      "route": "/places/austria/weyer",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.857478,
+        "lon": 14.664486
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weyer",
+        "de": "Weyer",
+        "en": "Weyer",
+        "es": "Weyer",
+        "fr": "Weyer",
+        "it": "Weyer",
+        "nl": "Weyer"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-windischgarsten",
+      "name": "Windischgarsten",
+      "route": "/places/austria/windischgarsten",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.721809,
+        "lon": 14.328436
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Windischgarsten",
+        "de": "Windischgarsten",
+        "en": "Windischgarsten",
+        "es": "Windischgarsten",
+        "fr": "Windischgarsten",
+        "it": "Windischgarsten",
+        "nl": "Windischgarsten"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-zeltweg",
+      "name": "Zeltweg",
+      "route": "/places/austria/zeltweg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.187603,
+        "lon": 14.751625
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zeltweg",
+        "de": "Zeltweg",
+        "en": "Zeltweg",
+        "es": "Zeltweg",
+        "fr": "Zeltweg",
+        "it": "Zeltweg",
+        "nl": "Zeltweg"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    }
+  ]
+}

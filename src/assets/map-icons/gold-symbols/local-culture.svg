@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer — Gold Symbols — Local culture</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".25" stop-color="#ffd83d"/><stop offset=".65" stop-color="#f2a900"/><stop offset="1" stop-color="#a95c00"/></linearGradient>
+ <linearGradient id="lightGold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff3a4"/><stop offset="1" stop-color="#e89a00"/></linearGradient>
+ <filter id="glow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<g fill="none" stroke="#0874b5" stroke-width="15" opacity=".28" filter="url(#glow)">
+ <path d="M25 242V119q0-78 75-78 45 0 57 42 17-44 61-34 34 8 34 52v141z"/>
+</g>
+<!-- woman: hair, flower wreath and face -->
+<g stroke="#10243a" stroke-width="8" stroke-linejoin="round">
+ <path d="M35 105q-4-62 47-68 55-4 64 54l-9 53-95 0z" fill="url(#gold)"/>
+ <path d="M50 93q-4-39 33-43 42-4 50 42l-12 44H60z" fill="url(#lightGold)"/>
+ <path d="M49 73q12-31 34-32 31-5 50 23" fill="none" stroke="#fff1a0" stroke-width="5"/>
+ <path d="M48 53q-5-13 8-20 9-5 17 2 4-17 20-16 13 0 17 13 15-6 22 7 6 13-7 22-18-11-38-9-21-1-39 10z" fill="url(#gold)"/>
+ <path d="M44 112q-14 11-7 35 5 17 19 18l7-21M130 112q17 8 13 30-3 17-17 23l-8-20" fill="url(#gold)"/>
+ <path d="M61 131q-2 17 7 28h39q10-14 7-30" fill="url(#lightGold)"/>
+ <!-- floral wreath -->
+ <g fill="url(#gold)" stroke-width="4">
+  <circle cx="58" cy="37" r="8"/><circle cx="79" cy="22" r="8"/><circle cx="103" cy="23" r="8"/><circle cx="125" cy="39" r="8"/>
+  <circle cx="58" cy="37" r="3" fill="#10243a"/><circle cx="79" cy="22" r="3" fill="#10243a"/><circle cx="103" cy="23" r="3" fill="#10243a"/><circle cx="125" cy="39" r="3" fill="#10243a"/>
+ </g>
+ <!-- blouse and bodice -->
+ <path d="M24 244q2-63 35-82l25-9 24 0 27 12q26 17 31 79z" fill="url(#gold)"/>
+ <path d="M61 165l22-12 25 0 23 13-8 73H66z" fill="#10243a"/>
+ <path d="M82 160l13 15 13-15M84 178l22 18-22 18 22 18" fill="none" stroke="#ffd83d" stroke-width="5"/>
+ <path d="M30 204q18 5 34 1M129 205q18 6 31 1" fill="none" stroke="#fff0a0" stroke-width="5"/>
+ <!-- apron -->
+ <path d="M54 213q42 13 87 0l11 31H45z" fill="url(#lightGold)"/>
+ <path d="M77 225q17-19 34 0-17 18-34 0zM94 221v20M71 234l-12 4M117 234l12 4" fill="none" stroke="#10243a" stroke-width="4"/>
+</g>
+<!-- man behind/right with folk hat -->
+<g stroke="#10243a" stroke-width="8" stroke-linejoin="round">
+ <path d="M150 91q-1-42 34-48 38-4 47 35l-5 57h-71z" fill="url(#gold)"/>
+ <path d="M143 56q34-30 83-8l13 17q-48-9-96 5z" fill="url(#lightGold)"/>
+ <path d="M173 94q-3 18 6 29h32q9-14 5-30" fill="url(#lightGold)"/>
+ <path d="M149 147l24-17h39l27 21q16 17 16 93h-116q-3-69 10-97z" fill="url(#gold)"/>
+ <path d="M174 135l18 17 18-17M192 153v84" fill="none" stroke="#fff0a0" stroke-width="5"/>
+ <path d="M166 174l10-7 8 11-8 10-10-5zM211 174l-10-7-8 11 8 10 10-5z" fill="#10243a" stroke="#ffd83d" stroke-width="3"/>
+</g>
+<!-- accordion in foreground -->
+<g stroke="#10243a" stroke-width="7" stroke-linejoin="round">
+ <path d="M132 190l31-13 13 68-32 8z" fill="url(#gold)"/>
+ <path d="M163 177l46-14 16 75-49 10z" fill="url(#lightGold)"/>
+ <path d="M178 179l11 61M190 175l11 63M202 171l12 65" fill="none" stroke="#a65c00" stroke-width="4"/>
+ <path d="M136 195l18-7M142 211l18-7M146 228l18-7" fill="none" stroke="#fff1a0" stroke-width="3"/>
+ <g fill="#10243a" stroke="#ffd83d" stroke-width="2">
+  <circle cx="149" cy="199" r="4"/><circle cx="154" cy="216" r="4"/><circle cx="158" cy="232" r="4"/>
+  <circle cx="202" cy="191" r="4"/><circle cx="207" cy="211" r="4"/><circle cx="211" cy="229" r="4"/>
+ </g>
+</g>
+</svg>

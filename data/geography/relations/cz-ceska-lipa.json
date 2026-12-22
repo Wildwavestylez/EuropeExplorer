@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-ceska-lipa",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Máchovo jezero",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Hrad Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "České Švýcarsko",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-novy-bor",
+        "name": "Haida",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Mácha-See",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Burg Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Böhmische Schweiz",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-decin",
+        "name": "Tetschen",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Warnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Prebischtor",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Herrnskretschen",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lake Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Bezděz Castle",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Bohemian Switzerland",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lago Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Castillo de Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Suiza de Bohemia",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lac Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Château de Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Suisse bohémienne",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Lago Mácha",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Castello di Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Svizzera Boema",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-machovo-jezero",
+        "name": "Mácha-meer",
+        "route": "/places/czechia/machovo-jezero",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-bezdez",
+        "name": "Kasteel Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Boheems Zwitserland",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ]
+  }
+}

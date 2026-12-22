@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-winterthur",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zúrich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zurich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhouse",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovie)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zoug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zurigo",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Sciaffusa",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Argovia)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zugo",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 14
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-schaffhausen",
+        "name": "Schaffhausen",
+        "route": "/places/switzerland/schaffhausen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-rapperswil-jona",
+        "name": "Rapperswil-Jona",
+        "route": "/places/switzerland/rapperswil-jona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "ch-baden-aargau",
+        "name": "Baden (Aargau)",
+        "route": "/places/switzerland/baden-aargau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "ch-einsiedeln",
+        "name": "Einsiedeln",
+        "route": "/places/switzerland/einsiedeln",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 41
+      }
+    ]
+  }
+}

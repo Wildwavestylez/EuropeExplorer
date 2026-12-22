@@ -1,0 +1,33 @@
+import registry from "../../data/geography/registry.json" with { type: "json" };
+import {destinationDiscoveryHtml} from "../_lib/destination-discovery.js";
+import {localClusterDiscoveryHtml,localLandmarkDiscoveryHtml} from "../_lib/local-cluster-discovery.js";
+
+// Normalize legacy landing-page colors to the Czech reference palette centrally.
+function normalizeLandingPalette(html){
+ const palette={ '#101d2a':'#101c2b','#101d2b':'#101c2b','#101c2a':'#101c2b','#132333':'#142334','#132334':'#142334','#182a39':'#172b3e','#182a3a':'#172b3e','#e8c69f':'#f2a65a','#e8c69e':'#f2a65a','#e3ad72':'#f2a65a','#d8b080':'#f2a65a','#d4b080':'#f2a65a','#d4a875':'#f2a65a','#d4a66f':'#f2a65a','#d2a36f':'#f2a65a','#e8c69f':'#f2a65a','#f0c99e':'#f2a65a','#f0c69a':'#f2a65a','#e9c79d':'#f2a65a','#e4bd8e':'#f2a65a','#e2b783':'#f2a65a','#e0b27b':'#f2a65a' };
+ return html.replace(/<style>([\s\S]*?)<\/style>/gi,(_,css)=>'<style>'+css.replace(/#[0-9a-f]{6}\b/gi,color=>palette[color.toLowerCase()]||color)+'</style>');
+}
+function htmlResponse(body,response){const headers=new Headers(response.headers);headers.delete("content-length");headers.delete("content-encoding");headers.delete("etag");return new Response(body,{status:response.status,statusText:response.statusText,headers});}
+export async function onRequest(context){
+ const response=await context.next(),type=response.headers.get("content-type")||"";
+ if(!response.ok||!type.includes("text/html"))return response;
+ const match=new URL(context.request.url).pathname.match(/^\/([a-z]{2})(\/places\/.*)$/);if(!match)return response;
+ const [,lang,route]=match,destination=registry.destinations.find(item=>item.route===route&&item.record_status==="active");
+ if(!destination||!destination.supported_languages.includes(lang))return response;
+ let html=normalizeLandingPalette(await response.text());if(!html.includes("</main>"))return htmlResponse(html,response);
+ const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
+ const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
+ const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
+ const sections=[];
+ const localSections=[];
+ if(!hasLocalLandmarks){const landmarkSection=await localLandmarkDiscoveryHtml(lang,destination.id);if(landmarkSection)localSections.push(landmarkSection);}
+ if(!hasLocalCluster){const areaSection=localClusterDiscoveryHtml(lang,destination.id);if(areaSection)localSections.push(areaSection);}
+ if(localSections.length){
+  const globalSectionIndex=html.search(/<section\b[^>]*\bid="destination-discovery"/);
+  if(globalSectionIndex>=0)html=html.slice(0,globalSectionIndex)+localSections.join("")+html.slice(globalSectionIndex);
+  else sections.push(...localSections);
+ }
+ if(!hasGlobal&&destination.discovery_scope!=="local_cluster"){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
+ if(!sections.length)return htmlResponse(html,response);
+ html=html.replace("</main>",sections.join("")+"</main>");return htmlResponse(html,response);
+}

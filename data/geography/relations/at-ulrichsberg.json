@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-ulrichsberg",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-aigen-schlaegl",
+        "name": "Aigen-Schlägl",
+        "route": "/places/austria/aigen-schlaegl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-engelhartszell",
+        "name": "Engelhartszell",
+        "route": "/places/austria/engelhartszell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögener Schlinge",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-bad-leonfelden",
+        "name": "Bad Leonfelden",
+        "route": "/places/austria/bad-leonfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "at-aigen-schlaegl",
+        "name": "Aigen-Schlägl",
+        "route": "/places/austria/aigen-schlaegl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-engelhartszell",
+        "name": "Engelhartszell",
+        "route": "/places/austria/engelhartszell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögener Schlinge",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-bad-leonfelden",
+        "name": "Bad Leonfelden",
+        "route": "/places/austria/bad-leonfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "at-aigen-schlaegl",
+        "name": "Aigen-Schlägl",
+        "route": "/places/austria/aigen-schlaegl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-engelhartszell",
+        "name": "Engelhartszell",
+        "route": "/places/austria/engelhartszell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögen Oxbow",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-bad-leonfelden",
+        "name": "Bad Leonfelden",
+        "route": "/places/austria/bad-leonfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "at-aigen-schlaegl",
+        "name": "Aigen-Schlägl",
+        "route": "/places/austria/aigen-schlaegl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-engelhartszell",
+        "name": "Engelhartszell",
+        "route": "/places/austria/engelhartszell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Meandro de Schlögen",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-bad-leonfelden",
+        "name": "Bad Leonfelden",
+        "route": "/places/austria/bad-leonfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-aigen-schlaegl",
+        "name": "Aigen-Schlägl",
+        "route": "/places/austria/aigen-schlaegl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-engelhartszell",
+        "name": "Engelhartszell",
+        "route": "/places/austria/engelhartszell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Méandre de Schlögen",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-bad-leonfelden",
+        "name": "Bad Leonfelden",
+        "route": "/places/austria/bad-leonfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "at-aigen-schlaegl",
+        "name": "Aigen-Schlägl",
+        "route": "/places/austria/aigen-schlaegl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-engelhartszell",
+        "name": "Engelhartszell",
+        "route": "/places/austria/engelhartszell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Meandro di Schlögen",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-bad-leonfelden",
+        "name": "Bad Leonfelden",
+        "route": "/places/austria/bad-leonfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-aigen-schlaegl",
+        "name": "Aigen-Schlägl",
+        "route": "/places/austria/aigen-schlaegl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-rohrbach-berg",
+        "name": "Rohrbach-Berg",
+        "route": "/places/austria/rohrbach-berg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haslach-an-der-muehl",
+        "name": "Haslach an der Mühl",
+        "route": "/places/austria/haslach-an-der-muehl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "at-engelhartszell",
+        "name": "Engelhartszell",
+        "route": "/places/austria/engelhartszell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-schloegener-schlinge",
+        "name": "Schlögenbocht",
+        "route": "/places/austria/schloegener-schlinge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "de-freyung",
+        "name": "Freyung",
+        "route": "/places/germany/freyung",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-bad-leonfelden",
+        "name": "Bad Leonfelden",
+        "route": "/places/austria/bad-leonfelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}

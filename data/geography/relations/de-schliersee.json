@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-schliersee",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee – alpské jezero",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-wendelstein",
+        "name": "Wendelstein",
+        "route": "/places/germany/wendelstein",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-wendelstein",
+        "name": "Wendelstein",
+        "route": "/places/germany/wendelstein",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Lake Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-wendelstein",
+        "name": "Wendelstein",
+        "route": "/places/germany/wendelstein",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Lago Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-wendelstein",
+        "name": "Wendelstein",
+        "route": "/places/germany/wendelstein",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Lac Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-wendelstein",
+        "name": "Wendelstein",
+        "route": "/places/germany/wendelstein",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Lago Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-wendelstein",
+        "name": "Wendelstein",
+        "route": "/places/germany/wendelstein",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-miesbach",
+        "name": "Miesbach",
+        "route": "/places/germany/miesbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-tegernsee",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-tegernsee-lake",
+        "name": "Tegernsee",
+        "route": "/places/germany/tegernsee-lake",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 9
+      },
+      {
+        "id": "de-wendelstein",
+        "name": "Wendelstein",
+        "route": "/places/germany/wendelstein",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-mariastein",
+        "name": "Mariastein",
+        "route": "/places/austria/mariastein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      }
+    ]
+  }
+}

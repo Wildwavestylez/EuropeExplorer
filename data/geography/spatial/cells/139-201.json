@@ -1,0 +1,352 @@
+{
+  "cell_id": "139-201",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 21,
+    "maxLon": 22
+  },
+  "destinations": [
+    {
+      "id": "sk-bardejov",
+      "name": "Bardejov",
+      "route": "/places/slovakia/bardejov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.292222,
+        "lon": 21.276389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bardejov",
+        "de": "Bardejov",
+        "en": "Bardejov",
+        "es": "Bardejov",
+        "fr": "Bardejov",
+        "it": "Bardejov",
+        "nl": "Bardejov"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "sk-dreveny-chram-bodruzal",
+      "name": "Dřevěný chrám v Bodružalu",
+      "route": "/places/slovakia/dreveny-chram-bodruzal",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.35275,
+        "lon": 21.70744
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný chrám v Bodružalu",
+        "de": "Holzkirche von Bodružal",
+        "en": "Wooden Church of Bodružal",
+        "es": "Iglesia de madera de Bodružal",
+        "fr": "Église en bois de Bodružal",
+        "it": "Chiesa lignea di Bodružal",
+        "nl": "Houten kerk van Bodružal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-dreveny-chram-ladomirova",
+      "name": "Dřevěný chrám v Ladomirové",
+      "route": "/places/slovakia/dreveny-chram-ladomirova",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.329722,
+        "lon": 21.624722
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný chrám v Ladomirové",
+        "de": "Holzkirche von Ladomirová",
+        "en": "Wooden Church of St Michael the Archangel in Ladomirová",
+        "es": "Iglesia de madera de San Miguel Arcángel en Ladomirová",
+        "fr": "Église en bois Saint-Michel-Archange de Ladomirová",
+        "it": "Chiesa lignea di San Michele Arcangelo a Ladomirová",
+        "nl": "Houten kerk van Sint-Michaël de Aartsengel in Ladomirová"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-dreveny-kostol-hervartov",
+      "name": "Dřevěný kostel v Hervartově",
+      "route": "/places/slovakia/dreveny-kostol-hervartov",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.246944,
+        "lon": 21.205
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný kostel v Hervartově",
+        "de": "Holzkirche von Hervartov",
+        "en": "Wooden Church of St Francis of Assisi in Hervartov",
+        "es": "Iglesia de madera de San Francisco de Asís en Hervartov",
+        "fr": "Église en bois Saint-François-d’Assise de Hervartov",
+        "it": "Chiesa lignea di San Francesco d’Assisi a Hervartov",
+        "nl": "Houten kerk van Sint-Franciscus van Assisi in Hervartov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hrad-zborov",
+      "name": "Hrad Zborov",
+      "route": "/places/slovakia/hrad-zborov",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.353424,
+        "lon": 21.298546
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Zborov",
+        "de": "Burg Zborov",
+        "en": "Zborov Castle",
+        "es": "Castillo de Zborov",
+        "fr": "Château de Zborov",
+        "it": "Castello di Zborov",
+        "nl": "Kasteel Zborov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-kapusiansky-hrad",
+      "name": "Kapušiansky hrad",
+      "route": "/places/slovakia/kapusiansky-hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.055174,
+        "lon": 21.320211
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kapušiansky hrad",
+        "de": "Burg Kapušany",
+        "en": "Kapušany Castle",
+        "es": "Castillo de Kapušany",
+        "fr": "Château de Kapušany",
+        "it": "Castello di Kapušany",
+        "nl": "Kasteel Kapušany"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-medzilaborce",
+      "name": "Medzilaborce",
+      "route": "/places/slovakia/medzilaborce",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2689,
+        "lon": 21.905
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Medzilaborce",
+        "de": "Medzilaborce",
+        "en": "Medzilaborce",
+        "es": "Medzilaborce",
+        "fr": "Medzilaborce",
+        "it": "Medzilaborce",
+        "nl": "Medzilaborce"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-sabinov",
+      "name": "Sabinov",
+      "route": "/places/slovakia/sabinov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.103611,
+        "lon": 21.098056
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sabinov",
+        "de": "Sabinov",
+        "en": "Sabinov",
+        "es": "Sabinov",
+        "fr": "Sabinov",
+        "it": "Sabinov",
+        "nl": "Sabinov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-sarissky-hrad",
+      "name": "Šarišský hrad",
+      "route": "/places/slovakia/sarissky-hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.051389,
+        "lon": 21.176389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šarišský hrad",
+        "de": "Burg Šariš",
+        "en": "Šariš Castle",
+        "es": "Castillo de Šariš",
+        "fr": "Château de Šariš",
+        "it": "Castello di Šariš",
+        "nl": "Kasteel Šariš"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-stropkov",
+      "name": "Stropkov",
+      "route": "/places/slovakia/stropkov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.20178,
+        "lon": 21.65316
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stropkov",
+        "de": "Stropkov",
+        "en": "Stropkov",
+        "es": "Stropkov",
+        "fr": "Stropkov",
+        "it": "Stropkov",
+        "nl": "Stropkov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-svidnik",
+      "name": "Svidník",
+      "route": "/places/slovakia/svidnik",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.30666,
+        "lon": 21.569222
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svidník",
+        "de": "Svidník",
+        "en": "Svidník",
+        "es": "Svidník",
+        "fr": "Svidník",
+        "it": "Svidník",
+        "nl": "Svidník"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

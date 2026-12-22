@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-sastin-straze",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – zámek a jeskyně Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Hrad Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Göding",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Lundenburg",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – Schloss und Höhle Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Burg Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – Castle and Driny Cave",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Dobrá Voda Castle",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – castillo y cueva Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Castillo de Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – château et grotte Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Château de Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – castello e grotta Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Castello di Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-holic",
+        "name": "Holíč",
+        "route": "/places/slovakia/holic",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – kasteel en grot Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-dobra-voda",
+        "name": "Kasteel Dobrá Voda",
+        "route": "/places/slovakia/hrad-dobra-voda",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ]
+  }
+}

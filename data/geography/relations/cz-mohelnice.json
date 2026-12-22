@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-mohelnice",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-moravska-trebova",
+        "name": "Moravská Třebová",
+        "route": "/places/czechia/moravska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lanskroun",
+        "name": "Lanškroun",
+        "route": "/places/czechia/lanskroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Littau",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Mährisch Neustadt",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-moravska-trebova",
+        "name": "Mährisch Trübau",
+        "route": "/places/czechia/moravska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Mährisch Schönberg",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lanskroun",
+        "name": "Landskron",
+        "route": "/places/czechia/lanskroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sternberk",
+        "name": "Sternberg",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-moravska-trebova",
+        "name": "Moravská Třebová",
+        "route": "/places/czechia/moravska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lanskroun",
+        "name": "Lanškroun",
+        "route": "/places/czechia/lanskroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-moravska-trebova",
+        "name": "Moravská Třebová",
+        "route": "/places/czechia/moravska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lanskroun",
+        "name": "Lanškroun",
+        "route": "/places/czechia/lanskroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-moravska-trebova",
+        "name": "Moravská Třebová",
+        "route": "/places/czechia/moravska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lanskroun",
+        "name": "Lanškroun",
+        "route": "/places/czechia/lanskroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-moravska-trebova",
+        "name": "Moravská Třebová",
+        "route": "/places/czechia/moravska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lanskroun",
+        "name": "Lanškroun",
+        "route": "/places/czechia/lanskroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-moravska-trebova",
+        "name": "Moravská Třebová",
+        "route": "/places/czechia/moravska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-konice",
+        "name": "Konice",
+        "route": "/places/czechia/konice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-lanskroun",
+        "name": "Lanškroun",
+        "route": "/places/czechia/lanskroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sternberk",
+        "name": "Šternberk",
+        "route": "/places/czechia/sternberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-gamlitz",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-ehrenhausen-an-der-weinstrasse",
+        "name": "Ehrenhausen an der Weinstraße",
+        "route": "/places/austria/ehrenhausen-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-flavia-solva",
+        "name": "Flavia Solva",
+        "route": "/places/austria/flavia-solva",
+        "country_code": "AT",
+        "type": "archaeological_site",
+        "distance_km": 6
+      },
+      {
+        "id": "at-leibnitz",
+        "name": "Leibnitz",
+        "route": "/places/austria/leibnitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-wildon",
+        "name": "Wildon",
+        "route": "/places/austria/wildon",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gross-sankt-florian",
+        "name": "Groß Sankt Florian",
+        "route": "/places/austria/gross-sankt-florian",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "at-ehrenhausen-an-der-weinstrasse",
+        "name": "Ehrenhausen an der Weinstraße",
+        "route": "/places/austria/ehrenhausen-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-flavia-solva",
+        "name": "Flavia Solva",
+        "route": "/places/austria/flavia-solva",
+        "country_code": "AT",
+        "type": "archaeological_site",
+        "distance_km": 6
+      },
+      {
+        "id": "at-leibnitz",
+        "name": "Leibnitz",
+        "route": "/places/austria/leibnitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-wildon",
+        "name": "Wildon",
+        "route": "/places/austria/wildon",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gross-sankt-florian",
+        "name": "Groß Sankt Florian",
+        "route": "/places/austria/gross-sankt-florian",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "at-ehrenhausen-an-der-weinstrasse",
+        "name": "Ehrenhausen an der Weinstraße",
+        "route": "/places/austria/ehrenhausen-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-flavia-solva",
+        "name": "Flavia Solva",
+        "route": "/places/austria/flavia-solva",
+        "country_code": "AT",
+        "type": "archaeological_site",
+        "distance_km": 6
+      },
+      {
+        "id": "at-leibnitz",
+        "name": "Leibnitz",
+        "route": "/places/austria/leibnitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-wildon",
+        "name": "Wildon",
+        "route": "/places/austria/wildon",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gross-sankt-florian",
+        "name": "Groß Sankt Florian",
+        "route": "/places/austria/gross-sankt-florian",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "at-ehrenhausen-an-der-weinstrasse",
+        "name": "Ehrenhausen an der Weinstraße",
+        "route": "/places/austria/ehrenhausen-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-flavia-solva",
+        "name": "Flavia Solva",
+        "route": "/places/austria/flavia-solva",
+        "country_code": "AT",
+        "type": "archaeological_site",
+        "distance_km": 6
+      },
+      {
+        "id": "at-leibnitz",
+        "name": "Leibnitz",
+        "route": "/places/austria/leibnitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-wildon",
+        "name": "Wildon",
+        "route": "/places/austria/wildon",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gross-sankt-florian",
+        "name": "Groß Sankt Florian",
+        "route": "/places/austria/gross-sankt-florian",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-ehrenhausen-an-der-weinstrasse",
+        "name": "Ehrenhausen an der Weinstraße",
+        "route": "/places/austria/ehrenhausen-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-flavia-solva",
+        "name": "Flavia Solva",
+        "route": "/places/austria/flavia-solva",
+        "country_code": "AT",
+        "type": "archaeological_site",
+        "distance_km": 6
+      },
+      {
+        "id": "at-leibnitz",
+        "name": "Leibnitz",
+        "route": "/places/austria/leibnitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-wildon",
+        "name": "Wildon",
+        "route": "/places/austria/wildon",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gross-sankt-florian",
+        "name": "Groß Sankt Florian",
+        "route": "/places/austria/gross-sankt-florian",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "at-ehrenhausen-an-der-weinstrasse",
+        "name": "Ehrenhausen an der Weinstraße",
+        "route": "/places/austria/ehrenhausen-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-flavia-solva",
+        "name": "Flavia Solva",
+        "route": "/places/austria/flavia-solva",
+        "country_code": "AT",
+        "type": "archaeological_site",
+        "distance_km": 6
+      },
+      {
+        "id": "at-leibnitz",
+        "name": "Leibnitz",
+        "route": "/places/austria/leibnitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-wildon",
+        "name": "Wildon",
+        "route": "/places/austria/wildon",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gross-sankt-florian",
+        "name": "Groß Sankt Florian",
+        "route": "/places/austria/gross-sankt-florian",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-ehrenhausen-an-der-weinstrasse",
+        "name": "Ehrenhausen an der Weinstraße",
+        "route": "/places/austria/ehrenhausen-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-flavia-solva",
+        "name": "Flavia Solva",
+        "route": "/places/austria/flavia-solva",
+        "country_code": "AT",
+        "type": "archaeological_site",
+        "distance_km": 6
+      },
+      {
+        "id": "at-leibnitz",
+        "name": "Leibnitz",
+        "route": "/places/austria/leibnitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-wildon",
+        "name": "Wildon",
+        "route": "/places/austria/wildon",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gross-sankt-florian",
+        "name": "Groß Sankt Florian",
+        "route": "/places/austria/gross-sankt-florian",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ]
+  }
+}

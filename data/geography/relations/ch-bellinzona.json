@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-bellinzona",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Valle Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-andermatt",
+        "name": "Andermatt",
+        "route": "/places/switzerland/andermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee a Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Verzascatal",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-andermatt",
+        "name": "Andermatt",
+        "route": "/places/switzerland/andermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee und Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton of Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Verzasca Valley",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-andermatt",
+        "name": "Andermatt",
+        "route": "/places/switzerland/andermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Lake Sils and Lake Silvaplana",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantón del Tesino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Valle Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-andermatt",
+        "name": "Andermatt",
+        "route": "/places/switzerland/andermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee y Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton du Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Vallée de la Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-andermatt",
+        "name": "Andermatt",
+        "route": "/places/switzerland/andermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee et Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantone Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Valle Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-andermatt",
+        "name": "Andermatt",
+        "route": "/places/switzerland/andermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee e Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Verzasca-dal",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-andermatt",
+        "name": "Andermatt",
+        "route": "/places/switzerland/andermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee en Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 63
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      }
+    ]
+  }
+}

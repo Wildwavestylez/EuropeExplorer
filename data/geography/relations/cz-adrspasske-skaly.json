@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-adrspasske-skaly",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Teplické skály",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Teplické Felsen",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Braunau in Böhmen",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trautenau",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Nachod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Königinhof an der Elbe",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Schneekoppe",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Neustadt an der Mettau",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Teplice Rocks",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Rocas de Teplice",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Monte Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Rochers de Teplice",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Mont Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Rocce di Teplice",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Monte Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Rotsen van Teplice",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ]
+  }
+}

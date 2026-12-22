@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-lindenberg-im-allgaeu",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-immenstadt-im-allgaeu",
+        "name": "Immenstadt im Allgäu",
+        "route": "/places/germany/immenstadt-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "de": [
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-immenstadt-im-allgaeu",
+        "name": "Immenstadt im Allgäu",
+        "route": "/places/germany/immenstadt-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "en": [
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau on Lake Constance",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-immenstadt-im-allgaeu",
+        "name": "Immenstadt im Allgäu",
+        "route": "/places/germany/immenstadt-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "es": [
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago de Constanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-immenstadt-im-allgaeu",
+        "name": "Immenstadt im Allgäu",
+        "route": "/places/germany/immenstadt-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lac de Constance)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-immenstadt-im-allgaeu",
+        "name": "Immenstadt im Allgäu",
+        "route": "/places/germany/immenstadt-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "Saint-Gall",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "it": [
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago di Costanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-immenstadt-im-allgaeu",
+        "name": "Immenstadt im Allgäu",
+        "route": "/places/germany/immenstadt-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "San Gallo",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-immenstadt-im-allgaeu",
+        "name": "Immenstadt im Allgäu",
+        "route": "/places/germany/immenstadt-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-grosses-walsertal",
+        "name": "Großes Walsertal",
+        "route": "/places/austria/grosses-walsertal",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 47
+      }
+    ]
+  }
+}

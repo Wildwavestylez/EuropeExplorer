@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-myrafaelle",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Přírodní park Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Klášter Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "de": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Naturpark Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Stift Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "en": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Hohe Wand Nature Park",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Heiligenkreuz Abbey",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "es": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parque natural Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Abadía de Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parc naturel Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Abbaye de Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "it": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parco naturale Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Abbazia di Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Natuurpark Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Abdij Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ]
+  }
+}

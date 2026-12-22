@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-spittal-an-der-drau",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See a Stift Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 7
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica a Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Naturpark Dobratsch a Villacher Alpenstraße",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Groppensteinschlucht",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See und Stift Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 7
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica und Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Naturpark Dobratsch und Villacher Alpenstraße",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Groppensteinschlucht",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lake Millstatt and Millstatt Abbey",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 7
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica and Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Dobratsch Nature Park and Villach Alpine Road",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Groppenstein Gorge",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lago Millstätter See y abadía de Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 7
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica y Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Parque natural del Dobratsch y carretera alpina de Villach",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Garganta de Groppenstein",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lac Millstätter See et abbaye de Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 7
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica et Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Parc naturel du Dobratsch et route alpine de Villach",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Gorge de Groppenstein",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lago Millstätter See e abbazia di Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 7
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica e Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Parco naturale del Dobratsch e strada alpina di Villach",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Gola di Groppenstein",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See en abdij van Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 7
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica en Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Naturpark Dobratsch en Villacher Alpenstraße",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-groppensteinschlucht",
+        "name": "Groppensteinschlucht",
+        "route": "/places/austria/groppensteinschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ]
+  }
+}

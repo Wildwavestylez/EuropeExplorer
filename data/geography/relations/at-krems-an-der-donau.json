@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-krems-an-der-donau",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-mautern-an-der-donau",
+        "name": "Mautern an der Donau",
+        "route": "/places/austria/mautern-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "at-durnstein",
+        "name": "Dürnstein",
+        "route": "/places/austria/durnstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weissenkirchen-in-der-wachau",
+        "name": "Weißenkirchen in der Wachau",
+        "route": "/places/austria/weissenkirchen-in-der-wachau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-traismauer",
+        "name": "Traismauer",
+        "route": "/places/austria/traismauer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – kulturní krajina UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 13
+      },
+      {
+        "id": "at-spitz-an-der-donau",
+        "name": "Spitz an der Donau",
+        "route": "/places/austria/spitz-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gars-am-kamp",
+        "name": "Gars am Kamp",
+        "route": "/places/austria/gars-am-kamp",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "de": [
+      {
+        "id": "at-mautern-an-der-donau",
+        "name": "Mautern an der Donau",
+        "route": "/places/austria/mautern-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "at-durnstein",
+        "name": "Dürnstein",
+        "route": "/places/austria/durnstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weissenkirchen-in-der-wachau",
+        "name": "Weißenkirchen in der Wachau",
+        "route": "/places/austria/weissenkirchen-in-der-wachau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-traismauer",
+        "name": "Traismauer",
+        "route": "/places/austria/traismauer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – Kulturlandschaft und UNESCO-Welterbe",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 13
+      },
+      {
+        "id": "at-spitz-an-der-donau",
+        "name": "Spitz an der Donau",
+        "route": "/places/austria/spitz-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gars-am-kamp",
+        "name": "Gars am Kamp",
+        "route": "/places/austria/gars-am-kamp",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "en": [
+      {
+        "id": "at-mautern-an-der-donau",
+        "name": "Mautern an der Donau",
+        "route": "/places/austria/mautern-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "at-durnstein",
+        "name": "Dürnstein",
+        "route": "/places/austria/durnstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weissenkirchen-in-der-wachau",
+        "name": "Weißenkirchen in der Wachau",
+        "route": "/places/austria/weissenkirchen-in-der-wachau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-traismauer",
+        "name": "Traismauer",
+        "route": "/places/austria/traismauer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – UNESCO Cultural Landscape",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 13
+      },
+      {
+        "id": "at-spitz-an-der-donau",
+        "name": "Spitz an der Donau",
+        "route": "/places/austria/spitz-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gars-am-kamp",
+        "name": "Gars am Kamp",
+        "route": "/places/austria/gars-am-kamp",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "es": [
+      {
+        "id": "at-mautern-an-der-donau",
+        "name": "Mautern an der Donau",
+        "route": "/places/austria/mautern-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "at-durnstein",
+        "name": "Dürnstein",
+        "route": "/places/austria/durnstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weissenkirchen-in-der-wachau",
+        "name": "Weißenkirchen in der Wachau",
+        "route": "/places/austria/weissenkirchen-in-der-wachau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-traismauer",
+        "name": "Traismauer",
+        "route": "/places/austria/traismauer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – paisaje cultural de la UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 13
+      },
+      {
+        "id": "at-spitz-an-der-donau",
+        "name": "Spitz an der Donau",
+        "route": "/places/austria/spitz-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gars-am-kamp",
+        "name": "Gars am Kamp",
+        "route": "/places/austria/gars-am-kamp",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-mautern-an-der-donau",
+        "name": "Mautern an der Donau",
+        "route": "/places/austria/mautern-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "at-durnstein",
+        "name": "Dürnstein",
+        "route": "/places/austria/durnstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weissenkirchen-in-der-wachau",
+        "name": "Weißenkirchen in der Wachau",
+        "route": "/places/austria/weissenkirchen-in-der-wachau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-traismauer",
+        "name": "Traismauer",
+        "route": "/places/austria/traismauer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – paysage culturel UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 13
+      },
+      {
+        "id": "at-spitz-an-der-donau",
+        "name": "Spitz an der Donau",
+        "route": "/places/austria/spitz-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gars-am-kamp",
+        "name": "Gars am Kamp",
+        "route": "/places/austria/gars-am-kamp",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "it": [
+      {
+        "id": "at-mautern-an-der-donau",
+        "name": "Mautern an der Donau",
+        "route": "/places/austria/mautern-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "at-durnstein",
+        "name": "Dürnstein",
+        "route": "/places/austria/durnstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weissenkirchen-in-der-wachau",
+        "name": "Weißenkirchen in der Wachau",
+        "route": "/places/austria/weissenkirchen-in-der-wachau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-traismauer",
+        "name": "Traismauer",
+        "route": "/places/austria/traismauer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – paesaggio culturale UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 13
+      },
+      {
+        "id": "at-spitz-an-der-donau",
+        "name": "Spitz an der Donau",
+        "route": "/places/austria/spitz-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gars-am-kamp",
+        "name": "Gars am Kamp",
+        "route": "/places/austria/gars-am-kamp",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-mautern-an-der-donau",
+        "name": "Mautern an der Donau",
+        "route": "/places/austria/mautern-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "at-durnstein",
+        "name": "Dürnstein",
+        "route": "/places/austria/durnstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weissenkirchen-in-der-wachau",
+        "name": "Weißenkirchen in der Wachau",
+        "route": "/places/austria/weissenkirchen-in-der-wachau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-traismauer",
+        "name": "Traismauer",
+        "route": "/places/austria/traismauer",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – UNESCO-cultuurlandschap",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 13
+      },
+      {
+        "id": "at-spitz-an-der-donau",
+        "name": "Spitz an der Donau",
+        "route": "/places/austria/spitz-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gars-am-kamp",
+        "name": "Gars am Kamp",
+        "route": "/places/austria/gars-am-kamp",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ]
+  }
+}

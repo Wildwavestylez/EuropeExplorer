@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-nova-bana",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Klášter Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 35
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Schemnitz",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Kloster Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 35
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Bzovík Monastery",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 35
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Monasterio de Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 35
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Monastère de Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 35
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Monastero di Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 35
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-partizanske",
+        "name": "Partizánske",
+        "route": "/places/slovakia/partizanske",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-klastor-bzovik",
+        "name": "Klooster van Bzovík",
+        "route": "/places/slovakia/klastor-bzovik",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 35
+      }
+    ]
+  }
+}

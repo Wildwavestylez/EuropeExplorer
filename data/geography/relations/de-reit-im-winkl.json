@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-reit-im-winkl",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-ruhpolding",
+        "name": "Ruhpolding",
+        "route": "/places/germany/ruhpolding",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-johann-in-tirol",
+        "name": "St. Johann in Tirol",
+        "route": "/places/austria/st-johann-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal a Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "de-prien-am-chiemsee",
+        "name": "Prien am Chiemsee",
+        "route": "/places/germany/prien-am-chiemsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-ruhpolding",
+        "name": "Ruhpolding",
+        "route": "/places/germany/ruhpolding",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-johann-in-tirol",
+        "name": "St. Johann in Tirol",
+        "route": "/places/austria/st-johann-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal und Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "de-prien-am-chiemsee",
+        "name": "Prien am Chiemsee",
+        "route": "/places/germany/prien-am-chiemsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-ruhpolding",
+        "name": "Ruhpolding",
+        "route": "/places/germany/ruhpolding",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-johann-in-tirol",
+        "name": "St. Johann in Tirol",
+        "route": "/places/austria/st-johann-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal and Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lake Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "de-prien-am-chiemsee",
+        "name": "Prien am Chiemsee",
+        "route": "/places/germany/prien-am-chiemsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-ruhpolding",
+        "name": "Ruhpolding",
+        "route": "/places/germany/ruhpolding",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-johann-in-tirol",
+        "name": "St. Johann in Tirol",
+        "route": "/places/austria/st-johann-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal y Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lago Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "de-prien-am-chiemsee",
+        "name": "Prien am Chiemsee",
+        "route": "/places/germany/prien-am-chiemsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-ruhpolding",
+        "name": "Ruhpolding",
+        "route": "/places/germany/ruhpolding",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-johann-in-tirol",
+        "name": "St. Johann in Tirol",
+        "route": "/places/austria/st-johann-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal et Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lac Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "de-prien-am-chiemsee",
+        "name": "Prien am Chiemsee",
+        "route": "/places/germany/prien-am-chiemsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-ruhpolding",
+        "name": "Ruhpolding",
+        "route": "/places/germany/ruhpolding",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-johann-in-tirol",
+        "name": "St. Johann in Tirol",
+        "route": "/places/austria/st-johann-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal e Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lago Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "de-prien-am-chiemsee",
+        "name": "Prien am Chiemsee",
+        "route": "/places/germany/prien-am-chiemsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "de-ruhpolding",
+        "name": "Ruhpolding",
+        "route": "/places/germany/ruhpolding",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-johann-in-tirol",
+        "name": "St. Johann in Tirol",
+        "route": "/places/austria/st-johann-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal en Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "de-prien-am-chiemsee",
+        "name": "Prien am Chiemsee",
+        "route": "/places/germany/prien-am-chiemsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

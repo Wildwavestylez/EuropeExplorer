@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-imst",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz a Piburger See – historická obec a horské jezero",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 13
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall a Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "de": [
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz und Piburger See – historischer Ort und Bergsee",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 13
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall und Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "en": [
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz and Lake Piburger See – historic village and mountain lake",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 13
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall and Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "es": [
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz y Piburger See – pueblo histórico y lago alpino",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 13
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall y Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz et Piburger See – village historique et lac alpin",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 13
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall et Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "it": [
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz e Piburger See – borgo storico e lago alpino",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 13
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall e Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-nassereith",
+        "name": "Nassereith",
+        "route": "/places/austria/nassereith",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-oetz-piburger-see",
+        "name": "Oetz en Piburger See – historisch dorp en bergmeer",
+        "route": "/places/austria/oetz-piburger-see",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 13
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall en Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "de-zugspitze",
+        "name": "Zugspitze",
+        "route": "/places/germany/zugspitze",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-eibsee",
+        "name": "Eibsee",
+        "route": "/places/germany/eibsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ]
+  }
+}

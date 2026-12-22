@@ -1,0 +1,42 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import registry from "../../data/geography/registry.json" with {type:"json"};
+import {onRequest} from "../../seo-pages/places/_middleware.js";
+import {inspectDestinationHtml} from "./destination-page-contract.mjs";
+import {readFileSync} from "node:fs";
+const locales=["cs","de","en","es","fr","it","nl"];
+const route=await import("../../seo-pages/places/austria/koetschach-mauthen.js");
+const destination=registry.destinations.find(d=>d.id==="at-koetschach-mauthen");
+const landmark=registry.destinations.find(d=>d.id==="at-mauthner-klamm");
+const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");
+const photo="https://upload.wikimedia.org/wikipedia/commons/1/1a/9640_K%C3%B6tschach-Mauthen%2C_K%C3%B6tschach-Mauthen_01_2022-10-31.jpg";
+test("Kötschach-Mauthen is a seven-language global city page with a verified CC0 hero photo",async()=>{
+ assert.ok(destination);
+ assert.equal(destination.type,"city");
+ assert.equal(destination.discovery_scope,"global");
+ assert.deepEqual(destination.coordinates,{lat:46.67837,lon:13.00461});
+ assert.deepEqual(destination.supported_languages,locales);
+ assert.ok(landmark);
+ assert.equal(landmark.parent_id,destination.id);
+ assert.equal(landmark.local_discovery_mode,"nearest_eight");
+ assert.equal(landmark.local_discovery_group,"landmarks");
+ for(const lang of locales){
+  const response=await route.onRequestGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  const failures=inspectDestinationHtml(html,{locale:lang,slug:destination.route,name:"Kötschach-Mauthen",lat:"46.67837",lon:"13.00461",entityType:"City",storyMinLength:700,storyMaxLength:800});
+  assert.deepEqual(failures,[],lang+" page contract: "+failures.join(", "));
+  assert.ok(html.includes(photo),lang+" exact verified hero image URL");
+  assert.ok(html.includes("Hangman'sDeath"),lang+" photo author attribution");
+  assert.ok(html.includes("CC0 1.0"),lang+" public-domain dedication credit");
+  assert.ok(html.includes("creativecommons.org/publicdomain/zero/1.0/"),lang+" CC0 license link");
+  assert.ok(html.includes('href="/'+lang+'/places/austria"'),lang+" Austria breadcrumb");
+  assert.ok(html.includes('href="/'+lang+'/places/austria/kaernten"'),lang+" Carinthia breadcrumb");
+  assert.ok(html.includes('view=map&amp;country=AT&amp;lat=46.67837&amp;lon=13.00461&amp;zoom=16&amp;lang='+lang),lang+" map deep link");
+  assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+destination.route),lang+" sitemap URL");
+  const rendered=await onRequest({request:new Request("https://europe-explorer.org/"+lang+destination.route),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
+  const output=await rendered.text();
+  assert.match(output,/id="destination-local-landmarks"/,lang+" dedicated local landmark index");
+  assert.ok(output.includes('href="/'+lang+landmark.route+'"'),lang+" Mauthner Klamm is linked from the city hub");
+ }
+});

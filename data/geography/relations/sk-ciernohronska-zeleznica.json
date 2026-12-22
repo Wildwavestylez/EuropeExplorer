@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-ciernohronska-zeleznica",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-polana",
+        "name": "Poľana",
+        "route": "/places/slovakia/polana",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránská planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Demänovské jeskyně",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-polana",
+        "name": "Landschaftsschutzgebiet Poľana",
+        "route": "/places/slovakia/polana",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Berg Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationalpark Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Demänová-Höhlen",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-polana",
+        "name": "Poľana Protected Landscape Area",
+        "route": "/places/slovakia/polana",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Chopok Mountain",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránska Planina National Park",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Demänová Caves",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-polana",
+        "name": "Área paisajística protegida de Poľana",
+        "route": "/places/slovakia/polana",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Monte Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parque nacional Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Cuevas de Demänová",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-polana",
+        "name": "Espace paysager protégé de Poľana",
+        "route": "/places/slovakia/polana",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Mont Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parc national de Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Grottes de Demänová",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-polana",
+        "name": "Area paesaggistica protetta di Poľana",
+        "route": "/places/slovakia/polana",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Monte Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parco nazionale di Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Grotte di Demänová",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-polana",
+        "name": "Beschermd landschapsgebied Poľana",
+        "route": "/places/slovakia/polana",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Berg Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationaal park Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Grotten van Demänová",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-demanovske-jaskyne",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-chopok",
+        "name": "Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče a Roháčská plesa",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-ciernohronska-zeleznica",
+        "name": "Čiernohronská železnice a lesnický skanzen",
+        "route": "/places/slovakia/ciernohronska-zeleznica",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-chopok",
+        "name": "Berg Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Stausee Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče und Roháč-Seen",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-ciernohronska-zeleznica",
+        "name": "Čierny-Hron-Waldbahn und Forst-Freilichtmuseum",
+        "route": "/places/slovakia/ciernohronska-zeleznica",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-chopok",
+        "name": "Chopok Mountain",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Liptovská Mara Reservoir",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče and Roháč Tarns",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-ciernohronska-zeleznica",
+        "name": "Čierny Hron Railway and Forestry Open-Air Museum",
+        "route": "/places/slovakia/ciernohronska-zeleznica",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-chopok",
+        "name": "Monte Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Embalse de Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče y lagos de Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-ciernohronska-zeleznica",
+        "name": "Ferrocarril del Čierny Hron y museo forestal al aire libre",
+        "route": "/places/slovakia/ciernohronska-zeleznica",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-chopok",
+        "name": "Mont Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Réservoir de Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče et lacs de Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-ciernohronska-zeleznica",
+        "name": "Chemin de fer du Čierny Hron et musée forestier de plein air",
+        "route": "/places/slovakia/ciernohronska-zeleznica",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-chopok",
+        "name": "Monte Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Bacino di Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče e laghi di Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-ciernohronska-zeleznica",
+        "name": "Ferrovia del Čierny Hron e museo forestale all’aperto",
+        "route": "/places/slovakia/ciernohronska-zeleznica",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-chopok",
+        "name": "Berg Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Stuwmeer Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče en de Roháč-meren",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-ciernohronska-zeleznica",
+        "name": "Bosspoorlijn van de Čierny Hron en openluchtmuseum",
+        "route": "/places/slovakia/ciernohronska-zeleznica",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ]
+  }
+}

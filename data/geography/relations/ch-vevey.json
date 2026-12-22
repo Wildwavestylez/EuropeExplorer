@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-vevey",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Jezero Neuchâtel a vinařská krajina",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion (Sitten)",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères / Greyerz",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Neuenburgersee und Weinlandschaft",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Freiburg im Üechtland",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sitten",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lake Neuchâtel and wine country",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausana",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lago de Neuchâtel y paisaje vitícola",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lac de Neuchâtel et paysage viticole",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Losanna",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lago di Neuchâtel e paesaggio viticolo",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "ch-gruyeres",
+        "name": "Gruyères",
+        "route": "/places/switzerland/gruyeres",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Meer van Neuchâtel en wijnlandschap",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 47
+      }
+    ]
+  }
+}

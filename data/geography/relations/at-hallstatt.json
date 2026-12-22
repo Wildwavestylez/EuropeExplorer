@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-hallstatt",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen a Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "de": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen und Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "en": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosau Lakes and Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "es": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lagos de Gosau y Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Lacs de Gosau et Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "it": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Laghi di Gosau e Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-dachstein-krippenstein",
+        "name": "Dachstein Krippenstein",
+        "route": "/places/austria/dachstein-krippenstein",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-goisern-am-hallstaettersee",
+        "name": "Bad Goisern am Hallstättersee",
+        "route": "/places/austria/bad-goisern-am-hallstaettersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-gosauseen-gosaukamm",
+        "name": "Gosauseen en Gosaukamm",
+        "route": "/places/austria/gosauseen-gosaukamm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-aussee",
+        "name": "Bad Aussee",
+        "route": "/places/austria/bad-aussee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-ramsau-am-dachstein",
+        "name": "Ramsau am Dachstein",
+        "route": "/places/austria/ramsau-am-dachstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-bad-ischl",
+        "name": "Bad Ischl",
+        "route": "/places/austria/bad-ischl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-grundlsee",
+        "name": "Grundlsee",
+        "route": "/places/austria/grundlsee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-schladming",
+        "name": "Schladming",
+        "route": "/places/austria/schladming",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      }
+    ]
+  }
+}

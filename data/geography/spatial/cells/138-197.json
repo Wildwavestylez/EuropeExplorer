@@ -1,0 +1,910 @@
+{
+  "cell_id": "138-197",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 17,
+    "maxLon": 18
+  },
+  "destinations": [
+    {
+      "id": "cz-hodonin",
+      "name": "Hodonín",
+      "route": "/places/czechia/hodonin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.848319,
+        "lon": 17.128369
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hodonín",
+        "de": "Göding",
+        "en": "Hodonín",
+        "es": "Hodonín",
+        "fr": "Hodonín",
+        "it": "Hodonín",
+        "nl": "Hodonín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-veseli-nad-moravou",
+      "name": "Veselí nad Moravou",
+      "route": "/places/czechia/veseli-nad-moravou",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.953643,
+        "lon": 17.378732
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veselí nad Moravou",
+        "de": "Wessely an der March",
+        "en": "Veselí nad Moravou",
+        "es": "Veselí nad Moravou",
+        "fr": "Veselí nad Moravou",
+        "it": "Veselí nad Moravou",
+        "nl": "Veselí nad Moravou"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-bratislava",
+      "name": "Bratislava",
+      "route": "/places/slovakia/bratislava",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1436,
+        "lon": 17.1098
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bratislava",
+        "de": "Bratislava",
+        "en": "Bratislava",
+        "es": "Bratislava",
+        "fr": "Bratislava",
+        "it": "Bratislava",
+        "nl": "Bratislava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-cerveny-kamen",
+      "name": "Hrad Červený Kameň",
+      "route": "/places/slovakia/cerveny-kamen",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.391944,
+        "lon": 17.335
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Červený Kameň",
+        "de": "Burg Červený Kameň",
+        "en": "Červený Kameň Castle",
+        "es": "Castillo de Červený Kameň",
+        "fr": "Château de Červený Kameň",
+        "it": "Castello di Červený Kameň",
+        "nl": "Kasteel Červený Kameň"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-galanta",
+      "name": "Galanta",
+      "route": "/places/slovakia/galanta",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1894444444,
+        "lon": 17.7266666667
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Galanta",
+        "de": "Galanta",
+        "en": "Galanta",
+        "es": "Galanta",
+        "fr": "Galanta",
+        "it": "Galanta",
+        "nl": "Galanta"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hlohovec",
+      "name": "Hlohovec",
+      "route": "/places/slovakia/hlohovec",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.4302778,
+        "lon": 17.7994444
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hlohovec",
+        "de": "Hlohovec",
+        "en": "Hlohovec",
+        "es": "Hlohovec",
+        "fr": "Hlohovec",
+        "it": "Hlohovec",
+        "nl": "Hlohovec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-holic",
+      "name": "Holíč",
+      "route": "/places/slovakia/holic",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8074333,
+        "lon": 17.1626167
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Holíč",
+        "de": "Holíč",
+        "en": "Holíč",
+        "es": "Holíč",
+        "fr": "Holíč",
+        "it": "Holíč",
+        "nl": "Holíč"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hrad-beckov",
+      "name": "Hrad Beckov",
+      "route": "/places/slovakia/hrad-beckov",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.7904,
+        "lon": 17.8985
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Beckov",
+        "de": "Burg Beckov",
+        "en": "Beckov Castle",
+        "es": "Castillo de Beckov",
+        "fr": "Château de Beckov",
+        "it": "Castello di Beckov",
+        "nl": "Kasteel Beckov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hrad-cachtice",
+      "name": "Hrad Čachtice",
+      "route": "/places/slovakia/hrad-cachtice",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.724167,
+        "lon": 17.761389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Čachtice",
+        "de": "Burg Čachtice",
+        "en": "Čachtice Castle",
+        "es": "Castillo de Čachtice",
+        "fr": "Château de Čachtice",
+        "it": "Castello di Čachtice",
+        "nl": "Kasteel Čachtice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hrad-dobra-voda",
+      "name": "Hrad Dobrá Voda",
+      "route": "/places/slovakia/hrad-dobra-voda",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.609547,
+        "lon": 17.528934
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Dobrá Voda",
+        "de": "Burg Dobrá Voda",
+        "en": "Dobrá Voda Castle",
+        "es": "Castillo de Dobrá Voda",
+        "fr": "Château de Dobrá Voda",
+        "it": "Castello di Dobrá Voda",
+        "nl": "Kasteel Dobrá Voda"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-hrad-tematin",
+      "name": "Hrad Tematín",
+      "route": "/places/slovakia/hrad-tematin",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.67722,
+        "lon": 17.92944
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Tematín",
+        "de": "Burg Tematín",
+        "en": "Tematín Castle",
+        "es": "Castillo de Tematín",
+        "fr": "Château de Tematín",
+        "it": "Castello di Tematín",
+        "nl": "Kasteel Tematín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-malacky",
+      "name": "Malacky",
+      "route": "/places/slovakia/malacky",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.437,
+        "lon": 17.0205
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malacky",
+        "de": "Malacky",
+        "en": "Malacky",
+        "es": "Malacky",
+        "fr": "Malacky",
+        "it": "Malacky",
+        "nl": "Malacky"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-maly-dunaj-vodne-mlyny",
+      "name": "Malý Dunaj a vodní mlýny",
+      "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
+      "country_code": "SK",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 48.04026,
+        "lon": 17.71703
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malý Dunaj a vodní mlýny",
+        "de": "Kleine Donau und Wassermühlen",
+        "en": "Little Danube and its Watermills",
+        "es": "Pequeño Danubio y sus molinos de agua",
+        "fr": "Petit Danube et ses moulins à eau",
+        "it": "Piccolo Danubio e i suoi mulini ad acqua",
+        "nl": "Kleine Donau en zijn watermolens"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-modra",
+      "name": "Modra",
+      "route": "/places/slovakia/modra",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.334444,
+        "lon": 17.307222
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Modra",
+        "de": "Modra",
+        "en": "Modra",
+        "es": "Modra",
+        "fr": "Modra",
+        "it": "Modra",
+        "nl": "Modra"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-mohyla-milana-rastislava-stefanika",
+      "name": "Mohyla Milana Rastislava Štefánika",
+      "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.679444,
+        "lon": 17.563333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mohyla Milana Rastislava Štefánika",
+        "de": "Mausoleum von Milan Rastislav Štefánik",
+        "en": "Milan Rastislav Štefánik Mausoleum",
+        "es": "Mausoleo de Milan Rastislav Štefánik",
+        "fr": "Mausolée de Milan Rastislav Štefánik",
+        "it": "Mausoleo di Milan Rastislav Štefánik",
+        "nl": "Mausoleum van Milan Rastislav Štefánik"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-myjava",
+      "name": "Myjava",
+      "route": "/places/slovakia/myjava",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.75056,
+        "lon": 17.56528
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Myjava",
+        "de": "Myjava",
+        "en": "Myjava",
+        "es": "Myjava",
+        "fr": "Myjava",
+        "it": "Myjava",
+        "nl": "Myjava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-nove-mesto-nad-vahom",
+      "name": "Nové Mesto nad Váhom",
+      "route": "/places/slovakia/nove-mesto-nad-vahom",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.75623,
+        "lon": 17.83283
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Mesto nad Váhom",
+        "de": "Neustadt an der Waag",
+        "en": "Nové Mesto nad Váhom",
+        "es": "Nové Mesto nad Váhom",
+        "fr": "Nové Mesto nad Váhom",
+        "it": "Nové Mesto nad Váhom",
+        "nl": "Nové Mesto nad Váhom"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "sk-pezinok",
+      "name": "Pezinok",
+      "route": "/places/slovakia/pezinok",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.28572561,
+        "lon": 17.26947575
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pezinok",
+        "de": "Bösing",
+        "en": "Pezinok",
+        "es": "Pezinok",
+        "fr": "Pezinok",
+        "it": "Pezinok",
+        "nl": "Pezinok"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-piestany",
+      "name": "Piešťany",
+      "route": "/places/slovakia/piestany",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5893,
+        "lon": 17.8351
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Piešťany",
+        "de": "Piestany",
+        "en": "Piešťany",
+        "es": "Piešťany",
+        "fr": "Piešťany",
+        "it": "Piešťany",
+        "nl": "Piešťany"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-sala",
+      "name": "Šaľa",
+      "route": "/places/slovakia/sala",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1518,
+        "lon": 17.8765
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šaľa",
+        "de": "Šaľa",
+        "en": "Šaľa",
+        "es": "Šaľa",
+        "fr": "Šaľa",
+        "it": "Šaľa",
+        "nl": "Šaľa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-sastin-straze",
+      "name": "Šaštín-Stráže",
+      "route": "/places/slovakia/sastin-straze",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.63681,
+        "lon": 17.14535
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šaštín-Stráže",
+        "de": "Šaštín-Stráže",
+        "en": "Šaštín-Stráže",
+        "es": "Šaštín-Stráže",
+        "fr": "Šaštín-Stráže",
+        "it": "Šaštín-Stráže",
+        "nl": "Šaštín-Stráže"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-senec",
+      "name": "Senec",
+      "route": "/places/slovakia/senec",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.22074,
+        "lon": 17.39967
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senec",
+        "de": "Senec",
+        "en": "Senec",
+        "es": "Senec",
+        "fr": "Senec",
+        "it": "Senec",
+        "nl": "Senec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-senica",
+      "name": "Senica",
+      "route": "/places/slovakia/senica",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.68,
+        "lon": 17.3675
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senica",
+        "de": "Senica",
+        "en": "Senica",
+        "es": "Senica",
+        "fr": "Senica",
+        "it": "Senica",
+        "nl": "Senica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-skalica",
+      "name": "Skalica",
+      "route": "/places/slovakia/skalica",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8428,
+        "lon": 17.2258
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Skalica",
+        "de": "Skalica",
+        "en": "Skalica",
+        "es": "Skalica",
+        "fr": "Skalica",
+        "it": "Skalica",
+        "nl": "Skalica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-slnava",
+      "name": "Sĺňava",
+      "route": "/places/slovakia/slnava",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 48.55322713,
+        "lon": 17.82585001
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sĺňava",
+        "de": "Stausee Sĺňava",
+        "en": "Sĺňava Reservoir",
+        "es": "Embalse de Sĺňava",
+        "fr": "Réservoir de Sĺňava",
+        "it": "Bacino di Sĺňava",
+        "nl": "Stuwmeer Sĺňava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-smolenice",
+      "name": "Smolenice – zámek a jeskyně Driny",
+      "route": "/places/slovakia/smolenice",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.513611,
+        "lon": 17.4325
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Smolenice – zámek a jeskyně Driny",
+        "de": "Smolenice – Schloss und Höhle Driny",
+        "en": "Smolenice – Castle and Driny Cave",
+        "es": "Smolenice – castillo y cueva Driny",
+        "fr": "Smolenice – château et grotte Driny",
+        "it": "Smolenice – castello e grotta Driny",
+        "nl": "Smolenice – kasteel en grot Driny"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-stupava",
+      "name": "Stupava",
+      "route": "/places/slovakia/stupava",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2743,
+        "lon": 17.0328
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stupava",
+        "de": "Stupava",
+        "en": "Stupava",
+        "es": "Stupava",
+        "fr": "Stupava",
+        "it": "Stupava",
+        "nl": "Stupava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-svaty-jur",
+      "name": "Svätý Jur",
+      "route": "/places/slovakia/svaty-jur",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.256667,
+        "lon": 17.208889
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svätý Jur",
+        "de": "Svätý Jur",
+        "en": "Svätý Jur",
+        "es": "Svätý Jur",
+        "fr": "Svätý Jur",
+        "it": "Svätý Jur",
+        "nl": "Svätý Jur"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-trnava",
+      "name": "Trnava",
+      "route": "/places/slovakia/trnava",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3779,
+        "lon": 17.5855
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trnava",
+        "de": "Tyrnau",
+        "en": "Trnava",
+        "es": "Trnava",
+        "fr": "Trnava",
+        "it": "Trnava",
+        "nl": "Trnava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

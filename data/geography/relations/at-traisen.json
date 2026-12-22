@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-traisen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel a Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel und Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel and Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschlucht Gorge",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel y Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Garganta Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel et Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Gorges de Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel e Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Gola della Falkenschlucht",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel en Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-hainfeld",
+        "name": "Hainfeld",
+        "route": "/places/austria/hainfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-falkenschlucht",
+        "name": "Falkenschluchtkloof",
+        "route": "/places/austria/falkenschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "at-annaberg",
+        "name": "Annaberg",
+        "route": "/places/austria/annaberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-herzogenburg",
+        "name": "Herzogenburg",
+        "route": "/places/austria/herzogenburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-gutenstein",
+        "name": "Gutenstein",
+        "route": "/places/austria/gutenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ]
+  }
+}

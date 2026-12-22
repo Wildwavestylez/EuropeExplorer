@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-grindelwald",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lungernsee",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lungernsee",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lake Lungern",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletsch Glacier",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lago Lungern",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glaciar Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lac de Lungern",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glacier d’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lago di Lungern",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Ghiacciaio dell’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-jungfraujoch",
+        "name": "Jungfraujoch",
+        "route": "/places/switzerland/jungfraujoch",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 10
+      },
+      {
+        "id": "ch-lauterbrunnen",
+        "name": "Lauterbrunnen",
+        "route": "/places/switzerland/lauterbrunnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "ch-interlaken",
+        "name": "Interlaken",
+        "route": "/places/switzerland/interlaken",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lungernsee",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletsjer",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-oeschinensee",
+        "name": "Oeschinensee",
+        "route": "/places/switzerland/oeschinensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 34
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-starnberg",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-roseninsel-unesco",
+        "name": "Roseninsel a UNESCO",
+        "route": "/places/germany/roseninsel-unesco",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "de-starnberger-see",
+        "name": "Starnberger See",
+        "route": "/places/germany/starnberger-see",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "de-fuerstenfeldbruck",
+        "name": "Fürstenfeldbruck",
+        "route": "/places/germany/fuerstenfeldbruck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-munich",
+        "name": "Mnichov",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-dachau",
+        "name": "Dachau",
+        "route": "/places/germany/dachau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-landsberg-am-lech",
+        "name": "Landsberg am Lech",
+        "route": "/places/germany/landsberg-am-lech",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "de": [
+      {
+        "id": "de-roseninsel-unesco",
+        "name": "Roseninsel und UNESCO",
+        "route": "/places/germany/roseninsel-unesco",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "de-starnberger-see",
+        "name": "Starnberger See",
+        "route": "/places/germany/starnberger-see",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "de-fuerstenfeldbruck",
+        "name": "Fürstenfeldbruck",
+        "route": "/places/germany/fuerstenfeldbruck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-munich",
+        "name": "München",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-dachau",
+        "name": "Dachau",
+        "route": "/places/germany/dachau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-landsberg-am-lech",
+        "name": "Landsberg am Lech",
+        "route": "/places/germany/landsberg-am-lech",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "en": [
+      {
+        "id": "de-roseninsel-unesco",
+        "name": "Roseninsel and UNESCO",
+        "route": "/places/germany/roseninsel-unesco",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "de-starnberger-see",
+        "name": "Lake Starnberg",
+        "route": "/places/germany/starnberger-see",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "de-fuerstenfeldbruck",
+        "name": "Fürstenfeldbruck",
+        "route": "/places/germany/fuerstenfeldbruck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-munich",
+        "name": "Munich",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-dachau",
+        "name": "Dachau",
+        "route": "/places/germany/dachau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-landsberg-am-lech",
+        "name": "Landsberg am Lech",
+        "route": "/places/germany/landsberg-am-lech",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "es": [
+      {
+        "id": "de-roseninsel-unesco",
+        "name": "Roseninsel y la UNESCO",
+        "route": "/places/germany/roseninsel-unesco",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "de-starnberger-see",
+        "name": "Lago Starnberg",
+        "route": "/places/germany/starnberger-see",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "de-fuerstenfeldbruck",
+        "name": "Fürstenfeldbruck",
+        "route": "/places/germany/fuerstenfeldbruck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-munich",
+        "name": "Múnich",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-dachau",
+        "name": "Dachau",
+        "route": "/places/germany/dachau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-landsberg-am-lech",
+        "name": "Landsberg am Lech",
+        "route": "/places/germany/landsberg-am-lech",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-roseninsel-unesco",
+        "name": "Roseninsel et UNESCO",
+        "route": "/places/germany/roseninsel-unesco",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "de-starnberger-see",
+        "name": "Lac de Starnberg",
+        "route": "/places/germany/starnberger-see",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "de-fuerstenfeldbruck",
+        "name": "Fürstenfeldbruck",
+        "route": "/places/germany/fuerstenfeldbruck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-munich",
+        "name": "Munich",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-dachau",
+        "name": "Dachau",
+        "route": "/places/germany/dachau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-landsberg-am-lech",
+        "name": "Landsberg am Lech",
+        "route": "/places/germany/landsberg-am-lech",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "it": [
+      {
+        "id": "de-roseninsel-unesco",
+        "name": "Roseninsel e UNESCO",
+        "route": "/places/germany/roseninsel-unesco",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "de-starnberger-see",
+        "name": "Lago di Starnberg",
+        "route": "/places/germany/starnberger-see",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "de-fuerstenfeldbruck",
+        "name": "Fürstenfeldbruck",
+        "route": "/places/germany/fuerstenfeldbruck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-munich",
+        "name": "Monaco di Baviera",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-dachau",
+        "name": "Dachau",
+        "route": "/places/germany/dachau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-landsberg-am-lech",
+        "name": "Landsberg am Lech",
+        "route": "/places/germany/landsberg-am-lech",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-roseninsel-unesco",
+        "name": "Roseninsel en UNESCO",
+        "route": "/places/germany/roseninsel-unesco",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "de-starnberger-see",
+        "name": "Starnberger See",
+        "route": "/places/germany/starnberger-see",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "de-fuerstenfeldbruck",
+        "name": "Fürstenfeldbruck",
+        "route": "/places/germany/fuerstenfeldbruck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-munich",
+        "name": "München",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-dachau",
+        "name": "Dachau",
+        "route": "/places/germany/dachau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-landsberg-am-lech",
+        "name": "Landsberg am Lech",
+        "route": "/places/germany/landsberg-am-lech",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ]
+  }
+}

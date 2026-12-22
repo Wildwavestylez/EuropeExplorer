@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-jihlava",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpoletz",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Deutschbrod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-telc",
+        "name": "Teltsch",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pilgrams",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Trebitsch",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Groß Meseritsch",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Saar",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Grünberg",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 33
+      }
+    ]
+  }
+}

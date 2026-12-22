@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-sokolov",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Graslitz",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Franzensbad",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Schlackenwerth",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Asch",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      }
+    ]
+  }
+}

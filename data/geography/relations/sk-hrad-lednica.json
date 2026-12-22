@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-hrad-lednica",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Hrad Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Manínska tiesňava",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Burg Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Illau",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Walachisch Klobouk",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Waagbistritz",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Manínska tiesňava",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Vršatec Castle",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Manínska Gorge",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Castillo de Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Garganta de Manín",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Château de Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Gorges de Manín",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Castello di Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Gola di Manín",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Kasteel Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Manín-kloof",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      }
+    ]
+  }
+}

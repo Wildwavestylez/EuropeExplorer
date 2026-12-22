@@ -1,0 +1,411 @@
+{
+  "destination_id": "cz-prague-klementinum",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-prague-old-town",
+        "name": "Staroměstské náměstí",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 0.28
+      },
+      {
+        "id": "cz-prague-orloj",
+        "name": "Pražský orloj",
+        "route": "/places/czechia/prague/orloj",
+        "type": "landmark",
+        "distance_km": 0.3
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Karlův most",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 0.38
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Národní divadlo",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 0.66
+      },
+      {
+        "id": "cz-prague-powder-gate",
+        "name": "Prašná brána",
+        "route": "/places/czechia/prague/powder-gate",
+        "type": "landmark",
+        "distance_km": 0.79
+      },
+      {
+        "id": "cz-prague-obecni-dum",
+        "name": "Obecní dům",
+        "route": "/places/czechia/prague/obecni-dum",
+        "type": "landmark",
+        "distance_km": 0.86
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Václavské náměstí",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "type": "landmark",
+        "distance_km": 1.2
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Pražský hrad",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 1.25
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-prague-old-town",
+        "name": "Altstädter Ring",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 0.28
+      },
+      {
+        "id": "cz-prague-orloj",
+        "name": "Prager astronomische Uhr",
+        "route": "/places/czechia/prague/orloj",
+        "type": "landmark",
+        "distance_km": 0.3
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Karlsbrücke",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 0.38
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Nationaltheater Prag",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 0.66
+      },
+      {
+        "id": "cz-prague-powder-gate",
+        "name": "Pulverturm",
+        "route": "/places/czechia/prague/powder-gate",
+        "type": "landmark",
+        "distance_km": 0.79
+      },
+      {
+        "id": "cz-prague-obecni-dum",
+        "name": "Gemeindehaus",
+        "route": "/places/czechia/prague/obecni-dum",
+        "type": "landmark",
+        "distance_km": 0.86
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Wenzelsplatz",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "type": "landmark",
+        "distance_km": 1.2
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Prager Burg",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 1.25
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-prague-old-town",
+        "name": "Old Town Square",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 0.28
+      },
+      {
+        "id": "cz-prague-orloj",
+        "name": "Prague Astronomical Clock",
+        "route": "/places/czechia/prague/orloj",
+        "type": "landmark",
+        "distance_km": 0.3
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Charles Bridge",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 0.38
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "National Theatre",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 0.66
+      },
+      {
+        "id": "cz-prague-powder-gate",
+        "name": "Powder Gate Tower",
+        "route": "/places/czechia/prague/powder-gate",
+        "type": "landmark",
+        "distance_km": 0.79
+      },
+      {
+        "id": "cz-prague-obecni-dum",
+        "name": "Municipal House",
+        "route": "/places/czechia/prague/obecni-dum",
+        "type": "landmark",
+        "distance_km": 0.86
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Wenceslas Square",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "type": "landmark",
+        "distance_km": 1.2
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Prague Castle",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 1.25
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-prague-old-town",
+        "name": "Plaza de la Ciudad Vieja",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 0.28
+      },
+      {
+        "id": "cz-prague-orloj",
+        "name": "Reloj astronómico de Praga",
+        "route": "/places/czechia/prague/orloj",
+        "type": "landmark",
+        "distance_km": 0.3
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Puente de Carlos",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 0.38
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Teatro Nacional",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 0.66
+      },
+      {
+        "id": "cz-prague-powder-gate",
+        "name": "Torre de la Pólvora",
+        "route": "/places/czechia/prague/powder-gate",
+        "type": "landmark",
+        "distance_km": 0.79
+      },
+      {
+        "id": "cz-prague-obecni-dum",
+        "name": "Casa Municipal",
+        "route": "/places/czechia/prague/obecni-dum",
+        "type": "landmark",
+        "distance_km": 0.86
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Plaza de Wenceslao",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "type": "landmark",
+        "distance_km": 1.2
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Castillo de Praga",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 1.25
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-prague-old-town",
+        "name": "Place de la Vieille-Ville",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 0.28
+      },
+      {
+        "id": "cz-prague-orloj",
+        "name": "Horloge astronomique de Prague",
+        "route": "/places/czechia/prague/orloj",
+        "type": "landmark",
+        "distance_km": 0.3
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Pont Charles",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 0.38
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Théâtre national",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 0.66
+      },
+      {
+        "id": "cz-prague-powder-gate",
+        "name": "Tour de la Poudrière",
+        "route": "/places/czechia/prague/powder-gate",
+        "type": "landmark",
+        "distance_km": 0.79
+      },
+      {
+        "id": "cz-prague-obecni-dum",
+        "name": "Maison municipale",
+        "route": "/places/czechia/prague/obecni-dum",
+        "type": "landmark",
+        "distance_km": 0.86
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Place Venceslas",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "type": "landmark",
+        "distance_km": 1.2
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Château de Prague",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 1.25
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-prague-old-town",
+        "name": "Piazza della Città Vecchia",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 0.28
+      },
+      {
+        "id": "cz-prague-orloj",
+        "name": "Orologio astronomico di Praga",
+        "route": "/places/czechia/prague/orloj",
+        "type": "landmark",
+        "distance_km": 0.3
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Ponte Carlo",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 0.38
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Teatro Nazionale",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 0.66
+      },
+      {
+        "id": "cz-prague-powder-gate",
+        "name": "Torre delle Polveri",
+        "route": "/places/czechia/prague/powder-gate",
+        "type": "landmark",
+        "distance_km": 0.79
+      },
+      {
+        "id": "cz-prague-obecni-dum",
+        "name": "Casa Municipale",
+        "route": "/places/czechia/prague/obecni-dum",
+        "type": "landmark",
+        "distance_km": 0.86
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Piazza San Venceslao",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "type": "landmark",
+        "distance_km": 1.2
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Castello di Praga",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 1.25
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-prague-old-town",
+        "name": "Oudestadsplein",
+        "route": "/places/czechia/prague/old-town-square",
+        "type": "landmark",
+        "distance_km": 0.28
+      },
+      {
+        "id": "cz-prague-orloj",
+        "name": "Astronomische klok van Praag",
+        "route": "/places/czechia/prague/orloj",
+        "type": "landmark",
+        "distance_km": 0.3
+      },
+      {
+        "id": "cz-prague-charles-bridge",
+        "name": "Karelsbrug",
+        "route": "/places/czechia/prague/charles-bridge",
+        "type": "landmark",
+        "distance_km": 0.38
+      },
+      {
+        "id": "cz-prague-national-theatre",
+        "name": "Nationaal Theater",
+        "route": "/places/czechia/prague/national-theatre",
+        "type": "landmark",
+        "distance_km": 0.66
+      },
+      {
+        "id": "cz-prague-powder-gate",
+        "name": "Kruittoren",
+        "route": "/places/czechia/prague/powder-gate",
+        "type": "landmark",
+        "distance_km": 0.79
+      },
+      {
+        "id": "cz-prague-obecni-dum",
+        "name": "Gemeentehuis",
+        "route": "/places/czechia/prague/obecni-dum",
+        "type": "landmark",
+        "distance_km": 0.86
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Wenceslausplein",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "type": "landmark",
+        "distance_km": 1.2
+      },
+      {
+        "id": "cz-prague-castle",
+        "name": "Praagse Burcht",
+        "route": "/places/czechia/prague/castle",
+        "type": "landmark",
+        "distance_km": 1.25
+      }
+    ]
+  }
+}

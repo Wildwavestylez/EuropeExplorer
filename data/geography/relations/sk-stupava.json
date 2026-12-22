@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-stupava",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-marchegg",
+        "name": "Marchegg",
+        "route": "/places/austria/marchegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-modra",
+        "name": "Modra",
+        "route": "/places/slovakia/modra",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Římské město Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "de": [
+      {
+        "id": "at-marchegg",
+        "name": "Marchegg",
+        "route": "/places/austria/marchegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Bösing",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-modra",
+        "name": "Modra",
+        "route": "/places/slovakia/modra",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Römerstadt Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "en": [
+      {
+        "id": "at-marchegg",
+        "name": "Marchegg",
+        "route": "/places/austria/marchegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-modra",
+        "name": "Modra",
+        "route": "/places/slovakia/modra",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Roman City of Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "es": [
+      {
+        "id": "at-marchegg",
+        "name": "Marchegg",
+        "route": "/places/austria/marchegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-modra",
+        "name": "Modra",
+        "route": "/places/slovakia/modra",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Ciudad romana de Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-marchegg",
+        "name": "Marchegg",
+        "route": "/places/austria/marchegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-modra",
+        "name": "Modra",
+        "route": "/places/slovakia/modra",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Ville romaine de Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "it": [
+      {
+        "id": "at-marchegg",
+        "name": "Marchegg",
+        "route": "/places/austria/marchegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-modra",
+        "name": "Modra",
+        "route": "/places/slovakia/modra",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Città romana di Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-marchegg",
+        "name": "Marchegg",
+        "route": "/places/austria/marchegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-svaty-jur",
+        "name": "Svätý Jur",
+        "route": "/places/slovakia/svaty-jur",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-hainburg-an-der-donau",
+        "name": "Hainburg an der Donau",
+        "route": "/places/austria/hainburg-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-modra",
+        "name": "Modra",
+        "route": "/places/slovakia/modra",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-carnuntum",
+        "name": "Romeinse stad Carnuntum",
+        "route": "/places/austria/carnuntum",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 22
+      }
+    ]
+  }
+}

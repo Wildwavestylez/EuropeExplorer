@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-hradec-kralove",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-holice",
+        "name": "Holice",
+        "route": "/places/czechia/holice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-holice",
+        "name": "Holice",
+        "route": "/places/czechia/holice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubitz",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Neubidschow",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Königinhof an der Elbe",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-holice",
+        "name": "Holice",
+        "route": "/places/czechia/holice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-holice",
+        "name": "Holice",
+        "route": "/places/czechia/holice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-holice",
+        "name": "Holice",
+        "route": "/places/czechia/holice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-holice",
+        "name": "Holice",
+        "route": "/places/czechia/holice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-holice",
+        "name": "Holice",
+        "route": "/places/czechia/holice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bydzov",
+        "name": "Nový Bydžov",
+        "route": "/places/czechia/novy-bydzov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

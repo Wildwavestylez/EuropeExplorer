@@ -1,0 +1,352 @@
+{
+  "cell_id": "137-187",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "ch-augusta-raurica",
+      "name": "Augusta Raurica",
+      "route": "/places/switzerland/augusta-raurica",
+      "country_code": "CH",
+      "type": "archaeological_site",
+      "coordinates": {
+        "lat": 47.532,
+        "lon": 7.722
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Augusta Raurica",
+        "de": "Augusta Raurica",
+        "en": "Augusta Raurica",
+        "es": "Augusta Raurica",
+        "fr": "Augusta Raurica",
+        "it": "Augusta Raurica",
+        "nl": "Augusta Raurica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-basel",
+      "name": "Basel",
+      "route": "/places/switzerland/basel",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5574,
+        "lon": 7.5886
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Basilej",
+        "de": "Basel",
+        "en": "Basel",
+        "es": "Basilea",
+        "fr": "Bâle",
+        "it": "Basilea",
+        "nl": "Basel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-biel-bienne",
+      "name": "Biel/Bienne",
+      "route": "/places/switzerland/biel-bienne",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1368,
+        "lon": 7.2467
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Biel/Bienne",
+        "de": "Biel/Bienne",
+        "en": "Biel/Bienne",
+        "es": "Biel/Bienne",
+        "fr": "Biel/Bienne",
+        "it": "Biel/Bienne",
+        "nl": "Biel/Bienne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-chasseral",
+      "name": "Chasseral",
+      "route": "/places/switzerland/chasseral",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.1328,
+        "lon": 7.0588
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chasseral",
+        "de": "Chasseral",
+        "en": "Chasseral",
+        "es": "Chasseral",
+        "fr": "Chasseral",
+        "it": "Chasseral",
+        "nl": "Chasseral"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-delemont",
+      "name": "Delémont",
+      "route": "/places/switzerland/delemont",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3647,
+        "lon": 7.3445
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Delémont",
+        "de": "Delémont",
+        "en": "Delémont",
+        "es": "Delémont",
+        "fr": "Delémont",
+        "it": "Delémont",
+        "nl": "Delémont"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-kanton-jura",
+      "name": "Kanton Jura",
+      "route": "/places/switzerland/kanton-jura",
+      "country_code": "CH",
+      "type": "region",
+      "coordinates": {
+        "lat": 47.35,
+        "lon": 7.15
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kanton Jura",
+        "de": "Kanton Jura",
+        "en": "Canton of Jura",
+        "es": "Cantón del Jura",
+        "fr": "Canton du Jura",
+        "it": "Canton Giura",
+        "nl": "Kanton Jura"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-liestal",
+      "name": "Liestal",
+      "route": "/places/switzerland/liestal",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4845,
+        "lon": 7.7342
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liestal",
+        "de": "Liestal",
+        "en": "Liestal",
+        "es": "Liestal",
+        "fr": "Liestal",
+        "it": "Liestal",
+        "nl": "Liestal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-olten",
+      "name": "Olten",
+      "route": "/places/switzerland/olten",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3519,
+        "lon": 7.9062
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olten",
+        "de": "Olten",
+        "en": "Olten",
+        "es": "Olten",
+        "fr": "Olten",
+        "it": "Olten",
+        "nl": "Olten"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-porrentruy",
+      "name": "Porrentruy",
+      "route": "/places/switzerland/porrentruy",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4197,
+        "lon": 7.0741
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Porrentruy",
+        "de": "Porrentruy (Pruntrut)",
+        "en": "Porrentruy",
+        "es": "Porrentruy",
+        "fr": "Porrentruy",
+        "it": "Porrentruy",
+        "nl": "Porrentruy"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-saint-ursanne",
+      "name": "Saint-Ursanne",
+      "route": "/places/switzerland/saint-ursanne",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3637,
+        "lon": 7.1546
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Ursanne",
+        "de": "Saint-Ursanne",
+        "en": "Saint-Ursanne",
+        "es": "Saint-Ursanne",
+        "fr": "Saint-Ursanne",
+        "it": "Saint-Ursanne",
+        "nl": "Saint-Ursanne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-solothurn",
+      "name": "Solothurn",
+      "route": "/places/switzerland/solothurn",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2088,
+        "lon": 7.537
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Solothurn",
+        "de": "Solothurn",
+        "en": "Solothurn",
+        "es": "Solothurn",
+        "fr": "Soleure",
+        "it": "Soletta",
+        "nl": "Solothurn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

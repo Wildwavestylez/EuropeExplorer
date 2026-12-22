@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-neunkirchen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Přírodní park Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-burg-forchtenstein",
+        "name": "Hrad Forchtenstein",
+        "route": "/places/austria/burg-forchtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringská železnice – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "de": [
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Naturpark Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-burg-forchtenstein",
+        "name": "Burg Forchtenstein",
+        "route": "/places/austria/burg-forchtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringbahn – UNESCO-Welterbe",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "en": [
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Hohe Wand Nature Park",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-burg-forchtenstein",
+        "name": "Forchtenstein Castle",
+        "route": "/places/austria/burg-forchtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmering Railway – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "es": [
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parque natural Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-burg-forchtenstein",
+        "name": "Castillo de Forchtenstein",
+        "route": "/places/austria/burg-forchtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Ferrocarril de Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parc naturel Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-burg-forchtenstein",
+        "name": "Château de Forchtenstein",
+        "route": "/places/austria/burg-forchtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Chemin de fer de Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "it": [
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Parco naturale Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-burg-forchtenstein",
+        "name": "Castello di Forchtenstein",
+        "route": "/places/austria/burg-forchtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Ferrovia del Semmering – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-naturpark-hohe-wand",
+        "name": "Natuurpark Hohe Wand",
+        "route": "/places/austria/naturpark-hohe-wand",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 12
+      },
+      {
+        "id": "at-bad-fischau-brunn",
+        "name": "Bad Fischau-Brunn",
+        "route": "/places/austria/bad-fischau-brunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-puchberg-am-schneeberg",
+        "name": "Puchberg am Schneeberg",
+        "route": "/places/austria/puchberg-am-schneeberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-wiener-neustadt",
+        "name": "Wiener Neustadt",
+        "route": "/places/austria/wiener-neustadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-reichenau-an-der-rax",
+        "name": "Reichenau an der Rax",
+        "route": "/places/austria/reichenau-an-der-rax",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-burg-forchtenstein",
+        "name": "Kasteel Forchtenstein",
+        "route": "/places/austria/burg-forchtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "at-semmeringbahn-unesco",
+        "name": "Semmeringspoorweg – UNESCO",
+        "route": "/places/austria/semmeringbahn-unesco",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-semmering",
+        "name": "Semmering",
+        "route": "/places/austria/semmering",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      }
+    ]
+  }
+}

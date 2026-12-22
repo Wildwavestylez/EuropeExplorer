@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-sankt-margarethen-im-burgenland",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-moerbisch-am-see",
+        "name": "Mörbisch am See",
+        "route": "/places/austria/moerbisch-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "de": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-moerbisch-am-see",
+        "name": "Mörbisch am See",
+        "route": "/places/austria/moerbisch-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "en": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-moerbisch-am-see",
+        "name": "Mörbisch am See",
+        "route": "/places/austria/moerbisch-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "es": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-moerbisch-am-see",
+        "name": "Mörbisch am See",
+        "route": "/places/austria/moerbisch-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-moerbisch-am-see",
+        "name": "Mörbisch am See",
+        "route": "/places/austria/moerbisch-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "it": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-moerbisch-am-see",
+        "name": "Mörbisch am See",
+        "route": "/places/austria/moerbisch-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-rust",
+        "name": "Rust",
+        "route": "/places/austria/rust",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-moerbisch-am-see",
+        "name": "Mörbisch am See",
+        "route": "/places/austria/moerbisch-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-eisenstadt",
+        "name": "Eisenstadt",
+        "route": "/places/austria/eisenstadt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "at-purbach-am-neusiedler-see",
+        "name": "Purbach am Neusiedler See",
+        "route": "/places/austria/purbach-am-neusiedler-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-illmitz",
+        "name": "Illmitz",
+        "route": "/places/austria/illmitz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-mattersburg",
+        "name": "Mattersburg",
+        "route": "/places/austria/mattersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-podersdorf-am-see",
+        "name": "Podersdorf am See",
+        "route": "/places/austria/podersdorf-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      }
+    ]
+  }
+}

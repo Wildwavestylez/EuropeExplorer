@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-tanvald",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachsdorf",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Gablonz an der Neiße",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Eisenbrod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Reichenberg",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnau",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Starkenbach",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Riesengebirge",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Krkonoše Mountains",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Montes Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Monts des Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Monti Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Reuzengebergte",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 25
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-tabor",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bechyne",
+        "name": "Bechyně",
+        "route": "/places/czechia/bechyne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tyn-nad-vltavou",
+        "name": "Týn nad Vltavou",
+        "route": "/places/czechia/tyn-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Sobieslau",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bechyne",
+        "name": "Bechin",
+        "route": "/places/czechia/bechyne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-votice",
+        "name": "Wotitz",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tyn-nad-vltavou",
+        "name": "Týn nad Vltavou",
+        "route": "/places/czechia/tyn-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Seltschan",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bechyne",
+        "name": "Bechyně",
+        "route": "/places/czechia/bechyne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tyn-nad-vltavou",
+        "name": "Týn nad Vltavou",
+        "route": "/places/czechia/tyn-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bechyne",
+        "name": "Bechyně",
+        "route": "/places/czechia/bechyne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tyn-nad-vltavou",
+        "name": "Týn nad Vltavou",
+        "route": "/places/czechia/tyn-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bechyne",
+        "name": "Bechyně",
+        "route": "/places/czechia/bechyne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tyn-nad-vltavou",
+        "name": "Týn nad Vltavou",
+        "route": "/places/czechia/tyn-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bechyne",
+        "name": "Bechyně",
+        "route": "/places/czechia/bechyne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tyn-nad-vltavou",
+        "name": "Týn nad Vltavou",
+        "route": "/places/czechia/tyn-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-bechyne",
+        "name": "Bechyně",
+        "route": "/places/czechia/bechyne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tyn-nad-vltavou",
+        "name": "Týn nad Vltavou",
+        "route": "/places/czechia/tyn-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-sedlcany",
+        "name": "Sedlčany",
+        "route": "/places/czechia/sedlcany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ]
+  }
+}

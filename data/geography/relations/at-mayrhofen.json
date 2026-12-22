@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-mayrhofen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal a Zillertalské Alpy",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmelské vodopády a Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-achensee",
+        "name": "Achensee",
+        "route": "/places/austria/achensee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal und Zillertaler Alpen",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle und Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-achensee",
+        "name": "Achensee",
+        "route": "/places/austria/achensee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal and the Zillertal Alps",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimml Waterfalls and Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-achensee",
+        "name": "Achensee",
+        "route": "/places/austria/achensee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal y Alpes de Zillertal",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascadas de Krimml y Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-achensee",
+        "name": "Achensee",
+        "route": "/places/austria/achensee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal et Alpes de Zillertal",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascades de Krimml et Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-achensee",
+        "name": "Achensee",
+        "route": "/places/austria/achensee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal e Alpi dello Zillertal",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Cascate di Krimml e Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-achensee",
+        "name": "Achensee",
+        "route": "/places/austria/achensee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal en de Zillertaler Alpen",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 15
+      },
+      {
+        "id": "at-krimmler-wasserfaelle",
+        "name": "Krimmler Wasserfälle en Krimmler Achental",
+        "route": "/places/austria/krimmler-wasserfaelle",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "at-alpbach",
+        "name": "Alpbach",
+        "route": "/places/austria/alpbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-brixlegg",
+        "name": "Brixlegg",
+        "route": "/places/austria/brixlegg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-rattenberg",
+        "name": "Rattenberg",
+        "route": "/places/austria/rattenberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-achensee",
+        "name": "Achensee",
+        "route": "/places/austria/achensee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 32
+      }
+    ]
+  }
+}

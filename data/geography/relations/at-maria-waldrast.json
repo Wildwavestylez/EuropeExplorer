@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-maria-waldrast",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal a Zillertalské Alpy",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall a Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "de": [
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal und Zillertaler Alpen",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall und Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "en": [
+      {
+        "id": "at-stubaital",
+        "name": "Stubai Valley",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal and the Zillertal Alps",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall and Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "es": [
+      {
+        "id": "at-stubaital",
+        "name": "Valle de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal y Alpes de Zillertal",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall y Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-stubaital",
+        "name": "Vallée de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal et Alpes de Zillertal",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall et Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "it": [
+      {
+        "id": "at-stubaital",
+        "name": "Valle dello Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal e Alpi dello Zillertal",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall e Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-schloss-friedberg-volders",
+        "name": "Schloss Friedberg",
+        "route": "/places/austria/schloss-friedberg-volders",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "at-seefeld-in-tirol",
+        "name": "Seefeld in Tirol",
+        "route": "/places/austria/seefeld-in-tirol",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-zillertal-zillertaler-alpen",
+        "name": "Zillertal en de Zillertaler Alpen",
+        "route": "/places/austria/zillertal-zillertaler-alpen",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 34
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall en Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-mayrhofen",
+        "name": "Mayrhofen",
+        "route": "/places/austria/mayrhofen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      }
+    ]
+  }
+}

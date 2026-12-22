@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-nassfeld",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnské Alpy",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica a Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See a Stift Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 33
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Naturpark Dobratsch a Villacher Alpenstraße",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnische Alpen",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica und Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See und Stift Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 33
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Naturpark Dobratsch und Villacher Alpenstraße",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Carnic Alps Geopark",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica and Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lake Millstatt and Millstatt Abbey",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 33
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Dobratsch Nature Park and Villach Alpine Road",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geoparque de los Alpes Cárnicos",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica y Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lago Millstätter See y abadía de Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 33
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Parque natural del Dobratsch y carretera alpina de Villach",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Géoparc des Alpes carniques",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica et Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lac Millstätter See et abbaye de Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 33
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Parc naturel du Dobratsch et route alpine de Villach",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geoparco delle Alpi Carniche",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica e Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lago Millstätter See e abbazia di Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 33
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Parco naturale del Dobratsch e strada alpina di Villach",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-weissensee",
+        "name": "Weißensee",
+        "route": "/places/austria/weissensee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnische Alpen",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-spittal-an-der-drau",
+        "name": "Spittal an der Drau",
+        "route": "/places/austria/spittal-an-der-drau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica en Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 29
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See en abdij van Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 33
+      },
+      {
+        "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+        "name": "Naturpark Dobratsch en Villacher Alpenstraße",
+        "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ]
+  }
+}

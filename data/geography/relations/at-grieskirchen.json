@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-grieskirchen",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Schloss Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-lambach",
+        "name": "Lambach",
+        "route": "/places/austria/lambach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stadl-paura",
+        "name": "Stadl-Paura",
+        "route": "/places/austria/stadl-paura",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "de": [
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Schloss Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-lambach",
+        "name": "Lambach",
+        "route": "/places/austria/lambach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stadl-paura",
+        "name": "Stadl-Paura",
+        "route": "/places/austria/stadl-paura",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "en": [
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Aistersheim Castle",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-lambach",
+        "name": "Lambach",
+        "route": "/places/austria/lambach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stadl-paura",
+        "name": "Stadl-Paura",
+        "route": "/places/austria/stadl-paura",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "es": [
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Castillo de Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-lambach",
+        "name": "Lambach",
+        "route": "/places/austria/lambach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stadl-paura",
+        "name": "Stadl-Paura",
+        "route": "/places/austria/stadl-paura",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Château d’Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-lambach",
+        "name": "Lambach",
+        "route": "/places/austria/lambach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stadl-paura",
+        "name": "Stadl-Paura",
+        "route": "/places/austria/stadl-paura",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "it": [
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Castello di Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-lambach",
+        "name": "Lambach",
+        "route": "/places/austria/lambach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stadl-paura",
+        "name": "Stadl-Paura",
+        "route": "/places/austria/stadl-paura",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-bad-schallerbach",
+        "name": "Bad Schallerbach",
+        "route": "/places/austria/bad-schallerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "at-schloss-aistersheim",
+        "name": "Kasteel Aistersheim",
+        "route": "/places/austria/schloss-aistersheim",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-peuerbach",
+        "name": "Peuerbach",
+        "route": "/places/austria/peuerbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-haag-am-hausruck",
+        "name": "Haag am Hausruck",
+        "route": "/places/austria/haag-am-hausruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "at-lambach",
+        "name": "Lambach",
+        "route": "/places/austria/lambach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-eferding",
+        "name": "Eferding",
+        "route": "/places/austria/eferding",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-wels",
+        "name": "Wels",
+        "route": "/places/austria/wels",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-stadl-paura",
+        "name": "Stadl-Paura",
+        "route": "/places/austria/stadl-paura",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-windischgarsten",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-spital-am-pyhrn",
+        "name": "Spital am Pyhrn",
+        "route": "/places/austria/spital-am-pyhrn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Národní park Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-admont",
+        "name": "Admont",
+        "route": "/places/austria/admont",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-rottenmann",
+        "name": "Rottenmann",
+        "route": "/places/austria/rottenmann",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-losenstein",
+        "name": "Losenstein",
+        "route": "/places/austria/losenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gesaeuse",
+        "name": "Nationalpark Gesäuse",
+        "route": "/places/austria/gesaeuse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "at-spital-am-pyhrn",
+        "name": "Spital am Pyhrn",
+        "route": "/places/austria/spital-am-pyhrn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Nationalpark Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-admont",
+        "name": "Admont",
+        "route": "/places/austria/admont",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-rottenmann",
+        "name": "Rottenmann",
+        "route": "/places/austria/rottenmann",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-losenstein",
+        "name": "Losenstein",
+        "route": "/places/austria/losenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gesaeuse",
+        "name": "Nationalpark Gesäuse",
+        "route": "/places/austria/gesaeuse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "at-spital-am-pyhrn",
+        "name": "Spital am Pyhrn",
+        "route": "/places/austria/spital-am-pyhrn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Kalkalpen National Park",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-admont",
+        "name": "Admont",
+        "route": "/places/austria/admont",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-rottenmann",
+        "name": "Rottenmann",
+        "route": "/places/austria/rottenmann",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-losenstein",
+        "name": "Losenstein",
+        "route": "/places/austria/losenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gesaeuse",
+        "name": "Gesäuse National Park",
+        "route": "/places/austria/gesaeuse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "at-spital-am-pyhrn",
+        "name": "Spital am Pyhrn",
+        "route": "/places/austria/spital-am-pyhrn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Parque nacional Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-admont",
+        "name": "Admont",
+        "route": "/places/austria/admont",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-rottenmann",
+        "name": "Rottenmann",
+        "route": "/places/austria/rottenmann",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-losenstein",
+        "name": "Losenstein",
+        "route": "/places/austria/losenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gesaeuse",
+        "name": "Parque Nacional de Gesäuse",
+        "route": "/places/austria/gesaeuse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-spital-am-pyhrn",
+        "name": "Spital am Pyhrn",
+        "route": "/places/austria/spital-am-pyhrn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Parc national des Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-admont",
+        "name": "Admont",
+        "route": "/places/austria/admont",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-rottenmann",
+        "name": "Rottenmann",
+        "route": "/places/austria/rottenmann",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-losenstein",
+        "name": "Losenstein",
+        "route": "/places/austria/losenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gesaeuse",
+        "name": "Parc national du Gesäuse",
+        "route": "/places/austria/gesaeuse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "at-spital-am-pyhrn",
+        "name": "Spital am Pyhrn",
+        "route": "/places/austria/spital-am-pyhrn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Parco nazionale Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-admont",
+        "name": "Admont",
+        "route": "/places/austria/admont",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-rottenmann",
+        "name": "Rottenmann",
+        "route": "/places/austria/rottenmann",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-losenstein",
+        "name": "Losenstein",
+        "route": "/places/austria/losenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gesaeuse",
+        "name": "Parco nazionale del Gesäuse",
+        "route": "/places/austria/gesaeuse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-spital-am-pyhrn",
+        "name": "Spital am Pyhrn",
+        "route": "/places/austria/spital-am-pyhrn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-nationalpark-kalkalpen",
+        "name": "Nationaal Park Kalkalpen",
+        "route": "/places/austria/nationalpark-kalkalpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-liezen",
+        "name": "Liezen",
+        "route": "/places/austria/liezen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-admont",
+        "name": "Admont",
+        "route": "/places/austria/admont",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-rottenmann",
+        "name": "Rottenmann",
+        "route": "/places/austria/rottenmann",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-losenstein",
+        "name": "Losenstein",
+        "route": "/places/austria/losenstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-kirchdorf-an-der-krems",
+        "name": "Kirchdorf an der Krems",
+        "route": "/places/austria/kirchdorf-an-der-krems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-gesaeuse",
+        "name": "Nationaal Park Gesäuse",
+        "route": "/places/austria/gesaeuse",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      }
+    ]
+  }
+}

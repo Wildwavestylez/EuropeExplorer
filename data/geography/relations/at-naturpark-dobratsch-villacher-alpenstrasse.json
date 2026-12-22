@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica a Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 6
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Dreiländereck",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Faaker See",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiašské jezero a klášter Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica und Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 6
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Dreiländereck",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Faaker See",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See und Stift Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica and Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 6
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Three-Country Point",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Lake Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lake Ossiach and Ossiach Abbey",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica y Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 6
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Punto de las Tres Fronteras",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Lago Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago Ossiach y abadía de Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica et Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 6
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Point des Trois Frontières",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Lac de Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Mont Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lac d’Ossiach et abbaye d’Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica e Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 6
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Punto dei Tre Confini",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Lago di Faak",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Lago di Ossiach e abbazia di Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-terra-mystica-terra-montana",
+        "name": "Terra Mystica en Terra Montana",
+        "route": "/places/austria/terra-mystica-terra-montana",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 6
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 7
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Drielandenpunt",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 8
+      },
+      {
+        "id": "at-villach",
+        "name": "Villach",
+        "route": "/places/austria/villach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-faaker-see",
+        "name": "Faaker See",
+        "route": "/places/austria/faaker-see",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "at-ossiacher-see-stift-ossiach",
+        "name": "Ossiacher See en abdij van Ossiach",
+        "route": "/places/austria/ossiacher-see-stift-ossiach",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "at-rosegg",
+        "name": "Rosegg",
+        "route": "/places/austria/rosegg",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 24
+      }
+    ]
+  }
+}

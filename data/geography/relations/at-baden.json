@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-baden",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Klášter Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Hrad Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      }
+    ],
+    "de": [
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Stift Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Burg Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      }
+    ],
+    "en": [
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Heiligenkreuz Abbey",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Liechtenstein Castle",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Laxenburg Palace Park",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      }
+    ],
+    "es": [
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Abadía de Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Castillo de Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parque palaciego de Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Abbaye de Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Château de Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parc du château de Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      }
+    ],
+    "it": [
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Abbazia di Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Castello di Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parco del castello di Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-traiskirchen",
+        "name": "Traiskirchen",
+        "route": "/places/austria/traiskirchen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-bad-voeslau",
+        "name": "Bad Vöslau",
+        "route": "/places/austria/bad-voeslau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "at-seegrotte-hinterbruehl",
+        "name": "Seegrotte Hinterbrühl",
+        "route": "/places/austria/seegrotte-hinterbruehl",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-stift-heiligenkreuz",
+        "name": "Abdij Heiligenkreuz",
+        "route": "/places/austria/stift-heiligenkreuz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 9
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Kasteel Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 12
+      },
+      {
+        "id": "at-berndorf",
+        "name": "Berndorf",
+        "route": "/places/austria/berndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      }
+    ]
+  }
+}

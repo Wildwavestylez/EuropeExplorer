@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-trencin",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-beckov",
+        "name": "Hrad Beckov",
+        "route": "/places/slovakia/hrad-beckov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Hrad Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Hrad Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-beckov",
+        "name": "Burg Beckov",
+        "route": "/places/slovakia/hrad-beckov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Illau",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Burg Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Neustadt an der Waag",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Burg Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-beckov",
+        "name": "Beckov Castle",
+        "route": "/places/slovakia/hrad-beckov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Vršatec Castle",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Tematín Castle",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-beckov",
+        "name": "Castillo de Beckov",
+        "route": "/places/slovakia/hrad-beckov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Castillo de Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Castillo de Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-beckov",
+        "name": "Château de Beckov",
+        "route": "/places/slovakia/hrad-beckov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Château de Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Château de Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-beckov",
+        "name": "Castello di Beckov",
+        "route": "/places/slovakia/hrad-beckov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Castello di Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Castello di Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "sk-hrad-beckov",
+        "name": "Kasteel Beckov",
+        "route": "/places/slovakia/hrad-beckov",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-hrad-vrsatec",
+        "name": "Kasteel Vršatec",
+        "route": "/places/slovakia/hrad-vrsatec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "sk-hrad-tematin",
+        "name": "Kasteel Tematín",
+        "route": "/places/slovakia/hrad-tematin",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 25
+      }
+    ]
+  }
+}

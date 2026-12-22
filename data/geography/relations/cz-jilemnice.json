@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-jilemnice",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-vrchlabi",
+        "name": "Hohenelbe",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Riesengebirge",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Eisenbrod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachsdorf",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanwald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Schneekoppe",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Krkonoše Mountains",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Montes Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Monte Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Monts des Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Mont Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Monti Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Monte Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-krkonose",
+        "name": "Reuzengebergte",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-snezka",
+        "name": "Sněžka",
+        "route": "/places/czechia/snezka",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 22
+      }
+    ]
+  }
+}

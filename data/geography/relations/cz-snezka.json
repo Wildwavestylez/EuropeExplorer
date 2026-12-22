@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-snezka",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-krkonose",
+        "name": "Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Adršpašské skály",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-krkonose",
+        "name": "Riesengebirge",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Hohenelbe",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Starkenbach",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachsdorf",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trautenau",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Adersbacher Felsen",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanwald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-krkonose",
+        "name": "Krkonoše Mountains",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Adršpach Rocks",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-krkonose",
+        "name": "Montes Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rocas de Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-krkonose",
+        "name": "Monts des Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rochers d’Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-krkonose",
+        "name": "Monti Krkonoše",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rocce di Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-krkonose",
+        "name": "Reuzengebergte",
+        "route": "/places/czechia/krkonose",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-harrachov",
+        "name": "Harrachov",
+        "route": "/places/czechia/harrachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rotsen van Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

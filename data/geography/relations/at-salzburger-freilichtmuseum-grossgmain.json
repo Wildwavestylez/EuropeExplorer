@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-salzburger-freilichtmuseum-grossgmain",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-kehlsteinhaus-obersalzberg",
+        "name": "Kehlsteinhaus a Obersalzberg",
+        "route": "/places/germany/kehlsteinhaus-obersalzberg",
+        "country_code": "DE",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "de": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-kehlsteinhaus-obersalzberg",
+        "name": "Kehlsteinhaus und Obersalzberg",
+        "route": "/places/germany/kehlsteinhaus-obersalzberg",
+        "country_code": "DE",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "en": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-kehlsteinhaus-obersalzberg",
+        "name": "Kehlsteinhaus and Obersalzberg",
+        "route": "/places/germany/kehlsteinhaus-obersalzberg",
+        "country_code": "DE",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "es": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-kehlsteinhaus-obersalzberg",
+        "name": "Kehlsteinhaus y Obersalzberg",
+        "route": "/places/germany/kehlsteinhaus-obersalzberg",
+        "country_code": "DE",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-kehlsteinhaus-obersalzberg",
+        "name": "Kehlsteinhaus et Obersalzberg",
+        "route": "/places/germany/kehlsteinhaus-obersalzberg",
+        "country_code": "DE",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "it": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-kehlsteinhaus-obersalzberg",
+        "name": "Kehlsteinhaus e Obersalzberg",
+        "route": "/places/germany/kehlsteinhaus-obersalzberg",
+        "country_code": "DE",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-untersberg",
+        "name": "Untersberg",
+        "route": "/places/austria/untersberg",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 7
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-kehlsteinhaus-obersalzberg",
+        "name": "Kehlsteinhaus en Obersalzberg",
+        "route": "/places/germany/kehlsteinhaus-obersalzberg",
+        "country_code": "DE",
+        "type": "historic_area",
+        "distance_km": 15
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-oberndorf-bei-salzburg",
+        "name": "Oberndorf bei Salzburg",
+        "route": "/places/austria/oberndorf-bei-salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 270" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer Gold Symbols — Nature</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".25" stop-color="#ffd83d"/><stop offset=".62" stop-color="#f2a900"/><stop offset="1" stop-color="#a95c00"/></linearGradient>
+ <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe98a"/><stop offset="1" stop-color="#b96b00"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#65b7d4"/><stop offset="1" stop-color="#173e5a"/></linearGradient>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#244a68"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+</defs>
+<!-- badge silhouette -->
+<path d="M128 8C62 8 12 57 12 129c0 65 43 112 116 132 73-20 116-67 116-132C244 57 194 8 128 8z" fill="url(#sky)" stroke="#10243a" stroke-width="8"/>
+<!-- sun -->
+<g stroke="#10243a" stroke-width="4" stroke-linejoin="round" fill="url(#gold)">
+ <path d="M185 24l8 24 20-17-5 27 27-1-21 17 20 17-28-3-3 27-17-21-17 20-1-28-27 4 19-20-20-16 28 1z"/>
+ <circle cx="185" cy="78" r="29"/>
+</g>
+<!-- mountains -->
+<path d="M31 155l48-72 25 36 37-57 61 93z" fill="url(#rock)" stroke="#10243a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M64 106l15-23 15 22-12-5-5 8zM119 91l22-29 22 32-19-9-9 12-8-10zM170 112l16-25 23 37-18-11-8 9z" fill="#fff3c0" stroke="#10243a" stroke-width="3" stroke-linejoin="round"/>
+<!-- distant pine forest -->
+<g fill="url(#gold)" stroke="#10243a" stroke-width="3" stroke-linejoin="round">
+ <path d="M36 160l13-25 13 25h-7l10 15H33l10-15zM62 164l12-24 13 24h-7l9 15H55l10-15zM184 160l13-26 14 26h-8l11 16h-31l10-16zM211 165l11-22 12 22h-7l9 14h-27l9-14z"/>
+</g>
+<!-- lake -->
+<path d="M26 166q52-12 102 0t102 0v42H26z" fill="url(#water)" stroke="#10243a" stroke-width="4"/>
+<g fill="none" stroke="#ffe98a" stroke-width="3" stroke-linecap="round">
+ <path d="M56 178h53M132 184h70M43 194h65M146 198h54"/>
+</g>
+<!-- waterfall and stream -->
+<path d="M96 166h64l-12 44h-40z" fill="#d9f4f4" stroke="#10243a" stroke-width="4"/>
+<path d="M112 171l-4 34M128 170l2 36M145 171l-5 34" stroke="#65b7d4" stroke-width="5" stroke-linecap="round"/>
+<!-- great tree trunk -->
+<path d="M46 220q18-36 13-75-3-25 8-42 9 29 6 50-2 30 14 67l-10 8q-17-29-20-51-4 25-2 45z" fill="url(#rock)" stroke="#10243a" stroke-width="5" stroke-linejoin="round"/>
+<!-- tree crown -->
+<g fill="url(#gold)" stroke="#10243a" stroke-width="4">
+ <circle cx="48" cy="84" r="25"/><circle cx="75" cy="70" r="29"/><circle cx="102" cy="87" r="25"/><circle cx="54" cy="113" r="24"/><circle cx="86" cy="112" r="25"/>
+</g>
+<g fill="none" stroke="#fff0a0" stroke-width="3" stroke-linecap="round">
+ <path d="M32 80q16-14 29 1M63 63q17-14 30 1M89 83q13-12 24 1M42 110q14-12 25 1M75 111q13-11 24 1"/>
+</g>
+<!-- foreground stag -->
+<g fill="url(#gold)" stroke="#10243a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M72 194q5-17 27-19 18-1 25 13l-8 19-30 4-16-8z"/>
+ <path d="M112 188q7-16 17-23l10 4-7 12-8 14z"/>
+ <path d="M130 168l9-10 11 4-2 9-12 4z"/>
+ <path d="M81 205l-4 28M96 207l3 27M112 205l7 27" fill="none" stroke-width="6"/>
+ <path d="M139 160q-4-16-14-23M140 160q10-15 9-26M128 141l-10-12M148 137l9-12M125 146l-12-3M150 143l12-5" fill="none" stroke-width="4"/>
+</g>
+<!-- foreground rocks and plants -->
+<g fill="url(#rock)" stroke="#10243a" stroke-width="4" stroke-linejoin="round">
+ <path d="M20 220l19-20 23 8 9 23-39 10zM165 222l17-21 27 7 19 24-45 8zM72 244l17-16 23 9 6 16H76zM135 245l14-17 22 7 7 18h-40z"/>
+</g>
+<g fill="none" stroke="#ffd83d" stroke-width="4" stroke-linecap="round">
+ <path d="M29 215l-8-18M34 215l7-21M47 219l13-16M199 218l-1-18M205 220l10-18M218 224l13-14"/>
+</g>
+</svg>

@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-silvretta-stausee",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal a Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Švýcarský národní park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee a pohoří Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal und Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Schweizerischer Nationalpark",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee und Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznaun Valley and Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Swiss National Park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee and the Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Valle de Paznaun e Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parque Nacional Suizo",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee y el Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Vallée de Paznaun et Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parc national suisse",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee et le Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Valle del Paznaun e Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parco Nazionale Svizzero",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee e Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-paznauntal-ischgl",
+        "name": "Paznauntal en Ischgl",
+        "route": "/places/austria/paznauntal-ischgl",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 19
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-davos",
+        "name": "Davos",
+        "route": "/places/switzerland/davos",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-anton-am-arlberg",
+        "name": "St. Anton am Arlberg",
+        "route": "/places/austria/st-anton-am-arlberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Zwitsers Nationaal Park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "at-altfinstermunz",
+        "name": "Altfinstermünz",
+        "route": "/places/austria/altfinstermunz",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee en het Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

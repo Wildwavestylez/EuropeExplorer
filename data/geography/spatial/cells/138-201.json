@@ -1,0 +1,344 @@
+{
+  "cell_id": "138-201",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 21,
+    "maxLon": 22
+  },
+  "destinations": [
+    {
+      "id": "sk-herliansky-gejzir",
+      "name": "Herliansky gejzír",
+      "route": "/places/slovakia/herliansky-gejzir",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 48.800833,
+        "lon": 21.478056
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herlianský gejzír",
+        "de": "Geysir von Herľany",
+        "en": "Herľany Geyser",
+        "es": "Géiser de Herľany",
+        "fr": "Geyser de Herľany",
+        "it": "Geyser di Herľany",
+        "nl": "Geiser van Herľany"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "sk-hrad-jasenov",
+      "name": "Hrad Jasenov",
+      "route": "/places/slovakia/hrad-jasenov",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.891081,
+        "lon": 21.910617
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Jasenov",
+        "de": "Burg Jasenov",
+        "en": "Jasenov Castle",
+        "es": "Castillo de Jasenov",
+        "fr": "Château de Jasenov",
+        "it": "Castello di Jasenov",
+        "nl": "Kasteel Jasenov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-humenne",
+      "name": "Humenné",
+      "route": "/places/slovakia/humenne",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.933889,
+        "lon": 21.910833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Humenné",
+        "de": "Humenné",
+        "en": "Humenné",
+        "es": "Humenné",
+        "fr": "Humenné",
+        "it": "Humenné",
+        "nl": "Humenné"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "sk-kosice",
+      "name": "Košice",
+      "route": "/places/slovakia/kosice",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7209,
+        "lon": 21.2577
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-michalovce",
+      "name": "Michalovce",
+      "route": "/places/slovakia/michalovce",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.755833,
+        "lon": 21.918333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Michalovce",
+        "de": "Michalovce",
+        "en": "Michalovce",
+        "es": "Michalovce",
+        "fr": "Michalovce",
+        "it": "Michalovce",
+        "nl": "Michalovce"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-moldava-nad-bodvou",
+      "name": "Moldava nad Bodvou",
+      "route": "/places/slovakia/moldava-nad-bodvou",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.613889,
+        "lon": 21.001389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moldava nad Bodvou",
+        "de": "Moldava nad Bodvou",
+        "en": "Moldava nad Bodvou",
+        "es": "Moldava nad Bodvou",
+        "fr": "Moldava nad Bodvou",
+        "it": "Moldava nad Bodvou",
+        "nl": "Moldava nad Bodvou"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-opalove-bane-dubnik",
+      "name": "Opálové bane Dubník",
+      "route": "/places/slovakia/opalove-bane-dubnik",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.9040705,
+        "lon": 21.4593696
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Opálové bane Dubník",
+        "de": "Opalbergwerk Dubník",
+        "en": "Dubník Opal Mines",
+        "es": "Minas de ópalo de Dubník",
+        "fr": "Mines d’opale de Dubník",
+        "it": "Miniere di opale di Dubník",
+        "nl": "Opalenmijnen van Dubník"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-presov",
+      "name": "Prešov",
+      "route": "/places/slovakia/presov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.99778,
+        "lon": 21.23972
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prešov",
+        "de": "Prešov",
+        "en": "Prešov",
+        "es": "Prešov",
+        "fr": "Prešov",
+        "it": "Prešov",
+        "nl": "Prešov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-slovensky-tokaj",
+      "name": "Slovenský Tokaj",
+      "route": "/places/slovakia/slovensky-tokaj",
+      "country_code": "SK",
+      "type": "region",
+      "coordinates": {
+        "lat": 48.44312,
+        "lon": 21.69138
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slovenský Tokaj",
+        "de": "Slowakischer Tokaj",
+        "en": "Slovak Tokaj",
+        "es": "Tokaj eslovaco",
+        "fr": "Tokaj slovaque",
+        "it": "Tokaj slovacco",
+        "nl": "Slowaakse Tokaj"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "sk-trebisov",
+      "name": "Trebišov",
+      "route": "/places/slovakia/trebisov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.6325,
+        "lon": 21.7125
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trebišov",
+        "de": "Trebišov",
+        "en": "Trebišov",
+        "es": "Trebišov",
+        "fr": "Trebišov",
+        "it": "Trebišov",
+        "nl": "Trebišov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-vranov-nad-toplou",
+      "name": "Vranov nad Topľou",
+      "route": "/places/slovakia/vranov-nad-toplou",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8875,
+        "lon": 21.685278
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vranov nad Topľou",
+        "de": "Vranov nad Topľou",
+        "en": "Vranov nad Topľou",
+        "es": "Vranov nad Topľou",
+        "fr": "Vranov nad Topľou",
+        "it": "Vranov nad Topľou",
+        "nl": "Vranov nad Topľou"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-karlovy-vary",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-klasterec-nad-ohri",
+        "name": "Klášterec nad Ohří",
+        "route": "/places/czechia/klasterec-nad-ohri",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-ostrov",
+        "name": "Schlackenwerth",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-klasterec-nad-ohri",
+        "name": "Klösterle an der Eger",
+        "route": "/places/czechia/klasterec-nad-ohri",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Graslitz",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kaaden",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podborany",
+        "name": "Podersam",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-klasterec-nad-ohri",
+        "name": "Klášterec nad Ohří",
+        "route": "/places/czechia/klasterec-nad-ohri",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-klasterec-nad-ohri",
+        "name": "Klášterec nad Ohří",
+        "route": "/places/czechia/klasterec-nad-ohri",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-klasterec-nad-ohri",
+        "name": "Klášterec nad Ohří",
+        "route": "/places/czechia/klasterec-nad-ohri",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-klasterec-nad-ohri",
+        "name": "Klášterec nad Ohří",
+        "route": "/places/czechia/klasterec-nad-ohri",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-klasterec-nad-ohri",
+        "name": "Klášterec nad Ohří",
+        "route": "/places/czechia/klasterec-nad-ohri",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ]
+  }
+}

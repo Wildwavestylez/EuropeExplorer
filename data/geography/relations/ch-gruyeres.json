@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-gruyeres",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Jezero Neuchâtel a vinařská krajina",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Freiburg im Üechtland",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Neuenburgersee und Weinlandschaft",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lake Neuchâtel and wine country",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausana",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lago de Neuchâtel y paisaje vitícola",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lac de Neuchâtel et paysage viticole",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Morat / Murten",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Losanna",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Lago di Neuchâtel e paesaggio viticolo",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-montreux",
+        "name": "Montreux",
+        "route": "/places/switzerland/montreux",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "ch-lavaux",
+        "name": "Lavaux",
+        "route": "/places/switzerland/lavaux",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-lac-neuchatel-vineyards",
+        "name": "Meer van Neuchâtel en wijnlandschap",
+        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-murten-morat",
+        "name": "Murten / Morat",
+        "route": "/places/switzerland/murten-morat",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 42
+      }
+    ]
+  }
+}

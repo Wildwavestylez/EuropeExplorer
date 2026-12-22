@@ -1,0 +1,58 @@
+import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
+installRelationAssetFetch()
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
+
+const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
+const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations/at-purbach-am-neusiedler-see.json', import.meta.url), 'utf8'))
+const photoIndex = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
+const destination = registry.destinations.find(item => item.id === 'at-purbach-am-neusiedler-see')
+const contract = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/austria/purbach-am-neusiedler-see')
+
+function extractStory(html) {
+  const match = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
+  assert.ok(match, 'Purbach editorial story must be rendered')
+  return match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+}
+
+test('Purbach am Neusiedler See renders its seven-language destination contract, Kellergasse photo and researched story', async () => {
+  assert.ok(destination, 'Purbach exists in the canonical destination registry')
+  assert.equal(destination.country_code, 'AT')
+  assert.equal(destination.route, '/places/austria/purbach-am-neusiedler-see')
+  assert.equal(destination.source_file, 'seo-pages/places/austria/purbach-am-neusiedler-see.js')
+  assert.equal(destination.publication_status, 'source_implemented')
+  assert.equal(destination.discovery_scope, 'global')
+  assert.deepEqual(destination.coordinates, { lat: 47.914722, lon: 16.693333 })
+  assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
+  assert.ok(contract, 'Purbach is included in the shared seven-locale page contract')
+  assert.deepEqual(Object.keys(relations.locales), SUPPORTED_DESTINATION_LOCALES, 'global relation shard covers all seven locales')
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relations.locales[locale].length, 8, locale + ' has exactly eight nearest eligible destinations')
+  assert.deepEqual(photoIndex.photos['at-purbach-am-neusiedler-see'], { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kellergasse_im_Purbach_am_Neusiedler_See_01.jpg/1280px-Kellergasse_im_Purbach_am_Neusiedler_See_01.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:Kellergasse_im_Purbach_am_Neusiedler_See_01.jpg', author: 'Kstipek', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }, 'verified hero photo metadata is in the destination photo index')
+
+  const route = await import(new URL('../../seo-pages/places/austria/purbach-am-neusiedler-see.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, locale + ' route responds successfully')
+    const html = await response.text()
+    const failures = inspectDestinationHtml(html, { locale, slug: contract.slug, name: contract.name, lat: contract.lat, lon: contract.lon, mapLat: contract.mapLat, mapLon: contract.mapLon, entityType: contract.entityType })
+    assert.deepEqual(failures, [], locale + ' shared page contract: ' + failures.join(', '))
+    assert.ok(html.includes('Kellergasse_im_Purbach_am_Neusiedler_See_01.jpg'), locale + ' verified Kellergasse photograph is present')
+    assert.ok(html.includes('Kstipek') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution and license are present')
+    assert.ok(html.includes('country=AT'), locale + ' map deep link targets Austria')
+    assert.ok(html.includes('lat=47.914722') && html.includes('lon=16.693333') && html.includes('zoom=16'), locale + ' map deep link focuses the historic centre')
+    assert.ok(html.includes('1270') && html.includes('1630') && html.includes('1873') && html.includes('Kellergasse'), locale + ' local history and wine-cellar lane are present')
+    assert.ok(html.includes('UNESCO'), locale + ' UNESCO cultural landscape is mentioned')
+    const story = extractStory(html)
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    assert.ok(html.includes('width="1280" height="838"'), locale + ' hero image keeps its verified natural aspect ratio')
+  }
+})
+
+test('Purbach has all seven localized canonical URLs in the sitemap', () => {
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/austria/purbach-am-neusiedler-see'), locale + ' sitemap URL')
+  }
+})

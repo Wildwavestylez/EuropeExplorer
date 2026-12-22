@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-andermatt",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-engelberg",
+        "name": "Engelberg",
+        "route": "/places/switzerland/engelberg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-altdorf",
+        "name": "Altdorf",
+        "route": "/places/switzerland/altdorf",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Urnersee a Weg der Schweiz",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-stanserhorn",
+        "name": "Stanserhorn",
+        "route": "/places/switzerland/stanserhorn",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lungernsee",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos a Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-engelberg",
+        "name": "Engelberg",
+        "route": "/places/switzerland/engelberg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-altdorf",
+        "name": "Altdorf",
+        "route": "/places/switzerland/altdorf",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Urnersee und Weg der Schweiz",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-stanserhorn",
+        "name": "Stanserhorn",
+        "route": "/places/switzerland/stanserhorn",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lungernsee",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos und Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-engelberg",
+        "name": "Engelberg",
+        "route": "/places/switzerland/engelberg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-altdorf",
+        "name": "Altdorf",
+        "route": "/places/switzerland/altdorf",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Lake Uri and the Swiss Path",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-stanserhorn",
+        "name": "Stanserhorn",
+        "route": "/places/switzerland/stanserhorn",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lake Lungern",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos and Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-engelberg",
+        "name": "Engelberg",
+        "route": "/places/switzerland/engelberg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-altdorf",
+        "name": "Altdorf",
+        "route": "/places/switzerland/altdorf",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Lago de Uri y Camino de Suiza",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-stanserhorn",
+        "name": "Stanserhorn",
+        "route": "/places/switzerland/stanserhorn",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lago Lungern",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos y Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-engelberg",
+        "name": "Engelberg",
+        "route": "/places/switzerland/engelberg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-altdorf",
+        "name": "Altdorf",
+        "route": "/places/switzerland/altdorf",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Lac d’Uri et Voie suisse",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-stanserhorn",
+        "name": "Stanserhorn",
+        "route": "/places/switzerland/stanserhorn",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lac de Lungern",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos et Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-engelberg",
+        "name": "Engelberg",
+        "route": "/places/switzerland/engelberg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-altdorf",
+        "name": "Altdorf",
+        "route": "/places/switzerland/altdorf",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Lago di Uri e Sentiero della Svizzera",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-stanserhorn",
+        "name": "Stanserhorn",
+        "route": "/places/switzerland/stanserhorn",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lago di Lungern",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos e Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-titlis",
+        "name": "Titlis",
+        "route": "/places/switzerland/titlis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-engelberg",
+        "name": "Engelberg",
+        "route": "/places/switzerland/engelberg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-altdorf",
+        "name": "Altdorf",
+        "route": "/places/switzerland/altdorf",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "ch-urnersee-weg-der-schweiz",
+        "name": "Urnersee en Weg der Schweiz",
+        "route": "/places/switzerland/urnersee-weg-der-schweiz",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 32
+      },
+      {
+        "id": "ch-stanserhorn",
+        "name": "Stanserhorn",
+        "route": "/places/switzerland/stanserhorn",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-lungernsee",
+        "name": "Lungernsee",
+        "route": "/places/switzerland/lungernsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-stoos-fronalpstock",
+        "name": "Stoos en Fronalpstock",
+        "route": "/places/switzerland/stoos-fronalpstock",
+        "country_code": "CH",
+        "type": "destination_cluster",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-sarnen",
+        "name": "Sarnen",
+        "route": "/places/switzerland/sarnen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      }
+    ]
+  }
+}

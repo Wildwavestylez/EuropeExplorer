@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-moldava-nad-bodvou",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Zádielská tiesňava",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-aggtelek-slovak-karst",
+        "name": "Jeskyně Aggteleckého krasu a Slovenského krasu",
+        "route": "/places/slovakia/aggtelek-slovak-karst",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Herlianský gejzír",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spišský hrad a Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 46
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Zádiel-Schlucht",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-aggtelek-slovak-karst",
+        "name": "Höhlen des Aggtelek- und Slowakischen Karsts",
+        "route": "/places/slovakia/aggtelek-slovak-karst",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Geysir von Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Zipser Burg und Zipser Kapitel",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 46
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Zádiel Gorge",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-aggtelek-slovak-karst",
+        "name": "Caves of Aggtelek Karst and Slovak Karst",
+        "route": "/places/slovakia/aggtelek-slovak-karst",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Herľany Geyser",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spiš Castle and Spiš Chapter",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 46
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Garganta de Zádiel",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-aggtelek-slovak-karst",
+        "name": "Cuevas del karst de Aggtelek y del karst eslovaco",
+        "route": "/places/slovakia/aggtelek-slovak-karst",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Géiser de Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castillo de Spiš y Capítulo de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 46
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Gorge de Zádiel",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-aggtelek-slovak-karst",
+        "name": "Grottes du karst d’Aggtelek et du karst de Slovaquie",
+        "route": "/places/slovakia/aggtelek-slovak-karst",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Geyser de Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Château de Spiš et Chapitre de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 46
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Gola di Zádiel",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-aggtelek-slovak-karst",
+        "name": "Grotte del Carso di Aggtelek e del Carso Slovacco",
+        "route": "/places/slovakia/aggtelek-slovak-karst",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Geyser di Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castello di Spiš e Capitolo di Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 46
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-zadielska-tiesnava",
+        "name": "Zádiel-kloof",
+        "route": "/places/slovakia/zadielska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-aggtelek-slovak-karst",
+        "name": "Grotten van het Aggtelek-karst en de Slowaakse Karst",
+        "route": "/places/slovakia/aggtelek-slovak-karst",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-herliansky-gejzir",
+        "name": "Geiser van Herľany",
+        "route": "/places/slovakia/herliansky-gejzir",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Burcht van Spiš en Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 46
+      }
+    ]
+  }
+}

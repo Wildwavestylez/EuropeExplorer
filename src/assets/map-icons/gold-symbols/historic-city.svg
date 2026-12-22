@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 270" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer Gold Symbols — Historic city</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".22" stop-color="#ffd83d"/><stop offset=".58" stop-color="#f2a900"/><stop offset="1" stop-color="#b96b00"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe98a"/><stop offset="1" stop-color="#c97900"/></linearGradient>
+ <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffb24c"/><stop offset="1" stop-color="#c74c16"/></linearGradient>
+ <linearGradient id="window" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#294d69"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+</defs>
+<!-- rear clock tower -->
+<g stroke="#10243a" stroke-width="6" stroke-linejoin="round">
+ <path d="M111 64L128 8l17 56z" fill="url(#gold)"/>
+ <path d="M116 64h24l-4 12h-16z" fill="url(#stone)"/>
+ <path d="M105 75h46v18h-46z" fill="url(#gold)"/>
+ <path d="M110 76v-15a18 18 0 0 1 36 0v15z" fill="url(#gold)"/>
+ <path d="M115 73V60a13 13 0 0 1 26 0v13" fill="none" stroke="#10243a" stroke-width="3"/>
+ <path d="M100 92h56v17h-56zM104 108h48v83h-48z" fill="url(#gold)"/>
+ <circle cx="128" cy="139" r="18" fill="#ffe17a" stroke-width="4"/>
+ <circle cx="128" cy="139" r="14" fill="url(#window)" stroke="#10243a" stroke-width="2"/>
+</g>
+<g stroke="#ffd95a" stroke-width="2" stroke-linecap="round">
+ <path d="M128 128v11l8 6M128 125v3M142 139h-3M128 153v-3M114 139h3"/>
+</g>
+<!-- left gabled house -->
+<g stroke="#10243a" stroke-width="6" stroke-linejoin="round">
+ <path d="M8 156l37-42 38 42v92H8z" fill="url(#gold)"/>
+ <path d="M8 156l37-42 38 42" fill="none" stroke="url(#roof)" stroke-width="11"/>
+ <path d="M18 168h55v78H18z" fill="url(#gold)"/>
+ <path d="M28 181a9 9 0 0 1 18 0v24H28zM51 181a9 9 0 0 1 18 0v24H51z" fill="url(#window)" stroke-width="3"/>
+ <path d="M28 181h18M51 181h18" stroke="#ffd95a" stroke-width="2"/>
+</g>
+<!-- right half timbered house -->
+<g stroke="#10243a" stroke-width="6" stroke-linejoin="round">
+ <path d="M170 158l38-39 40 39v90h-78z" fill="url(#gold)"/>
+ <path d="M170 158l38-39 40 39" fill="none" stroke="url(#roof)" stroke-width="11"/>
+ <path d="M182 170h54v76h-54z" fill="url(#gold)"/>
+ <path d="M181 172l55 50M236 172l-55 50M208 160v86" fill="none" stroke="#8e4a0a" stroke-width="4"/>
+ <path d="M190 183a8 8 0 0 1 16 0v19h-16zM214 183a8 8 0 0 1 16 0v19h-16z" fill="url(#window)" stroke-width="3"/>
+</g>
+<!-- central city gate -->
+<g stroke="#10243a" stroke-width="7" stroke-linejoin="round">
+ <path d="M77 173h102v76H77z" fill="url(#stone)"/>
+ <path d="M69 174l59-39 59 39z" fill="url(#gold)"/>
+ <path d="M91 249v-43a37 37 0 0 1 74 0v43z" fill="url(#window)"/>
+ <path d="M102 249v-43a26 26 0 0 1 52 0v43z" fill="#10243a" stroke-width="4"/>
+ <path d="M77 181h102M77 194h102" stroke="#ffe98a" stroke-width="3"/>
+</g>
+<!-- masonry blocks and foreground street -->
+<g fill="none" stroke="#b96b00" stroke-width="2">
+ <path d="M13 218h61M13 232h61M182 218h55M182 232h55M87 186h82"/>
+ <path d="M18 225h15M42 225h15M190 225h15M214 225h15"/>
+</g>
+<path d="M128 249l-45 16h90z" fill="url(#gold)" stroke="#10243a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M110 258h36M101 263h54" stroke="#fff0a0" stroke-width="2"/>
+<!-- tiny warm windows and flower boxes -->
+<g fill="#e75b28" stroke="#10243a" stroke-width="2">
+ <path d="M25 207h22v5H25zM51 207h22v5H51zM188 205h19v5h-19zM213 205h19v5h-19z"/>
+ <circle cx="29" cy="204" r="3"/><circle cx="37" cy="202" r="3"/><circle cx="45" cy="204" r="3"/>
+ <circle cx="192" cy="202" r="3"/><circle cx="200" cy="200" r="3"/><circle cx="228" cy="202" r="3"/>
+</g>
+<!-- shrubs -->
+<g fill="#75a92c" stroke="#10243a" stroke-width="3">
+ <circle cx="15" cy="248" r="8"/><circle cx="25" cy="245" r="8"/><circle cx="35" cy="249" r="7"/>
+ <circle cx="220" cy="248" r="8"/><circle cx="231" cy="244" r="8"/><circle cx="241" cy="249" r="7"/>
+</g>
+</svg>

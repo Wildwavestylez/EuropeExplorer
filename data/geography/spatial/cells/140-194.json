@@ -1,0 +1,871 @@
+{
+  "cell_id": "140-194",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "cz-bezdez",
+      "name": "Bezděz",
+      "route": "/places/czechia/bezdez",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.5390411,
+        "lon": 14.7198908
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bezděz",
+        "de": "Burg Bezděz",
+        "en": "Bezděz Castle",
+        "es": "Castillo de Bezděz",
+        "fr": "Château de Bezděz",
+        "it": "Castello di Bezděz",
+        "nl": "Kasteel Bezděz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-brandys-nad-labem-stara-boleslav",
+      "name": "Brandýs nad Labem-Stará Boleslav",
+      "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.18709,
+        "lon": 14.66326
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brandýs nad Labem-Stará Boleslav",
+        "de": "Brandýs nad Labem-Stará Boleslav",
+        "en": "Brandýs nad Labem-Stará Boleslav",
+        "es": "Brandýs nad Labem-Stará Boleslav",
+        "fr": "Brandýs nad Labem-Stará Boleslav",
+        "it": "Brandýs nad Labem-Stará Boleslav",
+        "nl": "Brandýs nad Labem-Stará Boleslav"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-ceska-lipa",
+      "name": "Česká Lípa",
+      "route": "/places/czechia/ceska-lipa",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6864319,
+        "lon": 14.5378875
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Česká Lípa",
+        "de": "Böhmisch Leipa",
+        "en": "Česká Lípa",
+        "es": "Česká Lípa",
+        "fr": "Česká Lípa",
+        "it": "Česká Lípa",
+        "nl": "Česká Lípa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-ceske-svycarsko",
+      "name": "České Švýcarsko",
+      "route": "/places/czechia/ceske-svycarsko",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.85865,
+        "lon": 14.348877
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "České Švýcarsko",
+        "de": "Böhmische Schweiz",
+        "en": "Bohemian Switzerland",
+        "es": "Suiza de Bohemia",
+        "fr": "Suisse bohémienne",
+        "it": "Svizzera Boema",
+        "nl": "Boheems Zwitserland"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-cesky-brod",
+      "name": "Český Brod",
+      "route": "/places/czechia/cesky-brod",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.07376,
+        "lon": 14.86074
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Český Brod",
+        "de": "Böhmisch Brod",
+        "en": "Český Brod",
+        "es": "Český Brod",
+        "fr": "Český Brod",
+        "it": "Český Brod",
+        "nl": "Český Brod"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "cz-decin",
+      "name": "Děčín",
+      "route": "/places/czechia/decin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.78066,
+        "lon": 14.21346
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Děčín",
+        "de": "Tetschen",
+        "en": "Děčín",
+        "es": "Děčín",
+        "fr": "Děčín",
+        "it": "Děčín",
+        "nl": "Děčín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-hrensko",
+      "name": "Hřensko",
+      "route": "/places/czechia/hrensko",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8744056,
+        "lon": 14.2425028
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hřensko",
+        "de": "Herrnskretschen",
+        "en": "Hřensko",
+        "es": "Hřensko",
+        "fr": "Hřensko",
+        "it": "Hřensko",
+        "nl": "Hřensko"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-kladno",
+      "name": "Kladno",
+      "route": "/places/czechia/kladno",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.14731,
+        "lon": 14.10345
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kladno",
+        "de": "Kladno",
+        "en": "Kladno",
+        "es": "Kladno",
+        "fr": "Kladno",
+        "it": "Kladno",
+        "nl": "Kladno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-kralupy-nad-vltavou",
+      "name": "Kralupy nad Vltavou",
+      "route": "/places/czechia/kralupy-nad-vltavou",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.239722,
+        "lon": 14.310944
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kralupy nad Vltavou",
+        "de": "Kralup an der Moldau",
+        "en": "Kralupy nad Vltavou",
+        "es": "Kralupy nad Vltavou",
+        "fr": "Kralupy nad Vltavou",
+        "it": "Kralupy nad Vltavou",
+        "nl": "Kralupy nad Vltavou"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-lidice-memorial",
+      "name": "Památník Lidice",
+      "route": "/places/czechia/lidice-memorial",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.1443444,
+        "lon": 14.1997444
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Památník Lidice",
+        "de": "Gedenkstätte Lidice",
+        "en": "Lidice Memorial",
+        "es": "Memorial de Lidice",
+        "fr": "Mémorial de Lidice",
+        "it": "Memoriale di Lidice",
+        "nl": "Lidice-monument"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "cz-litomerice",
+      "name": "Litoměřice",
+      "route": "/places/czechia/litomerice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.53348,
+        "lon": 14.13181
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litoměřice",
+        "de": "Leitmeritz",
+        "en": "Litoměřice",
+        "es": "Litoměřice",
+        "fr": "Litoměřice",
+        "it": "Litoměřice",
+        "nl": "Litoměřice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-lovosice",
+      "name": "Lovosice",
+      "route": "/places/czechia/lovosice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5152742,
+        "lon": 14.0510895
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lovosice",
+        "de": "Lobositz",
+        "en": "Lovosice",
+        "es": "Lovosice",
+        "fr": "Lovosice",
+        "it": "Lovosice",
+        "nl": "Lovosice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-lysa-nad-labem",
+      "name": "Lysá nad Labem",
+      "route": "/places/czechia/lysa-nad-labem",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.201886,
+        "lon": 14.839581
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lysá nad Labem",
+        "de": "Lysá nad Labem",
+        "en": "Lysá nad Labem",
+        "es": "Lysá nad Labem",
+        "fr": "Lysá nad Labem",
+        "it": "Lysá nad Labem",
+        "nl": "Lysá nad Labem"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-machovo-jezero",
+      "name": "Máchovo jezero",
+      "route": "/places/czechia/machovo-jezero",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.582582625,
+        "lon": 14.650611877
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Máchovo jezero",
+        "de": "Mácha-See",
+        "en": "Lake Mácha",
+        "es": "Lago Mácha",
+        "fr": "Lac Mácha",
+        "it": "Lago Mácha",
+        "nl": "Mácha-meer"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-melnik",
+      "name": "Mělník",
+      "route": "/places/czechia/melnik",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.35056,
+        "lon": 14.47417
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mělník",
+        "de": "Melnik",
+        "en": "Mělník",
+        "es": "Mělník",
+        "fr": "Mělník",
+        "it": "Mělník",
+        "nl": "Mělník"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-mlada-boleslav",
+      "name": "Mladá Boleslav",
+      "route": "/places/czechia/mlada-boleslav",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.4102,
+        "lon": 14.9026
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mladá Boleslav",
+        "de": "Jungbunzlau",
+        "en": "Mladá Boleslav",
+        "es": "Mladá Boleslav",
+        "fr": "Mladá Boleslav",
+        "it": "Mladá Boleslav",
+        "nl": "Mladá Boleslav"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-mnichovo-hradiste",
+      "name": "Mnichovo Hradiště",
+      "route": "/places/czechia/mnichovo-hradiste",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5227606,
+        "lon": 14.9742328
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mnichovo Hradiště",
+        "de": "Münchengrätz",
+        "en": "Mnichovo Hradiště",
+        "es": "Mnichovo Hradiště",
+        "fr": "Mnichovo Hradiště",
+        "it": "Mnichovo Hradiště",
+        "nl": "Mnichovo Hradiště"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
+      "id": "cz-neratovice",
+      "name": "Neratovice",
+      "route": "/places/czechia/neratovice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.25944,
+        "lon": 14.51778
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neratovice",
+        "de": "Neratowitz",
+        "en": "Neratovice",
+        "es": "Neratovice",
+        "fr": "Neratovice",
+        "it": "Neratovice",
+        "nl": "Neratovice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-novy-bor",
+      "name": "Nový Bor",
+      "route": "/places/czechia/novy-bor",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.759731,
+        "lon": 14.557217
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nový Bor",
+        "de": "Haida",
+        "en": "Nový Bor",
+        "es": "Nový Bor",
+        "fr": "Nový Bor",
+        "it": "Nový Bor",
+        "nl": "Nový Bor"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-prague",
+      "name": "Praha",
+      "route": "/places/czechia/prague",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.087,
+        "lon": 14.4206
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Praha",
+        "de": "Prag",
+        "en": "Prague",
+        "es": "Praga",
+        "fr": "Prague",
+        "it": "Praga",
+        "nl": "Praag"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-pravcicka-brana",
+      "name": "Pravčická brána",
+      "route": "/places/czechia/pravcicka-brana",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.883978,
+        "lon": 14.281381
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pravčická brána",
+        "de": "Prebischtor",
+        "en": "Pravčická brána",
+        "es": "Pravčická brána",
+        "fr": "Pravčická brána",
+        "it": "Pravčická brána",
+        "nl": "Pravčická brána"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-rip",
+      "name": "Hora Říp",
+      "route": "/places/czechia/rip",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.3865364,
+        "lon": 14.2896234
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hora Říp",
+        "de": "Berg Říp",
+        "en": "Mount Říp",
+        "es": "Monte Říp",
+        "fr": "Mont Říp",
+        "it": "Monte Říp",
+        "nl": "Berg Říp"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-roudnice-nad-labem",
+      "name": "Roudnice nad Labem",
+      "route": "/places/czechia/roudnice-nad-labem",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.425205,
+        "lon": 14.260465
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Roudnice nad Labem",
+        "de": "Raudnitz an der Elbe",
+        "en": "Roudnice nad Labem",
+        "es": "Roudnice nad Labem",
+        "fr": "Roudnice nad Labem",
+        "it": "Roudnice nad Labem",
+        "nl": "Roudnice nad Labem"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-rumburk",
+      "name": "Rumburk",
+      "route": "/places/czechia/rumburk",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9515918,
+        "lon": 14.5593316
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rumburk",
+        "de": "Rumburg",
+        "en": "Rumburk",
+        "es": "Rumburk",
+        "fr": "Rumburk",
+        "it": "Rumburk",
+        "nl": "Rumburk"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-slany",
+      "name": "Slaný",
+      "route": "/places/czechia/slany",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.230853,
+        "lon": 14.086668
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slaný",
+        "de": "Schlan",
+        "en": "Slaný",
+        "es": "Slaný",
+        "fr": "Slaný",
+        "it": "Slaný",
+        "nl": "Slaný"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-terezin",
+      "name": "Terezín",
+      "route": "/places/czechia/terezin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5107181,
+        "lon": 14.1497106
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Terezín",
+        "de": "Theresienstadt",
+        "en": "Terezín",
+        "es": "Terezín",
+        "fr": "Terezín",
+        "it": "Terezín",
+        "nl": "Terezín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-usti-nad-labem",
+      "name": "Ústí nad Labem",
+      "route": "/places/czechia/usti-nad-labem",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.66016,
+        "lon": 14.04105
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-varnsdorf",
+      "name": "Varnsdorf",
+      "route": "/places/czechia/varnsdorf",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9121494,
+        "lon": 14.6205708
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Varnsdorf",
+        "de": "Warnsdorf",
+        "en": "Varnsdorf",
+        "es": "Varnsdorf",
+        "fr": "Varnsdorf",
+        "it": "Varnsdorf",
+        "nl": "Varnsdorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-grein",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-bad-kreuzen",
+        "name": "Bad Kreuzen",
+        "route": "/places/austria/bad-kreuzen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-burg-clam",
+        "name": "Hrad Clam",
+        "route": "/places/austria/burg-clam",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perg",
+        "name": "Perg",
+        "route": "/places/austria/perg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-zell",
+        "name": "Bad Zell",
+        "route": "/places/austria/bad-zell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "at-bad-kreuzen",
+        "name": "Bad Kreuzen",
+        "route": "/places/austria/bad-kreuzen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-burg-clam",
+        "name": "Burg Clam",
+        "route": "/places/austria/burg-clam",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perg",
+        "name": "Perg",
+        "route": "/places/austria/perg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-zell",
+        "name": "Bad Zell",
+        "route": "/places/austria/bad-zell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "at-bad-kreuzen",
+        "name": "Bad Kreuzen",
+        "route": "/places/austria/bad-kreuzen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-burg-clam",
+        "name": "Clam Castle",
+        "route": "/places/austria/burg-clam",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perg",
+        "name": "Perg",
+        "route": "/places/austria/perg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-zell",
+        "name": "Bad Zell",
+        "route": "/places/austria/bad-zell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "at-bad-kreuzen",
+        "name": "Bad Kreuzen",
+        "route": "/places/austria/bad-kreuzen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-burg-clam",
+        "name": "Castillo de Clam",
+        "route": "/places/austria/burg-clam",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perg",
+        "name": "Perg",
+        "route": "/places/austria/perg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-zell",
+        "name": "Bad Zell",
+        "route": "/places/austria/bad-zell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-bad-kreuzen",
+        "name": "Bad Kreuzen",
+        "route": "/places/austria/bad-kreuzen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-burg-clam",
+        "name": "Château de Clam",
+        "route": "/places/austria/burg-clam",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perg",
+        "name": "Perg",
+        "route": "/places/austria/perg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-zell",
+        "name": "Bad Zell",
+        "route": "/places/austria/bad-zell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "at-bad-kreuzen",
+        "name": "Bad Kreuzen",
+        "route": "/places/austria/bad-kreuzen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-burg-clam",
+        "name": "Castello di Clam",
+        "route": "/places/austria/burg-clam",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perg",
+        "name": "Perg",
+        "route": "/places/austria/perg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-zell",
+        "name": "Bad Zell",
+        "route": "/places/austria/bad-zell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-bad-kreuzen",
+        "name": "Bad Kreuzen",
+        "route": "/places/austria/bad-kreuzen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-burg-clam",
+        "name": "Burg Clam",
+        "route": "/places/austria/burg-clam",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "at-perg",
+        "name": "Perg",
+        "route": "/places/austria/perg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-ybbs-an-der-donau",
+        "name": "Ybbs an der Donau",
+        "route": "/places/austria/ybbs-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-bad-zell",
+        "name": "Bad Zell",
+        "route": "/places/austria/bad-zell",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "at-maria-taferl",
+        "name": "Maria Taferl",
+        "route": "/places/austria/maria-taferl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-st-valentin",
+        "name": "St. Valentin",
+        "route": "/places/austria/st-valentin",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

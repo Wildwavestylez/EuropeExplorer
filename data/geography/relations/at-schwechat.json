@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-schwechat",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Hrad Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "de": [
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Burg Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "en": [
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Laxenburg Palace Park",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Liechtenstein Castle",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "es": [
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parque palaciego de Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Castillo de Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parc du château de Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Château de Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "it": [
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Parco del castello di Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Castello di Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-gross-enzersdorf",
+        "name": "Groß-Enzersdorf",
+        "route": "/places/austria/gross-enzersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-fischamend",
+        "name": "Fischamend",
+        "route": "/places/austria/fischamend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-schlosspark-laxenburg",
+        "name": "Schlosspark Laxenburg",
+        "route": "/places/austria/schlosspark-laxenburg",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 11
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-perchtoldsdorf",
+        "name": "Perchtoldsdorf",
+        "route": "/places/austria/perchtoldsdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-burg-liechtenstein",
+        "name": "Kasteel Liechtenstein",
+        "route": "/places/austria/burg-liechtenstein",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "at-gerasdorf-bei-wien",
+        "name": "Gerasdorf bei Wien",
+        "route": "/places/austria/gerasdorf-bei-wien",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      }
+    ]
+  }
+}

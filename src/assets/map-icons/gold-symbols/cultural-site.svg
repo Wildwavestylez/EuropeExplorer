@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer — Gold Symbols — Cultural site</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".28" stop-color="#ffd83d"/><stop offset=".68" stop-color="#f2a900"/><stop offset="1" stop-color="#b96b00"/></linearGradient>
+ <linearGradient id="highlight" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4b0"/><stop offset="1" stop-color="#e99a00"/></linearGradient>
+ <filter id="glow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<g fill="#0872a8" opacity=".34" filter="url(#glow)"><path d="M25 67Q27 30 65 29l79 5q28 4 30 39l-5 98q-4 42-45 47l-58-8q-38-8-42-48z"/><path d="M121 81q8-38 44-35l54 13q34 9 31 44l-12 90q-6 39-42 42l-48-13q-35-11-34-47z"/></g>
+<!-- smiling comedy mask -->
+<path d="M33 59Q36 31 68 31l70 5q28 3 29 34l-7 91q-4 39-40 48l-49-7q-35-7-39-43z" fill="url(#gold)" stroke="#10243a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M49 58Q91 73 145 52" fill="none" stroke="#fff1a0" stroke-width="5" stroke-linecap="round"/>
+<path d="M57 94Q75 75 94 96M105 99q18-20 35 1" fill="none" stroke="#10243a" stroke-width="10" stroke-linecap="round"/>
+<path d="M68 127Q102 153 139 116Q135 171 99 170Q78 165 68 127z" fill="#10243a"/>
+<path d="M79 137q23 15 46-3" fill="none" stroke="#fff0a0" stroke-width="4" stroke-linecap="round"/>
+<!-- sad tragedy mask, slightly behind -->
+<path d="M139 76Q145 43 176 48l48 12q27 8 24 39l-11 79q-6 34-38 39l-41-12q-30-10-28-42z" fill="url(#highlight)" stroke="#10243a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M153 80Q191 101 235 85" fill="none" stroke="#fff1a0" stroke-width="5" stroke-linecap="round"/>
+<path d="M158 117q17-13 30 7M203 128q18-12 29 8" fill="none" stroke="#10243a" stroke-width="9" stroke-linecap="round"/>
+<path d="M165 165Q192 130 226 164Q206 202 177 191Q167 184 165 165z" fill="#10243a"/>
+<path d="M180 169q19-19 35-2" fill="none" stroke="#fff0a0" stroke-width="4" stroke-linecap="round"/>
+</svg>

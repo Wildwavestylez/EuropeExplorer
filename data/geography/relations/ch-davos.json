@@ -1,0 +1,467 @@
+{
+  "destination_id": "ch-davos",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviadukt",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta a Silvretta-Stausee",
+        "route": "/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee a pohoří Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Švýcarský národní park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhétská železnice UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviadukt",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta und Silvretta-Stausee",
+        "route": "/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee und Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Schweizerischer Nationalpark",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasser Viaduct",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta and Silvretta Reservoir",
+        "route": "/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee and the Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Swiss National Park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhaetian Railway UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viaducto de Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta y Silvretta-Stausee",
+        "route": "/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee y el Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parque Nacional Suizo",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrocarril rético UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viaduc de Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta et Silvretta-Stausee",
+        "route": "/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee et le Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parc national suisse",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Chemin de fer rhétique UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Viadotto di Landwasser",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta e Silvretta-Stausee",
+        "route": "/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee e Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parco Nazionale Svizzero",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrovia Retica UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-arosa",
+        "name": "Arosa",
+        "route": "/places/switzerland/arosa",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "ch-landwasserviadukt",
+        "name": "Landwasserviaduct",
+        "route": "/places/switzerland/landwasserviadukt",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 18
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-silvretta-stausee",
+        "name": "Silvretta en Silvretta-Stausee",
+        "route": "/places/austria/silvretta-stausee",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 24
+      },
+      {
+        "id": "at-luenersee-raetikon",
+        "name": "Lünersee en het Rätikon",
+        "route": "/places/austria/luenersee-raetikon",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Zwitsers Nationaal Park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "at-montafon",
+        "name": "Montafon",
+        "route": "/places/austria/montafon",
+        "country_code": "AT",
+        "type": "region",
+        "distance_km": 33
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 34
+      }
+    ]
+  }
+}

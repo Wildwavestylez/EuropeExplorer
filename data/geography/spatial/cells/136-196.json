@@ -1,0 +1,73 @@
+{
+  "cell_id": "136-196",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "at-fehring",
+      "name": "Fehring",
+      "route": "/places/austria/fehring",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.93674,
+        "lon": 16.01109
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fehring",
+        "de": "Fehring",
+        "en": "Fehring",
+        "es": "Fehring",
+        "fr": "Fehring",
+        "it": "Fehring",
+        "nl": "Fehring"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-jennersdorf",
+      "name": "Jennersdorf",
+      "route": "/places/austria/jennersdorf",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.93741,
+        "lon": 16.14056
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jennersdorf",
+        "de": "Jennersdorf",
+        "en": "Jennersdorf",
+        "es": "Jennersdorf",
+        "fr": "Jennersdorf",
+        "it": "Jennersdorf",
+        "nl": "Jennersdorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

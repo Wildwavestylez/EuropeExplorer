@@ -1,0 +1,73 @@
+{
+  "cell_id": "140-189",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "de-alzenau",
+      "name": "Alzenau",
+      "route": "/places/germany/alzenau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0871,
+        "lon": 9.0747
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alzenau",
+        "de": "Alzenau",
+        "en": "Alzenau",
+        "es": "Alzenau",
+        "fr": "Alzenau",
+        "it": "Alzenau",
+        "nl": "Alzenau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-hammelburg",
+      "name": "Hammelburg",
+      "route": "/places/germany/hammelburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1188,
+        "lon": 9.8915
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hammelburg",
+        "de": "Hammelburg",
+        "en": "Hammelburg",
+        "es": "Hammelburg",
+        "fr": "Hammelburg",
+        "it": "Hammelburg",
+        "nl": "Hammelburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

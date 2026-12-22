@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-machovo-jezero",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-bezdez",
+        "name": "Hrad Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-roudnice-nad-labem",
+        "name": "Roudnice nad Labem",
+        "route": "/places/czechia/roudnice-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-rip",
+        "name": "Hora Říp",
+        "route": "/places/czechia/rip",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-bezdez",
+        "name": "Burg Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Böhmisch Leipa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Haida",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Münchengrätz",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Jungbunzlau",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Melnik",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-roudnice-nad-labem",
+        "name": "Raudnitz an der Elbe",
+        "route": "/places/czechia/roudnice-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-rip",
+        "name": "Berg Říp",
+        "route": "/places/czechia/rip",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-bezdez",
+        "name": "Bezděz Castle",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-roudnice-nad-labem",
+        "name": "Roudnice nad Labem",
+        "route": "/places/czechia/roudnice-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-rip",
+        "name": "Mount Říp",
+        "route": "/places/czechia/rip",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-bezdez",
+        "name": "Castillo de Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-roudnice-nad-labem",
+        "name": "Roudnice nad Labem",
+        "route": "/places/czechia/roudnice-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-rip",
+        "name": "Monte Říp",
+        "route": "/places/czechia/rip",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-bezdez",
+        "name": "Château de Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-roudnice-nad-labem",
+        "name": "Roudnice nad Labem",
+        "route": "/places/czechia/roudnice-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-rip",
+        "name": "Mont Říp",
+        "route": "/places/czechia/rip",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-bezdez",
+        "name": "Castello di Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-roudnice-nad-labem",
+        "name": "Roudnice nad Labem",
+        "route": "/places/czechia/roudnice-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-rip",
+        "name": "Monte Říp",
+        "route": "/places/czechia/rip",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-bezdez",
+        "name": "Kasteel Bezděz",
+        "route": "/places/czechia/bezdez",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-roudnice-nad-labem",
+        "name": "Roudnice nad Labem",
+        "route": "/places/czechia/roudnice-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-rip",
+        "name": "Berg Říp",
+        "route": "/places/czechia/rip",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 34
+      }
+    ]
+  }
+}

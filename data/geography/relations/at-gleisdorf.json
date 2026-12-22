@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-gleisdorf",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-sankt-ruprecht-an-der-raab",
+        "name": "Sankt Ruprecht an der Raab",
+        "route": "/places/austria/sankt-ruprecht-an-der-raab",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weiz",
+        "name": "Weiz",
+        "route": "/places/austria/weiz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-katerloch-grasslhoehle",
+        "name": "Katerloch a Grasslhöhle",
+        "route": "/places/austria/katerloch-grasslhoehle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Hrad Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-waltersdorf",
+        "name": "Bad Waltersdorf",
+        "route": "/places/austria/bad-waltersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "at-sankt-ruprecht-an-der-raab",
+        "name": "Sankt Ruprecht an der Raab",
+        "route": "/places/austria/sankt-ruprecht-an-der-raab",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weiz",
+        "name": "Weiz",
+        "route": "/places/austria/weiz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-katerloch-grasslhoehle",
+        "name": "Katerloch und Grasslhöhle",
+        "route": "/places/austria/katerloch-grasslhoehle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Burg Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-waltersdorf",
+        "name": "Bad Waltersdorf",
+        "route": "/places/austria/bad-waltersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "at-sankt-ruprecht-an-der-raab",
+        "name": "Sankt Ruprecht an der Raab",
+        "route": "/places/austria/sankt-ruprecht-an-der-raab",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weiz",
+        "name": "Weiz",
+        "route": "/places/austria/weiz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-katerloch-grasslhoehle",
+        "name": "Katerloch and Grassl Cave",
+        "route": "/places/austria/katerloch-grasslhoehle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Riegersburg Castle",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-waltersdorf",
+        "name": "Bad Waltersdorf",
+        "route": "/places/austria/bad-waltersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "at-sankt-ruprecht-an-der-raab",
+        "name": "Sankt Ruprecht an der Raab",
+        "route": "/places/austria/sankt-ruprecht-an-der-raab",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weiz",
+        "name": "Weiz",
+        "route": "/places/austria/weiz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-katerloch-grasslhoehle",
+        "name": "Katerloch y cueva Grassl",
+        "route": "/places/austria/katerloch-grasslhoehle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Castillo de Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-waltersdorf",
+        "name": "Bad Waltersdorf",
+        "route": "/places/austria/bad-waltersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-sankt-ruprecht-an-der-raab",
+        "name": "Sankt Ruprecht an der Raab",
+        "route": "/places/austria/sankt-ruprecht-an-der-raab",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weiz",
+        "name": "Weiz",
+        "route": "/places/austria/weiz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-katerloch-grasslhoehle",
+        "name": "Katerloch et grotte de Grassl",
+        "route": "/places/austria/katerloch-grasslhoehle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Château de Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-waltersdorf",
+        "name": "Bad Waltersdorf",
+        "route": "/places/austria/bad-waltersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "at-sankt-ruprecht-an-der-raab",
+        "name": "Sankt Ruprecht an der Raab",
+        "route": "/places/austria/sankt-ruprecht-an-der-raab",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weiz",
+        "name": "Weiz",
+        "route": "/places/austria/weiz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-katerloch-grasslhoehle",
+        "name": "Katerloch e grotta Grassl",
+        "route": "/places/austria/katerloch-grasslhoehle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Castello di Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-waltersdorf",
+        "name": "Bad Waltersdorf",
+        "route": "/places/austria/bad-waltersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-sankt-ruprecht-an-der-raab",
+        "name": "Sankt Ruprecht an der Raab",
+        "route": "/places/austria/sankt-ruprecht-an-der-raab",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "at-weiz",
+        "name": "Weiz",
+        "route": "/places/austria/weiz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "at-stubenberg-am-see",
+        "name": "Stubenberg am See",
+        "route": "/places/austria/stubenberg-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-katerloch-grasslhoehle",
+        "name": "Katerloch en Grasslhöhle",
+        "route": "/places/austria/katerloch-grasslhoehle",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 20
+      },
+      {
+        "id": "at-burg-riegersburg",
+        "name": "Burcht Riegersburg",
+        "route": "/places/austria/burg-riegersburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 20
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-bad-waltersdorf",
+        "name": "Bad Waltersdorf",
+        "route": "/places/austria/bad-waltersdorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      }
+    ]
+  }
+}

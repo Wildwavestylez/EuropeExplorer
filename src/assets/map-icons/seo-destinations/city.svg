@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 160" role="img" aria-labelledby="title desc">
+  <title id="title">City map marker</title>
+  <desc id="desc">Gold map pin with a stylized golden city skyline on a deep navy field.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff5b5"/>
+      <stop offset=".27" stop-color="#ffdc58"/>
+      <stop offset=".62" stop-color="#efa600"/>
+      <stop offset="1" stop-color="#a95b00"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#15528c"/>
+      <stop offset=".55" stop-color="#062b55"/>
+      <stop offset="1" stop-color="#03152e"/>
+    </linearGradient>
+    <linearGradient id="building" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0a0"/>
+      <stop offset=".36" stop-color="#ffc82e"/>
+      <stop offset="1" stop-color="#ce7100"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <!-- Consistent gold pin silhouette -->
+  <path d="M64 5C31.5 5 7 29.5 7 60c0 39 39 76 54 94 1.7 2 4.3 2 6 0 15-18 54-55 54-94C121 29.5 96.5 5 64 5Z" fill="#000" opacity=".42" filter="url(#shadow)"/>
+  <path d="M64 3C31 3 5 28 5 60c0 39 40 77 55 95 2.2 2.7 6.8 2.7 9 0 15-18 54-56 54-95C123 28 97 3 64 3Z" fill="url(#gold)" stroke="#ffe98a" stroke-width="2"/>
+  <path d="M64 12C36 12 14 33 14 60c0 34 35 68 50 86 15-18 50-52 50-86 0-27-22-48-50-48Z" fill="url(#blue)" stroke="#8b4b00" stroke-width="2"/>
+  <path d="M64 17C38 17 19 36 19 60c0 30 30 61 45 78 15-17 45-48 45-78 0-24-19-43-45-43Z" fill="none" stroke="#4c9bd5" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <!-- City skyline: central tower and varied surrounding buildings -->
+  <g fill="url(#building)" stroke="#8c4a00" stroke-width="1.35" stroke-linejoin="round">
+    <path d="M23 91V62l8-6 8 6v29Z"/>
+    <path d="M38 91V49h11v-8l7-7 7 7v50Z"/>
+    <path d="M57 91V30h14v61Z"/>
+    <path d="M71 91V47h8v-9l7-6 7 6v53Z"/>
+    <path d="M91 91V59l7-5 7 5v32Z"/>
+    <path d="M19 91h90v8H19Z"/>
+  </g>
+
+  <!-- Central building crown and roof detail -->
+  <path d="M57 30h14l-7-12Z" fill="url(#gold)" stroke="#9b5600" stroke-width="1.2"/>
+  <path d="M64 18v-5" stroke="#ffe98a" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Windows -->
+  <g fill="#08284c" stroke="#f8c94b" stroke-width=".8">
+    <rect x="28" y="67" width="5" height="8" rx="1"/>
+    <rect x="28" y="80" width="5" height="7" rx="1"/>
+    <rect x="43" y="55" width="5" height="7" rx="1"/>
+    <rect x="43" y="69" width="5" height="7" rx="1"/>
+    <rect x="43" y="82" width="5" height="6" rx="1"/>
+    <rect x="61" y="40" width="6" height="8" rx="1"/>
+    <rect x="61" y="55" width="6" height="8" rx="1"/>
+    <rect x="61" y="70" width="6" height="8" rx="1"/>
+    <rect x="80" y="54" width="5" height="7" rx="1"/>
+    <rect x="80" y="68" width="5" height="7" rx="1"/>
+    <rect x="80" y="81" width="5" height="7" rx="1"/>
+    <rect x="96" y="66" width="5" height="8" rx="1"/>
+    <rect x="96" y="80" width="5" height="7" rx="1"/>
+  </g>
+
+  <!-- Subtle golden city base/star accent -->
+  <path d="m64 105 3.8 8 8.8.9-6.5 6 1.8 8.7-7.9-4.4-7.9 4.4 1.8-8.7-6.5-6 8.8-.9Z"
+        fill="url(#gold)" stroke="#9b5600" stroke-width="1.1" stroke-linejoin="round"/>
+</svg>

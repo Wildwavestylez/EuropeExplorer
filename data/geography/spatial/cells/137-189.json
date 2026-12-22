@@ -1,0 +1,569 @@
+{
+  "cell_id": "137-189",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "at-bludenz",
+      "name": "Bludenz",
+      "route": "/places/austria/bludenz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1548,
+        "lon": 9.8225
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bludenz",
+        "de": "Bludenz",
+        "en": "Bludenz",
+        "es": "Bludenz",
+        "fr": "Bludenz",
+        "it": "Bludenz",
+        "nl": "Bludenz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-bregenz",
+      "name": "Bregenz",
+      "route": "/places/austria/bregenz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5031,
+        "lon": 9.7471
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bregenz",
+        "de": "Bregenz",
+        "en": "Bregenz",
+        "es": "Bregenz",
+        "fr": "Bregenz",
+        "it": "Bregenz",
+        "nl": "Bregenz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-dornbirn",
+      "name": "Dornbirn",
+      "route": "/places/austria/dornbirn",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4125,
+        "lon": 9.7417
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dornbirn",
+        "de": "Dornbirn",
+        "en": "Dornbirn",
+        "es": "Dornbirn",
+        "fr": "Dornbirn",
+        "it": "Dornbirn",
+        "nl": "Dornbirn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-feldkirch",
+      "name": "Feldkirch",
+      "route": "/places/austria/feldkirch",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2373,
+        "lon": 9.5981
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Feldkirch",
+        "de": "Feldkirch",
+        "en": "Feldkirch",
+        "es": "Feldkirch",
+        "fr": "Feldkirch",
+        "it": "Feldkirch",
+        "nl": "Feldkirch"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-grosses-walsertal",
+      "name": "Großes Walsertal",
+      "route": "/places/austria/grosses-walsertal",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.235,
+        "lon": 9.925
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Großes Walsertal",
+        "de": "Großes Walsertal",
+        "en": "Großes Walsertal",
+        "es": "Großes Walsertal",
+        "fr": "Großes Walsertal",
+        "it": "Großes Walsertal",
+        "nl": "Großes Walsertal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-luenersee-raetikon",
+      "name": "Lünersee und Rätikon",
+      "route": "/places/austria/luenersee-raetikon",
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.0594,
+        "lon": 9.7544
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lünersee a pohoří Rätikon",
+        "de": "Lünersee und Rätikon",
+        "en": "Lünersee and the Rätikon",
+        "es": "Lünersee y el Rätikon",
+        "fr": "Lünersee et le Rätikon",
+        "it": "Lünersee e Rätikon",
+        "nl": "Lünersee en het Rätikon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "at-montafon",
+      "name": "Montafon",
+      "route": "/places/austria/montafon",
+      "country_code": "AT",
+      "type": "region",
+      "coordinates": {
+        "lat": 47.09,
+        "lon": 9.92
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montafon",
+        "de": "Montafon",
+        "en": "Montafon",
+        "es": "Montafon",
+        "fr": "Montafon",
+        "it": "Montafon",
+        "nl": "Montafon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-appenzell",
+      "name": "Appenzell",
+      "route": "/places/switzerland/appenzell",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.331,
+        "lon": 9.4085
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Appenzell",
+        "de": "Appenzell",
+        "en": "Appenzell",
+        "es": "Appenzell",
+        "fr": "Appenzell",
+        "it": "Appenzell",
+        "nl": "Appenzell"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-glarus",
+      "name": "Glarus",
+      "route": "/places/switzerland/glarus",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.04,
+        "lon": 9.065
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Glarus",
+        "de": "Glarus",
+        "en": "Glarus",
+        "es": "Glarus",
+        "fr": "Glaris",
+        "it": "Glarona",
+        "nl": "Glarus"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-herisau",
+      "name": "Herisau",
+      "route": "/places/switzerland/herisau",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3858,
+        "lon": 9.2794
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herisau",
+        "de": "Herisau",
+        "en": "Herisau",
+        "es": "Herisau",
+        "fr": "Herisau",
+        "it": "Herisau",
+        "nl": "Herisau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-saentis",
+      "name": "Säntis",
+      "route": "/places/switzerland/saentis",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.2496,
+        "lon": 9.3437
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Säntis",
+        "de": "Säntis",
+        "en": "Säntis",
+        "es": "Säntis",
+        "fr": "Säntis",
+        "it": "Säntis",
+        "nl": "Säntis"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-seealpsee",
+      "name": "Seealpsee",
+      "route": "/places/switzerland/seealpsee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.268,
+        "lon": 9.4
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seealpsee",
+        "de": "Seealpsee",
+        "en": "Seealpsee",
+        "es": "Seealpsee",
+        "fr": "Seealpsee",
+        "it": "Seealpsee",
+        "nl": "Seealpsee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-st-gallen",
+      "name": "St. Gallen",
+      "route": "/places/switzerland/st-gallen",
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4235,
+        "lon": 9.376
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Gallen",
+        "de": "St. Gallen",
+        "en": "St. Gallen",
+        "es": "St. Gallen",
+        "fr": "Saint-Gall",
+        "it": "San Gallo",
+        "nl": "St. Gallen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "ch-walensee",
+      "name": "Walensee",
+      "route": "/places/switzerland/walensee",
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.12,
+        "lon": 9.23
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Walensee",
+        "de": "Walensee",
+        "en": "Walensee",
+        "es": "Walensee",
+        "fr": "Walensee",
+        "it": "Walensee",
+        "nl": "Walensee"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lindau-bodensee",
+      "name": "Lindau (Bodensee)",
+      "route": "/places/germany/lindau-bodensee",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.546,
+        "lon": 9.684
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lindau (Bodensee)",
+        "de": "Lindau (Bodensee)",
+        "en": "Lindau on Lake Constance",
+        "es": "Lindau (lago de Constanza)",
+        "fr": "Lindau (lac de Constance)",
+        "it": "Lindau (lago di Costanza)",
+        "nl": "Lindau (Bodensee)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lindenberg-im-allgaeu",
+      "name": "Lindenberg im Allgäu",
+      "route": "/places/germany/lindenberg-im-allgaeu",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6035,
+        "lon": 9.8997
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lindenberg im Allgäu",
+        "de": "Lindenberg im Allgäu",
+        "en": "Lindenberg im Allgäu",
+        "es": "Lindenberg im Allgäu",
+        "fr": "Lindenberg im Allgäu",
+        "it": "Lindenberg im Allgäu",
+        "nl": "Lindenberg im Allgäu"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "li-burg-gutenberg",
+      "name": "Burg Gutenberg",
+      "route": "/places/liechtenstein/burg-gutenberg",
+      "country_code": "LI",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.0667,
+        "lon": 9.501
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Gutenberg",
+        "de": "Burg Gutenberg",
+        "en": "Gutenberg Castle",
+        "es": "Castillo de Gutenberg",
+        "fr": "Château de Gutenberg",
+        "it": "Castello di Gutenberg",
+        "nl": "Burcht Gutenberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "li-vaduz",
+      "name": "Vaduz",
+      "route": "/places/liechtenstein/vaduz",
+      "country_code": "LI",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.141,
+        "lon": 9.5209
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vaduz",
+        "de": "Vaduz",
+        "en": "Vaduz",
+        "es": "Vaduz",
+        "fr": "Vaduz",
+        "it": "Vaduz",
+        "nl": "Vaduz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

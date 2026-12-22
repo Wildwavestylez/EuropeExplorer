@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-dolny-kubin",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Oravský hrad",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-janosikove-diery",
+        "name": "Jánošíkovy diery",
+        "route": "/places/slovakia/janosikove-diery",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-tvrdosin",
+        "name": "Tvrdošín",
+        "route": "/places/slovakia/tvrdosin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Dřevěný kostel Všech svatých",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-namestovo",
+        "name": "Námestovo",
+        "route": "/places/slovakia/namestovo",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Burg Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-janosikove-diery",
+        "name": "Jánošík-Schluchten",
+        "route": "/places/slovakia/janosikove-diery",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Stausee Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-tvrdosin",
+        "name": "Tvrdošín",
+        "route": "/places/slovakia/tvrdosin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Allerheiligen-Holzkirche",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-namestovo",
+        "name": "Námestovo",
+        "route": "/places/slovakia/namestovo",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Orava Castle",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-janosikove-diery",
+        "name": "Jánošík’s Holes",
+        "route": "/places/slovakia/janosikove-diery",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Liptovská Mara Reservoir",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-tvrdosin",
+        "name": "Tvrdošín",
+        "route": "/places/slovakia/tvrdosin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "All Saints Wooden Church",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-namestovo",
+        "name": "Námestovo",
+        "route": "/places/slovakia/namestovo",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Castillo de Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-janosikove-diery",
+        "name": "Gargantas de Jánošík",
+        "route": "/places/slovakia/janosikove-diery",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Embalse de Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-tvrdosin",
+        "name": "Tvrdošín",
+        "route": "/places/slovakia/tvrdosin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Iglesia de madera de Todos los Santos",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-namestovo",
+        "name": "Námestovo",
+        "route": "/places/slovakia/namestovo",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Château d’Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-janosikove-diery",
+        "name": "Gorges de Jánošík",
+        "route": "/places/slovakia/janosikove-diery",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Réservoir de Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-tvrdosin",
+        "name": "Tvrdošín",
+        "route": "/places/slovakia/tvrdosin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Église en bois de Tous-les-Saints",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-namestovo",
+        "name": "Námestovo",
+        "route": "/places/slovakia/namestovo",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Castello di Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-janosikove-diery",
+        "name": "Gole di Jánošík",
+        "route": "/places/slovakia/janosikove-diery",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Bacino di Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-tvrdosin",
+        "name": "Tvrdošín",
+        "route": "/places/slovakia/tvrdosin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Chiesa lignea di Ognissanti",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-namestovo",
+        "name": "Námestovo",
+        "route": "/places/slovakia/namestovo",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-oravsky-hrad",
+        "name": "Kasteel van Orava",
+        "route": "/places/slovakia/oravsky-hrad",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-janosikove-diery",
+        "name": "Jánošík-kloof",
+        "route": "/places/slovakia/janosikove-diery",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-liptovska-mara",
+        "name": "Stuwmeer Liptovská Mara",
+        "route": "/places/slovakia/liptovska-mara",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-turany",
+        "name": "Turany",
+        "route": "/places/slovakia/turany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-tvrdosin",
+        "name": "Tvrdošín",
+        "route": "/places/slovakia/tvrdosin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Houten Allerheiligenkerk",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-namestovo",
+        "name": "Námestovo",
+        "route": "/places/slovakia/namestovo",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      }
+    ]
+  }
+}

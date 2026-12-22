@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-turracher-hoehe",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See a Stift Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 26
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-mariapfarr",
+        "name": "Mariapfarr",
+        "route": "/places/austria/mariapfarr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See und Stift Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 26
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-mariapfarr",
+        "name": "Mariapfarr",
+        "route": "/places/austria/mariapfarr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lake Millstatt and Millstatt Abbey",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 26
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-mariapfarr",
+        "name": "Mariapfarr",
+        "route": "/places/austria/mariapfarr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lago Millstätter See y abadía de Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 26
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-mariapfarr",
+        "name": "Mariapfarr",
+        "route": "/places/austria/mariapfarr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Mont Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lac Millstätter See et abbaye de Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 26
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-mariapfarr",
+        "name": "Mariapfarr",
+        "route": "/places/austria/mariapfarr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Monte Gerlitzen",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Lago Millstätter See e abbazia di Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 26
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-mariapfarr",
+        "name": "Mariapfarr",
+        "route": "/places/austria/mariapfarr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-hochrindl",
+        "name": "Hochrindl",
+        "route": "/places/austria/hochrindl",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bad-kleinkirchheim",
+        "name": "Bad Kleinkirchheim",
+        "route": "/places/austria/bad-kleinkirchheim",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-ramingstein",
+        "name": "Ramingstein",
+        "route": "/places/austria/ramingstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-gerlitzen-alpe",
+        "name": "Gerlitzen Alpe",
+        "route": "/places/austria/gerlitzen-alpe",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 25
+      },
+      {
+        "id": "at-gmuend-in-kaernten",
+        "name": "Gmünd in Kärnten",
+        "route": "/places/austria/gmuend-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "at-millstaetter-see-stift-millstatt",
+        "name": "Millstätter See en abdij van Millstatt",
+        "route": "/places/austria/millstaetter-see-stift-millstatt",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 26
+      },
+      {
+        "id": "at-feldkirchen-in-kaernten",
+        "name": "Feldkirchen in Kärnten",
+        "route": "/places/austria/feldkirchen-in-kaernten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-mariapfarr",
+        "name": "Mariapfarr",
+        "route": "/places/austria/mariapfarr",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      }
+    ]
+  }
+}

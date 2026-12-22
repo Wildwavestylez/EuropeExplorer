@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-st-johann-in-tirol",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal a Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-reit-im-winkl",
+        "name": "Reit im Winkl",
+        "route": "/places/germany/reit-im-winkl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-hopfgarten-im-brixental",
+        "name": "Hopfgarten im Brixental",
+        "route": "/places/austria/hopfgarten-im-brixental",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal und Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-reit-im-winkl",
+        "name": "Reit im Winkl",
+        "route": "/places/germany/reit-im-winkl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-hopfgarten-im-brixental",
+        "name": "Hopfgarten im Brixental",
+        "route": "/places/austria/hopfgarten-im-brixental",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal and Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-reit-im-winkl",
+        "name": "Reit im Winkl",
+        "route": "/places/germany/reit-im-winkl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-hopfgarten-im-brixental",
+        "name": "Hopfgarten im Brixental",
+        "route": "/places/austria/hopfgarten-im-brixental",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal y Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-reit-im-winkl",
+        "name": "Reit im Winkl",
+        "route": "/places/germany/reit-im-winkl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-hopfgarten-im-brixental",
+        "name": "Hopfgarten im Brixental",
+        "route": "/places/austria/hopfgarten-im-brixental",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal et Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-reit-im-winkl",
+        "name": "Reit im Winkl",
+        "route": "/places/germany/reit-im-winkl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-hopfgarten-im-brixental",
+        "name": "Hopfgarten im Brixental",
+        "route": "/places/austria/hopfgarten-im-brixental",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal e Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-reit-im-winkl",
+        "name": "Reit im Winkl",
+        "route": "/places/germany/reit-im-winkl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-hopfgarten-im-brixental",
+        "name": "Hopfgarten im Brixental",
+        "route": "/places/austria/hopfgarten-im-brixental",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "at-brixen-im-thale",
+        "name": "Brixen im Thale",
+        "route": "/places/austria/brixen-im-thale",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-kaisertal-kaisergebirge",
+        "name": "Kaisertal en Kaisergebirge",
+        "route": "/places/austria/kaisertal-kaisergebirge",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "de-reit-im-winkl",
+        "name": "Reit im Winkl",
+        "route": "/places/germany/reit-im-winkl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "at-hopfgarten-im-brixental",
+        "name": "Hopfgarten im Brixental",
+        "route": "/places/austria/hopfgarten-im-brixental",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-kampenwand",
+        "name": "Kampenwand",
+        "route": "/places/germany/kampenwand",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 26
+      },
+      {
+        "id": "at-mittersill",
+        "name": "Mittersill",
+        "route": "/places/austria/mittersill",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ]
+  }
+}

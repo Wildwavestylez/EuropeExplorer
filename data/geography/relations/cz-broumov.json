@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-broumov",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Teplické skály",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Adršpašské skály",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Teplické Felsen",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Adersbacher Felsen",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Nachod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Neustadt an der Mettau",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trautenau",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Teplice Rocks",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Adršpach Rocks",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Rocas de Teplice",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rocas de Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Rochers de Teplice",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rochers d’Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Rocce di Teplice",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rocce di Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-teplicke-skaly",
+        "name": "Rotsen van Teplice",
+        "route": "/places/czechia/teplicke-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rotsen van Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-kuks",
+        "name": "Kuks",
+        "route": "/places/czechia/kuks",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ]
+  }
+}

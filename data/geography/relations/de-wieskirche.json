@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-wieskirche",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Schloss Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "de-schongau",
+        "name": "Schongau",
+        "route": "/places/germany/schongau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Kloster Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Schloss Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "de-schongau",
+        "name": "Schongau",
+        "route": "/places/germany/schongau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Kloster Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Linderhof Palace",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "de-schongau",
+        "name": "Schongau",
+        "route": "/places/germany/schongau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Ettal Abbey",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Palacio de Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "de-schongau",
+        "name": "Schongau",
+        "route": "/places/germany/schongau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abadía de Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Château de Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "de-schongau",
+        "name": "Schongau",
+        "route": "/places/germany/schongau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abbaye d’Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Castello di Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "de-schongau",
+        "name": "Schongau",
+        "route": "/places/germany/schongau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abbazia di Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-schloss-linderhof",
+        "name": "Slot Linderhof",
+        "route": "/places/germany/schloss-linderhof",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "de-schongau",
+        "name": "Schongau",
+        "route": "/places/germany/schongau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-oberammergau",
+        "name": "Oberammergau",
+        "route": "/places/germany/oberammergau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kloster-ettal",
+        "name": "Abdij Ettal",
+        "route": "/places/germany/kloster-ettal",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-murnau-am-staffelsee",
+        "name": "Murnau am Staffelsee",
+        "route": "/places/germany/murnau-am-staffelsee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-marktoberdorf",
+        "name": "Marktoberdorf",
+        "route": "/places/germany/marktoberdorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}
