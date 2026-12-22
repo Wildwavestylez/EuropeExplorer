@@ -1,7 +1,7 @@
 {
-  "registry_version": 1361,
+  "registry_version": 1362,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T22:55:30.012Z",
+  "updated_at": "2026-12-23T20:00:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -64224,6 +64224,72 @@
         "https://commons.wikimedia.org/wiki/File:Marburg_Schloss_von_SW.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Marburg-Biedenkopf, Universitätsstadt mit gut erhaltener Oberstadt, Lage am Fluss Lahn und aufsteigender Altstadt bis zum Landgrafenschloss. Marburg erstmals 1138/39 urkundlich erwähnt; Burganlage reicht bis 9./10. Jahrhundert. Elisabeth von Thüringen kam 1228, gründete Hospital, starb 1231; 1235 heiliggesprochen und Baubeginn Elisabethkirche über Grab, frühe rein gotische Hallenkirche und europäischer Wallfahrtsort. Landgrafenschloss war Residenz der hessischen Landgrafen, heute Museum für Kulturgeschichte. Philipps-Universität 1527 gegründet, Stadt geprägt durch Studentenleben. Map focus Oberstadt, Marktplatz/Rathaus, Schloss and Elisabethkirche: 50.8090, 8.7700 zoom 16. Hero photo Marburg Schloss von SW, Heinrich Stürzl, Wikimedia Commons, CC BY-SA 4.0. Sources: VisitMarburg, Hessen Tourismus, Philipps-Universität Marburg, Wikimedia Commons."
+    },
+    {
+      "id": "de-biedenkopf",
+      "name": "Biedenkopf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/biedenkopf",
+      "source_file": "seo-pages/places/germany/biedenkopf.js",
+      "coordinates": {
+        "lat": 50.9102,
+        "lon": 8.5315
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Biedenkopf",
+        "de": "Biedenkopf",
+        "en": "Biedenkopf",
+        "es": "Biedenkopf",
+        "fr": "Biedenkopf",
+        "it": "Biedenkopf",
+        "nl": "Biedenkopf"
+      },
+      "aliases": [
+        "Biedenkopf",
+        "Biedenkopf an der Lahn",
+        "Biedenkopf Hessen",
+        "Landgrafenschloss Biedenkopf"
+      ],
+      "sources": [
+        "https://www.biedenkopf.de/de/stadt-erleben/stadtportrait.php",
+        "https://www.biedenkopf.de/de/stadt-erleben/landgrafenschloss/",
+        "https://www.biedenkopf.de/de/stadt-erleben/geschichte/biedenkopf-burg-und-stadt-im-wandel-der-jahrhunderte.php",
+        "https://www.marburg-tourismus.de/biedenkopf",
+        "https://commons.wikimedia.org/wiki/File:Biedenkopf_mit_Schloss.jpg"
+      ],
+      "official_sources": [
+        "https://www.biedenkopf.de/de/stadt-erleben/stadtportrait.php",
+        "https://www.biedenkopf.de/de/stadt-erleben/landgrafenschloss/",
+        "https://www.biedenkopf.de/de/stadt-erleben/geschichte/biedenkopf-burg-und-stadt-im-wandel-der-jahrhunderte.php",
+        "https://www.marburg-tourismus.de/biedenkopf"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Biedenkopf%20mit%20Schloss.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Biedenkopf_mit_Schloss.jpg",
+        "author": "Hydro",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "created_from": "seo_sequence_1817",
+      "editorial_summary": "Biedenkopf is a historic town in the upper Lahn valley, first recorded as a place in 1196 and as a town in 1254. Its Landgrafenschloss, rebuilt as a palace in the mid-15th century above the half-timbered old town, houses the Hinterland Museum, which explores regional crafts, industry, daily life and traditional costume. Wooded hills and the Sackpfeife viewpoint frame this Hesse climatic health resort.",
+      "editorial_notes": "Biedenkopf, Landkreis Marburg-Biedenkopf, Hesse. Map centre 50.9102, 8.5315 zoom 16, framing Landgrafenschloss and old town. Place name recorded 1196; town documented 1254. Strategic border castle, not originally primarily a trade-market town; routes converge from Lahn, Perf, Eder and Marburg. Current castle palace built mid-15th century; excavations show 12th/13th-century predecessor structures; planned as widow seat but never occupied by landgrave family. Castle used as grain store 1577–1842; Hinterlandmuseum founded there in 1908; collection features regional costume, crafts, industry, agriculture, travel and everyday culture. Town is a Luftkurort; Sackpfeife (674 m) is highest elevation in county and panoramic hiking destination. Hero photo Biedenkopf mit Schloss.jpg by Hydro, Wikimedia Commons CC BY-SA 4.0. Sources: Stadt Biedenkopf official portrait, castle/museum and historical pages; Marburg Stadt und Land Tourism; Wikimedia Commons."
     }
   ],
   "version": 1361
