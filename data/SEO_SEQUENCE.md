@@ -1814,7 +1814,7 @@ První společně potvrzené destinace v pořadí výroby:
 1807. Gießen – Universitätsstadt, Kreisstadt a Stadt mit Sonderstatus im Regierungsbezirk Gießen, významné univerzitní a regionální centrum s Mathematikum, historickým jádrem a polohou na řece Lahn — HOTOVO
 1808. Pohlheim – druhé největší město Landkreis Gießen, známé jako Limesstadt díky stopám římského Limes UNESCO, historickým místním částem a zelenému okolí — HOTOVO
 1809. Lich – třetí největší město Landkreis Gießen, historické centrum s hrázděnými domy, zámkem Lich, klášterem Arnsburg a malebnou krajinou Gießener Land — PSČ
-1810. Wetzlar – Kreisstadt a Stadt mit Sonderstatus Lahn-Dill-Kreis, historické město na řece Lahn s malebným hrázděným starým městem, dómem, Alte Lahnbrücke a průmyslovou i optickou tradicí
+1810. Wetzlar – Kreisstadt a Stadt mit Sonderstatus Lahn-Dill-Kreis, historické město na řece Lahn s malebným hrázděným starým městem, dómem, Alte Lahnbrücke a průmyslovou i optickou tradicí — HOTOVO
 1811. Dillenburg – druhé největší město Lahn-Dill-Kreis, Oranienstadt s historickým centrem, Wilhelmsturm, zámkem a významnou vazbou na rod Nassau-Oranien
 1812. Herborn – třetí největší město Lahn-Dill-Kreis, malebné historické centrum s hrázděnými domy, renesanční radnicí, zámkem a tradicí univerzitního města — PSČ
 1813. Limburg an der Lahn – Kreisstadt Landkreis Limburg-Weilburg, historické město s románským dómem sv. Jiří, hrázděným starým městem a malebnou polohou nad řekou Lahn
