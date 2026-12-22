@@ -1775,7 +1775,7 @@ První společně potvrzené destinace v pořadí výroby:
 1768. Mosbach – Kreisstadt a největší město Neckar-Odenwald-Kreis, historické hrázděné centrum s Palm’scher Haus, malebným tržištěm a polohou v údolí Neckaru — HOTOVO
 1769. Buchen (Odenwald) – druhé největší město Neckar-Odenwald-Kreis, historické centrum s hrázděnými domy, zámkem a blízkými krasovými jeskyněmi v Eberstadtu — HOTOVO
 1770. Walldürn – třetí největší město okresu, známé poutní bazilikou sv. Jiří, historickým centrem a polohou v oblasti Odenwaldu a Baulandu — PSČ
-1771. Hessen – spolková země ve středním Německu s metropolí Wiesbaden, finančním a dopravním centrem Frankfurt nad Mohanem, historickými městy, pohořím Taunus a krajinou Rýna, Mohanu a Wesery
+1771. Hessen – spolková země ve středním Německu s metropolí Wiesbaden, finančním a dopravním centrem Frankfurt nad Mohanem, historickými městy, pohořím Taunus a krajinou Rýna, Mohanu a Wesery — HOTOVO
 1772. Heppenheim – Kreisstadt Landkreis Bergstraße, historické město na úpatí Odenwaldu s malebným hrázděným centrem, tržištěm a hradem Starkenburg
 1773. Bensheim – největší město Landkreis Bergstraße, historické centrum na Bergstraße s vinařskou tradicí, zámkem Auerbach a blízkostí Odenwaldu
 1774. Viernheim – třetí významné město Landkreis Bergstraße, regionální centrum u metropolitní oblasti Mannheimu s městskými parky, kulturním zázemím a nákupními i rekreačními možnostmi — PSČ
