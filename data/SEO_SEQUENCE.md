@@ -1715,7 +1715,7 @@ První společně potvrzené destinace v pořadí výroby:
 1708. Reutlingen – Kreisstadt Landkreis Reutlingen, největší město regionu a významné historické i hospodářské centrum na úpatí Švábské Alby s dochovaným starým městem a charakteristickou Achalmou — HOTOVO
 1709. Metzingen – druhé největší město okresu, historické město na Ermsu známé mezinárodním outletovým centrem, vinařskou tradicí a okolní krajinou podhůří Alby — HOTOVO
 1710. Pfullingen – třetí největší město okresu, historické sídlo pod Švábskou Albou s klášterními kořeny, kulturními památkami a přístupem k přírodní krajině Echaztal — PSČ
-1711. Sigmaringen – Kreisstadt Landkreis Sigmaringen, historické město na Dunaji s výrazným zámkem Hohenzollernů, starým centrem a významnou správní i kulturní funkcí
+1711. Sigmaringen – Kreisstadt Landkreis Sigmaringen, historické město na Dunaji s výrazným zámkem Hohenzollernů, starým centrem a významnou správní i kulturní funkcí — HOTOVO
 1712. Bad Saulgau – největší město Landkreis Sigmaringen, tradiční lázeňské a regionální centrum s historickým jádrem, termálními lázněmi a kulturním dědictvím Horního Švábska
 1713. Pfullendorf – třetí největší město Landkreis Sigmaringen, historické město s dochovaným středověkým centrem, městskými věžemi a turistickým zázemím v oblasti Linzgau — PSČ
 1714. Tübingen – Kreisstadt Landkreis Tübingen, univerzitní město s téměř tisíciletou historií, malebným historickým centrem, zámkem a charakteristickými stocherkahnskými čluny na Neckaru
