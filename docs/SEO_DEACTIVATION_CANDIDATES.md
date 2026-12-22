@@ -56,7 +56,7 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Štrbské pleso
 - Popradské pleso a Symbolický cintorín (jedna SEO stránka)
 - Bystrianska jeskyně (podstránka Brezna)
-- Čiernohronská železnica a lesnický skanzen (jedna SEO stránka)
+- Čiernohronská železnice a lesnický skanzen (jedna SEO stránka)
 - Poľana
 - Hriňová
 - Muránska planina
@@ -66,3 +66,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Nová Baňa
 - Kremnica (v PSČ vrstvě dostane každé muzeum vlastní PIN na mapě)
 - Hrad Uhrovec
+- Hrad Revište (podstránka Žarnovice; Žarnovica zůstává samostatnou SEO stránkou, protože je okresním městem)
