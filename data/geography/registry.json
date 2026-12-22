@@ -1,5 +1,5 @@
 {
-  "registry_version": 1363,
+  "registry_version": 1364,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23T20:00:00.000Z",
   "supported_languages": [
@@ -64290,8 +64290,8 @@
       "created_from": "seo_sequence_1817",
       "editorial_summary": "Biedenkopf is a historic town in the upper Lahn valley, first recorded as a place in 1196 and as a town in 1254. Its Landgrafenschloss, rebuilt as a palace in the mid-15th century above the half-timbered old town, houses the Hinterland Museum, which explores regional crafts, industry, daily life and traditional costume. Wooded hills and the Sackpfeife viewpoint frame this Hesse climatic health resort.",
       "editorial_notes": "Biedenkopf, Landkreis Marburg-Biedenkopf, Hesse. Map centre 50.9102, 8.5315 zoom 16, framing Landgrafenschloss and old town. Place name recorded 1196; town documented 1254. Strategic border castle, not originally primarily a trade-market town; routes converge from Lahn, Perf, Eder and Marburg. Current castle palace built mid-15th century; excavations show 12th/13th-century predecessor structures; planned as widow seat but never occupied by landgrave family. Castle used as grain store 1577–1842; Hinterlandmuseum founded there in 1908; collection features regional costume, crafts, industry, agriculture, travel and everyday culture. Town is a Luftkurort; Sackpfeife (674 m) is highest elevation in county and panoramic hiking destination. Hero photo Biedenkopf mit Schloss.jpg by Hydro, Wikimedia Commons CC BY-SA 4.0. Sources: Stadt Biedenkopf official portrait, castle/museum and historical pages; Marburg Stadt und Land Tourism; Wikimedia Commons."
-    }
-    ,{
+    },
+    {
       "id": "de-lauterbach-hessen",
       "name": "Lauterbach (Hessen)",
       "country_code": "DE",
@@ -64309,7 +64309,15 @@
       },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
         "cs": "Lauterbach (Hessen)",
         "de": "Lauterbach (Hessen)",
@@ -64319,7 +64327,12 @@
         "it": "Lauterbach (Assia)",
         "nl": "Lauterbach (Hessen)"
       },
-      "aliases": ["Lauterbach", "Lauterbach Hessen", "Lauterbach Vogelsberg", "Kreisstadt Lauterbach"],
+      "aliases": [
+        "Lauterbach",
+        "Lauterbach Hessen",
+        "Lauterbach Vogelsberg",
+        "Kreisstadt Lauterbach"
+      ],
       "sources": [
         "https://www.lauterbach-hessen.de/unsere-stadt/kultur-geschichte/stadtgeschichte",
         "https://www.lauterbach-hessen.de/tourismus/entdecken/stadtfuehrungen/kirchturm-fuehrung.html",
@@ -64344,7 +64357,75 @@
       "created_from": "seo_sequence_1819",
       "editorial_summary": "Lauterbach in the Vogelsberg district of Hesse is a historic town first recorded in 812 and granted town rights in 1266. The Lauter stream crosses its centre, where basalt-paved streets, half-timbered buildings and historic stepping stones shape the old town. Its Rococo Protestant town church (1763–1768) and baroque Hohhaus palace (1769–1773, now a regional museum) define the townscape. Lauterbach serves as a gateway to cycling the Vulkanradweg and exploring the Vulkanregion Vogelsberg nature park.",
       "editorial_notes": "Kreisstadt Vogelsbergkreis in Hessen, situated at the transition from the Vogelsberg uplands to the Fulda basin. Place first documented 812; town rights 1266; named after the Lauter stream crossing the old town. Basalt-paved streets, Fachwerk, historic stepping stones crossing Lauter. Protestant Stadtkirche built 1763–1768 in Rococo by Georg and Georg Veit Koch; over 40 m tower, panoramic viewing platform. Hohhaus baroque town palace built 1769–1773, now regional museum. Map focus Markt/Stadtkirche/Altstadt: 50.6367, 9.3965 zoom 17. Hero photo Blick zur Stadtkirche by Dguendel, Wikimedia Commons CC BY 3.0. Sources: Stadt Lauterbach official history, church tower tour, Hohhaus museum, Vulkanregion Vogelsberg and regional tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-alsfeld",
+      "name": "Alsfeld",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/alsfeld",
+      "source_file": "seo-pages/places/germany/alsfeld.js",
+      "coordinates": {
+        "lat": 50.7518,
+        "lon": 9.2701
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alsfeld",
+        "de": "Alsfeld",
+        "en": "Alsfeld",
+        "es": "Alsfeld",
+        "fr": "Alsfeld",
+        "it": "Alsfeld",
+        "nl": "Alsfeld"
+      },
+      "aliases": [
+        "Alsfeld Hessen",
+        "Alsfeld Vogelsberg",
+        "Fachwerkstadt Alsfeld"
+      ],
+      "sources": [
+        "https://www.alsfeld.de/tourismus/",
+        "https://www.erlebnis.alsfeld.de/alsfeld-in-zahlen-und-fakten",
+        "https://www.erlebnis.alsfeld.de/tourist-center",
+        "https://www.alsfeld.de/en/sehenswuerdigkeit/town-hall/",
+        "https://www.alsfeld.de/en/sehenswuerdigkeit/regional-museum/",
+        "https://www.deutsche-maerchenstrasse.com/en/start/discover/cities-villages-regions/translate-to-english-alsfeld",
+        "https://commons.wikimedia.org/wiki/File:Alsfeld01_2010-07-03.jpg"
+      ],
+      "official_sources": [
+        "https://www.alsfeld.de/tourismus/",
+        "https://www.erlebnis.alsfeld.de/alsfeld-in-zahlen-und-fakten",
+        "https://www.erlebnis.alsfeld.de/tourist-center",
+        "https://www.alsfeld.de/en/sehenswuerdigkeit/town-hall/",
+        "https://www.alsfeld.de/en/sehenswuerdigkeit/regional-museum/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alsfeld01%202010-07-03.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Alsfeld01_2010-07-03.jpg",
+        "author": "KlausFoehl",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "created_from": "seo_sequence_1820",
+      "editorial_summary": "Alsfeld in Hesse lies on an old trade route between Frankfurt and Leipzig, with first documentary mentions in 1069 and 1076 and urban status attested in the early 13th century. Its famous half-timbered town hall was built 1512–1516 over a late-Gothic stone base and once housed a market hall on the ground floor. More than 400 timber-framed houses survive in the old town, which received European Model Town for Heritage Conservation recognition in 1975. Local fairy-tale lore links the red Schwalm traditional headwear with Little Red Riding Hood.",
+      "editorial_notes": "Alsfeld, Vogelsbergkreis, Hesse. Map centre Markt/Rathaus historic core 50.7518, 9.2701, zoom 17. Old trade route from Frankfurt toward Leipzig; first documentary mentions 1069 and 1076; town character attested 1222/1231. Famous half-timbered town hall built 1512–1516 atop late Gothic stone base, original ground floor market hall, Alsfeld cubit still visible at corner. Over 400 timber-framed buildings from seven centuries; 1975 European Model Town for Heritage Conservation title. Walpurgis Church, historic pharmacy, Markt 2 Gothic half-timbered house; Regional Museum in restored patrician houses. Fairy-tale link to Schwalm traditional red cap associated with Little Red Riding Hood. Hero image Rathaus and market square, KlausFoehl, Wikimedia Commons CC BY-SA 3.0. Sources: Stadt Alsfeld tourism and Rathaus; Erlebnis Alsfeld facts and tourist center; Deutsche Märchenstraße; Wikimedia Commons."
     }
   ],
-  "version": 1362
+  "version": 1363
 }
