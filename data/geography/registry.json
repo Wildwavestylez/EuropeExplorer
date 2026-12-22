@@ -1,5 +1,5 @@
 {
-  "registry_version": 1322,
+  "registry_version": 1323,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61627,6 +61627,58 @@
         "https://commons.wikimedia.org/wiki/File:D%C3%BCrrmenz_Enzstra%C3%9Fe.jpg"
       ],
       "editorial_notes": "Große Kreisstadt und größter Ort im Enzkreis, historisch gewachsene Stadt im Enztal mit den Ortsteilen Dürrmenz, Lienzingen, Enzberg, Lomersheim, Mühlhausen und Großglattbach. Dürrmenz ist 779 als Turmenz belegt, Mühlacker 1292; Bahnanschlüsse 1853 und 1863 förderten den Ausbau zur Industriestadt. 1930 wurden Dürrmenz-Mühlacker zur Stadt erhoben. Markant sind der Rundfunksender, die Burgruine Löffelstelz in Dürrmenz, die Enz und Lienzingens alter Dorfkern mit Fachwerk, historischen Scheunenhöfen und Frauenkirche. Zentrum/Map framing: 48.9472, 8.8358, zoom 16. Hero photo: Dürrmenz Enzstraße.jpg, Ikar.us, Wikimedia Commons, CC BY 3.0 Germany; Bild zeigt Enzstraße, Felswand, Sendeturm und Löffelstelz-Ruine. Fakten und Bildquelle siehe städtische Seiten und Commons file page."
+    },
+    {
+      "id": "de-freudenstadt",
+      "name": "Freudenstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/freudenstadt",
+      "source_file": "seo-pages/places/germany/freudenstadt.js",
+      "coordinates": {
+        "lat": 48.4655,
+        "lon": 8.4123
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freudenstadt",
+        "de": "Freudenstadt",
+        "en": "Freudenstadt",
+        "es": "Freudenstadt",
+        "fr": "Freudenstadt",
+        "it": "Freudenstadt",
+        "nl": "Freudenstadt"
+      },
+      "aliases": [
+        "Freudenstadt",
+        "Freudenstadt, Baden-Württemberg",
+        "Freudenstadt, Germany",
+        "Freudenstadt im Schwarzwald"
+      ],
+      "created_from": "seo_sequence_1753",
+      "sources": [
+        "https://www.freudenstadt.de/de/Tourismus/Fuer-Entdecker/Das-ist-Freudenstadt/Marktplatz",
+        "https://www.freudenstadt.de/de/Tourismus/Fuer-Entdecker/Das-ist-Freudenstadt/Stadtgeschichte",
+        "https://www.freudenstadt.de/Stadtportrait",
+        "https://www.germany.travel/en/cities-culture/freudenstadt.html",
+        "https://commons.wikimedia.org/wiki/File:Freudenstadt-Marktplatz-12-2024-gje.jpg"
+      ],
+      "editorial_notes": "Freudenstadt, Kreisstadt Landkreis Freudenstadt, im Nordschwarzwald. Herzog Friedrich I. gründete die geplante Residenzstadt 1599; Baumeister Heinrich Schickhardt entwarf den regelmäßigen Grundriss, der an ein Mühlebrettspiel erinnert. Der zentrale Schlossbau wurde nie verwirklicht, stattdessen blieb der 219 x 216 m große Marktplatz als größter umbauter Marktplatz Deutschlands. Arkaden prägen die umliegenden Gebäude; der Platz ist in Oberer Marktplatz, Unterer Marktplatz und Postplatz geteilt. Die Stadtkirche besitzt zwei rechtwinklig angeordnete Kirchenschiffe. Freudenstadt wurde im April 1945 schwer zerstört und in Anlehnung an die historischen Pläne wiederaufgebaut. Nordschwarzwald-Tourismus, Kienberg, Friedrichsturm und Rosenweg. Representative map framing: Marktplatz/Stadtkirche, 48.4655, 8.4123, zoom 16. Hero photo: Freudenstadt-Marktplatz-12-2024-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Sources: Stadt Freudenstadt Marktplatz/Stadtgeschichte/Stadtportrait, Germany Travel, Commons file page."
     }
   ],
   "version": 1301
