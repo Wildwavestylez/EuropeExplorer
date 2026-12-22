@@ -471,6 +471,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wiesbaden",
+      "name": "Wiesbaden",
+      "route": "/places/germany/wiesbaden",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0826,
+        "lon": 8.2415
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wiesbaden",
+        "de": "Wiesbaden",
+        "en": "Wiesbaden",
+        "es": "Wiesbaden",
+        "fr": "Wiesbaden",
+        "it": "Wiesbaden",
+        "nl": "Wiesbaden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

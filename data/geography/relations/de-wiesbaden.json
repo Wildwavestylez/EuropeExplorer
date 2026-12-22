@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-wiesbaden",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-taunusstein",
+        "name": "Taunusstein",
+        "route": "/places/germany/taunusstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-hofheim-am-taunus",
+        "name": "Hofheim am Taunus",
+        "route": "/places/germany/hofheim-am-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-eschborn",
+        "name": "Eschborn",
+        "route": "/places/germany/eschborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "de-taunusstein",
+        "name": "Taunusstein",
+        "route": "/places/germany/taunusstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-hofheim-am-taunus",
+        "name": "Hofheim am Taunus",
+        "route": "/places/germany/hofheim-am-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-eschborn",
+        "name": "Eschborn",
+        "route": "/places/germany/eschborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "de-taunusstein",
+        "name": "Taunusstein",
+        "route": "/places/germany/taunusstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-hofheim-am-taunus",
+        "name": "Hofheim am Taunus",
+        "route": "/places/germany/hofheim-am-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-eschborn",
+        "name": "Eschborn",
+        "route": "/places/germany/eschborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "de-taunusstein",
+        "name": "Taunusstein",
+        "route": "/places/germany/taunusstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-hofheim-am-taunus",
+        "name": "Hofheim am Taunus",
+        "route": "/places/germany/hofheim-am-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-eschborn",
+        "name": "Eschborn",
+        "route": "/places/germany/eschborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-taunusstein",
+        "name": "Taunusstein",
+        "route": "/places/germany/taunusstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-hofheim-am-taunus",
+        "name": "Hofheim am Taunus",
+        "route": "/places/germany/hofheim-am-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-eschborn",
+        "name": "Eschborn",
+        "route": "/places/germany/eschborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "de-taunusstein",
+        "name": "Taunusstein",
+        "route": "/places/germany/taunusstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-hofheim-am-taunus",
+        "name": "Hofheim am Taunus",
+        "route": "/places/germany/hofheim-am-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-eschborn",
+        "name": "Eschborn",
+        "route": "/places/germany/eschborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-taunusstein",
+        "name": "Taunusstein",
+        "route": "/places/germany/taunusstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "de-bad-schwalbach",
+        "name": "Bad Schwalbach",
+        "route": "/places/germany/bad-schwalbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-hofheim-am-taunus",
+        "name": "Hofheim am Taunus",
+        "route": "/places/germany/hofheim-am-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-ruesselsheim-am-main",
+        "name": "Rüsselsheim am Main",
+        "route": "/places/germany/ruesselsheim-am-main",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-kronberg-im-taunus",
+        "name": "Kronberg im Taunus",
+        "route": "/places/germany/kronberg-im-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-eschborn",
+        "name": "Eschborn",
+        "route": "/places/germany/eschborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-gross-gerau",
+        "name": "Groß-Gerau",
+        "route": "/places/germany/gross-gerau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-oberursel-taunus",
+        "name": "Oberursel (Taunus)",
+        "route": "/places/germany/oberursel-taunus",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      }
+    ]
+  }
+}
