@@ -1,5 +1,5 @@
 {
-  "registry_version": 1394,
+  "registry_version": 1395,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59100,6 +59100,57 @@
         "https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, Kreisstadt Ostalbkreis a významné centrum Ostwürttemberska na severovýchodním okraji Schwäbische Alb v údolí horního Kocheru. Ves Alon je doložena kolem 1136; založení města přibližně 1241–1246, roku 1360 svobodné říšské město. Velký požár 1634, následná obnova; později těžba železné rudy, železnice a průmysl. Římské jezdecké kastelum 2. století na Limesu, jedno z největších severně od Alp; Limesmuseum dnes sídlí na jeho areálu a prezentuje archeologické nálezy. Mapový bod historické radnice/Marktbrunnen 48.8379,10.0930, zoom 17. Hero fotografie Aalen Historisches Rathaus.jpg, Memorino, Wikimedia Commons, CC BY-SA 3.0 DE. Zdroje: https://www.aalen.de/stadtchronik.845.25.htm ; https://www.aalen.de/2-aalen-im-mittelalter.851.25.htm ; https://www.limesmuseum.de/ueber-uns/profil-geschichte ; https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg"
+    },
+    {
+      "id": "de-schwabisch-gmuend",
+      "name": "Schwäbisch Gmünd",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwabisch-gmuend",
+      "source_file": "seo-pages/places/germany/schwabisch-gmuend.js",
+      "coordinates": {
+        "lat": 48.7994,
+        "lon": 9.7984
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwäbisch Gmünd",
+        "de": "Schwäbisch Gmünd",
+        "en": "Schwäbisch Gmünd",
+        "es": "Schwäbisch Gmünd",
+        "fr": "Schwäbisch Gmünd",
+        "it": "Schwäbisch Gmünd",
+        "nl": "Schwäbisch Gmünd"
+      },
+      "aliases": [
+        "Schwäbisch Gmünd",
+        "Gmünd",
+        "Gamundia",
+        "Schwäbisch Gmünd, Baden-Württemberg",
+        "Schwäbisch Gmünd, Germany"
+      ],
+      "sources": [
+        "https://www.schwaebisch-gmuend.de/stadtgeschichte-1006.html",
+        "https://www.schwaebisch-gmuend.de/Heilig-Kreuz-Muenster.html",
+        "https://www.schwaebisch-gmuend.de/stadtrundgang.html",
+        "https://commons.wikimedia.org/wiki/File:Heilig_Kreuz_M%C3%BCnster_in_Schw%C3%A4bisch_Gm%C3%BCnd.JPG"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, druhé největší město Ostalbkreis. Osídlení ve Stauferlandu, městská práva za Konráda III., záznam z 1162; postupně svobodné říšské město. Prosperita z dálkového obchodu, kosářství a zlatnického/stříbrnického řemesla. Heilig-Kreuz-Münster, gotická halová kostelní stavba spojovaná s Parlerovými, stavěna 1315–1521. Románská Johanniskirche s nápadně nakloněnou věží; části hradeb a šest dochovaných městských věží z původních 24. Barokní městské jádro a tradice šperkařství. Reprezentativní mapový bod Münster/Marktplatz: 48.7994,9.7984, zoom 17. Hero photo Heilig Kreuz Münster in Schwäbisch Gmünd.JPG, Alexander Weller, Wikimedia Commons, CC BY-SA 4.0. Zdroje města: Stadtgeschichte, Heilig-Kreuz-Münster, Stadtrundgang a Stadtmauer und Türme; foto Wikimedia Commons."
     }
   ],
   "version": 1291
