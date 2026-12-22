@@ -1808,7 +1808,7 @@ První společně potvrzené destinace v pořadí výroby:
 1801. Bad Nauheim – největší město Wetteraukreis, proslulé lázeňské centrum s termálními prameny, lázeňskými parky a výraznou architekturou Jugendstil — HOTOVO
 1802. Bad Vilbel – druhé největší město Wetteraukreis, známé minerálními prameny, historickým hradem, městskými parky a polohou v severním zázemí Frankfurtu — PSČ
 1803. Hofheim am Taunus – Kreisstadt Main-Taunus-Kreis, historické centrum s hrázděnými domy, starým zámkem a polohou mezi Frankfurtem a Taunusem — HOTOVO
-1804. Eschborn – významné město Main-Taunus-Kreis v bezprostředním zázemí Frankfurtu, moderní obchodní a kancelářské centrum s městskými parky a dobrou dopravní dostupností
+1804. Eschborn – významné město Main-Taunus-Kreis v bezprostředním zázemí Frankfurtu, moderní obchodní a kancelářské centrum s městskými parky a dobrou dopravní dostupností — HOTOVO
 1805. Kelkheim (Taunus) – významné město Main-Taunus-Kreis s historickými částmi, klášterem Kelkheim-Münster, zeleným okolím a přístupem do přírody Taunusu — PSČ
 1806. Wiesbaden – samostatné statutární město a hlavní město Hesenska, významné lázeňské centrum s Kurhausem, historickým centrem, Nerobergem a reprezentativní architekturou
 1807. Gießen – Universitätsstadt, Kreisstadt a Stadt mit Sonderstatus im Regierungsbezirk Gießen, významné univerzitní a regionální centrum s Mathematikum, historickým jádrem a polohou na řece Lahn
