@@ -1,5 +1,5 @@
 {
-  "registry_version": 1345,
+  "registry_version": 1346,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -62949,6 +62949,56 @@
       },
       "created_at": "2026-12-22",
       "updated_at": "2026-12-22"
+    },
+    {
+      "id": "de-gelnhausen",
+      "name": "Gelnhausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gelnhausen",
+      "source_file": "seo-pages/places/germany/gelnhausen.js",
+      "coordinates": {
+        "lat": 50.2015,
+        "lon": 9.1872
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gelnhausen",
+        "de": "Gelnhausen",
+        "en": "Gelnhausen",
+        "es": "Gelnhausen",
+        "fr": "Gelnhausen",
+        "it": "Gelnhausen",
+        "nl": "Gelnhausen"
+      },
+      "aliases": [
+        "Gelnhausen",
+        "Barbarossastadt Gelnhausen",
+        "Gelnhausen, Hesse, Germany"
+      ],
+      "sources": [
+        "https://www.gelnhausen.de/tourismus/gelnhausen-erleben/stadtgeschichte/",
+        "https://www.gelnhausen.de/tourismus/gelnhausen-erleben/sehenswuerdigkeiten/",
+        "https://www.gelnhausen.de/tourismus/international/english-visitors/town-history/",
+        "https://www.schloesser-hessen.de/en/kaiserpfalz-gelnhausen/geschichte",
+        "https://commons.wikimedia.org/wiki/File:Die_Altstadt_von_Gelnhausen_.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Main-Kinzig-Kreis. Gelnhausen založil císař Friedrich I. Barbarossa roku 1170 jako říšské město na Via Regia mezi Frankfurtem a Lipskem; privilegia a trh podpořily středověký rozkvět. Kaiserpfalz, románská vodní hradní rezidence, stojí na ostrově v Kinzig; Barbarossa zde roku 1180 svolal říšský sněm a vedl řízení proti Jindřichu Lvovi. Historické centrum zahrnuje Obermarkt, Untermarkt, hrázděné domy, Marienkirche (významný přechod románského a gotického slohu), Hexenturm, Peterskirche, bývalou synagogu a Romanisches Haus. Město je rodištěm Grimmelshausena. Reprezentativní mapový bod historického centra: 50.2015, 9.1872, zoom 16. Hero fotografie: Die Altstadt von Gelnhausen .jpg, Geschichtsfanatiker, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský oficiální historický a turistický portál, Staatliche Schlösser und Gärten Hessen, Wikimedia Commons."
     }
   ],
   "version": 1307
