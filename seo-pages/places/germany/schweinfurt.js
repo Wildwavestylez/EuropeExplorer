@@ -18,4 +18,4 @@ export async function onRequest({request}) {
  return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
 }
 
-export async function onRequestGet({request}){return onRequest({request})}
+export async function onRequestGet({request,params}){if(request)return onRequest({request});const lang=SUPPORTED.includes(params?.lang)?params.lang:'en';return onRequest({request:new Request('https://europe-explorer.org/'+lang+SLUG)})}
