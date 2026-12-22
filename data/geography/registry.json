@@ -1,5 +1,5 @@
 {
-  "registry_version": 1398,
+  "registry_version": 1399,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59308,6 +59308,57 @@
       ],
       "editorial_notes": "Kreisstadt a největší město Landkreis Schwäbisch Hall v údolí Kocheru; historické město soli a bývalá Freie Reichsstadt. Solné prameny využívali již Keltové; město se stalo známým produkcí soli a ražbou helleru. Jako město doloženo 1204, status Freie Reichsstadt získalo kolem 1280. Kostel St. Michael byl vysvěcen 10. 2. 1156, gotická přestavba od 1427, chórové práce 1495–1525; jeho 53stupňové široké schodiště bylo vystavěno kolem 1507–1510 a od 1925 slouží letním Freilichtspiele. Historické centrum s hrázděnými, renesančními a barokními domy, věžemi, částečně dochovanou městskou hradbou, krytými dřevěnými mosty a úzkými uličkami. Velký požár roku 1728 vedl k rychlé obnově a baroknímu přetvoření radnice a okolí. Mapový bod historického Marktplatz/St. Michael: 49.1128,9.7391, zoom 17. Hero photo Schwäbisch-Hall-Rathaus.jpg, Pablogoethe, Wikimedia Commons, CC BY-SA 3.0 Unported. Sources: Stadt Schwäbisch Hall historical overview, Altstadt, St. Michael, Marktplatz and location pages; Wikimedia Commons photo page.",
       "created_from": "SEO_SEQUENCE item 1689; seven-language city landing page"
+    },
+    {
+      "id": "de-crailsheim",
+      "name": "Crailsheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/crailsheim",
+      "source_file": "seo-pages/places/germany/crailsheim.js",
+      "coordinates": {
+        "lat": 49.135,
+        "lon": 10.0704
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Crailsheim",
+        "de": "Crailsheim",
+        "en": "Crailsheim",
+        "es": "Crailsheim",
+        "fr": "Crailsheim",
+        "it": "Crailsheim",
+        "nl": "Crailsheim"
+      },
+      "aliases": [
+        "Crailsheim",
+        "Crailsheim, Landkreis Schwäbisch Hall",
+        "Crailsheim, Baden-Württemberg",
+        "Crailsheim, Germany"
+      ],
+      "sources": [
+        "https://www.crailsheim.de/stadtleben/crailsheim-allgemein/geschichte/",
+        "https://www.tourismus-crailsheim.de/ausfluege/tuerme+an+der+jagst",
+        "https://www.tourismus-crailsheim.de/ausfluege/10+dinge+in+crailsheim_+die+man+gesehen+haben+muss",
+        "https://www.museum-crailsheim.de/",
+        "https://commons.wikimedia.org/wiki/File:Crailsheim1.jpg"
+      ],
+      "editorial_notes": "Zweites größtes město Landkreis Schwäbisch Hall, Große Kreisstadt na řece Jagst v severovýchodním Bádensku-Württembersku. První písemná zmínka kolem 1136, městská práva 1316. Místní Horaffen-Sage odkazuje na údajné obléhání 1379–1380: obyvatelé podle pověsti upečením pečiva z poslední mouky a odvážným gestem přiměli obléhatele k odchodu; Horaffen jsou dodnes symbolem města. Johanneskirche stavěna 1398–1440, věž začala 1399; historické centrum zahrnuje Liebfrauenkapelle (vysvěcena 1393), Diebsturm, Zeughausturm a Rathaus. Crailsheim se od 1866 stal železničním uzlem s napojením na Jagstbahn, Kocherbahn, Tauberbahn a trať do Ansbachu. V únoru 1945 bylo centrum téměř zcela zničeno, poté obnoveno. Městské muzeum sídlí v areálu bývalého Heilig-Geist-Spital s jádrem z první poloviny 15. století. Reprezentativní mapový bod Kirchplatz/Johanneskirche 49.1350,10.0704, zoom 17. Hero photo Crailsheim1.jpg, Mikmaq, Wikimedia Commons, CC BY-SA 3.0 Unported. Sources: Stadt Crailsheim Geschichte, Tourismus Crailsheim Türme an der Jagst and 10 must-sees, Stadtmuseum Crailsheim, Wikimedia Commons image page."
     }
   ],
   "version": 1291
