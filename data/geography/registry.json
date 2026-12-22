@@ -1,5 +1,5 @@
 {
-  "registry_version": 1295,
+  "registry_version": 1296,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59723,7 +59723,60 @@
         "https://commons.wikimedia.org/wiki/File:Biberach-Riss.JPG"
       ],
       "editorial_notes": "Kreisstadt und größte Stadt Landkreis Biberach, Große Kreisstadt in Baden-Württemberg, nördliches Oberschwaben am Fluss Riß. Erste urkundliche Erwähnung 1083, freie Reichsstadt; Marktplatz vermutlich im 12. Jahrhundert, Haus Kleeblatt von 1363. St. Martinskirche gotischer Bau des 14. Jahrhunderts, barockisiert 1746–48 durch Johannes Zick; Simultaneum seit 1548 für katholische und evangelische Gemeinde, historische konfessionelle Parität. Weberberg mit historischen Fachwerkhäusern des Weberviertels. Handelsgeschichte mit Barchent (Leinen-Baumwollstoff), Weberei und Gerberei; Hammerwalke von 1699. Geburtsstadt Christoph Martin Wielands; kulturell bekannt für Filmfestspiele, Schützenfest und Theater. Stadtzentrum/Marktplatz: 48.0992,9.7900, zoom 16. Hauptfoto Biberach-Riss.JPG, Michael Kettel, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Biberach Stadtchronik und Stadtportrait; Visit Biberach St. Martin, Marktplatz, Weberberg; Museum Biberach; Wikimedia Commons."
+    },
+    {
+      "id": "de-laupheim",
+      "name": "Laupheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/laupheim",
+      "source_file": "seo-pages/places/germany/laupheim.js",
+      "coordinates": {
+        "lat": 48.2274,
+        "lon": 9.8847
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Laupheim",
+        "de": "Laupheim",
+        "en": "Laupheim",
+        "es": "Laupheim",
+        "fr": "Laupheim",
+        "it": "Laupheim",
+        "nl": "Laupheim"
+      },
+      "aliases": [
+        "Laupheim",
+        "Laupheim, Baden-Württemberg",
+        "Laupheim, Landkreis Biberach",
+        "Laupheim, Germany"
+      ],
+      "sources": [
+        "https://www.laupheim.de/unsere-stadt/geschichte-laupheims/historischer-werdegang",
+        "https://www.laupheim.de/unsere-stadt/geschichte-laupheims/judentum",
+        "https://www.laupheim.de/freizeit-kultur/kultureinrichtungen/museum",
+        "https://www.laupheim.de/freizeit-kultur/tourismus/schloss-grosslaupheim",
+        "https://www.museum-laupheim.de/",
+        "https://www.oberschwaben-tourismus.de/themenwelten/oberschwaebische-barockstrasse/lauschtouren/lauschtour-laupheim",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Gro%C3%9Flaupheim.jpg"
+      ],
+      "editorial_notes": "Stadt und zweitgrößte Stadt im Landkreis Biberach, Oberschwaben, Baden-Württemberg. Erstmals urkundlich erwähnt 778. Historisches Schloss Großlaupheim mit Lehensburg, Neuem Schloss, Vogtei und ehemaligem Ökonomiegebäude; heute Kulturhaus, Stadtarchiv und Museum. Das Museum zur Geschichte von Christen und Juden wurde 1998 eröffnet; neue Dauerausstellung Jüdische Beziehungsgeschichten seit 2024. Erste jüdische Familien wurden 1724 aufgenommen; im 19. Jahrhundert war Laupheim eine der größten, laut Stadtportal die größte jüdische Gemeinde Württembergs. Jüdisches Leben prägte Handel, Gewerbe und Stadtgesellschaft; bekannte Laupheimer: Hollywood-Filmpionier Carl Laemmle und Jugendstil-Künstler Friedrich Adler. Gemeinde wurde durch NS-Verfolgung, Synagogenzerstörung 1938 und Deportation 1942 ausgelöscht. Jüdischer Friedhof mit etwa 1.200 Grabstellen und rund 1.000 Grabsteinen, ältester erkennbarer Stein 1740. Schlosspark und Rosengarten, barocke Pfarrkirche und St. Leonhard Wallfahrtskirche. Repräsentativer Map-Punkt Rathaus/Altstadt 48.2274, 9.8847, zoom 16. Hero photo Schloss Großlaupheim.jpg, Looniverse, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Laupheim Stadtgeschichte, Judentum, Museum und Schloss; Museum Laupheim; Oberschwaben Tourismus; Commons Bildseite."
     }
   ],
-  "version": 1295
+  "version": 1296
 }
