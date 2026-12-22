@@ -112,3 +112,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Mořské oko
 - Dřevěný chrám sv. Mikuláše v Ruskej Bystrej (podstránka Sobranců; Sobrance samotné zůstávají samostatnou SEO stránkou)
 - Veľké Kapušany (není okresní město)
+- Čierna nad Tisou
+- Slovenský Tokaj
