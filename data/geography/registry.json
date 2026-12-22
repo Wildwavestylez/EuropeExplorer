@@ -63835,7 +63835,76 @@
       "created_from": "seo_sequence_1806",
       "editorial_summary": "Wiesbaden, the state capital of Hesse, is a historic spa city whose mineral springs were valued in Roman times. Its 1907 Kurhaus and adjoining English-style Kurpark embody its 19th-century spa culture; the historic centre around Schlossplatz includes the Marktkirche and former city palace. Neroberg provides city views, a Monopteros temple and the Russian Orthodox church with golden domes. The Nerobergbahn, opened in 1888, is a water-ballast funicular still operating on its original principle.",
       "editorial_notes": "Wiesbaden city landing page. Map focus 50.0826,8.2415 zoom 16, framing central historic city, Kurhaus and core visitor district. Official tourism pages cover Kurhaus, Neroberg, city attractions and the historic water-powered Nerobergbahn; opened 1888 and still using water ballast. Kurhaus opened 1907, with monumental foyer and glass dome. Hero image Kurhaus Wiesbaden facade, Gerda Arendt, Wikimedia Commons CC0 1.0. Global tier-1 city destination."
+    },
+    {
+      "id": "de-giessen",
+      "name": "Gießen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/giessen",
+      "source_file": "seo-pages/places/germany/giessen.js",
+      "coordinates": {
+        "lat": 50.5875,
+        "lon": 8.6752
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gießen",
+        "de": "Gießen",
+        "en": "Giessen",
+        "es": "Gießen",
+        "fr": "Gießen",
+        "it": "Gießen",
+        "nl": "Gießen"
+      },
+      "aliases": [
+        "Giessen",
+        "Gießen, Hesse, Germany",
+        "Gießen, Landkreis Gießen",
+        "University city Giessen"
+      ],
+      "sources": [
+        "https://www.giessen.de/Über-Gießen/Stadtgeschichte/",
+        "https://www.giessen.de/Erleben/Über-Gießen/Stadtportrait/index.php",
+        "https://www.giessen.de/Kultur_Freizeit_Sport/Museen_und_Ausstellungen/Mathematikum/",
+        "https://www.uni-giessen.de/en/about/portrait/historyjlu",
+        "https://www.hessen-tourismus.de/stadt-land/hessens-staedte/giessen",
+        "https://www.hessen-tourismus.de/en/where-to-go/towns-and-cities/giessen",
+        "https://commons.wikimedia.org/wiki/File:2005-09_Gießen_Stadtkirchenturm.jpg"
+      ],
+      "official_sources": [
+        "https://www.giessen.de/Über-Gießen/Stadtgeschichte/",
+        "https://www.giessen.de/Erleben/Über-Gießen/Stadtportrait/index.php",
+        "https://www.giessen.de/Kultur_Freizeit_Sport/Museen_und_Ausstellungen/Mathematikum/",
+        "https://www.uni-giessen.de/en/about/portrait/historyjlu",
+        "https://www.hessen-tourismus.de/stadt-land/hessens-staedte/giessen"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2005-09_Gie%C3%9Fen_Stadtkirchenturm.jpg?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:2005-09_Gie%C3%9Fen_Stadtkirchenturm.jpg",
+        "author": "Ralf Lotys (Sicherlich)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "created_from": "seo_sequence_1807",
+      "editorial_summary": "Gießen is a lively university city in central Hesse on the Lahn. Its university was founded in 1607, the Botanical Garden opened in 1609 and remains at its original site, and chemist Justus Liebig taught here from 1824. The city combines a historic centre, riverside green spaces, cultural venues and the interactive Mathematikum science museum, opened in 2002.",
+      "editorial_notes": "City landing page: Gießen, Hesse. Map centre 50.5875, 8.6752, zoom 16, framing the historic centre and former Stadtkirche tower with nearby streets. University founded 1607; Botanical Garden established 1609 at original location; Justus Liebig became chemistry professor in 1824; Mathematikum opened 2002 and presents 170+ hands-on exhibits. Sources: official city history and portrait, JLU university history, Hessen tourism, city Mathematikum page. Main photo shows the surviving Gothic tower of former Stadtkirche, Ralf Lotys (Sicherlich), Wikimedia Commons CC BY 3.0. Global city destination, not a landmark child."
     }
   ],
-  "version": 1314
+  "version": 1315
 }
