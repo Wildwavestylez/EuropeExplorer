@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-darmstadt",
+      "name": "Darmstadt",
+      "route": "/places/germany/darmstadt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8728,
+        "lon": 8.6512
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Darmstadt",
+        "de": "Darmstadt",
+        "en": "Darmstadt",
+        "es": "Darmstadt",
+        "fr": "Darmstadt",
+        "it": "Darmstadt",
+        "nl": "Darmstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-heidelberg",
       "name": "Heidelberg",
       "route": "/places/germany/heidelberg",
