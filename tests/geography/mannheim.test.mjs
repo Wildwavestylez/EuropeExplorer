@@ -27,7 +27,7 @@ test('Mannheim renders localized SSR landing pages with its licensed water-tower
   assert.match(html,/Quadrate|quadratisch|cuadrados|quadrats|quadrati|vierkante/)
   assert.match(html,/1606/)
   assert.match(html,/1889/)
-  const issues=inspectDestinationHtml(html,lang,destination)
+  const issues=inspectDestinationHtml(html,{locale:lang,slug:route,name:'Mannheim',lat:'49.4875',lon:'8.466',mapLat:'49.4875',mapLon:'8.466',entityType:'City',storyMinLength:700,storyMaxLength:800})
   assert.deepEqual(issues,[],lang+' page contract')
  }
 })
