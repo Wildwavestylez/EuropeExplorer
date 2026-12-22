@@ -535,6 +535,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-ravensburg",
+      "name": "Ravensburg",
+      "route": "/places/germany/ravensburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7811,
+        "lon": 9.6125
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ravensburg",
+        "de": "Ravensburg",
+        "en": "Ravensburg",
+        "es": "Ravensburg",
+        "fr": "Ravensburg",
+        "it": "Ravensburg",
+        "nl": "Ravensburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wangen-im-allgaeu",
+      "name": "Wangen im Allgäu",
+      "route": "/places/germany/wangen-im-allgaeu",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6862,
+        "lon": 9.834
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wangen im Allgäu",
+        "de": "Wangen im Allgäu",
+        "en": "Wangen im Allgäu",
+        "es": "Wangen im Allgäu",
+        "fr": "Wangen im Allgäu",
+        "it": "Wangen im Allgäu",
+        "nl": "Wangen im Allgäu"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "li-burg-gutenberg",
       "name": "Burg Gutenberg",
       "route": "/places/liechtenstein/burg-gutenberg",

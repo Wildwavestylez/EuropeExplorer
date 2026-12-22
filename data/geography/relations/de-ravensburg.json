@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-ravensburg",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-wangen-im-allgaeu",
+        "name": "Wangen im Allgäu",
+        "route": "/places/germany/wangen-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "de": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-wangen-im-allgaeu",
+        "name": "Wangen im Allgäu",
+        "route": "/places/germany/wangen-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "en": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-wangen-im-allgaeu",
+        "name": "Wangen im Allgäu",
+        "route": "/places/germany/wangen-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau on Lake Constance",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "es": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-wangen-im-allgaeu",
+        "name": "Wangen im Allgäu",
+        "route": "/places/germany/wangen-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago de Constanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-wangen-im-allgaeu",
+        "name": "Wangen im Allgäu",
+        "route": "/places/germany/wangen-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lac de Constance)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "Saint-Gall",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "it": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-wangen-im-allgaeu",
+        "name": "Wangen im Allgäu",
+        "route": "/places/germany/wangen-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago di Costanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "San Gallo",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "de-wangen-im-allgaeu",
+        "name": "Wangen im Allgäu",
+        "route": "/places/germany/wangen-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-lindenberg-im-allgaeu",
+        "name": "Lindenberg im Allgäu",
+        "route": "/places/germany/lindenberg-im-allgaeu",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-biberach-an-der-riss",
+        "name": "Biberach an der Riß",
+        "route": "/places/germany/biberach-an-der-riss",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-dornbirn",
+        "name": "Dornbirn",
+        "route": "/places/austria/dornbirn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      }
+    ]
+  }
+}
