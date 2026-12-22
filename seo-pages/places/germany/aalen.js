@@ -5,7 +5,7 @@ const SLUG='/places/germany/aalen'
 const DESTINATION_ID='de-aalen'
 const CENTER={lat:'48.8379',lon:'10.0930',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/2/2f/Aalen_Historisches_Rathaus.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg","author":"Memorino","license":"CC BY-SA 3.0 DE","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/de/"}
+const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/c/c7/Aalen_Historisches_Rathaus.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg","author":"Memorino","license":"CC BY-SA 3.0 DE","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/de/"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
