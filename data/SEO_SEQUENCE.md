@@ -1731,7 +1731,7 @@ První společně potvrzené destinace v pořadí výroby:
 1724. Waldkirch – druhé největší město Landkreis Emmendingen, historické město v údolí Elz s tradicí výroby orchestrionů, starým centrem a přístupem do Černého lesa — HOTOVO
 1725. Denzlingen – třetí největší obec Landkreis Emmendingen, významné sídlo mezi Freiburgem a údolím Elz s historickými kořeny, zeleným okolím a regionální dopravní funkcí — PSČ
 1726. Konstanz – Kreisstadt Landkreis Konstanz a největší město okresu, historické jezerní centrum na Bodamském jezeře s římskými kořeny, katedrálou, starým městem a významnou rolí v dějinách Kostnického koncilu — HOTOVO
-1727. Singen (Hohentwiel) – druhé největší město Landkreis Konstanz, významné hospodářské a dopravní centrum pod vulkanickým vrchem Hohentwiel s pevnostními ruinami a kulturním zázemím Hegau
+1727. Singen (Hohentwiel) – druhé největší město Landkreis Konstanz, významné hospodářské a dopravní centrum pod vulkanickým vrchem Hohentwiel s pevnostními ruinami a kulturním zázemím Hegau — HOTOVO
 1728. Radolfzell am Bodensee – třetí největší město Landkreis Konstanz, historické město na břehu Bodamského jezera s Münsterem, promenádou a přírodní rezervací Mettnau — PSČ
 1729. Lörrach – Kreisstadt Landkreis Lörrach a největší město okresu, významné centrum trojzemí Německa, Švýcarska a Francie s historickým centrem, zámkem Rötteln a kulturním zázemím regionu Basel
 1730. Rheinfelden (Baden) – druhé největší město Landkreis Lörrach, mladší historické město na Hochrheinu s říční promenádou, starými čtvrtěmi a významnou přeshraniční vazbou na švýcarské Rheinfelden
