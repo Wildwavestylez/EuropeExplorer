@@ -67,3 +67,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Kremnica (v PSČ vrstvě dostane každé muzeum vlastní PIN na mapě)
 - Hrad Uhrovec
 - Hrad Revište (podstránka Žarnovice; Žarnovica zůstává samostatnou SEO stránkou, protože je okresním městem)
+- Stupava
+- Římské město Carnuntum
