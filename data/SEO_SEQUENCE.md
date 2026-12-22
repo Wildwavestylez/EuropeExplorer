@@ -1746,7 +1746,7 @@ První společně potvrzené destinace v pořadí výroby:
 1739. Donaueschingen – druhé největší město Schwarzwald-Baar-Kreis, známé jako pramenné místo Dunaje u zámku Fürstenbergů, s historickým centrem a kulturní tradicí — HOTOVO
 1740. Bad Dürrheim – třetí největší město Schwarzwald-Baar-Kreis, tradiční solné a klimatické lázně s wellness nabídkou, Kurparkem a polohou na náhorní plošině Baar — PSČ
 1741. Waldshut-Tiengen – Kreisstadt Landkreis Waldshut a největší město okresu, dvojměstí na Hochrheinu s historickým centrem Waldshutu, starým Tiengenem a výhledy na jižní Černý les — HOTOVO
-1742. Bad Säckingen – druhé největší město Landkreis Waldshut, historické lázeňské město na Rýně s krytým dřevěným mostem, barokním Münsterem a malebným starým centrem
+1742. Bad Säckingen – druhé největší město Landkreis Waldshut, historické lázeňské město na Rýně s krytým dřevěným mostem, barokním Münsterem a malebným starým centrem — HOTOVO
 1743. Weilheim – třetí největší obec Landkreis Waldshut, venkovské sídlo v jižním Černém lese s tradičními vesnicemi, přírodní krajinou a blízkostí soutěsek a turistických tras — PSČ
 1744. Tuttlingen – Kreisstadt Landkreis Tuttlingen a největší město okresu, historické město na Dunaji s hradem Honberg, kulturními památkami a významnou zdravotnickou i průmyslovou tradicí
 1745. Trossingen – druhé největší město Landkreis Tuttlingen, známé hudebními nástroji a harmonikářskou tradicí, s muzeem Hohner a kulturním zázemím na Baaru
