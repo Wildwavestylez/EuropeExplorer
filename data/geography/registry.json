@@ -1,5 +1,5 @@
 {
-  "registry_version": 1399,
+  "registry_version": 1400,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59359,6 +59359,57 @@
         "https://commons.wikimedia.org/wiki/File:Crailsheim1.jpg"
       ],
       "editorial_notes": "Zweites größtes město Landkreis Schwäbisch Hall, Große Kreisstadt na řece Jagst v severovýchodním Bádensku-Württembersku. První písemná zmínka kolem 1136, městská práva 1316. Místní Horaffen-Sage odkazuje na údajné obléhání 1379–1380: obyvatelé podle pověsti upečením pečiva z poslední mouky a odvážným gestem přiměli obléhatele k odchodu; Horaffen jsou dodnes symbolem města. Johanneskirche stavěna 1398–1440, věž začala 1399; historické centrum zahrnuje Liebfrauenkapelle (vysvěcena 1393), Diebsturm, Zeughausturm a Rathaus. Crailsheim se od 1866 stal železničním uzlem s napojením na Jagstbahn, Kocherbahn, Tauberbahn a trať do Ansbachu. V únoru 1945 bylo centrum téměř zcela zničeno, poté obnoveno. Městské muzeum sídlí v areálu bývalého Heilig-Geist-Spital s jádrem z první poloviny 15. století. Reprezentativní mapový bod Kirchplatz/Johanneskirche 49.1350,10.0704, zoom 17. Hero photo Crailsheim1.jpg, Mikmaq, Wikimedia Commons, CC BY-SA 3.0 Unported. Sources: Stadt Crailsheim Geschichte, Tourismus Crailsheim Türme an der Jagst and 10 must-sees, Stadtmuseum Crailsheim, Wikimedia Commons image page."
+    },
+    {
+      "id": "de-stuttgart",
+      "name": "Stuttgart",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/stuttgart",
+      "source_file": "seo-pages/places/germany/stuttgart.js",
+      "coordinates": {
+        "lat": 48.7785,
+        "lon": 9.1795
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stuttgart",
+        "de": "Stuttgart",
+        "en": "Stuttgart",
+        "es": "Stuttgart",
+        "fr": "Stuttgart",
+        "it": "Stoccarda",
+        "nl": "Stuttgart"
+      },
+      "aliases": [
+        "Stuttgart",
+        "Stuttgart, Baden-Württemberg",
+        "Stuttgart, Germany",
+        "Stuttgart-Mitte"
+      ],
+      "sources": [
+        "https://www.stuttgart.de/en/tourismus/stadtportraet/",
+        "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/schlossplatz",
+        "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/fernsehturm-stuttgart",
+        "https://www.stuttgart.de/en/kultur/stadtgeschichte/stadtgeschichte-im-ueberblick",
+        "https://commons.wikimedia.org/wiki/File:Neues_Schloss,_Schlossplatz,_Stuttgart.jpg"
+      ],
+      "editorial_notes": "Landeshauptstadt Baden-Württembergs, selbständiger Stadtkreis und bedeutendes Kultur-, Wirtschafts- und Verkehrszentrum im Neckarbecken. Stuttgart geht auf ein um 950 von Liudolf, Herzog von Schwaben, gegründetes Gestüt zurück; der Name Stuotgarten erinnert an die Pferdezucht. Schlossplatz mit barocker Gartenanlage, rund 30 m hoher Jubiläumssäule und Neuem Schloss als Residenz der württembergischen Herzöge und Könige. Stuttgart liegt in einem hügeligen Talkessel mit Neckar, Wäldern und Weinbergen. Fernsehturm auf Hoher Bopser 1956 eröffnet, 216 m hoch und weltweit erster moderner Fernsehturm aus Stahlbeton. Automobilgeschichte prägt Stadt mit Mercedes-Benz und Porsche; Weissenhofsiedlung (1927, Le Corbusier) gehört zum UNESCO-Welterbe als Teil des Werkes von Le Corbusier. Repräsentativer Map-Punkt Schlossplatz/Neues Schloss: 48.7785,9.1795, zoom 17. Hero-Foto Neues Schloss, Schlossplatz, Stuttgart.jpg von Saptarshi Pal, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Stuttgart Stadtporträt, Schlossplatz, Fernsehturm und Stadtgeschichte; Wikimedia Commons Fotodatei."
     }
   ],
   "version": 1291
