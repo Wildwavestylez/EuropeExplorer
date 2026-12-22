@@ -1,5 +1,5 @@
 {
-  "registry_version": 1392,
+  "registry_version": 1393,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -58945,6 +58945,58 @@
       ],
       "editorial_notes": "Größte Stadt und Mittelzentrum des Hohenlohekreises. Die römische Siedlung Vicus Aurelianus lag am UNESCO-Welterbe Obergermanisch-Raetischer Limes; im heutigen Stadtgebiet befanden sich zwei Kohortenkastelle. Der Name Oringowe ist in der Stiftungsurkunde des örtlichen Chorherrenstifts 1037 belegt. Öhringen wurde 1677 erstmals Residenz der Hohenlohe-Neuenstein; das Renaissance-Residenzschloss, begonnen 1611 und später erweitert, dient heute als Rathaus. Die spätgotische Stiftskirche St. Peter und Paul prägt mit ihren Türmen den Marktplatz; sie bewahrt Krypta, Grabmäler und einen Hochaltar um 1500. Der barocke Hofgarten wurde ab 1713 angelegt und später um englischen Landschaftspark und Hoftheater ergänzt. Die Landesgartenschau 2016 prägte die Grünflächen entlang der Ohrn. Repräsentativer Map-Punkt 49.199899,9.502973 im historischen Zentrum, zoom 17. Hauptbild Schloss Öhringen: Tournasol7/Krzysztof Golik, CC BY-SA 4.0, verifiziert via Wikimedia Commons. Quellen: Stadt Öhringen, Hohenlohekreis, Touristikgemeinschaft Hohenlohe und Deutsche Limesstraße.",
       "created_from": "SEO_SEQUENCE item 1678; seven-language city landing page"
+    },
+    {
+      "id": "de-bad-mergentheim",
+      "name": "Bad Mergentheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-mergentheim",
+      "source_file": "seo-pages/places/germany/bad-mergentheim.js",
+      "coordinates": {
+        "lat": 49.4925,
+        "lon": 9.7733
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Mergentheim",
+        "de": "Bad Mergentheim",
+        "en": "Bad Mergentheim",
+        "es": "Bad Mergentheim",
+        "fr": "Bad Mergentheim",
+        "it": "Bad Mergentheim",
+        "nl": "Bad Mergentheim"
+      },
+      "aliases": [
+        "Bad Mergentheim",
+        "Mergentheim",
+        "Bad Mergentheim, Main-Tauber-Kreis",
+        "Bad Mergentheim, Baden-Württemberg",
+        "Bad Mergentheim, Germany"
+      ],
+      "sources": [
+        "https://www.bad-mergentheim.de/de/stadtleben/freizeiteinrichtungen/residenzschloss-mergentheim-id_1327/",
+        "https://visit.bad-mergentheim.de/de/kultur-schloss-genuss/schloss-schlosspark/",
+        "https://www.bad-mergentheim.de/de/stadtleben/freizeiteinrichtungen/kurpark-id_1332/",
+        "https://romantischestrasse.de/bad-mergentheim/",
+        "https://commons.wikimedia.org/wiki/File:Bad_Mergentheim-02-Deutschordensburg-2013-gje.jpg"
+      ],
+      "editorial_notes": "Historische Kreisstadt und Kurort im Taubertal. Mergentheim 1058 erstmals urkundlich erwähnt, Stadtrecht 1340. Von 1525 bis 1809 Residenz der Hoch- und Deutschmeister des Deutschen Ordens; Schloss aus mittelalterlicher Wasserburg zum Barockpalast umgebaut. Bedeutende Details: Berwart-Wendeltreppe, Schlosskirche, Deutschordensmuseum und Schlosspark. 1826 entdeckte Schäfer Franz Gehrig die später Wilhelmsquelle genannte Mineralquelle, die den Aufstieg zum Heilbad begründete. Kurpark über 134.000 m² mit Rosenbachlauf, Rosengarten und Japangarten. Map focus: Schloss/Altstadt, 49.4925, 9.7733, zoom 17. Hero photo: Bad Mergentheim-02-Deutschordensburg-2013-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Sources: official city castle and Kurpark pages, Visit Bad Mergentheim, Romantic Road and Wikimedia Commons."
     },
     {
       "id": "de-tauberbischofsheim",
