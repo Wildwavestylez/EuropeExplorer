@@ -1,5 +1,5 @@
 {
-  "registry_version": 1306,
+  "registry_version": 1307,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60445,6 +60445,56 @@
         "https://commons.wikimedia.org/wiki/File:Kurhaus_in_Bad_Krozingen.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Bad Krozingen v jižním Breisgau, globální discovery scope. Reprezentativní mapový bod 47.9240,7.6920, zoom 17, Kurpark/Kurhaus. Archeologické osídlení regionu od pravěku; St. Alban doložen 1144, barokní hlavní loď 18. století, boční lodě vysvěceny 1932. Termální pramen objeven při hledání ropy v noci 25.–26. 11. 1911, první lázeňský dům 1914, Bad status 1933. Hero photo Kurhaus in Bad Krozingen.jpg, Andreas Schwarzkopf, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Bad Krozingen Historisches & Stadtarchiv; offizieller Heilbad-Artikel; Pfarrkirche St. Alban; Bad Krozingen thermal-water site; Wikimedia Commons."
+    },
+    {
+      "id": "de-emmendingen",
+      "name": "Emmendingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/emmendingen",
+      "source_file": "seo-pages/places/germany/emmendingen.js",
+      "coordinates": {
+        "lat": 48.12022,
+        "lon": 7.84983
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Emmendingen",
+        "de": "Emmendingen",
+        "en": "Emmendingen",
+        "es": "Emmendingen",
+        "fr": "Emmendingen",
+        "it": "Emmendingen",
+        "nl": "Emmendingen"
+      },
+      "aliases": [
+        "Emmendingen",
+        "Emmendingen, Baden-Württemberg",
+        "Emmendingen, Germany"
+      ],
+      "sources": [
+        "https://www.emmendingen.de/stadt-emmendingen/geschichte/emmendinger-stadtgeschichte",
+        "https://stadtarchiv.emmendingen.de/stadtgeschichte/kurzer-abriss",
+        "https://tourismus.emmendingen.de/entdecken-erleben/insider-tipps",
+        "https://tourismus.emmendingen.de/emmendingen-region/ruine-hochburg",
+        "https://commons.wikimedia.org/wiki/File:Marktplatz_(Emmendingen)_7914.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Emmendingen, globální discovery scope. Reprezentativní mapový bod 48.12022,7.84983, zoom 17, historický Marktplatz a Altes Rathaus. První písemná zmínka 1091; tržní právo 1418, Marktplatz vznikal v polovině 15. století; stará radnice 1729 dnes hostí Deutsches Tagebucharchiv; městská práva udělil markrabě Jacob III. 1. 1. 1590. V okolí Markgrafenschloss, Stadttor, Jüdisches Museum/Mikwe a zřícenina Hochburg. Hero photo Marktplatz (Emmendingen) 7914.jpg, joergens.mi, Wikimedia Commons, CC BY-SA 3.0."
     }
   ],
   "version": 1299
