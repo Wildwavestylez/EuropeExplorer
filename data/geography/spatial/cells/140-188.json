@@ -1,0 +1,42 @@
+{
+  "cell_id": "140-188",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "de-frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "route": "/places/germany/frankfurt-am-main",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1106,
+        "lon": 8.6821
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankfurt nad Mohanem",
+        "de": "Frankfurt am Main",
+        "en": "Frankfurt am Main",
+        "es": "Fráncfort del Meno",
+        "fr": "Francfort-sur-le-Main",
+        "it": "Francoforte sul Meno",
+        "nl": "Frankfurt am Main"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
