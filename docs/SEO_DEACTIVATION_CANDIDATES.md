@@ -123,3 +123,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Herliansky gejzír
 - Opálové bane Dubník
 - Hrad Slanec (podstránka Trebišova; Trebišov samotný zůstává samostatnou SEO stránkou)
+- Poysdorf
+- Strasshof an der Nordbahn
