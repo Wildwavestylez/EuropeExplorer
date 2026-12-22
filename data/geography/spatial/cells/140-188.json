@@ -504,6 +504,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-marburg",
+      "name": "Marburg",
+      "route": "/places/germany/marburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.809,
+        "lon": 8.77
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marburg",
+        "de": "Marburg",
+        "en": "Marburg",
+        "es": "Marburgo",
+        "fr": "Marbourg",
+        "it": "Marburgo",
+        "nl": "Marburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-oberursel-taunus",
       "name": "Oberursel (Taunus)",
       "route": "/places/germany/oberursel-taunus",
