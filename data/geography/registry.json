@@ -1,5 +1,5 @@
 {
-  "registry_version": 1321,
+  "registry_version": 1322,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61575,6 +61575,58 @@
       ],
       "created_from": "seo_sequence_1751",
       "editorial_notes": "Samostatná významná městská destinace na soutoku Enz, Nagold a Würm, s římskou osadou Portus doloženou od 1. století n. l. Pforzheim se stal bádenskou rezidenční a obchodní lokalitou; šperkařská a hodinářská průmyslová tradice začala roku 1767 manufakturou markraběte Karla Fridricha. Město známé jako Goldstadt – Zlaté město – má Schmuckmuseum v Reuchlinhausu s přibližně 2 000 exponáty šperkařského umění z pěti tisíciletí. Spojeno s humanistou Johannesem Reuchlinem, obnovou po zničení v únoru 1945 a severním Schwarzwaldem; výchozí bod dálkových stezek Westweg, Mittelweg a Ostweg. Reprezentativní mapový bod historického centra/Schlosskirche St. Michael: 48.8925, 8.7030, zoom 16. Hero fotografie: Pforzheim church.jpg, Michael Hild, Wikimedia Commons, CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg. Zdroje: https://www.visit-pforzheim.de/kultur-und-museen/geschichte ; https://www.visit-pforzheim.de/schmuck-und-design ; https://www.schmuckmuseum.de/en/index.html ; https://www.pforzheim.de/en/tourism.html ; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg."
+    },
+    {
+      "id": "de-muhlacker",
+      "name": "Mühlacker",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/muhlacker",
+      "source_file": "seo-pages/places/germany/muhlacker.js",
+      "coordinates": {
+        "lat": 48.9472,
+        "lon": 8.8358
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mühlacker",
+        "de": "Mühlacker",
+        "en": "Mühlacker",
+        "es": "Mühlacker",
+        "fr": "Mühlacker",
+        "it": "Mühlacker",
+        "nl": "Mühlacker"
+      },
+      "aliases": [
+        "Mühlacker",
+        "Muhlacker",
+        "Mühlacker, Baden-Württemberg",
+        "Mühlacker, Germany"
+      ],
+      "sources": [
+        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/",
+        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/stadtteile/muehlacker-duerrmenz.php",
+        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/stadtteile/lienzingen.php",
+        "https://www.muehlacker.de/stadt/rathaus-politik/stadtportrait/geschichte.php",
+        "https://www.muehlacker.de/stadt/bildung-freizeit/freizeit-tourismus/loeffelstelz.php",
+        "https://commons.wikimedia.org/wiki/File:D%C3%BCrrmenz_Enzstra%C3%9Fe.jpg"
+      ],
+      "editorial_notes": "Große Kreisstadt und größter Ort im Enzkreis, historisch gewachsene Stadt im Enztal mit den Ortsteilen Dürrmenz, Lienzingen, Enzberg, Lomersheim, Mühlhausen und Großglattbach. Dürrmenz ist 779 als Turmenz belegt, Mühlacker 1292; Bahnanschlüsse 1853 und 1863 förderten den Ausbau zur Industriestadt. 1930 wurden Dürrmenz-Mühlacker zur Stadt erhoben. Markant sind der Rundfunksender, die Burgruine Löffelstelz in Dürrmenz, die Enz und Lienzingens alter Dorfkern mit Fachwerk, historischen Scheunenhöfen und Frauenkirche. Zentrum/Map framing: 48.9472, 8.8358, zoom 16. Hero photo: Dürrmenz Enzstraße.jpg, Ikar.us, Wikimedia Commons, CC BY 3.0 Germany; Bild zeigt Enzstraße, Felswand, Sendeturm und Löffelstelz-Ruine. Fakten und Bildquelle siehe städtische Seiten und Commons file page."
     }
   ],
   "version": 1301
