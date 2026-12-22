@@ -1,5 +1,5 @@
 {
-  "registry_version": 1329,
+  "registry_version": 1330,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -62033,6 +62033,58 @@
         "https://commons.wikimedia.org/wiki/File:Mannheim_-_Mannheimer_Wasserturm.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace na soutoku Rýna a Neckaru. Friedrich IV. položil 17. 3. 1606 základní kámen pevnosti Friedrichsburg a plánovaného města; městská privilegia následovala 1607. Charakteristická pravoúhlá síť městských bloků Quadrate tvoří 144 čtverců. V 18. století bylo Mannheim rezidencí falckých kurfiřtů a významným hudebním a vědeckým dvorem. Mannheimský barokní zámek: stavba zahájena 1720 kurfiřtem Carlem Philippem. Vodárenská věž na Friedrichsplatz byla dokončena 1889, vysoká 60 m, městský symbol. Karl Drais zde představil ranou podobu jízdního kola 1817; Carl Benz automobil 1886. Reprezentativní mapový bod historického centra/Friedrichsplatz 49.4875,8.4660, zoom 16. Hero fotografie Mannheim - Mannheimer Wasserturm.jpg; autor Fred Romero, Wikimedia Commons, CC BY 2.0; ověřená stránka souboru a licence. Zdroje: Mannheim.de městská chronika a Wasserturm; Visit Mannheim Quadratestadt; Schloss Mannheim; Germany Travel; Wikimedia Commons."
+    },
+    {
+      "id": "de-heidelberg",
+      "name": "Heidelberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/heidelberg",
+      "source_file": "seo-pages/places/germany/heidelberg.js",
+      "coordinates": {
+        "lat": 49.4106,
+        "lon": 8.7063
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heidelberg",
+        "de": "Heidelberg",
+        "en": "Heidelberg",
+        "es": "Heidelberg",
+        "fr": "Heidelberg",
+        "it": "Heidelberg",
+        "nl": "Heidelberg"
+      },
+      "aliases": [
+        "Heidelberg",
+        "Heidelberg, Baden-Württemberg",
+        "Heidelberg, Germany"
+      ],
+      "sources": [
+        "https://www.heidelberg.de/english/Home/Life/The%20City.html",
+        "https://www.heidelberg.de/site/Heidelberg2021/node/412676/history.html",
+        "https://www.uni-heidelberg.de/en/university/history",
+        "https://www.schloss-heidelberg.de/en/castle",
+        "https://www.tourism-heidelberg.com/destination/history/index_eng.html",
+        "https://commons.wikimedia.org/wiki/File:View_from_schloss_heidelberg.jpg"
+      ],
+      "editorial_notes": "Samostatné univerzitní město v Bádensku-Württembersku, obklopené zalesněnými svahy údolí Neckaru. Heidelberg je písemně doložen 1196; město a hrad se rozvíjely ve 13. století, hrad byl rezidencí falckých kurfiřtů. Ruprecht I. založil univerzitu 1386, nejstarší v dnešním Německu. Po válkách konce 17. století byla historická zástavba obnovena barokně; hradní zřícenina nad Neckarem se stala symbolem romantismu. Výrazné body: Schloss Heidelberg, Alte Brücke, Altstadt/Heiliggeistkirche. Mapový bod 49.4106, 8.7063, zoom 16, vystředěný na Staré město a Starý most. Hero image View from schloss heidelberg.jpg, autor Harshiitart, Wikimedia Commons, CC BY-SA 4.0. Zdroje město Heidelberg, Heidelberg University, Schloss Heidelberg, Heidelberg Tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1764; seven-language city landing page"
     }
   ],
   "version": 1303
