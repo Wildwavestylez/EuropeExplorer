@@ -1,5 +1,5 @@
 {
-  "registry_version": 1336,
+  "registry_version": 1337,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22T17:59:31.780Z",
   "supported_languages": [
@@ -62398,6 +62398,52 @@
         "https://commons.wikimedia.org/wiki/File:Bensheim,_Marktplatz_und_Blick_zur_Kirche_St._Georg.jpg"
       ],
       "editorial_notes": "Největší město Landkreis Bergstraße, Hessen, globální discovery destinace. Bensheim je doložen v Lorscher Codexu roku 765 jako Basinsheim, císař Otto I. udělil tržní právo 956. Historické centrum kolem Marktplatz, hrázděné domy, historické Adelshöfe a Pfarrkirche St. Georg. Bergstraße patří k nejteplejším vinařským oblastem Německa; římské stopy zahrnují Villa rustica ve vinici směrem k Heppenheimu. Nad čtvrtí Auerbach stojí hradní zřícenina Schloss Auerbach, pravděpodobně z 13. století, postavená hrabaty z Katzenelnbogen; po zničení 1674 zůstala ruina s výhledy na Rýnskou nížinu. Staatspark Fürstenlager romantický historický park s prameny. Mapový bod Marktplatz 49.68095,8.622631, zoom 16. Hero fotografie Marktplatz s kostelem St. Georg, Dguendel, Wikimedia Commons CC BY 4.0. Zdroje: Stadt Bensheim Stadtgeschichte a Stadtporträt; Staatliche Schlösser und Gärten Hessen Schloss Auerbach; Hessen Tourismus; Wikimedia Commons soubor a licence."
+    }
+    ,{
+      "id": "de-darmstadt",
+      "name": "Darmstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/darmstadt",
+      "source_file": "seo-pages/places/germany/darmstadt.js",
+      "coordinates": {
+        "lat": 49.8728,
+        "lon": 8.6512
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Darmstadt",
+        "de": "Darmstadt",
+        "en": "Darmstadt",
+        "es": "Darmstadt",
+        "fr": "Darmstadt",
+        "it": "Darmstadt",
+        "nl": "Darmstadt"
+      },
+      "created_from": "seo_sequence_1775",
+      "sources": [
+        "https://whc.unesco.org/en/list/1614/",
+        "https://www.darmstadt-tourismus.de/en/visit/mathildenhoehe-darmstadt.html",
+        "https://www.darmstadt-tourismus.de/en/visit/darmstadt-is-culture.html",
+        "https://www.darmstadt.de/kultur/mathildenhoehe-darmstadt",
+        "https://commons.wikimedia.org/wiki/File:Mathildenh%C3%B6he,_Darmstadt.jpg"
+      ],
+      "editorial_notes": "Darmstadt, samostatné statutární město v Hesensku, globální SEO destinace. Mathildenhöhe: uměleckou kolonii založil velkovévoda Ernst Ludwig roku 1899; čtyři výstavy 1901, 1904, 1908 a 1914; soubor zahrnuje Hochzeitsturm, výstavní budovu, muzeum Künstlerkolonie, Platanenhain a umělecké domy; UNESCO World Heritage od roku 2021. Residenzschloss připomíná dvorskou minulost, Darmstadt je dnes známé jako Wissenschaftsstadt; Waldspirale navrhl Friedensreich Hundertwasser. Mapový bod centrum 49.8728, 8.6512, zoom 16. Hero fotografie Mathildenhöhe, Hochzeitsturm a Russische Kapelle, Gerda Arendt, Wikimedia Commons CC0 1.0. Zdroje: UNESCO WHC; Darmstadt Tourismus; Stadt Darmstadt; Wikimedia Commons soubor a licence."
     }
   ],
   "version": 1304
