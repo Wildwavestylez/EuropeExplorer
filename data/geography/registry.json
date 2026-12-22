@@ -1,5 +1,5 @@
 {
-  "registry_version": 1386,
+  "registry_version": 1387,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -58682,6 +58682,58 @@
         "https://commons.wikimedia.org/wiki/File:Wasserschloss_Bad_Rappenau.jpg"
       ],
       "editorial_notes": "Samostatná lázeňská městská destinace v Landkreis Heilbronn, Bádensko-Württembersko, globální discovery scope. Georg Christian Henrich Rosentritt objevil roku 1822 bohaté ložisko soli pod městem; následovala výstavba solivaru a rozvoj lázeňství. Sophie-Luisen-Bad otevřely roku 1834 jako první solné lázně v tehdejším velkovévodství Bádenském; titul Bad získalo město 1. října 1930. Solivar fungoval do roku 1972. Wasserschloss vznikl roku 1601 na místě staršího hradu z iniciativy Eberharda von Gemmingen; dnes slouží kultuře. Salinenpark, Kurpark a Schlosspark tvoří přibližně 29hektarové zelené lázeňské zázemí. Hero dominanta: Wasserschloss; fotografie Wikimedia Commons File:Wasserschloss Bad Rappenau.jpg, autor Triplec85, CC0 1.0. Mapový bod u zámku 49.2389,9.0968, zoom 17. Zdroje: Stadt Bad Rappenau – Wasserschloss, Kurgeschichte, Touristen; Wikimedia Commons."
+    },
+    {
+      "id": "de-heilbronn",
+      "name": "Heilbronn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/heilbronn",
+      "source_file": "seo-pages/places/germany/heilbronn.js",
+      "coordinates": {
+        "lat": 49.1402,
+        "lon": 9.2186
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heilbronn",
+        "de": "Heilbronn",
+        "en": "Heilbronn",
+        "es": "Heilbronn",
+        "fr": "Heilbronn",
+        "it": "Heilbronn",
+        "nl": "Heilbronn"
+      },
+      "aliases": [
+        "Heilbronn, Baden-Württemberg",
+        "Heilbronn, Germany",
+        "Stadt Heilbronn",
+        "Heilbronn am Neckar"
+      ],
+      "sources": [
+        "https://www.heilbronn.de/leben/heilbronn-entdecken/stadtgeschichte.html",
+        "https://www.heilbronn.de/leben/heilbronn-entdecken/sehenswuerdigkeiten/kilianskirche.html",
+        "https://www.heilbronn.de/tourismus/kultur/sehenswertes/rathaus-heilbronn-und-ehrenhalle.html",
+        "https://www.heilbronn.de/tourismus/kultur/sehenswertes/kaethchenhaus.html",
+        "https://www.germany.travel/en/cities-culture/heilbronn.html",
+        "https://commons.wikimedia.org/wiki/File:Heilbronn_Kilian_Church_01082010.JPG"
+      ],
+      "editorial_notes": "Samostatná městská destinace a centrum Landkreis Heilbronn v Bádensku-Württembersku, globální discovery scope. Heilbronn je doložen roku 741; jméno odkazuje na pramen, kolem něhož vznikl franský královský dvorec. Rudolf I. udělil městu práva roku 1281; roku 1333 získalo privilegium upravovat tok Neckaru a zřídit přístav. Kilianskirche: nejstarší části ze 13. století, osmiboká věž Hanse Schweinera dokončena 1529, raně renesanční prvky; pozdně gotický oltář Hanse Seyfera. Rathaus: gotická stavba kolem 1417, renesanční fasáda z konce 16. století, astronomické hodiny z 1579/80; část radnice byla po zničení za druhé světové války obnovena 1950–1953. Käthchenhaus je gotický měšťanský dům ze 14. století, jméno získal podle dramatu Heinricha von Kleista. Město zničeno bombardováním 4. 12. 1944 a poválečně obnoveno. Reprezentativní bod: Marktplatz/Kilianskirche 49.1402,9.2186, zoom 17. Hero fotografie: Heilbronn Kilian Church 01082010.JPG, autor Zonk43, public domain dedication. Zdroje: Stadt Heilbronn Stadtgeschichte, Kilianskirche, Rathaus, Käthchenhaus; Germany Travel; Wikimedia Commons."
     }
   ],
   "version": 1287
