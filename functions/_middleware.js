@@ -111,7 +111,7 @@ export async function onRequest(context) {
   const hasControl = html.includes('src="/umami-control.js"')
   let additions = ''
 
-  // Travelpayouts Drive is injected once into every HTML page, including static SEO pages.
+  // Inject Travelpayouts Drive once across HTML responses, including generated static SEO pages.
   if (!html.includes('https://emrld.ltd/NjIyNzc1.js?t=622775')) additions += TRAVELPAYOUTS_DRIVE_SCRIPT
 
   // Load the preference helper before Umami's deferred tracker.
