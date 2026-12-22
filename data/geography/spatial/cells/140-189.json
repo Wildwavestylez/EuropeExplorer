@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-alsfeld",
+      "name": "Alsfeld",
+      "route": "/places/germany/alsfeld",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7518,
+        "lon": 9.2701
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alsfeld",
+        "de": "Alsfeld",
+        "en": "Alsfeld",
+        "es": "Alsfeld",
+        "fr": "Alsfeld",
+        "it": "Alsfeld",
+        "nl": "Alsfeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-alzenau",
       "name": "Alzenau",
       "route": "/places/germany/alzenau",
