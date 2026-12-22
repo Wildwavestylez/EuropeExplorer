@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-baden-baden",
+      "name": "Baden-Baden",
+      "route": "/places/germany/baden-baden",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7596,
+        "lon": 8.2397
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baden-Baden",
+        "de": "Baden-Baden",
+        "en": "Baden-Baden",
+        "es": "Baden-Baden",
+        "fr": "Baden-Baden",
+        "it": "Baden-Baden",
+        "nl": "Baden-Baden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-balingen",
       "name": "Balingen",
       "route": "/places/germany/balingen",
