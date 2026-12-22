@@ -1,5 +1,5 @@
 {
-  "registry_version": 1327,
+  "registry_version": 1328,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61931,7 +61931,57 @@
       ],
       "created_from": "seo_sequence_1759",
       "editorial_notes": "Samostatné lázeňské město Baden-Württemberg na západním okraji Černého lesa. Římské osídlení Aquae využívalo zdejší termální prameny; pozůstatky římských lázní se nacházejí pod Friedrichsbadem. V 19. století město získalo mezinárodní věhlas jako „letní metropole Evropy“, oblíbená aristokracií, umělci a intelektuály. Reprezentativní lázeňská krajina zahrnuje Kurhaus a kasino, Trinkhalle, historické lázně a Lichtentaler Allee podél řeky Oos. Od roku 2021 je součástí transnacionální sériové památky UNESCO Great Spa Towns of Europe (11 měst, 7 států). Souřadnice mapového bodu historického centra/Kurhausu 48.7596,8.2397; zoom 16. Hero fotografie Kurhaus Baden-Baden-26-2021-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.baden-baden.com/en/the-city ; https://www.baden-baden.com/en/unesco-world-heritage ; https://www.greatspatownsofeurope.eu/the-great-spa-towns/creating-a-world-heritage-site/baden-baden/ ; https://www.germany.travel/en/cities-culture/baden-baden.html ; https://commons.wikimedia.org/wiki/File:Baden-Baden-Kurhaus-26-2021-gje.jpg"
+    },
+    {
+      "id": "de-nagold",
+      "name": "Nagold",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/nagold",
+      "source_file": "seo-pages/places/germany/nagold.js",
+      "coordinates": {
+        "lat": 48.551878,
+        "lon": 8.722729
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nagold",
+        "de": "Nagold",
+        "en": "Nagold",
+        "es": "Nagold",
+        "fr": "Nagold",
+        "it": "Nagold",
+        "nl": "Nagold"
+      },
+      "aliases": [
+        "Nagold",
+        "Nagold, Baden-Württemberg",
+        "Nagold, Germany"
+      ],
+      "created_from": "seo_sequence_1761",
+      "sources": [
+        "https://www.nagold.de/willkommen/Unsere-Stadt/Stadtgeschichte",
+        "https://www.nagold.de/de/Freizeit-Tourismus/Nagold-entdecken",
+        "https://www.nagold.de/Burgruine",
+        "https://commons.wikimedia.org/wiki/File:Landappbw_477469_1817_Marktstra%C3%9Fe_Nagold.jpg"
+      ],
+      "editorial_notes": "Významné město Landkreis Calw v údolí řeky Nagold na přechodu severního Schwarzwaldu a Heckengäu. Nagold je písemně doložen roku 786 jako villa nagaltuna. Archeologické stopy na Schlossbergu a keltský knížecí mohylník Heidenbühl dokládají starší osídlení. Hrad Hohennagold se rozvíjel od 11. století; město a hrad přešly roku 1363 k Württembersku. Pevnost byla zničena roku 1645 během třicetileté války a její rozsáhlé ruiny dodnes dominují městu a nabízejí výhled na Schwarzwald i Švábskou Albu. Centrum charakterizují hrázděná Marktstraße, Alter Turm, Remigiuskirche, řeka Nagold a Stadtpark Kleb. Mapové souřadnice historického centra 48.551878, 8.722729, zoom 16. Hero fotografie Marktstraße Nagold, Martin Hahn, Wikimedia Commons, CC0. Zdroje: město Nagold – Stadtgeschichte, Nagold entdecken, Burgruine Hohennagold; Wikimedia Commons."
     }
   ],
-  "version": 1302
+  "version": 1303
 }
