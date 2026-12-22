@@ -5,7 +5,7 @@ const SLUG='/places/germany/ehingen-donau'
 const DESTINATION_ID='de-ehingen-donau'
 const CENTER={lat:'48.2834',lon:'9.7275',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ehingen_%28Donau%29.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Ehingen_(Donau).jpg',author:'Dr. Eugen Lehle',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
+const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/7/72/Ehingen_%28Donau%29.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Ehingen_(Donau).jpg',author:'Dr. Eugen Lehle',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
