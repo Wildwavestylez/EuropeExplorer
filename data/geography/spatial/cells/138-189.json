@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bietigheim-bissingen",
+      "name": "Bietigheim-Bissingen",
+      "route": "/places/germany/bietigheim-bissingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.95929,
+        "lon": 9.12567
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bietigheim-Bissingen",
+        "de": "Bietigheim-Bissingen",
+        "en": "Bietigheim-Bissingen",
+        "es": "Bietigheim-Bissingen",
+        "fr": "Bietigheim-Bissingen",
+        "it": "Bietigheim-Bissingen",
+        "nl": "Bietigheim-Bissingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-boeblingen",
       "name": "Böblingen",
       "route": "/places/germany/boeblingen",
