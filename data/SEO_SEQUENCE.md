@@ -1811,7 +1811,7 @@ První společně potvrzené destinace v pořadí výroby:
 1804. Eschborn – významné město Main-Taunus-Kreis v bezprostředním zázemí Frankfurtu, moderní obchodní a kancelářské centrum s městskými parky a dobrou dopravní dostupností — HOTOVO
 1805. Kelkheim (Taunus) – významné město Main-Taunus-Kreis s historickými částmi, klášterem Kelkheim-Münster, zeleným okolím a přístupem do přírody Taunusu — PSČ
 1806. Wiesbaden – samostatné statutární město a hlavní město Hesenska, významné lázeňské centrum s Kurhausem, historickým centrem, Nerobergem a reprezentativní architekturou — HOTOVO
-1807. Gießen – Universitätsstadt, Kreisstadt a Stadt mit Sonderstatus im Regierungsbezirk Gießen, významné univerzitní a regionální centrum s Mathematikum, historickým jádrem a polohou na řece Lahn
+1807. Gießen – Universitätsstadt, Kreisstadt a Stadt mit Sonderstatus im Regierungsbezirk Gießen, významné univerzitní a regionální centrum s Mathematikum, historickým jádrem a polohou na řece Lahn — HOTOVO
 1808. Pohlheim – druhé největší město Landkreis Gießen, známé jako Limesstadt díky stopám římského Limes UNESCO, historickým místním částem a zelenému okolí
 1809. Lich – třetí největší město Landkreis Gießen, historické centrum s hrázděnými domy, zámkem Lich, klášterem Arnsburg a malebnou krajinou Gießener Land — PSČ
 1810. Wetzlar – Kreisstadt a Stadt mit Sonderstatus Lahn-Dill-Kreis, historické město na řece Lahn s malebným hrázděným starým městem, dómem, Alte Lahnbrücke a průmyslovou i optickou tradicí
