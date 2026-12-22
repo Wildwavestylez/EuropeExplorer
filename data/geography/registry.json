@@ -1,5 +1,5 @@
 {
-  "registry_version": 1292,
+  "registry_version": 1293,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59566,6 +59566,57 @@
         "https://commons.wikimedia.org/wiki/File:Ulmer_M%C3%BCnster-M%C3%BCnsterplatz.jpg"
       ],
       "editorial_notes": "Kreisfreie Stadt in Baden-Württemberg, historische Freie Reichsstadt an der Donau, gegenüber dem bayerischen Neu-Ulm. Erste erhaltene Erwähnung 854 in einer Urkunde Ludwigs des Deutschen zur Königspfalz Hulma. Mittelalterliches Handelszentrum, Münster-Grundstein 1377; Bürger finanzierten den gotischen Bau wesentlich selbst. Baupause ab 1543, Wiederaufnahme im 19. Jahrhundert, Hauptturm 1890 vollendet, 161,53 m, höchste Kirchturmspitze weltweit. Münsterplatz mit historischem Rathaus und moderner Stadthaus-Architektur. Fischerviertel und Gerberviertel mit Fachwerk, Gassen, Brücken und Wasserläufen der Blau, Häuser teils am Wasser; Schiefes Haus bekanntes Wahrzeichen. Map centre Münsterplatz/Ulmer Münster 48.3985,9.9915, zoom 17. Hero photo Ulmer Münster-Münsterplatz.jpg, Martin Kraft, Wikimedia Commons, CC BY-SA 3.0. Quellen Stadt Ulm Stadtgeschichte, Tourismus Ulm/Neu-Ulm Münster, Fischerviertel und Besuchsinformationen; Wikimedia Commons Bildseite."
+    },
+    {
+      "id": "de-ehingen-donau",
+      "name": "Ehingen (Donau)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ehingen-donau",
+      "source_file": "seo-pages/places/germany/ehingen-donau.js",
+      "coordinates": {
+        "lat": 48.2834,
+        "lon": 9.7275
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ehingen (Donau)",
+        "de": "Ehingen (Donau)",
+        "en": "Ehingen (Danube)",
+        "es": "Ehingen (Danubio)",
+        "fr": "Ehingen (Danube)",
+        "it": "Ehingen (Danubio)",
+        "nl": "Ehingen (Donau)"
+      },
+      "aliases": [
+        "Ehingen",
+        "Ehingen an der Donau",
+        "Ehingen (Donau), Baden-Württemberg",
+        "Ehingen, Germany"
+      ],
+      "sources": [
+        "https://www.ehingen.de/kultur-freizeit/galerien-museen-stadtgeschichte/stadtgeschichte",
+        "https://www.ehingen.de/stadt-buerger/unsere-stadt/anreise-stadtplan",
+        "https://www.deutsche-donau.de/staedte-orte/ehingen-donau/",
+        "https://www.oberschwaben-tourismus.de/attraktionen/stadtpfarrkirche-st.-blasius-913bddae18",
+        "https://commons.wikimedia.org/wiki/File:Ehingen_(Donau).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Große Kreisstadt v Alb-Donau-Kreis v Bádensku-Württembersku, na Dunaji a Schmiechu při okraji Schwäbische Alb. Název Ehinga bezpečně doložen 961, městem 1267; hrabata z Bergu podpořila rozvoj. Město má odlišné Oberstadt a Unterstadt; hradby rozšířeny do 1343. Po habsburském období (od 1343) přešlo 1805 k Württembersku. V 17. století sídlo švábských rakouských zemských stavů; Landhaus, Ritterhaus z 1692. Tři charakteristické barokní věže: St. Blasius, Liebfrauenkirche, Herz-Jesu/Konviktskirche. St. Blasius má části ze 14. století, barokní přestavba 1738 a chorový interiér 1763–66; požár 1749 zničil asi 100 budov. Místní řemesla: sukno, tkalcovství, koželužství. Dnes historické centrum, Donau-Radweg, Groggensee Stadtgarten a regionální pivní kultura. Mapový bod Marktplatz/St. Blasius 48.2834,9.7275 zoom 16. Hero panorama Ehingen (Donau).jpg, Dr. Eugen Lehle, Wikimedia Commons, CC BY-SA 3.0. Sources: city official Stadtgeschichte; Deutsche Donau tourism; Oberschwaben tourism St. Blasius; Commons image page."
     }
   ],
   "version": 1293

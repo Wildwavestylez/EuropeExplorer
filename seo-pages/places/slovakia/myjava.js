@@ -1,6 +1,0 @@
-import page from "../../_data/myjava-page.json" with { type: "json" };
-import { renderSlovakiaCityPage } from "../../_lib/slovakia-city-page.js";
-
-export async function onRequestGet({ params }) {
-  return renderSlovakiaCityPage({ params, page });
-}

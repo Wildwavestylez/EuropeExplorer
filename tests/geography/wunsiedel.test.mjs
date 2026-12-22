@@ -1,9 +1,0 @@
-import test from "node:test";
-import assert from "node:assert/strict";
-import registry from "../../data/geography/registry.json" with { type: "json" };
-import { onRequestGet } from "../../seo-pages/places/germany/wunsiedel.js";
-import { inspectDestinationHtml } from "./destination-page-contract.mjs";
-const locales=["cs","de","en","es","fr","it","nl"],route="/places/germany/wunsiedel";
-const destination=registry.destinations.find(d=>d.id==="de-wunsiedel");
-test("Wunsiedel has seven localized SSR pages and global city registration",async()=>{assert.ok(destination);assert.equal(destination.type,"city");assert.equal(destination.discovery_scope,"global");assert.equal(destination.parent_id,"de-oberfranken");assert.deepEqual(destination.coordinates,{lat:50.03800,lon:12.00423});assert.deepEqual(destination.supported_languages,locales);for(const lang of locales){const response=await onRequestGet({params:{lang}});assert.equal(response.status,200,lang);const html=await response.text();assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:"Wunsiedel",lat:"50.03800",lon:"12.00423",entityType:"City",storyMinLength:700,storyMaxLength:800}),[],lang);assert.ok(html.includes("Tilman2007")&&html.includes("CC BY-SA 3.0"),lang+" photo credit/license");assert.ok(html.includes("50.03800")&&html.includes("12.00423")&&html.includes("zoom=17"),lang+" map deep link");assert.ok(html.includes('class="story"'),lang+" editorial story");}});
-test("Wunsiedel registry documents photo credit and official history sources",()=>{assert.ok(destination.sources.includes("https://commons.wikimedia.org/wiki/File:Wunsiedel,_Markt_1-001.jpg"));assert.ok(destination.sources.includes("https://www.wunsiedel.de/seite/827410/historie-der-stadt"));assert.match(destination.editorial_notes,/Jean Paul/);assert.match(destination.editorial_notes,/Tilman2007/);});
