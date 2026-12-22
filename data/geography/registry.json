@@ -1,5 +1,5 @@
 {
-  "registry_version": 1319,
+  "registry_version": 1320,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61442,6 +61442,50 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-bruchsal",
+      "name": "Bruchsal",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bruchsal",
+      "source_file": "seo-pages/places/germany/bruchsal.js",
+      "coordinates": {
+        "lat": 49.1242,
+        "lon": 8.5984
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bruchsal",
+        "de": "Bruchsal",
+        "en": "Bruchsal",
+        "es": "Bruchsal",
+        "fr": "Bruchsal",
+        "it": "Bruchsal",
+        "nl": "Bruchsal"
+      },
+      "aliases": [
+        "Bruchsal",
+        "Bruchsal, Baden-Württemberg",
+        "Bruchsal, Germany"
+      ],
+      "created_from": "seo_sequence_1748",
+      "editorial_notes": "Kreisstadt Landkreis Karlsruhe, größte město okresu. Leží na západním okraji Kraichgau na přechodu pahorkatiny do Rýnské nížiny, asi 20 km severně od Karlsruhe. Kernstadt doložena jako Bruohsella roku 976; městské části Heidelsheim a Helmsheim jsou doloženy už v letech 769/770. Zámek Bruchsal: základní kámen položen 1722 knížecím biskupem Damianem Hugem von Schönborn; architekt Balthasar Neumann navrhl monumentální schodiště, interiéry dostaly rokokovou výzdobu v 50. letech 18. století. Rezidence byla centrem vlády speyerských knížecích biskupů asi 80 let. Bombardování 1. 3. 1945 zničilo velkou část města a poškodilo zámek; rozhodnutí o obnově v 50. letech, znovuotevření 28. 2. 1975. Dnes zámek hostí Städtisches Museum a Deutsches Musikautomaten-Museum. Bruchsal je také známý chřestem a kulturním životem. Reprezentativní mapový bod historického centra/zámku: 49.1242, 8.5984, zoom 16. Hero fotografie Schloss Bruchsal.jpg, Martin Kraft, Wikimedia Commons, CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Schloss_Bruchsal.jpg. Zdroje: https://www.bruchsal.de/informieren/stadt-bruchsal/die%2Bstadt%2Bbruchsal ; https://www.bruchsal.de/erleben/kultur/stadtarchiv/Zeittafel%20zur%20Bruchsaler%20Geschichte ; https://www.schloss-bruchsal.de/en ; https://www.schloss-bruchsal.de/en/visitor-experience/palace-garden/ ; https://www.bruchsal.de/-/dienstleistungen/schloss-bruchsal/vbid3339."
     }
   ],
   "version": 1300
