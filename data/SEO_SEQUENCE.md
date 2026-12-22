@@ -1713,7 +1713,7 @@ První společně potvrzené destinace v pořadí výroby:
 1706. Wangen im Allgäu – druhé největší město okresu, mimořádně zachovalé historické centrum někdejší svobodné říšské městské obce a významné regionální sídlo Westallgäu — HOTOVO
 1707. Weingarten – třetí největší město okresu, významné kulturní a historické centrum s barokní bazilikou sv. Martina, jednou z největších barokních kostelních staveb v Německu — PSČ
 1708. Reutlingen – Kreisstadt Landkreis Reutlingen, největší město regionu a významné historické i hospodářské centrum na úpatí Švábské Alby s dochovaným starým městem a charakteristickou Achalmou — HOTOVO
-1709. Metzingen – druhé největší město okresu, historické město na Ermsu známé mezinárodním outletovým centrem, vinařskou tradicí a okolní krajinou podhůří Alby
+1709. Metzingen – druhé největší město okresu, historické město na Ermsu známé mezinárodním outletovým centrem, vinařskou tradicí a okolní krajinou podhůří Alby — HOTOVO
 1710. Pfullingen – třetí největší město okresu, historické sídlo pod Švábskou Albou s klášterními kořeny, kulturními památkami a přístupem k přírodní krajině Echaztal — PSČ
 1711. Sigmaringen – Kreisstadt Landkreis Sigmaringen, historické město na Dunaji s výrazným zámkem Hohenzollernů, starým centrem a významnou správní i kulturní funkcí
 1712. Bad Saulgau – největší město Landkreis Sigmaringen, tradiční lázeňské a regionální centrum s historickým jádrem, termálními lázněmi a kulturním dědictvím Horního Švábska
