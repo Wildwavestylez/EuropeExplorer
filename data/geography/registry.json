@@ -1,5 +1,5 @@
 {
-  "registry_version": 1390,
+  "registry_version": 1391,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -58891,7 +58891,61 @@
       ],
       "editorial_notes": "Kreisstadt des Hohenlohekreises im Kochertal. Erste urkundliche Erwähnung um 1098, mittelalterlicher Marktort mit wechselnden Ganerben und Herrschaftsrechten. Schloss Bartenau wurde 1679–1691 anstelle einer Wasserburg als Residenz der Hohenlohe-Künzelsau errichtet; heute Schlossgymnasium mit Internat, Innenbesichtigung nicht möglich. Johanneskirche spät-11. Jh. mit Kanzel Leonhard Kern (1617) und Werken der Familie Sommer. Historische Altstadt, Altes Rathaus, Stadtmuseum im ehemaligen Patrizierhaus, Kulturangebote der Würth-Museen im Ortsteil Gaisbach, Carmen Würth Forum, Kocher-Jagst-Radweg und Standseilbahn mit Aussicht. Repräsentativer Map-Punkt 49.2793,9.6915, zoom 17. Hauptbild Schloss Bartenau: Landappbw 174404, EBIK08, CC0 1.0, verifiziert via Wikimedia Commons/LEO-BW. Quellen: Stadt Künzelsau, Hohenlohekreis, Touristikgemeinschaft Hohenlohe.",
       "created_from": "SEO_SEQUENCE item 1677; seven-language city landing page"
+    },
+    {
+      "id": "de-oehringen",
+      "name": "Öhringen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oehringen",
+      "source_file": "seo-pages/places/germany/oehringen.js",
+      "coordinates": {
+        "lat": 49.199899,
+        "lon": 9.502973
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Öhringen",
+        "de": "Öhringen",
+        "en": "Öhringen",
+        "es": "Öhringen",
+        "fr": "Öhringen",
+        "it": "Öhringen",
+        "nl": "Öhringen"
+      },
+      "aliases": [
+        "Öhringen",
+        "Oehringen",
+        "Öhringen, Hohenlohekreis",
+        "Öhringen, Baden-Württemberg",
+        "Öhringen, Germany"
+      ],
+      "sources": [
+        "https://www.hohenlohe.de/ort/oehringen-fba7d4ca53",
+        "https://www.hohenlohekreis.de/unser-kreis/portrait/staedte--gemeinden/oehringen",
+        "https://www.limesstrasse.de/deutsche-limes-strasse/limes-strasse/mitgliedsorte/oehringen/",
+        "https://www.hohenlohe.de/attraktion/stiftskirche-st.-peter-und-paul-114924689a",
+        "https://www.hohenlohe.de/attraktion/hofgarten-88bbffe832",
+        "https://commons.wikimedia.org/wiki/File:Castle_of_Oehringen_(5).jpg"
+      ],
+      "editorial_notes": "Größte Stadt und Mittelzentrum des Hohenlohekreises. Die römische Siedlung Vicus Aurelianus lag am UNESCO-Welterbe Obergermanisch-Raetischer Limes; im heutigen Stadtgebiet befanden sich zwei Kohortenkastelle. Der Name Oringowe ist in der Stiftungsurkunde des örtlichen Chorherrenstifts 1037 belegt. Öhringen wurde 1677 erstmals Residenz der Hohenlohe-Neuenstein; das Renaissance-Residenzschloss, begonnen 1611 und später erweitert, dient heute als Rathaus. Die spätgotische Stiftskirche St. Peter und Paul prägt mit ihren Türmen den Marktplatz; sie bewahrt Krypta, Grabmäler und einen Hochaltar um 1500. Der barocke Hofgarten wurde ab 1713 angelegt und später um englischen Landschaftspark und Hoftheater ergänzt. Die Landesgartenschau 2016 prägte die Grünflächen entlang der Ohrn. Repräsentativer Map-Punkt 49.199899,9.502973 im historischen Zentrum, zoom 17. Hauptbild Schloss Öhringen: Tournasol7/Krzysztof Golik, CC BY-SA 4.0, verifiziert via Wikimedia Commons. Quellen: Stadt Öhringen, Hohenlohekreis, Touristikgemeinschaft Hohenlohe und Deutsche Limesstraße.",
+      "created_from": "SEO_SEQUENCE item 1678; seven-language city landing page"
     }
   ],
-  "version": 1289
+  "version": 1290
 }
