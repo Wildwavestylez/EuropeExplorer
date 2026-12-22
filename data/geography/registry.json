@@ -1,5 +1,5 @@
 {
-  "registry_version": 1308,
+  "registry_version": 1309,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60546,6 +60546,58 @@
         "https://commons.wikimedia.org/wiki/File:Waldkirch_-_Kastelburg.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Waldkirch, druhé největší město Landkreis Emmendingen, global discovery scope. Reprezentativní mapový bod Marktplatz / historické centrum 48.0940,7.9610, zoom 17. Waldkirch má více než 200letou tradici mechanického varhanářství, vývoj z hodin s hudebními mechanismy a export varhan, orchestrionů i flašinetů do světa v 19. století. Kastelburg postavena cca 1250–1260 na kopci nad městem; věž nabízí výhled na Elztal a okolí. Elztalmuseum dokumentuje regionální dějiny a hudební automaty. Barokní Stiftskirche St. Margarethen od 1734, historický Marktplatz a týdenní trhy. Stadtrainsee, Schwarzwaldzoo, Kandel a Silbersteig Suggental jako přírodní/rekreační zajímavosti. Hero photo Waldkirch - Kastelburg.jpg, Wikimedia Commons, CC BY-SA 4.0 (ověřit konkrétního autora přímo na file page). Zdroje: Stadt Waldkirch Orgelstadt, Highlights, Waldkirch besuchen; Elztalmuseum; Breisgau-Burgen Kastelburg; Wikimedia Commons.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-konstanz",
+      "name": "Konstanz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/konstanz",
+      "source_file": "seo-pages/places/germany/konstanz.js",
+      "coordinates": {
+        "lat": 47.6603,
+        "lon": 9.175
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Konstanz",
+        "de": "Konstanz",
+        "en": "Konstanz",
+        "es": "Konstanz",
+        "fr": "Konstanz",
+        "it": "Konstanz",
+        "nl": "Konstanz"
+      },
+      "aliases": [
+        "Konstanz",
+        "Constance",
+        "Konstanz am Bodensee",
+        "Konstanz, Baden-Württemberg",
+        "Konstanz, Germany"
+      ],
+      "sources": [
+        "https://www.konstanz.de/leben%2Bin%2Bkonstanz/stadtportraet/stadtgeschichte",
+        "https://www.konstanz.de/imperia/",
+        "https://www.konstanz-info.com/erleben-entdecken/themenjahre/jahr-der-geschichte-2-0",
+        "https://commons.wikimedia.org/wiki/File:Konstanz_M%C3%BCnster.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Konstanz, Kreisstadt a největší město Landkreis Konstanz, global discovery scope. Mapový bod v historickém centru u Münsterplatz, 47.6603,9.1750, zoom 17. Římské opevněné sídlo na dnešním Münsterhügel; jméno Constantia. Od 6. století do 1827 biskupské sídlo. Kostnický koncil 1414–1418, volba Martina V. papežem 1417. Historické staré město a katedrála Münster. Přístavní socha Imperia od Petera Lenka z roku 1993, výška 9 m, významný symbol města. Hero photo Konstanz Münster.jpg, Wikimedia Commons, author Elektroll, CC0 1.0. Zdroje: Stadt Konstanz Stadtgeschichte, Imperia; Konstanz Info Geschichte; Wikimedia Commons file page.",
       "created_from": "city_landing_page"
     }
   ],
