@@ -51,3 +51,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Liptovská Mara
 - Demänovské jeskyně
 - Donovaly
+- Liptovský Hrádok
+- Chopok
