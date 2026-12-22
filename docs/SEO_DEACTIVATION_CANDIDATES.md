@@ -77,3 +77,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Nitriansky hrad (v rámci Nitry; samotná Nitra zůstává samostatnou SEO stránkou)
 - Hrad Modrý Kameň
 - Hrad Fiľakovo
+- Jeskyně Aggteleckého krasu a Slovenského krasu (jedna SEO stránka)
