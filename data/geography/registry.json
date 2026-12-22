@@ -1,7 +1,7 @@
 {
-  "registry_version": 1347,
+  "registry_version": 1348,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-22T20:20:00Z",
   "supported_languages": [
     "cs",
     "de",
@@ -63066,6 +63066,70 @@
       "editorial_summary": "Maintal: 1974 formed from Dörnigheim, Bischofsheim, Hochstadt and Wachenbuchen; four historic districts with old Fachwerk cores, Main river greenbelt, orchards and woodland between Frankfurt and Hanau. Dörnigheim first documented in 793; Hochstadt in 846; Wachenbuchen in 798.",
       "editorial_notes": "Stadt Maintal official sources describe formation on 1 July 1974 from Dörnigheim and the communities Bischofsheim, Hochstadt and Wachenbuchen; Dörnigheim recorded 793, Hochstadt 846, Wachenbuchen 798. Hochstadt has a preserved Fachwerk historic centre and former wine-growing tradition; Maintal lies north of the Main between Frankfurt and Hanau, with Main river recreation areas, orchards, fields and woodland. Representative point 50.1508,8.8331 near Hochstadt historic town centre, map zoom 14. Hero image: Maintal-Hochstadt Historisches Rathaus 20101028.jpg, Rudolf Stricker, Wikimedia Commons, Attribution-only reuse permission. Sources: Stadt Maintal history, information, Stadtportrait and 50th anniversary; KulturRegion FrankfurtRheinMain; Wikimedia Commons image page.",
       "source_notes": "Official Stadt Maintal history, Stadtportrait, information and anniversary pages; KulturRegion FrankfurtRheinMain. Photograph Rudolf Stricker, Wikimedia Commons, attribution-only reuse permission."
+    },
+    {
+      "id": "de-hanau",
+      "name": "Hanau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hanau",
+      "source_file": "seo-pages/places/germany/hanau.js",
+      "coordinates": {
+        "lat": 50.132,
+        "lon": 8.9167
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hanau",
+        "de": "Hanau",
+        "en": "Hanau",
+        "es": "Hanau",
+        "fr": "Hanau",
+        "it": "Hanau",
+        "nl": "Hanau"
+      },
+      "aliases": [
+        "Hanau, Hessen",
+        "Hanau, Germany",
+        "Brüder-Grimm-Stadt Hanau"
+      ],
+      "sources": [
+        "https://www.hanau.de/stadtentwicklung/geschichte/geschichtsdaten/index.html",
+        "https://www.hessen-tourismus.de/stadt-land/hessens-staedte/hanau",
+        "https://www.hanau.de/sehenswert/museen/historisches-museum-hanau-schloss-philippsruhe/index.html",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Philippsruhe,_Hanau.jpg"
+      ],
+      "official_sources": [
+        "https://www.hanau.de/stadtentwicklung/geschichte/geschichtsdaten/index.html",
+        "https://www.hessen-tourismus.de/stadt-land/hessens-staedte/hanau",
+        "https://www.hanau.de/sehenswert/museen/historisches-museum-hanau-schloss-philippsruhe/index.html"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Philippsruhe%2C_Hanau.jpg?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Schloss_Philippsruhe,_Hanau.jpg",
+        "author": "Frank Weih",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "created_from": "seo_sequence_1790",
+      "editorial_summary": "Hanau: town first documented in 1143 around the moated castle Hagenowe, city and market rights 1303; New Hanau founded in 1597 for Calvinist refugees, bringing merchants and goldsmiths; birthplace of Jacob and Wilhelm Grimm and start of German Fairy Tale Route; Baroque Schloss Philippsruhe begun 1701, now home to Historical Museum and GrimmsMärchenReich.",
+      "editorial_notes": "Hanau is a city in Hesse and Main-Kinzig area, representative point near market square/Grimm monument 50.1320,8.9167, zoom 16. First documented 1143 in connection with Wasserburg Hagenowe; market and town rights 1303. In 1597 Philipp Ludwig II permitted Calvinist refugees from France and Spanish Netherlands to found Neu-Hanau, bringing trade, crafts and goldsmithing. Birthplace of Jacob and Wilhelm Grimm; German Fairy Tale Route begins at Grimm monument on market square. Schloss Philippsruhe construction began 1701, finished early 18th century; currently Historical Museum and GrimmsMärchenReich. City centre heavily destroyed in 1945 bombing. Hero photo: Schloss Philippsruhe, Hanau.jpg, Frank Weih, Wikimedia Commons CC BY-SA 4.0. Sources: Stadt Hanau official history timeline, Hessen Tourismus city guide, Hanau Historical Museum, Commons image file.",
+      "source_notes": "Official Stadt Hanau history, Hessen Tourismus and Hanau Historical Museum; photo Frank Weih, Wikimedia Commons CC BY-SA 4.0."
     }
   ],
   "version": 1308
