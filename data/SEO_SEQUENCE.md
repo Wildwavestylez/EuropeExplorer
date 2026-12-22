@@ -1773,7 +1773,7 @@ První společně potvrzené destinace v pořadí výroby:
 1766. Sinsheim – druhé největší město Rhein-Neckar-Kreis, známé technickým muzeem s rozsáhlou sbírkou letadel a automobilů a stadionem PreZero Arena — HOTOVO
 1767. Wiesloch – třetí největší město Rhein-Neckar-Kreis, historické město s centrem na obchodních trasách, vinařskou tradicí a významným regionálním zdravotnickým zázemím — PSČ
 1768. Mosbach – Kreisstadt a největší město Neckar-Odenwald-Kreis, historické hrázděné centrum s Palm’scher Haus, malebným tržištěm a polohou v údolí Neckaru — HOTOVO
-1769. Buchen (Odenwald) – druhé největší město Neckar-Odenwald-Kreis, historické centrum s hrázděnými domy, zámkem a blízkými krasovými jeskyněmi v Eberstadtu
+1769. Buchen (Odenwald) – druhé největší město Neckar-Odenwald-Kreis, historické centrum s hrázděnými domy, zámkem a blízkými krasovými jeskyněmi v Eberstadtu — HOTOVO
 1770. Walldürn – třetí největší město okresu, známé poutní bazilikou sv. Jiří, historickým centrem a polohou v oblasti Odenwaldu a Baulandu — PSČ
 1771. Hessen – spolková země ve středním Německu s metropolí Wiesbaden, finančním a dopravním centrem Frankfurt nad Mohanem, historickými městy, pohořím Taunus a krajinou Rýna, Mohanu a Wesery
 1772. Heppenheim – Kreisstadt Landkreis Bergstraße, historické město na úpatí Odenwaldu s malebným hrázděným centrem, tržištěm a hradem Starkenburg
