@@ -1,5 +1,5 @@
 {
-  "registry_version": 1391,
+  "registry_version": 1392,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -58945,7 +58945,59 @@
       ],
       "editorial_notes": "Größte Stadt und Mittelzentrum des Hohenlohekreises. Die römische Siedlung Vicus Aurelianus lag am UNESCO-Welterbe Obergermanisch-Raetischer Limes; im heutigen Stadtgebiet befanden sich zwei Kohortenkastelle. Der Name Oringowe ist in der Stiftungsurkunde des örtlichen Chorherrenstifts 1037 belegt. Öhringen wurde 1677 erstmals Residenz der Hohenlohe-Neuenstein; das Renaissance-Residenzschloss, begonnen 1611 und später erweitert, dient heute als Rathaus. Die spätgotische Stiftskirche St. Peter und Paul prägt mit ihren Türmen den Marktplatz; sie bewahrt Krypta, Grabmäler und einen Hochaltar um 1500. Der barocke Hofgarten wurde ab 1713 angelegt und später um englischen Landschaftspark und Hoftheater ergänzt. Die Landesgartenschau 2016 prägte die Grünflächen entlang der Ohrn. Repräsentativer Map-Punkt 49.199899,9.502973 im historischen Zentrum, zoom 17. Hauptbild Schloss Öhringen: Tournasol7/Krzysztof Golik, CC BY-SA 4.0, verifiziert via Wikimedia Commons. Quellen: Stadt Öhringen, Hohenlohekreis, Touristikgemeinschaft Hohenlohe und Deutsche Limesstraße.",
       "created_from": "SEO_SEQUENCE item 1678; seven-language city landing page"
+    },
+    {
+      "id": "de-tauberbischofsheim",
+      "name": "Tauberbischofsheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tauberbischofsheim",
+      "source_file": "seo-pages/places/germany/tauberbischofsheim.js",
+      "coordinates": {
+        "lat": 49.622756,
+        "lon": 9.663312
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tauberbischofsheim",
+        "de": "Tauberbischofsheim",
+        "en": "Tauberbischofsheim",
+        "es": "Tauberbischofsheim",
+        "fr": "Tauberbischofsheim",
+        "it": "Tauberbischofsheim",
+        "nl": "Tauberbischofsheim"
+      },
+      "aliases": [
+        "Tauberbischofsheim",
+        "Tauberbischofsheim, Main-Tauber-Kreis",
+        "Tauberbischofsheim, Baden-Württemberg",
+        "Tauberbischofsheim, Germany"
+      ],
+      "sources": [
+        "https://www.tauberbischofsheim.de/politik-und-verwaltung/stadtportrait/stadtgeschichte",
+        "https://www.tourismus-tauberbischofsheim.de/kunst--kultur/sehenswertes/sehenswuerdigkeiten",
+        "https://www.tourismus-tauberbischofsheim.de/kunst--kultur/sehenswertes/digitaler-rundgang-durch-die-historische-altstadt/kurmainzisches-schloss",
+        "https://www.main-tauber-kreis.de/Unser-Landkreis/Landkreisinformationen/St%C3%A4dte-und-Gemeinden/Stadt-Tauberbischofsheim.php",
+        "https://commons.wikimedia.org/wiki/File:Tauberbischofsheim_(2021).jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Main-Tauber-Kreises, historischer Ort im Taubertal und an der Romantischen Straße. Um 735 gründete Bonifatius hier ein Frauenkloster und setzte Lioba als erste Äbtissin ein; 836 ist Biscofesheim erstmals erwähnt. Zwischen 1237 und 1245 erhielt der Ort Stadtrecht, um 1278 begannen Kurmainzisches Schloss und Stadtbefestigung. Schlossanlage mit mittelalterlichem Türmersturm (Wahrzeichen), heute Tauberfränkisches Landschaftsmuseum. Altstadt mit fränkischen Fachwerkhäusern, neugotischem Rathaus am Marktplatz, St. Martin, Peterskapelle (1180) und Fachwerkdetails wie Liebler-Haus. Bekannt für Fechtzentrum/Olympiastützpunkt und regionale Weinlandschaft. Map point 49.622756,9.663312 im Marktplatz/Altstadt, zoom 17. Hauptbild Panorama vom Höhberg mit Stadtkirche St. Martin, Kurmainzischem Schloss und Rathaus: The.JaKu, CC BY-SA 4.0, verifiziert via Wikimedia Commons. Quellen: Stadt Tauberbischofsheim, Tourist-Information, Main-Tauber-Kreis, VRN und Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1680; seven-language city landing page"
     }
   ],
-  "version": 1290
+  "version": 1291
 }
