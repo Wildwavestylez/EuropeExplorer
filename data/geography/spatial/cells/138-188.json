@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-rastatt",
+      "name": "Rastatt",
+      "route": "/places/germany/rastatt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8585,
+        "lon": 8.2044
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rastatt",
+        "de": "Rastatt",
+        "en": "Rastatt",
+        "es": "Rastatt",
+        "fr": "Rastatt",
+        "it": "Rastatt",
+        "nl": "Rastatt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-rottenburg-am-neckar",
       "name": "Rottenburg am Neckar",
       "route": "/places/germany/rottenburg-am-neckar",
