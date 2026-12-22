@@ -1,5 +1,5 @@
 {
-  "registry_version": 1317,
+  "registry_version": 1318,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61181,6 +61181,62 @@
         "https://www.donaueschingen.de/donauquelle",
         "https://en.deutsche-donau.de/staedte-orte/donaueschingen/",
         "https://lgrbwissen.lgrb-bw.de/geotourismus/quellen/karstquellen/donauquelle-donaueschingen"
+      ]
+    },
+    {
+      "id": "de-waldshut-tiengen",
+      "name": "Waldshut-Tiengen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/waldshut-tiengen",
+      "source_file": "seo-pages/places/germany/waldshut-tiengen.js",
+      "coordinates": {
+        "lat": 47.6231,
+        "lon": 8.2172
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waldshut-Tiengen",
+        "de": "Waldshut-Tiengen",
+        "en": "Waldshut-Tiengen",
+        "es": "Waldshut-Tiengen",
+        "fr": "Waldshut-Tiengen",
+        "it": "Waldshut-Tiengen",
+        "nl": "Waldshut-Tiengen"
+      },
+      "aliases": [
+        "Waldshut",
+        "Tiengen",
+        "Waldshut-Tiengen, Baden-Württemberg",
+        "Waldshut-Tiengen am Hochrhein"
+      ],
+      "sources": [
+        "https://www.waldshut-tiengen.de/unsere-stadt/stadtportrait",
+        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/geschichtliches",
+        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/sehenswuerdigkeiten/waldshut",
+        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/sehenswuerdigkeiten/tiengen",
+        "https://commons.wikimedia.org/wiki/File:Waldshut_WT_Altstadt.JPG"
+      ],
+      "editorial_notes": "Dvojměstí na Hochrheinu u švýcarské hranice a jižního Černého lesa. Waldshut je historicky doložen roku 1256, tradičně spojen s Habsburky; centrum na Kaiserstraße mezi Horní a Dolní branou. Tiengen má samostatné středověké jádro, Storchenturm, zámek a barokní kostel Maria Himmelfahrt. Důležité jsou Rheinpromenade, řeka Wutach a regionální přeshraniční charakter. Mapový bod a výřez: Waldshut Altstadt, 47.6231,8.2172 zoom 16. Hero fotografie: Waldshut WT Altstadt.JPG, Badener (Lutz Fischer-Lamprecht), Wikimedia Commons, CC BY-SA 3.0; file page and license checked. Oficiální zdroje: Stadt Waldshut-Tiengen Stadtportrait, Geschichtliches, Sehenswürdigkeiten Waldshut und Tiengen.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.waldshut-tiengen.de/unsere-stadt/stadtportrait",
+        "https://www.waldshut-tiengen.de/freizeit/erleben/stadtrundgang-und-sehenswuerdigkeiten/geschichtliches"
       ]
     }
   ],

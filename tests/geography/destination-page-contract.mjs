@@ -28,6 +28,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/schramberg.js', slug: '/places/germany/schramberg', name: 'Schramberg', lat: '48.2269', lon: '8.3842', mapLat: '48.2269', mapLon: '8.3842', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/donaueschingen.js', slug: '/places/germany/donaueschingen', name: 'Donaueschingen', lat: '47.9520', lon: '8.5032', mapLat: '47.9520', mapLon: '8.5032', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/villingen-schwenningen.js', slug: '/places/germany/villingen-schwenningen', name: 'Villingen-Schwenningen', lat: '48.0600', lon: '8.4590', mapLat: '48.0603', mapLon: '8.4590', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/waldshut-tiengen.js', slug: '/places/germany/waldshut-tiengen', name: 'Waldshut-Tiengen', lat: '47.6231', lon: '8.2172', mapLat: '47.6231', mapLon: '8.2172', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/rottweil.js', slug: '/places/germany/rottweil', name: 'Rottweil', lat: '48.1674', lon: '8.6273', mapLat: '48.1674', mapLon: '8.6273', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/gersthofen.js', slug: '/places/germany/gersthofen', name: 'Gersthofen', lat: '48.4170', lon: '10.8792', mapLat: '48.4170', mapLon: '10.8792', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
