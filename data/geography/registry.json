@@ -1,5 +1,5 @@
 {
-  "registry_version": 1297,
+  "registry_version": 1298,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59827,6 +59827,57 @@
         "https://commons.wikimedia.org/wiki/File:Friedrichshafen_castle.jpg"
       ],
       "editorial_notes": "City on Lake Constance, 1811 founding/name change from Buchhorn, Zeppelin airship history, harbour and lakeside promenade, Zeppelin Museum and Dornier Museum, baroque Schlosskirche former Hofen monastery, severe WWII destruction and rebuilding. Map 47.6513, 9.4833 zoom 16. Hero photo Friedrichshafen castle.jpg by Doris Antony, Wikimedia Commons CC BY-SA 3.0. Sources: official city history and sights, Bodensee tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-ravensburg",
+      "name": "Ravensburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ravensburg",
+      "source_file": "seo-pages/places/germany/ravensburg.js",
+      "coordinates": {
+        "lat": 47.7811,
+        "lon": 9.6125
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ravensburg",
+        "de": "Ravensburg",
+        "en": "Ravensburg",
+        "es": "Ravensburg",
+        "fr": "Ravensburg",
+        "it": "Ravensburg",
+        "nl": "Ravensburg"
+      },
+      "aliases": [
+        "Ravensburg",
+        "Ravensburg, Baden-Württemberg",
+        "Ravensburg, Oberschwaben",
+        "Ravensburg, Germany"
+      ],
+      "sources": [
+        "https://www.ravensburg.de/rv/en/",
+        "https://www.ravensburg.de/rv/tourismus/",
+        "https://www.ravensburg.de/rv/kultur-freizeit-einkaufen/museumsviertel/museum-humpis-quartier.php",
+        "https://www.lindau.de/en/adresses/ravensburg/",
+        "https://commons.wikimedia.org/wiki/File:Ravensburg_-_Aussicht_auf_Stadt,_Blaserturm_und_Mehlsack.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Ravensburg in Oberschwaben, Baden-Württemberg; historic Free Imperial City from 1276, town grew from 11th-century settlement below Welf castle. Major medieval trading centre in 14th–15th centuries, linen/textile and paper commerce connected throughout Europe including Spain and Netherlands. Nickname City of Towers and Gates with over a dozen medieval defensive towers/gates, notable Mehlsack (51m, tower dating 1425) and Blaserturm. Marienplatz central old town; Bachstraße with open city stream, Marktstraße; Humpis-Quartier is well-preserved late-medieval residential quarter/museum telling 1,000 years of city history across several historic buildings. Ravensburger games company connection modern popular association; avoid confusing brand with city history. Map center old town 47.7811, 9.6125 zoom 16. Hero photo Ravensburg - Aussicht auf Stadt, Blaserturm und Mehlsack.jpg, Franzfoto, Wikimedia Commons, CC BY-SA 3.0."
     }
   ],
   "version": 1297
