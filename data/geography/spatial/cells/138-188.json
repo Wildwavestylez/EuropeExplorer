@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-pforzheim",
+      "name": "Pforzheim",
+      "route": "/places/germany/pforzheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8925,
+        "lon": 8.703
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pforzheim",
+        "de": "Pforzheim",
+        "en": "Pforzheim",
+        "es": "Pforzheim",
+        "fr": "Pforzheim",
+        "it": "Pforzheim",
+        "nl": "Pforzheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-rottenburg-am-neckar",
       "name": "Rottenburg am Neckar",
       "route": "/places/germany/rottenburg-am-neckar",
