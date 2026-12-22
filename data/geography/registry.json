@@ -1,7 +1,7 @@
 {
-  "registry_version": 1359,
+  "registry_version": 1360,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T23:00:00.000Z",
+  "updated_at": "2026-12-22T23:50:00.000Z",
   "supported_languages": [
     "cs",
     "de",
@@ -64125,6 +64125,56 @@
         "https://commons.wikimedia.org/wiki/File:0_5062_Dom_zu_Limburg_an_der_Lahn.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Limburg-Weilburg, historisches Handelszentrum an der Lahn. Dom St. Georg auf Felsen über Altstadt, sieben Türme, 1235 geweiht; spätromanische und frühgotische Bauformen. Fachwerk-Altstadt weitgehend erhalten, Römer 2-4-6 nach Stadtbrand 1289 errichtet und eines der ältesten freistehenden Fachwerkhäuser Deutschlands. Alte steinerne Lahnbrücke Baubeginn 1315; ab 1357 Brückenzoll als wichtige Einnahmequelle. Map view Innenstadt/Dom/Altstadt: 50.3890, 8.0645 zoom 17. Hero photo Dom von der Alten Lahnbrücke, W. Bulach, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Limburg, Hessen Tourismus, Deutsche Fachwerkstraße, Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-camberg",
+      "name": "Bad Camberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-camberg",
+      "source_file": "seo-pages/places/germany/bad-camberg.js",
+      "coordinates": {
+        "lat": 50.298,
+        "lon": 8.266
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Camberg",
+        "de": "Bad Camberg",
+        "en": "Bad Camberg",
+        "es": "Bad Camberg",
+        "fr": "Bad Camberg",
+        "it": "Bad Camberg",
+        "nl": "Bad Camberg"
+      },
+      "aliases": [
+        "Bad Camberg",
+        "Bad Camberg Hessen",
+        "Kurstadt Bad Camberg"
+      ],
+      "sources": [
+        "https://www.bad-camberg.de/stadt-leben/stadtportrait-und-stadtteile/bad-camberg-im-portrait/",
+        "https://www.bad-camberg.de/stadt-leben/stadtportrait-und-stadtteile/bad-camberg-im-portrait/sehenswuerdigkeiten/obertorturm-und-hohenfeldkapelle/",
+        "https://www.bad-camberg.de/stadt-leben/stadtportrait-und-stadtteile/stadtgeschichte/",
+        "https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Westerwald-ueber-Lahntal-und-Taunus-zum-Main/Bad-Camberg.html",
+        "https://commons.wikimedia.org/wiki/File:Bad_Camberg_(Obertorturm,_02.04.94).jpg"
+      ],
+      "editorial_notes": "Stadt und Kneipp-Kurort im Landkreis Limburg-Weilburg, Fachwerkaltstadt im Goldenen Grund am Taunusrand. Camberg erstmals 1000 als Königshof Cagenberg erwähnt, Stadtrechte 1281; Stadtmauer mit rund 1000 m und 13 Türmen in der zweiten Hälfte des 14. Jahrhunderts. Obertorturm 1392 erbaut, 33 m hoch, Wahrzeichen und Stadt-/Turmmuseum; Zugang mit 133 Stufen über Hohenfeldkapelle. Amthof ist ein markantes langes Fachwerkensemble aus historischen Hofanlagen, mit städtischer Nutzung und Kultur. Marktplatz mit Fachwerkhäusern aus mehreren Jahrhunderten, ältestes erhaltenes Wohnhaus Alte Apotheke 1492. Bad Camberg gilt als ältestes hessisches Kneippheilbad; Kurpark, Kräutergarten und Wassertretbecken. Map center historical core, Obertorturm/Amthof/market: 50.2980, 8.2660 zoom 16. Hero photo Obertorturm, Bayreuth2009, Wikimedia Commons, CC BY 3.0. Sources: Stadt Bad Camberg, Deutsche Fachwerkstraße, Wikimedia Commons."
     }
   ],
   "version": 1315
