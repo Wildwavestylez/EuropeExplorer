@@ -28,3 +28,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Beckov
 - Hrad Tematín
 - Trenčianske Teplice
+- Modra (dostane rozsáhlé pokrytí v PSČ vrstvě)
+- Malý Dunaj a vodní mlýny (jedna SEO stránka)
