@@ -3,6 +3,22 @@
   "locales": {
     "cs": [
       {
+        "id": "de-schorndorf",
+        "name": "Schorndorf",
+        "route": "/places/germany/schorndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-schwabisch-gmuend",
+        "name": "Schwäbisch Gmünd",
+        "route": "/places/germany/schwabisch-gmuend",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-geislingen-an-der-steige",
         "name": "Geislingen an der Steige",
         "route": "/places/germany/geislingen-an-der-steige",
@@ -19,6 +35,14 @@
         "distance_km": 26
       },
       {
+        "id": "de-waiblingen",
+        "name": "Waiblingen",
+        "route": "/places/germany/waiblingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
         "id": "de-filderstadt",
         "name": "Filderstadt",
         "route": "/places/germany/filderstadt",
@@ -27,48 +51,40 @@
         "distance_km": 32
       },
       {
+        "id": "de-aalen",
+        "name": "Aalen",
+        "route": "/places/germany/aalen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
         "id": "de-ludwigsburg",
         "name": "Ludwigsburg",
         "route": "/places/germany/ludwigsburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-neu-ulm",
-        "name": "Neu-Ulm",
-        "route": "/places/germany/neu-ulm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "de-boeblingen",
-        "name": "Böblingen",
-        "route": "/places/germany/boeblingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-sindelfingen",
-        "name": "Sindelfingen",
-        "route": "/places/germany/sindelfingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "de-bietigheim-bissingen",
-        "name": "Bietigheim-Bissingen",
-        "route": "/places/germany/bietigheim-bissingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "de": [
       {
+        "id": "de-schorndorf",
+        "name": "Schorndorf",
+        "route": "/places/germany/schorndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-schwabisch-gmuend",
+        "name": "Schwäbisch Gmünd",
+        "route": "/places/germany/schwabisch-gmuend",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-geislingen-an-der-steige",
         "name": "Geislingen an der Steige",
         "route": "/places/germany/geislingen-an-der-steige",
@@ -85,6 +101,14 @@
         "distance_km": 26
       },
       {
+        "id": "de-waiblingen",
+        "name": "Waiblingen",
+        "route": "/places/germany/waiblingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
         "id": "de-filderstadt",
         "name": "Filderstadt",
         "route": "/places/germany/filderstadt",
@@ -93,48 +117,40 @@
         "distance_km": 32
       },
       {
+        "id": "de-aalen",
+        "name": "Aalen",
+        "route": "/places/germany/aalen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
         "id": "de-ludwigsburg",
         "name": "Ludwigsburg",
         "route": "/places/germany/ludwigsburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-neu-ulm",
-        "name": "Neu-Ulm",
-        "route": "/places/germany/neu-ulm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "de-boeblingen",
-        "name": "Böblingen",
-        "route": "/places/germany/boeblingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-sindelfingen",
-        "name": "Sindelfingen",
-        "route": "/places/germany/sindelfingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "de-bietigheim-bissingen",
-        "name": "Bietigheim-Bissingen",
-        "route": "/places/germany/bietigheim-bissingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "en": [
       {
+        "id": "de-schorndorf",
+        "name": "Schorndorf",
+        "route": "/places/germany/schorndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-schwabisch-gmuend",
+        "name": "Schwäbisch Gmünd",
+        "route": "/places/germany/schwabisch-gmuend",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-geislingen-an-der-steige",
         "name": "Geislingen an der Steige",
         "route": "/places/germany/geislingen-an-der-steige",
@@ -151,6 +167,14 @@
         "distance_km": 26
       },
       {
+        "id": "de-waiblingen",
+        "name": "Waiblingen",
+        "route": "/places/germany/waiblingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
         "id": "de-filderstadt",
         "name": "Filderstadt",
         "route": "/places/germany/filderstadt",
@@ -159,48 +183,40 @@
         "distance_km": 32
       },
       {
+        "id": "de-aalen",
+        "name": "Aalen",
+        "route": "/places/germany/aalen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
         "id": "de-ludwigsburg",
         "name": "Ludwigsburg",
         "route": "/places/germany/ludwigsburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-neu-ulm",
-        "name": "Neu-Ulm",
-        "route": "/places/germany/neu-ulm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "de-boeblingen",
-        "name": "Böblingen",
-        "route": "/places/germany/boeblingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-sindelfingen",
-        "name": "Sindelfingen",
-        "route": "/places/germany/sindelfingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "de-bietigheim-bissingen",
-        "name": "Bietigheim-Bissingen",
-        "route": "/places/germany/bietigheim-bissingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "es": [
       {
+        "id": "de-schorndorf",
+        "name": "Schorndorf",
+        "route": "/places/germany/schorndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-schwabisch-gmuend",
+        "name": "Schwäbisch Gmünd",
+        "route": "/places/germany/schwabisch-gmuend",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-geislingen-an-der-steige",
         "name": "Geislingen an der Steige",
         "route": "/places/germany/geislingen-an-der-steige",
@@ -217,6 +233,14 @@
         "distance_km": 26
       },
       {
+        "id": "de-waiblingen",
+        "name": "Waiblingen",
+        "route": "/places/germany/waiblingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
         "id": "de-filderstadt",
         "name": "Filderstadt",
         "route": "/places/germany/filderstadt",
@@ -225,48 +249,40 @@
         "distance_km": 32
       },
       {
+        "id": "de-aalen",
+        "name": "Aalen",
+        "route": "/places/germany/aalen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
         "id": "de-ludwigsburg",
         "name": "Ludwigsburg",
         "route": "/places/germany/ludwigsburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-neu-ulm",
-        "name": "Neu-Ulm",
-        "route": "/places/germany/neu-ulm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "de-boeblingen",
-        "name": "Böblingen",
-        "route": "/places/germany/boeblingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-sindelfingen",
-        "name": "Sindelfingen",
-        "route": "/places/germany/sindelfingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "de-bietigheim-bissingen",
-        "name": "Bietigheim-Bissingen",
-        "route": "/places/germany/bietigheim-bissingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "fr": [
       {
+        "id": "de-schorndorf",
+        "name": "Schorndorf",
+        "route": "/places/germany/schorndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-schwabisch-gmuend",
+        "name": "Schwäbisch Gmünd",
+        "route": "/places/germany/schwabisch-gmuend",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-geislingen-an-der-steige",
         "name": "Geislingen an der Steige",
         "route": "/places/germany/geislingen-an-der-steige",
@@ -283,6 +299,14 @@
         "distance_km": 26
       },
       {
+        "id": "de-waiblingen",
+        "name": "Waiblingen",
+        "route": "/places/germany/waiblingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
         "id": "de-filderstadt",
         "name": "Filderstadt",
         "route": "/places/germany/filderstadt",
@@ -291,48 +315,40 @@
         "distance_km": 32
       },
       {
+        "id": "de-aalen",
+        "name": "Aalen",
+        "route": "/places/germany/aalen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
         "id": "de-ludwigsburg",
         "name": "Ludwigsburg",
         "route": "/places/germany/ludwigsburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-neu-ulm",
-        "name": "Neu-Ulm",
-        "route": "/places/germany/neu-ulm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "de-boeblingen",
-        "name": "Böblingen",
-        "route": "/places/germany/boeblingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-sindelfingen",
-        "name": "Sindelfingen",
-        "route": "/places/germany/sindelfingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "de-bietigheim-bissingen",
-        "name": "Bietigheim-Bissingen",
-        "route": "/places/germany/bietigheim-bissingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "it": [
       {
+        "id": "de-schorndorf",
+        "name": "Schorndorf",
+        "route": "/places/germany/schorndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-schwabisch-gmuend",
+        "name": "Schwäbisch Gmünd",
+        "route": "/places/germany/schwabisch-gmuend",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-geislingen-an-der-steige",
         "name": "Geislingen an der Steige",
         "route": "/places/germany/geislingen-an-der-steige",
@@ -349,6 +365,14 @@
         "distance_km": 26
       },
       {
+        "id": "de-waiblingen",
+        "name": "Waiblingen",
+        "route": "/places/germany/waiblingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
         "id": "de-filderstadt",
         "name": "Filderstadt",
         "route": "/places/germany/filderstadt",
@@ -357,48 +381,40 @@
         "distance_km": 32
       },
       {
+        "id": "de-aalen",
+        "name": "Aalen",
+        "route": "/places/germany/aalen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
         "id": "de-ludwigsburg",
         "name": "Ludwigsburg",
         "route": "/places/germany/ludwigsburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-neu-ulm",
-        "name": "Neu-Ulm",
-        "route": "/places/germany/neu-ulm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "de-boeblingen",
-        "name": "Böblingen",
-        "route": "/places/germany/boeblingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-sindelfingen",
-        "name": "Sindelfingen",
-        "route": "/places/germany/sindelfingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "de-bietigheim-bissingen",
-        "name": "Bietigheim-Bissingen",
-        "route": "/places/germany/bietigheim-bissingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "nl": [
       {
+        "id": "de-schorndorf",
+        "name": "Schorndorf",
+        "route": "/places/germany/schorndorf",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-schwabisch-gmuend",
+        "name": "Schwäbisch Gmünd",
+        "route": "/places/germany/schwabisch-gmuend",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-geislingen-an-der-steige",
         "name": "Geislingen an der Steige",
         "route": "/places/germany/geislingen-an-der-steige",
@@ -415,6 +431,14 @@
         "distance_km": 26
       },
       {
+        "id": "de-waiblingen",
+        "name": "Waiblingen",
+        "route": "/places/germany/waiblingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
         "id": "de-filderstadt",
         "name": "Filderstadt",
         "route": "/places/germany/filderstadt",
@@ -423,44 +447,20 @@
         "distance_km": 32
       },
       {
+        "id": "de-aalen",
+        "name": "Aalen",
+        "route": "/places/germany/aalen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
         "id": "de-ludwigsburg",
         "name": "Ludwigsburg",
         "route": "/places/germany/ludwigsburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-neu-ulm",
-        "name": "Neu-Ulm",
-        "route": "/places/germany/neu-ulm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "de-boeblingen",
-        "name": "Böblingen",
-        "route": "/places/germany/boeblingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-sindelfingen",
-        "name": "Sindelfingen",
-        "route": "/places/germany/sindelfingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
-      },
-      {
-        "id": "de-bietigheim-bissingen",
-        "name": "Bietigheim-Bissingen",
-        "route": "/places/germany/bietigheim-bissingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 48
       }
     ]
   }
