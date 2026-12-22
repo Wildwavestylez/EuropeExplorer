@@ -1749,7 +1749,7 @@ První společně potvrzené destinace v pořadí výroby:
 1742. Bad Säckingen – druhé největší město Landkreis Waldshut, historické lázeňské město na Rýně s krytým dřevěným mostem, barokním Münsterem a malebným starým centrem — HOTOVO
 1743. Weilheim – třetí největší obec Landkreis Waldshut, venkovské sídlo v jižním Černém lese s tradičními vesnicemi, přírodní krajinou a blízkostí soutěsek a turistických tras — PSČ
 1744. Tuttlingen – Kreisstadt Landkreis Tuttlingen a největší město okresu, historické město na Dunaji s hradem Honberg, kulturními památkami a významnou zdravotnickou i průmyslovou tradicí — HOTOVO
-1745. Trossingen – druhé největší město Landkreis Tuttlingen, známé hudebními nástroji a harmonikářskou tradicí, s muzeem Hohner a kulturním zázemím na Baaru
+1745. Trossingen – druhé největší město Landkreis Tuttlingen, známé hudebními nástroji a harmonikářskou tradicí, s muzeem Hohner a kulturním zázemím na Baaru — HOTOVO
 1746. Spaichingen – třetí největší město Landkreis Tuttlingen, regionální centrum na úpatí Švábské Alby s výraznou dominantou Dreifaltigkeitsberg a přístupem k turistickým trasám — PSČ
 1747. Karlsruhe – sídelní město Regierungsbezirk Karlsruhe a samostatné město, plánovitě založené barokní centrum s palácem Karlsruhe, rozsáhlým vějířovitým půdorysem a významnou kulturní i právní funkcí
 1748. Bruchsal – Kreisstadt Landkreis Karlsruhe a největší město okresu, známé barokním zámkem s monumentálním schodištěm, historickým centrem a regionální správní funkcí
