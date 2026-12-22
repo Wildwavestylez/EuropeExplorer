@@ -1,5 +1,5 @@
 {
-  "registry_version": 1352,
+  "registry_version": 1353,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22T22:00:00Z",
   "supported_languages": [
@@ -63643,7 +63643,71 @@
       "created_from": "seo_sequence_1801",
       "editorial_summary": "Bad Nauheim is a renowned Hessian spa town shaped by salt extraction and mineral springs. Celtic salt-making is attested in the 5th century BC and the Frankish settlement Niwiheim around 900 AD. It became a prestigious spa in the 19th century, receiving the prefix Bad in 1869. The Sprudelhof, built 1905–1911 under architect Wilhelm Jost, is a remarkable Art Nouveau ensemble of six bathhouses, decorated courtyards, fountains and original bathing cubicles; the historic spa quarter also includes the Kurpark and Trinkkuranlage.",
       "editorial_notes": "Bad Nauheim city landing page in Wetteraukreis, Hesse; distinct from Friedberg, its county seat. Representative map focus Sprudelhof / historic spa district: 50.3673, 8.7448, zoom 17. Editorial highlights Celtic salt extraction in the 5th century BC, Niwiheim documented around 900, healing brine spa status and prefix Bad from 1869, and Sprudelhof Art Nouveau complex designed by Wilhelm Jost and built 1905–1911 with six bathhouses and 265 original bathing cubicles per official city pages. Hero photo: Sprudelhof Bad Nauheim (01).jpg, Hydro, Wikimedia Commons CC BY-SA 4.0. Global city destination; not a landmark child. Official sources linked."
+    },
+    {
+      "id": "de-hofheim-am-taunus",
+      "name": "Hofheim am Taunus",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hofheim-am-taunus",
+      "source_file": "seo-pages/places/germany/hofheim-am-taunus.js",
+      "coordinates": {
+        "lat": 50.0906,
+        "lon": 8.4494
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hofheim am Taunus",
+        "de": "Hofheim am Taunus",
+        "en": "Hofheim am Taunus",
+        "es": "Hofheim am Taunus",
+        "fr": "Hofheim am Taunus",
+        "it": "Hofheim am Taunus",
+        "nl": "Hofheim am Taunus"
+      },
+      "aliases": [
+        "Hofheim am Taunus, Hesse, Germany",
+        "Hofheim, Main-Taunus-Kreis",
+        "Hofheim am Taunus, Germany"
+      ],
+      "sources": [
+        "https://www.hofheim.de/kultur-sport-und-tourismus/tourismus/das-ist-hofheim/geschichte/",
+        "https://www.hofheim.de/kultur-sport-und-tourismus/tourismus/aktivitaeten-in-hofheim/sehenswertes-in-hofheim/",
+        "https://www.hofheim.de/kultur-sport-und-tourismus/tourismus/aktivitaeten-in-hofheim/ausflugsziele/",
+        "https://www.taunus.info/city/hofheim-am-taunus",
+        "https://commons.wikimedia.org/wiki/File:Hofheim_Taunus_Stadt_5857.jpg"
+      ],
+      "official_sources": [
+        "https://www.hofheim.de/kultur-sport-und-tourismus/tourismus/das-ist-hofheim/geschichte/",
+        "https://www.hofheim.de/kultur-sport-und-tourismus/tourismus/aktivitaeten-in-hofheim/sehenswertes-in-hofheim/",
+        "https://www.hofheim.de/kultur-sport-und-tourismus/tourismus/aktivitaeten-in-hofheim/ausflugsziele/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hofheim_Taunus_Stadt_5857.jpg?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hofheim_Taunus_Stadt_5857.jpg",
+        "author": "Jerry Fischer",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "created_from": "seo_sequence_1803",
+      "editorial_summary": "Hofheim am Taunus, district capital of Main-Taunus-Kreis in Hesse, sits between Frankfurt and Wiesbaden on the southern Taunus slopes. Its historic centre features the former town hall built in 1529, later given a half-timbered gable porch around 1900, and St Peter and Paul church. The Kapellenberg's Meisterturm, completed in 1929, has a 32 m viewing platform reached by 173 steps. Archaeological traces around Hochfeld reach back to the Palaeolithic, while the wooded landscape and views towards Frankfurt define the town's Taunus character.",
+      "editorial_notes": "Hofheim am Taunus city landing page. Map focus on historic centre and St Peter and Paul: 50.0906, 8.4494, zoom 17. Official city history describes Palaeolithic settlement traces on Hochfeld, town hall built in 1529, church works beginning 1481, and Meisterturm rebuilt in steel and completed in 1929. Official excursion page states 173 steps and viewing platform at 32 m. Town seat of Main-Taunus-Kreis; global city destination, not a landmark child. Hero photo: Hofheim Taunus Stadt 5857.jpg, Jerry Fischer, Wikimedia Commons CC BY 3.0."
     }
   ],
-  "version": 1311
+  "version": 1312
 }
