@@ -3,6 +3,7 @@ import { setRelationAssets } from './_lib/relations-loader.js'
 const UMAMI_ID = 'a2b9d8bc-8432-479e-9c6c-e7537194aa51'
 const UMAMI_SCRIPT = `<script defer src="https://cloud.umami.is/script.js" data-website-id="${UMAMI_ID}"></script>`
 const CONTROL_SCRIPT = '<script defer src="/umami-control.js"></script>'
+const TRAVELPAYOUTS_DRIVE_SCRIPT = "<script nowprocket data-noptimize=\"1\" data-cfasync=\"false\" data-wpfc-render=\"false\" seraph-accel-crit=\"1\" data-no-defer=\"1\" data-cmp-ab=\"2\">\n  (function () {\n      var script = document.createElement(\"script\");\n      script.async = 1;\n      script.setAttribute(\"data-cmp-ab\",\"2\");\n      script.src = 'https://emrld.ltd/NjIyNzc1.js?t=622775';\n      document.head.appendChild(script);\n  })();\n</script>"
 const SEO_HTML_CACHE_CONTROL = 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800'
 const SEO_HTML_PATH = /^\/(?:cs|de|en|es|fr|it|nl)\/places\/.+/
 
@@ -109,6 +110,9 @@ export async function onRequest(context) {
   const hasUmami = html.includes(`data-website-id="${UMAMI_ID}"`)
   const hasControl = html.includes('src="/umami-control.js"')
   let additions = ''
+
+  // Travelpayouts Drive is injected once into every HTML page, including static SEO pages.
+  if (!html.includes('https://emrld.ltd/NjIyNzc1.js?t=622775')) additions += TRAVELPAYOUTS_DRIVE_SCRIPT
 
   // Load the preference helper before Umami's deferred tracker.
   if (!hasControl) additions += CONTROL_SCRIPT
