@@ -1781,7 +1781,7 @@ První společně potvrzené destinace v pořadí výroby:
 1774. Viernheim – třetí významné město Landkreis Bergstraße, regionální centrum u metropolitní oblasti Mannheimu s městskými parky, kulturním zázemím a nákupními i rekreačními možnostmi — PSČ
 1775. Darmstadt – samostatné statutární město obklopené Landkreis Darmstadt-Dieburg, významné vědecké a kulturní centrum s Mathildenhöhe UNESCO, rezidenčním palácem a historickým jádrem — HOTOVO
 1776. Dieburg – Kreisstadt Landkreis Darmstadt-Dieburg, historické správní centrum s dochovaným starým městem, středověkými památkami a regionální funkcí — HOTOVO
-1777. Groß-Umstadt – významné město východní části Landkreis Darmstadt-Dieburg, historické centrum s hrázděnými domy, renesanční radnicí a vinařskou tradicí Odenwaldské „Weininsel“
+1777. Groß-Umstadt – významné město východní části Landkreis Darmstadt-Dieburg, historické centrum s hrázděnými domy, renesanční radnicí a vinařskou tradicí Odenwaldské „Weininsel“ — HOTOVO
 1778. Frankfurt am Main – samostatné statutární město v Regierungsbezirk Darmstadt, významná finanční a evropská dopravní metropole s ikonickým skyline, Main Tower, mrakodrapovou čtvrtí a panoramatem řeky Mohan
 1779. Frankfurt Altstadt – samostatná SEO stránka historického centra Frankfurtu, zaměřená na Römerberg, Römer, Kaiserdom, Paulskirche a nově obnovenou Neue Altstadt
 1780. Groß-Gerau – Kreisstadt Landkreis Groß-Gerau, historické městské centrum a regionální správní i hospodářské zázemí v metropolitní oblasti Frankfurtu nad Mohanem
