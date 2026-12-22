@@ -1,5 +1,5 @@
 {
-  "registry_version": 1299,
+  "registry_version": 1300,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59930,6 +59930,57 @@
         "https://commons.wikimedia.org/wiki/File:Wangen_im_Allg%C3%A4u,_the_town_square.jpg"
       ],
       "editorial_notes": "Independent city destination, second-largest city in Landkreis Ravensburg and middle-order regional centre in Westallgäu. First recorded 815 as Wangun in a St Gall Abbey document; 1286 Free Imperial City under Rudolf I of Habsburg. Historic old town retains coherent character with gates, towers, fountains, colourful façades and streets; landmark Marktplatz/Rathaus (market façade Baroque from 1721, town hall older Staufer-origin fabric and later Gothic/Baroque alterations), Marientor, St Martin church, Eselmühle museum area/old defensive walkway and historical bathhouse. Prosperity from linen weaving and later dairy/cheese industry; lost imperial independence in 1802, Württemberg in 1810, joined Landkreis Ravensburg in 1973. City official site says second largest in county and Westallgäu middle centre. Map focus Marktplatz/Rathaus, 47.6862,9.8340 zoom 17. Hero photo Wangen im Allgäu, the town square.jpg by Dguendel, Wikimedia Commons, CC BY 3.0; source and license verified."
+    },
+    {
+      "id": "de-reutlingen",
+      "name": "Reutlingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/reutlingen",
+      "source_file": "seo-pages/places/germany/reutlingen.js",
+      "coordinates": {
+        "lat": 48.4926,
+        "lon": 9.2076
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Reutlingen",
+        "de": "Reutlingen",
+        "en": "Reutlingen",
+        "es": "Reutlingen",
+        "fr": "Reutlingen",
+        "it": "Reutlingen",
+        "nl": "Reutlingen"
+      },
+      "aliases": [
+        "Reutlingen",
+        "Reutlingen, Baden-Württemberg",
+        "Reutlingen, Schwäbische Alb",
+        "Reutlingen, Germany"
+      ],
+      "sources": [
+        "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes/Sehenswuerdigkeiten-in-der-Altstadt",
+        "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes",
+        "https://visitreutlingen.de/wp-content/uploads/2026/03/StaRT_CityGuide_2026_deutsch.pdf",
+        "https://www1.bwegt.de/land-und-leute/das-land-erleben/ausflugsziele/detail/stadt-reutlingen/stadt/e7dd615d-1e81-460e-865e-23effc9f2244",
+        "https://commons.wikimedia.org/wiki/File:Marienkirche_Reutlingen_a.JPG"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Reutlingen am Fuß der Schwäbischen Alb; historische Freie Reichsstadt, Marktrecht um 1180 von Kaiser Friedrich I. Barbarossa. Marienkirche gotische Basilika gebaut 1247–1343; 71 m Westturm mit vergoldetem Engel von 1343; nationales Kulturdenkmal seit 1988. Stadtbrand 1726 zerstörte großen Teil der Altstadt; historische Reste der Befestigung: Tübinger Tor, Gartentor, Eisturm, Stadtmauerhäuser. Marktbrunnen von 1570, Spitalhof aus 13. Jh., Spreuerhofstraße als laut Guinness World Records engste Straße der Welt; Achalm und Biosphärengebiet Schwäbische Alb als Landschaftskontext. Map focus Marienkirche/Altstadt 48.4926, 9.2076 zoom 17. Hero photo Marienkirche Reutlingen a.JPG, Manuel Ehmann, Wikimedia Commons, CC BY-SA 3.0 Germany; verified on file page. Sources: Stadt Reutlingen, StaRT City Guide, bwegt Baden-Württemberg, Wikimedia Commons."
     }
   ],
   "version": 1297
