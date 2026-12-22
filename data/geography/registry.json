@@ -61345,6 +61345,59 @@
         "https://www.badsaeckingen.de/unsere-stadt/stadt-bad-saeckingen/stadtgeschichte",
         "https://www.badsaeckingen.de/bad-saeckingen-erleben/rundgang-durch-die-altstadt/tour-through-the-old-town/seite-1/"
       ]
+    },
+    {
+      "id": "de-trossingen",
+      "name": "Trossingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/trossingen",
+      "source_file": "seo-pages/places/germany/trossingen.js",
+      "coordinates": {
+        "lat": 48.0742,
+        "lon": 8.6373
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trossingen",
+        "de": "Trossingen",
+        "en": "Trossingen",
+        "es": "Trossingen",
+        "fr": "Trossingen",
+        "it": "Trossingen",
+        "nl": "Trossingen"
+      },
+      "aliases": [
+        "Trossingen, Baden-Württemberg"
+      ],
+      "sources": [
+        "https://www.trossingen.de/freizeit-gaeste/willkommen-in-trossingen",
+        "https://www.trossingen.de/freizeit-gaeste/museen/deutsches-harmonikamuseum",
+        "https://harmonika-museum.de/",
+        "https://commons.wikimedia.org/wiki/File:HOHNER_in_Trossingen.JPG"
+      ],
+      "editorial_notes": "Zweitgrößte Stadt im Landkreis Tuttlingen, Musikstadt auf der Baar. 1857 gründete Matthias Hohner seine Harmonika-Werkstatt; heute beherbergt das historische Hohner-Areal das Deutsche Harmonikamuseum mit über 25.000 Instrumenten, Katalogen und Dokumenten. Staatliche Musikhochschule, kulturelle Einrichtungen, Kesselhaus, Eisenbahnmuseum, Trossinger Bähnle und Auberlehaus. Stadtzentrum/Hohner-Areal Koordinaten 48.0742, 8.6373, Zoom 16. Hero-Foto Hohner-Firmensitz, Wikimedia Commons Gabriel Rinaldi, CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.trossingen.de/freizeit-gaeste/willkommen-in-trossingen",
+        "https://www.trossingen.de/freizeit-gaeste/museen/deutsches-harmonikamuseum",
+        "https://harmonika-museum.de/"
+      ]
     }
   ],
   "version": 1300
