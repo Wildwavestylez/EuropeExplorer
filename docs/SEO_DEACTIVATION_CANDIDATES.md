@@ -80,3 +80,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Jeskyně Aggteleckého krasu a Slovenského krasu (jedna SEO stránka)
 - Zádielska tiesňava
 - Dobšiná
+- Moldava nad Bodvou
+- Slovenský raj
