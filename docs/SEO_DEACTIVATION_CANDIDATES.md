@@ -130,3 +130,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Deutsch Wagram
 - Gerasdorf bei Wien
 - Groß Enzersdorf
+- Schloss Hof (podstránka Marchegg; v PSČ vrstvě dostane podrobné turistické pokrytí)
