@@ -20,12 +20,12 @@ test("Albstadt has seven localized SSR pages and global city registration",async
     const html=await response.text();
     assert.deepEqual(inspectDestinationHtml(html,{locale:lang,slug:route,name:"Albstadt",lat:"48.2127",lon:"9.0265",entityType:"City",storyMinLength:700,storyMaxLength:800}),[],lang);
     assert.ok(html.includes("Olga Ernst")&&html.includes("CC BY-SA 4.0"),lang+" photo credit/license");
-    assert.ok(html.includes("48.2127")&&html.includes("9.0265")&&html.includes("zoom=17"),lang+" map deep link");
+    assert.ok(html.includes("48.2127")&&html.includes("9.0265")&&html.includes("zoom=16"),lang+" map deep link");
     assert.ok(html.includes('<section class="story"'),lang+" editorial story");
   }
 });
 
-test("Rottenburg registry documents Roman Sumelocenna, diocesan history and verified hero photo",()=>{
+test("Albstadt registry documents textile heritage, city formation and verified hero photo",()=>{
   assert.ok(destination.sources.includes("https://www.albstadt.de/stadtportrait"));
   assert.ok(destination.sources.includes("https://www.albstadt.de/stadtgeschichte"));
   assert.match(destination.editorial_notes,/1975/);
