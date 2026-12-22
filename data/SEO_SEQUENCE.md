@@ -1690,7 +1690,7 @@ První společně potvrzené destinace v pořadí výroby:
 1683. Aalen – Kreisstadt a největší město Ostalbkreis, správní a hospodářské centrum východního Württemberska s historickým jádrem a římským dědictvím — HOTOVO
 1684. Schwäbisch Gmünd – druhé největší město Ostalbkreis, historické město s významným středověkým centrem, kostely a kulturní tradicí — HOTOVO
 1685. Ellwangen (Jagst) – třetí největší město Ostalbkreis, historické centrum s barokním zámkem a významným klášterním dědictvím — PSČ
-1686. Waiblingen – Kreisstadt Rems-Murr-Kreis, historické správní centrum na Remsu s zachovalým starým městem
+1686. Waiblingen – Kreisstadt Rems-Murr-Kreis, historické správní centrum na Remsu s zachovalým starým městem — HOTOVO
 1687. Schorndorf – největší město Rems-Murr-Kreis, historické město s hrázděným centrem a významnou regionální funkcí
 1688. Backnang – druhé největší město Rems-Murr-Kreis, historické a průmyslové centrum v údolí Murr — PSČ
 1689. Schwäbisch Hall – Kreisstadt a největší město Landkreis Schwäbisch Hall, historické centrum na Kocheru s mimořádně zachovalým středověkým jádrem a gotickým kostelem sv. Michala
