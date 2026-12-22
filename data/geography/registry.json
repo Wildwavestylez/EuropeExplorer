@@ -1,5 +1,5 @@
 {
-  "registry_version": 1302,
+  "registry_version": 1303,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60136,6 +60136,56 @@
         "https://commons.wikimedia.org/wiki/File:Bad_Saulgau_110-1.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, největší město Landkreis Sigmaringen a lázeňské i regionální centrum Horního Švábska. Sulugon a místní kostel jsou doloženy listinou z roku 819, v níž císař Ludvík Pobožný daroval majetek klášteru v Buchau. Historické tržiště a Stadtpfarrkirche St. Johannes Baptist tvoří reprezentativní jádro; turistický městský průvodce zmiňuje tržní práva z roku 1288, Röhrbrunnen, hrázděný Ecklädele z roku 1581 a další historické objekty. Bad Saulgau je státem uznané léčebné lázeňské město se Sonnenhof-Therme a rozsáhlým Kurgartenem s uměním, Kneippovými prvky a vodními cestami. Mapový bod: historické tržiště/Stadtkirche, 48.0176,9.4997, zoom 17. Hero fotografie Bad Saulgau 110-1.jpg zachycuje vstupní část městského kostela a tržiště; Dietrich Krieger, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.bad-saulgau-erleben.de/stadterleben/erlebbare-geschichte/ ; https://www.bad-saulgau.de/de/rathaus/dienstleistungen/Fremdenverkehr.php ; https://www.bad-saulgau.de/de/kultur-freizeit-einkaufen/stadtmuseum/ ; https://commons.wikimedia.org/wiki/File:Bad_Saulgau_110-1.jpg"
+    },
+    {
+      "id": "de-tuebingen",
+      "name": "Tübingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tuebingen",
+      "source_file": "seo-pages/places/germany/tuebingen.js",
+      "coordinates": {
+        "lat": 48.5205,
+        "lon": 9.0538
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tübingen",
+        "de": "Tübingen",
+        "en": "Tübingen",
+        "es": "Tubinga",
+        "fr": "Tübingen",
+        "it": "Tubinga",
+        "nl": "Tübingen"
+      },
+      "aliases": [
+        "Tübingen",
+        "Universitätsstadt Tübingen",
+        "Tübingen, Baden-Württemberg",
+        "Tübingen, Germany"
+      ],
+      "sources": [
+        "https://www.tuebingen-info.de/de/service/presse-fotos-videos/tuebingen-das-wichtigste-in-kuerze",
+        "https://www.uni-tuebingen.de/en/255269",
+        "https://www.unimuseum.uni-tuebingen.de/en/museum-at-hohentuebingen-castle",
+        "https://commons.wikimedia.org/wiki/File:Tuebingen-neckarfront-stocherkaehne.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Tübingen a tradiční univerzitní město v Bádensku-Württembersku. Tübingen má přes 900 let městské historie; zámek Hohentübingen stojí na místě hradu doloženého roku 1078 a dnes hostí univerzitní Muzeum Alte Kulturen s archeologickými sbírkami a originálními exponáty světového dědictví UNESCO Ice Age Art. Eberhard Karls Universität byla založena 1477, její historické budovy jsou rozptýlené po starém městě. Hölderlinturm byl domovem Friedricha Hölderlina od 1807 do jeho smrti 1843; dnes je muzeem. Neckarfront, Platanenallee (stromy vysazované od 1828) a tradiční Stocherkähne patří k charakteristickému městskému obrazu. Reprezentativní mapový bod historického centra/Marktplatz: 48.5205,9.0538, zoom 17. Hero foto Neckarfront a Stocherkähne: Tuebingen-neckarfront-stocherkaehne.jpg, Dktue, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Tübingen Tourismus, Univerzita Tübingen, Muzeum Alte Kulturen, Wikimedia Commons."
     }
   ],
   "version": 1298
