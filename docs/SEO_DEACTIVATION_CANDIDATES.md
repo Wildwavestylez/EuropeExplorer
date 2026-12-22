@@ -53,3 +53,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Donovaly
 - Liptovský Hrádok
 - Chopok
+- Štrbské pleso
+- Popradské pleso a Symbolický cintorín (jedna SEO stránka)
