@@ -473,6 +473,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-konstanz",
+      "name": "Konstanz",
+      "route": "/places/germany/konstanz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6603,
+        "lon": 9.175
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Konstanz",
+        "de": "Konstanz",
+        "en": "Konstanz",
+        "es": "Konstanz",
+        "fr": "Konstanz",
+        "it": "Konstanz",
+        "nl": "Konstanz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-lindau-bodensee",
       "name": "Lindau (Bodensee)",
       "route": "/places/germany/lindau-bodensee",

@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-konstanz",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 24
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "de": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 24
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "en": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 24
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "es": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 24
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 24
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "Saint-Gall",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthour",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "it": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 24
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "San Gallo",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 24
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "ch-winterthur",
+        "name": "Winterthur",
+        "route": "/places/switzerland/winterthur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      }
+    ]
+  }
+}
