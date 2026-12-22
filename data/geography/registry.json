@@ -1,5 +1,5 @@
 {
-  "registry_version": 1395,
+  "registry_version": 1396,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -59151,6 +59151,58 @@
         "https://commons.wikimedia.org/wiki/File:Heilig_Kreuz_M%C3%BCnster_in_Schw%C3%A4bisch_Gm%C3%BCnd.JPG"
       ],
       "editorial_notes": "Samostatná historická městská destinace, druhé největší město Ostalbkreis. Osídlení ve Stauferlandu, městská práva za Konráda III., záznam z 1162; postupně svobodné říšské město. Prosperita z dálkového obchodu, kosářství a zlatnického/stříbrnického řemesla. Heilig-Kreuz-Münster, gotická halová kostelní stavba spojovaná s Parlerovými, stavěna 1315–1521. Románská Johanniskirche s nápadně nakloněnou věží; části hradeb a šest dochovaných městských věží z původních 24. Barokní městské jádro a tradice šperkařství. Reprezentativní mapový bod Münster/Marktplatz: 48.7994,9.7984, zoom 17. Hero photo Heilig Kreuz Münster in Schwäbisch Gmünd.JPG, Alexander Weller, Wikimedia Commons, CC BY-SA 4.0. Zdroje města: Stadtgeschichte, Heilig-Kreuz-Münster, Stadtrundgang a Stadtmauer und Türme; foto Wikimedia Commons."
+    },
+    {
+      "id": "de-waiblingen",
+      "name": "Waiblingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/waiblingen",
+      "source_file": "seo-pages/places/germany/waiblingen.js",
+      "coordinates": {
+        "lat": 48.8318,
+        "lon": 9.3143
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waiblingen",
+        "de": "Waiblingen",
+        "en": "Waiblingen",
+        "es": "Waiblingen",
+        "fr": "Waiblingen",
+        "it": "Waiblingen",
+        "nl": "Waiblingen"
+      },
+      "aliases": [
+        "Waiblingen",
+        "Waiblingen, Rems-Murr-Kreis",
+        "Waiblingen, Baden-Württemberg",
+        "Waiblingen, Germany"
+      ],
+      "sources": [
+        "https://www.waiblingen.de/de/Der-Innovationsstandort/Tourismus/Stadtgeschichte",
+        "https://www.waiblingen.de/de/Die-Stadt/Kultur-Tourismus/Tourismus/Sehenswuerdigkeiten/Sehenswuerdigkeit?id=1010-3",
+        "https://www.waiblingen.de/de/Die-Stadt/Kultur-Tourismus/Tourismus/Sehenswuerdigkeiten/Sehenswuerdigkeit?id=1056",
+        "https://www.waiblingen.de/de/Die-Stadt/Kultur-Tourismus/Tourismus/Sehenswuerdigkeiten/Sehenswuerdigkeit?id=1009-2",
+        "https://www.waiblingen.de/de/Die-Stadt/Kultur%2BTourismus/Haus-der-Stadtgeschichte",
+        "https://commons.wikimedia.org/wiki/File:Hochwachtturm_Waiblingen.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Rems-Murr-Kreises, historischer Ort im Unteren Remstal nahe Stuttgart. Erste sichere urkundliche Erwähnung 885; lokal mit Staufern/Königspfalz verbunden. Stadtmauerbau begann um 1250, erhaltene Abschnitte entlang Erleninsel und Rems. Hochwachtturm 45 m, Sockel möglicherweise frühstaufisch; höheres Mauerwerk um 1500, Fachwerkgeschoss nach Brand 1863 neu gestaltet. Waiblingen wurde 1634 im Dreißigjährigen Krieg von spanisch-kaiserlichen Truppen niedergebrannt; die Altstadt entstand innerhalb der alten Mauern neu und gehört zur Deutschen Fachwerkstraße. Beinsteiner Tor ist einzig erhaltenes mittelalterliches Stadttor. Altes Rathaus 1476 erstmals genannt, nach Wappenstein 1597 erneuert. Haus der Stadtgeschichte im Fachwerkhaus um 1550, ältestes erhaltenes Profangebäude; überstand den Stadtbrand. Remsbahn 1861, Murrtalbahn 1876; Große Kreisstadt seit 1962, Landratsamtssitz seit 1973. Talaue, Rems, Michaelskirche und Altstadt prägen das Besuchsgebiet. Karte 48.8318,9.3143, zoom 17. Hauptbild Hochwachtturm Waiblingen, Mandes Rupp, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Waiblingen, Stadtgeschichte Waiblingen und Wikimedia Commons."
     }
   ],
   "version": 1291
