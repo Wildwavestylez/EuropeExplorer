@@ -1,5 +1,5 @@
 {
-  "registry_version": 1330,
+  "registry_version": 1331,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -62085,6 +62085,58 @@
       ],
       "editorial_notes": "Samostatné univerzitní město v Bádensku-Württembersku, obklopené zalesněnými svahy údolí Neckaru. Heidelberg je písemně doložen 1196; město a hrad se rozvíjely ve 13. století, hrad byl rezidencí falckých kurfiřtů. Ruprecht I. založil univerzitu 1386, nejstarší v dnešním Německu. Po válkách konce 17. století byla historická zástavba obnovena barokně; hradní zřícenina nad Neckarem se stala symbolem romantismu. Výrazné body: Schloss Heidelberg, Alte Brücke, Altstadt/Heiliggeistkirche. Mapový bod 49.4106, 8.7063, zoom 16, vystředěný na Staré město a Starý most. Hero image View from schloss heidelberg.jpg, autor Harshiitart, Wikimedia Commons, CC BY-SA 4.0. Zdroje město Heidelberg, Heidelberg University, Schloss Heidelberg, Heidelberg Tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1764; seven-language city landing page"
+    },
+    {
+      "id": "de-weinheim",
+      "name": "Weinheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/weinheim",
+      "source_file": "seo-pages/places/germany/weinheim.js",
+      "coordinates": {
+        "lat": 49.5483,
+        "lon": 8.6686
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weinheim",
+        "de": "Weinheim",
+        "en": "Weinheim",
+        "es": "Weinheim",
+        "fr": "Weinheim",
+        "it": "Weinheim",
+        "nl": "Weinheim"
+      },
+      "aliases": [
+        "Weinheim",
+        "Weinheim an der Bergstraße",
+        "Weinheim, Baden-Württemberg",
+        "Weinheim, Germany"
+      ],
+      "sources": [
+        "https://www.weinheim.de/weinheim/startseite/stadtthemen/Stadtportrait.html",
+        "https://www.weinheim.de/746853.html",
+        "https://www.weinheim.de/747260.html",
+        "https://www.weinheim.de/746723.html",
+        "https://www.vrn.de/freizeit/stadtrundgang/weinheim/index.html",
+        "https://commons.wikimedia.org/wiki/File:Weinheim,_Marktplatz_1,_Rathaus_20170601_002.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace na Bergstraße v Rhein-Neckar-Kreis, známá jako Zweiburgenstadt. Weinheim je doložen v Lorscher Codexu roku 755; městský portrét uvádí původ jména od franského Wina, nikoli od vína. Historické centrum má hrázděné domy, Marktplatz s Altem Rathaus, Marktbrunnen a Gerberbachviertel. Burgruine Windeck vznikla po 1100 jako ochranný hrad kláštera Lorsch a byla zničena na konci 17. století; Wachenburg byla postavena 1907–1928 jako památník a místo setkávání. Zelené cíle: Schlosspark, zahrada Hermannshof, Exotenwald s exotickými dřevinami. Reprezentativní mapový bod historického tržiště 49.5483,8.6686, zoom 16. Hero fotografie Weinheimer Rathaus na Marktplatz 1, Gerd Eichmann, Wikimedia Commons CC BY-SA 4.0. Zdroje: Stadt Weinheim Stadtportrait, Marktplatz, Burgruine Windeck, Burgen/Schloss; VRN Stadtrundgang Weinheim; Wikimedia Commons."
     }
   ],
   "version": 1303
