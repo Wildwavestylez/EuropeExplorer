@@ -20,3 +20,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Lysá hora
 - Hrad Dobrá Voda
 - Mohyla Milana Rastislava Štefánika
+- Šaštín-Stráže
+- Smolenice – zámek
+- Jeskyně Driny
