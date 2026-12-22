@@ -143,3 +143,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Illmitz
 - Loreto
 - Neufeld an der Leitha
+- Hrad Forchtenstein
+- Ebenfurth
+- Bad Fischau-Brunn
