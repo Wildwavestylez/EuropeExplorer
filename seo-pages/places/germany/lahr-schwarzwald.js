@@ -10,7 +10,7 @@ const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_CZ",
     "region": "Bádensko-Württembersko",
@@ -90,7 +90,7 @@ const T=const T={
     "support": "Explorez sur la carte Europe Explorer Storchenturm, le centre historique, le parc municipal et d’autres lieux de l’Ortenau.",
     "cta": "Découvrir Lahr sur la carte",
     "storyTitle": "Du château des Geroldseck à la ville du commerce et des fleurs",
-    "story": "L’histoire de Lahr commence vers 1218–1220, lorsque les Geroldseck bâtissent un château fort dans la vallée de la Schutter. Un village se développe à l’abri de ses murs et obtient les droits de ville en 1278. Le Storchenturm est le vestige de cette ancienne forteresse ; devenu emblème de Lahr, son puissant appareil de pierre porte encore les marques des tailleurs médiévaux. Située sur une route commerciale reliant la plaine du Rhin à la vallée de la Schutter, Lahr devient au XVIIIe siècle une importante ville marchande du Rhin supérieur. Kaiserstraße et Urteilsplatz conservent des maisons de négociants et de bourgeois de cette période prospère.",
+    "story": "L’histoire de Lahr commence vers 1218–1220, lorsque les Geroldseck bâtissent un château fort dans la vallée de la Schutter. Un village se développe à l’abri de ses murs et obtient les droits de ville en 1278. Le Storchenturm est le vestige de cette ancienne forteresse ; devenu emblème de Lahr, son puissant appareil de pierre porte encore les marques des tailleurs médiévaux. Située sur une route commerciale reliant la plaine du Rhin à la vallée de la Schutter, Lahr devient au XVIIIe siècle une importante ville marchande du Rhin supérieur. Kaiserstraße et Urteilsplatz conservent des maisons de négociants et de bourgeois de cette période prospère. La ville allie ainsi patrimoine, mémoire industrielle et culture vivante.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Le Storchenturm est le vestige de l’ancienne forteresse des Geroldseck. Lahr obtint ses droits de ville en 1278.",
     "imageAlt": "Storchenturm, tour médiévale conservée du château des Geroldseck dans le centre historique de Lahr",
@@ -124,7 +124,7 @@ const T=const T={
     "support": "Verken Storchenturm, het historische centrum, het stadspark en andere plekken in Ortenau op de Europe Explorer-kaart.",
     "cta": "Ontdek Lahr op de kaart",
     "storyTitle": "Van Geroldseck-burcht tot handelsstad en bloemenfestival",
-    "story": "De geschiedenis van Lahr begon rond 1218–1220, toen de Geroldseckers een burcht bouwden bij de uitgang van het Schutterdal. Onder bescherming van de burcht groeide een nederzetting die in 1278 stadsrechten kreeg. De Storchenturm is het overblijfsel van het voormalige versterkte complex en geldt nu als het herkenningsteken van de stad; het zware metselwerk toont nog sporen van middeleeuwse steenhouwers. Lahr ontwikkelde zich langs een handelsroute van de Rijnvlakte naar het Schutterdal en werd in de achttiende eeuw een belangrijke handelsstad aan de Boven-Rijn. Kaiserstraße en Urteilsplatz bewaren koopmans- en burgerhuizen uit die bloeiperiode.",
+    "story": "De geschiedenis van Lahr begon rond 1218–1220, toen de Geroldseckers een burcht bouwden bij de uitgang van het Schutterdal. Onder bescherming van de burcht groeide een nederzetting die in 1278 stadsrechten kreeg. De Storchenturm is het overblijfsel van het voormalige versterkte complex en geldt nu als het herkenningsteken van de stad; het zware metselwerk toont nog sporen van middeleeuwse steenhouwers. Lahr ontwikkelde zich langs een handelsroute van de Rijnvlakte naar het Schutterdal en werd in de achttiende eeuw een belangrijke handelsstad aan de Boven-Rijn. Kaiserstraße en Urteilsplatz bewaren koopmans- en burgerhuizen uit die bloeiperiode. Zo verbindt de stad historisch erfgoed, industriegeschiedenis en levendige cultuur.",
     "factLabel": "Wist je dat?",
     "fact": "Storchenturm is het overgebleven deel van de oude Geroldseck-burcht. Lahr kreeg in 1278 stadsrechten.",
     "imageAlt": "Storchenturm, de bewaard gebleven middeleeuwse kasteeltoren van de Geroldseckers in het historische centrum van Lahr",
