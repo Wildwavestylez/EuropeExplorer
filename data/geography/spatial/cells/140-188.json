@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-hanau",
+      "name": "Hanau",
+      "route": "/places/germany/hanau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.132,
+        "lon": 8.9167
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hanau",
+        "de": "Hanau",
+        "en": "Hanau",
+        "es": "Hanau",
+        "fr": "Hanau",
+        "it": "Hanau",
+        "nl": "Hanau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-kronberg-im-taunus",
       "name": "Kronberg im Taunus",
       "route": "/places/germany/kronberg-im-taunus",
