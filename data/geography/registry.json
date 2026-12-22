@@ -1,5 +1,5 @@
 {
-  "registry_version": 1342,
+  "registry_version": 1343,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -62702,7 +62702,67 @@
         "https://commons.wikimedia.org/wiki/File:Gross_Gerau_Rathaus_01.jpg"
       ],
       "editorial_notes": "Historical facts verified against the official Groß-Gerau city website; main photo: Armin Kübelbeck (Kuebi), Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-ruesselsheim-am-main",
+      "name": "Rüsselsheim am Main",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ruesselsheim-am-main",
+      "source_file": "seo-pages/places/germany/ruesselsheim-am-main.js",
+      "coordinates": {
+        "lat": 49.9949,
+        "lon": 8.4118
+      },
+      "parent_id": "de-hessen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rüsselsheim am Main",
+        "de": "Rüsselsheim am Main",
+        "en": "Rüsselsheim am Main",
+        "es": "Rüsselsheim am Main",
+        "fr": "Rüsselsheim am Main",
+        "it": "Rüsselsheim am Main",
+        "nl": "Rüsselsheim am Main"
+      },
+      "aliases": [
+        "Rüsselsheim",
+        "Ruesselsheim am Main",
+        "Rüsselsheim Opelstadt",
+        "Opelstadt Rüsselsheim"
+      ],
+      "editorial_summary": "Rüsselsheim am Main: průmyslové město na Mohanu spojené s Adamem Opelem, automobilovou výrobou, historickou zemskou pevností, městským a průmyslovým muzeem, Opelvilly a říčními parky.",
+      "sources": [
+        "https://www.ruesselsheim.de/stadt/ruesselsheim-am-main/geschichte/",
+        "https://www.main-ruesselsheim.de/kultur-und-events/kulturleben-und-geschichte/stadtgeschichte",
+        "https://www.ruesselsheim.de/kultur/festung-ruesselsheim/",
+        "https://www.ruesselsheim.de/kultur/museum-und-stadtarchiv/",
+        "https://www.main-ruesselsheim.de/erlebnis-und-genuss/sehenswuerdigkeiten/ein-rundgang-durch-die-innenstadt",
+        "https://commons.wikimedia.org/wiki/File:R%C3%BCsselsheimMainMarktstrOpelHauptportal.JPG"
+      ],
+      "official_sources": [
+        "https://www.ruesselsheim.de/stadt/ruesselsheim-am-main/geschichte/",
+        "https://www.ruesselsheim.de/kultur/festung-ruesselsheim/",
+        "https://www.ruesselsheim.de/kultur/museum-und-stadtarchiv/",
+        "https://www.main-ruesselsheim.de/kultur-und-events/kulturleben-und-geschichte/stadtgeschichte"
+      ],
+      "editorial_notes": "Historische und industrielle Fakten nach offiziellen Stadtseiten und Stadt- und Industriemuseum geprüft. Repräsentative Hauptaufnahme: Opel-Hauptportal in der Marktstraße, Brühl, Wikimedia Commons, Public Domain. Kartenmittelpunkt und Destination-Koordinaten am Marktplatz/Stadtkirche; Zoom 17 für Innenstadt, Festung, Opel-Altwerk und Mainufer.",
+      "source_notes": "Offizielle Stadtgeschichte nennt Adam Opels Nähmaschinenfabrik ab 1862, den ersten Motorwagen nach Lutzmann-System 1899, Festung mit frühneuzeitlicher Landesgeschichte sowie das heutige Stadt- und Industriemuseum. Foto: Brühl, Wikimedia Commons, Public Domain."
     }
   ],
-  "version": 1306
+  "version": 1307
 }
