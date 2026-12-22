@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-saulgau",
+      "name": "Bad Saulgau",
+      "route": "/places/germany/bad-saulgau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0176,
+        "lon": 9.4997
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Saulgau",
+        "de": "Bad Saulgau",
+        "en": "Bad Saulgau",
+        "es": "Bad Saulgau",
+        "fr": "Bad Saulgau",
+        "it": "Bad Saulgau",
+        "nl": "Bad Saulgau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-biberach-an-der-riss",
       "name": "Biberach an der Riß",
       "route": "/places/germany/biberach-an-der-riss",
@@ -468,6 +499,37 @@
         "fr": "Schwäbisch Gmünd",
         "it": "Schwäbisch Gmünd",
         "nl": "Schwäbisch Gmünd"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-sigmaringen",
+      "name": "Sigmaringen",
+      "route": "/places/germany/sigmaringen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.085,
+        "lon": 9.2165
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sigmaringen",
+        "de": "Sigmaringen",
+        "en": "Sigmaringen",
+        "es": "Sigmaringen",
+        "fr": "Sigmaringen",
+        "it": "Sigmaringen",
+        "nl": "Sigmaringen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
