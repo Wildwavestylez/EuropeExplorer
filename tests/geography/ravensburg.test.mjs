@@ -17,6 +17,6 @@ for (const lang of SUPPORTED_DESTINATION_LOCALES) {
   const response = await onRequestGet({ params: { lang } })
   if (response.status !== 200) throw new Error(`Ravensburg SSR failed for ${lang}: ${response.status}`)
   const html = await response.text()
-  const problems = inspectDestinationHtml(html, page, lang)
+  const problems = inspectDestinationHtml(html, { ...page, locale: lang })
   if (problems.length) throw new Error(`Ravensburg contract failed for ${lang}: ${problems.join('; ')}`)
 }
