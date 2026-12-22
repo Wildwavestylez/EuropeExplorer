@@ -1,7 +1,7 @@
 {
-  "registry_version": 1360,
+  "registry_version": 1361,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T23:50:00.000Z",
+  "updated_at": "2026-12-22T22:55:30.012Z",
   "supported_languages": [
     "cs",
     "de",
@@ -64175,7 +64175,56 @@
         "https://commons.wikimedia.org/wiki/File:Bad_Camberg_(Obertorturm,_02.04.94).jpg"
       ],
       "editorial_notes": "Stadt und Kneipp-Kurort im Landkreis Limburg-Weilburg, Fachwerkaltstadt im Goldenen Grund am Taunusrand. Camberg erstmals 1000 als Königshof Cagenberg erwähnt, Stadtrechte 1281; Stadtmauer mit rund 1000 m und 13 Türmen in der zweiten Hälfte des 14. Jahrhunderts. Obertorturm 1392 erbaut, 33 m hoch, Wahrzeichen und Stadt-/Turmmuseum; Zugang mit 133 Stufen über Hohenfeldkapelle. Amthof ist ein markantes langes Fachwerkensemble aus historischen Hofanlagen, mit städtischer Nutzung und Kultur. Marktplatz mit Fachwerkhäusern aus mehreren Jahrhunderten, ältestes erhaltenes Wohnhaus Alte Apotheke 1492. Bad Camberg gilt als ältestes hessisches Kneippheilbad; Kurpark, Kräutergarten und Wassertretbecken. Map center historical core, Obertorturm/Amthof/market: 50.2980, 8.2660 zoom 16. Hero photo Obertorturm, Bayreuth2009, Wikimedia Commons, CC BY 3.0. Sources: Stadt Bad Camberg, Deutsche Fachwerkstraße, Wikimedia Commons."
+    },
+    {
+      "id": "de-marburg",
+      "name": "Marburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/marburg",
+      "source_file": "seo-pages/places/germany/marburg.js",
+      "coordinates": {
+        "lat": 50.809,
+        "lon": 8.77
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marburg",
+        "de": "Marburg",
+        "en": "Marburg",
+        "es": "Marburgo",
+        "fr": "Marbourg",
+        "it": "Marburgo",
+        "nl": "Marburg"
+      },
+      "aliases": [
+        "Marburg",
+        "Marburg an der Lahn",
+        "Universitätsstadt Marburg"
+      ],
+      "sources": [
+        "https://visitmarburg.com/de/discover/history/",
+        "https://www.hessen-tourismus.de/stadt-land/hessens-staedte/marburg",
+        "https://www.uni-marburg.de/de/international/aus-dem-ausland/welcome-support-services/welcome-center/handbuch/kapitel1.pdf",
+        "https://commons.wikimedia.org/wiki/File:Marburg_Schloss_von_SW.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Marburg-Biedenkopf, Universitätsstadt mit gut erhaltener Oberstadt, Lage am Fluss Lahn und aufsteigender Altstadt bis zum Landgrafenschloss. Marburg erstmals 1138/39 urkundlich erwähnt; Burganlage reicht bis 9./10. Jahrhundert. Elisabeth von Thüringen kam 1228, gründete Hospital, starb 1231; 1235 heiliggesprochen und Baubeginn Elisabethkirche über Grab, frühe rein gotische Hallenkirche und europäischer Wallfahrtsort. Landgrafenschloss war Residenz der hessischen Landgrafen, heute Museum für Kulturgeschichte. Philipps-Universität 1527 gegründet, Stadt geprägt durch Studentenleben. Map focus Oberstadt, Marktplatz/Rathaus, Schloss and Elisabethkirche: 50.8090, 8.7700 zoom 16. Hero photo Marburg Schloss von SW, Heinrich Stürzl, Wikimedia Commons, CC BY-SA 4.0. Sources: VisitMarburg, Hessen Tourismus, Philipps-Universität Marburg, Wikimedia Commons."
     }
   ],
-  "version": 1315
+  "version": 1361
 }
