@@ -49,3 +49,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Drevený kostol Všetkých svätých
 - Roháče a Roháčske plesá (jedna SEO stránka)
 - Liptovská Mara
+- Demänovské jeskyně
+- Donovaly
