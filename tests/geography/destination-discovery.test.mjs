@@ -31,7 +31,23 @@ test("global nearest-eight fixture contains only global destinations",()=>{
  for(const d of local)assert.equal(relations.relations[d.id],undefined,d.id+" has no global relation shard");
 });
 test("global and local renderers stay separate and local links remain inside one cluster",async()=>{
- for(const lang of locales){for(const d of global)assert.match(await destinationDiscoveryHtml(lang,d.id),/id="destination-discovery"/);assert.equal(await destinationDiscoveryHtml(lang,"it-rome-retired-area"),"");assert.match(localClusterDiscoveryHtml(lang,"it-rome"),/id="destination-local-cluster"/);for(const d of localAreas){const html=localClusterDiscoveryHtml(lang,d.id);assert.match(html,/id="destination-local-cluster"/,d.id+" "+lang);assert.ok(html.includes("/"+lang+"/places/italy/rome"));for(const sibling of localAreas.filter(x=>x.id!==d.id))assert.ok(html.includes(sibling.route));assert.ok(!html.includes("distance"));}for(const d of localLandmarks)assert.equal(localClusterDiscoveryHtml(lang,d.id),"");assert.equal(localClusterDiscoveryHtml(lang,"cz-vimperk"),"");}
+ for(const lang of locales){
+  for(const d of global)assert.match(await destinationDiscoveryHtml(lang,d.id),/id="destination-discovery"/);
+  assert.equal(await destinationDiscoveryHtml(lang,"it-rome-retired-area"),"");
+  assert.match(localClusterDiscoveryHtml(lang,"it-rome"),/id="destination-local-cluster"/);
+  for(const d of localAreas){
+   const html=localClusterDiscoveryHtml(lang,d.id);
+   assert.match(html,/id="destination-local-cluster"/,d.id+" "+lang);
+   assert.ok(html.includes("/"+lang+d.route),d.id+" links to its own localized route");
+   const parent=global.find(x=>x.id===d.parent_id);
+   assert.ok(parent,d.id+" has an active global parent");
+   assert.ok(html.includes("/"+lang+parent.route),d.id+" links to its global parent "+parent.id);
+   for(const sibling of localAreas.filter(x=>x.parent_id===d.parent_id&&x.id!==d.id))assert.ok(html.includes(sibling.route),d.id+" links only to its cluster sibling "+sibling.id);
+   assert.ok(!html.includes("distance"));
+  }
+  for(const d of localLandmarks)assert.equal(localClusterDiscoveryHtml(lang,d.id),"");
+  assert.equal(localClusterDiscoveryHtml(lang,"cz-vimperk"),"");
+ }
 });
 test("middleware independently injects global and local navigation for the Rome hub",async()=>{const d=registry.destinations.find(x=>x.id==="it-rome");const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Rome</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-discovery"/);assert.match(html,/id="destination-local-cluster"/);});
 test("middleware inserts local city navigation before an already-rendered global Nearest 8 section",async()=>{
@@ -41,8 +57,23 @@ test("middleware inserts local city navigation before an already-rendered global
  const html=await response.text();
  assert.ok(html.indexOf('id="destination-local-cluster"')<html.indexOf('id="destination-discovery"'));
 });
-
-test("middleware keeps area pages and landmark pages in their separate local navigation modes",async()=>{for(const d of localAreas){const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Area</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-local-cluster"/,d.id);assert.doesNotMatch(html,/id="destination-discovery"/,d.id);}for(const d of localLandmarks){const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Landmark</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-local-landmarks"/,d.id);assert.doesNotMatch(html,/id="destination-local-cluster"/,d.id);assert.doesNotMatch(html,/id="destination-discovery"/,d.id);}});
+test("middleware keeps area pages and landmark pages in their separate local navigation modes",async()=>{
+ for(const d of localAreas){
+  const request=new Request("https://europe-explorer.org/en"+d.route);
+  const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Area</h1></main></html>",{headers:{"content-type":"text/html"}})});
+  const html=await response.text();
+  assert.match(html,/id="destination-local-cluster"/,d.id);
+  assert.doesNotMatch(html,/id="destination-discovery"/,d.id);
+ }
+ for(const d of localLandmarks){
+  const request=new Request("https://europe-explorer.org/en"+d.route);
+  const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Landmark</h1></main></html>",{headers:{"content-type":"text/html"}})});
+  const html=await response.text();
+  assert.match(html,/id="destination-local-landmarks"/,d.id);
+  assert.doesNotMatch(html,/id="destination-local-cluster"/,d.id);
+  assert.doesNotMatch(html,/id="destination-discovery"/,d.id);
+ }
+});
 test("middleware preserves West Bohemia regional discovery",async()=>{const d=registry.destinations.find(x=>x.id==="cz-plzen");const request=new Request("https://europe-explorer.org/cs"+d.route);const response=await onRequest({request,next:async()=>new Response('<html><main><section id="west-bohemia-related"></section></main></html>',{headers:{"content-type":"text/html"}})});const html=await response.text();assert.equal((html.match(/destination-discovery/g)||[]).length,0);assert.match(html,/west-bohemia-related/);});
 test("standalone unparented landmarks stay outside both global and local navigation until a real hub exists",async()=>{const d=registry.destinations.find(x=>x.id==="at-pyramidenkogel");assert.ok(d);assert.equal(d.discovery_scope,"local_cluster");assert.equal(d.parent_id,null);for(const lang of locales){assert.equal(await destinationDiscoveryHtml(lang,d.id),"");assert.equal(localClusterDiscoveryHtml(lang,d.id),"");assert.equal(await localLandmarkDiscoveryHtml(lang,d.id),"");const request=new Request("https://europe-explorer.org/"+lang+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Pyramidenkogel</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.doesNotMatch(html,/id="destination-discovery"|id="destination-local-cluster"|id="destination-local-landmarks"/,lang+" standalone landmark has no fabricated parent or discovery links");}});
 test("middleware leaves unregistered routes unchanged",async()=>{const request=new Request("https://europe-explorer.org/cs/places/czechia/not-registered");const response=await onRequest({request,next:async()=>new Response("<html><main>Original</main></html>",{headers:{"content-type":"text/html"}})});assert.equal(await response.text(),"<html><main>Original</main></html>");});
