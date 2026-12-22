@@ -409,6 +409,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-loerrach",
+      "name": "Lörrach",
+      "route": "/places/germany/loerrach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6156,
+        "lon": 7.661
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lörrach",
+        "de": "Lörrach",
+        "en": "Lörrach",
+        "es": "Lörrach",
+        "fr": "Lörrach",
+        "it": "Lörrach",
+        "nl": "Lörrach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
