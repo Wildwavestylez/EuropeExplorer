@@ -91,3 +91,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrebienok
 - Podolínec
 - Belianska jaskyňa
+- Kežmarský hrad (Kežmarok samotný zůstává samostatnou SEO stránkou)
