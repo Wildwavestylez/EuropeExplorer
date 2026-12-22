@@ -95,3 +95,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Pieniny a prielom Dunajca (jedna SEO stránka)
 - Spišská Stará Ves
 - Červený Kláštor
+- Ľubovniansky hrad a skanzen (podstránka; Stará Ľubovňa samotná zůstává)
