@@ -1,5 +1,5 @@
 {
-  "registry_version": 1326,
+  "registry_version": 1327,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -61834,6 +61834,51 @@
         "https://commons.wikimedia.org/wiki/File:Rathaus_Gaggenau_1.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Gaggenau, průmyslové centrum v údolí Murg na vstupu do severního Schwarzwaldu. První zmínka 1243; markrabě Ludwig Wilhelm pronajal nový železný hamr 1683, sklárna přemístěna do Gaggenau 1772 a pracovala do 1911. Automobilová výroba navázala na továrnu Benz; Unimog vyráběn v Gaggenau 1951–2002, za 51 let 320 748 kusů, muzeum otevřeno 2006. Město je výchozím místem dálkové trasy Murgleiter a prochází jím Tour de Murg. Reprezentativní mapový bod u centra/radnice 48.8025,8.3197, zoom 16. Hero fotografie Rathaus Gaggenau 1.jpg, autor Immanuel Giel, public domain, Wikimedia Commons. Zdroje: oficiální město Gaggenau, Unimog Museum, Mercedes-Benz Trucks, Murgtal Tourismus a Wikimedia Commons."
+    },
+    {
+      "id": "de-baden-baden",
+      "name": "Baden-Baden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/baden-baden",
+      "source_file": "seo-pages/places/germany/baden-baden.js",
+      "coordinates": {
+        "lat": 48.7596,
+        "lon": 8.2397
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baden-Baden",
+        "de": "Baden-Baden",
+        "en": "Baden-Baden",
+        "es": "Baden-Baden",
+        "fr": "Baden-Baden",
+        "it": "Baden-Baden",
+        "nl": "Baden-Baden"
+      },
+      "aliases": [
+        "Baden-Baden",
+        "Baden-Baden, Baden-Württemberg",
+        "Baden-Baden, Germany",
+        "Aquae Aureliae"
+      ],
+      "created_from": "seo_sequence_1759",
+      "editorial_notes": "Samostatné lázeňské město Baden-Württemberg na západním okraji Černého lesa. Římské osídlení Aquae využívalo zdejší termální prameny; pozůstatky římských lázní se nacházejí pod Friedrichsbadem. V 19. století město získalo mezinárodní věhlas jako „letní metropole Evropy“, oblíbená aristokracií, umělci a intelektuály. Reprezentativní lázeňská krajina zahrnuje Kurhaus a kasino, Trinkhalle, historické lázně a Lichtentaler Allee podél řeky Oos. Od roku 2021 je součástí transnacionální sériové památky UNESCO Great Spa Towns of Europe (11 měst, 7 států). Souřadnice mapového bodu historického centra/Kurhausu 48.7596,8.2397; zoom 16. Hero fotografie Kurhaus Baden-Baden-26-2021-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.baden-baden.com/en/the-city ; https://www.baden-baden.com/en/unesco-world-heritage ; https://www.greatspatownsofeurope.eu/the-great-spa-towns/creating-a-world-heritage-site/baden-baden/ ; https://www.germany.travel/en/cities-culture/baden-baden.html ; https://commons.wikimedia.org/wiki/File:Baden-Baden-Kurhaus-26-2021-gje.jpg"
     }
   ],
   "version": 1302
