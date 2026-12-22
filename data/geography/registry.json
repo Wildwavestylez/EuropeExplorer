@@ -1,5 +1,5 @@
 {
-  "registry_version": 1312,
+  "registry_version": 1313,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60750,6 +60750,57 @@
         "https://commons.wikimedia.org/wiki/File:L%C3%B6rrach_Burgruine_R%C3%B6tteln_01.JPG"
       ],
       "editorial_notes": "Samostatná globální městská destinace, Kreisstadt Landkreis Lörrach a významné kulturní i nákupní centrum trojzemí Německa, Francie a Švýcarska. Osada doložena jako Lorracho roku 1102; tržní právo 1403, městská práva 1682. Burg Rötteln, jedna z největších zřícenin jižního Badenska, postavena v 11. století, rozšířena Hachberg-Hochberg a zničena 1678 francouzskými vojsky. Dreiländermuseum věnuje hlavní expozici historii regionu tří zemí; město známé festivalem Stimmen, sochařskými trasami a street art v Open Bridge. Poloha na jižním Markgräflerlandu poblíž Basileje, Alsaska a Černého lesa. Reprezentativní mapový bod centrum Lörrach 47.6156,7.6610, zoom 16. Hero fotografie Burg Rötteln, Zairon, Wikimedia Commons CC BY-SA 3.0. Zdroje: oficiální Stadt Lörrach / turistika / historie / Dreiländermuseum a Wikimedia Commons."
+    },
+    {
+      "id": "de-rheinfelden-baden",
+      "name": "Rheinfelden (Baden)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rheinfelden-baden",
+      "source_file": "seo-pages/places/germany/rheinfelden-baden.js",
+      "coordinates": {
+        "lat": 47.5557,
+        "lon": 7.789
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rheinfelden (Baden)",
+        "de": "Rheinfelden (Baden)",
+        "en": "Rheinfelden (Baden)",
+        "es": "Rheinfelden (Baden)",
+        "fr": "Rheinfelden (Baden)",
+        "it": "Rheinfelden (Baden)",
+        "nl": "Rheinfelden (Baden)"
+      },
+      "aliases": [
+        "Rheinfelden Baden",
+        "Rheinfelden (Baden), Baden-Württemberg",
+        "Rheinfelden (Baden), Germany"
+      ],
+      "sources": [
+        "https://www.rheinfelden.de/Stadt-Umwelt/Rheinfelden-am-Hochrhein/Stadtgeschichte",
+        "https://www.rheinfelden.de/Stadt-Umwelt/Rheinfelden-am-Hochrhein",
+        "https://www.tourismus-rheinfelden.de/stadt/wissenswertes",
+        "https://www.tourismus-rheinfelden.de/stadt/sehenswertes",
+        "https://www.tourismus-rheinfelden.de/tschamberhoehle/info",
+        "https://commons.wikimedia.org/wiki/File:Rheinfelden_(Baden)_-_Alte_Rheinbr%C3%BCcke,_Stadtstele_von_Leonhard_Eder,_Silhouette_von_Rheinfelden_AG.jpg"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace, druhá největší obec Landkreis Lörrach s 34 tisíci obyvateli, na německém břehu Hochrheinu v trojzemí Německa, Švýcarska a Francie. Dnešní centrum bylo před 1800 převážně zemědělskou krajinou; železnice Basel–Säckingen otevřela v roce 1856 zastávku Bei Rheinfelden. Průkopnická evropská říční vodní elektrárna byla dokončena a uvedena do provozu 1898, přilákala průmysl a pracovníky z Evropy. Městská práva 17. 10. 1922, jméno Rheinfelden (Baden); historické Nollingen se stalo součástí města. Starý most propojuje obě Rheinfelden přes hranici. Zajímavosti: Haus Salmegg, výstavní pavilon Kraftwerk 1898, Schloss Beuggen, Wasserturm, římské pozůstatky v Nollingen a Tschamberhöhle s přístupnými více než 500 m chodeb a vodopádem do 5 m (prohlídky/rezervace). Mapový bod starý most/centrum 47.5557,7.7890, zoom 16. Hero fotografie starý most a městská stéla, Latschari, Wikimedia Commons CC BY-SA 3.0. Zdroje: oficiální Stadt Rheinfelden, Tourismus Rheinfelden a Wikimedia Commons."
     }
   ],
   "version": 1300
