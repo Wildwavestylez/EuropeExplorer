@@ -6,7 +6,7 @@ const DESTINATION_ID='de-kuenzelsau'
 const CENTER={lat:'49.2793',lon:'9.6915',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Landappbw_174404_1818_Schloss_Bartenau_K%C3%BCnzelsau.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Landappbw_174404_1818_Schloss_Bartenau_K%C3%BCnzelsau.jpg","author":"EBIK08 (LandApp BW)","license":"CC0 1.0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/"}
-const REGION_PATH='/places/germany/baden-wuerttemberg'='/places/germany/baden-wuerttemberg'
+const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
