@@ -114,3 +114,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Veľké Kapušany (není okresní město)
 - Čierna nad Tisou
 - Slovenský Tokaj
+- Herliansky gejzír
