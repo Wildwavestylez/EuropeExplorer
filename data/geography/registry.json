@@ -1,5 +1,5 @@
 {
-  "registry_version": 1300,
+  "registry_version": 1301,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -38313,6 +38313,57 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "de-aalen",
+      "name": "Aalen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/aalen",
+      "source_file": "seo-pages/places/germany/aalen.js",
+      "coordinates": {
+        "lat": 48.8379,
+        "lon": 10.093
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aalen",
+        "de": "Aalen",
+        "en": "Aalen",
+        "es": "Aalen",
+        "fr": "Aalen",
+        "it": "Aalen",
+        "nl": "Aalen"
+      },
+      "aliases": [
+        "Aalen",
+        "Stadt Aalen",
+        "Aalen, Ostalbkreis",
+        "Aalen, Baden-Württemberg",
+        "Aalen, Germany"
+      ],
+      "sources": [
+        "https://www.aalen.de/stadtchronik.845.25.htm",
+        "https://www.aalen.de/2-aalen-im-mittelalter.851.25.htm",
+        "https://www.limesmuseum.de/ueber-uns/profil-geschichte",
+        "https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Ostalbkreis a významné centrum Ostwürttemberska na severovýchodním okraji Schwäbische Alb v údolí horního Kocheru. Ves Alon je doložena kolem 1136; založení města přibližně 1241–1246, roku 1360 svobodné říšské město. Velký požár 1634, následná obnova; později těžba železné rudy, železnice a průmysl. Římské jezdecké kastelum 2. století na Limesu, jedno z největších severně od Alp; Limesmuseum dnes sídlí na jeho areálu a prezentuje archeologické nálezy. Mapový bod historické radnice/Marktbrunnen 48.8379,10.0930, zoom 17. Hero fotografie Aalen Historisches Rathaus.jpg, Memorino, Wikimedia Commons, CC BY-SA 3.0 DE. Zdroje: https://www.aalen.de/stadtchronik.845.25.htm ; https://www.aalen.de/2-aalen-im-mittelalter.851.25.htm ; https://www.limesmuseum.de/ueber-uns/profil-geschichte ; https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg"
+    },
+    {
       "id": "de-abensberg",
       "name": "Abensberg",
       "country_code": "DE",
@@ -38987,6 +39038,58 @@
       "editorial_notes": "Bad Königshofen im Grabfeld is a historic spa town in Landkreis Rhön-Grabfeld, Lower Franconia; item in SEO sequence describes it as second-largest town in district. Official municipal tourism: Marktplatz with fountains and medieval Kornstein, Schlundhaus formerly Ratsschenke, Rathaus, Stadtpfarrkirche, Brauhaus and Schranne; Fachwerk and sandstone facades, narrow lanes in regular right-angle grid; natural healing-water lake. Official town profile: Grabfeld ancient settlement area; royal manor named Chuningshaoba; foundation possibly late 7th/early 8th c. but exact date unknown; Rathaus rebuilt in 16th c after fire; tower approx 65m. Hassberge Tourism: first written mention 741, historic square, Rathaus, remnants of old wall, protected Mariä Himmelfahrt church, late Gothic tower around 62m, local mineral springs Urbani and Regius, FrankenTherme lake, Kurpark, Wandelhalle, Gradierwerk, Kneipp. Municipal historic fortification tour mentions Pulverturm, Kasematten, old arsenal, gate and historic wells. Hero photo Marktplatz and Rathaus, Tilman2007, CC BY-SA 3.0. Map focus historical market square 50.3000,10.4680 zoom 16. Editorial story focuses early mention, fortified layout, market square, late Gothic church tower, preserved fortifications and modern spa tradition."
     },
     {
+      "id": "de-bad-mergentheim",
+      "name": "Bad Mergentheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-mergentheim",
+      "source_file": "seo-pages/places/germany/bad-mergentheim.js",
+      "coordinates": {
+        "lat": 49.4925,
+        "lon": 9.7733
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Mergentheim",
+        "de": "Bad Mergentheim",
+        "en": "Bad Mergentheim",
+        "es": "Bad Mergentheim",
+        "fr": "Bad Mergentheim",
+        "it": "Bad Mergentheim",
+        "nl": "Bad Mergentheim"
+      },
+      "aliases": [
+        "Bad Mergentheim",
+        "Mergentheim",
+        "Bad Mergentheim, Main-Tauber-Kreis",
+        "Bad Mergentheim, Baden-Württemberg",
+        "Bad Mergentheim, Germany"
+      ],
+      "sources": [
+        "https://www.bad-mergentheim.de/de/stadtleben/freizeiteinrichtungen/residenzschloss-mergentheim-id_1327/",
+        "https://visit.bad-mergentheim.de/de/kultur-schloss-genuss/schloss-schlosspark/",
+        "https://www.bad-mergentheim.de/de/stadtleben/freizeiteinrichtungen/kurpark-id_1332/",
+        "https://romantischestrasse.de/bad-mergentheim/",
+        "https://commons.wikimedia.org/wiki/File:Bad_Mergentheim-02-Deutschordensburg-2013-gje.jpg"
+      ],
+      "editorial_notes": "Historische Kreisstadt und Kurort im Taubertal. Mergentheim 1058 erstmals urkundlich erwähnt, Stadtrecht 1340. Von 1525 bis 1809 Residenz der Hoch- und Deutschmeister des Deutschen Ordens; Schloss aus mittelalterlicher Wasserburg zum Barockpalast umgebaut. Bedeutende Details: Berwart-Wendeltreppe, Schlosskirche, Deutschordensmuseum und Schlosspark. 1826 entdeckte Schäfer Franz Gehrig die später Wilhelmsquelle genannte Mineralquelle, die den Aufstieg zum Heilbad begründete. Kurpark über 134.000 m² mit Rosenbachlauf, Rosengarten und Japangarten. Map focus: Schloss/Altstadt, 49.4925, 9.7733, zoom 17. Hero photo: Bad Mergentheim-02-Deutschordensburg-2013-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Sources: official city castle and Kurpark pages, Visit Bad Mergentheim, Romantic Road and Wikimedia Commons."
+    },
+    {
       "id": "de-bad-neustadt-an-der-saale",
       "name": "Bad Neustadt an der Saale",
       "country_code": "DE",
@@ -39658,6 +39761,59 @@
       "editorial_notes": "Historická alpská městská destinace v jihovýchodním Bavorsku pod masivem Watzmann, centrum oblasti Berchtesgadener Land. Augustiniánské klášterní kanonie založeno kolem 1102; z ní vznikla knížecí proboštství, které bylo samostatným církevním územím do sekularizace 1803. Místní historie úzce spjata s těžbou soli; Berchtesgaden definitivně připojeno k Bavorsku 1810. Historické centrum kolem kolegiátního kostela a bývalé rezidence; poblíž Königssee a Nationalpark Berchtesgaden. Reprezentativní mapový bod 47.6324,13.0019 zoom 16. Hero fotografie Berchtesgaden-Panorama.jpg, Bernd Thaller, Wikimedia Commons, licenční údaje ověřit na souborové stránce. Zdroje: Markt Berchtesgaden Ortsgeschichte, Berchtesgaden Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-biberach-an-der-riss",
+      "name": "Biberach an der Riß",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/biberach-an-der-riss",
+      "source_file": "seo-pages/places/germany/biberach-an-der-riss.js",
+      "coordinates": {
+        "lat": 48.0992,
+        "lon": 9.79
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Biberach an der Riß",
+        "de": "Biberach an der Riß",
+        "en": "Biberach an der Riß",
+        "es": "Biberach an der Riß",
+        "fr": "Biberach an der Riß",
+        "it": "Biberach an der Riß",
+        "nl": "Biberach an der Riß"
+      },
+      "aliases": [
+        "Biberach an der Riß",
+        "Biberach an der Riss",
+        "Biberach, Baden-Württemberg",
+        "Biberach, Germany"
+      ],
+      "sources": [
+        "https://www.biberach-riss.de/Stadt-und-Politik/Stadtarchiv/Stadtgeschichte/Stadtgeschichte-chronologisch/",
+        "https://www.biberach-riss.de/Tourismus-Kultur-Freizeit/Tourismus/Stadtportrait/",
+        "https://www.visitbiberach.de/en/poi/detail/st.-martins-parish-church-2030422135",
+        "https://www.visitbiberach.de/en/poi/detail/market-square-and-donkey-monument-60b4120c22",
+        "https://www.visitbiberach.de/en/poi/detail/weberberg-d3022f6231",
+        "https://www.museum-biberach.de/Museum/Collection/History-/",
+        "https://commons.wikimedia.org/wiki/File:Biberach-Riss.JPG"
+      ],
+      "editorial_notes": "Kreisstadt und größte Stadt Landkreis Biberach, Große Kreisstadt in Baden-Württemberg, nördliches Oberschwaben am Fluss Riß. Erste urkundliche Erwähnung 1083, freie Reichsstadt; Marktplatz vermutlich im 12. Jahrhundert, Haus Kleeblatt von 1363. St. Martinskirche gotischer Bau des 14. Jahrhunderts, barockisiert 1746–48 durch Johannes Zick; Simultaneum seit 1548 für katholische und evangelische Gemeinde, historische konfessionelle Parität. Weberberg mit historischen Fachwerkhäusern des Weberviertels. Handelsgeschichte mit Barchent (Leinen-Baumwollstoff), Weberei und Gerberei; Hammerwalke von 1699. Geburtsstadt Christoph Martin Wielands; kulturell bekannt für Filmfestspiele, Schützenfest und Theater. Stadtzentrum/Marktplatz: 48.0992,9.7900, zoom 16. Hauptfoto Biberach-Riss.JPG, Michael Kettel, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Biberach Stadtchronik und Stadtportrait; Visit Biberach St. Martin, Marktplatz, Weberberg; Museum Biberach; Wikimedia Commons."
+    },
+    {
       "id": "de-bietigheim-bissingen",
       "name": "Bietigheim-Bissingen",
       "country_code": "DE",
@@ -39708,6 +39864,58 @@
         "https://commons.wikimedia.org/wiki/File:Bietigheim-Bissingen_Rathaus.jpg"
       ],
       "editorial_notes": "Samostatná globální městská destinace a druhé největší město Landkreis Ludwigsburg v Bádensko-Württembersku, tvořené historickými sídly Bietigheim a Bissingen. Bietigheim je poprvé doložen 13. 6. 789 jako Budinc-heim; Bissingen přibližně roku 870. Přírodní brod přes Enz a přítok Metter vytvořily strategický přechod. Bietigheim získal městská práva roku 1364. Staré město prosperovalo z obchodu a vinařství v 15.–16. století. Historická radnice je hrázděná stavba z roku 1507, potvrzená dendrochronologií; původně měla otevřenou přízemní halu, sál a arkýře, v 18. století byla omítnuta a později doplněna charakteristickou malbou. Kamenný most přes Enz byl stavěn 1456–1467; železniční napojení přišlo 1847 a viadukt přes Enz byl dokončen 1853. Moderní město vzniklo sloučením Bietigheimu a Bissingenu v roce 1975. Reprezentativní mapový bod: historická radnice/Marktplatz, 48.95929,9.12567, zoom 17. Hero fotografie: https://commons.wikimedia.org/wiki/File:Bietigheim-Bissingen_Rathaus.jpg, autor Heidas, CC BY-SA 3.0. Zdroje: Stadt Bietigheim-Bissingen Stadtgeschichte; Stadtarchiv – Rathaus-Geschichte a Bietigheim; Stuttgart Marketing; Wikimedia Commons."
+    },
+    {
+      "id": "de-blaustein",
+      "name": "Blaustein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/blaustein",
+      "source_file": "seo-pages/places/germany/blaustein.js",
+      "coordinates": {
+        "lat": 48.4166,
+        "lon": 9.8982
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Blaustein",
+        "de": "Blaustein",
+        "en": "Blaustein",
+        "es": "Blaustein",
+        "fr": "Blaustein",
+        "it": "Blaustein",
+        "nl": "Blaustein"
+      },
+      "aliases": [
+        "Blaustein",
+        "Blaustein, Alb-Donau-Kreis",
+        "Blaustein, Baden-Württemberg",
+        "Blaustein, Germany"
+      ],
+      "sources": [
+        "https://www.blaustein.de/kultur-tourismus/kulturorte/steinzeitdorf-ehrenstein",
+        "https://www.blaustein.de/rathaus-politik/stadtportraet/geschichte-der-stadt-blaustein",
+        "https://www.blaustein.de/kultur-tourismus/tourismus",
+        "https://www.blaustein.de/leben-in-blaustein/ortsteile/ehrenstein/historie",
+        "https://www.blaubeuren.de/Erlebnisregion-Achtal",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Klingenstein,_Blaustein_(Alb-Donau-Kreis).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Blaustein v Alb-Donau-Kreis, bez parent stránky; město vzniklo sloučením Ehrenstein a Klingenstein 1. 9. 1968, později se připojily další obce; city status od 1. 10. 2014. Území u Ulmu v údolí Blau a Lauter, na rozhraní Urdonautal a Švábské Alby. Pravěká osada Ehrenstein z doby před cca 6000 lety, severní lokalita UNESCO seriálního dědictví Prehistoric Pile Dwellings around the Alps; nálezy keramika, nástroje, přes 200 unikátních Ehrensteiner Scheiben. Klingenstein hrad středověkého původu (první zmínka 1215, podle lokální tradice vznik kolem počátku 12. století), historicky vazba na Ulmskou Königspfalz. Přírodní zajímavosti: Kleines Lautertal, řeky Blau a Lauter; Villa Lindenhof, Bad Blau. Mapové centrum Schloss Klingenstein / Blautal: 48.4166,9.8982, zoom 16. Hlavní foto Schloss Klingenstein, Blaustein (Alb-Donau-Kreis).jpg, Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Blaustein, Stadt Blaubeuren, Wikimedia Commons."
     },
     {
       "id": "de-bodenmais",
@@ -40065,6 +40273,57 @@
         "https://commons.wikimedia.org/wiki/File:Coburg-Veste-20-2018-gje.jpg"
       ],
       "editorial_notes": "Významná městská destinace Horních Frank; historické vévodské město pod dominantou Veste Coburg, poprvé písemně doloženou roku 1056. Pevnostní areál patří k nejrozsáhlejším v Německu; Martin Luther zde pobýval roku 1530 během říšského sněmu v Augsburgu. Historické centrum s Marktplatz, renesanční radnicí, vévodskou rezidencí Schloss Ehrenburg a Hofgarten. Coburg byl sídlem rodu Sachsen-Coburg und Gotha, jehož dynastické vazby zasáhly evropské panovnické domy; nedaleký Schloss Rosenau je rodištěm prince Alberta, manžela královny Viktorie. Reprezentativní bod 50.2597,10.9639, Marktplatz; mapový výřez zoom 17. Hero photo Coburg-Veste-20-2018-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje Stadt Coburg, Bayerische Schlösserverwaltung, Veste Coburg a Wikimedia Commons."
+    },
+    {
+      "id": "de-crailsheim",
+      "name": "Crailsheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/crailsheim",
+      "source_file": "seo-pages/places/germany/crailsheim.js",
+      "coordinates": {
+        "lat": 49.135,
+        "lon": 10.0704
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Crailsheim",
+        "de": "Crailsheim",
+        "en": "Crailsheim",
+        "es": "Crailsheim",
+        "fr": "Crailsheim",
+        "it": "Crailsheim",
+        "nl": "Crailsheim"
+      },
+      "aliases": [
+        "Crailsheim",
+        "Crailsheim, Landkreis Schwäbisch Hall",
+        "Crailsheim, Baden-Württemberg",
+        "Crailsheim, Germany"
+      ],
+      "sources": [
+        "https://www.crailsheim.de/stadtleben/crailsheim-allgemein/geschichte/",
+        "https://www.tourismus-crailsheim.de/ausfluege/tuerme+an+der+jagst",
+        "https://www.tourismus-crailsheim.de/ausfluege/10+dinge+in+crailsheim_+die+man+gesehen+haben+muss",
+        "https://www.museum-crailsheim.de/",
+        "https://commons.wikimedia.org/wiki/File:Crailsheim1.jpg"
+      ],
+      "editorial_notes": "Zweites größtes město Landkreis Schwäbisch Hall, Große Kreisstadt na řece Jagst v severovýchodním Bádensku-Württembersku. První písemná zmínka kolem 1136, městská práva 1316. Místní Horaffen-Sage odkazuje na údajné obléhání 1379–1380: obyvatelé podle pověsti upečením pečiva z poslední mouky a odvážným gestem přiměli obléhatele k odchodu; Horaffen jsou dodnes symbolem města. Johanneskirche stavěna 1398–1440, věž začala 1399; historické centrum zahrnuje Liebfrauenkapelle (vysvěcena 1393), Diebsturm, Zeughausturm a Rathaus. Crailsheim se od 1866 stal železničním uzlem s napojením na Jagstbahn, Kocherbahn, Tauberbahn a trať do Ansbachu. V únoru 1945 bylo centrum téměř zcela zničeno, poté obnoveno. Městské muzeum sídlí v areálu bývalého Heilig-Geist-Spital s jádrem z první poloviny 15. století. Reprezentativní mapový bod Kirchplatz/Johanneskirche 49.1350,10.0704, zoom 17. Hero photo Crailsheim1.jpg, Mikmaq, Wikimedia Commons, CC BY-SA 3.0 Unported. Sources: Stadt Crailsheim Geschichte, Tourismus Crailsheim Türme an der Jagst and 10 must-sees, Stadtmuseum Crailsheim, Wikimedia Commons image page."
     },
     {
       "id": "de-dachau",
@@ -40478,6 +40737,58 @@
         "https://www.rottalermuseumsstrasse.de/de/OID/Eggenfelden/Raum-fuer-Geschichte-und-Kunst"
       ],
       "editorial_notes": "Historischer Marktort im oberen Rottal, urkundlich erwähnt 1120; langgestreckter Stadtplatz, spätgotische Stadtpfarrkirche St. Nikolaus und St. Stephan („Dom des Rottals“), Kulturensemble SchlossÖkonomie Gern und Theater an der Rott."
+    },
+    {
+      "id": "de-ehingen-donau",
+      "name": "Ehingen (Donau)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ehingen-donau",
+      "source_file": "seo-pages/places/germany/ehingen-donau.js",
+      "coordinates": {
+        "lat": 48.2834,
+        "lon": 9.7275
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ehingen (Donau)",
+        "de": "Ehingen (Donau)",
+        "en": "Ehingen (Danube)",
+        "es": "Ehingen (Danubio)",
+        "fr": "Ehingen (Danube)",
+        "it": "Ehingen (Danubio)",
+        "nl": "Ehingen (Donau)"
+      },
+      "aliases": [
+        "Ehingen",
+        "Ehingen an der Donau",
+        "Ehingen (Donau), Baden-Württemberg",
+        "Ehingen, Germany"
+      ],
+      "sources": [
+        "https://www.ehingen.de/kultur-freizeit/galerien-museen-stadtgeschichte/stadtgeschichte",
+        "https://www.ehingen.de/stadt-buerger/unsere-stadt/anreise-stadtplan",
+        "https://www.deutsche-donau.de/staedte-orte/ehingen-donau/",
+        "https://www.oberschwaben-tourismus.de/attraktionen/stadtpfarrkirche-st.-blasius-913bddae18",
+        "https://commons.wikimedia.org/wiki/File:Ehingen_(Donau).jpg",
+        "https://www.katholisch-in-ehingen.de/"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Große Kreisstadt v Alb-Donau-Kreis v Bádensku-Württembersku, na Dunaji a Schmiechu při okraji Schwäbische Alb. Název Ehinga bezpečně doložen 961, městem 1267; hrabata z Bergu podpořila rozvoj. Město má odlišné Oberstadt a Unterstadt; hradby rozšířeny do 1343. Po habsburském období (od 1343) přešlo 1805 k Württembersku. V 17. století sídlo švábských rakouských zemských stavů; Landhaus, Ritterhaus z 1692. Tři charakteristické barokní věže: St. Blasius, Liebfrauenkirche, Herz-Jesu/Konviktskirche. St. Blasius má části ze 14. století, barokní přestavba 1738 a chorový interiér 1763–66; požár 1749 zničil asi 100 budov. Místní řemesla: sukno, tkalcovství, koželužství. Dnes historické centrum, Donau-Radweg, Groggensee Stadtgarten a regionální pivní kultura. Mapový bod Marktplatz/St. Blasius 48.2834,9.7275 zoom 16. Hero panorama Ehingen (Donau).jpg, Dr. Eugen Lehle, Wikimedia Commons, CC BY-SA 3.0. Sources: city official Stadtgeschichte; Deutsche Donau tourism; Oberschwaben tourism St. Blasius; Commons image page. Ergänzende offizielle kirchliche Quelle: katholisch-in-ehingen.de, die Ehingen als „Stadt der schönen Kirchen“ beschreibt."
     },
     {
       "id": "de-eibsee",
@@ -41156,6 +41467,57 @@
       "editorial_notes": "Historická Kreisstadt Landkreis Aichach-Friedberg v bavorské Švábsko. Město založili 1264 vévoda Ludvík II. Bavorský a jeho synovec Konradin jako opevněnou plánovanou osadu vůči Augsburgu a u solné cesty. Dochované hradby, Wittelsbacher Schloss (hradní počátky kolem 1257; renesanční přestavba po požáru 1541), muzeum s hodinami a friedbergskou fajánsí, radnice 1673/74 a Marienbrunnen s Mariensäule připomínající mor 1599. V 17.–18. století významné centrum hodinářství a exportu. Festival Friedberger Zeit každé tři roky připomíná tuto éru. Hero Rathaus Friedberg (Bayern).jpg, Henri97, CC0 1.0. Zdroje: Stadt Friedberg, Wittelsbacher Land, Wikimedia Commons."
     },
     {
+      "id": "de-friedrichshafen",
+      "name": "Friedrichshafen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/friedrichshafen",
+      "source_file": "seo-pages/places/germany/friedrichshafen.js",
+      "coordinates": {
+        "lat": 47.6513,
+        "lon": 9.4833
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friedrichshafen",
+        "de": "Friedrichshafen",
+        "en": "Friedrichshafen",
+        "es": "Friedrichshafen",
+        "fr": "Friedrichshafen",
+        "it": "Friedrichshafen",
+        "nl": "Friedrichshafen"
+      },
+      "aliases": [
+        "Friedrichshafen",
+        "Friedrichshafen, Baden-Württemberg",
+        "Friedrichshafen, Bodenseekreis",
+        "Friedrichshafen, Germany"
+      ],
+      "sources": [
+        "https://www.friedrichshafen.de/buerger-stadt/die-stadt/stadtgeschichte/friedrichshafen/",
+        "https://www.friedrichshafen.de/tourismus/entdecken-erleben/sehenswuerdigkeiten/",
+        "https://www.bodensee-vital.de/en/where-to-travel/lake-constance-cities/friedrichshafen",
+        "https://www.friedrichshafen.de/tourismus/entdecken-erleben/zeppelin/",
+        "https://commons.wikimedia.org/wiki/File:Friedrichshafen_castle.jpg"
+      ],
+      "editorial_notes": "City on Lake Constance, 1811 founding/name change from Buchhorn, Zeppelin airship history, harbour and lakeside promenade, Zeppelin Museum and Dornier Museum, baroque Schlosskirche former Hofen monastery, severe WWII destruction and rebuilding. Map 47.6513, 9.4833 zoom 16. Hero photo Friedrichshafen castle.jpg by Doris Antony, Wikimedia Commons CC BY-SA 3.0. Sources: official city history and sights, Bodensee tourism, Wikimedia Commons."
+    },
+    {
       "id": "de-fuerstenfeldbruck",
       "name": "Fürstenfeldbruck",
       "country_code": "DE",
@@ -41516,6 +41878,60 @@
       "editorial_notes": "Gersthofen, severní soused Augsburgu v Landkreis Augsburg, leží mezi Lechem a Schmutter. Osada Gerfredshova je doložena roku 969. U dnešního kostela sv. Jakuba stála římská svatyně Merkura; její zbytky byly odkryty při přestavbě 1854. Kamenný románský kostel z 12. století byl nahrazen novorománským chrámem vysvěceným 1864. Římská Via Claudia Augusta procházela zdejším širším regionem. Město má Ballonmuseum věnované historii a technice balónového létání; oficiální museum jej označuje za jedno z největších a nejstarších muzeí svého oboru. Centrum/Rathausplatz, souřadnice 48.4170,10.8792, zoom 16. Hero fotografie Bahnhofstraße s Ballonmuseum, Flodur63, Wikimedia Commons, CC BY-SA 4.0. Zdroje město Gersthofen, farnost St. Jakobus, Ballonmuseum a Wikimedia Commons."
     },
     {
+      "id": "de-giengen-an-der-brenz",
+      "name": "Giengen an der Brenz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/giengen-an-der-brenz",
+      "source_file": "seo-pages/places/germany/giengen-an-der-brenz.js",
+      "coordinates": {
+        "lat": 48.6209,
+        "lon": 10.2448
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Giengen an der Brenz",
+        "de": "Giengen an der Brenz",
+        "en": "Giengen an der Brenz",
+        "es": "Giengen an der Brenz",
+        "fr": "Giengen an der Brenz",
+        "it": "Giengen an der Brenz",
+        "nl": "Giengen an der Brenz"
+      },
+      "aliases": [
+        "Giengen an der Brenz",
+        "Giengen",
+        "Giengen, Landkreis Heidenheim",
+        "Giengen, Baden-Württemberg",
+        "Giengen an der Brenz, Germany"
+      ],
+      "sources": [
+        "https://www.giengen.de/de/Unsere-Stadt/Stadtgeschichte",
+        "https://www.giengen.de/de/Unsere-Stadt/Stadtportrait",
+        "https://www.giengen.de/de/Freizeit-Tourismus/Service/Tourist-Information",
+        "https://www.giengen.de/de/Freizeit-Tourismus/Sehen-Staunen/Stadtkirche",
+        "https://www.giengen.de/de/Freizeit-Tourismus/Sehen-Staunen/Stadtfuehrungen",
+        "https://www.heidenheimer-brenzregion.de/ort/giengen-an-der-brenz-3d6c2665f3",
+        "https://commons.wikimedia.org/wiki/File:Giengen-an-der-Brenz--Kirchplatz-und-Stadtkirche.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, druhé největší město Landkreis Heidenheim, bývalá Freie Reichsstadt v údolí Brenz na východním okraji Schwäbische Alb. První písemná zmínka spojená s markrabětem Diepoldem z roku 1078; přes štaufské dědictví se rozvíjelo jako říšské město. V 16. století bylo jednou z menších, ale bohatých říšských měst. Staré město téměř pravoúhlého půdorysu, historické uličky a měšťanské domy. Stadtkirche se dvěma nestejnými věžemi: Bläserturm součást původního opevnění, zvonová věž po požáru 1634 znovu vystavěna v barokním stylu a dokončena 1711; ve středu a neděli se ozývají věžní trubači. Město proslavila Margarete Steiff, svět značky plyšových hraček s knoflíkem v uchu a Steiff Museum. Významné místní osobnosti také Lina Hähnle, zakladatelka Bund für Vogelschutz/NABU, a Maria Gräfin von Linden, první německá profesorka přírodních věd. Okolí s jalovcovými vřesovišti a Charlottenhöhle u Hürben, jednou z nejdelších zpřístupněných jeskyní jižního Německa; Alte Mühle Burgberg z roku 1344. Mapový bod Kirchplatz/Stadtkirche 48.6209,10.2448, zoom 17. Hero photo Giengen-an-der-Brenz--Kirchplatz-und-Stadtkirche.jpg, Dguendel, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Giengen Stadtgeschichte, Stadtportrait, Tourist-Info, Stadtkirche, Stadtführungen, Heidenheimer Brenzregion a Wikimedia Commons."
+    },
+    {
       "id": "de-goeppingen",
       "name": "Göppingen",
       "country_code": "DE",
@@ -41851,6 +42267,57 @@
         "https://commons.wikimedia.org/wiki/File:Hassfurt-Rathaus-06-2012-gje.jpg"
       ],
       "editorial_notes": "Kreisstadt des Landkreises Haßberge in Unterfranken, historisches Mainuferstädtchen zwischen Naturparks Haßberge und Steigerwald. Erste urkundliche Erwähnung 1230, Stadtrechte 1235 durch Fürstbischof Hermann von Lobdeburg. Langgestreckte historische Altstadt mit breiter Hauptstraße und zwei Stadttürmen. Spätgotische Ritterkapelle: Baubeginn 1431, Weihe 1465; dreireihiger Wappenfries am Chor mit 230 heraldischen Schilden fränkischer und schwäbischer Adelsfamilien. Historisches Rathaus aus dem 16. Jahrhundert am Marktplatz, Stadtpfarrkirche mit Holzfiguren von Tilman Riemenschneider, ehemalige fürstbischöfliche Zehntscheune seit 1988 Stadthalle; Mainpromenade. Map center Altstadt/Marktplatz 50.03156, 10.50709 zoom 17. Hero photo Altes Rathaus Haßfurt by Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Haßfurt Chronik, Stadtrundgang, Ritterkapelle documentation; Haßberge Tourism; FrankenTourismus; Bayerischer geodätischer Referenzpunkt; Wikimedia Commons image file."
+    },
+    {
+      "id": "de-heidenheim-an-der-brenz",
+      "name": "Heidenheim an der Brenz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/heidenheim-an-der-brenz",
+      "source_file": "seo-pages/places/germany/heidenheim-an-der-brenz.js",
+      "coordinates": {
+        "lat": 48.6781,
+        "lon": 10.1517
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heidenheim an der Brenz",
+        "de": "Heidenheim an der Brenz",
+        "en": "Heidenheim an der Brenz",
+        "es": "Heidenheim an der Brenz",
+        "fr": "Heidenheim an der Brenz",
+        "it": "Heidenheim an der Brenz",
+        "nl": "Heidenheim an der Brenz"
+      },
+      "aliases": [
+        "Heidenheim an der Brenz",
+        "Heidenheim",
+        "Heidenheim, Baden-Württemberg",
+        "Heidenheim an der Brenz, Germany"
+      ],
+      "sources": [
+        "https://www.heidenheim.de/leben/stadtportrait",
+        "https://www.tourismus-heidenheim.de/stadtrundgang/schloss+hellenstein",
+        "https://www.tourismus-heidenheim.de/site/Heidenheim-Tourismus/get/documents_E-2127470301/heidenheim/HDH_Tourismus_Bibliothek/Stadtrundgang/Stadtrundgang%20Vorder-%20und%20Rueckseite2023_fuer%20homepage_Deutsch.pdf",
+        "https://www.tourismus-heidenheim.de/%2CLde/schlossberg/informationen%2Bschloss%2Bhellenstein",
+        "https://commons.wikimedia.org/wiki/File:Das_Schloss_Hellenstein._Das_Torhaus.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Heidenheim, größte Stadt des Kreises, Industrie- und Kulturzentrum am nordöstlichen Rand der Schwäbischen Alb nahe Bayern. Wahrzeichen Schloss Hellenstein: ursprüngliche Stauferburg entstand zwischen 1130 und 1145; Brand 1530 zerstörte sie fast vollständig, Ruinen des Rittersaals blieben und sind Bühne der jährlichen Opernfestspiele. Herzog Friedrich I. von Württemberg ließ neben der mittelalterlichen Burg ein Renaissance-Schloss errichten. Heute Museen, Schlosskirche, wechselnde Ausstellungen und Kutschenmuseum im Fruchtkasten mit rund 80 Fahrzeugen; besonders eine Motordroschke von 1898, als ältestes Taxi Deutschlands bezeichnet. Altstadt im Brenztal; Stadtrundgang nennt Altes Rathaus 1846 aus Heidenheimer Oolith, Pauluskirche 1898, Bürgerturm/Türmle aus ca. 1400, Knöpfleswäscherin-Brunnen und moderne Rathausarchitektur von 1972. Brenzpark entstand als Fortführung des Landesgartenschaugeländes 2006, Ziel war die Brenz stärker ins Stadtbild zu holen. Industriegeschichte mit Voith und Hartmann; Naturtheater, Wildpark und Stadtwald auf dem Schlossberg. Map centre historic town/Marktplatz 48.6781,10.1517, zoom 17. Hero photo: Das Schloss Hellenstein. Das Torhaus, Holger Uwe Schmitt, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Heidenheim Stadtportrait/Stadtgeschichte; Heidenheim Tourismus Schloss Hellenstein und Stadtrundgang; Wikimedia Commons."
     },
     {
       "id": "de-heilbronn",
@@ -42935,6 +43402,60 @@
       "editorial_notes": "Samostatná historická městská destinace Krumbach (Schwaben), druhé největší město Landkreis Günzburg, významné obchodní a kulturní centrum v údolí Kammel, střední Švábsko. Reprezentativní mapový bod St. Michael a centrum města: 48.2445,10.3633, zoom 16. Historická radnice na tržišti z roku 1679; Lichtensteinisches Schloss, renesanční stavba cca 1530–1535, později správní a soudní využití; Stadtpfarrkirche St. Michael 1751–1753, rokoková stavba s malbami Franze Martina Kuena; Hürbener Wasserschloss a židovské dědictví Hürbenu, místo někdejší synagogy a židovský hřbitov; Krumbad, švábské Heilbad s tradicí přes 600 let. Hero fotografie zachycuje Kammel a St. Michael, Manfred Kunz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Krumbach, Bayerisch-Schwaben tourism, municipal church/castle tour, official municipal brochure, Wikimedia Commons."
     },
     {
+      "id": "de-kuenzelsau",
+      "name": "Künzelsau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kuenzelsau",
+      "source_file": "seo-pages/places/germany/kuenzelsau.js",
+      "coordinates": {
+        "lat": 49.2793,
+        "lon": 9.6915
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Künzelsau",
+        "de": "Künzelsau",
+        "en": "Künzelsau",
+        "es": "Künzelsau",
+        "fr": "Künzelsau",
+        "it": "Künzelsau",
+        "nl": "Künzelsau"
+      },
+      "aliases": [
+        "Künzelsau",
+        "Kuenzelsau",
+        "Künzelsau, Hohenlohekreis",
+        "Künzelsau, Baden-Württemberg",
+        "Künzelsau, Germany"
+      ],
+      "sources": [
+        "https://www.kuenzelsau.de/stadtportrait/stadtgeschichte",
+        "https://www.kuenzelsau.de/freizeit-und-kultur/kultur/sehenswuerdigkeiten",
+        "https://www.kuenzelsau.de/freizeit-und-kultur/kultur/sehenswuerdigkeiten/schloss",
+        "https://www.hohenlohekreis.de/unser-kreis/portrait/staedte-gemeinden/kuenzelsau",
+        "https://www.hohenlohe.de/attraktion/kuenzelsau-liebenswerte-kreisstadt-cb56164603",
+        "https://commons.wikimedia.org/wiki/File:Landappbw_174404_1818_Schloss_Bartenau_K%C3%BCnzelsau.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Hohenlohekreises im Kochertal. Erste urkundliche Erwähnung um 1098, mittelalterlicher Marktort mit wechselnden Ganerben und Herrschaftsrechten. Schloss Bartenau wurde 1679–1691 anstelle einer Wasserburg als Residenz der Hohenlohe-Künzelsau errichtet; heute Schlossgymnasium mit Internat, Innenbesichtigung nicht möglich. Johanneskirche spät-11. Jh. mit Kanzel Leonhard Kern (1617) und Werken der Familie Sommer. Historische Altstadt, Altes Rathaus, Stadtmuseum im ehemaligen Patrizierhaus, Kulturangebote der Würth-Museen im Ortsteil Gaisbach, Carmen Würth Forum, Kocher-Jagst-Radweg und Standseilbahn mit Aussicht. Repräsentativer Map-Punkt 49.2793,9.6915, zoom 17. Hauptbild Schloss Bartenau: Landappbw 174404, EBIK08, CC0 1.0, verifiziert via Wikimedia Commons/LEO-BW. Quellen: Stadt Künzelsau, Hohenlohekreis, Touristikgemeinschaft Hohenlohe.",
+      "created_from": "SEO_SEQUENCE item 1677; seven-language city landing page"
+    },
+    {
       "id": "de-kulmbach",
       "name": "Kulmbach",
       "country_code": "DE",
@@ -43353,6 +43874,59 @@
         "https://commons.wikimedia.org/wiki/File:Lauingen_Schimmelturm.jpg"
       ],
       "editorial_notes": "Druhé největší město Landkreis Dillingen, na Dunaji v Bayerisch-Schwaben. Vzniklo z alamanské osady 6./7. století, Staufové je povýšili na město kolem 1150 a podle tradice opevnili za Friedricha Barbarossy. Později druhá rezidence bavorských vévodů, prosperita díky dálkovému obchodu a řemeslům. Historické tržiště s klasistickou radnicí, Albertus-Magnus-Denkmal a 54m Schimmelturm/Hofturm; stavba zahájena 1457, dokončena 1478, malované legendy o bílém koni a užití římských kvádrů z Faimingenu ve spodní stavbě. Albertus Magnus, narozen kolem 1200, významný středověký teolog, filozof a přírodovědec; spojoval Aristotela s křesťanským učením. V městské části Faimingen částečně rekonstruovaný římský Apollo-Grannus-Tempel, známý jako velké římské svatyně severně od Alp. Map center Marktplatz/Rathaus 48.5676,10.4286, zoom 16. Hero Schimmelturm am Marktplatz, Dr. Eugen Lehle, Wikimedia Commons, GFDL 1.2 or later and CC BY-SA 3.0. Zdroje město Lauingen, Bayerisch-Schwaben, Dillinger Land, Wikimedia Commons."
+    },
+    {
+      "id": "de-laupheim",
+      "name": "Laupheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/laupheim",
+      "source_file": "seo-pages/places/germany/laupheim.js",
+      "coordinates": {
+        "lat": 48.2274,
+        "lon": 9.8847
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Laupheim",
+        "de": "Laupheim",
+        "en": "Laupheim",
+        "es": "Laupheim",
+        "fr": "Laupheim",
+        "it": "Laupheim",
+        "nl": "Laupheim"
+      },
+      "aliases": [
+        "Laupheim",
+        "Laupheim, Baden-Württemberg",
+        "Laupheim, Landkreis Biberach",
+        "Laupheim, Germany"
+      ],
+      "sources": [
+        "https://www.laupheim.de/unsere-stadt/geschichte-laupheims/historischer-werdegang",
+        "https://www.laupheim.de/unsere-stadt/geschichte-laupheims/judentum",
+        "https://www.laupheim.de/freizeit-kultur/kultureinrichtungen/museum",
+        "https://www.laupheim.de/freizeit-kultur/tourismus/schloss-grosslaupheim",
+        "https://www.museum-laupheim.de/",
+        "https://www.oberschwaben-tourismus.de/themenwelten/oberschwaebische-barockstrasse/lauschtouren/lauschtour-laupheim",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Gro%C3%9Flaupheim.jpg"
+      ],
+      "editorial_notes": "Stadt und zweitgrößte Stadt im Landkreis Biberach, Oberschwaben, Baden-Württemberg. Erstmals urkundlich erwähnt 778. Historisches Schloss Großlaupheim mit Lehensburg, Neuem Schloss, Vogtei und ehemaligem Ökonomiegebäude; heute Kulturhaus, Stadtarchiv und Museum. Das Museum zur Geschichte von Christen und Juden wurde 1998 eröffnet; neue Dauerausstellung Jüdische Beziehungsgeschichten seit 2024. Erste jüdische Familien wurden 1724 aufgenommen; im 19. Jahrhundert war Laupheim eine der größten, laut Stadtportal die größte jüdische Gemeinde Württembergs. Jüdisches Leben prägte Handel, Gewerbe und Stadtgesellschaft; bekannte Laupheimer: Hollywood-Filmpionier Carl Laemmle und Jugendstil-Künstler Friedrich Adler. Gemeinde wurde durch NS-Verfolgung, Synagogenzerstörung 1938 und Deportation 1942 ausgelöscht. Jüdischer Friedhof mit etwa 1.200 Grabstellen und rund 1.000 Grabsteinen, ältester erkennbarer Stein 1740. Schlosspark und Rosengarten, barocke Pfarrkirche und St. Leonhard Wallfahrtskirche. Repräsentativer Map-Punkt Rathaus/Altstadt 48.2274, 9.8847, zoom 16. Hero photo Schloss Großlaupheim.jpg, Looniverse, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Laupheim Stadtgeschichte, Judentum, Museum und Schloss; Museum Laupheim; Oberschwaben Tourismus; Commons Bildseite."
     },
     {
       "id": "de-lichtenfels",
@@ -43925,6 +44499,60 @@
         "https://commons.wikimedia.org/wiki/File:Marktplatz_1_Memmingen_20190517_002.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page Memmingen, bývalé svobodné říšské město v bavorském Švábsku. První zmínka 1128; rozvoj říšského města od 1268, cechovní ústava 1347. Historické centrum s Marktplatz, Rathaus (pozdně středověké jádro 1488, rokoková fasáda 1765), Steuerhaus (1495), Großzunft, Hermansbau/Stadtmuseum (1766), Antonierhaus s muzei, Siebendächerhaus hrázděný dům koželuhů z 1601 (poškozen 1945 a obnoven), Weinmarkt s cechovními domy a Freiheitsbrunnen. V Kramerzunft se roku 1525 setkali zástupci sedláků a Sebastian Lotzer sepsal Dvanáct článků, důležitý raný text evropských dějin svobody a práv. Reprezentativní mapový bod historického Marktplatz 47.9878,10.1817, zoom 16. Hero fotografie Marktplatz 1 Memmingen 20190517 002.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Memmingen Tourismus (historické budovy a městská brožura), městský portál Denkmalpflege, Wikimedia Commons. Sedm jazyků CS/DE/EN/ES/FR/IT/NL, global discovery scope."
+    },
+    {
+      "id": "de-metzingen",
+      "name": "Metzingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/metzingen",
+      "source_file": "seo-pages/places/germany/metzingen.js",
+      "coordinates": {
+        "lat": 48.54075,
+        "lon": 9.28664
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Metzingen",
+        "de": "Metzingen",
+        "en": "Metzingen",
+        "es": "Metzingen",
+        "fr": "Metzingen",
+        "it": "Metzingen",
+        "nl": "Metzingen"
+      },
+      "aliases": [
+        "Metzingen",
+        "Metzingen, Baden-Württemberg",
+        "Metzingen, Landkreis Reutlingen",
+        "Metzingen, Germany"
+      ],
+      "sources": [
+        "https://www.metzingen.de/ortsportrait",
+        "https://www.metzingen.de/Stadt-Service/Unser-Metzingen/Stadtportrait-und-historie",
+        "https://www.metzingen.de/Erlebnis-Shopping/Geniessen/Weinsueden/Sieben-Keltern-Platz",
+        "https://weinbaumuseum-metzingen.de/sieben-keltern",
+        "https://www.stuttgart-tourist.de/en/a-metzingen-tourist-information",
+        "https://www.outletcity.com/en/metzingen/about-us/",
+        "https://commons.wikimedia.org/wiki/File:Metzingen,_7K_-_Herrschaftkelter_von_S%C3%BCd-Osten.jpg"
+      ],
+      "editorial_notes": "Metzingen, Große Kreisstadt im Landkreis Reutlingen am nördlichen Rand der Schwäbischen Alb im Erms-Tal. Erste urkundliche Erwähnung 1075; Weinbau seit dem späten 11. Jahrhundert. Ensemble der Sieben Keltern am Kelternplatz erstmals 1281 erwähnt, historische Keltern als Schutz- und Arbeitsgebäude für Kelterbäume, Geräte und Vorräte. Heute Keltern mit Weinbaumuseum, Bibliothek/Kalebskelter, Vinothek, Markt- und Veranstaltungskeltern; kultureller Mittelpunkt und Festplatz. Outletcity mit internationalen Premiumlabels und modernen Geschäften um Lindenplatz/Hugo-Boss-Platz ist wichtiger internationaler Shoppingstandort. Historischer Weinort und moderne Shoppingstadt zugleich; Weinberge, Obstwiesen, Erms-Tal, Biosphärengebiet Schwäbische Alb sowie Ortsteile Neuhausen und Glems mit ländlichem Charakter. Map focus Sieben Keltern/Kelternplatz 48.54075, 9.28664 zoom 17. Hero photo: Herrschaftkelter, historic Seven Wine Presses ensemble; Wikimedia Commons Vux, CC BY-SA 3.0. Sources Stadt Metzingen, Weinbaumuseum Metzingen, Erlebnisregion Stuttgart, Outletcity Metzingen, Wikimedia Commons.",
+      "version": 1
     },
     {
       "id": "de-miesbach",
@@ -45225,6 +45853,60 @@
       "editorial_notes": "Historické francké město na Mohanu v jižní části Landkreis Würzburg. Dochované městské opevnění s branami a věžemi, Nová radnice dokončená 1513 s figurkovými a měsíčními hodinami, Stará radnice s pranýřem a knihovnou, kostel sv. Ondřeje poprvé písemně zmíněný 1276 s dřevořezbou sv. Mikuláše od Tilmana Riemenschneidera. Mapa je centrována na historické centrum a Novou radnici. Hero photo: Bronstein, Wikimedia Commons, GFDL 1.2 or later. Sources: Stadt Ochsenfurt, Visit Ochsenfurt, Wikimedia Commons."
     },
     {
+      "id": "de-oehringen",
+      "name": "Öhringen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oehringen",
+      "source_file": "seo-pages/places/germany/oehringen.js",
+      "coordinates": {
+        "lat": 49.199899,
+        "lon": 9.502973
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Öhringen",
+        "de": "Öhringen",
+        "en": "Öhringen",
+        "es": "Öhringen",
+        "fr": "Öhringen",
+        "it": "Öhringen",
+        "nl": "Öhringen"
+      },
+      "aliases": [
+        "Öhringen",
+        "Oehringen",
+        "Öhringen, Hohenlohekreis",
+        "Öhringen, Baden-Württemberg",
+        "Öhringen, Germany"
+      ],
+      "sources": [
+        "https://www.hohenlohe.de/ort/oehringen-fba7d4ca53",
+        "https://www.hohenlohekreis.de/unser-kreis/portrait/staedte--gemeinden/oehringen",
+        "https://www.limesstrasse.de/deutsche-limes-strasse/limes-strasse/mitgliedsorte/oehringen/",
+        "https://www.hohenlohe.de/attraktion/stiftskirche-st.-peter-und-paul-114924689a",
+        "https://www.hohenlohe.de/attraktion/hofgarten-88bbffe832",
+        "https://commons.wikimedia.org/wiki/File:Castle_of_Oehringen_(5).jpg"
+      ],
+      "editorial_notes": "Größte Stadt und Mittelzentrum des Hohenlohekreises. Die römische Siedlung Vicus Aurelianus lag am UNESCO-Welterbe Obergermanisch-Raetischer Limes; im heutigen Stadtgebiet befanden sich zwei Kohortenkastelle. Der Name Oringowe ist in der Stiftungsurkunde des örtlichen Chorherrenstifts 1037 belegt. Öhringen wurde 1677 erstmals Residenz der Hohenlohe-Neuenstein; das Renaissance-Residenzschloss, begonnen 1611 und später erweitert, dient heute als Rathaus. Die spätgotische Stiftskirche St. Peter und Paul prägt mit ihren Türmen den Marktplatz; sie bewahrt Krypta, Grabmäler und einen Hochaltar um 1500. Der barocke Hofgarten wurde ab 1713 angelegt und später um englischen Landschaftspark und Hoftheater ergänzt. Die Landesgartenschau 2016 prägte die Grünflächen entlang der Ohrn. Repräsentativer Map-Punkt 49.199899,9.502973 im historischen Zentrum, zoom 17. Hauptbild Schloss Öhringen: Tournasol7/Krzysztof Golik, CC BY-SA 4.0, verifiziert via Wikimedia Commons. Quellen: Stadt Öhringen, Hohenlohekreis, Touristikgemeinschaft Hohenlohe und Deutsche Limesstraße.",
+      "created_from": "SEO_SEQUENCE item 1678; seven-language city landing page"
+    },
+    {
       "id": "de-olympiapark-olympiastadion",
       "name": "Olympiapark und Olympiastadion",
       "country_code": "DE",
@@ -45690,6 +46372,57 @@
       "created_from": "SEO_SEQUENCE.md item 1173; seven-language city landing page"
     },
     {
+      "id": "de-ravensburg",
+      "name": "Ravensburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ravensburg",
+      "source_file": "seo-pages/places/germany/ravensburg.js",
+      "coordinates": {
+        "lat": 47.7811,
+        "lon": 9.6125
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ravensburg",
+        "de": "Ravensburg",
+        "en": "Ravensburg",
+        "es": "Ravensburg",
+        "fr": "Ravensburg",
+        "it": "Ravensburg",
+        "nl": "Ravensburg"
+      },
+      "aliases": [
+        "Ravensburg",
+        "Ravensburg, Baden-Württemberg",
+        "Ravensburg, Oberschwaben",
+        "Ravensburg, Germany"
+      ],
+      "sources": [
+        "https://www.ravensburg.de/rv/en/",
+        "https://www.ravensburg.de/rv/tourismus/",
+        "https://www.ravensburg.de/rv/kultur-freizeit-einkaufen/museumsviertel/museum-humpis-quartier.php",
+        "https://www.lindau.de/en/adresses/ravensburg/",
+        "https://commons.wikimedia.org/wiki/File:Ravensburg_-_Aussicht_auf_Stadt,_Blaserturm_und_Mehlsack.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Ravensburg in Oberschwaben, Baden-Württemberg; historic Free Imperial City from 1276, town grew from 11th-century settlement below Welf castle. Major medieval trading centre in 14th–15th centuries, linen/textile and paper commerce connected throughout Europe including Spain and Netherlands. Nickname City of Towers and Gates with over a dozen medieval defensive towers/gates, notable Mehlsack (51m, tower dating 1425) and Blaserturm. Marienplatz central old town; Bachstraße with open city stream, Marktstraße; Humpis-Quartier is well-preserved late-medieval residential quarter/museum telling 1,000 years of city history across several historic buildings. Ravensburger games company connection modern popular association; avoid confusing brand with city history. Map center old town 47.7811, 9.6125 zoom 16. Hero photo Ravensburg - Aussicht auf Stadt, Blaserturm und Mehlsack.jpg, Franzfoto, Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
       "id": "de-regen",
       "name": "Regen",
       "country_code": "DE",
@@ -46047,6 +46780,57 @@
         "https://commons.wikimedia.org/wiki/File:Ansbach,_Residenz-003.jpg"
       ],
       "editorial_notes": "Samostatná landmark podstránka města Ansbach, nikoli nová city page. Rezidence vyrostla ze středověkého komplexu, přestavba 1705–1730, interiéry převážně 1734–1745 pod Leopoldo Retti. 27 Prunkräume; hlavní patro se třemi oddělenými apartmány markraběte, markraběnky a hostů pro dvorské ceremonie. Festsaal s freskou Carla Carloneho, rokoko galerie, Spiegelkabinett s míšeňským porcelánem a gotická síň z 2. poloviny 16. století s ansbašskou fajánsí a porcelánem. Poslední markrabě abdikoval 1791, palác přestal být panovnickým sídlem, což přispělo k zachování interiérů. Adresa Promenade 27, 91522 Ansbach. Map center 49.30065,10.57135 zoom 17. Hero photo reused from city Ansbach: Ansbach, Residenz-003.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Sources: Bavarian Palace Administration, Ansbach tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-reutlingen",
+      "name": "Reutlingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/reutlingen",
+      "source_file": "seo-pages/places/germany/reutlingen.js",
+      "coordinates": {
+        "lat": 48.4926,
+        "lon": 9.2076
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Reutlingen",
+        "de": "Reutlingen",
+        "en": "Reutlingen",
+        "es": "Reutlingen",
+        "fr": "Reutlingen",
+        "it": "Reutlingen",
+        "nl": "Reutlingen"
+      },
+      "aliases": [
+        "Reutlingen",
+        "Reutlingen, Baden-Württemberg",
+        "Reutlingen, Schwäbische Alb",
+        "Reutlingen, Germany"
+      ],
+      "sources": [
+        "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes/Sehenswuerdigkeiten-in-der-Altstadt",
+        "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes",
+        "https://visitreutlingen.de/wp-content/uploads/2026/03/StaRT_CityGuide_2026_deutsch.pdf",
+        "https://www1.bwegt.de/land-und-leute/das-land-erleben/ausflugsziele/detail/stadt-reutlingen/stadt/e7dd615d-1e81-460e-865e-23effc9f2244",
+        "https://commons.wikimedia.org/wiki/File:Marienkirche_Reutlingen_a.JPG"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Reutlingen am Fuß der Schwäbischen Alb; historische Freie Reichsstadt, Marktrecht um 1180 von Kaiser Friedrich I. Barbarossa. Marienkirche gotische Basilika gebaut 1247–1343; 71 m Westturm mit vergoldetem Engel von 1343; nationales Kulturdenkmal seit 1988. Stadtbrand 1726 zerstörte großen Teil der Altstadt; historische Reste der Befestigung: Tübinger Tor, Gartentor, Eisturm, Stadtmauerhäuser. Marktbrunnen von 1570, Spitalhof aus 13. Jh., Spreuerhofstraße als laut Guinness World Records engste Straße der Welt; Achalm und Biosphärengebiet Schwäbische Alb als Landschaftskontext. Map focus Marienkirche/Altstadt 48.4926, 9.2076 zoom 17. Hero photo Marienkirche Reutlingen a.JPG, Manuel Ehmann, Wikimedia Commons, CC BY-SA 3.0 Germany; verified on file page. Sources: Stadt Reutlingen, StaRT City Guide, bwegt Baden-Württemberg, Wikimedia Commons."
     },
     {
       "id": "de-roemerpark-ruffenhofen",
@@ -46930,6 +47714,110 @@
       "editorial_notes": "Kreisfreie Stadt südlich von Nürnberg in Mittelfranken, Teil der Metropolregion Nürnberg. Erste urkundliche Erwähnung 1117 als Suabach; vermutlich fränkischer Königshof um 800, Marktstatus um 1303, spätere Hohenzollernherrschaft. Königsplatz ist historischer Marktkern. Rathaus 1528/29, Stadtkirche St. Johannes d.T. und St. Martin im gotischen Bau von 1410 bis ca. 1509, 71 m Turm und monumentaler Wandelaltar aus der Werkstatt Michael Wolgemuts, Lehrer Albrecht Dürers. Schwabacher Goldschlägerhandwerk seit dem 16. Jahrhundert, über 500-jährige Blattgoldtradition; Rathaus-Türmchen 2002 mit lokalem Blattgold gedeckt, Goldener Saal mit 14.000 Goldblättern. Schwabacher Artikel als frühe reformatorische Bekenntnisschrift 1529. Map center Königsplatz / Rathaus-Stadtkirche 49.3291,11.0214 zoom 16. Hero photo Rathaus und Stadtkirche am Königsplatz by Buendia22, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Schwabach official city history, official Rathaus and Stadtkirche pages, Goldschläger history and museum pages, Wikimedia Commons file page."
     },
     {
+      "id": "de-schwabisch-gmuend",
+      "name": "Schwäbisch Gmünd",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwabisch-gmuend",
+      "source_file": "seo-pages/places/germany/schwabisch-gmuend.js",
+      "coordinates": {
+        "lat": 48.7994,
+        "lon": 9.7984
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwäbisch Gmünd",
+        "de": "Schwäbisch Gmünd",
+        "en": "Schwäbisch Gmünd",
+        "es": "Schwäbisch Gmünd",
+        "fr": "Schwäbisch Gmünd",
+        "it": "Schwäbisch Gmünd",
+        "nl": "Schwäbisch Gmünd"
+      },
+      "aliases": [
+        "Schwäbisch Gmünd",
+        "Gmünd",
+        "Gamundia",
+        "Schwäbisch Gmünd, Baden-Württemberg",
+        "Schwäbisch Gmünd, Germany"
+      ],
+      "sources": [
+        "https://www.schwaebisch-gmuend.de/stadtgeschichte-1006.html",
+        "https://www.schwaebisch-gmuend.de/Heilig-Kreuz-Muenster.html",
+        "https://www.schwaebisch-gmuend.de/stadtrundgang.html",
+        "https://commons.wikimedia.org/wiki/File:Heilig_Kreuz_M%C3%BCnster_in_Schw%C3%A4bisch_Gm%C3%BCnd.JPG"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, druhé největší město Ostalbkreis. Osídlení ve Stauferlandu, městská práva za Konráda III., záznam z 1162; postupně svobodné říšské město. Prosperita z dálkového obchodu, kosářství a zlatnického/stříbrnického řemesla. Heilig-Kreuz-Münster, gotická halová kostelní stavba spojovaná s Parlerovými, stavěna 1315–1521. Románská Johanniskirche s nápadně nakloněnou věží; části hradeb a šest dochovaných městských věží z původních 24. Barokní městské jádro a tradice šperkařství. Reprezentativní mapový bod Münster/Marktplatz: 48.7994,9.7984, zoom 17. Hero photo Heilig Kreuz Münster in Schwäbisch Gmünd.JPG, Alexander Weller, Wikimedia Commons, CC BY-SA 4.0. Zdroje města: Stadtgeschichte, Heilig-Kreuz-Münster, Stadtrundgang a Stadtmauer und Türme; foto Wikimedia Commons."
+    },
+    {
+      "id": "de-schwabisch-hall",
+      "name": "Schwäbisch Hall",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwabisch-hall",
+      "source_file": "seo-pages/places/germany/schwabisch-hall.js",
+      "coordinates": {
+        "lat": 49.1128,
+        "lon": 9.7391
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwäbisch Hall",
+        "de": "Schwäbisch Hall",
+        "en": "Schwäbisch Hall",
+        "es": "Schwäbisch Hall",
+        "fr": "Schwäbisch Hall",
+        "it": "Schwäbisch Hall",
+        "nl": "Schwäbisch Hall"
+      },
+      "aliases": [
+        "Hall",
+        "Schwäbisch Hall, Baden-Württemberg",
+        "Schwäbisch Hall, Germany",
+        "Schwaebisch Hall"
+      ],
+      "sources": [
+        "https://www.schwaebischhall.de/en/welcome/historical-overview/historical-overview",
+        "https://www.schwaebischhall.de/de/kultur-tourismus/sehenswertes/historische-altstadt",
+        "https://www.schwaebischhall.de/de/kultur-tourismus/sehenswertes/mittelalterliche-kirchen/st-michael",
+        "https://www.schwaebischhall.de/de/kultur-tourismus/sehenswertes/historischer-marktplatz",
+        "https://www.schwaebischhall.de/de/unsere-stadt/stadt-schwaebisch-hall/lage",
+        "https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch-Hall-Rathaus.jpg"
+      ],
+      "editorial_notes": "Kreisstadt a největší město Landkreis Schwäbisch Hall v údolí Kocheru; historické město soli a bývalá Freie Reichsstadt. Solné prameny využívali již Keltové; město se stalo známým produkcí soli a ražbou helleru. Jako město doloženo 1204, status Freie Reichsstadt získalo kolem 1280. Kostel St. Michael byl vysvěcen 10. 2. 1156, gotická přestavba od 1427, chórové práce 1495–1525; jeho 53stupňové široké schodiště bylo vystavěno kolem 1507–1510 a od 1925 slouží letním Freilichtspiele. Historické centrum s hrázděnými, renesančními a barokními domy, věžemi, částečně dochovanou městskou hradbou, krytými dřevěnými mosty a úzkými uličkami. Velký požár roku 1728 vedl k rychlé obnově a baroknímu přetvoření radnice a okolí. Mapový bod historického Marktplatz/St. Michael: 49.1128,9.7391, zoom 17. Hero photo Schwäbisch-Hall-Rathaus.jpg, Pablogoethe, Wikimedia Commons, CC BY-SA 3.0 Unported. Sources: Stadt Schwäbisch Hall historical overview, Altstadt, St. Michael, Marktplatz and location pages; Wikimedia Commons photo page.",
+      "created_from": "SEO_SEQUENCE item 1689; seven-language city landing page"
+    },
+    {
       "id": "de-schwandorf",
       "name": "Schwandorf",
       "country_code": "DE",
@@ -47291,6 +48179,57 @@
       "editorial_notes": "Samostatná historická městská destinace na Dunaji v Dolním Bavorsku, centrum úrodného Gäubodenu. Keltské Sorviodurum, římský kastel/přístav a první písemná zmínka Strupinga z roku 897; nová městská osada založena bavorským vévodou Ludvíkem I. roku 1218. Historický Stadtplatz s gotickou věží, stavba od 1316, výška 68 m, pět špic; rozděluje Ludwigsplatz a Theresienplatz. Významná bazilika sv. Jakuba, Gäubodenmuseum a slavný římský poklad. Reprezentativní mapový bod: historické centrum/Stadtplatz 48.8819,12.5739, zoom 16. Hero fotografie Basilika Sankt Jakob Straubing total.jpg, Umanyar79, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Stadt Straubing a Ostbayern Tourismus; Commons souborová stránka."
     },
     {
+      "id": "de-stuttgart",
+      "name": "Stuttgart",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/stuttgart",
+      "source_file": "seo-pages/places/germany/stuttgart.js",
+      "coordinates": {
+        "lat": 48.7785,
+        "lon": 9.1795
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stuttgart",
+        "de": "Stuttgart",
+        "en": "Stuttgart",
+        "es": "Stuttgart",
+        "fr": "Stuttgart",
+        "it": "Stoccarda",
+        "nl": "Stuttgart"
+      },
+      "aliases": [
+        "Stuttgart",
+        "Stuttgart, Baden-Württemberg",
+        "Stuttgart, Germany",
+        "Stuttgart-Mitte"
+      ],
+      "sources": [
+        "https://www.stuttgart.de/en/tourismus/stadtportraet/",
+        "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/schlossplatz",
+        "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/fernsehturm-stuttgart",
+        "https://www.stuttgart.de/en/kultur/stadtgeschichte/stadtgeschichte-im-ueberblick",
+        "https://commons.wikimedia.org/wiki/File:Neues_Schloss,_Schlossplatz,_Stuttgart.jpg"
+      ],
+      "editorial_notes": "Landeshauptstadt Baden-Württembergs, selbständiger Stadtkreis und bedeutendes Kultur-, Wirtschafts- und Verkehrszentrum im Neckarbecken. Stuttgart geht auf ein um 950 von Liudolf, Herzog von Schwaben, gegründetes Gestüt zurück; der Name Stuotgarten erinnert an die Pferdezucht. Schlossplatz mit barocker Gartenanlage, rund 30 m hoher Jubiläumssäule und Neuem Schloss als Residenz der württembergischen Herzöge und Könige. Stuttgart liegt in einem hügeligen Talkessel mit Neckar, Wäldern und Weinbergen. Fernsehturm auf Hoher Bopser 1956 eröffnet, 216 m hoch und weltweit erster moderner Fernsehturm aus Stahlbeton. Automobilgeschichte prägt Stadt mit Mercedes-Benz und Porsche; Weissenhofsiedlung (1927, Le Corbusier) gehört zum UNESCO-Welterbe als Teil des Werkes von Le Corbusier. Repräsentativer Map-Punkt Schlossplatz/Neues Schloss: 48.7785,9.1795, zoom 17. Hero-Foto Neues Schloss, Schlossplatz, Stuttgart.jpg von Saptarshi Pal, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Stuttgart Stadtporträt, Schlossplatz, Fernsehturm und Stadtgeschichte; Wikimedia Commons Fotodatei."
+    },
+    {
       "id": "de-sulzbach-rosenberg",
       "name": "Sulzbach-Rosenberg",
       "country_code": "DE",
@@ -47338,6 +48277,58 @@
       ],
       "editorial_notes": "Historické hornické a správní město Horní Falce. Zámecký kopec s doloženým osídlením kolem roku 800; Sulzbacher Schloss bylo významným raně středověkým centrem Nordgau a později rezidencí hrabat ze Sulzbachu a falckých Wittelsbachů. Staré město: gotická radnice, Stadtpfarrkirche St. Marien, Klosterkirche St. Hedwig, dochované úseky městské zdi, Weißbeckhaus a bývalá synagoga. Regionální prosperita souvisela s těžbou železné rudy a hutnictvím; Maxhütte ovlivňovala místní průmysl přes sto let. Souřadnice 49.5046,11.7355 reprezentují historické centrum a zámek; mapový zoom 16. Hero fotografie Sulzbach-Rosenberg Stadtpfarrkirche St. Marien, Schloss und Krankenhaus, Wikiklaard, Wikimedia Commons, CC0 1.0. Zdroje: oficiální turistická trasa starým městem, Ostbayern Tourism a Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 1324; seven-language Sulzbach-Rosenberg city landing page"
+    },
+    {
+      "id": "de-tauberbischofsheim",
+      "name": "Tauberbischofsheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tauberbischofsheim",
+      "source_file": "seo-pages/places/germany/tauberbischofsheim.js",
+      "coordinates": {
+        "lat": 49.622756,
+        "lon": 9.663312
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tauberbischofsheim",
+        "de": "Tauberbischofsheim",
+        "en": "Tauberbischofsheim",
+        "es": "Tauberbischofsheim",
+        "fr": "Tauberbischofsheim",
+        "it": "Tauberbischofsheim",
+        "nl": "Tauberbischofsheim"
+      },
+      "aliases": [
+        "Tauberbischofsheim",
+        "Tauberbischofsheim, Main-Tauber-Kreis",
+        "Tauberbischofsheim, Baden-Württemberg",
+        "Tauberbischofsheim, Germany"
+      ],
+      "sources": [
+        "https://www.tauberbischofsheim.de/politik-und-verwaltung/stadtportrait/stadtgeschichte",
+        "https://www.tourismus-tauberbischofsheim.de/kunst--kultur/sehenswertes/sehenswuerdigkeiten",
+        "https://www.tourismus-tauberbischofsheim.de/kunst--kultur/sehenswertes/digitaler-rundgang-durch-die-historische-altstadt/kurmainzisches-schloss",
+        "https://www.main-tauber-kreis.de/Unser-Landkreis/Landkreisinformationen/St%C3%A4dte-und-Gemeinden/Stadt-Tauberbischofsheim.php",
+        "https://commons.wikimedia.org/wiki/File:Tauberbischofsheim_(2021).jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Main-Tauber-Kreises, historischer Ort im Taubertal und an der Romantischen Straße. Um 735 gründete Bonifatius hier ein Frauenkloster und setzte Lioba als erste Äbtissin ein; 836 ist Biscofesheim erstmals erwähnt. Zwischen 1237 und 1245 erhielt der Ort Stadtrecht, um 1278 begannen Kurmainzisches Schloss und Stadtbefestigung. Schlossanlage mit mittelalterlichem Türmersturm (Wahrzeichen), heute Tauberfränkisches Landschaftsmuseum. Altstadt mit fränkischen Fachwerkhäusern, neugotischem Rathaus am Marktplatz, St. Martin, Peterskapelle (1180) und Fachwerkdetails wie Liebler-Haus. Bekannt für Fechtzentrum/Olympiastützpunkt und regionale Weinlandschaft. Map point 49.622756,9.663312 im Marktplatz/Altstadt, zoom 17. Hauptbild Panorama vom Höhberg mit Stadtkirche St. Martin, Kurmainzischem Schloss und Rathaus: The.JaKu, CC BY-SA 4.0, verifiziert via Wikimedia Commons. Quellen: Stadt Tauberbischofsheim, Tourist-Information, Main-Tauber-Kreis, VRN und Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 1680; seven-language city landing page"
     },
     {
       "id": "de-tegernsee",
@@ -47545,6 +48536,57 @@
       ],
       "editorial_notes": "Samostatná okresní a velká kruhová obec v Horním Bavorsku, centrum Chiemgau mezi Chiemsee, Waginger See a Chiemgauskými Alpami. První písemná zmínka 1245, definitivní začlenění do Bavorska 1275; středověké bohatství díky obchodu se solí. Historické náměstí s farním kostelem St. Oswald, Lindlbrunnen a Jacklturm (obnoven 1999). Bývalá salina v Au: Salinenhäuser, Salinenkapelle St. Rupert und Maximilian a Salinenpark; expozice popisuje první dálkovou solnou/solankovou pipeline. Dnes tři pivovary, trhy a kulturní akce včetně Georgiritt a Schwerttanz. Reprezentativní mapový bod Stadtplatz 47.8682, 12.6435, zoom 16. Hero fotografie: Traunstein Stadtplatz Jacklturm 412.jpg, GFreihalter, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Traunstein, Chiemsee-Chiemgau Tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1205; seven-language city landing page"
+    },
+    {
+      "id": "de-ulm",
+      "name": "Ulm",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ulm",
+      "source_file": "seo-pages/places/germany/ulm.js",
+      "coordinates": {
+        "lat": 48.3985,
+        "lon": 9.9915
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ulm",
+        "de": "Ulm",
+        "en": "Ulm",
+        "es": "Ulm",
+        "fr": "Ulm",
+        "it": "Ulm",
+        "nl": "Ulm"
+      },
+      "aliases": [
+        "Ulm",
+        "Ulm, Baden-Württemberg",
+        "Ulm, Germany",
+        "Ulm/Neu-Ulm"
+      ],
+      "sources": [
+        "https://www.ulm.de/tourismus/stadtgeschichte/geschichte-der-stadt",
+        "https://www.ulm.de/tourismus/besucherinfos/in-ulm,-um-ulm-und-um-ulm-herum",
+        "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/muenster-ulm",
+        "https://www.ulm.de/tourismus/fischerviertel",
+        "https://commons.wikimedia.org/wiki/File:Ulmer_M%C3%BCnster-M%C3%BCnsterplatz.jpg"
+      ],
+      "editorial_notes": "Kreisfreie Stadt in Baden-Württemberg, historische Freie Reichsstadt an der Donau, gegenüber dem bayerischen Neu-Ulm. Erste erhaltene Erwähnung 854 in einer Urkunde Ludwigs des Deutschen zur Königspfalz Hulma. Mittelalterliches Handelszentrum, Münster-Grundstein 1377; Bürger finanzierten den gotischen Bau wesentlich selbst. Baupause ab 1543, Wiederaufnahme im 19. Jahrhundert, Hauptturm 1890 vollendet, 161,53 m, höchste Kirchturmspitze weltweit. Münsterplatz mit historischem Rathaus und moderner Stadthaus-Architektur. Fischerviertel und Gerberviertel mit Fachwerk, Gassen, Brücken und Wasserläufen der Blau, Häuser teils am Wasser; Schiefes Haus bekanntes Wahrzeichen. Map centre Münsterplatz/Ulmer Münster 48.3985,9.9915, zoom 17. Hero photo Ulmer Münster-Münsterplatz.jpg, Martin Kraft, Wikimedia Commons, CC BY-SA 3.0. Quellen Stadt Ulm Stadtgeschichte, Tourismus Ulm/Neu-Ulm Münster, Fischerviertel und Besuchsinformationen; Wikimedia Commons Bildseite."
     },
     {
       "id": "de-veste-coburg",
@@ -47757,6 +48799,58 @@
       "editorial_notes": "Volkach, Stadt im Landkreis Kitzingen in Unterfranken, historisches Zentrum der fränkischen Weinregion Mainschleife. Erster urkundlicher Nachweis 906, 1258 als Stadt erwähnt; 1406 Marktrecht, 1432 Blutgerichtsbarkeit. Historisches Rathaus am Marktplatz 1544 errichtet, Renaissancegiebel und Fachwerk-Verkünd-Erker; Marktbrunnen mittelalterliche Wurzeln, heutige Madonnenfigur um 1720. Volkacher Salbuch von Niklas Brobst 1504, reich illustrierte Rechts- und Alltagschronik. Wallfahrtskirche Maria im Weingarten erstmals 1158 erwähnt; berühmte Rosenkranzmadonna Tilman Riemenschneider 1524. Main loop vineyard landscape, historic old town and wine heritage. Representative historic center coordinates near Rathaus/Marktplatz 49.8657,10.2257 zoom 17. Hero photo Volkach-06-Marktplatz-2007-gje.jpg by Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Volkach Stadtbummel and ISEK chronology; FrankenTourismus Volkach; Museum Barockscheune history; official Volkach Maria im Weingarten page; Commons image page."
     },
     {
+      "id": "de-waiblingen",
+      "name": "Waiblingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/waiblingen",
+      "source_file": "seo-pages/places/germany/waiblingen.js",
+      "coordinates": {
+        "lat": 48.8318,
+        "lon": 9.3143
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waiblingen",
+        "de": "Waiblingen",
+        "en": "Waiblingen",
+        "es": "Waiblingen",
+        "fr": "Waiblingen",
+        "it": "Waiblingen",
+        "nl": "Waiblingen"
+      },
+      "aliases": [
+        "Waiblingen",
+        "Waiblingen, Rems-Murr-Kreis",
+        "Waiblingen, Baden-Württemberg",
+        "Waiblingen, Germany"
+      ],
+      "sources": [
+        "https://www.waiblingen.de/de/Der-Innovationsstandort/Tourismus/Stadtgeschichte",
+        "https://www.waiblingen.de/de/Die-Stadt/Kultur-Tourismus/Tourismus/Sehenswuerdigkeiten/Sehenswuerdigkeit?id=1010-3",
+        "https://www.waiblingen.de/de/Die-Stadt/Kultur-Tourismus/Tourismus/Sehenswuerdigkeiten/Sehenswuerdigkeit?id=1056",
+        "https://www.waiblingen.de/de/Die-Stadt/Kultur-Tourismus/Tourismus/Sehenswuerdigkeiten/Sehenswuerdigkeit?id=1009-2",
+        "https://www.waiblingen.de/de/Die-Stadt/Kultur%2BTourismus/Haus-der-Stadtgeschichte",
+        "https://commons.wikimedia.org/wiki/File:Hochwachtturm_Waiblingen.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Rems-Murr-Kreises, historischer Ort im Unteren Remstal nahe Stuttgart. Erste sichere urkundliche Erwähnung 885; lokal mit Staufern/Königspfalz verbunden. Stadtmauerbau begann um 1250, erhaltene Abschnitte entlang Erleninsel und Rems. Hochwachtturm 45 m, Sockel möglicherweise frühstaufisch; höheres Mauerwerk um 1500, Fachwerkgeschoss nach Brand 1863 neu gestaltet. Waiblingen wurde 1634 im Dreißigjährigen Krieg von spanisch-kaiserlichen Truppen niedergebrannt; die Altstadt entstand innerhalb der alten Mauern neu und gehört zur Deutschen Fachwerkstraße. Beinsteiner Tor ist einzig erhaltenes mittelalterliches Stadttor. Altes Rathaus 1476 erstmals genannt, nach Wappenstein 1597 erneuert. Haus der Stadtgeschichte im Fachwerkhaus um 1550, ältestes erhaltenes Profangebäude; überstand den Stadtbrand. Remsbahn 1861, Murrtalbahn 1876; Große Kreisstadt seit 1962, Landratsamtssitz seit 1973. Talaue, Rems, Michaelskirche und Altstadt prägen das Besuchsgebiet. Karte 48.8318,9.3143, zoom 17. Hauptbild Hochwachtturm Waiblingen, Mandes Rupp, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Waiblingen, Stadtgeschichte Waiblingen und Wikimedia Commons."
+    },
+    {
       "id": "de-walchensee",
       "name": "Walchensee",
       "country_code": "DE",
@@ -47855,6 +48949,58 @@
         "https://commons.wikimedia.org/wiki/File:Walhalla_bei_Donaustauf.jpg"
       ],
       "editorial_notes": "Samostatná významná landmark destinace nad Dunajem u Donaustaufu, bez mateřské landing page obce; parent_id null a discovery_scope global. Bavorský král Ludvík I. prosazoval památník významným osobnostem německého jazyka po napoleonských válkách; architekt Leo von Klenze položil základní kámen 1830, slavnostní otevření 18. 10. 1842. Inspirace Parthenónem, ale vlastní klasicistní řešení; v interiéru mramorové busty a pamětní desky, původních 96 bust doplňováno od 1962. Reprezentativní bod 49.0301,12.2237, zoom 17. Hero fotografie Walhalla bei Donaustauf.jpg, Freak-Line-Community, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerische Schlösserverwaltung, Bayerisches Staatsministerium für Wissenschaft und Kunst, Museen in Bayern, Wikimedia Commons."
+    },
+    {
+      "id": "de-wangen-im-allgaeu",
+      "name": "Wangen im Allgäu",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wangen-im-allgaeu",
+      "source_file": "seo-pages/places/germany/wangen-im-allgaeu.js",
+      "coordinates": {
+        "lat": 47.6862,
+        "lon": 9.834
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wangen im Allgäu",
+        "de": "Wangen im Allgäu",
+        "en": "Wangen im Allgäu",
+        "es": "Wangen im Allgäu",
+        "fr": "Wangen im Allgäu",
+        "it": "Wangen im Allgäu",
+        "nl": "Wangen im Allgäu"
+      },
+      "aliases": [
+        "Wangen im Allgäu",
+        "Wangen, Baden-Württemberg",
+        "Wangen, Westallgäu",
+        "Wangen im Allgäu, Germany"
+      ],
+      "sources": [
+        "https://www.wangen-tourismus.de/entdecken-erleben/kleinode-und-schaetze/historische-altstadt",
+        "https://www.wangen.de/buerger/stadt-ortschaften/stadt",
+        "https://www.wangen.de/gaeste/zu-gast-in-wangen/sehenswert/historische-altstadt",
+        "https://www.wangen-tourismus.de/entdecken-erleben/kleinode-und-schaetze/sehenswuerdigkeiten/historisches-rathaus",
+        "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/20308/Wangen%2Bim%2BAllg%C3%A4u%2BRV",
+        "https://commons.wikimedia.org/wiki/File:Wangen_im_Allg%C3%A4u,_the_town_square.jpg"
+      ],
+      "editorial_notes": "Independent city destination, second-largest city in Landkreis Ravensburg and middle-order regional centre in Westallgäu. First recorded 815 as Wangun in a St Gall Abbey document; 1286 Free Imperial City under Rudolf I of Habsburg. Historic old town retains coherent character with gates, towers, fountains, colourful façades and streets; landmark Marktplatz/Rathaus (market façade Baroque from 1721, town hall older Staufer-origin fabric and later Gothic/Baroque alterations), Marientor, St Martin church, Eselmühle museum area/old defensive walkway and historical bathhouse. Prosperity from linen weaving and later dairy/cheese industry; lost imperial independence in 1802, Württemberg in 1810, joined Landkreis Ravensburg in 1973. City official site says second largest in county and Westallgäu middle centre. Map focus Marktplatz/Rathaus, 47.6862,9.8340 zoom 17. Hero photo Wangen im Allgäu, the town square.jpg by Dguendel, Wikimedia Commons, CC BY 3.0; source and license verified."
     },
     {
       "id": "de-wasserburg-am-inn",
@@ -58889,1098 +60035,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-kuenzelsau",
-      "name": "Künzelsau",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kuenzelsau",
-      "source_file": "seo-pages/places/germany/kuenzelsau.js",
-      "coordinates": {
-        "lat": 49.2793,
-        "lon": 9.6915
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Künzelsau",
-        "de": "Künzelsau",
-        "en": "Künzelsau",
-        "es": "Künzelsau",
-        "fr": "Künzelsau",
-        "it": "Künzelsau",
-        "nl": "Künzelsau"
-      },
-      "aliases": [
-        "Künzelsau",
-        "Kuenzelsau",
-        "Künzelsau, Hohenlohekreis",
-        "Künzelsau, Baden-Württemberg",
-        "Künzelsau, Germany"
-      ],
-      "sources": [
-        "https://www.kuenzelsau.de/stadtportrait/stadtgeschichte",
-        "https://www.kuenzelsau.de/freizeit-und-kultur/kultur/sehenswuerdigkeiten",
-        "https://www.kuenzelsau.de/freizeit-und-kultur/kultur/sehenswuerdigkeiten/schloss",
-        "https://www.hohenlohekreis.de/unser-kreis/portrait/staedte-gemeinden/kuenzelsau",
-        "https://www.hohenlohe.de/attraktion/kuenzelsau-liebenswerte-kreisstadt-cb56164603",
-        "https://commons.wikimedia.org/wiki/File:Landappbw_174404_1818_Schloss_Bartenau_K%C3%BCnzelsau.jpg"
-      ],
-      "editorial_notes": "Kreisstadt des Hohenlohekreises im Kochertal. Erste urkundliche Erwähnung um 1098, mittelalterlicher Marktort mit wechselnden Ganerben und Herrschaftsrechten. Schloss Bartenau wurde 1679–1691 anstelle einer Wasserburg als Residenz der Hohenlohe-Künzelsau errichtet; heute Schlossgymnasium mit Internat, Innenbesichtigung nicht möglich. Johanneskirche spät-11. Jh. mit Kanzel Leonhard Kern (1617) und Werken der Familie Sommer. Historische Altstadt, Altes Rathaus, Stadtmuseum im ehemaligen Patrizierhaus, Kulturangebote der Würth-Museen im Ortsteil Gaisbach, Carmen Würth Forum, Kocher-Jagst-Radweg und Standseilbahn mit Aussicht. Repräsentativer Map-Punkt 49.2793,9.6915, zoom 17. Hauptbild Schloss Bartenau: Landappbw 174404, EBIK08, CC0 1.0, verifiziert via Wikimedia Commons/LEO-BW. Quellen: Stadt Künzelsau, Hohenlohekreis, Touristikgemeinschaft Hohenlohe.",
-      "created_from": "SEO_SEQUENCE item 1677; seven-language city landing page"
-    },
-    {
-      "id": "de-oehringen",
-      "name": "Öhringen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/oehringen",
-      "source_file": "seo-pages/places/germany/oehringen.js",
-      "coordinates": {
-        "lat": 49.199899,
-        "lon": 9.502973
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Öhringen",
-        "de": "Öhringen",
-        "en": "Öhringen",
-        "es": "Öhringen",
-        "fr": "Öhringen",
-        "it": "Öhringen",
-        "nl": "Öhringen"
-      },
-      "aliases": [
-        "Öhringen",
-        "Oehringen",
-        "Öhringen, Hohenlohekreis",
-        "Öhringen, Baden-Württemberg",
-        "Öhringen, Germany"
-      ],
-      "sources": [
-        "https://www.hohenlohe.de/ort/oehringen-fba7d4ca53",
-        "https://www.hohenlohekreis.de/unser-kreis/portrait/staedte--gemeinden/oehringen",
-        "https://www.limesstrasse.de/deutsche-limes-strasse/limes-strasse/mitgliedsorte/oehringen/",
-        "https://www.hohenlohe.de/attraktion/stiftskirche-st.-peter-und-paul-114924689a",
-        "https://www.hohenlohe.de/attraktion/hofgarten-88bbffe832",
-        "https://commons.wikimedia.org/wiki/File:Castle_of_Oehringen_(5).jpg"
-      ],
-      "editorial_notes": "Größte Stadt und Mittelzentrum des Hohenlohekreises. Die römische Siedlung Vicus Aurelianus lag am UNESCO-Welterbe Obergermanisch-Raetischer Limes; im heutigen Stadtgebiet befanden sich zwei Kohortenkastelle. Der Name Oringowe ist in der Stiftungsurkunde des örtlichen Chorherrenstifts 1037 belegt. Öhringen wurde 1677 erstmals Residenz der Hohenlohe-Neuenstein; das Renaissance-Residenzschloss, begonnen 1611 und später erweitert, dient heute als Rathaus. Die spätgotische Stiftskirche St. Peter und Paul prägt mit ihren Türmen den Marktplatz; sie bewahrt Krypta, Grabmäler und einen Hochaltar um 1500. Der barocke Hofgarten wurde ab 1713 angelegt und später um englischen Landschaftspark und Hoftheater ergänzt. Die Landesgartenschau 2016 prägte die Grünflächen entlang der Ohrn. Repräsentativer Map-Punkt 49.199899,9.502973 im historischen Zentrum, zoom 17. Hauptbild Schloss Öhringen: Tournasol7/Krzysztof Golik, CC BY-SA 4.0, verifiziert via Wikimedia Commons. Quellen: Stadt Öhringen, Hohenlohekreis, Touristikgemeinschaft Hohenlohe und Deutsche Limesstraße.",
-      "created_from": "SEO_SEQUENCE item 1678; seven-language city landing page"
-    },
-    {
-      "id": "de-bad-mergentheim",
-      "name": "Bad Mergentheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-mergentheim",
-      "source_file": "seo-pages/places/germany/bad-mergentheim.js",
-      "coordinates": {
-        "lat": 49.4925,
-        "lon": 9.7733
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Mergentheim",
-        "de": "Bad Mergentheim",
-        "en": "Bad Mergentheim",
-        "es": "Bad Mergentheim",
-        "fr": "Bad Mergentheim",
-        "it": "Bad Mergentheim",
-        "nl": "Bad Mergentheim"
-      },
-      "aliases": [
-        "Bad Mergentheim",
-        "Mergentheim",
-        "Bad Mergentheim, Main-Tauber-Kreis",
-        "Bad Mergentheim, Baden-Württemberg",
-        "Bad Mergentheim, Germany"
-      ],
-      "sources": [
-        "https://www.bad-mergentheim.de/de/stadtleben/freizeiteinrichtungen/residenzschloss-mergentheim-id_1327/",
-        "https://visit.bad-mergentheim.de/de/kultur-schloss-genuss/schloss-schlosspark/",
-        "https://www.bad-mergentheim.de/de/stadtleben/freizeiteinrichtungen/kurpark-id_1332/",
-        "https://romantischestrasse.de/bad-mergentheim/",
-        "https://commons.wikimedia.org/wiki/File:Bad_Mergentheim-02-Deutschordensburg-2013-gje.jpg"
-      ],
-      "editorial_notes": "Historische Kreisstadt und Kurort im Taubertal. Mergentheim 1058 erstmals urkundlich erwähnt, Stadtrecht 1340. Von 1525 bis 1809 Residenz der Hoch- und Deutschmeister des Deutschen Ordens; Schloss aus mittelalterlicher Wasserburg zum Barockpalast umgebaut. Bedeutende Details: Berwart-Wendeltreppe, Schlosskirche, Deutschordensmuseum und Schlosspark. 1826 entdeckte Schäfer Franz Gehrig die später Wilhelmsquelle genannte Mineralquelle, die den Aufstieg zum Heilbad begründete. Kurpark über 134.000 m² mit Rosenbachlauf, Rosengarten und Japangarten. Map focus: Schloss/Altstadt, 49.4925, 9.7733, zoom 17. Hero photo: Bad Mergentheim-02-Deutschordensburg-2013-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Sources: official city castle and Kurpark pages, Visit Bad Mergentheim, Romantic Road and Wikimedia Commons."
-    },
-    {
-      "id": "de-tauberbischofsheim",
-      "name": "Tauberbischofsheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/tauberbischofsheim",
-      "source_file": "seo-pages/places/germany/tauberbischofsheim.js",
-      "coordinates": {
-        "lat": 49.622756,
-        "lon": 9.663312
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Tauberbischofsheim",
-        "de": "Tauberbischofsheim",
-        "en": "Tauberbischofsheim",
-        "es": "Tauberbischofsheim",
-        "fr": "Tauberbischofsheim",
-        "it": "Tauberbischofsheim",
-        "nl": "Tauberbischofsheim"
-      },
-      "aliases": [
-        "Tauberbischofsheim",
-        "Tauberbischofsheim, Main-Tauber-Kreis",
-        "Tauberbischofsheim, Baden-Württemberg",
-        "Tauberbischofsheim, Germany"
-      ],
-      "sources": [
-        "https://www.tauberbischofsheim.de/politik-und-verwaltung/stadtportrait/stadtgeschichte",
-        "https://www.tourismus-tauberbischofsheim.de/kunst--kultur/sehenswertes/sehenswuerdigkeiten",
-        "https://www.tourismus-tauberbischofsheim.de/kunst--kultur/sehenswertes/digitaler-rundgang-durch-die-historische-altstadt/kurmainzisches-schloss",
-        "https://www.main-tauber-kreis.de/Unser-Landkreis/Landkreisinformationen/St%C3%A4dte-und-Gemeinden/Stadt-Tauberbischofsheim.php",
-        "https://commons.wikimedia.org/wiki/File:Tauberbischofsheim_(2021).jpg"
-      ],
-      "editorial_notes": "Kreisstadt des Main-Tauber-Kreises, historischer Ort im Taubertal und an der Romantischen Straße. Um 735 gründete Bonifatius hier ein Frauenkloster und setzte Lioba als erste Äbtissin ein; 836 ist Biscofesheim erstmals erwähnt. Zwischen 1237 und 1245 erhielt der Ort Stadtrecht, um 1278 begannen Kurmainzisches Schloss und Stadtbefestigung. Schlossanlage mit mittelalterlichem Türmersturm (Wahrzeichen), heute Tauberfränkisches Landschaftsmuseum. Altstadt mit fränkischen Fachwerkhäusern, neugotischem Rathaus am Marktplatz, St. Martin, Peterskapelle (1180) und Fachwerkdetails wie Liebler-Haus. Bekannt für Fechtzentrum/Olympiastützpunkt und regionale Weinlandschaft. Map point 49.622756,9.663312 im Marktplatz/Altstadt, zoom 17. Hauptbild Panorama vom Höhberg mit Stadtkirche St. Martin, Kurmainzischem Schloss und Rathaus: The.JaKu, CC BY-SA 4.0, verifiziert via Wikimedia Commons. Quellen: Stadt Tauberbischofsheim, Tourist-Information, Main-Tauber-Kreis, VRN und Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE item 1680; seven-language city landing page"
-    },
-    {
-      "id": "de-aalen",
-      "name": "Aalen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/aalen",
-      "source_file": "seo-pages/places/germany/aalen.js",
-      "coordinates": {
-        "lat": 48.8379,
-        "lon": 10.093
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Aalen",
-        "de": "Aalen",
-        "en": "Aalen",
-        "es": "Aalen",
-        "fr": "Aalen",
-        "it": "Aalen",
-        "nl": "Aalen"
-      },
-      "aliases": [
-        "Aalen",
-        "Stadt Aalen",
-        "Aalen, Ostalbkreis",
-        "Aalen, Baden-Württemberg",
-        "Aalen, Germany"
-      ],
-      "sources": [
-        "https://www.aalen.de/stadtchronik.845.25.htm",
-        "https://www.aalen.de/2-aalen-im-mittelalter.851.25.htm",
-        "https://www.limesmuseum.de/ueber-uns/profil-geschichte",
-        "https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, Kreisstadt Ostalbkreis a významné centrum Ostwürttemberska na severovýchodním okraji Schwäbische Alb v údolí horního Kocheru. Ves Alon je doložena kolem 1136; založení města přibližně 1241–1246, roku 1360 svobodné říšské město. Velký požár 1634, následná obnova; později těžba železné rudy, železnice a průmysl. Římské jezdecké kastelum 2. století na Limesu, jedno z největších severně od Alp; Limesmuseum dnes sídlí na jeho areálu a prezentuje archeologické nálezy. Mapový bod historické radnice/Marktbrunnen 48.8379,10.0930, zoom 17. Hero fotografie Aalen Historisches Rathaus.jpg, Memorino, Wikimedia Commons, CC BY-SA 3.0 DE. Zdroje: https://www.aalen.de/stadtchronik.845.25.htm ; https://www.aalen.de/2-aalen-im-mittelalter.851.25.htm ; https://www.limesmuseum.de/ueber-uns/profil-geschichte ; https://commons.wikimedia.org/wiki/File:Aalen_Historisches_Rathaus.jpg"
-    },
-    {
-      "id": "de-schwabisch-gmuend",
-      "name": "Schwäbisch Gmünd",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schwabisch-gmuend",
-      "source_file": "seo-pages/places/germany/schwabisch-gmuend.js",
-      "coordinates": {
-        "lat": 48.7994,
-        "lon": 9.7984
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schwäbisch Gmünd",
-        "de": "Schwäbisch Gmünd",
-        "en": "Schwäbisch Gmünd",
-        "es": "Schwäbisch Gmünd",
-        "fr": "Schwäbisch Gmünd",
-        "it": "Schwäbisch Gmünd",
-        "nl": "Schwäbisch Gmünd"
-      },
-      "aliases": [
-        "Schwäbisch Gmünd",
-        "Gmünd",
-        "Gamundia",
-        "Schwäbisch Gmünd, Baden-Württemberg",
-        "Schwäbisch Gmünd, Germany"
-      ],
-      "sources": [
-        "https://www.schwaebisch-gmuend.de/stadtgeschichte-1006.html",
-        "https://www.schwaebisch-gmuend.de/Heilig-Kreuz-Muenster.html",
-        "https://www.schwaebisch-gmuend.de/stadtrundgang.html",
-        "https://commons.wikimedia.org/wiki/File:Heilig_Kreuz_M%C3%BCnster_in_Schw%C3%A4bisch_Gm%C3%BCnd.JPG"
-      ],
-      "editorial_notes": "Samostatná historická městská destinace, druhé největší město Ostalbkreis. Osídlení ve Stauferlandu, městská práva za Konráda III., záznam z 1162; postupně svobodné říšské město. Prosperita z dálkového obchodu, kosářství a zlatnického/stříbrnického řemesla. Heilig-Kreuz-Münster, gotická halová kostelní stavba spojovaná s Parlerovými, stavěna 1315–1521. Románská Johanniskirche s nápadně nakloněnou věží; části hradeb a šest dochovaných městských věží z původních 24. Barokní městské jádro a tradice šperkařství. Reprezentativní mapový bod Münster/Marktplatz: 48.7994,9.7984, zoom 17. Hero photo Heilig Kreuz Münster in Schwäbisch Gmünd.JPG, Alexander Weller, Wikimedia Commons, CC BY-SA 4.0. Zdroje města: Stadtgeschichte, Heilig-Kreuz-Münster, Stadtrundgang a Stadtmauer und Türme; foto Wikimedia Commons."
-    },
-    {
-      "id": "de-waiblingen",
-      "name": "Waiblingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/waiblingen",
-      "source_file": "seo-pages/places/germany/waiblingen.js",
-      "coordinates": {
-        "lat": 48.8318,
-        "lon": 9.3143
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Waiblingen",
-        "de": "Waiblingen",
-        "en": "Waiblingen",
-        "es": "Waiblingen",
-        "fr": "Waiblingen",
-        "it": "Waiblingen",
-        "nl": "Waiblingen"
-      },
-      "aliases": [
-        "Waiblingen",
-        "Waiblingen, Rems-Murr-Kreis",
-        "Waiblingen, Baden-Württemberg",
-        "Waiblingen, Germany"
-      ],
-      "sources": [
-        "https://www.waiblingen.de/de/Der-Innovationsstandort/Tourismus/Stadtgeschichte",
-        "https://www.waiblingen.de/de/Die-Stadt/Kultur-Tourismus/Tourismus/Sehenswuerdigkeiten/Sehenswuerdigkeit?id=1010-3",
-        "https://www.waiblingen.de/de/Die-Stadt/Kultur-Tourismus/Tourismus/Sehenswuerdigkeiten/Sehenswuerdigkeit?id=1056",
-        "https://www.waiblingen.de/de/Die-Stadt/Kultur-Tourismus/Tourismus/Sehenswuerdigkeiten/Sehenswuerdigkeit?id=1009-2",
-        "https://www.waiblingen.de/de/Die-Stadt/Kultur%2BTourismus/Haus-der-Stadtgeschichte",
-        "https://commons.wikimedia.org/wiki/File:Hochwachtturm_Waiblingen.jpg"
-      ],
-      "editorial_notes": "Kreisstadt des Rems-Murr-Kreises, historischer Ort im Unteren Remstal nahe Stuttgart. Erste sichere urkundliche Erwähnung 885; lokal mit Staufern/Königspfalz verbunden. Stadtmauerbau begann um 1250, erhaltene Abschnitte entlang Erleninsel und Rems. Hochwachtturm 45 m, Sockel möglicherweise frühstaufisch; höheres Mauerwerk um 1500, Fachwerkgeschoss nach Brand 1863 neu gestaltet. Waiblingen wurde 1634 im Dreißigjährigen Krieg von spanisch-kaiserlichen Truppen niedergebrannt; die Altstadt entstand innerhalb der alten Mauern neu und gehört zur Deutschen Fachwerkstraße. Beinsteiner Tor ist einzig erhaltenes mittelalterliches Stadttor. Altes Rathaus 1476 erstmals genannt, nach Wappenstein 1597 erneuert. Haus der Stadtgeschichte im Fachwerkhaus um 1550, ältestes erhaltenes Profangebäude; überstand den Stadtbrand. Remsbahn 1861, Murrtalbahn 1876; Große Kreisstadt seit 1962, Landratsamtssitz seit 1973. Talaue, Rems, Michaelskirche und Altstadt prägen das Besuchsgebiet. Karte 48.8318,9.3143, zoom 17. Hauptbild Hochwachtturm Waiblingen, Mandes Rupp, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Waiblingen, Stadtgeschichte Waiblingen und Wikimedia Commons."
-    },
-    {
-      "id": "de-schwabisch-hall",
-      "name": "Schwäbisch Hall",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schwabisch-hall",
-      "source_file": "seo-pages/places/germany/schwabisch-hall.js",
-      "coordinates": {
-        "lat": 49.1128,
-        "lon": 9.7391
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schwäbisch Hall",
-        "de": "Schwäbisch Hall",
-        "en": "Schwäbisch Hall",
-        "es": "Schwäbisch Hall",
-        "fr": "Schwäbisch Hall",
-        "it": "Schwäbisch Hall",
-        "nl": "Schwäbisch Hall"
-      },
-      "aliases": [
-        "Hall",
-        "Schwäbisch Hall, Baden-Württemberg",
-        "Schwäbisch Hall, Germany",
-        "Schwaebisch Hall"
-      ],
-      "sources": [
-        "https://www.schwaebischhall.de/en/welcome/historical-overview/historical-overview",
-        "https://www.schwaebischhall.de/de/kultur-tourismus/sehenswertes/historische-altstadt",
-        "https://www.schwaebischhall.de/de/kultur-tourismus/sehenswertes/mittelalterliche-kirchen/st-michael",
-        "https://www.schwaebischhall.de/de/kultur-tourismus/sehenswertes/historischer-marktplatz",
-        "https://www.schwaebischhall.de/de/unsere-stadt/stadt-schwaebisch-hall/lage",
-        "https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch-Hall-Rathaus.jpg"
-      ],
-      "editorial_notes": "Kreisstadt a největší město Landkreis Schwäbisch Hall v údolí Kocheru; historické město soli a bývalá Freie Reichsstadt. Solné prameny využívali již Keltové; město se stalo známým produkcí soli a ražbou helleru. Jako město doloženo 1204, status Freie Reichsstadt získalo kolem 1280. Kostel St. Michael byl vysvěcen 10. 2. 1156, gotická přestavba od 1427, chórové práce 1495–1525; jeho 53stupňové široké schodiště bylo vystavěno kolem 1507–1510 a od 1925 slouží letním Freilichtspiele. Historické centrum s hrázděnými, renesančními a barokními domy, věžemi, částečně dochovanou městskou hradbou, krytými dřevěnými mosty a úzkými uličkami. Velký požár roku 1728 vedl k rychlé obnově a baroknímu přetvoření radnice a okolí. Mapový bod historického Marktplatz/St. Michael: 49.1128,9.7391, zoom 17. Hero photo Schwäbisch-Hall-Rathaus.jpg, Pablogoethe, Wikimedia Commons, CC BY-SA 3.0 Unported. Sources: Stadt Schwäbisch Hall historical overview, Altstadt, St. Michael, Marktplatz and location pages; Wikimedia Commons photo page.",
-      "created_from": "SEO_SEQUENCE item 1689; seven-language city landing page"
-    },
-    {
-      "id": "de-crailsheim",
-      "name": "Crailsheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/crailsheim",
-      "source_file": "seo-pages/places/germany/crailsheim.js",
-      "coordinates": {
-        "lat": 49.135,
-        "lon": 10.0704
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Crailsheim",
-        "de": "Crailsheim",
-        "en": "Crailsheim",
-        "es": "Crailsheim",
-        "fr": "Crailsheim",
-        "it": "Crailsheim",
-        "nl": "Crailsheim"
-      },
-      "aliases": [
-        "Crailsheim",
-        "Crailsheim, Landkreis Schwäbisch Hall",
-        "Crailsheim, Baden-Württemberg",
-        "Crailsheim, Germany"
-      ],
-      "sources": [
-        "https://www.crailsheim.de/stadtleben/crailsheim-allgemein/geschichte/",
-        "https://www.tourismus-crailsheim.de/ausfluege/tuerme+an+der+jagst",
-        "https://www.tourismus-crailsheim.de/ausfluege/10+dinge+in+crailsheim_+die+man+gesehen+haben+muss",
-        "https://www.museum-crailsheim.de/",
-        "https://commons.wikimedia.org/wiki/File:Crailsheim1.jpg"
-      ],
-      "editorial_notes": "Zweites größtes město Landkreis Schwäbisch Hall, Große Kreisstadt na řece Jagst v severovýchodním Bádensku-Württembersku. První písemná zmínka kolem 1136, městská práva 1316. Místní Horaffen-Sage odkazuje na údajné obléhání 1379–1380: obyvatelé podle pověsti upečením pečiva z poslední mouky a odvážným gestem přiměli obléhatele k odchodu; Horaffen jsou dodnes symbolem města. Johanneskirche stavěna 1398–1440, věž začala 1399; historické centrum zahrnuje Liebfrauenkapelle (vysvěcena 1393), Diebsturm, Zeughausturm a Rathaus. Crailsheim se od 1866 stal železničním uzlem s napojením na Jagstbahn, Kocherbahn, Tauberbahn a trať do Ansbachu. V únoru 1945 bylo centrum téměř zcela zničeno, poté obnoveno. Městské muzeum sídlí v areálu bývalého Heilig-Geist-Spital s jádrem z první poloviny 15. století. Reprezentativní mapový bod Kirchplatz/Johanneskirche 49.1350,10.0704, zoom 17. Hero photo Crailsheim1.jpg, Mikmaq, Wikimedia Commons, CC BY-SA 3.0 Unported. Sources: Stadt Crailsheim Geschichte, Tourismus Crailsheim Türme an der Jagst and 10 must-sees, Stadtmuseum Crailsheim, Wikimedia Commons image page."
-    },
-    {
-      "id": "de-stuttgart",
-      "name": "Stuttgart",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/stuttgart",
-      "source_file": "seo-pages/places/germany/stuttgart.js",
-      "coordinates": {
-        "lat": 48.7785,
-        "lon": 9.1795
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stuttgart",
-        "de": "Stuttgart",
-        "en": "Stuttgart",
-        "es": "Stuttgart",
-        "fr": "Stuttgart",
-        "it": "Stoccarda",
-        "nl": "Stuttgart"
-      },
-      "aliases": [
-        "Stuttgart",
-        "Stuttgart, Baden-Württemberg",
-        "Stuttgart, Germany",
-        "Stuttgart-Mitte"
-      ],
-      "sources": [
-        "https://www.stuttgart.de/en/tourismus/stadtportraet/",
-        "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/schlossplatz",
-        "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/fernsehturm-stuttgart",
-        "https://www.stuttgart.de/en/kultur/stadtgeschichte/stadtgeschichte-im-ueberblick",
-        "https://commons.wikimedia.org/wiki/File:Neues_Schloss,_Schlossplatz,_Stuttgart.jpg"
-      ],
-      "editorial_notes": "Landeshauptstadt Baden-Württembergs, selbständiger Stadtkreis und bedeutendes Kultur-, Wirtschafts- und Verkehrszentrum im Neckarbecken. Stuttgart geht auf ein um 950 von Liudolf, Herzog von Schwaben, gegründetes Gestüt zurück; der Name Stuotgarten erinnert an die Pferdezucht. Schlossplatz mit barocker Gartenanlage, rund 30 m hoher Jubiläumssäule und Neuem Schloss als Residenz der württembergischen Herzöge und Könige. Stuttgart liegt in einem hügeligen Talkessel mit Neckar, Wäldern und Weinbergen. Fernsehturm auf Hoher Bopser 1956 eröffnet, 216 m hoch und weltweit erster moderner Fernsehturm aus Stahlbeton. Automobilgeschichte prägt Stadt mit Mercedes-Benz und Porsche; Weissenhofsiedlung (1927, Le Corbusier) gehört zum UNESCO-Welterbe als Teil des Werkes von Le Corbusier. Repräsentativer Map-Punkt Schlossplatz/Neues Schloss: 48.7785,9.1795, zoom 17. Hero-Foto Neues Schloss, Schlossplatz, Stuttgart.jpg von Saptarshi Pal, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Stuttgart Stadtporträt, Schlossplatz, Fernsehturm und Stadtgeschichte; Wikimedia Commons Fotodatei."
-    },
-    {
-      "id": "de-heidenheim-an-der-brenz",
-      "name": "Heidenheim an der Brenz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/heidenheim-an-der-brenz",
-      "source_file": "seo-pages/places/germany/heidenheim-an-der-brenz.js",
-      "coordinates": {
-        "lat": 48.6781,
-        "lon": 10.1517
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Heidenheim an der Brenz",
-        "de": "Heidenheim an der Brenz",
-        "en": "Heidenheim an der Brenz",
-        "es": "Heidenheim an der Brenz",
-        "fr": "Heidenheim an der Brenz",
-        "it": "Heidenheim an der Brenz",
-        "nl": "Heidenheim an der Brenz"
-      },
-      "aliases": [
-        "Heidenheim an der Brenz",
-        "Heidenheim",
-        "Heidenheim, Baden-Württemberg",
-        "Heidenheim an der Brenz, Germany"
-      ],
-      "sources": [
-        "https://www.heidenheim.de/leben/stadtportrait",
-        "https://www.tourismus-heidenheim.de/stadtrundgang/schloss+hellenstein",
-        "https://www.tourismus-heidenheim.de/site/Heidenheim-Tourismus/get/documents_E-2127470301/heidenheim/HDH_Tourismus_Bibliothek/Stadtrundgang/Stadtrundgang%20Vorder-%20und%20Rueckseite2023_fuer%20homepage_Deutsch.pdf",
-        "https://www.tourismus-heidenheim.de/%2CLde/schlossberg/informationen%2Bschloss%2Bhellenstein",
-        "https://commons.wikimedia.org/wiki/File:Das_Schloss_Hellenstein._Das_Torhaus.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Heidenheim, größte Stadt des Kreises, Industrie- und Kulturzentrum am nordöstlichen Rand der Schwäbischen Alb nahe Bayern. Wahrzeichen Schloss Hellenstein: ursprüngliche Stauferburg entstand zwischen 1130 und 1145; Brand 1530 zerstörte sie fast vollständig, Ruinen des Rittersaals blieben und sind Bühne der jährlichen Opernfestspiele. Herzog Friedrich I. von Württemberg ließ neben der mittelalterlichen Burg ein Renaissance-Schloss errichten. Heute Museen, Schlosskirche, wechselnde Ausstellungen und Kutschenmuseum im Fruchtkasten mit rund 80 Fahrzeugen; besonders eine Motordroschke von 1898, als ältestes Taxi Deutschlands bezeichnet. Altstadt im Brenztal; Stadtrundgang nennt Altes Rathaus 1846 aus Heidenheimer Oolith, Pauluskirche 1898, Bürgerturm/Türmle aus ca. 1400, Knöpfleswäscherin-Brunnen und moderne Rathausarchitektur von 1972. Brenzpark entstand als Fortführung des Landesgartenschaugeländes 2006, Ziel war die Brenz stärker ins Stadtbild zu holen. Industriegeschichte mit Voith und Hartmann; Naturtheater, Wildpark und Stadtwald auf dem Schlossberg. Map centre historic town/Marktplatz 48.6781,10.1517, zoom 17. Hero photo: Das Schloss Hellenstein. Das Torhaus, Holger Uwe Schmitt, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Heidenheim Stadtportrait/Stadtgeschichte; Heidenheim Tourismus Schloss Hellenstein und Stadtrundgang; Wikimedia Commons."
-    },
-    {
-      "id": "de-giengen-an-der-brenz",
-      "name": "Giengen an der Brenz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/giengen-an-der-brenz",
-      "source_file": "seo-pages/places/germany/giengen-an-der-brenz.js",
-      "coordinates": {
-        "lat": 48.6209,
-        "lon": 10.2448
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Giengen an der Brenz",
-        "de": "Giengen an der Brenz",
-        "en": "Giengen an der Brenz",
-        "es": "Giengen an der Brenz",
-        "fr": "Giengen an der Brenz",
-        "it": "Giengen an der Brenz",
-        "nl": "Giengen an der Brenz"
-      },
-      "aliases": [
-        "Giengen an der Brenz",
-        "Giengen",
-        "Giengen, Landkreis Heidenheim",
-        "Giengen, Baden-Württemberg",
-        "Giengen an der Brenz, Germany"
-      ],
-      "sources": [
-        "https://www.giengen.de/de/Unsere-Stadt/Stadtgeschichte",
-        "https://www.giengen.de/de/Unsere-Stadt/Stadtportrait",
-        "https://www.giengen.de/de/Freizeit-Tourismus/Service/Tourist-Information",
-        "https://www.giengen.de/de/Freizeit-Tourismus/Sehen-Staunen/Stadtkirche",
-        "https://www.giengen.de/de/Freizeit-Tourismus/Sehen-Staunen/Stadtfuehrungen",
-        "https://www.heidenheimer-brenzregion.de/ort/giengen-an-der-brenz-3d6c2665f3",
-        "https://commons.wikimedia.org/wiki/File:Giengen-an-der-Brenz--Kirchplatz-und-Stadtkirche.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, druhé největší město Landkreis Heidenheim, bývalá Freie Reichsstadt v údolí Brenz na východním okraji Schwäbische Alb. První písemná zmínka spojená s markrabětem Diepoldem z roku 1078; přes štaufské dědictví se rozvíjelo jako říšské město. V 16. století bylo jednou z menších, ale bohatých říšských měst. Staré město téměř pravoúhlého půdorysu, historické uličky a měšťanské domy. Stadtkirche se dvěma nestejnými věžemi: Bläserturm součást původního opevnění, zvonová věž po požáru 1634 znovu vystavěna v barokním stylu a dokončena 1711; ve středu a neděli se ozývají věžní trubači. Město proslavila Margarete Steiff, svět značky plyšových hraček s knoflíkem v uchu a Steiff Museum. Významné místní osobnosti také Lina Hähnle, zakladatelka Bund für Vogelschutz/NABU, a Maria Gräfin von Linden, první německá profesorka přírodních věd. Okolí s jalovcovými vřesovišti a Charlottenhöhle u Hürben, jednou z nejdelších zpřístupněných jeskyní jižního Německa; Alte Mühle Burgberg z roku 1344. Mapový bod Kirchplatz/Stadtkirche 48.6209,10.2448, zoom 17. Hero photo Giengen-an-der-Brenz--Kirchplatz-und-Stadtkirche.jpg, Dguendel, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Giengen Stadtgeschichte, Stadtportrait, Tourist-Info, Stadtkirche, Stadtführungen, Heidenheimer Brenzregion a Wikimedia Commons."
-    },
-    {
-      "id": "de-ulm",
-      "name": "Ulm",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ulm",
-      "source_file": "seo-pages/places/germany/ulm.js",
-      "coordinates": {
-        "lat": 48.3985,
-        "lon": 9.9915
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ulm",
-        "de": "Ulm",
-        "en": "Ulm",
-        "es": "Ulm",
-        "fr": "Ulm",
-        "it": "Ulm",
-        "nl": "Ulm"
-      },
-      "aliases": [
-        "Ulm",
-        "Ulm, Baden-Württemberg",
-        "Ulm, Germany",
-        "Ulm/Neu-Ulm"
-      ],
-      "sources": [
-        "https://www.ulm.de/tourismus/stadtgeschichte/geschichte-der-stadt",
-        "https://www.ulm.de/tourismus/besucherinfos/in-ulm,-um-ulm-und-um-ulm-herum",
-        "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/muenster-ulm",
-        "https://www.ulm.de/tourismus/fischerviertel",
-        "https://commons.wikimedia.org/wiki/File:Ulmer_M%C3%BCnster-M%C3%BCnsterplatz.jpg"
-      ],
-      "editorial_notes": "Kreisfreie Stadt in Baden-Württemberg, historische Freie Reichsstadt an der Donau, gegenüber dem bayerischen Neu-Ulm. Erste erhaltene Erwähnung 854 in einer Urkunde Ludwigs des Deutschen zur Königspfalz Hulma. Mittelalterliches Handelszentrum, Münster-Grundstein 1377; Bürger finanzierten den gotischen Bau wesentlich selbst. Baupause ab 1543, Wiederaufnahme im 19. Jahrhundert, Hauptturm 1890 vollendet, 161,53 m, höchste Kirchturmspitze weltweit. Münsterplatz mit historischem Rathaus und moderner Stadthaus-Architektur. Fischerviertel und Gerberviertel mit Fachwerk, Gassen, Brücken und Wasserläufen der Blau, Häuser teils am Wasser; Schiefes Haus bekanntes Wahrzeichen. Map centre Münsterplatz/Ulmer Münster 48.3985,9.9915, zoom 17. Hero photo Ulmer Münster-Münsterplatz.jpg, Martin Kraft, Wikimedia Commons, CC BY-SA 3.0. Quellen Stadt Ulm Stadtgeschichte, Tourismus Ulm/Neu-Ulm Münster, Fischerviertel und Besuchsinformationen; Wikimedia Commons Bildseite."
-    },
-    {
-      "id": "de-ehingen-donau",
-      "name": "Ehingen (Donau)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ehingen-donau",
-      "source_file": "seo-pages/places/germany/ehingen-donau.js",
-      "coordinates": {
-        "lat": 48.2834,
-        "lon": 9.7275
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ehingen (Donau)",
-        "de": "Ehingen (Donau)",
-        "en": "Ehingen (Danube)",
-        "es": "Ehingen (Danubio)",
-        "fr": "Ehingen (Danube)",
-        "it": "Ehingen (Danubio)",
-        "nl": "Ehingen (Donau)"
-      },
-      "aliases": [
-        "Ehingen",
-        "Ehingen an der Donau",
-        "Ehingen (Donau), Baden-Württemberg",
-        "Ehingen, Germany"
-      ],
-      "sources": [
-        "https://www.ehingen.de/kultur-freizeit/galerien-museen-stadtgeschichte/stadtgeschichte",
-        "https://www.ehingen.de/stadt-buerger/unsere-stadt/anreise-stadtplan",
-        "https://www.deutsche-donau.de/staedte-orte/ehingen-donau/",
-        "https://www.oberschwaben-tourismus.de/attraktionen/stadtpfarrkirche-st.-blasius-913bddae18",
-        "https://commons.wikimedia.org/wiki/File:Ehingen_(Donau).jpg",
-        "https://www.katholisch-in-ehingen.de/"
-      ],
-      "editorial_notes": "Samostatná městská destinace, Große Kreisstadt v Alb-Donau-Kreis v Bádensku-Württembersku, na Dunaji a Schmiechu při okraji Schwäbische Alb. Název Ehinga bezpečně doložen 961, městem 1267; hrabata z Bergu podpořila rozvoj. Město má odlišné Oberstadt a Unterstadt; hradby rozšířeny do 1343. Po habsburském období (od 1343) přešlo 1805 k Württembersku. V 17. století sídlo švábských rakouských zemských stavů; Landhaus, Ritterhaus z 1692. Tři charakteristické barokní věže: St. Blasius, Liebfrauenkirche, Herz-Jesu/Konviktskirche. St. Blasius má části ze 14. století, barokní přestavba 1738 a chorový interiér 1763–66; požár 1749 zničil asi 100 budov. Místní řemesla: sukno, tkalcovství, koželužství. Dnes historické centrum, Donau-Radweg, Groggensee Stadtgarten a regionální pivní kultura. Mapový bod Marktplatz/St. Blasius 48.2834,9.7275 zoom 16. Hero panorama Ehingen (Donau).jpg, Dr. Eugen Lehle, Wikimedia Commons, CC BY-SA 3.0. Sources: city official Stadtgeschichte; Deutsche Donau tourism; Oberschwaben tourism St. Blasius; Commons image page. Ergänzende offizielle kirchliche Quelle: katholisch-in-ehingen.de, die Ehingen als „Stadt der schönen Kirchen“ beschreibt."
-    },
-    {
-      "id": "de-blaustein",
-      "name": "Blaustein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/blaustein",
-      "source_file": "seo-pages/places/germany/blaustein.js",
-      "coordinates": {
-        "lat": 48.4166,
-        "lon": 9.8982
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Blaustein",
-        "de": "Blaustein",
-        "en": "Blaustein",
-        "es": "Blaustein",
-        "fr": "Blaustein",
-        "it": "Blaustein",
-        "nl": "Blaustein"
-      },
-      "aliases": [
-        "Blaustein",
-        "Blaustein, Alb-Donau-Kreis",
-        "Blaustein, Baden-Württemberg",
-        "Blaustein, Germany"
-      ],
-      "sources": [
-        "https://www.blaustein.de/kultur-tourismus/kulturorte/steinzeitdorf-ehrenstein",
-        "https://www.blaustein.de/rathaus-politik/stadtportraet/geschichte-der-stadt-blaustein",
-        "https://www.blaustein.de/kultur-tourismus/tourismus",
-        "https://www.blaustein.de/leben-in-blaustein/ortsteile/ehrenstein/historie",
-        "https://www.blaubeuren.de/Erlebnisregion-Achtal",
-        "https://commons.wikimedia.org/wiki/File:Schloss_Klingenstein,_Blaustein_(Alb-Donau-Kreis).jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Blaustein v Alb-Donau-Kreis, bez parent stránky; město vzniklo sloučením Ehrenstein a Klingenstein 1. 9. 1968, později se připojily další obce; city status od 1. 10. 2014. Území u Ulmu v údolí Blau a Lauter, na rozhraní Urdonautal a Švábské Alby. Pravěká osada Ehrenstein z doby před cca 6000 lety, severní lokalita UNESCO seriálního dědictví Prehistoric Pile Dwellings around the Alps; nálezy keramika, nástroje, přes 200 unikátních Ehrensteiner Scheiben. Klingenstein hrad středověkého původu (první zmínka 1215, podle lokální tradice vznik kolem počátku 12. století), historicky vazba na Ulmskou Königspfalz. Přírodní zajímavosti: Kleines Lautertal, řeky Blau a Lauter; Villa Lindenhof, Bad Blau. Mapové centrum Schloss Klingenstein / Blautal: 48.4166,9.8982, zoom 16. Hlavní foto Schloss Klingenstein, Blaustein (Alb-Donau-Kreis).jpg, Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Blaustein, Stadt Blaubeuren, Wikimedia Commons."
-    },
-    {
-      "id": "de-biberach-an-der-riss",
-      "name": "Biberach an der Riß",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/biberach-an-der-riss",
-      "source_file": "seo-pages/places/germany/biberach-an-der-riss.js",
-      "coordinates": {
-        "lat": 48.0992,
-        "lon": 9.79
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Biberach an der Riß",
-        "de": "Biberach an der Riß",
-        "en": "Biberach an der Riß",
-        "es": "Biberach an der Riß",
-        "fr": "Biberach an der Riß",
-        "it": "Biberach an der Riß",
-        "nl": "Biberach an der Riß"
-      },
-      "aliases": [
-        "Biberach an der Riß",
-        "Biberach an der Riss",
-        "Biberach, Baden-Württemberg",
-        "Biberach, Germany"
-      ],
-      "sources": [
-        "https://www.biberach-riss.de/Stadt-und-Politik/Stadtarchiv/Stadtgeschichte/Stadtgeschichte-chronologisch/",
-        "https://www.biberach-riss.de/Tourismus-Kultur-Freizeit/Tourismus/Stadtportrait/",
-        "https://www.visitbiberach.de/en/poi/detail/st.-martins-parish-church-2030422135",
-        "https://www.visitbiberach.de/en/poi/detail/market-square-and-donkey-monument-60b4120c22",
-        "https://www.visitbiberach.de/en/poi/detail/weberberg-d3022f6231",
-        "https://www.museum-biberach.de/Museum/Collection/History-/",
-        "https://commons.wikimedia.org/wiki/File:Biberach-Riss.JPG"
-      ],
-      "editorial_notes": "Kreisstadt und größte Stadt Landkreis Biberach, Große Kreisstadt in Baden-Württemberg, nördliches Oberschwaben am Fluss Riß. Erste urkundliche Erwähnung 1083, freie Reichsstadt; Marktplatz vermutlich im 12. Jahrhundert, Haus Kleeblatt von 1363. St. Martinskirche gotischer Bau des 14. Jahrhunderts, barockisiert 1746–48 durch Johannes Zick; Simultaneum seit 1548 für katholische und evangelische Gemeinde, historische konfessionelle Parität. Weberberg mit historischen Fachwerkhäusern des Weberviertels. Handelsgeschichte mit Barchent (Leinen-Baumwollstoff), Weberei und Gerberei; Hammerwalke von 1699. Geburtsstadt Christoph Martin Wielands; kulturell bekannt für Filmfestspiele, Schützenfest und Theater. Stadtzentrum/Marktplatz: 48.0992,9.7900, zoom 16. Hauptfoto Biberach-Riss.JPG, Michael Kettel, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Biberach Stadtchronik und Stadtportrait; Visit Biberach St. Martin, Marktplatz, Weberberg; Museum Biberach; Wikimedia Commons."
-    },
-    {
-      "id": "de-laupheim",
-      "name": "Laupheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/laupheim",
-      "source_file": "seo-pages/places/germany/laupheim.js",
-      "coordinates": {
-        "lat": 48.2274,
-        "lon": 9.8847
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Laupheim",
-        "de": "Laupheim",
-        "en": "Laupheim",
-        "es": "Laupheim",
-        "fr": "Laupheim",
-        "it": "Laupheim",
-        "nl": "Laupheim"
-      },
-      "aliases": [
-        "Laupheim",
-        "Laupheim, Baden-Württemberg",
-        "Laupheim, Landkreis Biberach",
-        "Laupheim, Germany"
-      ],
-      "sources": [
-        "https://www.laupheim.de/unsere-stadt/geschichte-laupheims/historischer-werdegang",
-        "https://www.laupheim.de/unsere-stadt/geschichte-laupheims/judentum",
-        "https://www.laupheim.de/freizeit-kultur/kultureinrichtungen/museum",
-        "https://www.laupheim.de/freizeit-kultur/tourismus/schloss-grosslaupheim",
-        "https://www.museum-laupheim.de/",
-        "https://www.oberschwaben-tourismus.de/themenwelten/oberschwaebische-barockstrasse/lauschtouren/lauschtour-laupheim",
-        "https://commons.wikimedia.org/wiki/File:Schloss_Gro%C3%9Flaupheim.jpg"
-      ],
-      "editorial_notes": "Stadt und zweitgrößte Stadt im Landkreis Biberach, Oberschwaben, Baden-Württemberg. Erstmals urkundlich erwähnt 778. Historisches Schloss Großlaupheim mit Lehensburg, Neuem Schloss, Vogtei und ehemaligem Ökonomiegebäude; heute Kulturhaus, Stadtarchiv und Museum. Das Museum zur Geschichte von Christen und Juden wurde 1998 eröffnet; neue Dauerausstellung Jüdische Beziehungsgeschichten seit 2024. Erste jüdische Familien wurden 1724 aufgenommen; im 19. Jahrhundert war Laupheim eine der größten, laut Stadtportal die größte jüdische Gemeinde Württembergs. Jüdisches Leben prägte Handel, Gewerbe und Stadtgesellschaft; bekannte Laupheimer: Hollywood-Filmpionier Carl Laemmle und Jugendstil-Künstler Friedrich Adler. Gemeinde wurde durch NS-Verfolgung, Synagogenzerstörung 1938 und Deportation 1942 ausgelöscht. Jüdischer Friedhof mit etwa 1.200 Grabstellen und rund 1.000 Grabsteinen, ältester erkennbarer Stein 1740. Schlosspark und Rosengarten, barocke Pfarrkirche und St. Leonhard Wallfahrtskirche. Repräsentativer Map-Punkt Rathaus/Altstadt 48.2274, 9.8847, zoom 16. Hero photo Schloss Großlaupheim.jpg, Looniverse, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Laupheim Stadtgeschichte, Judentum, Museum und Schloss; Museum Laupheim; Oberschwaben Tourismus; Commons Bildseite."
-    },
-    {
-      "id": "de-friedrichshafen",
-      "name": "Friedrichshafen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/friedrichshafen",
-      "source_file": "seo-pages/places/germany/friedrichshafen.js",
-      "coordinates": {
-        "lat": 47.6513,
-        "lon": 9.4833
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Friedrichshafen",
-        "de": "Friedrichshafen",
-        "en": "Friedrichshafen",
-        "es": "Friedrichshafen",
-        "fr": "Friedrichshafen",
-        "it": "Friedrichshafen",
-        "nl": "Friedrichshafen"
-      },
-      "aliases": [
-        "Friedrichshafen",
-        "Friedrichshafen, Baden-Württemberg",
-        "Friedrichshafen, Bodenseekreis",
-        "Friedrichshafen, Germany"
-      ],
-      "sources": [
-        "https://www.friedrichshafen.de/buerger-stadt/die-stadt/stadtgeschichte/friedrichshafen/",
-        "https://www.friedrichshafen.de/tourismus/entdecken-erleben/sehenswuerdigkeiten/",
-        "https://www.bodensee-vital.de/en/where-to-travel/lake-constance-cities/friedrichshafen",
-        "https://www.friedrichshafen.de/tourismus/entdecken-erleben/zeppelin/",
-        "https://commons.wikimedia.org/wiki/File:Friedrichshafen_castle.jpg"
-      ],
-      "editorial_notes": "City on Lake Constance, 1811 founding/name change from Buchhorn, Zeppelin airship history, harbour and lakeside promenade, Zeppelin Museum and Dornier Museum, baroque Schlosskirche former Hofen monastery, severe WWII destruction and rebuilding. Map 47.6513, 9.4833 zoom 16. Hero photo Friedrichshafen castle.jpg by Doris Antony, Wikimedia Commons CC BY-SA 3.0. Sources: official city history and sights, Bodensee tourism, Wikimedia Commons."
-    },
-    {
-      "id": "de-ravensburg",
-      "name": "Ravensburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ravensburg",
-      "source_file": "seo-pages/places/germany/ravensburg.js",
-      "coordinates": {
-        "lat": 47.7811,
-        "lon": 9.6125
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ravensburg",
-        "de": "Ravensburg",
-        "en": "Ravensburg",
-        "es": "Ravensburg",
-        "fr": "Ravensburg",
-        "it": "Ravensburg",
-        "nl": "Ravensburg"
-      },
-      "aliases": [
-        "Ravensburg",
-        "Ravensburg, Baden-Württemberg",
-        "Ravensburg, Oberschwaben",
-        "Ravensburg, Germany"
-      ],
-      "sources": [
-        "https://www.ravensburg.de/rv/en/",
-        "https://www.ravensburg.de/rv/tourismus/",
-        "https://www.ravensburg.de/rv/kultur-freizeit-einkaufen/museumsviertel/museum-humpis-quartier.php",
-        "https://www.lindau.de/en/adresses/ravensburg/",
-        "https://commons.wikimedia.org/wiki/File:Ravensburg_-_Aussicht_auf_Stadt,_Blaserturm_und_Mehlsack.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Ravensburg in Oberschwaben, Baden-Württemberg; historic Free Imperial City from 1276, town grew from 11th-century settlement below Welf castle. Major medieval trading centre in 14th–15th centuries, linen/textile and paper commerce connected throughout Europe including Spain and Netherlands. Nickname City of Towers and Gates with over a dozen medieval defensive towers/gates, notable Mehlsack (51m, tower dating 1425) and Blaserturm. Marienplatz central old town; Bachstraße with open city stream, Marktstraße; Humpis-Quartier is well-preserved late-medieval residential quarter/museum telling 1,000 years of city history across several historic buildings. Ravensburger games company connection modern popular association; avoid confusing brand with city history. Map center old town 47.7811, 9.6125 zoom 16. Hero photo Ravensburg - Aussicht auf Stadt, Blaserturm und Mehlsack.jpg, Franzfoto, Wikimedia Commons, CC BY-SA 3.0."
-    },
-    {
-      "id": "de-wangen-im-allgaeu",
-      "name": "Wangen im Allgäu",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/wangen-im-allgaeu",
-      "source_file": "seo-pages/places/germany/wangen-im-allgaeu.js",
-      "coordinates": {
-        "lat": 47.6862,
-        "lon": 9.834
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wangen im Allgäu",
-        "de": "Wangen im Allgäu",
-        "en": "Wangen im Allgäu",
-        "es": "Wangen im Allgäu",
-        "fr": "Wangen im Allgäu",
-        "it": "Wangen im Allgäu",
-        "nl": "Wangen im Allgäu"
-      },
-      "aliases": [
-        "Wangen im Allgäu",
-        "Wangen, Baden-Württemberg",
-        "Wangen, Westallgäu",
-        "Wangen im Allgäu, Germany"
-      ],
-      "sources": [
-        "https://www.wangen-tourismus.de/entdecken-erleben/kleinode-und-schaetze/historische-altstadt",
-        "https://www.wangen.de/buerger/stadt-ortschaften/stadt",
-        "https://www.wangen.de/gaeste/zu-gast-in-wangen/sehenswert/historische-altstadt",
-        "https://www.wangen-tourismus.de/entdecken-erleben/kleinode-und-schaetze/sehenswuerdigkeiten/historisches-rathaus",
-        "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/20308/Wangen%2Bim%2BAllg%C3%A4u%2BRV",
-        "https://commons.wikimedia.org/wiki/File:Wangen_im_Allg%C3%A4u,_the_town_square.jpg"
-      ],
-      "editorial_notes": "Independent city destination, second-largest city in Landkreis Ravensburg and middle-order regional centre in Westallgäu. First recorded 815 as Wangun in a St Gall Abbey document; 1286 Free Imperial City under Rudolf I of Habsburg. Historic old town retains coherent character with gates, towers, fountains, colourful façades and streets; landmark Marktplatz/Rathaus (market façade Baroque from 1721, town hall older Staufer-origin fabric and later Gothic/Baroque alterations), Marientor, St Martin church, Eselmühle museum area/old defensive walkway and historical bathhouse. Prosperity from linen weaving and later dairy/cheese industry; lost imperial independence in 1802, Württemberg in 1810, joined Landkreis Ravensburg in 1973. City official site says second largest in county and Westallgäu middle centre. Map focus Marktplatz/Rathaus, 47.6862,9.8340 zoom 17. Hero photo Wangen im Allgäu, the town square.jpg by Dguendel, Wikimedia Commons, CC BY 3.0; source and license verified."
-    },
-    {
-      "id": "de-reutlingen",
-      "name": "Reutlingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/reutlingen",
-      "source_file": "seo-pages/places/germany/reutlingen.js",
-      "coordinates": {
-        "lat": 48.4926,
-        "lon": 9.2076
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Reutlingen",
-        "de": "Reutlingen",
-        "en": "Reutlingen",
-        "es": "Reutlingen",
-        "fr": "Reutlingen",
-        "it": "Reutlingen",
-        "nl": "Reutlingen"
-      },
-      "aliases": [
-        "Reutlingen",
-        "Reutlingen, Baden-Württemberg",
-        "Reutlingen, Schwäbische Alb",
-        "Reutlingen, Germany"
-      ],
-      "sources": [
-        "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes/Sehenswuerdigkeiten-in-der-Altstadt",
-        "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes",
-        "https://visitreutlingen.de/wp-content/uploads/2026/03/StaRT_CityGuide_2026_deutsch.pdf",
-        "https://www1.bwegt.de/land-und-leute/das-land-erleben/ausflugsziele/detail/stadt-reutlingen/stadt/e7dd615d-1e81-460e-865e-23effc9f2244",
-        "https://commons.wikimedia.org/wiki/File:Marienkirche_Reutlingen_a.JPG"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Reutlingen am Fuß der Schwäbischen Alb; historische Freie Reichsstadt, Marktrecht um 1180 von Kaiser Friedrich I. Barbarossa. Marienkirche gotische Basilika gebaut 1247–1343; 71 m Westturm mit vergoldetem Engel von 1343; nationales Kulturdenkmal seit 1988. Stadtbrand 1726 zerstörte großen Teil der Altstadt; historische Reste der Befestigung: Tübinger Tor, Gartentor, Eisturm, Stadtmauerhäuser. Marktbrunnen von 1570, Spitalhof aus 13. Jh., Spreuerhofstraße als laut Guinness World Records engste Straße der Welt; Achalm und Biosphärengebiet Schwäbische Alb als Landschaftskontext. Map focus Marienkirche/Altstadt 48.4926, 9.2076 zoom 17. Hero photo Marienkirche Reutlingen a.JPG, Manuel Ehmann, Wikimedia Commons, CC BY-SA 3.0 Germany; verified on file page. Sources: Stadt Reutlingen, StaRT City Guide, bwegt Baden-Württemberg, Wikimedia Commons."
     }
   ],
   "version": 1297
