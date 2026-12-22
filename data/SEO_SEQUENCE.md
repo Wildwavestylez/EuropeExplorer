@@ -1790,7 +1790,7 @@ První společně potvrzené destinace v pořadí výroby:
 1783. Bad Homburg vor der Höhe – Kreisstadt a zároveň největší město Hochtaunuskreis, významné lázeňské centrum s historickým starým městem, zámkem a rozsáhlými lázeňskými parky — HOTOVO
 1784. Oberursel (Taunus) – druhé největší město Hochtaunuskreis, historické centrum s hrázděnými domy, kostelem sv. Uršuly a přístupem do přírody Taunusu — HOTOVO
 1785. Friedrichsdorf – třetí největší město Hochtaunuskreis, město spojené s Philippem Reisem a vývojem telefonu, s regionální historií a zeleným okolím — PSČ
-1786. Kronberg im Taunus – výjimečně zařazené malebné historické město s hradem Kronberg, hrázděným starým jádrem a panoramatickými výhledy na oblast Frankfurtu a Taunusu
+1786. Kronberg im Taunus – výjimečně zařazené malebné historické město s hradem Kronberg, hrázděným starým jádrem a panoramatickými výhledy na oblast Frankfurtu a Taunusu — HOTOVO
 1787. Gelnhausen – Kreisstadt Main-Kinzig-Kreis, Barbarossastadt s mimořádně zachovalým středověkým centrem, hrázděnými domy, císařským palácem a kostelem Marienkirche
 1788. Maintal – největší město Main-Kinzig-Kreis, městské centrum na soutoku metropolitního zázemí Frankfurtu a Hanau, s polohou u řeky Mohan a zelenými říčními oblastmi
 1789. Bruchköbel – třetí největší město Main-Kinzig-Kreis, historické centrum s hrázděnými domy, starou radnicí a příjemným městským prostředím v blízkosti Hanau — PSČ
