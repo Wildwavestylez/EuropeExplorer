@@ -93,3 +93,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Belianska jaskyňa
 - Kežmarský hrad (Kežmarok samotný zůstává samostatnou SEO stránkou)
 - Pieniny a prielom Dunajca (jedna SEO stránka)
+- Spišská Stará Ves
+- Červený Kláštor
