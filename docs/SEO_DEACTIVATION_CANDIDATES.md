@@ -78,3 +78,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Modrý Kameň
 - Hrad Fiľakovo
 - Jeskyně Aggteleckého krasu a Slovenského krasu (jedna SEO stránka)
+- Zádielska tiesňava
+- Dobšiná
