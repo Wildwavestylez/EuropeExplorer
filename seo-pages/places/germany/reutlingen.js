@@ -2,6 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/reutlingen'
+// City landing page authored against the repository's seven-language editorial and SEO standard.
 const DESTINATION_ID='de-reutlingen'
 const CENTER={lat:'48.4926',lon:'9.2076',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
