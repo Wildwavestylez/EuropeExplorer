@@ -92,3 +92,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Podolínec
 - Belianska jaskyňa
 - Kežmarský hrad (Kežmarok samotný zůstává samostatnou SEO stránkou)
+- Pieniny a prielom Dunajca (jedna SEO stránka)
