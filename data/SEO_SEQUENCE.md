@@ -1752,7 +1752,7 @@ První společně potvrzené destinace v pořadí výroby:
 1745. Trossingen – druhé největší město Landkreis Tuttlingen, známé hudebními nástroji a harmonikářskou tradicí, s muzeem Hohner a kulturním zázemím na Baaru — HOTOVO
 1746. Spaichingen – třetí největší město Landkreis Tuttlingen, regionální centrum na úpatí Švábské Alby s výraznou dominantou Dreifaltigkeitsberg a přístupem k turistickým trasám — PSČ
 1747. Karlsruhe – sídelní město Regierungsbezirk Karlsruhe a samostatné město, plánovitě založené barokní centrum s palácem Karlsruhe, rozsáhlým vějířovitým půdorysem a významnou kulturní i právní funkcí — HOTOVO
-1748. Bruchsal – Kreisstadt Landkreis Karlsruhe a největší město okresu, známé barokním zámkem s monumentálním schodištěm, historickým centrem a regionální správní funkcí
+1748. Bruchsal – Kreisstadt Landkreis Karlsruhe a největší město okresu, známé barokním zámkem s monumentálním schodištěm, historickým centrem a regionální správní funkcí — HOTOVO
 1749. Ettlingen – druhé největší město Landkreis Karlsruhe, historické město jižně od Karlsruhe s barokním zámkem, zachovalým centrem a kulturní tradicí
 1750. Bretten – třetí největší město Landkreis Karlsruhe, historické město s malebným starým centrem a vazbou na reformátora Philippa Melanchthona — PSČ
 1751. Pforzheim – Verwaltungssitz Enzkreis a samostatné město, historické centrum německého šperkařství na soutoku Enz, Nagold a Würm s muzeem šperků a významnou regionální kulturní funkcí
