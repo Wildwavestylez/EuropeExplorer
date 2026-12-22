@@ -1769,7 +1769,7 @@ První společně potvrzené destinace v pořadí výroby:
 1762. Bad Wildbad – lázeňské město v údolí Enz, známé termálními lázněmi, Kurparkem a horskou lanovkou Sommerbergbahn — PSČ
 1763. Mannheim – samostatné město na soutoku Rýna a Neckaru, známé barokním čtvercovým půdorysem centra, Mannheimským zámkem a významnou průmyslovou i kulturní tradicí — HOTOVO
 1764. Heidelberg – správní sídlo Rhein-Neckar-Kreis, ačkoli je samostatným městským okresem, světoznámé univerzitní město s romantickým hradem, Starým mostem a historickým centrem v údolí Neckaru — HOTOVO
-1765. Weinheim – největší město Rhein-Neckar-Kreis, přezdívané město dvou hradů díky zříceninám Windeck a Wachenburg, s malebným centrem a zámeckým parkem
+1765. Weinheim – největší město Rhein-Neckar-Kreis, přezdívané město dvou hradů díky zříceninám Windeck a Wachenburg, s malebným centrem a zámeckým parkem — HOTOVO
 1766. Sinsheim – druhé největší město Rhein-Neckar-Kreis, známé technickým muzeem s rozsáhlou sbírkou letadel a automobilů a stadionem PreZero Arena
 1767. Wiesloch – třetí největší město Rhein-Neckar-Kreis, historické město s centrem na obchodních trasách, vinařskou tradicí a významným regionálním zdravotnickým zázemím — PSČ
 1768. Mosbach – Kreisstadt a největší město Neckar-Odenwald-Kreis, historické hrázděné centrum s Palm’scher Haus, malebným tržištěm a polohou v údolí Neckaru
