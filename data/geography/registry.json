@@ -1,5 +1,5 @@
 {
-  "registry_version": 1333,
+  "registry_version": 1334,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -62241,6 +62241,59 @@
         "https://commons.wikimedia.org/wiki/File:201203071345_Mosbach.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace, Kreisstadt a největší město Neckar-Odenwald-Kreis v severním Baden-Württemberg, globální discovery scope. Mosbach je poblíž ústí Elz do Neckaru. Klášter „mosabach“ je raně písemně zmíněn kolem 825/826; z klášterního sídla vyrostlo tržiště a správní centrum. Historická Altstadt s hrázděnými domy, Palm’sches Haus dokončeným 1610 pro Schragmüllerovy, radnicí ze 16. století, Salzhaus a Stiftskirche. Stiftskirche sdílená katolíky a protestanty od 1708. Haus Kickelhain je jedním z nejmenších samostatně stojících hrázděných domů v Německu (26 m²), dnes součást Stadtmuseum. Reprezentativní mapový bod tržiště/Palm’sches Haus 49.3520,9.1455, zoom 16. Hero fotografie Palm’sches Haus und Rosenberger Hof am Marktplatz, Hartmann Linge, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Mosbach historie a památky; VRN Stadtrundgang; Stadtportal Mosbach; Wikimedia Commons soubor a licence."
+    },
+    {
+      "id": "de-buchen-odenwald",
+      "name": "Buchen (Odenwald)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/buchen-odenwald",
+      "source_file": "seo-pages/places/germany/buchen-odenwald.js",
+      "coordinates": {
+        "lat": 49.5218,
+        "lon": 9.3238
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Buchen (Odenwald)",
+        "de": "Buchen (Odenwald)",
+        "en": "Buchen (Odenwald)",
+        "es": "Buchen (Odenwald)",
+        "fr": "Buchen (Odenwald)",
+        "it": "Buchen (Odenwald)",
+        "nl": "Buchen (Odenwald)"
+      },
+      "aliases": [
+        "Buchen",
+        "Buchen (Odenwald)",
+        "Buchen, Baden-Württemberg",
+        "Buchen, Germany",
+        "Buchen im Odenwald"
+      ],
+      "sources": [
+        "https://www.buchen.de/ueber-buchen.html",
+        "https://www.buchen.de/tourismus",
+        "https://en.buchen.de/town/history.html",
+        "https://www.buchen.de/tourismus/eberstadter-tropfsteinhoehle.html",
+        "https://www.buchen.de/tourismus/sehenswuerdigkeiten/stadtturm.",
+        "https://commons.wikimedia.org/wiki/File:Buchen_(Odenwald)_Stadtturm_2685.JPG"
+      ],
+      "editorial_notes": "Historische Stadt im Neckar-Odenwald-Kreis, am Übergang von Odenwald und Bauland. „Buchheim“ ist 773/774 im Lorscher Codex belegt. Mittelalterliche Zugehörigkeit zu Kurmainz und Marktstadttradition; Fachwerk-Altstadt, Altes Rathaus, St.-Oswald-Kirche und Stadtmauerreste. Stadtturm ist das frühere Mainzer Tor; Untergeschosse vermutlich um 1309, obere spätgotische Bauphase um 1490, barocke Zwiebelhaube nach dem Stadtbrand 1717 (1719). Faschenacht mit über 500-jähriger Tradition; Schützenmarkt jährlich Anfang September. Geologischer Übergang roter Buntsandstein / heller Muschelkalk; Bauland-Grünkern als regionale Spezialität. Eberstadter Tropfsteinhöhle zufällig bei Steinbruchsprengung am 13.12.1971 entdeckt, etwa 600 m Besucherweg, Höhlenalter geschätzt 3–5 Mio. Jahre. Repräsentativer Map-Punkt Altstadt/Stadtturm: 49.5218,9.3238, zoom 16. Hero-Bild Stadtturm Buchen (Odenwald) Stadtturm 2685.JPG, GFreihalter, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Buchen Tourismus, Geschichte, Stadtturm und Tropfsteinhöhle; englische Stadtgeschichte; Commons Datei und Lizenz."
     }
   ],
   "version": 1303
