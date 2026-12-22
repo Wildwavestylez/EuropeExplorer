@@ -1,5 +1,5 @@
 {
-  "registry_version": 1315,
+  "registry_version": 1316,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60949,6 +60949,63 @@
         "https://www.lahr.de/geschichte.11677.htm",
         "https://erlebe.lahr.de/lahr-entdecken.232373.htm",
         "https://www.lahr.de/stadtmuseum.16266.htm"
+      ]
+    },
+    {
+      "id": "de-rottweil",
+      "name": "Rottweil",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rottweil",
+      "source_file": "seo-pages/places/germany/rottweil.js",
+      "coordinates": {
+        "lat": 48.1674,
+        "lon": 8.6273
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rottweil",
+        "de": "Rottweil",
+        "en": "Rottweil",
+        "es": "Rottweil",
+        "fr": "Rottweil",
+        "it": "Rottweil",
+        "nl": "Rottweil"
+      },
+      "aliases": [
+        "Rottweil",
+        "Rottweil, Baden-Württemberg",
+        "Rottweil, Germany"
+      ],
+      "sources": [
+        "https://www.tourismus-rottweil.de/en/the-original/romans",
+        "https://www.tourismus-rottweil.de/en/the-original/historical-town-centre",
+        "https://www.tourismus-rottweil.de/en/poi/detail/rottweil-a16a22756d",
+        "https://www.rottweil.de/de/Kultur-Tourismus/Erleben-Entdecken/typischRottweil/Erlebnis-Innenstadt",
+        "https://commons.wikimedia.org/wiki/File:ThyssenKrupp_Test_Tower,_Rottweil.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Rottweil. Římské Arae Flaviae se rozvíjelo od 1. století; status římského municipia doložen dřevěnou tabulkou z 4. 8. 186 n. l. Středověké město bylo významnou svobodnou říšskou obcí; historické centrum tvoří měšťanské domy, Schwarzes Tor, Hochturm, Kapellenturm a Heilig-Kreuz-Münster. Místní Fasnet patří ke švábské-alemanské masopustní tradici. Moderní dominanta TK Elevator Testturm měří 246 m a má veřejnou plošinu ve výšce 232 m. Mapové centrum historického jádra, 48.1674, 8.6273, zoom 16. Hero fotografie Testturm Rottweil.jpg, Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Tourismus Rottweil, Stadt Rottweil, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md city request",
+      "official_sources": [
+        "https://www.tourismus-rottweil.de/en/the-original/romans",
+        "https://www.tourismus-rottweil.de/en/the-original/historical-town-centre",
+        "https://www.tourismus-rottweil.de/en/poi/detail/rottweil-a16a22756d",
+        "https://www.rottweil.de/de/Kultur-Tourismus/Erleben-Entdecken/typischRottweil/Erlebnis-Innenstadt"
       ]
     }
   ],
