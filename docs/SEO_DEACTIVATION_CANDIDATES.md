@@ -99,3 +99,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Lipany
 - Jaskyňa Zlá diera
 - Šarišský hrad
+- Drevený kostol v Hervartove
