@@ -105,3 +105,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Dřevěný chrám v Ladomirové
 - Duklianske bojiště a památník (jedna podstránka Svidníku; Svidník samotný zůstává samostatnou SEO stránkou)
 - Dřevěný chrám v Bodružalu
+- Dřevěný chrám v Topoli
+- Hrad Jasenov
