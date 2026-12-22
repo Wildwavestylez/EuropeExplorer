@@ -1,5 +1,5 @@
 {
-  "registry_version": 1313,
+  "registry_version": 1314,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-22",
   "supported_languages": [
@@ -60801,6 +60801,51 @@
         "https://commons.wikimedia.org/wiki/File:Rheinfelden_(Baden)_-_Alte_Rheinbr%C3%BCcke,_Stadtstele_von_Leonhard_Eder,_Silhouette_von_Rheinfelden_AG.jpg"
       ],
       "editorial_notes": "Samostatná globální městská destinace, druhá největší obec Landkreis Lörrach s 34 tisíci obyvateli, na německém břehu Hochrheinu v trojzemí Německa, Švýcarska a Francie. Dnešní centrum bylo před 1800 převážně zemědělskou krajinou; železnice Basel–Säckingen otevřela v roce 1856 zastávku Bei Rheinfelden. Průkopnická evropská říční vodní elektrárna byla dokončena a uvedena do provozu 1898, přilákala průmysl a pracovníky z Evropy. Městská práva 17. 10. 1922, jméno Rheinfelden (Baden); historické Nollingen se stalo součástí města. Starý most propojuje obě Rheinfelden přes hranici. Zajímavosti: Haus Salmegg, výstavní pavilon Kraftwerk 1898, Schloss Beuggen, Wasserturm, římské pozůstatky v Nollingen a Tschamberhöhle s přístupnými více než 500 m chodeb a vodopádem do 5 m (prohlídky/rezervace). Mapový bod starý most/centrum 47.5557,7.7890, zoom 16. Hero fotografie starý most a městská stéla, Latschari, Wikimedia Commons CC BY-SA 3.0. Zdroje: oficiální Stadt Rheinfelden, Tourismus Rheinfelden a Wikimedia Commons."
+    },
+    {
+      "id": "de-weil-am-rhein",
+      "name": "Weil am Rhein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/weil-am-rhein",
+      "source_file": "seo-pages/places/germany/weil-am-rhein.js",
+      "coordinates": {
+        "lat": 47.5934,
+        "lon": 7.62
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weil am Rhein",
+        "de": "Weil am Rhein",
+        "en": "Weil am Rhein",
+        "es": "Weil am Rhein",
+        "fr": "Weil am Rhein",
+        "it": "Weil am Rhein",
+        "nl": "Weil am Rhein"
+      },
+      "aliases": [
+        "Weil am Rhein",
+        "Weil am Rhein, Baden-Württemberg",
+        "Weil am Rhein, Germany",
+        "Weil am Rhein, Dreiländereck",
+        "Weil am Rhein, Basel metropolitan area"
+      ],
+      "editorial_notes": "Samostatná městská destinace na německém jihozápadě v trojzemí Německa, Francie a Švýcarska; město je známé Vitra Campus, mezinárodní architekturou a designem, Dreiländerbrücke a historickými vinařskými čtvrtěmi. Osada Willa je doložena roku 786; městská práva a oficiální jméno Weil am Rhein získala 1929. Reprezentativní bod historického/centrálního města: 47.5934, 7.6200; mapový výřez zoom 16. Hero fotografie: Vitra Design Museum by Frank Gehry.jpg, Kotivalo, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.weil-am-rhein.de/start/stadt/stadtportrait ; https://www.weil-am-rhein.de/start/multilingual/welcome%2Bto%2Bweil%2Bam%2Brhein/town%2Bhistory ; https://www.weil-am-rhein.de/%2CLde/start/stadt/stadtportrait/architektur%2Bund%2Bdesign ; https://www.loerrach-landkreis.de/de/Leben-im-Landkreis/Staedte-Gemeinden/Weil-am-Rhein ; https://commons.wikimedia.org/wiki/File:Vitra_Design_Museum_by_Frank_Gehry.jpg"
     }
   ],
   "version": 1300
