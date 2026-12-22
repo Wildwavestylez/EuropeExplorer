@@ -24,3 +24,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Smolenice – zámek a jeskyně Driny (jedna SEO stránka; v PSČ vrstvě dostane každé místo vlastní prostor)
 - Hrad Čachtice
 - Sĺňava
+- Holíč (není okresní město; v PSČ vrstvě dostane podrobné pokrytí všech památek a příběhů)
