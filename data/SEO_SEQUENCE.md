@@ -1743,7 +1743,7 @@ První společně potvrzené destinace v pořadí výroby:
 1736. Schramberg – druhé největší město Landkreis Rottweil, město v údolí Černého lesa s průmyslovou historií, muzeem automobilů a hodinářství a malebnou okolní krajinou — HOTOVO
 1737. Oberndorf am Neckar – třetí největší město Landkreis Rottweil, historické sídlo na Neckaru s kulturními památkami, přírodním okolím a průmyslovou tradicí — PSČ
 1738. Villingen-Schwenningen – Kreisstadt Schwarzwald-Baar-Kreis a největší město okresu, dvojměstí s historickým centrem Villingen, městskými hradbami a významnou regionální kulturní i hospodářskou funkcí — HOTOVO
-1739. Donaueschingen – druhé největší město Schwarzwald-Baar-Kreis, známé jako pramenné místo Dunaje u zámku Fürstenbergů, s historickým centrem a kulturní tradicí
+1739. Donaueschingen – druhé největší město Schwarzwald-Baar-Kreis, známé jako pramenné místo Dunaje u zámku Fürstenbergů, s historickým centrem a kulturní tradicí — HOTOVO
 1740. Bad Dürrheim – třetí největší město Schwarzwald-Baar-Kreis, tradiční solné a klimatické lázně s wellness nabídkou, Kurparkem a polohou na náhorní plošině Baar — PSČ
 1741. Waldshut-Tiengen – Kreisstadt Landkreis Waldshut a největší město okresu, dvojměstí na Hochrheinu s historickým centrem Waldshutu, starým Tiengenem a výhledy na jižní Černý les
 1742. Bad Säckingen – druhé největší město Landkreis Waldshut, historické lázeňské město na Rýně s krytým dřevěným mostem, barokním Münsterem a malebným starým centrem
