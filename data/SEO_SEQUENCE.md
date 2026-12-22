@@ -1821,7 +1821,7 @@ První společně potvrzené destinace v pořadí výroby:
 1814. Bad Camberg – druhé největší město Landkreis Limburg-Weilburg, tradiční Kneippovy lázně s historickým hrázděným centrem, lázeňským parkem a dominantou Kreuzkapelle — HOTOVO
 1815. Weilburg – třetí největší město Landkreis Limburg-Weilburg, barokní rezidenční město s impozantním zámkem, historickým centrem na skalním ostrohu a polohou v údolí řeky Lahn — PSČ
 1816. Marburg – Kreisstadt Landkreis Marburg-Biedenkopf a Stadt mit Sonderstatus, univerzitní město s mimořádně zachovalým historickým centrem, Landgrafenschloss, kostelem sv. Alžběty a malebnou polohou nad řekou Lahn — HOTOVO
-1817. Biedenkopf – druhé významné město Landkreis Marburg-Biedenkopf, historické centrum s hrázděnými domy, hradem Biedenkopf a polohou v zalesněném údolí horní Lahny
+1817. Biedenkopf – druhé významné město Landkreis Marburg-Biedenkopf, historické centrum s hrázděnými domy, hradem Biedenkopf a polohou v zalesněném údolí horní Lahny — HOTOVO
 1818. Kirchhain – další významné město Landkreis Marburg-Biedenkopf, historické tržiště, kostel sv. Michaela a poloha v úrodné oblasti Amöneburger Becken — PSČ
 1819. Lauterbach (Hessen) – Kreisstadt Vogelsbergkreis, historické centrum s hrázděnými domy, tržištěm a kostelem Stadtkirche, regionální kulturní a správní centrum v krajině Vogelsbergu
 1820. Alsfeld – největší město Vogelsbergkreis, mimořádně zachovalé hrázděné staré město s historickou radnicí, tržištěm a památkovým centrem
