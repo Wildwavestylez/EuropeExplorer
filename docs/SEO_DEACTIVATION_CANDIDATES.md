@@ -34,3 +34,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Hrad Červený Kameň
 - Hrad Vršatec
 - Hrad Lednica
+- Manínska tiesňava
+- Rájec
