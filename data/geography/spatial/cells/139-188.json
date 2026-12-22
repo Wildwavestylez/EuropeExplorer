@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-sinsheim",
+      "name": "Sinsheim",
+      "route": "/places/germany/sinsheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2531,
+        "lon": 8.878
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sinsheim",
+        "de": "Sinsheim",
+        "en": "Sinsheim",
+        "es": "Sinsheim",
+        "fr": "Sinsheim",
+        "it": "Sinsheim",
+        "nl": "Sinsheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-weinheim",
       "name": "Weinheim",
       "route": "/places/germany/weinheim",
