@@ -42,3 +42,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Krásno nad Kysucou
 - Hrad Strečno
 - Turzovka
+- Vrútky
+- Turany
+- Jánošíkove diery
