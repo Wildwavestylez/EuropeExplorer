@@ -73,3 +73,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Veľký Meder
 - Kolárovo
 - Štúrovo
+- Gýmeš (v rámci Nitry; samotná Nitra zůstává samostatnou SEO stránkou)
+- Nitriansky hrad (v rámci Nitry; samotná Nitra zůstává samostatnou SEO stránkou)
