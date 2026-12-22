@@ -1,7 +1,7 @@
 {
-  "registry_version": 1356,
+  "registry_version": 1357,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22T23:15:00Z",
+  "updated_at": "2026-12-22T22:29:30.879Z",
   "supported_languages": [
     "cs",
     "de",
@@ -63975,6 +63975,57 @@
       "created_from": "seo_sequence_1808",
       "editorial_summary": "Pohlheim is a small city near Giessen formed in 1971 by six former municipalities and granted town status in 1974. Its name and landscape recall the Roman Limes, which crossed the area. Alt-Pohlheim is recorded in 793; Grüningen's castle is documented in 1394, while Grüninger Warte stands on the site of a medieval watchtower and later windmill ruin. Historic villages, Limes traces and rural paths define the destination.",
       "editorial_notes": "Destination Pohlheim, Hesse. Map centre 50.5218, 8.7105 zoom 15, framing the historic Grüningen district and surrounding town area rather than a single monument. City formed by six former municipalities in 1971, town status 1974; Alt-Pohlheim attested 793; Dorf-Güll, Grüningen and Holzheim have late 8th-century documentary mentions. Roman Upper Germanic Limes crosses the area. Grüningen Castle documented 1394, partial restoration by local heritage association from 1983. Grüninger Warte: medieval watch site by 1445/1476, windmill built 1713, abandoned 1794, restored ruin viewpoint 1963. Main photo is Evangelische Kirche Grüningen, Silke Koch, Wikimedia Commons, CC BY 3.0 (VRT permission noted on file page). Sources city official history, city sights and Limes Road Association. This is a municipal city landing page; Grüningen and Warte are featured local highlights, not separate parent destinations."
+    },
+    {
+      "id": "de-wetzlar",
+      "name": "Wetzlar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wetzlar",
+      "source_file": "seo-pages/places/germany/wetzlar.js",
+      "coordinates": {
+        "lat": 50.5549,
+        "lon": 8.4988
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wetzlar",
+        "de": "Wetzlar",
+        "en": "Wetzlar",
+        "es": "Wetzlar",
+        "fr": "Wetzlar",
+        "it": "Wetzlar",
+        "nl": "Wetzlar"
+      },
+      "aliases": [
+        "Wetzlar",
+        "Wetzlar Hessen",
+        "Wetzlar Germany"
+      ],
+      "sources": [
+        "https://www.wetzlar.de/tourismus/entdecken-und-erleben/sehenswertes-in-wetzlar/altstadt-und-dom/altstadt-und-dom.php",
+        "https://www.wetzlar.de/tourismus/wetzlar-erleben.php",
+        "https://www.wetzlar.de/tourismus/entdecken-und-erleben/sehenswertes-in-wetzlar/optik-erleben/station-leica-produktionsanlagen.php",
+        "https://en.hessen-tourismus.de/where-to-go/towns-and-cities/wetzlar",
+        "https://www.leica-camera.com/en-int/Company/Press-Centre/Press-Releases/2014/Press-Release-Inauguration-of-new-Leica-Headquarters",
+        "https://commons.wikimedia.org/wiki/File:Wetzlar_Alte_Lahnbr%C3%BCcke01_2013-05-18.jpg"
+      ],
+      "editorial_notes": "Kreisstadt und Stadt mit Sonderstatus im Lahn-Dill-Kreis, historische Stadt an der Lahn. Kernstadt mit mittelalterlicher Altstadt, Fachwerk, Alte Lahnbrücke (historisch über 700 Jahre, Brücke als wichtiger Handelsweg), Dom Unserer Lieben Frau: gotischer Neubau ab ca. 1230, aufgrund Geldmangels unvollendet, Stile von Romanik bis Barock; simultane Nutzung durch katholische und evangelische Gemeinde. Goethe wohnte im Sommer 1772 in Wetzlar; Begegnung mit Charlotte Buff und Geschichte Karl Wilhelm Jerusalems inspirierten Die Leiden des jungen Werthers. Optiktradition: Carl Kellner gründete Optisches Institut 1849, Ernst Leitz begründete 1869 Leitz-Werke; Oskar Barnack entwickelte 35mm-Kamera, Leica-Marke; Leica Camera AG zog 2014 in Leitz-Park zurück nach Wetzlar. Map center historical core/Alte Lahnbrücke and Dom: 50.5549,8.4988 zoom 16. Hero photo: Wetzlar Alte Lahnbrücke01 2013-05-18.jpg, KlausFoehl, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Wetzlar tourism pages, Hessen Tourismus, Leica Camera AG, Wikimedia Commons."
     }
   ],
   "version": 1315
