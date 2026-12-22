@@ -380,6 +380,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bad-saeckingen",
+      "name": "Bad Säckingen",
+      "route": "/places/germany/bad-saeckingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.553,
+        "lon": 7.95
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Säckingen",
+        "de": "Bad Säckingen",
+        "en": "Bad Säckingen",
+        "es": "Bad Säckingen",
+        "fr": "Bad Säckingen",
+        "it": "Bad Säckingen",
+        "nl": "Bad Säckingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-freiburg-im-breisgau",
       "name": "Freiburg im Breisgau",
       "route": "/places/germany/freiburg-im-breisgau",

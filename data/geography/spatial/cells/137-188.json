@@ -504,6 +504,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-donaueschingen",
+      "name": "Donaueschingen",
+      "route": "/places/germany/donaueschingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.952,
+        "lon": 8.5032
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Donaueschingen",
+        "de": "Donaueschingen",
+        "en": "Donaueschingen",
+        "es": "Donaueschingen",
+        "fr": "Donaueschingen",
+        "it": "Donaueschingen",
+        "nl": "Donaueschingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-radolfzell-am-bodensee",
       "name": "Radolfzell am Bodensee",
       "route": "/places/germany/radolfzell-am-bodensee",
@@ -561,6 +592,68 @@
         "fr": "Singen (Hohentwiel)",
         "it": "Singen (Hohentwiel)",
         "nl": "Singen (Hohentwiel)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-tuttlingen",
+      "name": "Tuttlingen",
+      "route": "/places/germany/tuttlingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.9846,
+        "lon": 8.8177
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tuttlingen",
+        "de": "Tuttlingen",
+        "en": "Tuttlingen",
+        "es": "Tuttlingen",
+        "fr": "Tuttlingen",
+        "it": "Tuttlingen",
+        "nl": "Tuttlingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-waldshut-tiengen",
+      "name": "Waldshut-Tiengen",
+      "route": "/places/germany/waldshut-tiengen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6231,
+        "lon": 8.2172
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waldshut-Tiengen",
+        "de": "Waldshut-Tiengen",
+        "en": "Waldshut-Tiengen",
+        "es": "Waldshut-Tiengen",
+        "fr": "Waldshut-Tiengen",
+        "it": "Waldshut-Tiengen",
+        "nl": "Waldshut-Tiengen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

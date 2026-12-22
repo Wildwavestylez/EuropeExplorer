@@ -27,6 +27,14 @@
         "distance_km": 12
       },
       {
+        "id": "de-bad-saeckingen",
+        "name": "Bad Säckingen",
+        "route": "/places/germany/bad-saeckingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
         "id": "de-weil-am-rhein",
         "name": "Weil am Rhein",
         "route": "/places/germany/weil-am-rhein",
@@ -57,14 +65,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "de": [
@@ -93,67 +93,9 @@
         "distance_km": 12
       },
       {
-        "id": "de-weil-am-rhein",
-        "name": "Weil am Rhein",
-        "route": "/places/germany/weil-am-rhein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "ch-basel",
-        "name": "Basel",
-        "route": "/places/switzerland/basel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "ch-olten",
-        "name": "Olten",
-        "route": "/places/switzerland/olten",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "ch-aarau",
-        "name": "Aarau",
-        "route": "/places/switzerland/aarau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
-      }
-    ],
-    "en": [
-      {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 6
-      },
-      {
-        "id": "ch-liestal",
-        "name": "Liestal",
-        "route": "/places/switzerland/liestal",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "de-loerrach",
-        "name": "Lörrach",
-        "route": "/places/germany/loerrach",
+        "id": "de-bad-saeckingen",
+        "name": "Bad Säckingen",
+        "route": "/places/germany/bad-saeckingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
@@ -189,14 +131,72 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-augusta-raurica",
+        "name": "Augusta Raurica",
+        "route": "/places/switzerland/augusta-raurica",
+        "country_code": "CH",
+        "type": "archaeological_site",
+        "distance_km": 6
       },
       {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
+        "id": "ch-liestal",
+        "name": "Liestal",
+        "route": "/places/switzerland/liestal",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 9
+      },
+      {
+        "id": "de-loerrach",
+        "name": "Lörrach",
+        "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-saeckingen",
+        "name": "Bad Säckingen",
+        "route": "/places/germany/bad-saeckingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "ch-olten",
+        "name": "Olten",
+        "route": "/places/switzerland/olten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-aarau",
+        "name": "Aarau",
+        "route": "/places/switzerland/aarau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "es": [
@@ -220,6 +220,14 @@
         "id": "de-loerrach",
         "name": "Lörrach",
         "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-saeckingen",
+        "name": "Bad Säckingen",
+        "route": "/places/germany/bad-saeckingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
@@ -255,14 +263,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "fr": [
@@ -286,6 +286,14 @@
         "id": "de-loerrach",
         "name": "Lörrach",
         "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-saeckingen",
+        "name": "Bad Säckingen",
+        "route": "/places/germany/bad-saeckingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
@@ -321,14 +329,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "it": [
@@ -352,6 +352,14 @@
         "id": "de-loerrach",
         "name": "Lörrach",
         "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-saeckingen",
+        "name": "Bad Säckingen",
+        "route": "/places/germany/bad-saeckingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
@@ -387,14 +395,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
       }
     ],
     "nl": [
@@ -418,6 +418,14 @@
         "id": "de-loerrach",
         "name": "Lörrach",
         "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-bad-saeckingen",
+        "name": "Bad Säckingen",
+        "route": "/places/germany/bad-saeckingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 12
@@ -453,14 +461,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 35
       }
     ]
   }

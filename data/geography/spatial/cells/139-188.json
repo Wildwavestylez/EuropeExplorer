@@ -1,0 +1,73 @@
+{
+  "cell_id": "139-188",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "de-bruchsal",
+      "name": "Bruchsal",
+      "route": "/places/germany/bruchsal",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1242,
+        "lon": 8.5984
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bruchsal",
+        "de": "Bruchsal",
+        "en": "Bruchsal",
+        "es": "Bruchsal",
+        "fr": "Bruchsal",
+        "it": "Bruchsal",
+        "nl": "Bruchsal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-karlsruhe",
+      "name": "Karlsruhe",
+      "route": "/places/germany/karlsruhe",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.0094,
+        "lon": 8.4044
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karlsruhe",
+        "de": "Karlsruhe",
+        "en": "Karlsruhe",
+        "es": "Karlsruhe",
+        "fr": "Karlsruhe",
+        "it": "Karlsruhe",
+        "nl": "Karlsruhe"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
