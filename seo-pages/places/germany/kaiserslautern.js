@@ -1,3 +1,5 @@
+import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+
 const SITE='https://europe-explorer.org',SLUG='/places/germany/kaiserslautern',CENTER={lat:'49.44472',lon:'7.77083',zoom:'17'},SUPPORTED=['cs','de','en','es','fr','it','nl'];
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Kaiserslautern%2C_die_Stiftskirche.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Kaiserslautern,_die_Stiftskirche.jpg',author:'Dguendel',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/'};
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'},REGION={cs:'Porýní-Falc',de:'Rheinland-Pfalz',en:'Rhineland-Palatinate',es:'Renania-Palatinado',fr:'Rhénanie-Palatinat',it:'Renania-Palatinato',nl:'Rijnland-Palts'};
