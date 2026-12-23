@@ -5,7 +5,7 @@ const SLUG='/places/germany/troisdorf'
 const DESTINATION_ID='de-troisdorf'
 const CENTER={lat:'50.8173',lon:'7.1658',zoom:'14'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Troisdorf_Abtei_von_SO.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Troisdorf_Abtei_von_SO.jpg',author:'Stadt Troisdorf',license:'CC BY-SA 4.0',licenseUrl:'https://commons.wikimedia.org/wiki/File:Abtei_Michaelsberg_Troisdorf.jpg'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Troisdorf_Burg_Wissem.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Troisdorf_Burg_Wissem.jpg',author:'Stadt Troisdorf',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
