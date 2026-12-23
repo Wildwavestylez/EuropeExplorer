@@ -1846,7 +1846,7 @@ První společně potvrzené destinace v pořadí výroby:
 1839. Losheim am See – největší další obec Landkreis Merzig-Wadern, významné regionální centrum s přibližně 16,5 tisíci obyvateli, polohou v přírodním parku Saar-Hunsrück a jezerem Losheimer Stausee — HOTOVO
 1840. Wadern – druhé největší další město Landkreis Merzig-Wadern, historické regionální centrum s přibližně 16,5 tisíci obyvateli, hradem Dagstuhl a polohou u Schwarzwälder Hochwald — PSČ — HOTOVO
 1841. Neunkirchen – Kreisstadt Landkreis Neunkirchen, největší město okresu a významné průmyslové i kulturní centrum Sárska — HOTOVO
-1842. Eppelborn – nejlidnatější obec Landkreis Neunkirchen po Kreisstadt, regionální centrum s venkovským charakterem a historickými místními částmi
+1842. Eppelborn – nejlidnatější obec Landkreis Neunkirchen po Kreisstadt, regionální centrum s venkovským charakterem a historickými místními částmi — HOTOVO
 1843. Illingen – třetí největší obec Landkreis Neunkirchen, regionální centrum v severní části okresu s historickým jádrem a okolní přírodou — PSČ
 1844. Saarlouis – Kreisstadt Landkreis Saarlouis, historické pevnostní město na řece Saar s barokním centrem a významnou regionální funkcí
 1845. Dillingen/Saar – druhé největší město Landkreis Saarlouis, průmyslové a regionální centrum na soutoku řek Saar a Prims
