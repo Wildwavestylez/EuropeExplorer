@@ -1,5 +1,5 @@
 {
-  "registry_version": 1427,
+  "registry_version": 1428,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -69184,6 +69184,58 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Burgau,_Dueren,_Niederau,_Hauptburg.jpg"
       ],
       "editorial_notes": "Kreisstadt des Kreises Düren an der Rur, zwischen Aachen und Köln am Nordrand der Eifel. Erste urkundliche Erwähnung 747 als Duria; fränkische Reichsversammlung von Karlmann und Pippin, später Königspfalz Karls des Großen. Anna-Reliquie 1501, päpstliche Entscheidung 1506 und Wallfahrtstradition mit Annakirmes. Papiermühle ab 1576 dokumentiert; Papier-, Metall- und Textilindustrie, Familien Hoesch und Schoeller. Innenstadt 16.11.1944 nahezu vollständig zerstört und nach dem Krieg neu aufgebaut. Landmark Schloss Burgau, wiederhergestellt 1998, Leopold-Hoesch-Museum, Annakirche. City landing page sieben Sprachen, global discovery. Map centre 50.8035, 6.4825 zoom 16; photo Schloss Burgau, author Einfallslos, CC BY-SA 3.0 Germany."
+    },
+    {
+      "id": "de-julich",
+      "name": "Jülich",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/julich",
+      "source_file": "seo-pages/places/germany/julich.js",
+      "coordinates": {
+        "lat": 50.9225,
+        "lon": 6.3594
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jülich",
+        "de": "Jülich",
+        "en": "Jülich",
+        "es": "Jülich",
+        "fr": "Jülich",
+        "it": "Jülich",
+        "nl": "Jülich"
+      },
+      "aliases": [
+        "Jülich",
+        "Juelich",
+        "Juliacum",
+        "Renaissancefestungsstadt Jülich"
+      ],
+      "sources": [
+        "https://www.juelich.de/geschichte",
+        "https://www.juelich.de/zitadelle",
+        "https://www.juelich.de/renaissancestadt",
+        "https://www.juelich.de/napoleonischerbrueckenkopf",
+        "https://www.kreis-dueren.de/kreis-dueren-entdecken/gemeinden/gemeinden/juelich",
+        "https://commons.wikimedia.org/wiki/File:Zitadelle_J%C3%BClich_Palazzo.jpg"
+      ],
+      "editorial_notes": "Kreis Düren, NRW; Stadt mit römischem Ursprung Iuliacum an strategischem Rurübergang. Nach Stadtbrand 1547 unter Herzog Wilhelm V. von Alessandro Pasqualini als Renaissance-Idealstadt mit fünfeckiger Befestigung und Zitadelle/palazzo in fortezza neu geplant. Citadel gut erhalten, heute Museum und Gymnasium. Französischer/napoleonischer Brückenkopf am Rur, Festungsstatus 1860 aufgehoben. Innenstadt 1944 schwer zerstört, Wiederaufbau folgte historischem Plan. Brückenkopfpark aus Landesgartenschau 1998, moderner Forschungsstandort Forschungszentrum Jülich und DLR. Map center 50.9225,6.3594 zoom 16. Hero photo Zitadelle Jülich Palazzo, Johan Bakker, CC BY-SA 4.0."
     }
   ],
   "version": 1428
