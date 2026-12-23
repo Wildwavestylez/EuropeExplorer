@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-homburg",
+      "name": "Homburg",
+      "route": "/places/germany/homburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.3268,
+        "lon": 7.3383
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Homburg",
+        "de": "Homburg",
+        "en": "Homburg",
+        "es": "Homburg",
+        "fr": "Homburg",
+        "it": "Homburg",
+        "nl": "Homburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-neunkirchen",
       "name": "Neunkirchen",
       "route": "/places/germany/neunkirchen",
