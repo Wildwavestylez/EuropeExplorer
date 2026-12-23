@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-eschweiler",
+      "name": "Eschweiler",
+      "route": "/places/germany/eschweiler",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8185,
+        "lon": 6.2711
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eschweiler",
+        "de": "Eschweiler",
+        "en": "Eschweiler",
+        "es": "Eschweiler",
+        "fr": "Eschweiler",
+        "it": "Eschweiler",
+        "nl": "Eschweiler"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-gerolstein",
       "name": "Gerolstein",
       "route": "/places/germany/gerolstein",

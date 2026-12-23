@@ -688,6 +688,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-zweibruecken",
+      "name": "Zweibrücken",
+      "route": "/places/germany/zweibruecken",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2484,
+        "lon": 7.3643
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zweibrücken",
+        "de": "Zweibrücken",
+        "en": "Zweibrücken",
+        "es": "Zweibrücken",
+        "fr": "Zweibrücken",
+        "it": "Zweibrücken",
+        "nl": "Zweibrücken"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
