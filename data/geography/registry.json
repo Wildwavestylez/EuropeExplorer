@@ -1,5 +1,5 @@
 {
-  "registry_version": 1382,
+  "registry_version": 1383,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -65472,6 +65472,67 @@
         "https://www.sankt-odilia-dillingen.de/ueber-uns/unsere-kirchen/hl.-sakrament/"
       ],
       "editorial_notes": "Dillingen/Saar liegt im Landkreis Saarlouis und hat rund 20.000 Einwohner in den Stadtteilen Innenstadt, Pachten und Diefflen. Repräsentativer Kartenpunkt: Odilienplatz 49.35412, 6.72756 (Fußgängerzone im Zentrum), Zoom 16. In Pachten lag der gallorömische Vicus Contiomagus an einer Saarfurt nahe der Prims-Mündung; die Fernstraßen Metz–Mainz und Trier–Straßburg kreuzten hier. Nach einer Erlaubnis Ludwigs XIV. von 1685 entwickelten sich Eisenhütten und die Dillinger Hütte. Das Wahrzeichen Saardom (Hl. Sakrament) ist eine neuromanische Basilika aus graurotem Sandstein, gebaut 1910–1913 nach Plänen von Peter Marx. Dillingen erhielt 1949 Stadtrechte. Der Ökosee ist seit 2004 Vogelschutzgebiet und besitzt einen barrierefreien Rundweg von 3,6 km. Hero-Foto: Odilienplatz mit Blick zum Saardom; Oktobersonne, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-homburg",
+      "name": "Homburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/homburg",
+      "source_file": "seo-pages/places/germany/homburg.js",
+      "coordinates": {
+        "lat": 49.3268,
+        "lon": 7.3383
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Homburg",
+        "de": "Homburg",
+        "en": "Homburg",
+        "es": "Homburg",
+        "fr": "Homburg",
+        "it": "Homburg",
+        "nl": "Homburg"
+      },
+      "aliases": [
+        "Homburg (Saar)",
+        "Homburg, Saarland, Germany",
+        "Homburg, Saarland, Deutschland",
+        "Kreisstadt Homburg",
+        "Homburg im Saarland"
+      ],
+      "created_from": "SEO_SEQUENCE item 1847; seven-language city landing page",
+      "sources": [
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/",
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/stadtgeschichte/stadtgeschichte/",
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/daten-und-fakten/",
+        "https://www.homburg.de/leben-in-homburg/touristisches/sehenswertes/festung-homburg/",
+        "https://commons.wikimedia.org/wiki/File:Festungsruine_Hohenburg.jpg"
+      ],
+      "official_sources": [
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/",
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/stadtgeschichte/stadtgeschichte/",
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/daten-und-fakten/",
+        "https://www.homburg.de/leben-in-homburg/touristisches/sehenswertes/festung-homburg/"
+      ],
+      "editorial_summary": "Homburg, Kreisstadt des Saarpfalz-Kreises, verbindet die mittelalterliche Hohenburg und Vaubans Festungsgeschichte mit den Schlossberghöhlen aus Buntsandstein, dem römisch-keltischen Schwarzenacker sowie Universität und Universitätskliniken.",
+      "editorial_notes": "Samostatná městská destinace Homburg v Saarlandu (nikoli Bad Homburg vor der Höhe v Hesensku). Reprezentativní bod historického centra/Marktplatz 49.3268, 7.3383, zoom 16. Hohenburg byla ve 12. století sídlem hrabat; městská práva roku 1330. Nassau-Saarbrücken rozšířil hrad, za Ludvíka XIV. přestavba na citadelu dle Vaubana; opevnění strženo 1697 a 1714, ruiny odkrývány od 1981. Schlossberghöhlen jsou rozsáhlé podzemní prostory v červeném pískovci, město je označuje za největší barevné pískovcové jeskyně Evropy. Schwarzenacker uchovává římsko-keltské osídlení; Homburg je třetí největší město Saarlandu a centrum zdravotnictví a univerzitní medicíny. Hero foto: Festungsruine Hohenburg.jpg, Tom S.66, Wikimedia Commons, CC BY-SA 3.0.",
+      "source_notes": "Oficiální zdroje: Stadt Homburg – Stadtportrait, Stadtgeschichte, Daten und Fakten a Festung Homburg; fotografie: Tom S.66 / Wikimedia Commons, CC BY-SA 3.0."
     }
   ],
   "version": 1365
