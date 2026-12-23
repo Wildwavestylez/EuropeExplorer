@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-losheim-am-see",
+      "name": "Losheim am See",
+      "route": "/places/germany/losheim-am-see",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5174,
+        "lon": 6.7362
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Losheim am See",
+        "de": "Losheim am See",
+        "en": "Losheim am See",
+        "es": "Losheim am See",
+        "fr": "Losheim am See",
+        "it": "Losheim am See",
+        "nl": "Losheim am See"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-merzig",
       "name": "Merzig",
       "route": "/places/germany/merzig",
