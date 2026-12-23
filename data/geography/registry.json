@@ -1,5 +1,5 @@
 {
-  "registry_version": 1447,
+  "registry_version": 1448,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70738,7 +70738,60 @@
         "https://kunstmuseenkrefeld.de/de/Museum/Kaiser-Wilhelm-Museum"
       ],
       "editorial_notes": "Krefeld je samostatné město na Dolním Rýně, známé jako Seidenstadt. Mennonitští řemeslníci a obchodníci založili v 17. století hedvábnickou tradici; průmysl v 18. století podporoval Fridrich Veliký. Kaiser Wilhelm Museum bylo otevřeno roku 1897. Haus Lange a Haus Esters navrhl Ludwig Mies van der Rohe pro textilní průmyslníky Hermanna Langeho a Josefa Esterse v letech 1927–1928; Deutsches Textilmuseum v historické čtvrti Linn spravuje přibližně 30 000 textilních předmětů. Linn je součástí Krefeldu od roku 1901; vodní hrad má počátky ve 12. století, roku 1702 byl zničen a po převzetí městem v roce 1924 se začalo s obnovou. Reprezentativní mapový bod: centrum u Kaiser Wilhelm Museum/Karlsplatz 51.3369,6.5619, zoom 16. Hero fotografie Kaiser Wilhelm Museum; foto kredit Kunstmuseen Krefeld."
+    },
+    {
+      "id": "de-moenchengladbach",
+      "name": "Mönchengladbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/moenchengladbach",
+      "source_file": "seo-pages/places/germany/moenchengladbach.js",
+      "coordinates": {
+        "lat": 51.1924,
+        "lon": 6.431
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mönchengladbach",
+        "de": "Mönchengladbach",
+        "en": "Mönchengladbach",
+        "es": "Mönchengladbach",
+        "fr": "Mönchengladbach",
+        "it": "Mönchengladbach",
+        "nl": "Mönchengladbach"
+      },
+      "aliases": [
+        "Mönchengladbach",
+        "Moenchengladbach",
+        "Gladbach",
+        "Mönchengladbach, Nordrhein-Westfalen",
+        "Mönchengladbach, Germany"
+      ],
+      "sources": [
+        "https://www.moenchengladbach.de/erste-anfaenge",
+        "https://www.moenchengladbach.de/aktuell-aktiv/freizeit-in-der-stadt",
+        "https://www.moenchengladbach.de/aktuell-aktiv/freizeit-in-der-stadt/sehenswuerdigkeiten/",
+        "https://stadt-land-niederrhein.de/region/moenchengladbach/",
+        "https://www.museum-abteiberg.de/museum-und-stadt/stadt-und-region-entdecken/museum-schloss-rheydt",
+        "https://commons.wikimedia.org/wiki/File:M%C3%BCnster_M%C3%B6nchengladbach.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) na západě oblasti Rhein-Ruhr, s Münster St. Vitus, Museum Abteiberg, Schloss Rheydt, historickými čtvrtěmi a fotbalovou tradicí. Historie města začíná založením benediktinského opatství roku 974 kolínským arcibiskupem Gerem; současná městská struktura vznikla sloučením Mönchengladbachu, Rheydtu a Wickrathu roku 1975. Textilní průmysl městu vynesl přezdívku Rheinisches Manchester. Museum Abteiberg otevřelo roku 1982, architekt Hans Hollein. Münster St. Vitus je románská bazilika z 12.–13. století. Schloss Rheydt je dochovaný renesanční zámek Dolního Rýna. Reprezentativní mapový bod: Münster St. Vitus, 51.1924, 6.4310, zoom 16. Hero fotografie: Münster Mönchengladbach.jpg, BjöRe, Wikimedia Commons, CC0 1.0. Zdroje: městský web, Stadt-Land-Niederrhein, Museum Abteiberg, Wikimedia Commons."
     }
   ],
-  "version": 1440
+  "version": 1441
 }
