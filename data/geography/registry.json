@@ -1,5 +1,5 @@
 {
-  "registry_version": 1394,
+  "registry_version": 1395,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -66761,6 +66761,63 @@
       ],
       "editorial_notes": "Größte Stadt im Donnersbergkreis, Verwaltungssitz der Verbandsgemeinde, rund 9.500 Einwohner und 18,73 km², am nordöstlichen Rand des Naturparks/Biosphärenreservats Pfälzerwald. Siedlung und keltische Eisenverarbeitung um ca. 500 v. Chr. belegt; römischer Vicus vom 1. Jh. v. Chr. bis 5. Jh. n. Chr., etwa 4,6 ha, Mauern, Sarkophage/Grabstrukturen, Öfen, Feuerstelle und originale Heizsysteme. Erste urkundliche Erwähnung 763 als Isanburc. Gienanthsche Eisenwerke und Ton-/Klebsandabbau prägen Industriegeschichte. Stadtrecht am 16.03.1963. Historischer Rundgang Rathaus, Altstadt, protestantische Kirche, Storchenturm, Freiheitsplatz, katholische Kirche. Map center 49.5585,8.0718 zoom 16. Hero photo Roman Vicus, Immanuel Giel, Wikimedia Commons CC BY-SA 3.0.",
       "editorial_summary": "Eisenberg verbindet eine keltisch-römische Siedlungsgeschichte mit der Eisenverhüttung und dem späteren Ton- und Klebsandabbau. Der römische Vicus, historische Altstadt und die Landschaft am Pfälzerwald erzählen von einem Ort, dessen Entwicklung eng mit natürlichen Rohstoffen verbunden war."
+    },
+    {
+      "id": "de-bitburg",
+      "name": "Bitburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bitburg",
+      "source_file": "seo-pages/places/germany/bitburg.js",
+      "coordinates": {
+        "lat": 49.9746,
+        "lon": 6.5238
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bitburg",
+        "de": "Bitburg",
+        "en": "Bitburg",
+        "es": "Bitburg",
+        "fr": "Bitburg",
+        "it": "Bitburg",
+        "nl": "Bitburg"
+      },
+      "aliases": [
+        "Beda",
+        "Bitburg, Eifelkreis Bitburg-Prüm",
+        "Bitburg, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.bitburg.de/historie/geschichte/",
+        "https://www.bitburg.de/leben-in-bitburg/stadtrundgang/",
+        "https://www.bitburg.de/leben-in-bitburg/archaeologischer-parcours/01-starter/",
+        "https://www.rlp-tourismus.com/en/infosystem/bitburg-archeological-trail/poi.html",
+        "https://www.bitburg.de/leben-in-bitburg/kreismuseum-bitburg-pruem/",
+        "https://commons.wikimedia.org/wiki/File:Bitburg.jpg"
+      ],
+      "official_sources": [
+        "https://www.bitburg.de/historie/geschichte/",
+        "https://www.bitburg.de/leben-in-bitburg/stadtrundgang/",
+        "https://www.bitburg.de/leben-in-bitburg/archaeologischer-parcours/01-starter/"
+      ],
+      "editorial_notes": "Kreisstadt Eifelkreis Bitburg-Prüm in der Eifel, etwa 15.559 Einwohner (31.12.2025), 47,55 km². Keltischer Name Beda; seit dem 1. Jh. n. Chr. römischer Vicus an wichtiger Nord-Südstraße Trier–Köln, Handwerk und Handel. Um 330 unter Konstantin Ausbau zum spätantiken Straßenkastell, oval, zwei Tore, 13 Türme, teils knapp 4 m starke Mauern. Erhaltene Römermauer und archäologischer Parcours; Wiederverwendung des Kastells, neue Stadtmauer um 1340. Erste Erwähnung 715 als castrum bedense, Stadtrechte 1262. Spätere luxemburgische, burgundische, spanische, österreichisch-niederländische Herrschaft. Rund 85% zerstört 1944/45. Brauereitradition und Bitburger Erlebniswelt als moderne Identität. Map center Rathausplatz 49.9746,6.5238 zoom 16. Hero photo city center near former Roman fort/brewery, Oliver Tölkes, Wikimedia Commons CC BY-SA 3.0.",
+      "editorial_summary": "Bitburg verbindet das römische Beda und sein spätantikes Straßenkastell mit mittelalterlichen Stadtmauern und der wechselvollen Geschichte der Eifel. Trotz der schweren Zerstörung im Zweiten Weltkrieg sind am Römermauer-Bereich und auf dem archäologischen Parcours historische Spuren erlebbar; die Brautradition prägt das heutige Stadtbild."
     }
   ],
   "version": 1392
