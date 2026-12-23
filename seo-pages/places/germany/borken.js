@@ -60,7 +60,7 @@ const T=const T={
     "fact": "Five of Borken’s original eight town towers survive today and are linked by a short walking route around the old centre.",
     "imageAlt": "Gothic St Remigius Church in Borken",
     "back": "Back to Germany",
-    "story": "Borken lies in western Münsterland, close to the Dutch border, and its past remains visible in the streets of the old centre. The settlement received town rights in the Middle Ages and gradually gained a defensive system of moats, gates and eight towers. Five of those towers have survived, now forming a distinctive walking route around the historic core. St Remigius Church rises near the market square, while FARB—the Forum Altes Rathaus Borken—brings the former town hall and the Gothic Holy Spirit Church together as a modern cultural venue with a town museum, exhibitions and tourist information. On the edge of town, Gemen moated castle recalls the region’s aristocratic history."
+    "story": "Borken lies in western Münsterland, close to the Dutch border, and its past remains visible in the streets of the old centre. The settlement received town rights in the Middle Ages and gradually gained a defensive system of moats, gates and eight towers. Five of those towers have survived, now forming a distinctive walking route around the historic core. St Remigius Church rises near the market square, while FARB—the Forum Altes Rathaus Borken—brings the former town hall and the Gothic Holy Spirit Church together as a modern cultural venue with a town museum, exhibitions and tourist information. On the edge of town, Gemen moated castle recalls the region’s aristocratic history. A short walk ties these landmarks together."
   },
   "es": {
     "locale": "es_ES",
