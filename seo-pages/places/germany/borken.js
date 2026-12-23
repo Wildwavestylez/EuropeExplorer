@@ -10,7 +10,7 @@ const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
-const T={
+const T=const T={
   "cs": {
     "locale": "cs_CZ",
     "country": "Německo",
@@ -43,7 +43,7 @@ const T={
     "fact": "Von Borkens einst acht Stadttürmen sind fünf erhalten geblieben. Sie lassen sich heute auf einem kurzen Rundgang erkunden.",
     "imageAlt": "Gotische St.-Remigius-Kirche in Borken",
     "back": "Zurück nach Deutschland",
-    "story": "Borken liegt im westlichen Münsterland, nahe der niederländischen Grenze, und seine Geschichte ist im alten Stadtkern bis heute sichtbar. Im Mittelalter erhielt der Ort Stadtrechte und wurde nach und nach mit Gräben, Toren und acht Türmen befestigt. Von dieser einstigen Verteidigungsanlage sind fünf Türme geblieben, die heute einen besonderen Spaziergang rund um die historische Innenstadt bilden. Über dem Marktplatz erhebt sich die St.-Remigius-Kirche. Das FARB – Forum Altes Rathaus Borken – vereint das historische Rathaus und die gotische Heilig-Geist-Kirche zu einem modernen Kulturort mit Stadtmuseum, Ausstellungen und Tourist-Information. Am Stadtrand erzählt die Wasserburg Gemen von der adeligen Vergangenheit der Region. Zugleich bewahrt Borken einen entspannten Charakter: kleine Straßen, grüne Parks und Wege entlang der Borkener Aa laden zum langsamen Entdecken ein, das sich leicht zu einer Radtour durch das Münsterland erweitern lässt."
+    "story": "Borken liegt im westlichen Münsterland, nahe der niederländischen Grenze, und seine Geschichte ist im alten Stadtkern bis heute sichtbar. Im Mittelalter erhielt der Ort Stadtrechte und wurde nach und nach mit Gräben, Toren und acht Türmen befestigt. Von dieser einstigen Verteidigungsanlage sind fünf Türme geblieben, die heute einen besonderen Spaziergang rund um die historische Innenstadt bilden. Über dem Marktplatz erhebt sich die St.-Remigius-Kirche. Das FARB – Forum Altes Rathaus Borken – vereint das historische Rathaus und die gotische Heilig-Geist-Kirche zu einem modernen Kulturort mit Stadtmuseum, Ausstellungen und Tourist-Information. Am Stadtrand erzählt die Wasserburg Gemen von der adeligen Vergangenheit der Region."
   },
   "en": {
     "locale": "en_US",
@@ -60,7 +60,7 @@ const T={
     "fact": "Five of Borken’s original eight town towers survive today and are linked by a short walking route around the old centre.",
     "imageAlt": "Gothic St Remigius Church in Borken",
     "back": "Back to Germany",
-    "story": "Borken lies in western Münsterland, close to the Dutch border, and its past remains visible in the streets of the old centre. The settlement received town rights in the Middle Ages and gradually gained a defensive system of moats, gates and eight towers. Five of those towers have survived, now forming a distinctive walking route around the historic core. St Remigius Church rises near the market square, while FARB—the Forum Altes Rathaus Borken—brings the former town hall and the Gothic Holy Spirit Church together as a modern cultural venue with a town museum, exhibitions and tourist information. On the edge of town, Gemen moated castle recalls the region’s aristocratic history. Borken still feels relaxed and approachable: quiet streets, green parks and paths beside the Borkener Aa invite visitors to explore at an unhurried pace, easily extending a town visit into a cycling trip through Münsterland."
+    "story": "Borken lies in western Münsterland, close to the Dutch border, and its past remains visible in the streets of the old centre. The settlement received town rights in the Middle Ages and gradually gained a defensive system of moats, gates and eight towers. Five of those towers have survived, now forming a distinctive walking route around the historic core. St Remigius Church rises near the market square, while FARB—the Forum Altes Rathaus Borken—brings the former town hall and the Gothic Holy Spirit Church together as a modern cultural venue with a town museum, exhibitions and tourist information. On the edge of town, Gemen moated castle recalls the region’s aristocratic history."
   },
   "es": {
     "locale": "es_ES",
@@ -77,7 +77,7 @@ const T={
     "fact": "De las ocho torres que tuvo Borken, cinco siguen en pie y se pueden recorrer en una breve ruta a pie por el centro histórico.",
     "imageAlt": "Iglesia gótica de San Remigio en Borken",
     "back": "Volver a Alemania",
-    "story": "Borken se encuentra en el oeste de Münsterland, cerca de la frontera neerlandesa, y su pasado todavía se reconoce en las calles del centro antiguo. En la Edad Media obtuvo derechos de ciudad y fue reforzando sus defensas con fosos, puertas y ocho torres. De aquel sistema defensivo se conservan cinco torres, hoy enlazadas en un paseo singular alrededor del casco histórico. Junto a la plaza del mercado se alza la iglesia de San Remigio. FARB, el Foro del Antiguo Ayuntamiento de Borken, reúne el histórico consistorio y la iglesia gótica del Espíritu Santo en un espacio cultural moderno con museo municipal, exposiciones e información turística. A las afueras, el castillo de Gemen recuerda el pasado aristocrático de la región. Borken mantiene además un ambiente sereno: sus calles, parques y senderos junto al río Aa invitan a descubrirlo sin prisa y a continuar en bicicleta por los paisajes de Münsterland."
+    "story": "Borken se encuentra en el oeste de Münsterland, cerca de la frontera neerlandesa, y su pasado todavía se reconoce en las calles del centro antiguo. En la Edad Media obtuvo derechos de ciudad y fue reforzando sus defensas con fosos, puertas y ocho torres. De aquel sistema defensivo se conservan cinco torres, hoy enlazadas en un paseo singular alrededor del casco histórico. Junto a la plaza del mercado se alza la iglesia de San Remigio. FARB, el Foro del Antiguo Ayuntamiento de Borken, reúne el histórico consistorio y la iglesia gótica del Espíritu Santo en un espacio cultural moderno con museo municipal, exposiciones e información turística. A las afueras, el castillo de Gemen recuerda el pasado aristocrático de la región."
   },
   "fr": {
     "locale": "fr_FR",
@@ -94,7 +94,7 @@ const T={
     "fact": "Cinq des huit anciennes tours de Borken sont encore debout et se découvrent lors d’une courte promenade autour du centre historique.",
     "imageAlt": "Église gothique Saint-Remigius à Borken",
     "back": "Retour en Allemagne",
-    "story": "Borken se situe dans le Münsterland occidental, près de la frontière néerlandaise, et son passé reste lisible dans les rues du vieux centre. La localité obtint des droits urbains au Moyen Âge et se dota peu à peu de fossés, de portes et de huit tours défensives. Cinq de ces tours ont traversé les siècles et dessinent aujourd’hui un itinéraire original autour du cœur historique. Près de la place du marché s’élève l’église Saint-Remigius. Le FARB, Forum Altes Rathaus Borken, réunit l’ancien hôtel de ville et l’église gothique du Saint-Esprit dans un lieu culturel contemporain, avec musée municipal, expositions et office de tourisme. À la périphérie, le château d’eau de Gemen évoque l’histoire aristocratique de la région. Borken conserve une atmosphère paisible : ruelles, parcs et chemins le long de la rivière Aa invitent à la découverte tranquille, que l’on peut prolonger à vélo dans les paysages du Münsterland."
+    "story": "Borken se situe dans le Münsterland occidental, près de la frontière néerlandaise, et son passé reste lisible dans les rues du vieux centre. La localité obtint des droits urbains au Moyen Âge et se dota peu à peu de fossés, de portes et de huit tours défensives. Cinq de ces tours ont traversé les siècles et dessinent aujourd’hui un itinéraire original autour du cœur historique. Près de la place du marché s’élève l’église Saint-Remigius. Le FARB, Forum Altes Rathaus Borken, réunit l’ancien hôtel de ville et l’église gothique du Saint-Esprit dans un lieu culturel contemporain, avec musée municipal, expositions et office de tourisme. À la périphérie, le château d’eau de Gemen évoque l’histoire aristocratique de la région."
   },
   "it": {
     "locale": "it_IT",
@@ -111,7 +111,7 @@ const T={
     "fact": "Delle otto torri che un tempo difendevano Borken, cinque sono ancora visibili e collegate da un breve itinerario a piedi.",
     "imageAlt": "Chiesa gotica di San Remigio a Borken",
     "back": "Torna in Germania",
-    "story": "Borken si trova nel Münsterland occidentale, vicino al confine olandese, e il suo passato è ancora leggibile nelle strade del centro antico. Nel Medioevo ottenne i diritti di città e sviluppò progressivamente un sistema difensivo con fossati, porte e otto torri. Cinque di queste strutture sono sopravvissute e oggi formano un percorso suggestivo attorno al nucleo storico. Vicino alla piazza del mercato sorge la chiesa di San Remigio. FARB, Forum Altes Rathaus Borken, riunisce l’antico municipio e la chiesa gotica dello Spirito Santo in un moderno luogo culturale con museo cittadino, mostre e informazioni turistiche. Ai margini della città, il castello con fossato di Gemen racconta il passato nobiliare della regione. Borken conserva un’atmosfera rilassata: stradine, parchi e sentieri lungo il fiume Aa invitano a scoprire con calma, magari proseguendo in bicicletta tra i paesaggi del Münsterland."
+    "story": "Borken si trova nel Münsterland occidentale, vicino al confine olandese, e il suo passato è ancora leggibile nelle strade del centro antico. Nel Medioevo ottenne i diritti di città e sviluppò progressivamente un sistema difensivo con fossati, porte e otto torri. Cinque di queste strutture sono sopravvissute e oggi formano un percorso suggestivo attorno al nucleo storico. Vicino alla piazza del mercato sorge la chiesa di San Remigio. FARB, Forum Altes Rathaus Borken, riunisce l’antico municipio e la chiesa gotica dello Spirito Santo in un moderno luogo culturale con museo cittadino, mostre e informazioni turistiche. Ai margini della città, il castello con fossato di Gemen racconta il passato nobiliare della regione."
   },
   "nl": {
     "locale": "nl_NL",
@@ -128,7 +128,7 @@ const T={
     "fact": "Van de oorspronkelijke acht stadstorens van Borken zijn er vijf bewaard gebleven; ze vormen samen een korte wandelroute rond het oude centrum.",
     "imageAlt": "Gotische Sint-Remigiuskerk in Borken",
     "back": "Terug naar Duitsland",
-    "story": "Borken ligt in het westelijke Münsterland, vlak bij de Nederlandse grens, en het verleden is nog goed zichtbaar in de straten van het oude centrum. In de middeleeuwen kreeg de plaats stadsrechten en werd ze geleidelijk versterkt met grachten, poorten en acht torens. Vijf van die torens zijn behouden en vormen nu een bijzondere wandelroute rond de historische kern. Bij het marktplein staat de Sint-Remigiuskerk. FARB, het Forum Altes Rathaus Borken, brengt het oude raadhuis en de gotische Heilige-Geestkerk samen in een eigentijdse culturele plek met stadsmuseum, tentoonstellingen en toeristeninformatie. Aan de rand van de stad herinnert waterburcht Gemen aan de adellijke geschiedenis van de streek. Borken heeft nog altijd een ontspannen karakter: rustige straatjes, groene parken en paden langs de Aa nodigen uit om op je gemak te ontdekken en de tocht eventueel op de fiets door het Münsterland voort te zetten."
+    "story": "Borken ligt in het westelijke Münsterland, vlak bij de Nederlandse grens, en het verleden is nog goed zichtbaar in de straten van het oude centrum. In de middeleeuwen kreeg de plaats stadsrechten en werd ze geleidelijk versterkt met grachten, poorten en acht torens. Vijf van die torens zijn behouden en vormen nu een bijzondere wandelroute rond de historische kern. Bij het marktplein staat de Sint-Remigiuskerk. FARB, het Forum Altes Rathaus Borken, brengt het oude raadhuis en de gotische Heilige-Geestkerk samen in een eigentijdse culturele plek met stadsmuseum, tentoonstellingen en toeristeninformatie. Aan de rand van de stad herinnert waterburcht Gemen aan de adellijke geschiedenis van de streek."
   }
 }
 
