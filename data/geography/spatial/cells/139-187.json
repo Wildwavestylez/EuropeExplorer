@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-kreuznach",
+      "name": "Bad Kreuznach",
+      "route": "/places/germany/bad-kreuznach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8452,
+        "lon": 7.8579
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kreuznach",
+        "de": "Bad Kreuznach",
+        "en": "Bad Kreuznach",
+        "es": "Bad Kreuznach",
+        "fr": "Bad Kreuznach",
+        "it": "Bad Kreuznach",
+        "nl": "Bad Kreuznach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-homburg",
       "name": "Homburg",
       "route": "/places/germany/homburg",

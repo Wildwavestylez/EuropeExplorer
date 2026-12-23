@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-duerkheim",
+      "name": "Bad Dürkheim",
+      "route": "/places/germany/bad-duerkheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.46465,
+        "lon": 8.17043
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Dürkheim",
+        "de": "Bad Dürkheim",
+        "en": "Bad Dürkheim",
+        "es": "Bad Dürkheim",
+        "fr": "Bad Dürkheim",
+        "it": "Bad Dürkheim",
+        "nl": "Bad Dürkheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bensheim",
       "name": "Bensheim",
       "route": "/places/germany/bensheim",
@@ -220,6 +251,37 @@
         "fr": "Groß-Umstadt",
         "it": "Groß-Umstadt",
         "nl": "Groß-Umstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-gruenstadt",
+      "name": "Grünstadt",
+      "route": "/places/germany/gruenstadt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.56621,
+        "lon": 8.1632
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grünstadt",
+        "de": "Grünstadt",
+        "en": "Grünstadt",
+        "es": "Grünstadt",
+        "fr": "Grünstadt",
+        "it": "Grünstadt",
+        "nl": "Grünstadt"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
