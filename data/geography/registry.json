@@ -54871,44 +54871,7 @@
         "lat": 51.179,
         "lon": 7.189
       },
-
-    {
-      "id": "de-solingen",
-      "name": "Solingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/solingen",
-      "source_file": "seo-pages/places/germany/solingen.js",
-      "coordinates": {
-        "lat": 51.165,
-        "lon": 7.067
-      },
       "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Solingen",
-        "de": "Solingen",
-        "en": "Solingen",
-        "es": "Solingen",
-        "fr": "Solingen",
-        "it": "Solingen",
-        "nl": "Solingen"
-      }
-    },      "parent_id": null,
       "discovery_scope": "global",
       "supported_languages": [
         "cs",
@@ -54942,6 +54905,15 @@
         "https://commons.wikimedia.org/wiki/File:Remscheid_-_Theodor-Heuss-Platz_-_Rathaus_%2B_Allee-Center_01_ies.jpg"
       ],
       "editorial_notes": "Samostatné město (kreisfreie Stadt) v Bergisches Land, Severní Porýní-Vestfálsko, s tradicí nástrojářství, kovoprůmyslu a technických inovací. Historické Lennep je rodištěm Wilhelma Conrada Röntgena (1845), prvního laureáta Nobelovy ceny za fyziku (1901). Deutsches Werkzeugmuseum mapuje vývoj nástrojů od pravěku po moderní technologie; aktuálně je podle města dočasně uzavřeno kvůli rekonstrukci od dubna 2026. Müngstenský most nad údolím Wupper je nejvyšší železniční most Německa (107 m) a regionální symbol Remscheidu, Solingenu a Wuppertalu. Reprezentativní mapový bod: centrum / Theodor-Heuss-Platz 51.179, 7.189, zoom 15. Hero fotografie Rathaus und Allee-Center am Theodor-Heuss-Platz, Frank Vincentz, Wikimedia Commons, GFDL (self-made). Zdroje Remscheid Tourism / Stadtarchiv, Deutsches Werkzeugmuseum city info, attractions/highlights and Wikimedia Commons."
+    },
+    {
+      "id": "de-solingen", "name": "Solingen", "country_code": "DE", "type": "city",
+      "significance_tier": "tier_2", "record_status": "active", "publication_status": "source_implemented",
+      "deployment_verified": false, "indexing_status": "unknown", "route": "/places/germany/solingen",
+      "source_file": "seo-pages/places/germany/solingen.js", "coordinates": {"lat": 51.165, "lon": 7.067},
+      "parent_id": null, "discovery_scope": "global", "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {"cs": "Solingen", "de": "Solingen", "en": "Solingen", "es": "Solingen", "fr": "Solingen", "it": "Solingen", "nl": "Solingen"},
+      "editorial_notes": "Solingen, Klingenstadt mit Deutsches Klingenmuseum, Schloss Burg, Gräfrath und Wupper-Tal."
     },
     {
       "id": "de-residenz-ansbach",
