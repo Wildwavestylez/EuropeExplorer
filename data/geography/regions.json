@@ -4019,6 +4019,62 @@
       "source_file": "seo-pages/places/germany/hessen.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
+    },
+    {
+      "id": "de-rheinland-pfalz",
+      "name": "Rheinland-Pfalz",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Porýní-Falc",
+        "de": "Rheinland-Pfalz",
+        "en": "Rhineland-Palatinate",
+        "es": "Renania-Palatinado",
+        "fr": "Rhénanie-Palatinat",
+        "it": "Renania-Palatinato",
+        "nl": "Rijnland-Palts"
+      },
+      "aliases": [
+        "Rheinland-Pfalz",
+        "Rhineland-Palatinate",
+        "Porýní-Falc",
+        "Renania-Palatinado",
+        "Rhénanie-Palatinat",
+        "Renania-Palatinato",
+        "Rijnland-Palts"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          6.1,
+          49,
+          8.5,
+          50.9
+        ]
+      },
+      "editorial_notes": "Spolková země na západě Německa, zahrnující historická města Mainz, Trier a Koblenz, údolí Rýna a Mosely, vinařské oblasti, Eifel, Hunsrück a Pfälzerwald. Stránka představuje geografické a kulturní oblasti jako orientační rámec, nikoli správní členění.",
+      "created_from": "SEO_SEQUENCE.md item 1856; seven-language regional landing page",
+      "route": "/places/germany/rheinland-pfalz",
+      "source_file": "seo-pages/places/germany/rheinland-pfalz.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
     }
   ]
 }
