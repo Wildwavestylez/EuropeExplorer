@@ -1,5 +1,5 @@
 {
-  "registry_version": 1429,
+  "registry_version": 1430,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -38844,6 +38844,57 @@
       "source_notes": "Stadt Alzenau official Stadtgeschichte, Stadtportrait and Burg Alzenau pages; Wikimedia Commons File:Alzenau - Burg Alzenau - 2360.jpg by Sven Teschke, CC BY-SA 3.0 DE. Official city portrait also documents the Hahnenkamm and Ludwigsturm viewpoint."
     },
     {
+      "id": "de-alzey",
+      "name": "Alzey",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/alzey",
+      "source_file": "seo-pages/places/germany/alzey.js",
+      "coordinates": {
+        "lat": 49.7461,
+        "lon": 8.1152
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alzey",
+        "de": "Alzey",
+        "en": "Alzey",
+        "es": "Alzey",
+        "fr": "Alzey",
+        "it": "Alzey",
+        "nl": "Alzey"
+      },
+      "aliases": [
+        "Alzey",
+        "Alzey, Germany",
+        "Volkerstadt"
+      ],
+      "sources": [
+        "https://www.rheinhessen.de/staedte-entdecken/alzey",
+        "https://www.alzey.de/leben-freizeit/kultur-tourismus-wein/museum-der-stadt-alzey/",
+        "https://www.alzey.de/leben-freizeit/kultur-tourismus-wein/geschichte-stadtgeschichte/zeittafel/",
+        "https://www.rheinhessen.de/poi/rossmarkt",
+        "https://commons.wikimedia.org/wiki/File:Alzey,_Rossmarkt_20150805.jpg",
+        "https://www.alzeyer-land.de/de/en/angebote-gastgeber/gaestefuehrungen/stadtspaziergang-fuer-alle.php"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Alzey-Worms und historisches Zentrum im inneren Rheinhessen. Römische Siedlung; Nymphenstein mit Erstnennung VICANI ALTIAIENSES 223 n. Chr.; römisches Kastell ab 367–370. Staufische Reichsburg 1116–1118, Kurpfälzer Oberamtsstadt, Stadtrechte 1277. Verbindung zum Nibelungenlied über Volker von Alzey (Volkerstadt), Rossmarkt mit Volker-Brunnen und Fachwerkhäusern, Fischmarkt/Altes Rathaus, Nikolaikirche, Schloss und Museum mit römischer Steinhalle. Georg Scheu entwickelte 1916 die Scheurebe in Alzey; Weintradition Rheinhessens. Map center Rossmarkt/Altstadt 49.7461, 8.1152 zoom 17. Hero photo: Alzey, Rossmarkt 20150805.jpg, author P170, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Alzey, Rheinhessen Touristik, RLP Tourismus, Wikimedia Commons."
+    },
+    {
       "id": "de-amberg",
       "name": "Amberg",
       "country_code": "DE",
@@ -39197,6 +39248,58 @@
         "https://commons.wikimedia.org/wiki/File:Augsburger_Rathausplatz.jpg"
       ],
       "editorial_notes": "Významné samostatné statutární město a historické centrum bavorského Švábska. Římská Augusta Vindelicorum vznikla kolem roku 15 př. n. l. na strategickém místě mezi Lechem a Wertachem. Augsburg byl středověkým obchodním městem a v 15.–16. století finančním centrem Fuggerů. Fuggerei založena Jakobem Fuggerem roku 1521; dodnes fungující sociální sídliště. Renesanční radnice Eliase Holla postavena 1615–1620, Zlatý sál dokončen 1624. Vodohospodářský systém s kanály, věžemi, kašnami a vodními elektrárnami vznikal po staletí; UNESCO 2019. Reprezentativní mapový bod Rathausplatz 48.3686,10.8970, zoom 16. Hero fotografie Augsburger Rathausplatz.jpg, Vitold Muratov, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Augsburg, Regio Augsburg Tourismus, UNESCO a Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-bergzabern",
+      "name": "Bad Bergzabern",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-bergzabern",
+      "source_file": "seo-pages/places/germany/bad-bergzabern.js",
+      "coordinates": {
+        "lat": 49.10355,
+        "lon": 7.9995072
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Bergzabern",
+        "de": "Bad Bergzabern",
+        "en": "Bad Bergzabern",
+        "es": "Bad Bergzabern",
+        "fr": "Bad Bergzabern",
+        "it": "Bad Bergzabern",
+        "nl": "Bad Bergzabern"
+      },
+      "aliases": [
+        "Bad Bergzabern",
+        "Bergzabern",
+        "Bad Bergzabern, Südliche Weinstraße",
+        "Bad Bergzabern, Rhineland-Palatinate"
+      ],
+      "sources": [
+        "https://www.vg-bad-bergzabern.de/gemeinden/stadt-bad-bergzabern/",
+        "https://www.pfalz.de/de/sehenswuerdigkeit/schloss-bad-bergzabern",
+        "https://www.rlp-tourismus.com/de/erleben/heilbaeder-kurorte/bad-bergzabern",
+        "https://www.bad-bergzabern.de/tourismus-kultur/",
+        "https://www.suedpfalz-therme.de/en/",
+        "https://commons.wikimedia.org/wiki/File:Bad_Bergzabern_Schloss_01.jpg"
+      ],
+      "editorial_notes": "Historische Kurstadt in Südpfalz an der südlichen Deutschen Weinstraße, zwischen Weinbergen und Pfälzerwald/Wasgau. Stadtgeschichte geprägt von Pfalz-Zweibrücken; Wasserburg am Erlenbach im 12. Jh., heutiges Renaissance-Schloss auf deren Stelle, markant mit Rundtürmen und 1532 vollendetem Südflügel; mehrfach zerstört und 1720–1725 wiederaufgebaut. Verwinkelte Altstadt mit Stadtmauerresten, Marktplatz, Gasthaus Zum Engel. 1958 heilklimatischer Kurort, 1964 Kneippheilbad und Namenszusatz Bad; Petronella-Natriumchlorid-Thermalquelle, Südpfalz Therme und Kurpark ab 1970er. Repräsentativer Kartenpunkt 49.10355, 7.9995072 Schloss/Altstadt, Zoom 17. Hero-Foto Schloss Bergzabern, Andreas Praefcke, Wikimedia Commons, CC BY 4.0. Quellen: VG Bad Bergzabern, Pfalz.de, RLP Tourismus, Stadtportal, Südpfalz Therme, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     },
     {
       "id": "de-bad-camberg",
@@ -41552,6 +41655,59 @@
       "editorial_notes": "Kreisstadt Landkreis Böblingen und eigenständige Stadtlandingpage, globaler Discovery-Scope. Altstadt auf Schlossberg mit Marktstraße; erste schriftliche Erwähnung um 1100, planmäßige Stadtgründung in der zweiten Hälfte des 13. Jh. unter den Pfalzgrafen von Tübingen. Stadtkirche St. Dionysius am Marktplatz ist Wahrzeichen, gotischer Chor aus dem 15. Jh. blieb trotz Zerstörung im Zweiten Weltkrieg erhalten; Wiederaufbau 1949–50. Böblingen war Schauplatz einer entscheidenden Bauernkriegsschlacht am 12. Mai 1525. Eisenbahnanschluss 1879, danach industrieller Aufschwung; heute Museumsstadt, Kongresszentrum, zwei Seen und Naherholung Schönbuch. Hero-Bild St. Dionysius Böblingen 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Map point Altstadt/Marktplatz 48.6833,9.0117, zoom 17. Quellen: Stadt Böblingen Altstadt; Stuttgart Tourismus; Stadt Böblingen Museen; Wikimedia Commons Bilddatei."
     },
     {
+      "id": "de-boppard",
+      "name": "Boppard",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/boppard",
+      "source_file": "seo-pages/places/germany/boppard.js",
+      "coordinates": {
+        "lat": 50.23083,
+        "lon": 7.59111
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Boppard",
+        "de": "Boppard",
+        "en": "Boppard",
+        "es": "Boppard",
+        "fr": "Boppard",
+        "it": "Boppard",
+        "nl": "Boppard"
+      },
+      "aliases": [
+        "Boppard am Rhein",
+        "Boppard, Rhein-Hunsrück-Kreis",
+        "Boppard, Rhineland-Palatinate",
+        "Boppard, Germany"
+      ],
+      "sources": [
+        "https://www.boppard-tourismus.de/en/sightseeing/the-roman-fort/",
+        "https://www.boppard-tourismus.de/en/sightseeing/the-electoral-castle/",
+        "https://www.boppard-tourismus.de/en/sightseeing/churches/",
+        "https://www.boppard-tourismus.de/en/",
+        "https://www.welterbe-mittelrheintal.de/en/a-roemerkastell",
+        "https://www.welterbe-mittelrheintal.de/en/a-st-severus-kirche",
+        "https://commons.wikimedia.org/wiki/File:2018_03_Blick_%C3%BCber_Boppard.jpg"
+      ],
+      "editorial_notes": "Größte Stadt im Rhein-Hunsrück-Kreis, am Rhein im UNESCO-Welterbe Oberes Mittelrheintal. Keltische Siedlung Baudobriga; spätrömisches Kastell Bodobrica aus dem 4. Jahrhundert, ca. 308 × 154 m, dessen erhaltene Mauern Teile der Innenstadt umschließen. Die spätromanische Basilika St. Severus (12./13. Jh.) entstand auf dem Gelände römischer Militärbäder und prägt mit Doppeltürmen den Marktplatz. Weitere charakteristische Ziele: Kurfürstliche Burg am Rheinufer, Rheinallee/Altstadt, Weinberge Bopparder Hamm und Aussicht Vierseenblick. Repräsentativer Kartenpunkt 50.23083, 7.59111 im historischen Zentrum; Zoom 16 zeigt Markt, Kirche und Rhein. Hero-Foto Blick über Boppard mit St. Severus und Rheinpromenade, Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
+    },
+    {
       "id": "de-bruchmuehlbach-miesau",
       "name": "Bruchmühlbach-Miesau",
       "country_code": "DE",
@@ -42071,6 +42227,56 @@
       "editorial_summary": "Cochem verbindet die Reichsburg auf einem Moselfelsen, die Fachwerkaltstadt und die steilen Weinberge des Moseltals. Die Burg wurde nach der Zerstörung von 1689 im 19. Jahrhundert romantisch-neugotisch wiederaufgebaut."
     },
     {
+      "id": "de-contwig",
+      "name": "Contwig",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/contwig",
+      "source_file": "seo-pages/places/germany/contwig.js",
+      "coordinates": {
+        "lat": 49.2558,
+        "lon": 7.3745
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Contwig",
+        "de": "Contwig",
+        "en": "Contwig",
+        "es": "Contwig",
+        "fr": "Contwig",
+        "it": "Contwig",
+        "nl": "Contwig"
+      },
+      "aliases": [
+        "Contwig",
+        "Contwig, Rheinland-Pfalz",
+        "Contwig, Südwestpfalz"
+      ],
+      "sources": [
+        "https://www.gemeinde-contwig.de/index.php/ortsgeschichte-contwig",
+        "https://www.gemeinde-contwig.de/index.php/tourismus",
+        "https://www.gemeinde-contwig.de/index.php/steinhauerweg",
+        "https://www.pfalz.de/touren/steinhauerweg/tour.html",
+        "https://commons.wikimedia.org/wiki/File:LaurentiusKircheContwig.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Contwig, Landkreis Südwestpfalz, Rheinland-Pfalz, globální discovery scope. První zmínka 1237 jako Kuntwich v regestech kláštera Hornbach. Místní tradice kamenictví trvala více než 300 let; Steinhauerweg má cca 16 km, vede přes kamenné detaily, kostely, červený pískovec, vyhlídky směrem k Vogézám a Schwarzbachtal. Protestantský kostel s románskou věží a pozdně gotickým chórem, loď 18. století; St. Laurentius postaven 1906. Contwig zahrnuje Stambach, Verbandsgemeinde Zweibrücken-Land. Centrum 49.2558, 7.3745, zoom 16. Hero fotografie St. Laurentius: Ramessos, Wikimedia Commons, public domain. Zdroje obecní web, pfalz.de, Wikimedia Commons."
+    },
+    {
       "id": "de-crailsheim",
       "name": "Crailsheim",
       "country_code": "DE",
@@ -42175,6 +42381,58 @@
       "editorial_notes": "Historické město severozápadně od Mnichova na vyvýšenině nad Amperou; první písemná zmínka 805, středověké tržní městečko a pozdější šlechtické sídlo. Dachau Palace byl v 16. století přestavěn na renesanční rezidenci Wittelsbachů, oblíbené letní sídlo; zámek a zahrada dnes tvoří výraznou dominantu historického města. Dachau se v 19. století stalo významnou uměleckou kolonií; kolem roku 1900 proslulé centrum krajinomalby, s Adolfem Hölzelem, Ludwigem Dillem a Arthurem Langhammerem. Nacistický koncentrační tábor otevřen 22. 3. 1933 na místě bývalé muniční továrny, první regulérní tábor nacistického režimu a vzor pro další; osvobozen 29. 4. 1945 americkými jednotkami. Historické město a památník jsou samostatné cíle a stránka podává vyvážený historický kontext, bez glorifikace. Souřadnice historického centra/zámku 48.2606,11.4340 zoom 16. Hero fotografie Schloss Dachau @ Stadt Dachau, Monika Döring.jpg, autor Erchana, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Dachau Tourismus, KZ-Gedenkstätte Dachau, Munich Travel, Wikimedia Commons."
     },
     {
+      "id": "de-dahn",
+      "name": "Dahn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dahn",
+      "source_file": "seo-pages/places/germany/dahn.js",
+      "coordinates": {
+        "lat": 49.1508,
+        "lon": 7.7797
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dahn",
+        "de": "Dahn",
+        "en": "Dahn",
+        "es": "Dahn",
+        "fr": "Dahn",
+        "it": "Dahn",
+        "nl": "Dahn"
+      },
+      "aliases": [
+        "Dahn",
+        "Dahn, Rheinland-Pfalz",
+        "Dahn, Südwestpfalz",
+        "Dahner Felsenland"
+      ],
+      "sources": [
+        "https://www.dahner-felsenland.net/vg_dahner_felsenland//Ortsgemeinden/Stadt%20Dahn/",
+        "https://dahn.de/",
+        "https://www.pfalz.de/touren/dahner-rundwanderweg/tour.html",
+        "https://www.burgenlandschaft-pfalz.de/weitere-monumente/dahner-burgen",
+        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Burgenmassiv-Alt-Dahn-Grafendahn-Tanstein_Da/infosystem.html",
+        "https://commons.wikimedia.org/wiki/File:Jungfernsprung_in_Dahn_(Naturdenkmal).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Dahn v Landkreis Südwestpfalz, Rheinland-Pfalz, globální discovery scope. První písemná zmínka 1148 jako Thanne, historicky rytíři von Dahn; městská práva 1963, staatlich anerkannter Luftkurort 1973. Turistické centrum Dahner Felsenland ve Wasgau mezi Pfälzerwald a Nordvogesen, přírodní park/biosférická krajina. Jungfernsprung cca 70m vysoký skalní symbol nad městem. Hradní skupina Alt-Dahn, Grafendahn, Tanstein z 12.–13. století na pískovcovém skalním hřebeni, jedny z největších hradních komplexů Falce; ruiny Neudahn, dvojitá dělostřelecká věž ze 16. století. Dahner Rundwanderweg téměř 18.7–19 km, propojuje Hochstein, Alt-Dahn, Römerfelsen, Jungfernsprung, Neudahn, Moosbachtal a lesní údolí. Reprezentativní mapový bod 49.1508, 7.7797, zoom 16, městské centrum s orientací na Jungfernsprung. Hero foto Jungfernsprung in Dahn (Naturdenkmal).jpg, CatalpaSpirit, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální VG Dahner Felsenland, dahn.de, Pfalz.de, Burgenlandschaft Pfalz, RLP Tourismus, Wikimedia Commons."
+    },
+    {
       "id": "de-darmstadt",
       "name": "Darmstadt",
       "country_code": "DE",
@@ -42219,6 +42477,58 @@
         "https://commons.wikimedia.org/wiki/File:Mathildenh%C3%B6he,_Darmstadt.jpg"
       ],
       "editorial_notes": "Darmstadt, samostatné statutární město v Hesensku, globální SEO destinace. Mathildenhöhe: uměleckou kolonii založil velkovévoda Ernst Ludwig roku 1899; čtyři výstavy 1901, 1904, 1908 a 1914; soubor zahrnuje Hochzeitsturm, výstavní budovu, muzeum Künstlerkolonie, Platanenhain a umělecké domy; UNESCO World Heritage od roku 2021. Residenzschloss připomíná dvorskou minulost, Darmstadt je dnes známé jako Wissenschaftsstadt; Waldspirale navrhl Friedensreich Hundertwasser. Mapový bod centrum 49.8728, 8.6512, zoom 16. Hero fotografie Mathildenhöhe, Hochzeitsturm a Russische Kapelle, Gerda Arendt, Wikimedia Commons CC0 1.0. Zdroje: UNESCO WHC; Darmstadt Tourismus; Stadt Darmstadt; Wikimedia Commons soubor a licence."
+    },
+    {
+      "id": "de-daun",
+      "name": "Daun",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/daun",
+      "source_file": "seo-pages/places/germany/daun.js",
+      "coordinates": {
+        "lat": 50.1975,
+        "lon": 6.8305
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Daun",
+        "de": "Daun",
+        "en": "Daun",
+        "es": "Daun",
+        "fr": "Daun",
+        "it": "Daun",
+        "nl": "Daun"
+      },
+      "aliases": [
+        "Daun",
+        "Daun, Vulkaneifel",
+        "Daun, Rheinland-Pfalz",
+        "Daun, Germany"
+      ],
+      "sources": [
+        "https://stadt-daun.de/",
+        "https://stadt-daun.de/stadtprofil/",
+        "https://www.rlp-tourismus.com/en/infosystem/daun/poi.html",
+        "https://www.gesundland-vulkaneifel.de/pois/daun-1",
+        "https://www.kneippverband.de/heilbaeder-und-kurorte/daun/",
+        "https://commons.wikimedia.org/wiki/File:Daun_sommer.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Vulkaneifel, heilklimatischer Kur- und Kneippkurort in der Eifel. Der Name wird häufig mit keltisch Duron (Festung/Burg) verbunden; auf dem Burgberg stand eine Burg, die 1352 bei der Eroberung durch den Trierer Kurfürsten zerstört wurde. Mineralquellen, Dunaris-Heilquelle, Kurpark und Hotzendrees prägen die Kurtradition. Daun ist Ausgangspunkt für Eifelsteig, Lieserpfad und Maare-Mosel-Radweg. Nahe liegen drei berühmte Vulkanmaare: Gemündener, Weinfelder und Schalkenmehrener Maar, als „Augen der Eifel“ bekannt. Vulkanmuseum Daun erzählt Geologie und Vulkanismus der Region; historische Innenstadt, Amtshaus und St. Nikolaus prägen den Ortskern. Repräsentativer Map-Punkt am historischen Zentrum/Burgberg 50.1975, 6.8305, Zoom 16. Hero-Foto Daun sommer.jpg, Fotograf Michael Meding, ursprünglicher Upload/Commons-Nutzer Factory X, Wikimedia Commons, CC BY-SA 2.0 DE. Quellen: Stadt Daun, Rheinland-Pfalz Tourismus, GesundLand Vulkaneifel, Kneipp-Bund, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     },
     {
       "id": "de-deggendorf",
@@ -42774,6 +43084,56 @@
       "created_from": "seo_sequence_1796",
       "editorial_summary": "Dreieich was formed in 1977 from five formerly independent communities: Buchschlag, Sprendlingen, Dreieichenhain, Götzenhain and Offenthal. The historic centre is Dreieichenhain, with Burg Hayn, half-timbered Fahrgasse, remnants of medieval town walls and the Ludwig-Erk-Haus. Burg Hayn originated as a royal forest administration and hunting seat; Eberhard von Hagen built a five-storey residential tower around 1080, and Hayn's town rights are documented from 1256. Buchschlag is known for its protected Art Nouveau villa colony.",
       "editorial_notes": "Dreieich city page, Landkreis Offenbach, Hesse. Map centre 50.00255,8.71751 zoom 17, focused on Burg Hayn and historic Dreieichenhain. Hero photo shows Burg Hayn from the pond, Manumerik, Wikimedia Commons CC BY-SA 3.0. City merger and five districts, castle origins/tower ca. 1080, town rights from 1256, half-timbered old town and Ludwig-Erk-Haus sourced from official city and Dreieich-Museum pages. Global destination discovery; not a local landmark page."
+    },
+    {
+      "id": "de-dueren",
+      "name": "Düren",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dueren",
+      "source_file": "seo-pages/places/germany/dueren.js",
+      "coordinates": {
+        "lat": 50.8035,
+        "lon": 6.4825
+      },
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Düren",
+        "de": "Düren",
+        "en": "Düren",
+        "es": "Düren",
+        "fr": "Düren",
+        "it": "Düren",
+        "nl": "Düren"
+      },
+      "aliases": [
+        "Düren",
+        "Dueren",
+        "Düren an der Rur",
+        "Kreisstadt Düren"
+      ],
+      "sources": [
+        "https://www.dueren.de/kultur-tourismus/stadtportraet/stadtgeschichte",
+        "https://www.dueren.de/kultur-tourismus/stadtportraet/stadtgeschichte/chronik",
+        "https://www.dueren.de/kultur-tourismus/veranstaltungen/annakirmes/die_heilige_anna",
+        "https://www.dueren.de/kultur-tourismus/kunst-kultur/dueren-kultur/schloss-burgau",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Burgau,_Dueren,_Niederau,_Hauptburg.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Kreises Düren an der Rur, zwischen Aachen und Köln am Nordrand der Eifel. Erste urkundliche Erwähnung 747 als Duria; fränkische Reichsversammlung von Karlmann und Pippin, später Königspfalz Karls des Großen. Anna-Reliquie 1501, päpstliche Entscheidung 1506 und Wallfahrtstradition mit Annakirmes. Papiermühle ab 1576 dokumentiert; Papier-, Metall- und Textilindustrie, Familien Hoesch und Schoeller. Innenstadt 16.11.1944 nahezu vollständig zerstört und nach dem Krieg neu aufgebaut. Landmark Schloss Burgau, wiederhergestellt 1998, Leopold-Hoesch-Museum, Annakirche. City landing page sieben Sprachen, global discovery. Map centre 50.8035, 6.4825 zoom 16; photo Schloss Burgau, author Einfallslos, CC BY-SA 3.0 Germany."
     },
     {
       "id": "de-ebern",
@@ -43356,6 +43716,50 @@
       "editorial_notes": "Historické okresní město v Horním Bavorsku na trase mezi Mnichovem a Landshutem. V roce 1228 udělil vévoda Ludvík Kelheimský Erdingu městská práva; město vzniklo jako opevněné tržiště kolem Schrannenplatz. Historická Schranne patřila k významným altbavorským obilným trhům. Schöner Turm (Landshuter Tor) je poslední dochovanou městskou bránou, postavenou roku 1408 v pozdně gotickém stylu. Městský kostel sv. Jana má samostatně stojící zvonici, výraznou dominantu historického centra. V roce 1632 město vyplenili Švédové; roku 1648 bylo během bojů a požáru téměř celé zničeno, zachovalo se jen několik domů a kostely. Schrannenhalle je novogotická tržní budova z roku 1866. Museum Erding bylo založeno roku 1856 a patří mezi nejstarší městská muzea v Bavorsku. Erding získal statut Große Kreisstadt roku 2013. Reprezentativní mapový bod Schrannenplatz 48.3064, 11.9069, zoom 16. Hero foto Schrannenplatz Erding 02.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Erding Stadtgeschichte, Museum Erding, Stadt(turm)führungen, Oberbayern Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-erkelenz",
+      "name": "Erkelenz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/erkelenz",
+      "source_file": "seo-pages/places/germany/erkelenz.js",
+      "coordinates": {
+        "lat": 51.0798,
+        "lon": 6.3154
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erkelenz",
+        "de": "Erkelenz",
+        "en": "Erkelenz",
+        "es": "Erkelenz",
+        "fr": "Erkelenz",
+        "it": "Erkelenz",
+        "nl": "Erkelenz"
+      },
+      "aliases": [
+        "Erkelenz",
+        "Stadt Erkelenz",
+        "Erkelenz, Kreis Heinsberg",
+        "Erkelenz, North Rhine-Westphalia, Germany"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, největší město Kreis Heinsberg. První písemná zmínka 17. 1. 966 (Ota I.); městská práva 1326 od Reinalda II. z Geldern. Markt: pozdně gotická stará radnice z 1546; věž farního kostela sv. Lamberta započata 1458 po pádu starší věže, charakteristické střídání cihel a světlého kamene; gelderský hrad součást středověkého opevnění, 26m věž z 1423. Město těžce bombardováno 1944, obnova téměř dokončena 1954. Reprezentativní mapový bod Markt / St. Lambertus: 51.0798, 6.3154 zoom 16. Hero fotografie St. Lambertus Erkelenz.jpg; autor Camillo-venrath; CC0 1.0; https://commons.wikimedia.org/wiki/File:St._Lambertus_Erkelenz.jpg. Zdroje: https://www.erkelenz.de/stadt-erkelenz/stadtportrait/ ; https://www.erkelenz.de/stadt-erkelenz/stadtportrait/historie/ ; https://www.erkelenz.de/erkelenz-entdecken/sehenswertes-und-museen/burg-erkelenz/ ; https://www.erkelenz.de/erkelenz-entdecken/sehenswertes-und-museen/altes-rathaus/ ; https://www.erkelenz.de/erkelenz-entdecken/sehenswertes-und-museen/weitere-bau-und-kunstwerke/ ; https://commons.wikimedia.org/wiki/File:St._Lambertus_Erkelenz.jpg."
+    },
+    {
       "id": "de-erlenbach-am-main",
       "name": "Erlenbach am Main",
       "country_code": "DE",
@@ -43528,6 +43932,55 @@
       "editorial_notes": "Samostatná městská destinace, Kreisstadt Werra-Meißner-Kreis v severovýchodním Hesensku, městské centrum na řece Werra. Osada „eskinivvach“ (u jasanů a vody) podle regionálního turistického portálu vznikla v 6./7. století; královský dvůr je spojován s císařovnou Theophanu na konci 10. století; městská práva 1249. Historické centrum má více než 1000 hrázděných domů, místy řezbářsky zdobené trámy. Landgrafenschloss: hrad kolem 1385, rozšíření 1552 a renesanční štíty/turret 1581; Dietemann – figurka obchází hodinovou věž a troubí každou celou hodinu, v některých časech hraje Dietemannslied. Studna na nádvoří má reliéfy Frau Holle. Werratalsee nedaleko centra je rekreační jezero. Mapový bod tržiště/old town 51.1881,10.0539, zoom 16. Hero fotografie Eschwege marktplatz.jpg, autor 2micha, Wikimedia Commons, GFDL 1.2 or later; zobrazuje Marktplatz se starou radnicí a Nikolaiturm. Sources: Geo-Naturpark Frau-Holle-Land, Werratal Tourismus, Werratal.de, Stadt Eschwege, Wikimedia Commons."
     },
     {
+      "id": "de-eschweiler",
+      "name": "Eschweiler",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eschweiler",
+      "source_file": "seo-pages/places/germany/eschweiler.js",
+      "coordinates": {
+        "lat": 50.8185,
+        "lon": 6.2711
+      },
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eschweiler",
+        "de": "Eschweiler",
+        "en": "Eschweiler",
+        "es": "Eschweiler",
+        "fr": "Eschweiler",
+        "it": "Eschweiler",
+        "nl": "Eschweiler"
+      },
+      "aliases": [
+        "Eschweiler",
+        "Eschweiler an der Inde",
+        "Eschweiler, Städteregion Aachen"
+      ],
+      "sources": [
+        "https://www.eschweiler.de/stadt-rathaus/eschweiler-in-zahlen-fakten/stadtgeschichte/",
+        "https://www.eschweiler.de/stadt-rathaus/eschweiler-in-zahlen-fakten/stadtportait/",
+        "https://www.freizeitportal.staedteregion-aachen.de/service-informationen/die-10-kommunen/eschweiler",
+        "https://www.eschweiler.de/freizeit-erleben/erleben/sehenswuerdigkeiten/burg-weisweiler/",
+        "https://commons.wikimedia.org/wiki/File:Eschweiler-Weisweiler,_Burg_Weisweiler.jpg"
+      ],
+      "editorial_notes": "Zweitgrößte Stadt der StädteRegion Aachen (laut Stadtportal rund 58.500 Einwohner), an der Inde am Nordrand der Eifel. Schriftlich 828 als karolingisches Königsgut Ascvilare erwähnt, Stadtrechte 1858. Bergbau und Metallverarbeitung, später Braunkohletagebau bei Weisweiler prägten Stadt und Umgebung; Blausteinsee ist heutiges Erholungsgebiet auf ehemaligem Abbauareal. Weitere markante Ziele: Ruinen der Wasserburg Weisweiler, Innenstadt/Markt, Kulturzentrum Talbahnhof, rheinischer Karneval. City landing page in sieben Sprachen, global discovery. Map center 50.8185, 6.2711 zoom 16; hero image of Burg Weisweiler from Wikimedia Commons, author Eschweiler, public domain dedication, exact Commons file page."
+    },
+    {
       "id": "de-esslingen-am-neckar",
       "name": "Esslingen am Neckar",
       "country_code": "DE",
@@ -43621,6 +44074,55 @@
       ],
       "created_from": "seo_sequence_1749",
       "editorial_notes": "Druhé největší město Landkreis Karlsruhe, historické město na řece Alb jižně od Karlsruhe a severní vstup do Schwarzwaldu. Městská práva získalo pravděpodobně roku 1192; po převzetí města bádenskými markrabaty v roce 1219 vznikl hrad, jehož středověká věž se zachovala v dnešním zámku. Renesanční zámek kolem roku 1600 byl roku 1689 vypálen francouzskými vojsky. Markraběnka Sibylla Augusta zahájila v roce 1727 jeho barokní obnovu, kterou vedl dvorní architekt Johann Michael Ludwig Rohrer. Bývalá zámecká kaple s freskou Cosmy Damiana Asama je dnes Asamsaal, známý koncertní sál. Zámek přešel roku 1912 do vlastnictví města a hostí muzeum i kulturní program. Historické centrum zahrnuje hrázděné domy, kašny a kostel sv. Martina; 26 zastávek historické procházky. Reprezentativní mapový bod Schloss/Altstadt: 48.9404, 8.4058, zoom 16. Hero fotografie Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY 4.0; https://commons.wikimedia.org/wiki/File:Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg. Zdroje: https://www.ettlingen.de/erleben ; https://www.ettlingen.de/erleben/kultur/museum/uebersicht+dauerausstellungen/schlossgeschichte ; https://www.ettlingen.de/erleben/sehenswuerdigkeiten ; https://www.ettlingen.de/erleben/sehenswuerdigkeiten/rundgaenge/historischer+rundgang ; https://commons.wikimedia.org/wiki/File:Ettlingen-Schloss-01b-Ostseite-2023-gje.jpg."
+    },
+    {
+      "id": "de-euskirchen",
+      "name": "Euskirchen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/euskirchen",
+      "source_file": "seo-pages/places/germany/euskirchen.js",
+      "coordinates": {
+        "lat": 50.6606,
+        "lon": 6.7872
+      },
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Euskirchen",
+        "de": "Euskirchen",
+        "en": "Euskirchen",
+        "es": "Euskirchen",
+        "fr": "Euskirchen",
+        "it": "Euskirchen",
+        "nl": "Euskirchen"
+      },
+      "aliases": [
+        "Euskirchen",
+        "Augstchirche",
+        "Kreisstadt Euskirchen"
+      ],
+      "sources": [
+        "https://www.euskirchen.de/stadtinfo/historie/",
+        "https://www.euskirchen.de/stadtinfo/tourismus/sehenswertes/",
+        "https://www.euskirchen.de/stadtinfo/tourismus/",
+        "https://commons.wikimedia.org/wiki/File:Euskirchen_alter_markt.jpg",
+        "https://www.lvr.de/industriemuseum/de/die_museen/euskirchen/tuchfabrik_mueller.html"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Euskirchen, NRW. First documented in 870 as Augstchirche, likely church in a meadow; town rights 1302; Kreisstadt 1827. Old medieval wall ring with surviving fragments and several towers; pedestrian shopping zone between Alter Markt and station. Historic textile industry; Tuchfabrik Müller in Kuchenheim is preserved as functional industrial museum in condition at end of production 1961. City tourism says 12 water castles nearby; Wasserburgenroute 45km cycle loop; access to Nordeifel. Map focus Alter Markt 50.6606, 6.7872 zoom 16. Hero photo Alter Markt, Hans Peter Schaefer, CC BY-SA 3.0. LVR official museum source verified: Tuchfabrik Müller."
     },
     {
       "id": "de-festung-marienberg",
@@ -43878,6 +44380,58 @@
         "https://commons.wikimedia.org/wiki/File:Rathaus_Frankenberg_vom_Untermarkt.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace Frankenberg (Eder), Kreisstadt Waldeck-Frankenberg v severním Hesensku, u řeky Eder v krajině Ederberglandu. Město poprvé písemně doloženo 1244. Dominantou je pozdně gotická hrázděná radnice z roku 1509 s deseti věžičkami, tradičně spojovanými s deseti cechy; propojuje Obermarkt a Untermarkt. Další významná místa: raně gotická Liebfrauenkirche, Steinhaus s Treppengiebel a Hexenturm, jediná dochovaná z původních 20 městských obranných věží, postavená ve 13. století. Reprezentativní mapový bod: historické Rathaus/Marktplatz, 51.0640,8.8000, zoom 16. Hero fotografie Rathaus Frankenberg vom Untermarkt.jpg, Stefan Flöper, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Frankenberg (historie, Rathaus, Hexenturm), Ederbergland Touristik, Deutsche Märchenstraße, Wikimedia Commons."
+    },
+    {
+      "id": "de-frankenthal-pfalz",
+      "name": "Frankenthal (Pfalz)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/frankenthal-pfalz",
+      "source_file": "seo-pages/places/germany/frankenthal-pfalz.js",
+      "coordinates": {
+        "lat": 49.5344,
+        "lon": 8.3536
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankenthal (Pfalz)",
+        "de": "Frankenthal (Pfalz)",
+        "en": "Frankenthal (Palatinate)",
+        "es": "Frankenthal (Palatinado)",
+        "fr": "Frankenthal (Palatinat)",
+        "it": "Frankenthal (Palatinato)",
+        "nl": "Frankenthal (Palts)"
+      },
+      "aliases": [
+        "Frankenthal (Pfalz)",
+        "Frankenthal",
+        "Frankenthal, Germany",
+        "Frankenthal, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/stadtportraet/die-stadt/",
+        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/stadtportraet/stadtgeschichte/",
+        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/stadtportraet/tourismus/sehenswertes/5-kirche-st-dreifaltigkeit/",
+        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/kulturhaeuser/erkenbert-museum/",
+        "https://www.rlp-tourismus.com/en/infosystem/wormser-tor/poi.html",
+        "https://commons.wikimedia.org/wiki/File:Frankenthal_(Pfalz)_Dreifaltigkeitskirche.JPG"
+      ],
+      "editorial_notes": "Kreisfreie Stadt in Rheinland-Pfalz, Nordosten der Pfalz, Metropolregion Rhein-Neckar. Frühmittelalterliche Siedlung Franconodale im Lorscher Codex 772; Augustiner-Chorherrenstift St. Maria Magdalena gegründet 1119, aufgehoben 1562, danach Aufnahme niederländischer Glaubensflüchtlinge. Stadtrechte 1577 durch Pfalzgraf Johann Casimir; im 18. Jahrhundert Kurpfälzer Stadt, Manufakturen und Porzellan unter Kurfürst Carl Theodor, Frankenthaler Malerschule mit flämisch-niederländischen Künstlern. Barocke Wormser Tor (1770–1772) und Speyerer Tor (1772/73), Dreifaltigkeitskirche 1709–1732, klassizistische Zwölf-Apostel-Kirche, Erkenbertruine mit romanischem Portal und Frankenthaler Bibel von 1148. Stadtzentrum im Zweiten Weltkrieg nahezu vollständig zerstört. Repräsentativer Map-Punkt Rathausplatz/Dreifaltigkeitskirche 49.5344,8.3536, zoom 17. Hero photo Frankenthal (Pfalz) Dreifaltigkeitskirche.JPG, Kvikk, Wikimedia Commons, CC BY-SA 3.0. Quellen Stadt Frankenthal, Rheinland-Pfalz Tourismus, Wikimedia Commons."
     },
     {
       "id": "de-frankfurt-altstadt",
@@ -44828,6 +45382,58 @@
       "editorial_summary": "Germersheim ist ein historisches Rheinstädtchen, dessen Innenstadt bis heute von der im 19. Jahrhundert errichteten bayerischen Festung geprägt wird. Das Weißenburger Tor, ehemalige Kasernen und unterirdische Anlagen machen die Militärarchitektur sichtbar; Museen und Universität geben den alten Gebäuden eine neue Nutzung."
     },
     {
+      "id": "de-gerolstein",
+      "name": "Gerolstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gerolstein",
+      "source_file": "seo-pages/places/germany/gerolstein.js",
+      "coordinates": {
+        "lat": 50.2228,
+        "lon": 6.6597
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gerolstein",
+        "de": "Gerolstein",
+        "en": "Gerolstein",
+        "es": "Gerolstein",
+        "fr": "Gerolstein",
+        "it": "Gerolstein",
+        "nl": "Gerolstein"
+      },
+      "aliases": [
+        "Gerolstein",
+        "Gerolstein, Vulkaneifel",
+        "Gerolstein, Rheinland-Pfalz",
+        "Gerolstein, Germany"
+      ],
+      "sources": [
+        "https://gerolstein.org/de/gerolstein-stadtteile.html",
+        "https://gerolstein.org/de/tourismus-freizeit/natur.html",
+        "https://www.gerolsteiner-land.de/pois/gerolsteiner-dolomiten",
+        "https://www.geopark-vulkaneifel.de/eifel/landschaft/burgen-und-schloesser/erloeserkirche-gerolstein.html",
+        "https://www.stadtarchiv-gerolstein.de/index.php?id=2319",
+        "https://commons.wikimedia.org/wiki/File:Gerolstein_90.jpg"
+      ],
+      "editorial_notes": "Stadt im Landkreis Vulkaneifel und Zentrum im Kylltal, bekannt für Mineralquellen/Gerolsteiner Wasser sowie die markanten Gerolsteiner Dolomiten mit Munterley, Hustley, Drohende Ley, Große Kanzel und Auberg. Felsformationen entstanden aus Riffen eines subtropischen Meeres vor rund 380 Mio. Jahren; Gebiet ca. 102 ha Naturschutzgebiet seit 1990. Munterley/Buchenlochhöhle mit Funden früher Besiedlung und Steinzeit. Erlöserkirche wurde auf Initiative Wilhelms II. 1911–1913 gebaut, mit Millionen Goldmosaiken; bei Ausschachtung römische Villa-Fundamente entdeckt. Repräsentativer Map-Punkt 50.2228, 6.6597 im Ortszentrum/Brunnenplatz, Zoom 16. Hero-Foto Gerolstein 90.jpg, Thomas Hummel, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Gerolstein, Gerolsteiner Land, Natur- und Geopark Vulkaneifel, Stadtarchiv Gerolstein und Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
+    },
+    {
       "id": "de-gerolzhofen",
       "name": "Gerolzhofen",
       "country_code": "DE",
@@ -45406,6 +46012,54 @@
       "editorial_notes": "Große Kreisstadt a správní centrum Landkreis Günzburg v Bayerisch-Schwaben. Římské kastell u dunajského přechodu a křižovatky cest nejpozději 77/78 n. l., osada Gontia, prosperující do první poloviny 5. století; archeologické nálezy a rozsáhlé pohřebiště. V pramenech znovu 1065; více než 500 let habsburské vlády v Předním Rakousku, správní a obchodní centrum a habsburská mincovna. Staré město s Marktplatz, Unteres Tor, Kuhturm, Schloss/Hofkirche, bývalým Piaristenkollegem a Frauenkirche (1736–1741), rokokovým dílem Dominika Zimmermanna, předchůdcem Wieskirche. LEGOLAND otevřen 17. 5. 2002; město rodinný turistický hub, Donauried a Dunajská cyklostezka. Map center historické tržiště/Unteres Tor 48.4558,10.2767 zoom 16. Hero Marktplatz, Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Günzburg, Günzburg Tourismus, city map 2022, Wikimedia Commons."
     },
     {
+      "id": "de-gummersbach",
+      "name": "Gummersbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gummersbach",
+      "source_file": "seo-pages/places/germany/gummersbach.js",
+      "coordinates": {
+        "lat": 51.0261,
+        "lon": 7.5647
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gummersbach",
+        "de": "Gummersbach",
+        "en": "Gummersbach",
+        "es": "Gummersbach",
+        "fr": "Gummersbach",
+        "it": "Gummersbach",
+        "nl": "Gummersbach"
+      },
+      "aliases": [
+        "Gummersbach",
+        "Gummersbach, Nordrhein-Westfalen",
+        "Gummersbach, Germany"
+      ],
+      "sources": [
+        "https://www.gummersbach.de/",
+        "https://www.stadtimpuls-gummersbach.de/",
+        "https://commons.wikimedia.org/wiki/File:Gummersbach.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Oberbergischer Kreis v Bergisches Land. Historické centrum s kostely a tržištěm, významné regionální centrum; průmyslová proměna spojená s textilním a kovozpracujícím průmyslem a areálem Steinmüller, který se po výrobním útlumu proměnil v městskou čtvrť s kulturními, veřejnými a obchodními funkcemi. Okolní krajinu tvoří lesnaté kopce, údolí a přehrady. Mapový bod 51.0261,7.5647 zoom 16. Hero fotografie Gummersbach.jpg, autor Microwar, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Gummersbach, Stadtimpuls Gummersbach a Wikimedia Commons."
+    },
+    {
       "id": "de-gunzenhausen",
       "name": "Gunzenhausen",
       "country_code": "DE",
@@ -45757,6 +46411,56 @@
       "editorial_notes": "Samostatná městská destinace a centrum Landkreis Heilbronn v Bádensku-Württembersku, globální discovery scope. Heilbronn je doložen roku 741; jméno odkazuje na pramen, kolem něhož vznikl franský královský dvorec. Rudolf I. udělil městu práva roku 1281; roku 1333 získalo privilegium upravovat tok Neckaru a zřídit přístav. Kilianskirche: nejstarší části ze 13. století, osmiboká věž Hanse Schweinera dokončena 1529, raně renesanční prvky; pozdně gotický oltář Hanse Seyfera. Rathaus: gotická stavba kolem 1417, renesanční fasáda z konce 16. století, astronomické hodiny z 1579/80; část radnice byla po zničení za druhé světové války obnovena 1950–1953. Käthchenhaus je gotický měšťanský dům ze 14. století, jméno získal podle dramatu Heinricha von Kleista. Město zničeno bombardováním 4. 12. 1944 a poválečně obnoveno. Reprezentativní bod: Marktplatz/Kilianskirche 49.1402,9.2186, zoom 17. Hero fotografie: Heilbronn Kilian Church 01082010.JPG, autor Zonk43, public domain dedication. Zdroje: Stadt Heilbronn Stadtgeschichte, Kilianskirche, Rathaus, Käthchenhaus; Germany Travel; Wikimedia Commons."
     },
     {
+      "id": "de-heinsberg",
+      "name": "Heinsberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/heinsberg",
+      "source_file": "seo-pages/places/germany/heinsberg.js",
+      "coordinates": {
+        "lat": 51.0632,
+        "lon": 6.0976
+      },
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heinsberg",
+        "de": "Heinsberg",
+        "en": "Heinsberg",
+        "es": "Heinsberg",
+        "fr": "Heinsberg",
+        "it": "Heinsberg",
+        "nl": "Heinsberg"
+      },
+      "aliases": [
+        "Heinsberg",
+        "Kreisstadt Heinsberg",
+        "Heinsberg am Niederrhein"
+      ],
+      "sources": [
+        "https://www.heinsberg.de/stadt-heinsberg/kultur-freizeit-tourismus/historischer-stadtrundgang/burg-und-kirchberg/",
+        "https://www.heinsberg.de/stadt-heinsberg/kultur-freizeit-tourismus/historischer-stadtrundgang/propsteikirche-sankt-gangolf/",
+        "https://www.heinsberg.de/stadt-heinsberg/kultur-freizeit-tourismus/historischer-stadtrundgang/propstei-torbogenhaus-und-haus-lennartz/",
+        "https://heinsberger-land.de/highlights/heinsberg/",
+        "https://www.niederrhein-tourismus.de/attraktion/st.-gangolfus-der-selfkantdom-probsteikirche-in-heinsberg-2aa9a386a7",
+        "https://commons.wikimedia.org/wiki/File:Burgbergplateau_Heinsberg.jpg"
+      ],
+      "editorial_notes": "Kreisstadt of Kreis Heinsberg in the Lower Rhine region near the Dutch border. Burg- und Kirchberg was the medieval seat of local lords from the 11th century; settlement and market developed under its protection, and Heinsberg is first documented as a town in 1255. Oda von Heinsberg founded a church on the hill around 1130; the present late Gothic St. Gangolf collegiate church preserves a 13th-century crypt, medieval choir stalls and the tomb of the last Lords of Heinsberg. Popular nickname Selfkantdom; new 38m spire inaugurated in 2003. Castle was converted into Jülich fortress in 1538, including casemates and powder tower; French forces demolished it in 1678. Hill park preserves ruins and bastion remnants. Torbogenhaus and Haus Lennartz from 15th/16th centuries house BEGAS HAUS museum and form a rare pre-industrial historic ensemble, nearly intact after WWII. Nearby Lago Laprello is recreation lake; Rur and Wurm floodplains, fields and mills make the district landscape. Hero image Burgbergplateau Heinsberg.jpg, showing palace remains from northeast, by Alupus, Wikimedia Commons, CC BY-SA 3.0. Map focus Burg- und Kirchberg 51.0632,6.0976 zoom 16. Landing page has seven localized SSR variants and a map deep link. Verified city official historic-tour pages, Heinsberger Land tourism and Niederrhein tourism sources."
+    },
+    {
       "id": "de-heppenheim",
       "name": "Heppenheim",
       "country_code": "DE",
@@ -45807,6 +46511,58 @@
         "https://commons.wikimedia.org/wiki/File:Heppenheim_Marktplatz.JPG"
       ],
       "editorial_notes": "Kreisstadt Landkreis Bergstraße, historické město na Hessische Bergstraße mezi Odenwaldem a Rýnskou nížinou, tradiční vinařské centrum. První písemná zmínka 755 v Lorscher Codex. Altstadt s hrázděným Großer Markt; Rathaus s kamenným přízemím 1551 a barokním hrázděním 1705/06, zvonkohra; St. Peter (Dom der Bergstraße) s původem církevního místa kolem 755 a stavbou 1900–1904; zbytky středověkého opevnění. Starkenburg založena 1065 na 295m Schlossbergu jako ochranný hrad majetku kláštera Lorsch. Weinbau, Bergsträßer Weinmarkt, jarní mandloňové květy; Laternenweg přes 150 Scherenschnitt motivů s hessenskými pověstmi. Mapový bod Großer Markt/Rathaus 49.6414,8.6449 zoom 17. Hero image Heppenheim Marktplatz.JPG, Marcus Schül / Marcus Raphael Bickel, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Heppenheim Altstadt, Tourismus, Stadtgeschichte, Starkenburg a Sehenswürdigkeiten; Wikimedia Commons soubor a licence."
+    },
+    {
+      "id": "de-herxheim-bei-landau-pfalz",
+      "name": "Herxheim bei Landau/Pfalz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/herxheim-bei-landau-pfalz",
+      "source_file": "seo-pages/places/germany/herxheim-bei-landau-pfalz.js",
+      "coordinates": {
+        "lat": 49.14642,
+        "lon": 8.21523
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herxheim bei Landau/Pfalz",
+        "de": "Herxheim bei Landau/Pfalz",
+        "en": "Herxheim bei Landau/Pfalz",
+        "es": "Herxheim bei Landau/Pfalz",
+        "fr": "Herxheim bei Landau/Pfalz",
+        "it": "Herxheim bei Landau/Pfalz",
+        "nl": "Herxheim bei Landau/Pfalz"
+      },
+      "aliases": [
+        "Herxheim bei Landau/Pfalz",
+        "Herxheim bei Landau",
+        "Herxheim",
+        "Herxheim, Südliche Weinstraße"
+      ],
+      "sources": [
+        "https://herxheim.suedlicheweinstrasse.de/",
+        "https://www.herxheim.de/kultur/museum/",
+        "https://www.pfalz.de/de/sehenswuerdigkeit/herxheim-mit-hayna",
+        "https://www.museumsportal-rlp.de/museen/museum-herxheim",
+        "https://www.rlp-tourismus.com/de/touren/kapellen-rundwanderweg-herxheim-bei/tour.html",
+        "https://commons.wikimedia.org/wiki/File:Kirche_Mari%C3%A4_Himmelfahrt_in_Herxheim_bei_Landau.jpg"
+      ],
+      "editorial_notes": "Größte Ortsgemeinde im Landkreis Südliche Weinstraße, Südpfälzer Kultur- und Tabakort nahe Landau. Museum Herxheim in einem historischen Tabakbauernhof präsentiert Alltagsgeschichte, Tabakanbau und außergewöhnliche Funde der Linearbandkeramik aus einem vor rund 7.000 Jahren genutzten Ritualplatz mit tausenden menschlichen Knochen; die Interpretation wird wissenschaftlich untersucht. Weitere lokale Merkmale: Fachwerkhäuser, Kirche Mariä Himmelfahrt, Villa Wieser mit Brunnen, Theater Chawwerusch, Tabakwiegehallen und Kapellenring mit acht Kapellen; Ortsteil Hayna erhielt 1983 Gold bei „Unser Dorf soll schöner werden“. Repräsentativer Kartenpunkt 49.14642, 8.21523 im Ortszentrum, Zoom 16. Hero-Foto Kirche Mariä Himmelfahrt, Johner, Wikimedia Commons, CC BY-SA 3.0. Quellen: herxheim.de, pfalz.de, Museumsportal Rheinland-Pfalz, rlp-tourismus.com, Wikimedia Commons. Eigenständige Ortsseite in sieben Sprachen, global discovery scope."
     },
     {
       "id": "de-herzogenaurach",
@@ -46030,6 +46786,57 @@
       "created_from": "seo_sequence_1803",
       "editorial_summary": "Hofheim am Taunus, district capital of Main-Taunus-Kreis in Hesse, sits between Frankfurt and Wiesbaden on the southern Taunus slopes. Its historic centre features the former town hall built in 1529, later given a half-timbered gable porch around 1900, and St Peter and Paul church. The Kapellenberg's Meisterturm, completed in 1929, has a 32 m viewing platform reached by 173 steps. Archaeological traces around Hochfeld reach back to the Palaeolithic, while the wooded landscape and views towards Frankfurt define the town's Taunus character.",
       "editorial_notes": "Hofheim am Taunus city landing page. Map focus on historic centre and St Peter and Paul: 50.0906, 8.4494, zoom 17. Official city history describes Palaeolithic settlement traces on Hochfeld, town hall built in 1529, church works beginning 1481, and Meisterturm rebuilt in steel and completed in 1929. Official excursion page states 173 steps and viewing platform at 32 m. Town seat of Main-Taunus-Kreis; global city destination, not a landmark child. Hero photo: Hofheim Taunus Stadt 5857.jpg, Jerry Fischer, Wikimedia Commons CC BY 3.0."
+    },
+    {
+      "id": "de-hohr-grenzhausen",
+      "name": "Höhr-Grenzhausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hohr-grenzhausen",
+      "source_file": "seo-pages/places/germany/hohr-grenzhausen.js",
+      "coordinates": {
+        "lat": 50.435,
+        "lon": 7.6711
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Höhr-Grenzhausen",
+        "de": "Höhr-Grenzhausen",
+        "en": "Höhr-Grenzhausen",
+        "es": "Höhr-Grenzhausen",
+        "fr": "Höhr-Grenzhausen",
+        "it": "Höhr-Grenzhausen",
+        "nl": "Höhr-Grenzhausen"
+      },
+      "aliases": [
+        "Höhr-Grenzhausen",
+        "Höhr-Grenzhausen, Westerwald",
+        "Kannenbäckerstadt"
+      ],
+      "sources": [
+        "https://www.hoehr-grenzhausen.de/themen-die-uns-bewegen/unesco-creative-city/",
+        "https://www.rlp-tourismus.com/en/experience/culture/stories/jugs-for-the-kings",
+        "https://www.keramikmuseum.de/das-museum/",
+        "https://www.kannenbaeckerland.de/keramik/",
+        "https://www.kannenbaeckerland.de/d/stelenrundwege/",
+        "https://commons.wikimedia.org/wiki/File:HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg"
+      ],
+      "editorial_notes": "Stadt im Westerwaldkreis und Zentrum des Kannenbäckerlandes, weithin bekannt für Westerwälder salzglasiertes Steinzeug, Keramikhandwerk und Ausbildung/Forschung. Tonvorkommen der Region prägten seit etwa 1600 die lokale Keramikproduktion; graublaues Steinzeug mit Salzglasur wurde zu einem charakteristischen Exportgut. Keramikmuseum Westerwald wurde 1976 gegründet und dokumentiert historische und zeitgenössische Keramik auf großer Ausstellungsfläche. Rundwege mit keramischen Stelen verbinden Werkstätten, Stadtbild und Kunst im öffentlichen Raum. 31. Oktober 2025 Aufnahme ins UNESCO Creative Cities Network als Creative City of Crafts and Folk Art, erste deutsche Handwerks-Kreativstadt und erste Kleinstadt im Netzwerk. Map center 50.4350, 7.6711, zoom 16, Keramikmuseum/innerstädtische Keramikroute. Hero photo Keramikmuseum Westerwald exterior, LigaDue, Wikimedia Commons, license verify file page. Seven locale global city destination."
     },
     {
       "id": "de-homberg-efze",
@@ -46453,6 +47260,58 @@
         "https://www.ingolstadt-tourismus.de/"
       ],
       "editorial_notes": "Historické statutární město na Dunaji v Horním Bavorsku; gotický Münster Zur Schönen Unserer Lieben Frau, středověké městské brány a pevnostní dědictví. Bavorská univerzita založena 1472; moderní průmyslová historie a automobilová výroba. Souřadnice historického centra 48.7636,11.4250 zoom 16. Fotografie vynechána do ověření konkrétního souboru, autora a licence."
+    },
+    {
+      "id": "de-julich",
+      "name": "Jülich",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/julich",
+      "source_file": "seo-pages/places/germany/julich.js",
+      "coordinates": {
+        "lat": 50.9225,
+        "lon": 6.3594
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jülich",
+        "de": "Jülich",
+        "en": "Jülich",
+        "es": "Jülich",
+        "fr": "Jülich",
+        "it": "Jülich",
+        "nl": "Jülich"
+      },
+      "aliases": [
+        "Jülich",
+        "Juelich",
+        "Juliacum",
+        "Renaissancefestungsstadt Jülich"
+      ],
+      "sources": [
+        "https://www.juelich.de/geschichte",
+        "https://www.juelich.de/zitadelle",
+        "https://www.juelich.de/renaissancestadt",
+        "https://www.juelich.de/napoleonischerbrueckenkopf",
+        "https://www.kreis-dueren.de/kreis-dueren-entdecken/gemeinden/gemeinden/juelich",
+        "https://commons.wikimedia.org/wiki/File:Zitadelle_J%C3%BClich_Palazzo.jpg"
+      ],
+      "editorial_notes": "Kreis Düren, NRW; Stadt mit römischem Ursprung Iuliacum an strategischem Rurübergang. Nach Stadtbrand 1547 unter Herzog Wilhelm V. von Alessandro Pasqualini als Renaissance-Idealstadt mit fünfeckiger Befestigung und Zitadelle/palazzo in fortezza neu geplant. Citadel gut erhalten, heute Museum und Gymnasium. Französischer/napoleonischer Brückenkopf am Rur, Festungsstatus 1860 aufgehoben. Innenstadt 1944 schwer zerstört, Wiederaufbau folgte historischem Plan. Brückenkopfpark aus Landesgartenschau 1998, moderner Forschungsstandort Forschungszentrum Jülich und DLR. Map center 50.9225,6.3594 zoom 16. Hero photo Zitadelle Jülich Palazzo, Johan Bakker, CC BY-SA 4.0."
     },
     {
       "id": "de-kaiserburg-nuernberg",
@@ -47471,6 +48330,49 @@
       "created_from": "city_landing_page"
     },
     {
+      "id": "de-konz",
+      "name": "Konz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/konz",
+      "source_file": "seo-pages/places/germany/konz.js",
+      "coordinates": {
+        "lat": 49.7008,
+        "lon": 6.5753
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Konz",
+        "de": "Konz",
+        "en": "Konz",
+        "es": "Konz",
+        "fr": "Konz",
+        "it": "Konz",
+        "nl": "Konz"
+      },
+      "aliases": [
+        "Konz",
+        "Contionacum",
+        "Konz, Germany"
+      ],
+      "editorial_notes": "Samostatné město v Landkreis Trier-Saarburg na soutoku Saaru a Mosely, cca 8 km od Trieru. V antice Contionacum; pozdně antická císařská letní rezidence a doložené edikty Valentiniana I. z léta 371. Zajímavosti: soutok Saaru a Mosely, zbytky římského paláce u St. Nikolaus, Roscheider Hof a železniční dědictví. Mapový bod centra 49.7008, 6.5753, zoom 16. Fotografie soutoku Saar-Mosel, autor Saar-Obermosel, CC BY-SA 4.0."
+    },
+    {
       "id": "de-korbach",
       "name": "Korbach",
       "country_code": "DE",
@@ -47956,6 +48858,57 @@
       "created_from": "SEO_SEQUENCE.md item 1371; seven-language memorial landing page"
     },
     {
+      "id": "de-lahnstein",
+      "name": "Lahnstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lahnstein",
+      "source_file": "seo-pages/places/germany/lahnstein.js",
+      "coordinates": {
+        "lat": 50.30962,
+        "lon": 7.59285
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lahnstein",
+        "de": "Lahnstein",
+        "en": "Lahnstein",
+        "es": "Lahnstein",
+        "fr": "Lahnstein",
+        "it": "Lahnstein",
+        "nl": "Lahnstein"
+      },
+      "aliases": [
+        "Lahnstein, Germany",
+        "Lahnstein am Rhein",
+        "Oberlahnstein",
+        "Niederlahnstein"
+      ],
+      "sources": [
+        "https://www.lahnstein.de/aktuelles/pressemeldungen/2025/januar/vor-1125-jahren-wurde-lahnstein-erstmals-erwaehnt/",
+        "https://www.lahnstein.de/aktuelles/pressemeldungen/2025/april/burg-lahneck-startet-in-die-neue-saison/",
+        "https://www.lahnstein.de/aktuelles/pressemeldungen/2024/november/vor-475-jahren-wird-letztmals-der-roemische-burgus-an-der-lahnmuendung-erwaehnt/",
+        "https://commons.wikimedia.org/wiki/File:Lahnstein,_die_Burg_Lahneck.jpg"
+      ],
+      "editorial_notes": "Stadt am Zusammenfluss der Lahn in den Rhein, größte Stadt im Rhein-Lahn-Kreis. Oberlahnstein erstmals um 900 als Logenstein erwähnt, Stadtrechte am 9. Januar 1324; Niederlahnstein entwickelte sich an der Lahnmündung. Burg Lahneck um 1245 durch Mainzer Erzbischöfe zum Schutz der Lahnmündung errichtet. Weitere charakteristische Ziele: Salhofplatz, Hexenturm, Johanniskirche, Schloss Martinsburg und Lahnpromenade. Die heutigen Stadtteile Ober- und Niederlahnstein wurden 1969 vereinigt. Repräsentativer Punkt 50.30962, 7.59285 am historischen Stadtzentrum; Zoom 16. Hero-Foto Burg Lahneck, Dguendel, Wikimedia Commons, CC BY 3.0. Eigenständige Stadt-Landingpage in sieben Sprachen, global discovery scope.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "de-lahr-schwarzwald",
       "name": "Lahr/Schwarzwald",
       "country_code": "DE",
@@ -48064,6 +49017,58 @@
         "https://commons.wikimedia.org/wiki/File:Landau-Stadtpfarrkirche-Maria-Himmelfahrt-Ansicht-von-Weiherbr%C3%BCnnl.jpg"
       ],
       "editorial_notes": "Historische městská destinace v Dolním Bavorsku na Isaru, založená roku 1224 bavorským vévodou Ludvíkem Kelheimským. Horní staré město leží asi 50 m nad řekou a zachovává wittelsbašský uliční kříž Hauptstraße–Marienplatz a Oberer Stadtplatz–Ludwigstraße. Dominantou je barokní Stadtpfarrkirche St. Mariä Himmelfahrt, stavěná 1713–1726 a vysvěcená 1726; vedle ní Kastenhof, historický vévodský správní objekt a sýpka, dnes kulturní dům se Steinzeitmuseum. Landau bylo těžce poničeno roku 1743 během války o rakouské dědictví. Reprezentativní bod historického centra 48.6728,12.6932, zoom 16. Hero photo: Landau-Stadtpfarrkirche-Maria-Himmelfahrt-Ansicht-von-Weiherbrünnl.jpg, Elcom.stadler, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Landau an der Isar official city history, town portrait and attractions; Wikimedia Commons."
+    },
+    {
+      "id": "de-landau-in-der-pfalz",
+      "name": "Landau in der Pfalz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/landau-in-der-pfalz",
+      "source_file": "seo-pages/places/germany/landau-in-der-pfalz.js",
+      "coordinates": {
+        "lat": 49.19828,
+        "lon": 8.1123
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Landau in der der Pfalz",
+        "de": "Landau in der Pfalz",
+        "en": "Landau in der Pfalz",
+        "es": "Landau in der Pfalz",
+        "fr": "Landau in der Pfalz",
+        "it": "Landau in der Pfalz",
+        "nl": "Landau in der Pfalz"
+      },
+      "aliases": [
+        "Landau in der Pfalz",
+        "Landau, Rheinland-Pfalz",
+        "Landau Germany",
+        "Landau an der Deutschen Weinstraße"
+      ],
+      "sources": [
+        "https://www.visitlandau.de/landau/sehenswuerdigkeiten/rathausplatz/poi.html",
+        "https://www.rlp-tourismus.com/de/touren/route-vauban-landau/tour.html",
+        "https://www.visitlandau.de/landau/sehenswuerdigkeiten/deutsches-tor/poi.html",
+        "https://www.visitlandau.de/historischer-stadtrundgang",
+        "https://www.pfalz.de/de/urlaub-in-landau",
+        "https://commons.wikimedia.org/wiki/File:Landau-Rathausplatz-12-Nordostecke-2025-gje.jpg"
+      ],
+      "editorial_notes": "Kreisfreie Stadt im Süden von Rheinland-Pfalz und Verwaltungssitz des Landkreises Südliche Weinstraße, an der südlichen Deutschen Weinstraße zwischen Vorderpfalz und Pfälzerwald. Vauban-Festung ab 1688 für Ludwig XIV. erbaut, nach 1872 weitgehend geschleift; erhaltene Teile, Glacis und Anlagen entlang der 7,6 km langen Route Vauban. Rathausplatz nach Stadtbrand 1689 als Waffen- und Paradeplatz angelegt; heutiges Stadtzentrum mit Rathaus, Altem Kaufhaus, Böckingschem Haus und Reiterdenkmal Luitpold (1892). Deutsches Tor als nordöstlicher Zugang, Französisches Tor im Süden; gotische Stiftskirche, Jugendstil-Festhalle, Universität und acht Weinbau-Stadtteile. Repräsentativer Kartenpunkt 49.19828, 8.11230 Rathausplatz, Zoom 16. Hero-Foto Rathausplatz, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Quellen: visitlandau.de, rlp-tourismus.com, pfalz.de, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     },
     {
       "id": "de-landsberg-am-lech",
@@ -48862,6 +49867,58 @@
       "editorial_notes": "Samostatná globální městská destinace a Kreisstadt Landkreis Ludwigsburg v Bádensko-Württembersku. Město vznikalo jako plánovaná barokní rezidenční osada vévody Eberharda Ludwiga. Základní kámen loveckého zámku na Erlachhofu byl položen 7. 5. 1704; vévoda vyzval osadníky roku 1709, roku 1715 se rozhodl přenést dvůr ze Stuttgartu a Ludwigsburg získal městská práva roku 1718. Residenzschloss vznikal do roku 1733, zahrnuje 18 stavebních částí a více než 450 místností; dochoval vrstvy baroka, rokoka a klasicismu. Architekti: Johann Friedrich Nette a Donato Giuseppe Frisoni. Barokní městský plán je čitelný v širokých pravoúhlých ulicích a arkádovém Marktplatz; zahradní celek Blühendes Barock a menší Schloss Favorite doplňují rezidenční areál. Reprezentativní mapový bod: nádvoří Residenzschloss 48.8975,9.1919, zoom 17. Hero fotografie: Residenz Schloss Ludwigsburg.jpg, autor ArminBredel, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Ludwigsburg Geschichte; Staatliche Schlösser und Gärten Baden-Württemberg – Palace/Buildings; Visit Ludwigsburg; Wikimedia Commons."
     },
     {
+      "id": "de-ludwigshafen-am-rhein",
+      "name": "Ludwigshafen am Rhein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ludwigshafen-am-rhein",
+      "source_file": "seo-pages/places/germany/ludwigshafen-am-rhein.js",
+      "coordinates": {
+        "lat": 49.48121,
+        "lon": 8.44519
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ludwigshafen nad Rýnem",
+        "de": "Ludwigshafen am Rhein",
+        "en": "Ludwigshafen am Rhine",
+        "es": "Ludwigshafen am Rin",
+        "fr": "Ludwigshafen-sur-le-Rhin",
+        "it": "Ludwigshafen sul Reno",
+        "nl": "Ludwigshafen aan de Rijn"
+      },
+      "aliases": [
+        "Ludwigshafen am Rhein",
+        "Ludwigshafen",
+        "Ludwigshafen, Germany",
+        "Ludwigshafen, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.ludwigshafen.de/",
+        "https://www.germany.travel/en/cities-culture/ludwigshafen.html",
+        "https://www.hwg-lu.de/international/exchange-students-from-partner-institutions/before-mobility/about-ludwigshafen-am-rhein",
+        "https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/stadtmuseum-ludwigshafen",
+        "https://commons.wikimedia.org/wiki/File:Berliner_Platz_in_Ludwigshafen.jpg"
+      ],
+      "editorial_notes": "Mladé samostatné město na levém břehu Rýna naproti Mannheimu, správní sídlo Rhein-Pfalz-Kreis. Historie navazuje na předmostí Rheinschanze; území získalo název Ludwigshafen roku 1843, samostatnost 1853 a městská práva 1859. Založení BASF v roce 1865 zásadně ovlivnilo průmyslový růst. Kulturní charakter reprezentuje Wilhelm-Hack-Museum s kolekcí moderního umění a keramickou fasádou podle Joana Miróa, Max Billova Endlose Treppe, Ebertpark, Parkinsel, promenáda Rýna a stará čtvrť Hemshof. Reprezentativní bod 49.48121,8.44519; mapový výřez zoom 15 pro centrální oblast a říční nábřeží. Hero foto Berliner Platz, Immanuel Giel, Wikimedia Commons, CC0 1.0. Discovery scope global.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "de-luisenburg-felsenlabyrinth",
       "name": "Luisenburg-Felsenlabyrinth",
       "country_code": "DE",
@@ -49353,6 +50410,57 @@
       "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Ostallgäu. Reprezentativní bod historického centra u bývalého knížecího biskupského zámku a St. Martin: 47.7784,10.6176, map zoom 16. Město vzniklo ze staršího Oberdorfu; Marktrecht 1453. Zámek přestavěn barokně 1722 jako letní rezidence a lovecký zámek augsburských knížecích biskupů. Stavba St. Martin zahájena 1732. Kurfürstenallee založena posledním knížecím biskupem Clemensem Wenzeslausem kolem 1780, téměř 2 km lipová alej. Železnice 1876; Fendt první traktory 1930; městský status 1953. Hero photo: Panorama Allee 2011.jpg, BreTho, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Touristik Marktoberdorf Stadtgeschichte; Marktoberdorf Stadtportal; Schlosspark Ostallgäu; Wikimedia Commons. Global nearest-eight scope."
     },
     {
+      "id": "de-mechernich",
+      "name": "Mechernich",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mechernich",
+      "source_file": "seo-pages/places/germany/mechernich.js",
+      "coordinates": {
+        "lat": 50.591,
+        "lon": 6.65255
+      },
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mechernich",
+        "de": "Mechernich",
+        "en": "Mechernich",
+        "es": "Mechernich",
+        "fr": "Mechernich",
+        "it": "Mechernich",
+        "nl": "Mechernich"
+      },
+      "aliases": [
+        "Mechernich",
+        "Mechernich in der Nordeifel",
+        "Stadt Mechernich"
+      ],
+      "sources": [
+        "https://www.mechernich.de/tourismus-und-freizeit",
+        "https://www.mechernich.de/tourismus-und-freizeit/erlebenswert/lvr-freilichtmuseum-kommern",
+        "https://www.mechernich.de/tourismus-und-freizeit/sehenswert/kirchen-kapellen-schloesser-burgen/burg-satzvey",
+        "https://www.burgsatzvey.de/burg-satzvey/historie/",
+        "https://www.bergbaumuseum-mechernich.de/ueber-uns/das-bergbaumuseum",
+        "https://www.naturpark-eifel.de/de/naturpark-erleben/Naturerlebniszentren/detail/Besucherbergwerk-Mechernich-23G/",
+        "https://commons.wikimedia.org/wiki/File:Burg_Satzvey_(Mechernich).jpg"
+      ],
+      "editorial_notes": "Kreisstadt? Mechernich is a town in Kreis Euskirchen, NRW, with 44 Ortsteile; official city site describes its tourism profile and Nordeifel setting. Historic industrial identity: lead/zinc ore mining; Grube Günnersdorf mine visitor museum explains mining history, underground work and wartime shelter/hospital use; mining in region ended 1957. Kommern historic village and LVR open-air museum display rural life in Rhineland 15th–19th centuries, about 75 buildings. Burg Satzvey, moated castle in city territory, first documented as Satzvey in 1368; castle complex built 1396–1406 on island in Veybach pond, later remodelled around 1880; historic knight festivals and year-round cultural events. Representative map focus Mechernich town center/station 50.5910,6.65255 zoom 15. Hero photo Burg Satzvey (Mechernich).jpg by Dguendel, Wikimedia Commons, CC BY 4.0. Verified official city tourism, LVR, mine museum, castle history and Naturpark Eifel sources."
+    },
+    {
       "id": "de-memmingen",
       "name": "Memmingen",
       "country_code": "DE",
@@ -49711,6 +50819,48 @@
         "https://commons.wikimedia.org/wiki/File:MiWald_Neunerhaus.jpg"
       ],
       "editorial_notes": "Historické alpské městečko v údolí Isaru v Horním Bavorsku, na staré obchodní cestě přes Alpy, poprvé písemně doložené před více než 900 lety. Bozeńský trh sem v letech 1487–1679 přilákal benátské obchodníky a přinesl rozkvět. Houslař Matthias Klotz se vyučil v Padově a vrátil se roku 1684; jeho tradice dala Mittenwaldu mezinárodní renomé ve výrobě smyčcových nástrojů. Geigenbaumuseum vystavuje přibližně 200 houslí a dalších strunných nástrojů. Obermarkt a historické domy zdobí Lüftlmalerei s biblickými, řemeslnými a tržními motivy; významnou dominantu tvoří barokní kostel St. Peter und Paul. V okolí Karwendel, Kranzberg, Dammkar, Lautersee a Ferchensee. Mapový bod Obermarkt 47.4424, 11.2611, zoom 16. Hero fotografie Neunerhaus Obermarkt 24, autor Bbb, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Alpenwelt Karwendel – Ortsgeschichte, Mittenwald, Geigenbaumuseum; Wikimedia Commons."
+    },
+    {
+      "id": "de-montabaur",
+      "name": "Montabaur",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/montabaur",
+      "source_file": "seo-pages/places/germany/montabaur.js",
+      "coordinates": {
+        "lat": 50.439,
+        "lon": 7.827
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montabaur",
+        "de": "Montabaur",
+        "en": "Montabaur",
+        "es": "Montabaur",
+        "fr": "Montabaur",
+        "it": "Montabaur",
+        "nl": "Montabaur"
+      },
+      "aliases": [
+        "Montabaur",
+        "Montabaur, Westerwald"
+      ],
+      "description": "Kreisstadt des Westerwaldkreises mit gelbem Barockschloss, historischer Fachwerkaltstadt und regionaler Verkehrsbedeutung. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     },
     {
       "id": "de-mosbach",
@@ -50181,6 +51331,54 @@
         "https://commons.wikimedia.org/wiki/File:Obermarkt_8_Murnau.jpg"
       ],
       "editorial_notes": "Historická tržní obec v Horním Bavorsku, poprvé písemně doložená kolem roku 1150 na cestě mezi Weilheimem a Mittenwaldem. Roku 1332 ji Ludvík Bavorský předal klášteru Ettal; klášterní vrchnost zde trvala do sekularizace 1803. Mezi lety 1619 a 1851 městečko téměř celé čtyřikrát vyhořelo. Architekt Emanuel von Seidl kolem roku 1900 vtiskl Obermarkt a okolí barevné fasády a vilovou podobu. Gabriele Münterová koupila dům v roce 1909 a často zde pobývala s Wassilym Kandinským; dům se stal místem setkávání umělců Der Blaue Reiter. Dnes připomíná tuto historii Münter-Haus a Schlossmuseum. Staffelsee má sedm ostrovů; okolní Murnauer Moos je rozsáhlou mokřadní krajinou. Mapový bod Obermarkt 47.6807, 11.2019, zoom 16. Hero fotografie Obermarkt 8 Murnau.jpg, Ricardalovesmonuments, Wikimedia Commons, CC BY 4.0. Zdroje: Tourismus Murnau – Geschichte, Münter-Haus, Staffelsee; Das Blaue Land; Wikimedia Commons."
+    },
+    {
+      "id": "de-mutterstadt",
+      "name": "Mutterstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mutterstadt",
+      "source_file": "seo-pages/places/germany/mutterstadt.js",
+      "coordinates": {
+        "lat": 49.4427,
+        "lon": 8.3561
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mutterstadt",
+        "de": "Mutterstadt",
+        "en": "Mutterstadt",
+        "es": "Mutterstadt",
+        "fr": "Mutterstadt",
+        "it": "Mutterstadt",
+        "nl": "Mutterstadt"
+      },
+      "aliases": [
+        "Mutterstadt",
+        "Mutterstadt, Rheinland-Pfalz",
+        "Mutterstadt, Germany"
+      ],
+      "sources": [
+        "https://www.mutterstadt.de/rathaus-gemeinde/gemeindeverwaltung/historie-landschaft-und-motive/mutterstadt-geschichte-und-zukunft/",
+        "https://www.mutterstadt.de/rathaus-gemeinde/gemeindeverwaltung/historie-landschaft-und-motive/1-250-jahre-mutterstadt/",
+        "https://commons.wikimedia.org/wiki/File:Mutterstadt_Wasserturm_in_der_Morgensonne_von_S%C3%BCdost.JPG"
+      ],
+      "editorial_notes": "Samostatná obec Rhein-Pfalz-Kreis ve Vorderpfalz, v metropolitním regionu Rhein-Neckar. První písemná zmínka 767 jako „mutherstather marca“ v Lorscher Codex; archeologie dokládá hallstattské osídlení a raně římské vojenské stanoviště, v okolí vedla římská cesta Strasbourg–Mainz. Historická radnice z 1738, protestantská věž z 1517 a barokní kostel rozšířený podle F. W. Rabaliattiho. Obec je zemědělským centrem, sídlí zde Pfalzmarkt; výraznou dominantu tvoří vodárenská věž z 1932, přibližně 52,65 m vysoká. Reprezentativní mapový bod historického centra: 49.4427, 8.3561, zoom 16. Hero fotografie: Mutterstadt Wasserturm in der Morgensonne von Südost.JPG, Oliver Orschiedt, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální obecní historie a jubilejní přehled, Wikimedia Commons."
     },
     {
       "id": "de-nabburg",
@@ -50745,6 +51943,56 @@
         "https://commons.wikimedia.org/wiki/File:Neustadt_a_d_Waldnaab_(Stadtpanorama).jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, okresní město v Horní Falci na okraji přírodního parku Nördlicher Oberpfälzer Wald. První písemná zmínka 1218; osídlení je doloženo už kolem 1150. Od 16. století rezidenční sídlo Lobkowiczů; v letech 1641–1808 rezidenční město. Starý pozdně gotický zámek a nedokončený Nový zámek zahájený roku 1698/1700 tvoří oválný Stadtplatz; oba dnes slouží okresní správě. Barokní kostel sv. Jiří, městské muzeum s historií sklářství; tři sklárny založené 1890–1905 a významné evropské centrum sklářské výroby ve 20. století. Bockl-Radweg 52 km po bývalé železniční trati; Goldsteig a vstup do Nördlicher Oberpfälzer Wald. Reprezentativní bod 49.73090,12.17260, historický Stadtplatz, zoom 16. Hero fotografie panorama Neustadt an der Waldnaab, Richard Huber, Wikimedia Commons CC BY-SA 3.0. Zdroje: městský oficiální portál, Oberpfälzer Wald, Literaturportal Bayern, Ostbayern Tourismus, Wikimedia Commons. Samostatná městská landing page v sedmi jazycích, global discovery scope."
+    },
+    {
+      "id": "de-neustadt-an-der-weinstrasse",
+      "name": "Neustadt an der Weinstraße",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neustadt-an-der-weinstrasse",
+      "source_file": "seo-pages/places/germany/neustadt-an-der-weinstrasse.js",
+      "coordinates": {
+        "lat": 49.353756,
+        "lon": 8.136163
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neustadt an der Weinstraße",
+        "de": "Neustadt an der Weinstraße",
+        "en": "Neustadt an der Weinstraße",
+        "es": "Neustadt an der Weinstraße",
+        "fr": "Neustadt an der Weinstraße",
+        "it": "Neustadt an der Weinstraße",
+        "nl": "Neustadt an der Weinstraße"
+      },
+      "aliases": [
+        "Neustadt an der Weinstraße",
+        "Neustadt an der Weinstrasse",
+        "Neustadt an der Weinstraße, Germany",
+        "Neustadt, Pfalz"
+      ],
+      "sources": [
+        "https://www.neustadt.eu/de/tourismus/altstadt",
+        "https://www.neustadt.eu/Stadtleben-Kultur-Tourismus/Erleben-Entdecken/Weind%C3%B6rfer/Hambach/Das-Hambacher-Schloss-/",
+        "https://www.neustadt.eu/Stadtleben-Kultur-Tourismus/Erleben-Entdecken/Weind%C3%B6rfer/Hambach/",
+        "https://commons.wikimedia.org/wiki/File:20201011Stiftskirche_Neustadt1.jpg"
+      ],
+      "editorial_notes": "Kreisfreie Stadt im Herzen der Pfalz, Deutsche Weinstraße, Tor zum UNESCO-Biosphärenreservat Pfälzerwald; historische Altstadt mit Fachwerk, Marktplatz, Marktbrunnen, Scheffelhaus, gotischer Stiftskirche mit ungleichen Türmen. Kurfürst Ruprecht I. stiftete Stiftskirche 1356, Baubeginn 1368. Neustadt umfasst neun Weindörfer. Hambacher Schloss: mittelalterliche Kestenburg, Hambacher Fest 27. Mai 1832, Forderungen nach Bürgerrechten, Pressefreiheit und nationaler Einheit, schwarz-rot-goldene Flagge als Demokratiezeichen. Weinlesefest und Weinkultur. Map center Stiftskirche/Marktplatz 49.353756, 8.136163 zoom 17. Hero photo 20201011Stiftskirche Neustadt1.jpg, AnRo0002, Wikimedia Commons, CC0 1.0. Quellen Stadt Neustadt, Hambacher Schloss, Wikimedia Commons."
     },
     {
       "id": "de-neustadt-wied",
@@ -51404,6 +52652,58 @@
       "editorial_notes": "Samostatná památková landing page v lokálním landmark clusteru města München; nepatří do globální evropské městské sítě. Olympiapark vznikl na Oberwiesenfeldu pro letní olympijské hry 1972; část území byla po druhé světové válce využívána jako skládka válečných trosek. Behnisch & Partner navrhli sportoviště zasazená do terénních prohlubní; Frei Otto a další odborníci vytvořili ikonickou kabelovou střechu s akrylátovými panely, která propojuje stadion, olympijskou halu a plaveckou halu. Krajinný koncept Günthera Grzimeka zahrnuje jezero, louky, cesty a Olympiaberg. Olympiastadion je od září 2025 uzavřen kvůli rekonstrukci; oficiální informace aktuálně uvádí práce do 2029. Reprezentativní bod 48.1765,11.5512. Foto: Tiia Monto, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Olympiapark official, Stadt München, Munich tourism, Wikimedia Commons."
     },
     {
+      "id": "de-osthofen",
+      "name": "Osthofen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/osthofen",
+      "source_file": "seo-pages/places/germany/osthofen.js",
+      "coordinates": {
+        "lat": 49.70205,
+        "lon": 8.31873
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Osthofen",
+        "de": "Osthofen",
+        "en": "Osthofen",
+        "es": "Osthofen",
+        "fr": "Osthofen",
+        "it": "Osthofen",
+        "nl": "Osthofen"
+      },
+      "aliases": [
+        "Osthofen",
+        "Osthofen, Germany",
+        "Osthofen, Rheinhessen",
+        "Weinstadt Osthofen"
+      ],
+      "sources": [
+        "https://www.osthofen.de/leben-in-osthofen/stadtportrait/geschichte",
+        "https://www.osthofen.de/kultur-und-tourismus/kultur-events/osthofen-entdecken",
+        "https://www.rheinhessen.de/staedte-entdecken/osthofen",
+        "https://www.rheinhessen.de/poi/gedenkstaette-kz-osthofen",
+        "https://www.osthofen.de/kultur-und-tourismus/wein-kulinarik/weinerlebnis",
+        "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Osthofen.jpeg"
+      ],
+      "editorial_notes": "Stadt im Landkreis Alzey-Worms und Verwaltungssitz der Verbandsgemeinde Wonnegau. Erste urkundliche Erwähnung 784 im Lorscher Codex als Ostova; fränkisch-merowingische Remigiuskapelle/bergkirchliche Ursprünge, Goldberg, historische Bergkirche mit romanischen und barocken Elementen und Katharinenkapelle. Ortskern mit Fachwerk, historischem Rathaus, Kleine Kirche, alten Mühlen am Seebach und Schill-Mälzerei. Weinbauort im Wonnegau; RheinTerrassenWeg, Weinbergstürme und Miniaturburg Leckzapfen. 1933–1934 befand sich in einer stillgelegten Papierfabrik ein frühes NS-Konzentrationslager; heutige Gedenkstätte NS-Dokumentationszentrum Rheinland-Pfalz. Repräsentativer Map-Punkt Bergkirche/Altstadt 49.70205,8.31873, zoom 17. Hero photo Blick über Osthofen.jpeg, Peter Schill, Wikimedia Commons, CC BY-SA 3.0 DE. Quellen: Stadt Osthofen, Rheinhessen Touristik, Gedenkstätte KZ Osthofen, Wikimedia Commons."
+    },
+    {
       "id": "de-partnachklamm",
       "name": "Partnachklamm",
       "country_code": "DE",
@@ -51753,6 +53053,57 @@
       ],
       "created_from": "seo_sequence_1751",
       "editorial_notes": "Samostatná významná městská destinace na soutoku Enz, Nagold a Würm, s římskou osadou Portus doloženou od 1. století n. l. Pforzheim se stal bádenskou rezidenční a obchodní lokalitou; šperkařská a hodinářská průmyslová tradice začala roku 1767 manufakturou markraběte Karla Fridricha. Město známé jako Goldstadt – Zlaté město – má Schmuckmuseum v Reuchlinhausu s přibližně 2 000 exponáty šperkařského umění z pěti tisíciletí. Spojeno s humanistou Johannesem Reuchlinem, obnovou po zničení v únoru 1945 a severním Schwarzwaldem; výchozí bod dálkových stezek Westweg, Mittelweg a Ostweg. Reprezentativní mapový bod historického centra/Schlosskirche St. Michael: 48.8925, 8.7030, zoom 16. Hero fotografie: Pforzheim church.jpg, Michael Hild, Wikimedia Commons, CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg. Zdroje: https://www.visit-pforzheim.de/kultur-und-museen/geschichte ; https://www.visit-pforzheim.de/schmuck-und-design ; https://www.schmuckmuseum.de/en/index.html ; https://www.pforzheim.de/en/tourism.html ; https://commons.wikimedia.org/wiki/File:Pforzheim_church.jpg."
+    },
+    {
+      "id": "de-pirmasens",
+      "name": "Pirmasens",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/pirmasens",
+      "source_file": "seo-pages/places/germany/pirmasens.js",
+      "coordinates": {
+        "lat": 49.2017,
+        "lon": 7.6053
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pirmasens",
+        "de": "Pirmasens",
+        "en": "Pirmasens",
+        "es": "Pirmasens",
+        "fr": "Pirmasens",
+        "it": "Pirmasens",
+        "nl": "Pirmasens"
+      },
+      "aliases": [
+        "Pirmasens",
+        "Pirmasens, Südwestpfalz",
+        "Pirmasens, Rhineland-Palatinate",
+        "Schuhstadt Pirmasens"
+      ],
+      "sources": [
+        "https://www.pirmasens.de/tourismus/",
+        "https://www.pirmasens.de/tourismus/zu-gast-in-pirmasens/stadtgeschichte/",
+        "https://www.pirmasens.de/tourismus/zu-gast-in-pirmasens/sehenswuerdigkeiten/",
+        "https://dynamikum.de/region/?lang=en",
+        "https://commons.wikimedia.org/wiki/File:Pirmasens-Rheinberger-02-gje.jpg"
+      ],
+      "editorial_notes": "Kreisfreie Stadt und Zentrum der Südwestpfalz auf sieben Hügeln am Rand des Pfälzerwalds. Erstbeleg um 850 als pirminiseusna; Landgraf Ludwig IX. machte den Ort zur Garnison und 1763 zur Residenzstadt. Nach Ende der Garnison entwickelten Schuhherstellung und Handel den Ort zur deutschen Schuhmetropole; heute weiter Schuhkompetenz, Deutsche Schuhfachschule und ISC. Sehenswürdigkeiten: Exerzierplatz, Schlossplatz mit Schlossbrunnen und Treppen, St. Pirminius, Forum Alte Post mit Bürkel-Galerie und Hugo-Ball-Kabinett, Altes Rathaus/Stadtmuseum, Schusterbrunnen, ehemaliges Rheinberger-Schuhfabrikgebäude mit Dynamikum Science Center und Strecktalpark. Repräsentativer Kartenpunkt 49.2017, 7.6053 Exerzierplatz/Innenstadt, Zoom 16. Hero-Foto Rheinberger-Gebäude, Gerd Eichmann, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Pirmasens, Dynamikum, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     },
     {
       "id": "de-plassenburg-kulmbach",
@@ -52665,6 +54016,55 @@
       "editorial_notes": "Samostatná globální městská destinace, druhá největší obec Landkreis Lörrach s 34 tisíci obyvateli, na německém břehu Hochrheinu v trojzemí Německa, Švýcarska a Francie. Dnešní centrum bylo před 1800 převážně zemědělskou krajinou; železnice Basel–Säckingen otevřela v roce 1856 zastávku Bei Rheinfelden. Průkopnická evropská říční vodní elektrárna byla dokončena a uvedena do provozu 1898, přilákala průmysl a pracovníky z Evropy. Městská práva 17. 10. 1922, jméno Rheinfelden (Baden); historické Nollingen se stalo součástí města. Starý most propojuje obě Rheinfelden přes hranici. Zajímavosti: Haus Salmegg, výstavní pavilon Kraftwerk 1898, Schloss Beuggen, Wasserturm, římské pozůstatky v Nollingen a Tschamberhöhle s přístupnými více než 500 m chodeb a vodopádem do 5 m (prohlídky/rezervace). Mapový bod starý most/centrum 47.5557,7.7890, zoom 16. Hero fotografie starý most a městská stéla, Latschari, Wikimedia Commons CC BY-SA 3.0. Zdroje: oficiální Stadt Rheinfelden, Tourismus Rheinfelden a Wikimedia Commons."
     },
     {
+      "id": "de-rodalben",
+      "name": "Rodalben",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rodalben",
+      "source_file": "seo-pages/places/germany/rodalben.js",
+      "coordinates": {
+        "lat": 49.2369,
+        "lon": 7.6393
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rodalben",
+        "de": "Rodalben",
+        "en": "Rodalben",
+        "es": "Rodalben",
+        "fr": "Rodalben",
+        "it": "Rodalben",
+        "nl": "Rodalben"
+      },
+      "aliases": [
+        "Rodalben",
+        "Rodalben, Rheinland-Pfalz",
+        "Rodalben, Südwestpfalz"
+      ],
+      "sources": [
+        "https://www.rodalben.de/vg_rodalben/Ortsgemeinden/Rodalben/",
+        "https://www.rlp-tourismus.com/de/touren/rodalber-felsenwanderweg/tour.html",
+        "https://www.pfalz.de/touren/baerenhoehlentour-rodalben/tour.html",
+        "https://commons.wikimedia.org/wiki/File:Rodalben-Bruderfelsen-06-2017-gje.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Rodalben v Landkreis Südwestpfalz, Rheinland-Pfalz, s globálním discovery scope. Leží v údolí Rodalb v Naturpark Pfälzerwald. Hlavním turistickým tématem je přibližně 44 km dlouhý Rodalber Felsenwanderweg, certifikovaný Qualitätsweg Wanderbares Deutschland; v soutěži Deutschlands Schönster Wanderweg 2022 skončil druhý v kategorii vícedenních tras. Cesta nabízí bizarní Buntsandstein, Bruderfelsen jako městský symbol, Kanzelfelsen viewpoint a Bärenhöhle, největší přírodní pískovcovou jeskyni Falce s pramenem a malým vodopádem. Marienkirche: stavba začala kolem 1360, dochovaný románský věžní základ a freskový klenutý chór. Reprezentativní mapový bod historického centra 49.2369, 7.6393, zoom 16. Hero fotografie Bruderfelsen sandstone formation: Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Zdroje: rodalben.de; rlp-tourismus.com; pfalz.de; Wikimedia Commons."
+    },
+    {
       "id": "de-roemerpark-ruffenhofen",
       "name": "Römerpark Ruffenhofen",
       "country_code": "DE",
@@ -53310,6 +54710,49 @@
         "https://commons.wikimedia.org/wiki/File:VaubanSaarlouis_1.jpg"
       ],
       "editorial_notes": "Saarlouis je Kreisstadt v Saarlandu, založená roku 1680 francouzským králem Ludvíkem XIV. jako pevnost na získaném území Lotrinska. Fortifikační plán připravili Thomas de Choisy a Sébastien Le Prestre de Vauban; šest bastionů utváří půdorys téměř pravidelného šestiúhelníku. Großer Markt byl Place d’Armes a přehlídkové a cvičištní náměstí. Dochované prvky: části hradeb a valů, kasematy z let 1824–1829, Kommandantur (1680–1683), Vaubaninsel / Contregarde Vauban, která chránila Schleusenbrücke, a stopa původních zdí v okružních ulicích. V 19. století ztratila pevnost vojenský význam a většina hradeb byla odstraněna. Vaubaninsel a Saaraltarm jsou dnes rekreační oblastí. Reprezentativní mapový bod: zachovaná pevnostní zeď 49.314863, 6.744986, zoom 16. Hero fotografie: VaubanSaarlouis 1.jpg, autor F. J. Reichert, Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-schifferstadt",
+      "name": "Schifferstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schifferstadt",
+      "source_file": "seo-pages/places/germany/schifferstadt.js",
+      "coordinates": {
+        "lat": 49.3861,
+        "lon": 8.3761
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schifferstadt",
+        "de": "Schifferstadt",
+        "en": "Schifferstadt",
+        "es": "Schifferstadt",
+        "fr": "Schifferstadt",
+        "it": "Schifferstadt",
+        "nl": "Schifferstadt"
+      },
+      "aliases": [
+        "Schifferstadt",
+        "Schifferstadt Rheinland-Pfalz",
+        "Schifferstadt Germany"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Rhein-Pfalz-Kreis ve Vorderpfalz nedaleko Rýna, součást metropolitního prostoru Rhein-Neckar. Jméno Sciffestad poprvé doloženo 868, osídlení pravděpodobně merovejské/franské. Staré hrázděné Rathaus z 1558, St. Jakobus: kostel na místě doložen 1101, současná podoba 1854–1860, spodní část věže 12. století. Roku 1835 na území nalezen bronzový Goldener Hut; originál v Historisches Museum der Pfalz Speyer, místní Heimatmuseum vystavuje repliku. Pfälzische Ludwigsbahn 1847 a železniční uzel mezi Ludwigshafen, Neustadt a Speyer; městská práva 1.10.1950. Mapový bod historického centra u Rathaus/St. Jakobus: 49.3861,8.3761, zoom 16. Hero fotografie St. Jakobus church, Immanuel Giel, Wikimedia Commons, Public domain. Zdroje: https://www.schifferstadt.de/tourismus/rund-um-schifferstadt/historisches-schifferstadt/ ; https://www.schifferstadt.de/tourismus/rund-um-schifferstadt/historisches-schifferstadt/historischer-abriss-in-kurzform/ ; https://www.schifferstadt.de/tourismus/schifferstadt-erleben/historischer-stadtrundgang/ ; https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/heimatmuseum-schifferstadt ; https://commons.wikimedia.org/wiki/File:Katholische_Kirche_Schifferstadt_01.JPG"
     },
     {
       "id": "de-schliersee",
@@ -54215,6 +55658,57 @@
       "editorial_notes": "Samostatná městská destinace v Horní Falci, okresní město a centrum Oberpfälzer Seenland. Historické centrum s protáhlým trojúhelníkovým Marktplatzem, Blasturm jako posledním plně zachovaným strážním věžovým pozůstatkem někdejšího opevnění; roku 1812 se zde narodil Konrad Max Kunz, skladatel melodie bavorské hymny. Pod městem rozsáhlé historické Felsenkellerlabyrinth s více než 60 místnostmi a chodbami, část vytesaná před více než 500 lety. Dalšími motivy jsou Stadtmuseum, Naab, Kreuzberg a regionální jezera. Reprezentativní mapový bod 49.3264,12.1095, Marktplatz, zoom 17. Hero fotografie Schwandorf Marktplatz 2011.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Schwandorf, Oberpfälzer Seenland, Wikimedia Commons. Sedm jazyků, global discovery scope."
     },
     {
+      "id": "de-schweich",
+      "name": "Schweich",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schweich",
+      "source_file": "seo-pages/places/germany/schweich.js",
+      "coordinates": {
+        "lat": 49.822,
+        "lon": 6.752
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schweich",
+        "de": "Schweich",
+        "en": "Schweich",
+        "es": "Schweich",
+        "fr": "Schweich",
+        "it": "Schweich",
+        "nl": "Schweich"
+      },
+      "aliases": [
+        "Schweich",
+        "Schweich an der Römischen Weinstraße",
+        "Schweich, Mosel",
+        "Schweich, Germany"
+      ],
+      "sources": [
+        "https://stadt-schweich.de/portrait-der-stadt-schweich/",
+        "https://stadt-schweich.de/freizeit-tourismus/sehenswuerdigkeiten/",
+        "https://www.roemische-weinstrasse.de/roemische_weinstrasse/de/Orte/Schweich/",
+        "https://commons.wikimedia.org/wiki/File:Faehrturm-schweich.jpg",
+        "https://www.visitmosel.de/stadt-kultur/poi/historisches-stadt-und-ortsbild-schweich"
+      ],
+      "editorial_notes": "Samostatná městská destinace na střední Mosele severně od Trevíru, sídlo Verbandsgemeinde Schweich a hlavní město Römische Weinstraße. Archeologie dokládá keltské a římské osídlení; v roce 762 přešlo Schweich do majetku kláštera Prüm. Niederprümer Hof stojí na zbytcích římské vily a dnes funguje jako kulturní centrum s expozicí Stefana Andresa. Výraznou památkou je pětiúhelníkový Fährturm, připomínka někdejšího důležitého přívozu přes Moselu. Městská práva získalo Schweich v roce 1984. Reprezentativní mapový bod historického centra a věže: 49.8220,6.7520 zoom 16. Hero fotografie Faehrturm-schweich.jpg, autor Schweich, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Schweich, Römische Weinstraße Tourist Information, Wikimedia Commons."
+    },
+    {
       "id": "de-schweinfurt",
       "name": "Schweinfurt",
       "country_code": "DE",
@@ -54314,6 +55808,63 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Sigmaringen_HH1.jpg"
       ],
       "editorial_notes": "City on the Upper Danube in Baden-Württemberg; historic castle above river developed from medieval fortress into princely residence. Official city history notes 1077 siege and liberation tied to Henry IV's return from Canossa; Hohenzollern seat from 1535. Schloss Sigmaringen includes richly furnished historic rooms and a major private arms collection. Town centre, Danube cycling route and hiking trails in the Swabian Jura / Danube valley. Map focus castle/old town, 48.0850,9.2165 zoom 17. Hero photo Schloss Sigmaringen HH1.jpg, Helmlechner, Wikimedia Commons, CC0 1.0. Sources Stadt Sigmaringen, official castle site, tourism Sigmaringen, Wikimedia Commons."
+    },
+    {
+      "id": "de-simmern-hunsrueck",
+      "name": "Simmern/Hunsrück",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/simmern-hunsrueck",
+      "source_file": "seo-pages/places/germany/simmern-hunsrueck.js",
+      "coordinates": {
+        "lat": 49.982716,
+        "lon": 7.519605
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Simmern/Hunsrück",
+        "de": "Simmern/Hunsrück",
+        "en": "Simmern/Hunsrück",
+        "es": "Simmern/Hunsrück",
+        "fr": "Simmern/Hunsrück",
+        "it": "Simmern/Hunsrück",
+        "nl": "Simmern/Hunsrück"
+      },
+      "aliases": [
+        "Simmern/Hunsrück",
+        "Simmern",
+        "Simmern im Hunsrück",
+        "Simmern, Rhein-Hunsrück-Kreis",
+        "Simmern, Rhineland-Palatinate",
+        "Simmern, Germany"
+      ],
+      "sources": [
+        "https://www.simmern.de/informationen/geschichte-der-stadt/",
+        "https://www.hunsrueck-museum.de/schloss/",
+        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/",
+        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/schloss/",
+        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/schlossplatz/",
+        "https://www.sim-rhb.de/gemeinden-verbaende/ortsgemeinden-staedte/simmern-hunsrueck/",
+        "https://www.rlp-tourismus.com/en/infosystem/infosystem/Historische-Stadtmauer-in-Simmern_Simmern/infosystem.html",
+        "https://commons.wikimedia.org/wiki/File:Simmern-schloss01.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Rhein-Hunsrück-Kreises auf der Hunsrückhochfläche. Stadtrechte 1330, Übergang an die Pfalzgrafen bei Rhein 1359, Residenz des Fürstentums Simmern ab 1410; mittelalterliche Burg und Stadtbefestigung 1689 während des Pfälzischen Erbfolgekriegs zerstört. Neues Schloss 1708–1713, heute mit Hunsrück-Museum, Stadtbücherei und Tourist-Information; Museum 1921 gegründet, seit 1930 im Schloss. Historischer Rundweg mit Stephanskirche, Stadtmauerresten und Schinderhannesturm, in dem der Räuber 1799 gefangen war. Repräsentativer Punkt 49.982716, 7.519605 am Schlossplatz; Zoom 16 zeigt Schloss und historische Innenstadt. Hero-Bild Neues Schloss, Markus Braun, Wikimedia Commons, Public Domain. Eigenständige Stadt-Landingpage in sieben Sprachen, global discovery scope.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "de-sindelfingen",
@@ -54519,6 +56070,61 @@
         "https://www.alpsee-gruenten.de/sonthofen"
       ],
       "editorial_notes": "Samostatná městská destinace Sonthofen, Kreisstadt Oberallgäu a nejjižnější město Německa, leží v horním Illertalu mezi Illerem a Ostrach. Město 21,641 obyvatel (2025), 17 částí, nadmořská výška sídel 730–1050 m. Farnost St. Michael sahá do 9. století, kostel ve starém jádru byl po škodách 1945 rekonstruován do 1954. Městský status 1963, Kreisstadt nového Landkreis Oberallgäu od 1972. Rathaus z 1985 čtvrtou radnicí v historii. AlpenStadtMuseum v historickém selském domě s jádrem ze 16. století, nové otevření 2023. Mapový bod historického centra u St. Michael 47.5110,10.2805 zoom 16. Hero fotografie SonthofenKirche.jpg, autor Lokilech, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Sonthofen official pages and Wikimedia Commons. Sedmijazyčná landing page, globální scope."
+    },
+    {
+      "id": "de-speyer",
+      "name": "Speyer",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/speyer",
+      "source_file": "seo-pages/places/germany/speyer.js",
+      "coordinates": {
+        "lat": 49.3172,
+        "lon": 8.4412
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Speyer",
+        "de": "Speyer",
+        "en": "Speyer",
+        "es": "Speyer",
+        "fr": "Speyer",
+        "it": "Speyer",
+        "nl": "Speyer"
+      },
+      "aliases": [
+        "Spira",
+        "Špýr"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/168",
+        "https://whc.unesco.org/en/list/1636",
+        "https://www.visitspeyer.de/en/speyer-cathedral-unesco-world-heritage",
+        "https://www.visitspeyer.de/en/jewish-heritage-and-jewish-life-in-speyer"
+      ],
+      "official_sources": [
+        "https://www.visitspeyer.de/en/speyer-cathedral-unesco-world-heritage",
+        "https://www.visitspeyer.de/en/jewish-heritage-and-jewish-life-in-speyer"
+      ],
+      "editorial_notes": "Imperial Romanesque cathedral, UNESCO ShUM Jewish heritage Judenhof/mikveh, old town and Technik Museum.",
+      "editorial_summary": "Speyer on the Rhine, shaped by the Imperial Cathedral and medieval Jewish SchUM heritage.",
+      "source_notes": "Coordinates use cathedral/old-town visitor core; main image Wikimedia Commons file 20140706Speyrer Dom.jpg by AnRo0002, CC0 1.0.",
+      "created_from": "SEO_SEQUENCE.md item 1935"
     },
     {
       "id": "de-st-ingbert",
@@ -55288,6 +56894,51 @@
       ],
       "editorial_notes": "Samostatná okresní a velká kruhová obec v Horním Bavorsku, centrum Chiemgau mezi Chiemsee, Waginger See a Chiemgauskými Alpami. První písemná zmínka 1245, definitivní začlenění do Bavorska 1275; středověké bohatství díky obchodu se solí. Historické náměstí s farním kostelem St. Oswald, Lindlbrunnen a Jacklturm (obnoven 1999). Bývalá salina v Au: Salinenhäuser, Salinenkapelle St. Rupert und Maximilian a Salinenpark; expozice popisuje první dálkovou solnou/solankovou pipeline. Dnes tři pivovary, trhy a kulturní akce včetně Georgiritt a Schwerttanz. Reprezentativní mapový bod Stadtplatz 47.8682, 12.6435, zoom 16. Hero fotografie: Traunstein Stadtplatz Jacklturm 412.jpg, GFreihalter, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Traunstein, Chiemsee-Chiemgau Tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1205; seven-language city landing page"
+    },
+    {
+      "id": "de-trier",
+      "name": "Trier",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/trier",
+      "source_file": "seo-pages/places/germany/trier.js",
+      "coordinates": {
+        "lat": 49.7567,
+        "lon": 6.6414
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trier",
+        "de": "Trier",
+        "en": "Trier",
+        "es": "Tréveris",
+        "fr": "Trèves",
+        "it": "Treviri",
+        "nl": "Trier"
+      },
+      "aliases": [
+        "Trier",
+        "Augusta Treverorum",
+        "Trèves",
+        "Treviri",
+        "Trier, Germany"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) na Mosele a významné historické centrum Porýní-Falce. Augusta Treverorum vznikla za císaře Augusta; ve 3.–4. století patřila k římským císařským rezidencím. Porta Nigra, Aula Palatina, císařské lázně, amfiteátr, římský most, katedrála a kostel Panny Marie jsou součástí římských památek UNESCO zapsaných roku 1986. Reprezentativní mapový bod historického centra u Porta Nigra: 49.7567, 6.6414, zoom 17. Hero fotografie Porta Nigra s uvedenou atribucí CC BY-SA 4.0."
     },
     {
       "id": "de-trossingen",
@@ -57043,6 +58694,55 @@
       "editorial_notes": "Samostatná městská destinace na levém břehu Rýna naproti Karlsruhe, Landkreis Germersheim, Rheinland-Pfalz; čtyři Ortsbezirke: Wörth, Maximiliansau, Schaidt a Büchelberg. Nejstarší známá písemná zmínka o původní osadě 1280; v 17. století starou ves postupně odplavil Rýn a osídlení se přesunulo na místo Forlach. Malíř Heinrich von Zügel a jeho žáci zde tvořili v lužní krajině; Wörth získalo pověst Malerdorf. Galerie Altes Rathaus uchovává uměleckou tradici, Bürgerpark hostí sochařskou zahradu Volker Krebs z červeného pískovce a mědi, osm tematických stanic. Od 60. let město výrazně proměnila průmyslová výstavba a velký vnitrozemský přístav; dopravní uzel na Rýně, železnici a silnicích. Mapový bod historického jádra Altes Rathaus 49.05202, 8.26830, zoom 16. Hero fotografie Bürgerpark: Mkkagain, Wikimedia Commons, CC0 1.0, soubor 20240521 Wörth(Rhein) Bürgerpark.jpg. Zdroje: Stadt Wörth am Rhein, Südpfalz Tourismus, KuLaDig, Wikimedia Commons."
     },
     {
+      "id": "de-worms",
+      "name": "Worms",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/worms",
+      "source_file": "seo-pages/places/germany/worms.js",
+      "coordinates": {
+        "lat": 49.6329,
+        "lon": 8.3595
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Worms",
+        "de": "Worms",
+        "en": "Worms",
+        "es": "Worms",
+        "fr": "Worms",
+        "it": "Worms",
+        "nl": "Worms"
+      },
+      "aliases": [
+        "Worms",
+        "Worms, Germany",
+        "Warmaisa"
+      ],
+      "sources": [
+        "https://www.rheinhessen.de/staedte-entdecken/worms",
+        "https://www.worms-erleben.de/experience/entdecken-und-staunen/kulturprofile/",
+        "https://whc.unesco.org/en/list/1636/",
+        "https://commons.wikimedia.org/wiki/File:Wormser_Dom.jpg"
+      ],
+      "editorial_notes": "Kreisfreie Stadt am Rhein in Rheinland-Pfalz, bedeutendes mittelalterliches Reichszentrum und eines der historischen Zentren jüdischer Gelehrsamkeit. Romanischer Dom St. Peter, SchUM-Welterbe (Synagogenbezirk, Mikwe, Heiliger Sand) seit 2021, Reichstag 1521 mit Martin Luther, Nibelungenlied und Weintradition Rheinhessens. Map center 49.6329, 8.3595, zoom 17, Dom und historische Innenstadt. Hero: Wormser Dom, Wikimedia Commons, Lizenz/Urheber vor Release unabhängig prüfen."
+    },
+    {
       "id": "de-wuerzburg",
       "name": "Würzburg",
       "country_code": "DE",
@@ -57302,6 +59002,63 @@
       ],
       "editorial_notes": "Samostatná globální přírodní destinace – Zugspitze, nejvyšší hora Německa (2 962 m) v masivu Wetterstein na hranici Bavorska a Tyrolska. Vrcholová oblast nabízí výhledy do Německa, Rakouska a při dobré viditelnosti na další alpské země. Z bavorské strany dominuje nad Höllental a Eibsee; přístup umožňují lanovky a ozubnicová železnice z Garmisch-Partenkirchenu přes tunel na Zugspitzplatt. Poslední německý ledovec pod vrcholem představuje významný přírodní a klimatický motiv. Mapový bod vrcholu 47.4211,10.9853, zoom 14. Hero foto Zugspitze - summit.jpg, Tiia Monto, Wikimedia Commons, CC BY-SA 3.0; ověřeno na souborové stránce. Zdroje: Zugspitze official, Bavaria tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 1100; seven-language natural destination landing page"
+    },
+    {
+      "id": "de-zweibruecken",
+      "name": "Zweibrücken",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/zweibruecken",
+      "source_file": "seo-pages/places/germany/zweibruecken.js",
+      "coordinates": {
+        "lat": 49.2484,
+        "lon": 7.3643
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zweibrücken",
+        "de": "Zweibrücken",
+        "en": "Zweibrücken",
+        "es": "Zweibrücken",
+        "fr": "Zweibrücken",
+        "it": "Zweibrücken",
+        "nl": "Zweibrücken"
+      },
+      "aliases": [
+        "Zweibrücken",
+        "Zweibruecken",
+        "Zweibrücken, Rheinland-Pfalz",
+        "Zweibrücken, Germany"
+      ],
+      "sources": [
+        "https://www.zweibruecken.de/de/kultur-tourismus/kultur-erleben/kulturelle-einrichtungen/stadtmuseum/stadtgeschichte/chronologie/",
+        "https://www.zweibruecken.de/de/kultur-tourismus/tourismus-entdecken/gaerten/rosengarten-zweibruecken/",
+        "https://www.rlp-tourismus.com/en/infosystem/alexanderskirche/poi.html",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Zweibr%C3%BCcken_2026.jpg"
+      ],
+      "official_sources": [
+        "https://www.zweibruecken.de/de/kultur-tourismus/kultur-erleben/kulturelle-einrichtungen/stadtmuseum/stadtgeschichte/chronologie/",
+        "https://www.zweibruecken.de/de/kultur-tourismus/tourismus-entdecken/gaerten/rosengarten-zweibruecken/"
+      ],
+      "editorial_notes": "Kreisfreie Stadt in der Südwestpfalz, einst Residenz des Herzogtums Pfalz-Zweibrücken. Burggründung um 1150 nahe Schwarzbach/Hornbach, erste urkundliche Erwähnung um 1170, Stadtrechte 1352 durch Karl IV., Residenz ab 1410. Barockes Residenzschloss heute Sitz des Pfälzischen Oberlandesgerichts; Alexanderskirche 1493–1515 und herzogliche Grablege, nach Kriegsschäden vereinfacht wiederaufgebaut. Rosengarten 1914 eröffnet, ca. 5 ha, zehntausende Rosen; Landgestüt 1755 gegründet. Repräsentativer Map-Punkt Schlossplatz/Residenzschloss 49.2484, 7.3643, Zoom 17. Hero photo Schloss Zweibrücken 2026.jpg, TeKaBe, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Zweibrücken, Rheinland-Pfalz Tourismus und Wikimedia Commons. Siebensprachige eigenständige Stadtseite, global discovery scope.",
+      "editorial_summary": "Zweibrücken in der Südwestpfalz, ehemalige herzogliche Residenz mit Barockschloss, Rosengarten und jahrhundertealter Pferdetradition.",
+      "source_notes": "Map centre at Schlossplatz/Residenzschloss, 49.2484, 7.3643, zoom 17. Main photo Schloss Zweibrücken 2026.jpg by TeKaBe, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 1936"
     },
     {
       "id": "de-zwiesel",
@@ -67721,1715 +69478,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-simmern-hunsrueck",
-      "name": "Simmern/Hunsrück",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/simmern-hunsrueck",
-      "source_file": "seo-pages/places/germany/simmern-hunsrueck.js",
-      "coordinates": {
-        "lat": 49.982716,
-        "lon": 7.519605
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Simmern/Hunsrück",
-        "de": "Simmern/Hunsrück",
-        "en": "Simmern/Hunsrück",
-        "es": "Simmern/Hunsrück",
-        "fr": "Simmern/Hunsrück",
-        "it": "Simmern/Hunsrück",
-        "nl": "Simmern/Hunsrück"
-      },
-      "aliases": [
-        "Simmern/Hunsrück",
-        "Simmern",
-        "Simmern im Hunsrück",
-        "Simmern, Rhein-Hunsrück-Kreis",
-        "Simmern, Rhineland-Palatinate",
-        "Simmern, Germany"
-      ],
-      "sources": [
-        "https://www.simmern.de/informationen/geschichte-der-stadt/",
-        "https://www.hunsrueck-museum.de/schloss/",
-        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/",
-        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/schloss/",
-        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/schlossplatz/",
-        "https://www.sim-rhb.de/gemeinden-verbaende/ortsgemeinden-staedte/simmern-hunsrueck/",
-        "https://www.rlp-tourismus.com/en/infosystem/infosystem/Historische-Stadtmauer-in-Simmern_Simmern/infosystem.html",
-        "https://commons.wikimedia.org/wiki/File:Simmern-schloss01.jpg"
-      ],
-      "editorial_notes": "Kreisstadt des Rhein-Hunsrück-Kreises auf der Hunsrückhochfläche. Stadtrechte 1330, Übergang an die Pfalzgrafen bei Rhein 1359, Residenz des Fürstentums Simmern ab 1410; mittelalterliche Burg und Stadtbefestigung 1689 während des Pfälzischen Erbfolgekriegs zerstört. Neues Schloss 1708–1713, heute mit Hunsrück-Museum, Stadtbücherei und Tourist-Information; Museum 1921 gegründet, seit 1930 im Schloss. Historischer Rundweg mit Stephanskirche, Stadtmauerresten und Schinderhannesturm, in dem der Räuber 1799 gefangen war. Repräsentativer Punkt 49.982716, 7.519605 am Schlossplatz; Zoom 16 zeigt Schloss und historische Innenstadt. Hero-Bild Neues Schloss, Markus Braun, Wikimedia Commons, Public Domain. Eigenständige Stadt-Landingpage in sieben Sprachen, global discovery scope.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-boppard",
-      "name": "Boppard",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/boppard",
-      "source_file": "seo-pages/places/germany/boppard.js",
-      "coordinates": {
-        "lat": 50.23083,
-        "lon": 7.59111
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Boppard",
-        "de": "Boppard",
-        "en": "Boppard",
-        "es": "Boppard",
-        "fr": "Boppard",
-        "it": "Boppard",
-        "nl": "Boppard"
-      },
-      "aliases": [
-        "Boppard am Rhein",
-        "Boppard, Rhein-Hunsrück-Kreis",
-        "Boppard, Rhineland-Palatinate",
-        "Boppard, Germany"
-      ],
-      "sources": [
-        "https://www.boppard-tourismus.de/en/sightseeing/the-roman-fort/",
-        "https://www.boppard-tourismus.de/en/sightseeing/the-electoral-castle/",
-        "https://www.boppard-tourismus.de/en/sightseeing/churches/",
-        "https://www.boppard-tourismus.de/en/",
-        "https://www.welterbe-mittelrheintal.de/en/a-roemerkastell",
-        "https://www.welterbe-mittelrheintal.de/en/a-st-severus-kirche",
-        "https://commons.wikimedia.org/wiki/File:2018_03_Blick_%C3%BCber_Boppard.jpg"
-      ],
-      "editorial_notes": "Größte Stadt im Rhein-Hunsrück-Kreis, am Rhein im UNESCO-Welterbe Oberes Mittelrheintal. Keltische Siedlung Baudobriga; spätrömisches Kastell Bodobrica aus dem 4. Jahrhundert, ca. 308 × 154 m, dessen erhaltene Mauern Teile der Innenstadt umschließen. Die spätromanische Basilika St. Severus (12./13. Jh.) entstand auf dem Gelände römischer Militärbäder und prägt mit Doppeltürmen den Marktplatz. Weitere charakteristische Ziele: Kurfürstliche Burg am Rheinufer, Rheinallee/Altstadt, Weinberge Bopparder Hamm und Aussicht Vierseenblick. Repräsentativer Kartenpunkt 50.23083, 7.59111 im historischen Zentrum; Zoom 16 zeigt Markt, Kirche und Rhein. Hero-Foto Blick über Boppard mit St. Severus und Rheinpromenade, Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
-    },
-    {
-      "id": "de-lahnstein",
-      "name": "Lahnstein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/lahnstein",
-      "source_file": "seo-pages/places/germany/lahnstein.js",
-      "coordinates": {
-        "lat": 50.30962,
-        "lon": 7.59285
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lahnstein",
-        "de": "Lahnstein",
-        "en": "Lahnstein",
-        "es": "Lahnstein",
-        "fr": "Lahnstein",
-        "it": "Lahnstein",
-        "nl": "Lahnstein"
-      },
-      "aliases": [
-        "Lahnstein, Germany",
-        "Lahnstein am Rhein",
-        "Oberlahnstein",
-        "Niederlahnstein"
-      ],
-      "sources": [
-        "https://www.lahnstein.de/aktuelles/pressemeldungen/2025/januar/vor-1125-jahren-wurde-lahnstein-erstmals-erwaehnt/",
-        "https://www.lahnstein.de/aktuelles/pressemeldungen/2025/april/burg-lahneck-startet-in-die-neue-saison/",
-        "https://www.lahnstein.de/aktuelles/pressemeldungen/2024/november/vor-475-jahren-wird-letztmals-der-roemische-burgus-an-der-lahnmuendung-erwaehnt/",
-        "https://commons.wikimedia.org/wiki/File:Lahnstein,_die_Burg_Lahneck.jpg"
-      ],
-      "editorial_notes": "Stadt am Zusammenfluss der Lahn in den Rhein, größte Stadt im Rhein-Lahn-Kreis. Oberlahnstein erstmals um 900 als Logenstein erwähnt, Stadtrechte am 9. Januar 1324; Niederlahnstein entwickelte sich an der Lahnmündung. Burg Lahneck um 1245 durch Mainzer Erzbischöfe zum Schutz der Lahnmündung errichtet. Weitere charakteristische Ziele: Salhofplatz, Hexenturm, Johanniskirche, Schloss Martinsburg und Lahnpromenade. Die heutigen Stadtteile Ober- und Niederlahnstein wurden 1969 vereinigt. Repräsentativer Punkt 50.30962, 7.59285 am historischen Stadtzentrum; Zoom 16. Hero-Foto Burg Lahneck, Dguendel, Wikimedia Commons, CC BY 3.0. Eigenständige Stadt-Landingpage in sieben Sprachen, global discovery scope.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "de-ludwigshafen-am-rhein",
-      "name": "Ludwigshafen am Rhein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ludwigshafen-am-rhein",
-      "source_file": "seo-pages/places/germany/ludwigshafen-am-rhein.js",
-      "coordinates": {
-        "lat": 49.48121,
-        "lon": 8.44519
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ludwigshafen nad Rýnem",
-        "de": "Ludwigshafen am Rhein",
-        "en": "Ludwigshafen am Rhine",
-        "es": "Ludwigshafen am Rin",
-        "fr": "Ludwigshafen-sur-le-Rhin",
-        "it": "Ludwigshafen sul Reno",
-        "nl": "Ludwigshafen aan de Rijn"
-      },
-      "aliases": [
-        "Ludwigshafen am Rhein",
-        "Ludwigshafen",
-        "Ludwigshafen, Germany",
-        "Ludwigshafen, Rheinland-Pfalz"
-      ],
-      "sources": [
-        "https://www.ludwigshafen.de/",
-        "https://www.germany.travel/en/cities-culture/ludwigshafen.html",
-        "https://www.hwg-lu.de/international/exchange-students-from-partner-institutions/before-mobility/about-ludwigshafen-am-rhein",
-        "https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/stadtmuseum-ludwigshafen",
-        "https://commons.wikimedia.org/wiki/File:Berliner_Platz_in_Ludwigshafen.jpg"
-      ],
-      "editorial_notes": "Mladé samostatné město na levém břehu Rýna naproti Mannheimu, správní sídlo Rhein-Pfalz-Kreis. Historie navazuje na předmostí Rheinschanze; území získalo název Ludwigshafen roku 1843, samostatnost 1853 a městská práva 1859. Založení BASF v roce 1865 zásadně ovlivnilo průmyslový růst. Kulturní charakter reprezentuje Wilhelm-Hack-Museum s kolekcí moderního umění a keramickou fasádou podle Joana Miróa, Max Billova Endlose Treppe, Ebertpark, Parkinsel, promenáda Rýna a stará čtvrť Hemshof. Reprezentativní bod 49.48121,8.44519; mapový výřez zoom 15 pro centrální oblast a říční nábřeží. Hero foto Berliner Platz, Immanuel Giel, Wikimedia Commons, CC0 1.0. Discovery scope global.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "de-schifferstadt",
-      "name": "Schifferstadt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schifferstadt",
-      "source_file": "seo-pages/places/germany/schifferstadt.js",
-      "coordinates": {
-        "lat": 49.3861,
-        "lon": 8.3761
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schifferstadt",
-        "de": "Schifferstadt",
-        "en": "Schifferstadt",
-        "es": "Schifferstadt",
-        "fr": "Schifferstadt",
-        "it": "Schifferstadt",
-        "nl": "Schifferstadt"
-      },
-      "aliases": [
-        "Schifferstadt",
-        "Schifferstadt Rheinland-Pfalz",
-        "Schifferstadt Germany"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Rhein-Pfalz-Kreis ve Vorderpfalz nedaleko Rýna, součást metropolitního prostoru Rhein-Neckar. Jméno Sciffestad poprvé doloženo 868, osídlení pravděpodobně merovejské/franské. Staré hrázděné Rathaus z 1558, St. Jakobus: kostel na místě doložen 1101, současná podoba 1854–1860, spodní část věže 12. století. Roku 1835 na území nalezen bronzový Goldener Hut; originál v Historisches Museum der Pfalz Speyer, místní Heimatmuseum vystavuje repliku. Pfälzische Ludwigsbahn 1847 a železniční uzel mezi Ludwigshafen, Neustadt a Speyer; městská práva 1.10.1950. Mapový bod historického centra u Rathaus/St. Jakobus: 49.3861,8.3761, zoom 16. Hero fotografie St. Jakobus church, Immanuel Giel, Wikimedia Commons, Public domain. Zdroje: https://www.schifferstadt.de/tourismus/rund-um-schifferstadt/historisches-schifferstadt/ ; https://www.schifferstadt.de/tourismus/rund-um-schifferstadt/historisches-schifferstadt/historischer-abriss-in-kurzform/ ; https://www.schifferstadt.de/tourismus/schifferstadt-erleben/historischer-stadtrundgang/ ; https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/heimatmuseum-schifferstadt ; https://commons.wikimedia.org/wiki/File:Katholische_Kirche_Schifferstadt_01.JPG"
-    },
-    {
-      "id": "de-mutterstadt",
-      "name": "Mutterstadt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/mutterstadt",
-      "source_file": "seo-pages/places/germany/mutterstadt.js",
-      "coordinates": {
-        "lat": 49.4427,
-        "lon": 8.3561
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mutterstadt",
-        "de": "Mutterstadt",
-        "en": "Mutterstadt",
-        "es": "Mutterstadt",
-        "fr": "Mutterstadt",
-        "it": "Mutterstadt",
-        "nl": "Mutterstadt"
-      },
-      "aliases": [
-        "Mutterstadt",
-        "Mutterstadt, Rheinland-Pfalz",
-        "Mutterstadt, Germany"
-      ],
-      "sources": [
-        "https://www.mutterstadt.de/rathaus-gemeinde/gemeindeverwaltung/historie-landschaft-und-motive/mutterstadt-geschichte-und-zukunft/",
-        "https://www.mutterstadt.de/rathaus-gemeinde/gemeindeverwaltung/historie-landschaft-und-motive/1-250-jahre-mutterstadt/",
-        "https://commons.wikimedia.org/wiki/File:Mutterstadt_Wasserturm_in_der_Morgensonne_von_S%C3%BCdost.JPG"
-      ],
-      "editorial_notes": "Samostatná obec Rhein-Pfalz-Kreis ve Vorderpfalz, v metropolitním regionu Rhein-Neckar. První písemná zmínka 767 jako „mutherstather marca“ v Lorscher Codex; archeologie dokládá hallstattské osídlení a raně římské vojenské stanoviště, v okolí vedla římská cesta Strasbourg–Mainz. Historická radnice z 1738, protestantská věž z 1517 a barokní kostel rozšířený podle F. W. Rabaliattiho. Obec je zemědělským centrem, sídlí zde Pfalzmarkt; výraznou dominantu tvoří vodárenská věž z 1932, přibližně 52,65 m vysoká. Reprezentativní mapový bod historického centra: 49.4427, 8.3561, zoom 16. Hero fotografie: Mutterstadt Wasserturm in der Morgensonne von Südost.JPG, Oliver Orschiedt, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální obecní historie a jubilejní přehled, Wikimedia Commons."
-    },
-    {
-      "id": "de-landau-in-der-pfalz",
-      "name": "Landau in der Pfalz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/landau-in-der-pfalz",
-      "source_file": "seo-pages/places/germany/landau-in-der-pfalz.js",
-      "coordinates": {
-        "lat": 49.19828,
-        "lon": 8.1123
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Landau in der der Pfalz",
-        "de": "Landau in der Pfalz",
-        "en": "Landau in der Pfalz",
-        "es": "Landau in der Pfalz",
-        "fr": "Landau in der Pfalz",
-        "it": "Landau in der Pfalz",
-        "nl": "Landau in der Pfalz"
-      },
-      "aliases": [
-        "Landau in der Pfalz",
-        "Landau, Rheinland-Pfalz",
-        "Landau Germany",
-        "Landau an der Deutschen Weinstraße"
-      ],
-      "sources": [
-        "https://www.visitlandau.de/landau/sehenswuerdigkeiten/rathausplatz/poi.html",
-        "https://www.rlp-tourismus.com/de/touren/route-vauban-landau/tour.html",
-        "https://www.visitlandau.de/landau/sehenswuerdigkeiten/deutsches-tor/poi.html",
-        "https://www.visitlandau.de/historischer-stadtrundgang",
-        "https://www.pfalz.de/de/urlaub-in-landau",
-        "https://commons.wikimedia.org/wiki/File:Landau-Rathausplatz-12-Nordostecke-2025-gje.jpg"
-      ],
-      "editorial_notes": "Kreisfreie Stadt im Süden von Rheinland-Pfalz und Verwaltungssitz des Landkreises Südliche Weinstraße, an der südlichen Deutschen Weinstraße zwischen Vorderpfalz und Pfälzerwald. Vauban-Festung ab 1688 für Ludwig XIV. erbaut, nach 1872 weitgehend geschleift; erhaltene Teile, Glacis und Anlagen entlang der 7,6 km langen Route Vauban. Rathausplatz nach Stadtbrand 1689 als Waffen- und Paradeplatz angelegt; heutiges Stadtzentrum mit Rathaus, Altem Kaufhaus, Böckingschem Haus und Reiterdenkmal Luitpold (1892). Deutsches Tor als nordöstlicher Zugang, Französisches Tor im Süden; gotische Stiftskirche, Jugendstil-Festhalle, Universität und acht Weinbau-Stadtteile. Repräsentativer Kartenpunkt 49.19828, 8.11230 Rathausplatz, Zoom 16. Hero-Foto Rathausplatz, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Quellen: visitlandau.de, rlp-tourismus.com, pfalz.de, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
-    },
-    {
-      "id": "de-herxheim-bei-landau-pfalz",
-      "name": "Herxheim bei Landau/Pfalz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/herxheim-bei-landau-pfalz",
-      "source_file": "seo-pages/places/germany/herxheim-bei-landau-pfalz.js",
-      "coordinates": {
-        "lat": 49.14642,
-        "lon": 8.21523
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Herxheim bei Landau/Pfalz",
-        "de": "Herxheim bei Landau/Pfalz",
-        "en": "Herxheim bei Landau/Pfalz",
-        "es": "Herxheim bei Landau/Pfalz",
-        "fr": "Herxheim bei Landau/Pfalz",
-        "it": "Herxheim bei Landau/Pfalz",
-        "nl": "Herxheim bei Landau/Pfalz"
-      },
-      "aliases": [
-        "Herxheim bei Landau/Pfalz",
-        "Herxheim bei Landau",
-        "Herxheim",
-        "Herxheim, Südliche Weinstraße"
-      ],
-      "sources": [
-        "https://herxheim.suedlicheweinstrasse.de/",
-        "https://www.herxheim.de/kultur/museum/",
-        "https://www.pfalz.de/de/sehenswuerdigkeit/herxheim-mit-hayna",
-        "https://www.museumsportal-rlp.de/museen/museum-herxheim",
-        "https://www.rlp-tourismus.com/de/touren/kapellen-rundwanderweg-herxheim-bei/tour.html",
-        "https://commons.wikimedia.org/wiki/File:Kirche_Mari%C3%A4_Himmelfahrt_in_Herxheim_bei_Landau.jpg"
-      ],
-      "editorial_notes": "Größte Ortsgemeinde im Landkreis Südliche Weinstraße, Südpfälzer Kultur- und Tabakort nahe Landau. Museum Herxheim in einem historischen Tabakbauernhof präsentiert Alltagsgeschichte, Tabakanbau und außergewöhnliche Funde der Linearbandkeramik aus einem vor rund 7.000 Jahren genutzten Ritualplatz mit tausenden menschlichen Knochen; die Interpretation wird wissenschaftlich untersucht. Weitere lokale Merkmale: Fachwerkhäuser, Kirche Mariä Himmelfahrt, Villa Wieser mit Brunnen, Theater Chawwerusch, Tabakwiegehallen und Kapellenring mit acht Kapellen; Ortsteil Hayna erhielt 1983 Gold bei „Unser Dorf soll schöner werden“. Repräsentativer Kartenpunkt 49.14642, 8.21523 im Ortszentrum, Zoom 16. Hero-Foto Kirche Mariä Himmelfahrt, Johner, Wikimedia Commons, CC BY-SA 3.0. Quellen: herxheim.de, pfalz.de, Museumsportal Rheinland-Pfalz, rlp-tourismus.com, Wikimedia Commons. Eigenständige Ortsseite in sieben Sprachen, global discovery scope."
-    },
-    {
-      "id": "de-bad-bergzabern",
-      "name": "Bad Bergzabern",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-bergzabern",
-      "source_file": "seo-pages/places/germany/bad-bergzabern.js",
-      "coordinates": {
-        "lat": 49.10355,
-        "lon": 7.9995072
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Bergzabern",
-        "de": "Bad Bergzabern",
-        "en": "Bad Bergzabern",
-        "es": "Bad Bergzabern",
-        "fr": "Bad Bergzabern",
-        "it": "Bad Bergzabern",
-        "nl": "Bad Bergzabern"
-      },
-      "aliases": [
-        "Bad Bergzabern",
-        "Bergzabern",
-        "Bad Bergzabern, Südliche Weinstraße",
-        "Bad Bergzabern, Rhineland-Palatinate"
-      ],
-      "sources": [
-        "https://www.vg-bad-bergzabern.de/gemeinden/stadt-bad-bergzabern/",
-        "https://www.pfalz.de/de/sehenswuerdigkeit/schloss-bad-bergzabern",
-        "https://www.rlp-tourismus.com/de/erleben/heilbaeder-kurorte/bad-bergzabern",
-        "https://www.bad-bergzabern.de/tourismus-kultur/",
-        "https://www.suedpfalz-therme.de/en/",
-        "https://commons.wikimedia.org/wiki/File:Bad_Bergzabern_Schloss_01.jpg"
-      ],
-      "editorial_notes": "Historische Kurstadt in Südpfalz an der südlichen Deutschen Weinstraße, zwischen Weinbergen und Pfälzerwald/Wasgau. Stadtgeschichte geprägt von Pfalz-Zweibrücken; Wasserburg am Erlenbach im 12. Jh., heutiges Renaissance-Schloss auf deren Stelle, markant mit Rundtürmen und 1532 vollendetem Südflügel; mehrfach zerstört und 1720–1725 wiederaufgebaut. Verwinkelte Altstadt mit Stadtmauerresten, Marktplatz, Gasthaus Zum Engel. 1958 heilklimatischer Kurort, 1964 Kneippheilbad und Namenszusatz Bad; Petronella-Natriumchlorid-Thermalquelle, Südpfalz Therme und Kurpark ab 1970er. Repräsentativer Kartenpunkt 49.10355, 7.9995072 Schloss/Altstadt, Zoom 17. Hero-Foto Schloss Bergzabern, Andreas Praefcke, Wikimedia Commons, CC BY 4.0. Quellen: VG Bad Bergzabern, Pfalz.de, RLP Tourismus, Stadtportal, Südpfalz Therme, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
-    },
-    {
-      "id": "de-pirmasens",
-      "name": "Pirmasens",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/pirmasens",
-      "source_file": "seo-pages/places/germany/pirmasens.js",
-      "coordinates": {
-        "lat": 49.2017,
-        "lon": 7.6053
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pirmasens",
-        "de": "Pirmasens",
-        "en": "Pirmasens",
-        "es": "Pirmasens",
-        "fr": "Pirmasens",
-        "it": "Pirmasens",
-        "nl": "Pirmasens"
-      },
-      "aliases": [
-        "Pirmasens",
-        "Pirmasens, Südwestpfalz",
-        "Pirmasens, Rhineland-Palatinate",
-        "Schuhstadt Pirmasens"
-      ],
-      "sources": [
-        "https://www.pirmasens.de/tourismus/",
-        "https://www.pirmasens.de/tourismus/zu-gast-in-pirmasens/stadtgeschichte/",
-        "https://www.pirmasens.de/tourismus/zu-gast-in-pirmasens/sehenswuerdigkeiten/",
-        "https://dynamikum.de/region/?lang=en",
-        "https://commons.wikimedia.org/wiki/File:Pirmasens-Rheinberger-02-gje.jpg"
-      ],
-      "editorial_notes": "Kreisfreie Stadt und Zentrum der Südwestpfalz auf sieben Hügeln am Rand des Pfälzerwalds. Erstbeleg um 850 als pirminiseusna; Landgraf Ludwig IX. machte den Ort zur Garnison und 1763 zur Residenzstadt. Nach Ende der Garnison entwickelten Schuhherstellung und Handel den Ort zur deutschen Schuhmetropole; heute weiter Schuhkompetenz, Deutsche Schuhfachschule und ISC. Sehenswürdigkeiten: Exerzierplatz, Schlossplatz mit Schlossbrunnen und Treppen, St. Pirminius, Forum Alte Post mit Bürkel-Galerie und Hugo-Ball-Kabinett, Altes Rathaus/Stadtmuseum, Schusterbrunnen, ehemaliges Rheinberger-Schuhfabrikgebäude mit Dynamikum Science Center und Strecktalpark. Repräsentativer Kartenpunkt 49.2017, 7.6053 Exerzierplatz/Innenstadt, Zoom 16. Hero-Foto Rheinberger-Gebäude, Gerd Eichmann, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Pirmasens, Dynamikum, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
-    },
-    {
-      "id": "de-rodalben",
-      "name": "Rodalben",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/rodalben",
-      "source_file": "seo-pages/places/germany/rodalben.js",
-      "coordinates": {
-        "lat": 49.2369,
-        "lon": 7.6393
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rodalben",
-        "de": "Rodalben",
-        "en": "Rodalben",
-        "es": "Rodalben",
-        "fr": "Rodalben",
-        "it": "Rodalben",
-        "nl": "Rodalben"
-      },
-      "aliases": [
-        "Rodalben",
-        "Rodalben, Rheinland-Pfalz",
-        "Rodalben, Südwestpfalz"
-      ],
-      "sources": [
-        "https://www.rodalben.de/vg_rodalben/Ortsgemeinden/Rodalben/",
-        "https://www.rlp-tourismus.com/de/touren/rodalber-felsenwanderweg/tour.html",
-        "https://www.pfalz.de/touren/baerenhoehlentour-rodalben/tour.html",
-        "https://commons.wikimedia.org/wiki/File:Rodalben-Bruderfelsen-06-2017-gje.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Rodalben v Landkreis Südwestpfalz, Rheinland-Pfalz, s globálním discovery scope. Leží v údolí Rodalb v Naturpark Pfälzerwald. Hlavním turistickým tématem je přibližně 44 km dlouhý Rodalber Felsenwanderweg, certifikovaný Qualitätsweg Wanderbares Deutschland; v soutěži Deutschlands Schönster Wanderweg 2022 skončil druhý v kategorii vícedenních tras. Cesta nabízí bizarní Buntsandstein, Bruderfelsen jako městský symbol, Kanzelfelsen viewpoint a Bärenhöhle, největší přírodní pískovcovou jeskyni Falce s pramenem a malým vodopádem. Marienkirche: stavba začala kolem 1360, dochovaný románský věžní základ a freskový klenutý chór. Reprezentativní mapový bod historického centra 49.2369, 7.6393, zoom 16. Hero fotografie Bruderfelsen sandstone formation: Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Zdroje: rodalben.de; rlp-tourismus.com; pfalz.de; Wikimedia Commons."
-    },
-    {
-      "id": "de-contwig",
-      "name": "Contwig",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/contwig",
-      "source_file": "seo-pages/places/germany/contwig.js",
-      "coordinates": {
-        "lat": 49.2558,
-        "lon": 7.3745
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Contwig",
-        "de": "Contwig",
-        "en": "Contwig",
-        "es": "Contwig",
-        "fr": "Contwig",
-        "it": "Contwig",
-        "nl": "Contwig"
-      },
-      "aliases": [
-        "Contwig",
-        "Contwig, Rheinland-Pfalz",
-        "Contwig, Südwestpfalz"
-      ],
-      "sources": [
-        "https://www.gemeinde-contwig.de/index.php/ortsgeschichte-contwig",
-        "https://www.gemeinde-contwig.de/index.php/tourismus",
-        "https://www.gemeinde-contwig.de/index.php/steinhauerweg",
-        "https://www.pfalz.de/touren/steinhauerweg/tour.html",
-        "https://commons.wikimedia.org/wiki/File:LaurentiusKircheContwig.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Contwig, Landkreis Südwestpfalz, Rheinland-Pfalz, globální discovery scope. První zmínka 1237 jako Kuntwich v regestech kláštera Hornbach. Místní tradice kamenictví trvala více než 300 let; Steinhauerweg má cca 16 km, vede přes kamenné detaily, kostely, červený pískovec, vyhlídky směrem k Vogézám a Schwarzbachtal. Protestantský kostel s románskou věží a pozdně gotickým chórem, loď 18. století; St. Laurentius postaven 1906. Contwig zahrnuje Stambach, Verbandsgemeinde Zweibrücken-Land. Centrum 49.2558, 7.3745, zoom 16. Hero fotografie St. Laurentius: Ramessos, Wikimedia Commons, public domain. Zdroje obecní web, pfalz.de, Wikimedia Commons."
-    },
-    {
-      "id": "de-dahn",
-      "name": "Dahn",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/dahn",
-      "source_file": "seo-pages/places/germany/dahn.js",
-      "coordinates": {
-        "lat": 49.1508,
-        "lon": 7.7797
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dahn",
-        "de": "Dahn",
-        "en": "Dahn",
-        "es": "Dahn",
-        "fr": "Dahn",
-        "it": "Dahn",
-        "nl": "Dahn"
-      },
-      "aliases": [
-        "Dahn",
-        "Dahn, Rheinland-Pfalz",
-        "Dahn, Südwestpfalz",
-        "Dahner Felsenland"
-      ],
-      "sources": [
-        "https://www.dahner-felsenland.net/vg_dahner_felsenland//Ortsgemeinden/Stadt%20Dahn/",
-        "https://dahn.de/",
-        "https://www.pfalz.de/touren/dahner-rundwanderweg/tour.html",
-        "https://www.burgenlandschaft-pfalz.de/weitere-monumente/dahner-burgen",
-        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Burgenmassiv-Alt-Dahn-Grafendahn-Tanstein_Da/infosystem.html",
-        "https://commons.wikimedia.org/wiki/File:Jungfernsprung_in_Dahn_(Naturdenkmal).jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Dahn v Landkreis Südwestpfalz, Rheinland-Pfalz, globální discovery scope. První písemná zmínka 1148 jako Thanne, historicky rytíři von Dahn; městská práva 1963, staatlich anerkannter Luftkurort 1973. Turistické centrum Dahner Felsenland ve Wasgau mezi Pfälzerwald a Nordvogesen, přírodní park/biosférická krajina. Jungfernsprung cca 70m vysoký skalní symbol nad městem. Hradní skupina Alt-Dahn, Grafendahn, Tanstein z 12.–13. století na pískovcovém skalním hřebeni, jedny z největších hradních komplexů Falce; ruiny Neudahn, dvojitá dělostřelecká věž ze 16. století. Dahner Rundwanderweg téměř 18.7–19 km, propojuje Hochstein, Alt-Dahn, Römerfelsen, Jungfernsprung, Neudahn, Moosbachtal a lesní údolí. Reprezentativní mapový bod 49.1508, 7.7797, zoom 16, městské centrum s orientací na Jungfernsprung. Hero foto Jungfernsprung in Dahn (Naturdenkmal).jpg, CatalpaSpirit, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální VG Dahner Felsenland, dahn.de, Pfalz.de, Burgenlandschaft Pfalz, RLP Tourismus, Wikimedia Commons."
-    },
-    {
-      "id": "de-trier",
-      "name": "Trier",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/trier",
-      "source_file": "seo-pages/places/germany/trier.js",
-      "coordinates": {
-        "lat": 49.7567,
-        "lon": 6.6414
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Trier",
-        "de": "Trier",
-        "en": "Trier",
-        "es": "Tréveris",
-        "fr": "Trèves",
-        "it": "Treviri",
-        "nl": "Trier"
-      },
-      "aliases": [
-        "Trier",
-        "Augusta Treverorum",
-        "Trèves",
-        "Treviri",
-        "Trier, Germany"
-      ],
-      "editorial_notes": "Samostatné město (kreisfreie Stadt) na Mosele a významné historické centrum Porýní-Falce. Augusta Treverorum vznikla za císaře Augusta; ve 3.–4. století patřila k římským císařským rezidencím. Porta Nigra, Aula Palatina, císařské lázně, amfiteátr, římský most, katedrála a kostel Panny Marie jsou součástí římských památek UNESCO zapsaných roku 1986. Reprezentativní mapový bod historického centra u Porta Nigra: 49.7567, 6.6414, zoom 17. Hero fotografie Porta Nigra s uvedenou atribucí CC BY-SA 4.0."
-    },
-    {
-      "id": "de-konz",
-      "name": "Konz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/konz",
-      "source_file": "seo-pages/places/germany/konz.js",
-      "coordinates": {
-        "lat": 49.7008,
-        "lon": 6.5753
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Konz",
-        "de": "Konz",
-        "en": "Konz",
-        "es": "Konz",
-        "fr": "Konz",
-        "it": "Konz",
-        "nl": "Konz"
-      },
-      "aliases": [
-        "Konz",
-        "Contionacum",
-        "Konz, Germany"
-      ],
-      "editorial_notes": "Samostatné město v Landkreis Trier-Saarburg na soutoku Saaru a Mosely, cca 8 km od Trieru. V antice Contionacum; pozdně antická císařská letní rezidence a doložené edikty Valentiniana I. z léta 371. Zajímavosti: soutok Saaru a Mosely, zbytky římského paláce u St. Nikolaus, Roscheider Hof a železniční dědictví. Mapový bod centra 49.7008, 6.5753, zoom 16. Fotografie soutoku Saar-Mosel, autor Saar-Obermosel, CC BY-SA 4.0."
-    },
-    {
-      "id": "de-schweich",
-      "name": "Schweich",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schweich",
-      "source_file": "seo-pages/places/germany/schweich.js",
-      "coordinates": {
-        "lat": 49.822,
-        "lon": 6.752
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schweich",
-        "de": "Schweich",
-        "en": "Schweich",
-        "es": "Schweich",
-        "fr": "Schweich",
-        "it": "Schweich",
-        "nl": "Schweich"
-      },
-      "aliases": [
-        "Schweich",
-        "Schweich an der Römischen Weinstraße",
-        "Schweich, Mosel",
-        "Schweich, Germany"
-      ],
-      "sources": [
-        "https://stadt-schweich.de/portrait-der-stadt-schweich/",
-        "https://stadt-schweich.de/freizeit-tourismus/sehenswuerdigkeiten/",
-        "https://www.roemische-weinstrasse.de/roemische_weinstrasse/de/Orte/Schweich/",
-        "https://commons.wikimedia.org/wiki/File:Faehrturm-schweich.jpg",
-        "https://www.visitmosel.de/stadt-kultur/poi/historisches-stadt-und-ortsbild-schweich"
-      ],
-      "editorial_notes": "Samostatná městská destinace na střední Mosele severně od Trevíru, sídlo Verbandsgemeinde Schweich a hlavní město Römische Weinstraße. Archeologie dokládá keltské a římské osídlení; v roce 762 přešlo Schweich do majetku kláštera Prüm. Niederprümer Hof stojí na zbytcích římské vily a dnes funguje jako kulturní centrum s expozicí Stefana Andresa. Výraznou památkou je pětiúhelníkový Fährturm, připomínka někdejšího důležitého přívozu přes Moselu. Městská práva získalo Schweich v roce 1984. Reprezentativní mapový bod historického centra a věže: 49.8220,6.7520 zoom 16. Hero fotografie Faehrturm-schweich.jpg, autor Schweich, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Schweich, Römische Weinstraße Tourist Information, Wikimedia Commons."
-    },
-    {
-      "id": "de-daun",
-      "name": "Daun",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/daun",
-      "source_file": "seo-pages/places/germany/daun.js",
-      "coordinates": {
-        "lat": 50.1975,
-        "lon": 6.8305
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Daun",
-        "de": "Daun",
-        "en": "Daun",
-        "es": "Daun",
-        "fr": "Daun",
-        "it": "Daun",
-        "nl": "Daun"
-      },
-      "aliases": [
-        "Daun",
-        "Daun, Vulkaneifel",
-        "Daun, Rheinland-Pfalz",
-        "Daun, Germany"
-      ],
-      "sources": [
-        "https://stadt-daun.de/",
-        "https://stadt-daun.de/stadtprofil/",
-        "https://www.rlp-tourismus.com/en/infosystem/daun/poi.html",
-        "https://www.gesundland-vulkaneifel.de/pois/daun-1",
-        "https://www.kneippverband.de/heilbaeder-und-kurorte/daun/",
-        "https://commons.wikimedia.org/wiki/File:Daun_sommer.jpg"
-      ],
-      "editorial_notes": "Kreisstadt des Landkreises Vulkaneifel, heilklimatischer Kur- und Kneippkurort in der Eifel. Der Name wird häufig mit keltisch Duron (Festung/Burg) verbunden; auf dem Burgberg stand eine Burg, die 1352 bei der Eroberung durch den Trierer Kurfürsten zerstört wurde. Mineralquellen, Dunaris-Heilquelle, Kurpark und Hotzendrees prägen die Kurtradition. Daun ist Ausgangspunkt für Eifelsteig, Lieserpfad und Maare-Mosel-Radweg. Nahe liegen drei berühmte Vulkanmaare: Gemündener, Weinfelder und Schalkenmehrener Maar, als „Augen der Eifel“ bekannt. Vulkanmuseum Daun erzählt Geologie und Vulkanismus der Region; historische Innenstadt, Amtshaus und St. Nikolaus prägen den Ortskern. Repräsentativer Map-Punkt am historischen Zentrum/Burgberg 50.1975, 6.8305, Zoom 16. Hero-Foto Daun sommer.jpg, Fotograf Michael Meding, ursprünglicher Upload/Commons-Nutzer Factory X, Wikimedia Commons, CC BY-SA 2.0 DE. Quellen: Stadt Daun, Rheinland-Pfalz Tourismus, GesundLand Vulkaneifel, Kneipp-Bund, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
-    },
-    {
-      "id": "de-gerolstein",
-      "name": "Gerolstein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/gerolstein",
-      "source_file": "seo-pages/places/germany/gerolstein.js",
-      "coordinates": {
-        "lat": 50.2228,
-        "lon": 6.6597
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gerolstein",
-        "de": "Gerolstein",
-        "en": "Gerolstein",
-        "es": "Gerolstein",
-        "fr": "Gerolstein",
-        "it": "Gerolstein",
-        "nl": "Gerolstein"
-      },
-      "aliases": [
-        "Gerolstein",
-        "Gerolstein, Vulkaneifel",
-        "Gerolstein, Rheinland-Pfalz",
-        "Gerolstein, Germany"
-      ],
-      "sources": [
-        "https://gerolstein.org/de/gerolstein-stadtteile.html",
-        "https://gerolstein.org/de/tourismus-freizeit/natur.html",
-        "https://www.gerolsteiner-land.de/pois/gerolsteiner-dolomiten",
-        "https://www.geopark-vulkaneifel.de/eifel/landschaft/burgen-und-schloesser/erloeserkirche-gerolstein.html",
-        "https://www.stadtarchiv-gerolstein.de/index.php?id=2319",
-        "https://commons.wikimedia.org/wiki/File:Gerolstein_90.jpg"
-      ],
-      "editorial_notes": "Stadt im Landkreis Vulkaneifel und Zentrum im Kylltal, bekannt für Mineralquellen/Gerolsteiner Wasser sowie die markanten Gerolsteiner Dolomiten mit Munterley, Hustley, Drohende Ley, Große Kanzel und Auberg. Felsformationen entstanden aus Riffen eines subtropischen Meeres vor rund 380 Mio. Jahren; Gebiet ca. 102 ha Naturschutzgebiet seit 1990. Munterley/Buchenlochhöhle mit Funden früher Besiedlung und Steinzeit. Erlöserkirche wurde auf Initiative Wilhelms II. 1911–1913 gebaut, mit Millionen Goldmosaiken; bei Ausschachtung römische Villa-Fundamente entdeckt. Repräsentativer Map-Punkt 50.2228, 6.6597 im Ortszentrum/Brunnenplatz, Zoom 16. Hero-Foto Gerolstein 90.jpg, Thomas Hummel, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Gerolstein, Gerolsteiner Land, Natur- und Geopark Vulkaneifel, Stadtarchiv Gerolstein und Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
-    },
-    {
-      "id": "de-montabaur",
-      "name": "Montabaur",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/montabaur",
-      "source_file": "seo-pages/places/germany/montabaur.js",
-      "coordinates": {
-        "lat": 50.439,
-        "lon": 7.827
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Montabaur",
-        "de": "Montabaur",
-        "en": "Montabaur",
-        "es": "Montabaur",
-        "fr": "Montabaur",
-        "it": "Montabaur",
-        "nl": "Montabaur"
-      },
-      "aliases": [
-        "Montabaur",
-        "Montabaur, Westerwald"
-      ],
-      "description": "Kreisstadt des Westerwaldkreises mit gelbem Barockschloss, historischer Fachwerkaltstadt und regionaler Verkehrsbedeutung. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
-    },
-    {
-      "id": "de-hohr-grenzhausen",
-      "name": "Höhr-Grenzhausen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/hohr-grenzhausen",
-      "source_file": "seo-pages/places/germany/hohr-grenzhausen.js",
-      "coordinates": {
-        "lat": 50.435,
-        "lon": 7.6711
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Höhr-Grenzhausen",
-        "de": "Höhr-Grenzhausen",
-        "en": "Höhr-Grenzhausen",
-        "es": "Höhr-Grenzhausen",
-        "fr": "Höhr-Grenzhausen",
-        "it": "Höhr-Grenzhausen",
-        "nl": "Höhr-Grenzhausen"
-      },
-      "aliases": [
-        "Höhr-Grenzhausen",
-        "Höhr-Grenzhausen, Westerwald",
-        "Kannenbäckerstadt"
-      ],
-      "sources": [
-        "https://www.hoehr-grenzhausen.de/themen-die-uns-bewegen/unesco-creative-city/",
-        "https://www.rlp-tourismus.com/en/experience/culture/stories/jugs-for-the-kings",
-        "https://www.keramikmuseum.de/das-museum/",
-        "https://www.kannenbaeckerland.de/keramik/",
-        "https://www.kannenbaeckerland.de/d/stelenrundwege/",
-        "https://commons.wikimedia.org/wiki/File:HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg"
-      ],
-      "editorial_notes": "Stadt im Westerwaldkreis und Zentrum des Kannenbäckerlandes, weithin bekannt für Westerwälder salzglasiertes Steinzeug, Keramikhandwerk und Ausbildung/Forschung. Tonvorkommen der Region prägten seit etwa 1600 die lokale Keramikproduktion; graublaues Steinzeug mit Salzglasur wurde zu einem charakteristischen Exportgut. Keramikmuseum Westerwald wurde 1976 gegründet und dokumentiert historische und zeitgenössische Keramik auf großer Ausstellungsfläche. Rundwege mit keramischen Stelen verbinden Werkstätten, Stadtbild und Kunst im öffentlichen Raum. 31. Oktober 2025 Aufnahme ins UNESCO Creative Cities Network als Creative City of Crafts and Folk Art, erste deutsche Handwerks-Kreativstadt und erste Kleinstadt im Netzwerk. Map center 50.4350, 7.6711, zoom 16, Keramikmuseum/innerstädtische Keramikroute. Hero photo Keramikmuseum Westerwald exterior, LigaDue, Wikimedia Commons, license verify file page. Seven locale global city destination."
-    },
-    {
-      "id": "de-worms",
-      "name": "Worms",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/worms",
-      "source_file": "seo-pages/places/germany/worms.js",
-      "coordinates": {
-        "lat": 49.6329,
-        "lon": 8.3595
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Worms",
-        "de": "Worms",
-        "en": "Worms",
-        "es": "Worms",
-        "fr": "Worms",
-        "it": "Worms",
-        "nl": "Worms"
-      },
-      "aliases": [
-        "Worms",
-        "Worms, Germany",
-        "Warmaisa"
-      ],
-      "sources": [
-        "https://www.rheinhessen.de/staedte-entdecken/worms",
-        "https://www.worms-erleben.de/experience/entdecken-und-staunen/kulturprofile/",
-        "https://whc.unesco.org/en/list/1636/",
-        "https://commons.wikimedia.org/wiki/File:Wormser_Dom.jpg"
-      ],
-      "editorial_notes": "Kreisfreie Stadt am Rhein in Rheinland-Pfalz, bedeutendes mittelalterliches Reichszentrum und eines der historischen Zentren jüdischer Gelehrsamkeit. Romanischer Dom St. Peter, SchUM-Welterbe (Synagogenbezirk, Mikwe, Heiliger Sand) seit 2021, Reichstag 1521 mit Martin Luther, Nibelungenlied und Weintradition Rheinhessens. Map center 49.6329, 8.3595, zoom 17, Dom und historische Innenstadt. Hero: Wormser Dom, Wikimedia Commons, Lizenz/Urheber vor Release unabhängig prüfen."
-    },
-    {
-      "id": "de-alzey",
-      "name": "Alzey",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/alzey",
-      "source_file": "seo-pages/places/germany/alzey.js",
-      "coordinates": {
-        "lat": 49.7461,
-        "lon": 8.1152
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Alzey",
-        "de": "Alzey",
-        "en": "Alzey",
-        "es": "Alzey",
-        "fr": "Alzey",
-        "it": "Alzey",
-        "nl": "Alzey"
-      },
-      "aliases": [
-        "Alzey",
-        "Alzey, Germany",
-        "Volkerstadt"
-      ],
-      "sources": [
-        "https://www.rheinhessen.de/staedte-entdecken/alzey",
-        "https://www.alzey.de/leben-freizeit/kultur-tourismus-wein/museum-der-stadt-alzey/",
-        "https://www.alzey.de/leben-freizeit/kultur-tourismus-wein/geschichte-stadtgeschichte/zeittafel/",
-        "https://www.rheinhessen.de/poi/rossmarkt",
-        "https://commons.wikimedia.org/wiki/File:Alzey,_Rossmarkt_20150805.jpg",
-        "https://www.alzeyer-land.de/de/en/angebote-gastgeber/gaestefuehrungen/stadtspaziergang-fuer-alle.php"
-      ],
-      "editorial_notes": "Kreisstadt des Landkreises Alzey-Worms und historisches Zentrum im inneren Rheinhessen. Römische Siedlung; Nymphenstein mit Erstnennung VICANI ALTIAIENSES 223 n. Chr.; römisches Kastell ab 367–370. Staufische Reichsburg 1116–1118, Kurpfälzer Oberamtsstadt, Stadtrechte 1277. Verbindung zum Nibelungenlied über Volker von Alzey (Volkerstadt), Rossmarkt mit Volker-Brunnen und Fachwerkhäusern, Fischmarkt/Altes Rathaus, Nikolaikirche, Schloss und Museum mit römischer Steinhalle. Georg Scheu entwickelte 1916 die Scheurebe in Alzey; Weintradition Rheinhessens. Map center Rossmarkt/Altstadt 49.7461, 8.1152 zoom 17. Hero photo: Alzey, Rossmarkt 20150805.jpg, author P170, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Alzey, Rheinhessen Touristik, RLP Tourismus, Wikimedia Commons."
-    },
-    {
-      "id": "de-osthofen",
-      "name": "Osthofen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/osthofen",
-      "source_file": "seo-pages/places/germany/osthofen.js",
-      "coordinates": {
-        "lat": 49.70205,
-        "lon": 8.31873
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Osthofen",
-        "de": "Osthofen",
-        "en": "Osthofen",
-        "es": "Osthofen",
-        "fr": "Osthofen",
-        "it": "Osthofen",
-        "nl": "Osthofen"
-      },
-      "aliases": [
-        "Osthofen",
-        "Osthofen, Germany",
-        "Osthofen, Rheinhessen",
-        "Weinstadt Osthofen"
-      ],
-      "sources": [
-        "https://www.osthofen.de/leben-in-osthofen/stadtportrait/geschichte",
-        "https://www.osthofen.de/kultur-und-tourismus/kultur-events/osthofen-entdecken",
-        "https://www.rheinhessen.de/staedte-entdecken/osthofen",
-        "https://www.rheinhessen.de/poi/gedenkstaette-kz-osthofen",
-        "https://www.osthofen.de/kultur-und-tourismus/wein-kulinarik/weinerlebnis",
-        "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Osthofen.jpeg"
-      ],
-      "editorial_notes": "Stadt im Landkreis Alzey-Worms und Verwaltungssitz der Verbandsgemeinde Wonnegau. Erste urkundliche Erwähnung 784 im Lorscher Codex als Ostova; fränkisch-merowingische Remigiuskapelle/bergkirchliche Ursprünge, Goldberg, historische Bergkirche mit romanischen und barocken Elementen und Katharinenkapelle. Ortskern mit Fachwerk, historischem Rathaus, Kleine Kirche, alten Mühlen am Seebach und Schill-Mälzerei. Weinbauort im Wonnegau; RheinTerrassenWeg, Weinbergstürme und Miniaturburg Leckzapfen. 1933–1934 befand sich in einer stillgelegten Papierfabrik ein frühes NS-Konzentrationslager; heutige Gedenkstätte NS-Dokumentationszentrum Rheinland-Pfalz. Repräsentativer Map-Punkt Bergkirche/Altstadt 49.70205,8.31873, zoom 17. Hero photo Blick über Osthofen.jpeg, Peter Schill, Wikimedia Commons, CC BY-SA 3.0 DE. Quellen: Stadt Osthofen, Rheinhessen Touristik, Gedenkstätte KZ Osthofen, Wikimedia Commons."
-    },
-    {
-      "id": "de-frankenthal-pfalz",
-      "name": "Frankenthal (Pfalz)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/frankenthal-pfalz",
-      "source_file": "seo-pages/places/germany/frankenthal-pfalz.js",
-      "coordinates": {
-        "lat": 49.5344,
-        "lon": 8.3536
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Frankenthal (Pfalz)",
-        "de": "Frankenthal (Pfalz)",
-        "en": "Frankenthal (Palatinate)",
-        "es": "Frankenthal (Palatinado)",
-        "fr": "Frankenthal (Palatinat)",
-        "it": "Frankenthal (Palatinato)",
-        "nl": "Frankenthal (Palts)"
-      },
-      "aliases": [
-        "Frankenthal (Pfalz)",
-        "Frankenthal",
-        "Frankenthal, Germany",
-        "Frankenthal, Rheinland-Pfalz"
-      ],
-      "sources": [
-        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/stadtportraet/die-stadt/",
-        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/stadtportraet/stadtgeschichte/",
-        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/stadtportraet/tourismus/sehenswertes/5-kirche-st-dreifaltigkeit/",
-        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/kulturhaeuser/erkenbert-museum/",
-        "https://www.rlp-tourismus.com/en/infosystem/wormser-tor/poi.html",
-        "https://commons.wikimedia.org/wiki/File:Frankenthal_(Pfalz)_Dreifaltigkeitskirche.JPG"
-      ],
-      "editorial_notes": "Kreisfreie Stadt in Rheinland-Pfalz, Nordosten der Pfalz, Metropolregion Rhein-Neckar. Frühmittelalterliche Siedlung Franconodale im Lorscher Codex 772; Augustiner-Chorherrenstift St. Maria Magdalena gegründet 1119, aufgehoben 1562, danach Aufnahme niederländischer Glaubensflüchtlinge. Stadtrechte 1577 durch Pfalzgraf Johann Casimir; im 18. Jahrhundert Kurpfälzer Stadt, Manufakturen und Porzellan unter Kurfürst Carl Theodor, Frankenthaler Malerschule mit flämisch-niederländischen Künstlern. Barocke Wormser Tor (1770–1772) und Speyerer Tor (1772/73), Dreifaltigkeitskirche 1709–1732, klassizistische Zwölf-Apostel-Kirche, Erkenbertruine mit romanischem Portal und Frankenthaler Bibel von 1148. Stadtzentrum im Zweiten Weltkrieg nahezu vollständig zerstört. Repräsentativer Map-Punkt Rathausplatz/Dreifaltigkeitskirche 49.5344,8.3536, zoom 17. Hero photo Frankenthal (Pfalz) Dreifaltigkeitskirche.JPG, Kvikk, Wikimedia Commons, CC BY-SA 3.0. Quellen Stadt Frankenthal, Rheinland-Pfalz Tourismus, Wikimedia Commons."
-    },
-    {
-      "id": "de-neustadt-an-der-weinstrasse",
-      "name": "Neustadt an der Weinstraße",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/neustadt-an-der-weinstrasse",
-      "source_file": "seo-pages/places/germany/neustadt-an-der-weinstrasse.js",
-      "coordinates": {
-        "lat": 49.353756,
-        "lon": 8.136163
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neustadt an der Weinstraße",
-        "de": "Neustadt an der Weinstraße",
-        "en": "Neustadt an der Weinstraße",
-        "es": "Neustadt an der Weinstraße",
-        "fr": "Neustadt an der Weinstraße",
-        "it": "Neustadt an der Weinstraße",
-        "nl": "Neustadt an der Weinstraße"
-      },
-      "aliases": [
-        "Neustadt an der Weinstraße",
-        "Neustadt an der Weinstrasse",
-        "Neustadt an der Weinstraße, Germany",
-        "Neustadt, Pfalz"
-      ],
-      "sources": [
-        "https://www.neustadt.eu/de/tourismus/altstadt",
-        "https://www.neustadt.eu/Stadtleben-Kultur-Tourismus/Erleben-Entdecken/Weind%C3%B6rfer/Hambach/Das-Hambacher-Schloss-/",
-        "https://www.neustadt.eu/Stadtleben-Kultur-Tourismus/Erleben-Entdecken/Weind%C3%B6rfer/Hambach/",
-        "https://commons.wikimedia.org/wiki/File:20201011Stiftskirche_Neustadt1.jpg"
-      ],
-      "editorial_notes": "Kreisfreie Stadt im Herzen der Pfalz, Deutsche Weinstraße, Tor zum UNESCO-Biosphärenreservat Pfälzerwald; historische Altstadt mit Fachwerk, Marktplatz, Marktbrunnen, Scheffelhaus, gotischer Stiftskirche mit ungleichen Türmen. Kurfürst Ruprecht I. stiftete Stiftskirche 1356, Baubeginn 1368. Neustadt umfasst neun Weindörfer. Hambacher Schloss: mittelalterliche Kestenburg, Hambacher Fest 27. Mai 1832, Forderungen nach Bürgerrechten, Pressefreiheit und nationaler Einheit, schwarz-rot-goldene Flagge als Demokratiezeichen. Weinlesefest und Weinkultur. Map center Stiftskirche/Marktplatz 49.353756, 8.136163 zoom 17. Hero photo 20201011Stiftskirche Neustadt1.jpg, AnRo0002, Wikimedia Commons, CC0 1.0. Quellen Stadt Neustadt, Hambacher Schloss, Wikimedia Commons."
-    },
-    {
-      "id": "de-speyer",
-      "name": "Speyer",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/speyer",
-      "source_file": "seo-pages/places/germany/speyer.js",
-      "coordinates": {
-        "lat": 49.3172,
-        "lon": 8.4412
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Speyer",
-        "de": "Speyer",
-        "en": "Speyer",
-        "es": "Speyer",
-        "fr": "Speyer",
-        "it": "Speyer",
-        "nl": "Speyer"
-      },
-      "aliases": [
-        "Spira",
-        "Špýr"
-      ],
-      "sources": [
-        "https://whc.unesco.org/en/list/168",
-        "https://whc.unesco.org/en/list/1636",
-        "https://www.visitspeyer.de/en/speyer-cathedral-unesco-world-heritage",
-        "https://www.visitspeyer.de/en/jewish-heritage-and-jewish-life-in-speyer"
-      ],
-      "official_sources": [
-        "https://www.visitspeyer.de/en/speyer-cathedral-unesco-world-heritage",
-        "https://www.visitspeyer.de/en/jewish-heritage-and-jewish-life-in-speyer"
-      ],
-      "editorial_notes": "Imperial Romanesque cathedral, UNESCO ShUM Jewish heritage Judenhof/mikveh, old town and Technik Museum.",
-      "editorial_summary": "Speyer on the Rhine, shaped by the Imperial Cathedral and medieval Jewish SchUM heritage.",
-      "source_notes": "Coordinates use cathedral/old-town visitor core; main image Wikimedia Commons file 20140706Speyrer Dom.jpg by AnRo0002, CC0 1.0.",
-      "created_from": "SEO_SEQUENCE.md item 1935"
-    },
-    {
-      "id": "de-zweibruecken",
-      "name": "Zweibrücken",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/zweibruecken",
-      "source_file": "seo-pages/places/germany/zweibruecken.js",
-      "coordinates": {
-        "lat": 49.2484,
-        "lon": 7.3643
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zweibrücken",
-        "de": "Zweibrücken",
-        "en": "Zweibrücken",
-        "es": "Zweibrücken",
-        "fr": "Zweibrücken",
-        "it": "Zweibrücken",
-        "nl": "Zweibrücken"
-      },
-      "aliases": [
-        "Zweibrücken",
-        "Zweibruecken",
-        "Zweibrücken, Rheinland-Pfalz",
-        "Zweibrücken, Germany"
-      ],
-      "sources": [
-        "https://www.zweibruecken.de/de/kultur-tourismus/kultur-erleben/kulturelle-einrichtungen/stadtmuseum/stadtgeschichte/chronologie/",
-        "https://www.zweibruecken.de/de/kultur-tourismus/tourismus-entdecken/gaerten/rosengarten-zweibruecken/",
-        "https://www.rlp-tourismus.com/en/infosystem/alexanderskirche/poi.html",
-        "https://commons.wikimedia.org/wiki/File:Schloss_Zweibr%C3%BCcken_2026.jpg"
-      ],
-      "official_sources": [
-        "https://www.zweibruecken.de/de/kultur-tourismus/kultur-erleben/kulturelle-einrichtungen/stadtmuseum/stadtgeschichte/chronologie/",
-        "https://www.zweibruecken.de/de/kultur-tourismus/tourismus-entdecken/gaerten/rosengarten-zweibruecken/"
-      ],
-      "editorial_notes": "Kreisfreie Stadt in der Südwestpfalz, einst Residenz des Herzogtums Pfalz-Zweibrücken. Burggründung um 1150 nahe Schwarzbach/Hornbach, erste urkundliche Erwähnung um 1170, Stadtrechte 1352 durch Karl IV., Residenz ab 1410. Barockes Residenzschloss heute Sitz des Pfälzischen Oberlandesgerichts; Alexanderskirche 1493–1515 und herzogliche Grablege, nach Kriegsschäden vereinfacht wiederaufgebaut. Rosengarten 1914 eröffnet, ca. 5 ha, zehntausende Rosen; Landgestüt 1755 gegründet. Repräsentativer Map-Punkt Schlossplatz/Residenzschloss 49.2484, 7.3643, Zoom 17. Hero photo Schloss Zweibrücken 2026.jpg, TeKaBe, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Zweibrücken, Rheinland-Pfalz Tourismus und Wikimedia Commons. Siebensprachige eigenständige Stadtseite, global discovery scope.",
-      "editorial_summary": "Zweibrücken in der Südwestpfalz, ehemalige herzogliche Residenz mit Barockschloss, Rosengarten und jahrhundertealter Pferdetradition.",
-      "source_notes": "Map centre at Schlossplatz/Residenzschloss, 49.2484, 7.3643, zoom 17. Main photo Schloss Zweibrücken 2026.jpg by TeKaBe, Wikimedia Commons, CC BY-SA 4.0.",
-      "created_from": "SEO_SEQUENCE.md item 1936"
-    },
-    {
-      "id": "de-eschweiler",
-      "name": "Eschweiler",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/eschweiler",
-      "source_file": "seo-pages/places/germany/eschweiler.js",
-      "coordinates": {
-        "lat": 50.8185,
-        "lon": 6.2711
-      },
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Eschweiler",
-        "de": "Eschweiler",
-        "en": "Eschweiler",
-        "es": "Eschweiler",
-        "fr": "Eschweiler",
-        "it": "Eschweiler",
-        "nl": "Eschweiler"
-      },
-      "aliases": [
-        "Eschweiler",
-        "Eschweiler an der Inde",
-        "Eschweiler, Städteregion Aachen"
-      ],
-      "sources": [
-        "https://www.eschweiler.de/stadt-rathaus/eschweiler-in-zahlen-fakten/stadtgeschichte/",
-        "https://www.eschweiler.de/stadt-rathaus/eschweiler-in-zahlen-fakten/stadtportait/",
-        "https://www.freizeitportal.staedteregion-aachen.de/service-informationen/die-10-kommunen/eschweiler",
-        "https://www.eschweiler.de/freizeit-erleben/erleben/sehenswuerdigkeiten/burg-weisweiler/",
-        "https://commons.wikimedia.org/wiki/File:Eschweiler-Weisweiler,_Burg_Weisweiler.jpg"
-      ],
-      "editorial_notes": "Zweitgrößte Stadt der StädteRegion Aachen (laut Stadtportal rund 58.500 Einwohner), an der Inde am Nordrand der Eifel. Schriftlich 828 als karolingisches Königsgut Ascvilare erwähnt, Stadtrechte 1858. Bergbau und Metallverarbeitung, später Braunkohletagebau bei Weisweiler prägten Stadt und Umgebung; Blausteinsee ist heutiges Erholungsgebiet auf ehemaligem Abbauareal. Weitere markante Ziele: Ruinen der Wasserburg Weisweiler, Innenstadt/Markt, Kulturzentrum Talbahnhof, rheinischer Karneval. City landing page in sieben Sprachen, global discovery. Map center 50.8185, 6.2711 zoom 16; hero image of Burg Weisweiler from Wikimedia Commons, author Eschweiler, public domain dedication, exact Commons file page."
-    },
-    {
-      "id": "de-dueren",
-      "name": "Düren",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/dueren",
-      "source_file": "seo-pages/places/germany/dueren.js",
-      "coordinates": {
-        "lat": 50.8035,
-        "lon": 6.4825
-      },
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Düren",
-        "de": "Düren",
-        "en": "Düren",
-        "es": "Düren",
-        "fr": "Düren",
-        "it": "Düren",
-        "nl": "Düren"
-      },
-      "aliases": [
-        "Düren",
-        "Dueren",
-        "Düren an der Rur",
-        "Kreisstadt Düren"
-      ],
-      "sources": [
-        "https://www.dueren.de/kultur-tourismus/stadtportraet/stadtgeschichte",
-        "https://www.dueren.de/kultur-tourismus/stadtportraet/stadtgeschichte/chronik",
-        "https://www.dueren.de/kultur-tourismus/veranstaltungen/annakirmes/die_heilige_anna",
-        "https://www.dueren.de/kultur-tourismus/kunst-kultur/dueren-kultur/schloss-burgau",
-        "https://commons.wikimedia.org/wiki/File:Schloss_Burgau,_Dueren,_Niederau,_Hauptburg.jpg"
-      ],
-      "editorial_notes": "Kreisstadt des Kreises Düren an der Rur, zwischen Aachen und Köln am Nordrand der Eifel. Erste urkundliche Erwähnung 747 als Duria; fränkische Reichsversammlung von Karlmann und Pippin, später Königspfalz Karls des Großen. Anna-Reliquie 1501, päpstliche Entscheidung 1506 und Wallfahrtstradition mit Annakirmes. Papiermühle ab 1576 dokumentiert; Papier-, Metall- und Textilindustrie, Familien Hoesch und Schoeller. Innenstadt 16.11.1944 nahezu vollständig zerstört und nach dem Krieg neu aufgebaut. Landmark Schloss Burgau, wiederhergestellt 1998, Leopold-Hoesch-Museum, Annakirche. City landing page sieben Sprachen, global discovery. Map centre 50.8035, 6.4825 zoom 16; photo Schloss Burgau, author Einfallslos, CC BY-SA 3.0 Germany."
-    },
-    {
-      "id": "de-julich",
-      "name": "Jülich",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/julich",
-      "source_file": "seo-pages/places/germany/julich.js",
-      "coordinates": {
-        "lat": 50.9225,
-        "lon": 6.3594
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jülich",
-        "de": "Jülich",
-        "en": "Jülich",
-        "es": "Jülich",
-        "fr": "Jülich",
-        "it": "Jülich",
-        "nl": "Jülich"
-      },
-      "aliases": [
-        "Jülich",
-        "Juelich",
-        "Juliacum",
-        "Renaissancefestungsstadt Jülich"
-      ],
-      "sources": [
-        "https://www.juelich.de/geschichte",
-        "https://www.juelich.de/zitadelle",
-        "https://www.juelich.de/renaissancestadt",
-        "https://www.juelich.de/napoleonischerbrueckenkopf",
-        "https://www.kreis-dueren.de/kreis-dueren-entdecken/gemeinden/gemeinden/juelich",
-        "https://commons.wikimedia.org/wiki/File:Zitadelle_J%C3%BClich_Palazzo.jpg"
-      ],
-      "editorial_notes": "Kreis Düren, NRW; Stadt mit römischem Ursprung Iuliacum an strategischem Rurübergang. Nach Stadtbrand 1547 unter Herzog Wilhelm V. von Alessandro Pasqualini als Renaissance-Idealstadt mit fünfeckiger Befestigung und Zitadelle/palazzo in fortezza neu geplant. Citadel gut erhalten, heute Museum und Gymnasium. Französischer/napoleonischer Brückenkopf am Rur, Festungsstatus 1860 aufgehoben. Innenstadt 1944 schwer zerstört, Wiederaufbau folgte historischem Plan. Brückenkopfpark aus Landesgartenschau 1998, moderner Forschungsstandort Forschungszentrum Jülich und DLR. Map center 50.9225,6.3594 zoom 16. Hero photo Zitadelle Jülich Palazzo, Johan Bakker, CC BY-SA 4.0."
-    },
-    {
-      "id": "de-euskirchen",
-      "name": "Euskirchen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/euskirchen",
-      "source_file": "seo-pages/places/germany/euskirchen.js",
-      "coordinates": {
-        "lat": 50.6606,
-        "lon": 6.7872
-      },
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Euskirchen",
-        "de": "Euskirchen",
-        "en": "Euskirchen",
-        "es": "Euskirchen",
-        "fr": "Euskirchen",
-        "it": "Euskirchen",
-        "nl": "Euskirchen"
-      },
-      "aliases": [
-        "Euskirchen",
-        "Augstchirche",
-        "Kreisstadt Euskirchen"
-      ],
-      "sources": [
-        "https://www.euskirchen.de/stadtinfo/historie/",
-        "https://www.euskirchen.de/stadtinfo/tourismus/sehenswertes/",
-        "https://www.euskirchen.de/stadtinfo/tourismus/",
-        "https://commons.wikimedia.org/wiki/File:Euskirchen_alter_markt.jpg",
-        "https://www.lvr.de/industriemuseum/de/die_museen/euskirchen/tuchfabrik_mueller.html"
-      ],
-      "editorial_notes": "Kreisstadt Kreis Euskirchen, NRW. First documented in 870 as Augstchirche, likely church in a meadow; town rights 1302; Kreisstadt 1827. Old medieval wall ring with surviving fragments and several towers; pedestrian shopping zone between Alter Markt and station. Historic textile industry; Tuchfabrik Müller in Kuchenheim is preserved as functional industrial museum in condition at end of production 1961. City tourism says 12 water castles nearby; Wasserburgenroute 45km cycle loop; access to Nordeifel. Map focus Alter Markt 50.6606, 6.7872 zoom 16. Hero photo Alter Markt, Hans Peter Schaefer, CC BY-SA 3.0. LVR official museum source verified: Tuchfabrik Müller."
-    },
-    {
-      "id": "de-mechernich",
-      "name": "Mechernich",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/mechernich",
-      "source_file": "seo-pages/places/germany/mechernich.js",
-      "coordinates": {
-        "lat": 50.591,
-        "lon": 6.65255
-      },
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mechernich",
-        "de": "Mechernich",
-        "en": "Mechernich",
-        "es": "Mechernich",
-        "fr": "Mechernich",
-        "it": "Mechernich",
-        "nl": "Mechernich"
-      },
-      "aliases": [
-        "Mechernich",
-        "Mechernich in der Nordeifel",
-        "Stadt Mechernich"
-      ],
-      "sources": [
-        "https://www.mechernich.de/tourismus-und-freizeit",
-        "https://www.mechernich.de/tourismus-und-freizeit/erlebenswert/lvr-freilichtmuseum-kommern",
-        "https://www.mechernich.de/tourismus-und-freizeit/sehenswert/kirchen-kapellen-schloesser-burgen/burg-satzvey",
-        "https://www.burgsatzvey.de/burg-satzvey/historie/",
-        "https://www.bergbaumuseum-mechernich.de/ueber-uns/das-bergbaumuseum",
-        "https://www.naturpark-eifel.de/de/naturpark-erleben/Naturerlebniszentren/detail/Besucherbergwerk-Mechernich-23G/",
-        "https://commons.wikimedia.org/wiki/File:Burg_Satzvey_(Mechernich).jpg"
-      ],
-      "editorial_notes": "Kreisstadt? Mechernich is a town in Kreis Euskirchen, NRW, with 44 Ortsteile; official city site describes its tourism profile and Nordeifel setting. Historic industrial identity: lead/zinc ore mining; Grube Günnersdorf mine visitor museum explains mining history, underground work and wartime shelter/hospital use; mining in region ended 1957. Kommern historic village and LVR open-air museum display rural life in Rhineland 15th–19th centuries, about 75 buildings. Burg Satzvey, moated castle in city territory, first documented as Satzvey in 1368; castle complex built 1396–1406 on island in Veybach pond, later remodelled around 1880; historic knight festivals and year-round cultural events. Representative map focus Mechernich town center/station 50.5910,6.65255 zoom 15. Hero photo Burg Satzvey (Mechernich).jpg by Dguendel, Wikimedia Commons, CC BY 4.0. Verified official city tourism, LVR, mine museum, castle history and Naturpark Eifel sources."
-    },
-    {
-      "id": "de-heinsberg",
-      "name": "Heinsberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/heinsberg",
-      "source_file": "seo-pages/places/germany/heinsberg.js",
-      "coordinates": {
-        "lat": 51.0632,
-        "lon": 6.0976
-      },
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Heinsberg",
-        "de": "Heinsberg",
-        "en": "Heinsberg",
-        "es": "Heinsberg",
-        "fr": "Heinsberg",
-        "it": "Heinsberg",
-        "nl": "Heinsberg"
-      },
-      "aliases": [
-        "Heinsberg",
-        "Kreisstadt Heinsberg",
-        "Heinsberg am Niederrhein"
-      ],
-      "sources": [
-        "https://www.heinsberg.de/stadt-heinsberg/kultur-freizeit-tourismus/historischer-stadtrundgang/burg-und-kirchberg/",
-        "https://www.heinsberg.de/stadt-heinsberg/kultur-freizeit-tourismus/historischer-stadtrundgang/propsteikirche-sankt-gangolf/",
-        "https://www.heinsberg.de/stadt-heinsberg/kultur-freizeit-tourismus/historischer-stadtrundgang/propstei-torbogenhaus-und-haus-lennartz/",
-        "https://heinsberger-land.de/highlights/heinsberg/",
-        "https://www.niederrhein-tourismus.de/attraktion/st.-gangolfus-der-selfkantdom-probsteikirche-in-heinsberg-2aa9a386a7",
-        "https://commons.wikimedia.org/wiki/File:Burgbergplateau_Heinsberg.jpg"
-      ],
-      "editorial_notes": "Kreisstadt of Kreis Heinsberg in the Lower Rhine region near the Dutch border. Burg- und Kirchberg was the medieval seat of local lords from the 11th century; settlement and market developed under its protection, and Heinsberg is first documented as a town in 1255. Oda von Heinsberg founded a church on the hill around 1130; the present late Gothic St. Gangolf collegiate church preserves a 13th-century crypt, medieval choir stalls and the tomb of the last Lords of Heinsberg. Popular nickname Selfkantdom; new 38m spire inaugurated in 2003. Castle was converted into Jülich fortress in 1538, including casemates and powder tower; French forces demolished it in 1678. Hill park preserves ruins and bastion remnants. Torbogenhaus and Haus Lennartz from 15th/16th centuries house BEGAS HAUS museum and form a rare pre-industrial historic ensemble, nearly intact after WWII. Nearby Lago Laprello is recreation lake; Rur and Wurm floodplains, fields and mills make the district landscape. Hero image Burgbergplateau Heinsberg.jpg, showing palace remains from northeast, by Alupus, Wikimedia Commons, CC BY-SA 3.0. Map focus Burg- und Kirchberg 51.0632,6.0976 zoom 16. Landing page has seven localized SSR variants and a map deep link. Verified city official historic-tour pages, Heinsberger Land tourism and Niederrhein tourism sources."
-    },
-    {
-      "id": "de-erkelenz",
-      "name": "Erkelenz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/erkelenz",
-      "source_file": "seo-pages/places/germany/erkelenz.js",
-      "coordinates": {
-        "lat": 51.0798,
-        "lon": 6.3154
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Erkelenz",
-        "de": "Erkelenz",
-        "en": "Erkelenz",
-        "es": "Erkelenz",
-        "fr": "Erkelenz",
-        "it": "Erkelenz",
-        "nl": "Erkelenz"
-      },
-      "aliases": [
-        "Erkelenz",
-        "Stadt Erkelenz",
-        "Erkelenz, Kreis Heinsberg",
-        "Erkelenz, North Rhine-Westphalia, Germany"
-      ],
-      "editorial_notes": "Samostatná historická městská destinace, největší město Kreis Heinsberg. První písemná zmínka 17. 1. 966 (Ota I.); městská práva 1326 od Reinalda II. z Geldern. Markt: pozdně gotická stará radnice z 1546; věž farního kostela sv. Lamberta započata 1458 po pádu starší věže, charakteristické střídání cihel a světlého kamene; gelderský hrad součást středověkého opevnění, 26m věž z 1423. Město těžce bombardováno 1944, obnova téměř dokončena 1954. Reprezentativní mapový bod Markt / St. Lambertus: 51.0798, 6.3154 zoom 16. Hero fotografie St. Lambertus Erkelenz.jpg; autor Camillo-venrath; CC0 1.0; https://commons.wikimedia.org/wiki/File:St._Lambertus_Erkelenz.jpg. Zdroje: https://www.erkelenz.de/stadt-erkelenz/stadtportrait/ ; https://www.erkelenz.de/stadt-erkelenz/stadtportrait/historie/ ; https://www.erkelenz.de/erkelenz-entdecken/sehenswertes-und-museen/burg-erkelenz/ ; https://www.erkelenz.de/erkelenz-entdecken/sehenswertes-und-museen/altes-rathaus/ ; https://www.erkelenz.de/erkelenz-entdecken/sehenswertes-und-museen/weitere-bau-und-kunstwerke/ ; https://commons.wikimedia.org/wiki/File:St._Lambertus_Erkelenz.jpg."
     }
   ],
   "version": 1430
