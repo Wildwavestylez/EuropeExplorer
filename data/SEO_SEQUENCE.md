@@ -1981,7 +1981,7 @@ První společně potvrzené destinace v pořadí výroby:
 1972. Mülheim an der Ruhr — HOTOVO
 1973. Oberhausen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, průmyslové dědictví s Gasometrem, významným kulturním centrem a rozsáhlým nákupním i volnočasovým areálem — HOTOVO
 1974. Remscheid — HOTOVO
-1975. Solingen – samostatné město (kreisfreie Stadt), proslulé výrobou nožů a příborů, s muzeem Deutsches Klingenmuseum, hradem Schloss Burg a historickou průmyslovou krajinou
+1975. Solingen – samostatné město (kreisfreie Stadt), proslulé výrobou nožů a příborů, s muzeem Deutsches Klingenmuseum, hradem Schloss Burg a historickou průmyslovou krajinou — HOTOVO
 1976. Wuppertal – samostatné město (kreisfreie Stadt) v Bergisches Land, známé visutou dráhou Schwebebahn, muzeem Von der Heydt, údolím řeky Wupper a industriální architekturou
 1977. Borken – Kreisstadt Kreis Borken, historické centrum západního Münsterlandu s gotickým kostelem sv. Remigia, tržištěm a regionální správní funkcí
 1978. Bocholt – největší město Kreis Borken, historické centrum s radnicí, textilním dědictvím, muzeem LWL-Industriemuseum a cykloturistickými trasami u nizozemské hranice
