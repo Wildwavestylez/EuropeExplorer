@@ -1,5 +1,5 @@
 {
-  "registry_version": 1396,
+  "registry_version": 1397,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -66875,6 +66875,62 @@
       ],
       "editorial_notes": "Stadt in der Westeifel und zweites bedeutendes Zentrum im Eifelkreis Bitburg-Prüm, 5.276 Einwohner (2025), 22,87 km², etwa 460 m Höhe. Keltische Burg auf dem Tettenbusch. Erste Erwähnung 720; 721 Klostergründung durch Bertrada, später Hauskloster der Karolinger durch Pippin III. Karl der Große förderte die Abtei; Golden Church mit Christus-Sandalen-Reliquie 799 geweiht. Kaiser Lothar I. starb 855 in Prüm und wurde in der Abteikirche begraben. Heute St. Salvator-Basilika, Wiederaufbau ab 1721 im barocken Stil, Minor Basilica seit 10.06.1950, Hochaltar, Kaisergrab, Reliquienschrein. Ehemaliges Abteigebäude heute Regino-Gymnasium. 80% Zerstörung im Zweiten Weltkrieg; 1949 schwere Munitionsexplosion auf Kalvarienberg. Stadtrecht 1856, Prüm ist Hauptort der Verbandsgemeinde und Westeifel Kultur-/Verwaltungszentrum. Map center basilica/old abbey 50.2072,6.42414 zoom 17. Hero photo: 2024 Basilika St. Salvator Prüm.jpg, Klaus Bärwinkel, Wikimedia Commons CC BY 4.0.",
       "editorial_summary": "Prüm ist eine kleine Stadt mit großer karolingischer Geschichte: Aus dem 721 gegründeten Kloster wurde ein bedeutendes Hauskloster der Karolinger, in dem Kaiser Lothar I. begraben liegt. Die barocke St.-Salvator-Basilika und das ehemalige Abteigebäude erzählen von dieser europäischen Vergangenheit; Kriegszerstörung und die Explosion am Kalvarienberg prägten den Wiederaufbau."
+    },
+    {
+      "id": "de-germersheim",
+      "name": "Germersheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/germersheim",
+      "source_file": "seo-pages/places/germany/germersheim.js",
+      "coordinates": {
+        "lat": 49.216167463145,
+        "lon": 8.3760023117065
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Germersheim",
+        "de": "Germersheim",
+        "en": "Germersheim",
+        "es": "Germersheim",
+        "fr": "Germersheim",
+        "it": "Germersheim",
+        "nl": "Germersheim"
+      },
+      "aliases": [
+        "Germersheim, Südpfalz",
+        "Germersheim, Landkreis Germersheim",
+        "Germersheim, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.germersheim.eu/lokales-soziales/germersheim-stellt-sich-vor/stadtportrait/geschichte-der-stadt-germersheim/",
+        "https://www.rlp-tourismus.com/en/infosystem/germersheim-fortress/poi.html",
+        "https://www.rlp-tourismus.com/en/infosystem/ludwigstor/poi.html",
+        "https://www.germersheim.eu/kultur-tourismus/museen-kulturstaetten/museen/",
+        "https://commons.wikimedia.org/wiki/File:Germersheim,_Festung,_Wei%C3%9Fenburger_Tor_20170531_001.jpg"
+      ],
+      "official_sources": [
+        "https://www.germersheim.eu/lokales-soziales/germersheim-stellt-sich-vor/stadtportrait/geschichte-der-stadt-germersheim/",
+        "https://www.rlp-tourismus.com/en/infosystem/germersheim-fortress/poi.html",
+        "https://www.germersheim.eu/kultur-tourismus/museen-kulturstaetten/museen/"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Germersheim in der Südpfalz, Rheinland-Pfalz, am Rhein. Römische Nutzung des Orts; erste urkundliche Erwähnung 1090. Stadtrechte durch König Rudolf von Habsburg 1276. Verwaltungszentrum der Pfalz. Bayerischer König Ludwig I. beauftragte Bau einer Festung 1834–1861 zur Sicherung der Westgrenze/Rhein; Bauplan und Leitung Friedrich Schmauß. Festung umschloss historische Innenstadt mit Toren, Bastionen, Kasernen, Wehrmauern, unterirdischen Gängen und Exerzierplätzen. Teilweise Schleifung 1920–1922 nach Versailler Vertrag, viele Anlagen erhalten. Weißenburger Tor als markantes Wahrzeichen, Ludwigstor, Fronte Beckers, Fronte Lamotte, Zeughaus, Kommandantur, Festungsrundweg. Deutsches Straßenmuseum im alten Zeughaus; Stadt- und Festungsmuseum im Ludwigstor. Map center Weißenburger Tor 49.216167463145,8.3760023117065 zoom 16. Hero photo: Weißenburger Tor fortress gate, Tilman2007, Wikimedia Commons CC BY-SA 4.0.",
+      "editorial_summary": "Germersheim ist ein historisches Rheinstädtchen, dessen Innenstadt bis heute von der im 19. Jahrhundert errichteten bayerischen Festung geprägt wird. Das Weißenburger Tor, ehemalige Kasernen und unterirdische Anlagen machen die Militärarchitektur sichtbar; Museen und Universität geben den alten Gebäuden eine neue Nutzung."
     }
   ],
   "version": 1392
