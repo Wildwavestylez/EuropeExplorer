@@ -1836,7 +1836,7 @@ První společně potvrzené destinace v pořadí výroby:
 1829. Schwalmstadt – největší město Schwalm-Eder-Kreis, regionální centrum vzniklé spojením historických měst Treysa a Ziegenhain, s hrázděným centrem Treysa a vodním zámkem Ziegenhain — HOTOVO
 1830. Fritzlar – druhé největší město Schwalm-Eder-Kreis, významné historické město s románskou katedrálou sv. Petra, hrázděným tržištěm a středověkými hradbami — PSČ
 1831. Korbach – Kreisstadt Waldeck-Frankenberg, historické hanzovní město s hrázděným starým jádrem, gotickým kostelem sv. Kiliána a zámkem Schloss Korbach — HOTOVO
-1832. Frankenberg (Eder) – druhé největší město Waldeck-Frankenberg, proslulé hrázděnou radnicí s deseti věžičkami, historickým tržištěm a polohou u řeky Eder
+1832. Frankenberg (Eder) – druhé největší město Waldeck-Frankenberg, proslulé hrázděnou radnicí s deseti věžičkami, historickým tržištěm a polohou u řeky Eder — HOTOVO
 1833. Bad Wildungen – třetí největší město Waldeck-Frankenberg, významné lázeňské centrum s historickým starým městem, lázeňskými parky a blízkostí národního parku Kellerwald-Edersee — PSČ
 1834. Eschwege – Kreisstadt Werra-Meißner-Kreis, historické centrum s hrázděnými domy, tržištěm, zámkem Landgrafenschloss a malebnou polohou na řece Werra
 1835. Witzenhausen – druhé největší město Werra-Meißner-Kreis, historické hrázděné centrum, univerzitní a zemědělská tradice, známé také jako město třešní
