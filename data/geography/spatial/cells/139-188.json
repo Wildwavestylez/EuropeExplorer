@@ -597,6 +597,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-mutterstadt",
+      "name": "Mutterstadt",
+      "route": "/places/germany/mutterstadt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4427,
+        "lon": 8.3561
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mutterstadt",
+        "de": "Mutterstadt",
+        "en": "Mutterstadt",
+        "es": "Mutterstadt",
+        "fr": "Mutterstadt",
+        "it": "Mutterstadt",
+        "nl": "Mutterstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-ruesselsheim-am-main",
       "name": "Rüsselsheim am Main",
       "route": "/places/germany/ruesselsheim-am-main",
