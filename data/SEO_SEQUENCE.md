@@ -1919,7 +1919,7 @@ První společně potvrzené destinace v pořadí výroby:
 1912. Schifferstadt – největší město Rhein-Pfalz-Kreis, historické centrum známé nálezem Zlatého klobouku z doby bronzové a regionálními službami — HOTOVO
 1913. Mutterstadt – druhá největší samostatná obec Rhein-Pfalz-Kreis, významné regionální centrum Vorderpfalz s historickým jádrem a zemědělskou tradicí — HOTOVO
 1914. Limburgerhof – třetí největší samostatná obec Rhein-Pfalz-Kreis, moderní sídlo s parkem, historií zemědělského výzkumu a dobrou dostupností do metropolitní oblasti Rhein-Neckar — PSČ
-1915. Landau in der Pfalz – samostatné město (kreisfreie Stadt) a sídlo správy Landkreis Südliche Weinstraße, historické centrum na Německé vinné stezce s pevnostními prvky, tržištěm a vinařskou tradicí
+1915. Landau in der Pfalz – samostatné město (kreisfreie Stadt) a sídlo správy Landkreis Südliche Weinstraße, historické centrum na Německé vinné stezce s pevnostními prvky, tržištěm a vinařskou tradicí — HOTOVO
 1916. Herxheim bei Landau/Pfalz – největší obec Landkreis Südliche Weinstraße, významné regionální centrum s historickými místními částmi a archeologickým dědictvím
 1917. Bad Bergzabern – druhé největší město Landkreis Südliche Weinstraße, lázeňské centrum na jižní Německé vinné stezce s historickým jádrem a zámkem
 1918. Annweiler am Trifels – třetí největší město Landkreis Südliche Weinstraße, historické město pod hradem Trifels s malebným centrem a polohou u Pfälzerwaldu — PSČ
