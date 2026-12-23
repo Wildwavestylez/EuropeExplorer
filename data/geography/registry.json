@@ -1,5 +1,5 @@
 {
-  "registry_version": 1413,
+  "registry_version": 1414,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68383,6 +68383,51 @@
         "https://commons.wikimedia.org/wiki/File:Jungfernsprung_in_Dahn_(Naturdenkmal).jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Dahn v Landkreis Südwestpfalz, Rheinland-Pfalz, globální discovery scope. První písemná zmínka 1148 jako Thanne, historicky rytíři von Dahn; městská práva 1963, staatlich anerkannter Luftkurort 1973. Turistické centrum Dahner Felsenland ve Wasgau mezi Pfälzerwald a Nordvogesen, přírodní park/biosférická krajina. Jungfernsprung cca 70m vysoký skalní symbol nad městem. Hradní skupina Alt-Dahn, Grafendahn, Tanstein z 12.–13. století na pískovcovém skalním hřebeni, jedny z největších hradních komplexů Falce; ruiny Neudahn, dvojitá dělostřelecká věž ze 16. století. Dahner Rundwanderweg téměř 18.7–19 km, propojuje Hochstein, Alt-Dahn, Römerfelsen, Jungfernsprung, Neudahn, Moosbachtal a lesní údolí. Reprezentativní mapový bod 49.1508, 7.7797, zoom 16, městské centrum s orientací na Jungfernsprung. Hero foto Jungfernsprung in Dahn (Naturdenkmal).jpg, CatalpaSpirit, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální VG Dahner Felsenland, dahn.de, Pfalz.de, Burgenlandschaft Pfalz, RLP Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-trier",
+      "name": "Trier",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/trier",
+      "source_file": "seo-pages/places/germany/trier.js",
+      "coordinates": {
+        "lat": 49.7567,
+        "lon": 6.6414
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trier",
+        "de": "Trier",
+        "en": "Trier",
+        "es": "Tréveris",
+        "fr": "Trèves",
+        "it": "Treviri",
+        "nl": "Trier"
+      },
+      "aliases": [
+        "Trier",
+        "Augusta Treverorum",
+        "Trèves",
+        "Treviri",
+        "Trier, Germany"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) na Mosele a významné historické centrum Porýní-Falce. Augusta Treverorum vznikla za císaře Augusta; ve 3.–4. století patřila k římským císařským rezidencím. Porta Nigra, Aula Palatina, císařské lázně, amfiteátr, římský most, katedrála a kostel Panny Marie jsou součástí římských památek UNESCO zapsaných roku 1986. Reprezentativní mapový bod historického centra u Porta Nigra: 49.7567, 6.6414, zoom 17. Hero fotografie Porta Nigra s uvedenou atribucí CC BY-SA 4.0."
     }
   ],
   "version": 1398
