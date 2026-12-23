@@ -1848,7 +1848,7 @@ První společně potvrzené destinace v pořadí výroby:
 1841. Neunkirchen – Kreisstadt Landkreis Neunkirchen, největší město okresu a významné průmyslové i kulturní centrum Sárska — HOTOVO
 1842. Eppelborn – nejlidnatější obec Landkreis Neunkirchen po Kreisstadt, regionální centrum s venkovským charakterem a historickými místními částmi — HOTOVO
 1843. Illingen – třetí největší obec Landkreis Neunkirchen, regionální centrum v severní části okresu s historickým jádrem a okolní přírodou — PSČ
-1844. Saarlouis – Kreisstadt Landkreis Saarlouis, historické pevnostní město na řece Saar s barokním centrem a významnou regionální funkcí
+1844. Saarlouis – Kreisstadt Landkreis Saarlouis, historické pevnostní město na řece Saar s barokním centrem a významnou regionální funkcí — HOTOVO
 1845. Dillingen/Saar – druhé největší město Landkreis Saarlouis, průmyslové a regionální centrum na soutoku řek Saar a Prims
 1846. Lebach – třetí největší město Landkreis Saarlouis, regionální centrum v srdci Sárska s historickým jádrem a okolní zelenou krajinou — PSČ
 1847. Homburg – Kreisstadt Saarpfalz-Kreis, historické centrum s tržištěm a římským dědictvím, významné zdravotnické, univerzitní a regionální centrum
