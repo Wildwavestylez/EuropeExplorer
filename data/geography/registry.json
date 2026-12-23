@@ -67883,6 +67883,58 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
+    ,{
+      "id": "de-ludwigshafen-am-rhein",
+      "name": "Ludwigshafen am Rhein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ludwigshafen-am-rhein",
+      "source_file": "seo-pages/places/germany/ludwigshafen-am-rhein.js",
+      "coordinates": {
+        "lat": 49.48121,
+        "lon": 8.44519
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ludwigshafen nad Rýnem",
+        "de": "Ludwigshafen am Rhein",
+        "en": "Ludwigshafen am Rhine",
+        "es": "Ludwigshafen am Rin",
+        "fr": "Ludwigshafen-sur-le-Rhin",
+        "it": "Ludwigshafen sul Reno",
+        "nl": "Ludwigshafen aan de Rijn"
+      },
+      "aliases": [
+        "Ludwigshafen am Rhein",
+        "Ludwigshafen",
+        "Ludwigshafen, Germany",
+        "Ludwigshafen, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.ludwigshafen.de/",
+        "https://www.germany.travel/en/cities-culture/ludwigshafen.html",
+        "https://www.hwg-lu.de/international/exchange-students-from-partner-institutions/before-mobility/about-ludwigshafen-am-rhein",
+        "https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/stadtmuseum-ludwigshafen",
+        "https://commons.wikimedia.org/wiki/File:Berliner_Platz_in_Ludwigshafen.jpg"
+      ],
+      "editorial_notes": "Mladé samostatné město na levém břehu Rýna naproti Mannheimu, správní sídlo Rhein-Pfalz-Kreis. Historie navazuje na předmostí Rheinschanze; území získalo název Ludwigshafen roku 1843, samostatnost 1853 a městská práva 1859. Založení BASF v roce 1865 zásadně ovlivnilo průmyslový růst. Kulturní charakter reprezentuje Wilhelm-Hack-Museum s kolekcí moderního umění a keramickou fasádou podle Joana Miróa, Max Billova Endlose Treppe, Ebertpark, Parkinsel, promenáda Rýna a stará čtvrť Hemshof. Reprezentativní bod 49.48121,8.44519; mapový výřez zoom 15 pro centrální oblast a říční nábřeží. Hero foto Berliner Platz, Immanuel Giel, Wikimedia Commons, CC0 1.0. Discovery scope global.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    }
   ],
   "version": 1394
 }
