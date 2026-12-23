@@ -1,5 +1,5 @@
 {
-  "registry_version": 1411,
+  "registry_version": 1412,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68281,6 +68281,56 @@
         "https://commons.wikimedia.org/wiki/File:Rodalben-Bruderfelsen-06-2017-gje.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Rodalben v Landkreis Südwestpfalz, Rheinland-Pfalz, s globálním discovery scope. Leží v údolí Rodalb v Naturpark Pfälzerwald. Hlavním turistickým tématem je přibližně 44 km dlouhý Rodalber Felsenwanderweg, certifikovaný Qualitätsweg Wanderbares Deutschland; v soutěži Deutschlands Schönster Wanderweg 2022 skončil druhý v kategorii vícedenních tras. Cesta nabízí bizarní Buntsandstein, Bruderfelsen jako městský symbol, Kanzelfelsen viewpoint a Bärenhöhle, největší přírodní pískovcovou jeskyni Falce s pramenem a malým vodopádem. Marienkirche: stavba začala kolem 1360, dochovaný románský věžní základ a freskový klenutý chór. Reprezentativní mapový bod historického centra 49.2369, 7.6393, zoom 16. Hero fotografie Bruderfelsen sandstone formation: Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Zdroje: rodalben.de; rlp-tourismus.com; pfalz.de; Wikimedia Commons."
+    },
+    {
+      "id": "de-contwig",
+      "name": "Contwig",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/contwig",
+      "source_file": "seo-pages/places/germany/contwig.js",
+      "coordinates": {
+        "lat": 49.2558,
+        "lon": 7.3745
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Contwig",
+        "de": "Contwig",
+        "en": "Contwig",
+        "es": "Contwig",
+        "fr": "Contwig",
+        "it": "Contwig",
+        "nl": "Contwig"
+      },
+      "aliases": [
+        "Contwig",
+        "Contwig, Rheinland-Pfalz",
+        "Contwig, Südwestpfalz"
+      ],
+      "sources": [
+        "https://www.gemeinde-contwig.de/index.php/ortsgeschichte-contwig",
+        "https://www.gemeinde-contwig.de/index.php/tourismus",
+        "https://www.gemeinde-contwig.de/index.php/steinhauerweg",
+        "https://www.pfalz.de/touren/steinhauerweg/tour.html",
+        "https://commons.wikimedia.org/wiki/File:LaurentiusKircheContwig.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Contwig, Landkreis Südwestpfalz, Rheinland-Pfalz, globální discovery scope. První zmínka 1237 jako Kuntwich v regestech kláštera Hornbach. Místní tradice kamenictví trvala více než 300 let; Steinhauerweg má cca 16 km, vede přes kamenné detaily, kostely, červený pískovec, vyhlídky směrem k Vogézám a Schwarzbachtal. Protestantský kostel s románskou věží a pozdně gotickým chórem, loď 18. století; St. Laurentius postaven 1906. Contwig zahrnuje Stambach, Verbandsgemeinde Zweibrücken-Land. Centrum 49.2558, 7.3745, zoom 16. Hero fotografie St. Laurentius: Ramessos, Wikimedia Commons, public domain. Zdroje obecní web, pfalz.de, Wikimedia Commons."
     }
   ],
   "version": 1397
