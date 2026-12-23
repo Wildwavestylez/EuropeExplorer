@@ -1964,7 +1964,7 @@ První společně potvrzené destinace v pořadí výroby:
 1955. Leverkusen – samostatné město (kreisfreie Stadt) na Rýně, známé průmyslovou historií Bayeru, muzeem Morsbroich, zámeckým areálem a sportovní tradicí — HOTOVO
 1956. Nordrhein-Westfalen – nejlidnatější spolková země Německa, průmyslové a kulturní srdce západu s metropolitními oblastmi Rhein-Ruhr, historickými městy, památkami UNESCO a přírodními regiony — HOTOVO
 1957. Kleve – Kreisstadt Kreis Kleve, historické centrum Dolního Rýna s hradem Schwanenburg, gotickým kostelem sv. Marie a významnou regionální funkcí u nizozemské hranice — HOTOVO
-1958. Goch – jedno z největších měst Kreis Kleve po Kreisstadt, historické centrum s kostelem sv. Marie Magdalény, městskými hradbami a polohou v dolnorýnské krajině
+1958. Goch – jedno z největších měst Kreis Kleve po Kreisstadt, historické centrum s kostelem sv. Marie Magdalény, městskými hradbami a polohou v dolnorýnské krajině — HOTOVO
 1959. Mettmann – Kreisstadt Kreis Mettmann, historické centrum s tržištěm, Neanderthal Museum v blízkém údolí Neander a polohou mezi Düsseldorfem a Wuppertalem
 1960. Velbert – největší město Kreis Mettmann, průmyslové centrum známé výrobou zámků a bezpečnostní techniky, s muzeem Deutsches Schloss- und Beschlägemuseum a historickými čtvrtěmi
 1961. Neuss – Kreisstadt Rhein-Kreis Neuss, jedno z nejstarších německých měst s římským dědictvím, bazilikou sv. Quirina, historickým centrem a polohou na Rýně
