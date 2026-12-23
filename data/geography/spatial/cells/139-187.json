@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-birkenfeld",
+      "name": "Birkenfeld",
+      "route": "/places/germany/birkenfeld",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.649228,
+        "lon": 7.163664
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Birkenfeld",
+        "de": "Birkenfeld",
+        "en": "Birkenfeld",
+        "es": "Birkenfeld",
+        "fr": "Birkenfeld",
+        "it": "Birkenfeld",
+        "nl": "Birkenfeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-homburg",
       "name": "Homburg",
       "route": "/places/germany/homburg",
