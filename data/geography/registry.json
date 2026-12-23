@@ -1,5 +1,5 @@
 {
-  "registry_version": 1448,
+  "registry_version": 1449,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -41091,6 +41091,59 @@
       "created_from": "city_landing_page"
     },
     {
+      "id": "de-bergisch-gladbach",
+      "name": "Bergisch Gladbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bergisch-gladbach",
+      "source_file": "seo-pages/places/germany/bergisch-gladbach.js",
+      "coordinates": {
+        "lat": 50.99164,
+        "lon": 7.13036
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bergisch Gladbach",
+        "de": "Bergisch Gladbach",
+        "en": "Bergisch Gladbach",
+        "es": "Bergisch Gladbach",
+        "fr": "Bergisch Gladbach",
+        "it": "Bergisch Gladbach",
+        "nl": "Bergisch Gladbach"
+      },
+      "aliases": [
+        "Bergisch Gladbach",
+        "Bergisch Gladbach, Nordrhein-Westfalen",
+        "Bergisch Gladbach, Germany"
+      ],
+      "sources": [
+        "https://www.bergischgladbach.de/namenskunde.aspx",
+        "https://www.bergischgladbach.de/zanders-eine-gladbacher-geschichte.aspx",
+        "https://www.bergischgladbach.de/broschueren.aspx",
+        "https://www.bergischgladbach.de/burgmauer.aspx",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Bensberg,_Bergisch_Gladbach-40088.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Rheinisch-Bergischen Kreises zwischen Kölner Rheinebene und Bergischem Land; Stadtname verweist auf die Grafen von Berg und den Bach Strunde. Seit dem 16. Jahrhundert Papiermühlen am Strunde-Bach; Zanders-Papierfabrik 1829 gegründet, prägte Stadtentwicklung und Wirtschaft bis zur endgültigen Stilllegung im Mai 2021. Bensberg wurde 1975 mit Bergisch Gladbach vereinigt; dort das barocke kurfürstliche Schloss aus dem frühen 18. Jahrhundert und das Alte Schloss mit mittelalterlichen Bauteilen, in die Gottfried Böhms Rathausarchitektur integriert ist. Repräsentativer Map-Punkt 50.99164,7.13036; Karte soll Innenstadt, Strunde und Bensberg mit angemessenem Zoom abdecken.",
+      "editorial_summary": "Rheinische Papierstadt nahe Köln zwischen der Strunde, dem barocken Schloss Bensberg und grünen Höhen des Bergischen Landes.",
+      "source_notes": "Stadt Bergisch Gladbach: Namenskunde, Zanders-Chronologie, Freizeit-/Tourismusbroschüren und Burgmauer; Foto Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "de-bernkastel-kues",
       "name": "Bernkastel-Kues",
       "country_code": "DE",
@@ -41706,6 +41759,58 @@
         "https://commons.wikimedia.org/wiki/File:St._Dionysius_B%C3%B6blingen_02.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Böblingen und eigenständige Stadtlandingpage, globaler Discovery-Scope. Altstadt auf Schlossberg mit Marktstraße; erste schriftliche Erwähnung um 1100, planmäßige Stadtgründung in der zweiten Hälfte des 13. Jh. unter den Pfalzgrafen von Tübingen. Stadtkirche St. Dionysius am Marktplatz ist Wahrzeichen, gotischer Chor aus dem 15. Jh. blieb trotz Zerstörung im Zweiten Weltkrieg erhalten; Wiederaufbau 1949–50. Böblingen war Schauplatz einer entscheidenden Bauernkriegsschlacht am 12. Mai 1525. Eisenbahnanschluss 1879, danach industrieller Aufschwung; heute Museumsstadt, Kongresszentrum, zwei Seen und Naherholung Schönbuch. Hero-Bild St. Dionysius Böblingen 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Map point Altstadt/Marktplatz 48.6833,9.0117, zoom 17. Quellen: Stadt Böblingen Altstadt; Stuttgart Tourismus; Stadt Böblingen Museen; Wikimedia Commons Bilddatei."
+    },
+    {
+      "id": "de-bonn",
+      "name": "Bonn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bonn",
+      "source_file": "seo-pages/places/germany/bonn.js",
+      "coordinates": {
+        "lat": 50.7342,
+        "lon": 7.0997
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bonn",
+        "de": "Bonn",
+        "en": "Bonn",
+        "es": "Bonn",
+        "fr": "Bonn",
+        "it": "Bonn",
+        "nl": "Bonn"
+      },
+      "aliases": [
+        "Bonn, Germany",
+        "Bonn, Nordrhein-Westfalen",
+        "Bonn am Rhein"
+      ],
+      "discovery_scope": "global",
+      "sources": [
+        "https://www.bonn.de/en/bonn-erleben/besichtigen-entdecken/kultur-freizeit-bonn",
+        "https://international.bonn.de/services/information-for-media/bonn-at-a-glance?loc=en",
+        "https://www.germany.travel/en/cities-culture/bonn.html",
+        "https://commons.wikimedia.org/wiki/File:Bonner_M%C3%BCnster.jpg"
+      ],
+      "editorial_notes": "Bonn, kreisfreie Bundesstadt am Rhein und ehemalige Hauptstadt der Bundesrepublik (1949–1990/1991 Übergangszeit), heute UN-Standort und Zentrum internationaler Kooperation. Stadtgeschichte vom römischen Legionslager bis zum mittelalterlichen Zentrum. Bonner Münster und Münsterplatz mit Beethoven-Denkmal; Beethoven-Haus in der Bonngasse; barockes Altes Rathaus am Markt. Kurfürstliche Residenzzeit mit Schloss (heute Universitätshauptgebäude) und Poppelsdorfer Schloss. Museumsmeile: Haus der Geschichte, Bundeskunsthalle, Kunstmuseum, Zoologisches Forschungsmuseum Alexander Koenig. Bundesviertel mit Weg der Demokratie und ehemaligen Regierungsstätten. Repräsentativer Map-Punkt 50.7342,7.0997 nahe Münsterplatz, Zoom 16 für Innenstadt und Kern-Sehenswürdigkeiten. Foto Bonner Münster.jpg, Thomas Wolf (www.foto-tw.de), Wikimedia Commons, CC BY-SA 3.0 DE.",
+      "editorial_summary": "Rheinische Kulturstadt mit Beethoven, romanischem Münster, kurfürstlicher Architektur und dem politischen Erbe der Bonner Republik.",
+      "source_notes": "Bundesstadt Bonn: Kultur/Freizeit, Bonn neu entdecken, Bonn at a glance, Tagesrouten; Germany Travel: Bonn; Foto Thomas Wolf, Wikimedia Commons, CC BY-SA 3.0 DE.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "de-boppard",
@@ -43075,6 +43180,58 @@
       "editorial_notes": "Samostatná městská landing page pro Donauwörth, bývalé Freie Reichsstadt na soutoku Dunaje a Wörnitz. Reprezentativní mapový bod Reichsstraße/historického centra: 48.7182,10.78089, zoom 16. Historie přes 1000 let; původní Werd; Reichsstraße byla součástí říšské cesty mezi Nürnberg a Augsburg, dnes Romantische Straße. Hlavní místa: Reichsstraße, Rathaus, Tanzhaus, Fuggerhaus, Reichsstadtbrunnen, Altstadtinsel Ried, gotisches Liebfrauenmünster, Wallfahrtskirche Heilig Kreuz s Kreuzpartikel, Rieder Tor/Haus der Stadtgeschichte. Bombardování 11. a 19. dubna 1945 silně zničilo město, následoval obnovný rebuild Reichsstraße. Hero photo: Donauwörth - Reichsstraße.jpg, Franzfoto, Wikimedia Commons, GFDL 1.2+ / CC BY-SA 3.0; explicit attribution/licensing metadata. Zdroje: Stadt Donauwörth Reichsstraße, Haus der Stadtgeschichte, Historische Stadtführung; Bayerisch-Schwaben tourism; Wikimedia Commons. Sedm jazyků cs/de/en/es/fr/it/nl, global discovery scope."
     },
     {
+      "id": "de-dormagen",
+      "name": "Dormagen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dormagen",
+      "source_file": "seo-pages/places/germany/dormagen.js",
+      "coordinates": {
+        "lat": 51.094,
+        "lon": 6.84
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dormagen",
+        "de": "Dormagen",
+        "en": "Dormagen",
+        "es": "Dormagen",
+        "fr": "Dormagen",
+        "it": "Dormagen",
+        "nl": "Dormagen"
+      },
+      "aliases": [
+        "Dormagen",
+        "Dormagen-Zons",
+        "Durnomagus",
+        "Dormagen, Nordrhein-Westfalen",
+        "Dormagen, Germany"
+      ],
+      "sources": [
+        "https://www.dormagen.de/tourismus-freizeit/stadtportraet/geschichte",
+        "https://www.dormagen.de/tourismus-freizeit/stadtportraet/stadtteile/zons",
+        "https://www.dormagen.de/tourismus-freizeit/stadtportraet/stadtteile/knechtsteden",
+        "https://www.dormagen.de/tourismus-freizeit/welterbe-durnomagus",
+        "https://commons.wikimedia.org/wiki/File:Zons_TurmMuehle.JPG"
+      ],
+      "editorial_notes": "Dormagen's Roman cavalry fort Durnomagus forms part of the UNESCO-listed Lower Germanic Limes; Zons was granted town rights in 1373 after the Rhine toll moved there in 1372, and its fortified medieval layout, Rheinturm and mill tower remain characteristic. Knechtsteden Abbey has a Romanesque basilica."
+    },
+    {
       "id": "de-dreieich",
       "name": "Dreieich",
       "country_code": "DE",
@@ -43187,6 +43344,110 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Burgau,_Dueren,_Niederau,_Hauptburg.jpg"
       ],
       "editorial_notes": "Kreisstadt des Kreises Düren an der Rur, zwischen Aachen und Köln am Nordrand der Eifel. Erste urkundliche Erwähnung 747 als Duria; fränkische Reichsversammlung von Karlmann und Pippin, später Königspfalz Karls des Großen. Anna-Reliquie 1501, päpstliche Entscheidung 1506 und Wallfahrtstradition mit Annakirmes. Papiermühle ab 1576 dokumentiert; Papier-, Metall- und Textilindustrie, Familien Hoesch und Schoeller. Innenstadt 16.11.1944 nahezu vollständig zerstört und nach dem Krieg neu aufgebaut. Landmark Schloss Burgau, wiederhergestellt 1998, Leopold-Hoesch-Museum, Annakirche. City landing page sieben Sprachen, global discovery. Map centre 50.8035, 6.4825 zoom 16; photo Schloss Burgau, author Einfallslos, CC BY-SA 3.0 Germany."
+    },
+    {
+      "id": "de-duisburg",
+      "name": "Duisburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/duisburg",
+      "source_file": "seo-pages/places/germany/duisburg.js",
+      "coordinates": {
+        "lat": 51.4344,
+        "lon": 6.7623
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Duisburg",
+        "de": "Duisburg",
+        "en": "Duisburg",
+        "es": "Duisburgo",
+        "fr": "Duisbourg",
+        "it": "Duisburg",
+        "nl": "Duisburg"
+      },
+      "aliases": [
+        "Duisburg",
+        "Duisburg, Nordrhein-Westfalen",
+        "Duisburg, Germany",
+        "Duisburg am Rhein",
+        "Duisburg an der Ruhr"
+      ],
+      "sources": [
+        "https://www.duisburg.de/wohnenleben/historie/chronik",
+        "https://www.duisburg.de/tourismus/stadt_erleben/industriekultur/landschaftspark-duisburg-nord",
+        "https://www.duisburg.de/tourismus/stadt_erleben/industriekultur/duisburger-innenhafen",
+        "https://www.duisburg.de/tourismus/",
+        "https://www.duisburg.de/tourismus/stadt_erleben/museen/kultur-und-stadthistorisches-museum",
+        "https://commons.wikimedia.org/wiki/File:Landschaftspark_Duisburg-Nord,_Hochofen.jpg"
+      ],
+      "editorial_notes": "Samostatné velké město (kreisfreie Stadt) v západním Porúří na soutoku Rýna a Ruhr, významné obchodní, průmyslové a logistické centrum s největším vnitrozemským přístavem světa. Královský dvůr v raném středověku, první písemná zmínka 883, opětovné přijetí do Hanzy 1407. Po změně toku Rýna po 1200 se město rozvíjelo jako průmyslový a přístavní uzel. Gerhard Mercator zde žil a pracoval od 1552. Dnešní významné body: Landschaftspark Duisburg-Nord (bývalé hutě, vysoké pece, industriální park a večerní světelná instalace), Innenhafen (historické sklady, muzeum Küppersmühle, moderní architektura a promenády), Salvatorkirche, Mercatorův odkaz, Tiger & Turtle a Sechs-Seen-Platte. Reprezentativní mapový bod historického centra u Burgplatz/Salvatorkirche 51.4344,6.7623 zoom 16. Hero fotografie Landschaftspark Duisburg-Nord, Hochofen.jpg, autor TeKappa, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Duisburg Chronik, Duisburg Tourismus, Landschaftspark, Kultur- und Stadthistorisches Museum, Wikimedia Commons."
+    },
+    {
+      "id": "de-dusseldorf",
+      "name": "Düsseldorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/duesseldorf",
+      "source_file": "seo-pages/places/germany/duesseldorf.js",
+      "coordinates": {
+        "lat": 51.2256,
+        "lon": 6.7735
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Düsseldorf",
+        "de": "Düsseldorf",
+        "en": "Düsseldorf",
+        "es": "Düsseldorf",
+        "fr": "Düsseldorf",
+        "it": "Düsseldorf",
+        "nl": "Düsseldorf"
+      },
+      "aliases": [
+        "Düsseldorf",
+        "Duesseldorf",
+        "Düsseldorf, Nordrhein-Westfalen",
+        "Düsseldorf, Germany"
+      ],
+      "sources": [
+        "https://www.duesseldorf.de/int/duesseldorf-from-fishing-village-to-metropolis",
+        "https://www.duesseldorf.de/int/tourism/discover/old-town",
+        "https://www.visitduesseldorf.de/en/attractions/rhine-embankment-promenade-36aa00a3a7",
+        "https://www.visitduesseldorf.de/en/experience/sights",
+        "https://commons.wikimedia.org/wiki/File:Düsseldorf_(DE),_Rheinuferpromenade_--_2023_--_0027.jpg"
+      ],
+      "editorial_notes": "Düsseldorf, kreisfreie Stadt und Landeshauptstadt Nordrhein-Westfalens seit 1946, metropole am Rhein in der Rhein-Ruhr-Region. Der Ort an der Düssel-Mündung erhielt 1288 Stadtrechte. Altstadt mit Burgplatz, Schlossturm, St. Lambertus, historischem Rathaus und Jan-Wellem-Denkmal; die Altstadt ist ein halber Quadratkilometer mit mehr als 260 Gaststätten/Bars. Rheinuferpromenade mit Blick auf Oberkassel, Königsallee als berühmter Boulevard, MedienHafen mit umgenutzten Hafenbauten und moderner Architektur. Bedeutendes Kunstzentrum mit Kunstsammlung NRW/K20/K21, Kunstakademie und Museen. Repräsentativer Map-Center: Altstadt/Burgplatz und Rheinuferpromenade 51.2256,6.7735, zoom 16. Hero photo Rheinuferpromenade at blue hour, Anil Öztas, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Düsseldorf, Visit Düsseldorf, Wikimedia Commons."
     },
     {
       "id": "de-ebern",
@@ -44032,6 +44293,58 @@
         "https://commons.wikimedia.org/wiki/File:Eschweiler-Weisweiler,_Burg_Weisweiler.jpg"
       ],
       "editorial_notes": "Zweitgrößte Stadt der StädteRegion Aachen (laut Stadtportal rund 58.500 Einwohner), an der Inde am Nordrand der Eifel. Schriftlich 828 als karolingisches Königsgut Ascvilare erwähnt, Stadtrechte 1858. Bergbau und Metallverarbeitung, später Braunkohletagebau bei Weisweiler prägten Stadt und Umgebung; Blausteinsee ist heutiges Erholungsgebiet auf ehemaligem Abbauareal. Weitere markante Ziele: Ruinen der Wasserburg Weisweiler, Innenstadt/Markt, Kulturzentrum Talbahnhof, rheinischer Karneval. City landing page in sieben Sprachen, global discovery. Map center 50.8185, 6.2711 zoom 16; hero image of Burg Weisweiler from Wikimedia Commons, author Eschweiler, public domain dedication, exact Commons file page."
+    },
+    {
+      "id": "de-essen",
+      "name": "Essen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/essen",
+      "source_file": "seo-pages/places/germany/essen.js",
+      "coordinates": {
+        "lat": 51.4566,
+        "lon": 7.0126
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Essen",
+        "de": "Essen",
+        "en": "Essen",
+        "es": "Essen",
+        "fr": "Essen",
+        "it": "Essen",
+        "nl": "Essen"
+      },
+      "aliases": [
+        "Essen",
+        "Essen, Ruhr",
+        "Essen, Nordrhein-Westfalen",
+        "Essen, Germany"
+      ],
+      "sources": [
+        "https://visitessen.de/reiseplanung/das-ist-essen/",
+        "https://visitessen.de/business/standort-beratung/standort-essen/",
+        "https://www.zollverein.de/besuch-planen/was-ist-zollverein/",
+        "https://whc.unesco.org/en/list/975",
+        "https://www.germany.travel/en/cities-culture/essen.html",
+        "https://commons.wikimedia.org/wiki/File:Essen,_Zeche_Zollverein,_2013-07_CN-04.jpg"
+      ],
+      "editorial_notes": "Samostatné velké město (kreisfreie Stadt) v srdci Ruhrgebietu, s téměř 1 200letou historií. Kolem 850 založil biskup Altfrid ženský klášter; později město vyrostlo díky uhlí, Kruppovi a oceli v jedno z hlavních center těžkého průmyslu. Zeche Zollverein, monumentální důlní a koksárenský komplex s architekturou Fritz Schupp a Martin Kremmer, je od 2001 UNESCO; důl byl uzavřen 1986 a koksovna 1993, dnes areál funguje jako kulturní, muzejní, designové a vzdělávací centrum. Další výrazná místa: Museum Folkwang, Villa Hügel a rodinné dědictví Kruppů, Baldeneysee, Grugapark a zahradní město Margarethenhöhe. Essen bylo Evropským hlavním městem kultury 2010 a Evropským zeleným hlavním městem 2017. Reprezentativní mapový bod: historické centrum kolem Essener Dom/Marktplatz 51.4566,7.0126, zoom 16. Hero foto Zeche Zollverein, Essen – Zeche Zollverein – CC BY-SA 3.0 DE, autor Steffen Schmitz (Carschten). Sources: Visit Essen, Zollverein Foundation, UNESCO World Heritage Centre, Germany Travel, Wikimedia Commons."
     },
     {
       "id": "de-esslingen-am-neckar",
@@ -45710,6 +46023,58 @@
       "created_from": "seo_sequence_1807",
       "editorial_summary": "Gießen is a lively university city in central Hesse on the Lahn. Its university was founded in 1607, the Botanical Garden opened in 1609 and remains at its original site, and chemist Justus Liebig taught here from 1824. The city combines a historic centre, riverside green spaces, cultural venues and the interactive Mathematikum science museum, opened in 2002.",
       "editorial_notes": "City landing page: Gießen, Hesse. Map centre 50.5875, 8.6752, zoom 16, framing the historic centre and former Stadtkirche tower with nearby streets. University founded 1607; Botanical Garden established 1609 at original location; Justus Liebig became chemistry professor in 1824; Mathematikum opened 2002 and presents 170+ hands-on exhibits. Sources: official city history and portrait, JLU university history, Hessen tourism, city Mathematikum page. Main photo shows the surviving Gothic tower of former Stadtkirche, Ralf Lotys (Sicherlich), Wikimedia Commons CC BY 3.0. Global city destination, not a landmark child."
+    },
+    {
+      "id": "de-goch",
+      "name": "Goch",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/goch",
+      "source_file": "seo-pages/places/germany/goch.js",
+      "coordinates": {
+        "lat": 51.6784,
+        "lon": 6.1583
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Goch",
+        "de": "Goch",
+        "en": "Goch",
+        "es": "Goch",
+        "fr": "Goch",
+        "it": "Goch",
+        "nl": "Goch"
+      },
+      "aliases": [
+        "Goch",
+        "Goch, Nordrhein-Westfalen",
+        "Goch, Germany",
+        "Goch am Niederrhein"
+      ],
+      "sources": [
+        "https://www.goch.de/kultur-tourismus/goch-erleben/stadtgeschichte",
+        "https://www.goch.de/kultur-tourismus/goch-erleben/goch-und-seine-ortsteile",
+        "https://www.goch.de/kultur-tourismus/wallfahrtsort-goch",
+        "https://www.niederrhein-tourismus.de/attraktion/st.-maria-magdalena-83d3b90b18",
+        "https://commons.wikimedia.org/wiki/File:2024-09-08_Steintor_Goch_19.jpg"
+      ],
+      "editorial_notes": "Goch, významné město Kreis Kleve, historické centrum na Niers v dolnorýnské krajině blízko nizozemské hranice a Reichswaldu. První písemná zmínka 1259, roku 1261 se již označovalo jako město. Středověké opevnění mělo asi 2200 m, čtyři brány a 19 věží; zachovány části hradeb a Steintor. Gotický cihlový kostel St. Maria Magdalena; věž se zřítila 1993 a byla obnovena. Arnold Janssen se zde narodil/baptized; kostel poutním místem od 2005. Mapový bod historického centra/Steintor 51.6784,6.1583 zoom 17. Hero foto Steintor Goch, autor Ziko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Goch Stadtgeschichte, Ortsteile, Wallfahrtsort; Niederrhein Tourismus St. Maria Magdalena; Wikimedia Steintor.",
+      "created_from": "SEO_SEQUENCE.md item 1958; seven-language historical city landing page"
     },
     {
       "id": "de-goeppingen",
@@ -47799,6 +48164,59 @@
       "editorial_notes": "Historische Kreisstadt in Niederbayern am Zusammenfluss von Donau und Altmühl bzw. Main-Donau-Kanal; im Mittelalter eng mit den Wittelsbachern verbunden. Altstadt mit Donautor, Mittertor, historischen Häusern und Ludwigsplatz mit Altem Rathaus. Befreiungshalle auf dem Michelsberg: von König Ludwig I. als Denkmal für die Befreiungskriege gegen Napoleon 1813–1815 beauftragt, von Friedrich Gärtner begonnen und 1863 von Leo von Klenze nach geänderten Plänen vollendet; innen 34 Siegesgöttinnen, außen 18 Kolossalstatuen. Kelheim ist Ausgangspunkt zum Donaudurchbruch/Weltenburger Enge und Kloster Weltenburg. Map center Ludwigsplatz 48.91858,11.87268 zoom 16. Hero photo: Befreiungshalle Kelheim Aussenansicht.jpg, KW2506, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Kelheim, Kelheim Tourismus, Naturpark Altmühltal, Wikimedia Commons."
     },
     {
+      "id": "de-kerpen",
+      "name": "Kerpen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kerpen",
+      "source_file": "seo-pages/places/germany/kerpen.js",
+      "coordinates": {
+        "lat": 50.87194,
+        "lon": 6.69611
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kerpen",
+        "de": "Kerpen",
+        "en": "Kerpen",
+        "es": "Kerpen",
+        "fr": "Kerpen",
+        "it": "Kerpen",
+        "nl": "Kerpen"
+      },
+      "aliases": [
+        "Kerpen",
+        "Kerpen, Nordrhein-Westfalen",
+        "Kerpen, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-kerpen.de/tourismus-kultur-freizeit/tourismus.php",
+        "https://www.rhein-erft-tourismus.de/erlebnisregion/orte-in-der-region/kerpen",
+        "https://www.schlossloersfeld.de/geschichte/",
+        "https://www.archive.nrw.de/stadtarchiv-kerpen/informationen-und-service",
+        "https://commons.wikimedia.org/wiki/File:Kerpen_Schloss_Loersfeld_Vorburg.jpg"
+      ],
+      "editorial_notes": "Kerpen, Stadt im Rhein-Erft-Kreis und Geburtsort Adolph Kolpings. Schloss Loersfeld: Besitz 1262 erwähnt, weitgehend spätmittelalterlich/renaissancezeitliche Anlage mit englischem Landschaftspark von rund 10 ha. Schloss Türnich, Burg Bergerhausen, Kolping-Museum und historische Ortskerne prägen die Stadtteile. Motorsporttradition in Verbindung mit der Schumacher-Familie und Kartbahn; Kerpen liegt nahe Köln und bietet grüne Bereiche, Erft-Radwege und vielfältige Ortsteile. Repräsentativer Punkt für städtischen Map-Ausschnitt: 50.87194,6.69611.",
+      "editorial_summary": "Rheinische Stadt nahe Köln zwischen Wasserburgen, Adolph Kolpings sozialem Erbe, Motorsportgeschichte und grünen Landschaften.",
+      "source_notes": "Stadt Kerpen, Rhein-Erft Tourismus, Schloss Loersfeld und Archivportal NRW; Foto A.Savin, Wikimedia Commons, Free Art License.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "de-kirchheimbolanden",
       "name": "Kirchheimbolanden",
       "country_code": "DE",
@@ -48015,6 +48433,60 @@
       "editorial_notes": "Samostatná památková landing page pro Klein Venedig, bývalou rybářskou osadu v bamberské Inselstadt, lokální landmark cluster města Bamberg a mimo globální evropskou síť měst. Důmřadí na Regnitz tvoří převážně historické hrázděné domy s drobnými zahradami a přístupy k řece; nejstarší části sahají do 15. století. Označení Klein Venedig se podle Bamberg Tourismus objevilo poprvé v tisku roku 1842. Nejlepší výhled je z protějšího nábřeží Am Leinritt, odkud míjejí domy také vyhlídkové lodě. Souřadnice reprezentativního bodu 49.8936,10.8824, zoom 17. Hero photo Bamberg klein Venedig-20200421-RM-160802.jpg, Reinhold Möller (Ermell), Wikimedia Commons, CC BY-SA 4.0. Zdroje Bamberg Tourismus, visit Bamberg, městská památková dokumentace a Wikimedia Commons."
     },
     {
+      "id": "de-kleve",
+      "name": "Kleve",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kleve",
+      "source_file": "seo-pages/places/germany/kleve.js",
+      "coordinates": {
+        "lat": 51.7878,
+        "lon": 6.1385
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kleve",
+        "de": "Kleve",
+        "en": "Kleve",
+        "es": "Kleve",
+        "fr": "Clèves",
+        "it": "Kleve",
+        "nl": "Kleef"
+      },
+      "aliases": [
+        "Kleve",
+        "Cleves",
+        "Kleef",
+        "Kleve am Niederrhein",
+        "Kleve, Nordrhein-Westfalen",
+        "Kleve, Germany"
+      ],
+      "sources": [
+        "https://www.kleve-erleben.de/en/Tourist-Attractions/",
+        "https://www.kleve-erleben.de/en/die-schwanenburg/",
+        "https://www.kleve-erleben.com/en/ein-tag-in-kleve/",
+        "https://www.niederrhein-tourismus.de/attraktion/schwanenburg-9df5db346d",
+        "https://commons.wikimedia.org/wiki/File:Schwanenburg_Kleve.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Kleve, historické centrum Dolního Rýna blízko nizozemské hranice. Schwanenburg je v pramenech zmiňován od 1020, labuť na věži souvisí s legendou o Lohengrinovi; hrad a město byly sídlem hrabat a vévodů z Kleve. Johann Moritz von Nassau-Siegen v 17. století přetvořil okolí v kulturní zahradní krajinu s alejemi, výhledy a historickými parky. Další hlavní body: gotická Stiftskirche St. Maria, Museum Kurhaus Kleve s vazbou na moderní umění a Josepha Beuyse. Reprezentativní mapový bod Schwanenburg/Schlossberg 51.7878,6.1385 zoom 17. Hero foto Schwanenburg Kleve.jpg, autor Maparial, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Kleve Erleben https://www.kleve-erleben.de/en/Tourist-Attractions/ ; https://www.kleve-erleben.de/en/die-schwanenburg/ ; Niederrhein Tourismus https://www.niederrhein-tourismus.de/attraktion/schwanenburg-9df5db346d ; Wikimedia https://commons.wikimedia.org/wiki/File:Schwanenburg_Kleve.jpg",
+      "created_from": "SEO_SEQUENCE.md item 1957; seven-language historical city landing page"
+    },
+    {
       "id": "de-kloster-andechs",
       "name": "Kloster Andechs",
       "country_code": "DE",
@@ -48228,6 +48700,59 @@
         "https://www.germany.travel/en/cities-culture/koblenz.html"
       ],
       "editorial_notes": "Koblenz, kreisfreie Stadt und Verwaltungssitz des Landkreises Mayen-Koblenz, am Zusammenfluss von Rhein und Mosel. Namensursprung im lateinischen Castellum apud Confluentes. Deutsches Eck: Landzunge am Mosel-Rhein-Zusammenfluss; Denkmal Kaiser Wilhelm I. nach Standortwahl 1891 eingeweiht 1897; Teil des UNESCO-Welterbes Oberes Mittelrheintal seit 2002. Festung Ehrenbreitstein in heutiger preußischer Gestalt 1817–1828, Standort mit älterer Befestigungstradition, hoch über dem Rhein. Altstadt: barocke Vier Türme, Rathaus, Schängelbrunnen; Kurfürstliches Schloss und Schloss Stolzenfels als weitere historische Orte. Map focus Deutsches Eck/Altstadt 50.36309, 7.60556 zoom 17. Hero image: Deutsches Eck Koblenz.jpg, Pedelecs, Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-koeln",
+      "name": "Köln",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/koeln",
+      "source_file": "seo-pages/places/germany/koeln.js",
+      "coordinates": {
+        "lat": 50.9407,
+        "lon": 6.9599
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kolín nad Rýnem",
+        "de": "Köln",
+        "en": "Cologne",
+        "es": "Colonia",
+        "fr": "Cologne",
+        "it": "Colonia",
+        "nl": "Keulen"
+      },
+      "aliases": [
+        "Cologne, Germany",
+        "Köln, Nordrhein-Westfalen",
+        "Cologne Cathedral",
+        "Kölner Dom"
+      ],
+      "discovery_scope": "global",
+      "sources": [
+        "https://www.cologne-tourism.com/arts-culture/sights",
+        "https://www.cologne-tourism.com/arts-culture/neighborhoods/detail/old-town",
+        "https://whc.unesco.org/en/list/292/",
+        "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_cathedral.jpg"
+      ],
+      "editorial_notes": "Köln, kreisfreie Stadt am Rhein und größte Stadt Nordrhein-Westfalens, mit rund zweitausendjähriger Stadtgeschichte. Römische Ursprünge als Colonia Claudia Ara Agrippinensium und bedeutendes Verwaltungs- und Handelszentrum. Historisches Zentrum mit Dom, UNESCO-Welterbe; Bau ab 1248, Vollendung 1880, Dreikönigenschrein als bedeutendes Pilgerziel. Altstadt mit Rathaus, Alter Markt, archäologischen Spuren und Rheinpromenade. Zwölf romanische Kirchen, Museum Ludwig, Wallraf-Richartz-Museum und Römisch-Germanisches Museum. Hohenzollernbrücke mit Blick auf den Dom und Verbindung zu Deutz. Repräsentativer Map-Punkt 50.9407,6.9599 am Dom/Altstadt; Zoom 16 für Dom, Altstadt, Rhein und zentrale Museen. Hero photo Köln cathedral.jpg, Bheemarasetty, Wikimedia Commons, CC BY-SA 4.0.",
+      "editorial_summary": "Rheinmetropole mit UNESCO-Dom, römischen Wurzeln, zwölf romanischen Kirchen, Museen und lebendiger Altstadt.",
+      "source_notes": "KölnTourismus: Sehenswürdigkeiten und Altstadt; UNESCO World Heritage Centre: Cologne Cathedral; Wikimedia Commons: Köln cathedral.jpg, Bheemarasetty, CC BY-SA 4.0.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "de-koenigsbrunn",
@@ -48476,6 +49001,57 @@
         "https://commons.wikimedia.org/wiki/File:Korbach_St.Killian_von_S%C3%BCdosten.jpg"
       ],
       "editorial_notes": "Samostatná historická Kreisstadt a jediná hesenská členská obec Hanzy. Počátky u karolinského královského dvorce, poprvé písemně doloženo 980; městská práva podle Soestu 1188. Ve středověku Altstadt a Neustadt, sjednocení 1377, radnice na bývalé hranici a dvojitý prstenec hradeb. Kilianskirche gotická trojlodní halová stavba 1335–1450; Tylenturm kolem 1325, vyhlídková plošina 25 m. Eisenberg u Goldhausenu je významná historická zlatá lokalita. Mapový bod Rathausplatz / historické centrum 51.2750, 8.8730, zoom 16. Hero fotografie Korbach St.Killian von Südosten.jpg, An-d, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Korbach, Visit Kassel, LAGIS Hessen, Wikimedia Commons."
+    },
+    {
+      "id": "de-krefeld",
+      "name": "Krefeld",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/krefeld",
+      "source_file": "seo-pages/places/germany/krefeld.js",
+      "coordinates": {
+        "lat": 51.3369,
+        "lon": 6.5619
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krefeld",
+        "de": "Krefeld",
+        "en": "Krefeld",
+        "es": "Krefeld",
+        "fr": "Krefeld",
+        "it": "Krefeld",
+        "nl": "Krefeld"
+      },
+      "aliases": [
+        "Krefeld",
+        "Krefeld, Nordrhein-Westfalen",
+        "Krefeld, Germany",
+        "Seidenstadt Krefeld"
+      ],
+      "sources": [
+        "https://www.nrw-tourismus.de/staedte/krefeld",
+        "https://www.deutschestextilmuseum.de/en-gb/das-museum",
+        "https://kunstmuseenkrefeld.de/en/Museum/Haus-Lange-Haus-Esters",
+        "https://www.hso-nrw.de/historische-stadt-und-ortskerne/krefeld/",
+        "https://kunstmuseenkrefeld.de/de/Museum/Kaiser-Wilhelm-Museum"
+      ],
+      "editorial_notes": "Krefeld je samostatné město na Dolním Rýně, známé jako Seidenstadt. Mennonitští řemeslníci a obchodníci založili v 17. století hedvábnickou tradici; průmysl v 18. století podporoval Fridrich Veliký. Kaiser Wilhelm Museum bylo otevřeno roku 1897. Haus Lange a Haus Esters navrhl Ludwig Mies van der Rohe pro textilní průmyslníky Hermanna Langeho a Josefa Esterse v letech 1927–1928; Deutsches Textilmuseum v historické čtvrti Linn spravuje přibližně 30 000 textilních předmětů. Linn je součástí Krefeldu od roku 1901; vodní hrad má počátky ve 12. století, roku 1702 byl zničen a po převzetí městem v roce 1924 se začalo s obnovou. Reprezentativní mapový bod: centrum u Kaiser Wilhelm Museum/Karlsplatz 51.3369,6.5619, zoom 16. Hero fotografie Kaiser Wilhelm Museum; foto kredit Kunstmuseen Krefeld."
     },
     {
       "id": "de-kronach",
@@ -49510,6 +50086,59 @@
       "created_from": "seo_sequence_1819",
       "editorial_summary": "Lauterbach in the Vogelsberg district of Hesse is a historic town first recorded in 812 and granted town rights in 1266. The Lauter stream crosses its centre, where basalt-paved streets, half-timbered buildings and historic stepping stones shape the old town. Its Rococo Protestant town church (1763–1768) and baroque Hohhaus palace (1769–1773, now a regional museum) define the townscape. Lauterbach serves as a gateway to cycling the Vulkanradweg and exploring the Vulkanregion Vogelsberg nature park.",
       "editorial_notes": "Kreisstadt Vogelsbergkreis in Hessen, situated at the transition from the Vogelsberg uplands to the Fulda basin. Place first documented 812; town rights 1266; named after the Lauter stream crossing the old town. Basalt-paved streets, Fachwerk, historic stepping stones crossing Lauter. Protestant Stadtkirche built 1763–1768 in Rococo by Georg and Georg Veit Koch; over 40 m tower, panoramic viewing platform. Hohhaus baroque town palace built 1769–1773, now regional museum. Map focus Markt/Stadtkirche/Altstadt: 50.6367, 9.3965 zoom 17. Hero photo Blick zur Stadtkirche by Dguendel, Wikimedia Commons CC BY 3.0. Sources: Stadt Lauterbach official history, church tower tour, Hohhaus museum, Vulkanregion Vogelsberg and regional tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-leverkusen",
+      "name": "Leverkusen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/leverkusen",
+      "source_file": "seo-pages/places/germany/leverkusen.js",
+      "coordinates": {
+        "lat": 51.0333,
+        "lon": 6.9833
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leverkusen",
+        "de": "Leverkusen",
+        "en": "Leverkusen",
+        "es": "Leverkusen",
+        "fr": "Leverkusen",
+        "it": "Leverkusen",
+        "nl": "Leverkusen"
+      },
+      "aliases": [
+        "Leverkusen, Nordrhein-Westfalen",
+        "Leverkusen, Germany",
+        "Schloss Morsbroich",
+        "Bayer Leverkusen"
+      ],
+      "sources": [
+        "https://www.nrw-tourismus.de/bahntouren/kunstexpress",
+        "https://www.baukunst-nrw.de/objekte/742-schloss-morsbroich",
+        "https://www.leverkusen.com/denkmal/index.php?view=00001",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Morsbroich_in_Leverkusen.jpg"
+      ],
+      "editorial_notes": "Leverkusen, Stadt am Rhein in Nordrhein-Westfalen, mit junger urbaner Geschichte und starkem Industriebezug. Chemiker Carl Leverkus gründete im 19. Jahrhundert eine Ultramarinproduktion, nach ihm wurde die Stadt benannt; Bayer übernahm 1891 Areale der Fabrik. Schloss Morsbroich, ab 1220 erwähnt und 1774 barock umgebaut, ist heute Museum für zeitgenössische Kunst mit Park und Skulpturen. Japanischer Garten, Neulandpark und Rheinufer ergänzen das Kultur- und Grünangebot; die Stadt ist auch für Fußball und Bayer 04 bekannt. Repräsentativer Map-Punkt 51.0333,6.9833 nahe Stadtmitte, Zoom 14 für Zentrum und wichtige Ziele. Hero-Foto Schloss Morsbroich in Leverkusen.jpg, TipFox, Wikimedia Commons, CC BY-SA 4.0.",
+      "editorial_summary": "Rheinische Industriestadt mit Bayer-Geschichte, barockem Schloss Morsbroich, zeitgenössischer Kunst, Japanischem Garten und grünen Rheinufern.",
+      "source_notes": "NRW Tourismus: Kunstexpress und Leverkusen; baukunst-nrw: Schloss Morsbroich; Leverkusen.com Denkmal; Wikimedia Commons: Schloss Morsbroich in Leverkusen.jpg, TipFox, CC BY-SA 4.0.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "de-lichtenfels",
@@ -50614,6 +51243,60 @@
       "editorial_notes": "Kreisstadt Landkreis Merzig-Wadern im Saarland, am Fluss Saar in der Saar-Lor-Lux-Region nahe Frankreich und Luxemburg. Bedeutende historische Merkmale: St. Peter als romanischer Sakralbau mit barockem Interieur, historisches Rathaus, Fellenberg-Schlösschen/Museum. Wolfspark Werner Freund im Kammerforst prägte den Beinamen „Stadt der Wölfe“; Garten der Sinne auf dem Kreuzberg, Viez (saarländischer Apfelwein), Wander- und Radwege, Flusslandschaft und Weinberge. Offizielle Stadtinformationen nennen keltisch-römische Ursprünge, mittelalterliche Verwaltungsgeschichte des Merzig-Saargau und formelle Stadtrechte im 19. Jahrhundert. Map center 49.4432, 6.6420 bei St. Peter, zoom 15. Hero photo: Merzig, the church St.Peter.jpg, author Dguendel, Wikimedia Commons, CC BY 3.0, license https://creativecommons.org/licenses/by/3.0/. Sources: Stadt Merzig, Landkreis Merzig-Wadern, Saarschleifenland tourism, Wikimedia Commons."
     },
     {
+      "id": "de-mettmann",
+      "name": "Mettmann",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mettmann",
+      "source_file": "seo-pages/places/germany/mettmann.js",
+      "coordinates": {
+        "lat": 51.2506,
+        "lon": 6.9767
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mettmann",
+        "de": "Mettmann",
+        "en": "Mettmann",
+        "es": "Mettmann",
+        "fr": "Mettmann",
+        "it": "Mettmann",
+        "nl": "Mettmann"
+      },
+      "aliases": [
+        "Mettmann",
+        "Mettmann, Nordrhein-Westfalen",
+        "Mettmann, Germany",
+        "Neanderthal City"
+      ],
+      "sources": [
+        "https://www.neanderland.de/das-neanderland/zehn-staedte-eine-region/mettmann",
+        "https://www.neanderland.de/en/das-neanderland/zehn-staedte-eine-region/mettmann",
+        "https://www.mettmann.de/web/kunst-kultur/alte-buergermeisterei-und-stadtgeschichtshaus/alte-buergermeisterei-und-stadtgeschichtshaus-2-3/",
+        "https://www.mettmann.de/neandertal/fundstelle.php",
+        "https://commons.wikimedia.org/wiki/File:2026-08-07_Neanderthal_Museum_081.jpg"
+      ],
+      "editorial_notes": "Mettmann, Kreisstadt Kreis Mettmann v metropolitní oblasti Rhein-Ruhr, historická Oberstadt s tržištěm, klikatými uličkami a břidlicí obloženými bergisch domy. Medamana je doložena roku 904; tradice sahá ke královskému dvoru z doby Karla Velikého. St. Lambertus na Kirchplatz je kostel z 12. století. Alte Bürgermeisterei, hrázděný dům z roku 1584, dnes hostí Stadtgeschichtshaus s expozicí na třech podlažích. Údolí Neander leží nedaleko: v roce 1856 zde byly objeveny lidské pozůstatky, podle nichž vznikl název Neandertálce. Neanderthal Museum představuje čtyři miliony let lidských dějin; okolí nabízí místo nálezu, ledovou wildlife rezervaci a uměleckou stezku. Reprezentativní mapový bod 51.2506,6.9767 u historického trhu/St. Lambertus, zoom 16. Hero foto Neanderthal Museum 081, Ziko van Dijk, Wikimedia Commons, CC BY-SA 4.0.",
+      "editorial_summary": "Historická Oberstadt s kostelem sv. Lamberta a muzeem v hrázděné Alte Bürgermeisterei, poblíž světově proslulého Neanderthal Museum a údolí objevu neandertálců.",
+      "source_notes": "Neanderland Tourism: Mettmann city profile, Neanderthal Museum and Alte Bürgermeisterei; Stadtverwaltung Mettmann: Stadtgeschichtshaus and Neandertal; Wikimedia Commons: Neanderthal Museum 081, Ziko van Dijk, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 1959; seven-language historical city landing page"
+    },
+    {
       "id": "de-metzingen",
       "name": "Metzingen",
       "country_code": "DE",
@@ -50874,6 +51557,110 @@
       "editorial_notes": "Historické alpské městečko v údolí Isaru v Horním Bavorsku, na staré obchodní cestě přes Alpy, poprvé písemně doložené před více než 900 lety. Bozeńský trh sem v letech 1487–1679 přilákal benátské obchodníky a přinesl rozkvět. Houslař Matthias Klotz se vyučil v Padově a vrátil se roku 1684; jeho tradice dala Mittenwaldu mezinárodní renomé ve výrobě smyčcových nástrojů. Geigenbaumuseum vystavuje přibližně 200 houslí a dalších strunných nástrojů. Obermarkt a historické domy zdobí Lüftlmalerei s biblickými, řemeslnými a tržními motivy; významnou dominantu tvoří barokní kostel St. Peter und Paul. V okolí Karwendel, Kranzberg, Dammkar, Lautersee a Ferchensee. Mapový bod Obermarkt 47.4424, 11.2611, zoom 16. Hero fotografie Neunerhaus Obermarkt 24, autor Bbb, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Alpenwelt Karwendel – Ortsgeschichte, Mittenwald, Geigenbaumuseum; Wikimedia Commons."
     },
     {
+      "id": "de-moenchengladbach",
+      "name": "Mönchengladbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/moenchengladbach",
+      "source_file": "seo-pages/places/germany/moenchengladbach.js",
+      "coordinates": {
+        "lat": 51.1924,
+        "lon": 6.431
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mönchengladbach",
+        "de": "Mönchengladbach",
+        "en": "Mönchengladbach",
+        "es": "Mönchengladbach",
+        "fr": "Mönchengladbach",
+        "it": "Mönchengladbach",
+        "nl": "Mönchengladbach"
+      },
+      "aliases": [
+        "Mönchengladbach",
+        "Moenchengladbach",
+        "Gladbach",
+        "Mönchengladbach, Nordrhein-Westfalen",
+        "Mönchengladbach, Germany"
+      ],
+      "sources": [
+        "https://www.moenchengladbach.de/erste-anfaenge",
+        "https://www.moenchengladbach.de/aktuell-aktiv/freizeit-in-der-stadt",
+        "https://www.moenchengladbach.de/aktuell-aktiv/freizeit-in-der-stadt/sehenswuerdigkeiten/",
+        "https://stadt-land-niederrhein.de/region/moenchengladbach/",
+        "https://www.museum-abteiberg.de/museum-und-stadt/stadt-und-region-entdecken/museum-schloss-rheydt",
+        "https://commons.wikimedia.org/wiki/File:M%C3%BCnster_M%C3%B6nchengladbach.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) na západě oblasti Rhein-Ruhr, s Münster St. Vitus, Museum Abteiberg, Schloss Rheydt, historickými čtvrtěmi a fotbalovou tradicí. Historie města začíná založením benediktinského opatství roku 974 kolínským arcibiskupem Gerem; současná městská struktura vznikla sloučením Mönchengladbachu, Rheydtu a Wickrathu roku 1975. Textilní průmysl městu vynesl přezdívku Rheinisches Manchester. Museum Abteiberg otevřelo roku 1982, architekt Hans Hollein. Münster St. Vitus je románská bazilika z 12.–13. století. Schloss Rheydt je dochovaný renesanční zámek Dolního Rýna. Reprezentativní mapový bod: Münster St. Vitus, 51.1924, 6.4310, zoom 16. Hero fotografie: Münster Mönchengladbach.jpg, BjöRe, Wikimedia Commons, CC0 1.0. Zdroje: městský web, Stadt-Land-Niederrhein, Museum Abteiberg, Wikimedia Commons."
+    },
+    {
+      "id": "de-moers",
+      "name": "Moers",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/moers",
+      "source_file": "seo-pages/places/germany/moers.js",
+      "coordinates": {
+        "lat": 51.4499,
+        "lon": 6.6247
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moers",
+        "de": "Moers",
+        "en": "Moers",
+        "es": "Moers",
+        "fr": "Moers",
+        "it": "Moers",
+        "nl": "Moers"
+      },
+      "aliases": [
+        "Moers",
+        "Moers, North Rhine-Westphalia",
+        "Moers, Nordrhein-Westfalen",
+        "Moers, Germany"
+      ],
+      "sources": [
+        "https://baukunst-nrw.de/objekte/679-moerser-schloss",
+        "https://gmgv-moers.de/schloss-moers/",
+        "https://www.niederrhein-tourismus.de/attraktion/schloss-moers-e69d59b696",
+        "https://commons.wikimedia.org/wiki/File:Moers,_Schloss,_2024-07_CN-01.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace na západním okraji Rhein-Ruhr v Dolním Rýně. Hlavním historickým tématem je Schloss Moers, bývalá vodní tvrz hrabat z Moers, původní věžový hrad kolem roku 1200 a dnešní kulturní areál s Grafschafter Museum (od 1908) a Schlosstheater; navazující Schlosspark a historické centrum. Městský požár 1605 zničil mnoho starších záznamů. Souřadnice reprezentativního centra hradu a starého města 51.4499,6.6247, zoom 16. Hero fotografie: Moers, Schloss, 2024-07 CN-01.jpg, Steffen Schmitz (Carschten), Wikimedia Commons, CC BY-SA 4.0. Zdroje: baukunst-nrw, Grafschafter Museums- und Geschichtsverein Moers, Niederrhein Tourismus, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1966; seven-language city landing page"
+    },
+    {
       "id": "de-montabaur",
       "name": "Montabaur",
       "country_code": "DE",
@@ -51016,6 +51803,56 @@
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku na řece Inn, poprvé písemně doložené roku 935 a jako město roku 1239. Po staletí salcburská enkláva uprostřed Bavorska; k Bavorsku se vrátilo 1802. Historický Stadtplatz zhruba 500 m, založen kolem 1300, po požáru 1640 přestavěn v Inn-Salzach stylu s barevnými měšťanskými domy a arkádami. Významné: Rathaus s mlýnským kolem, Nagelschmiedturm (Münchner Tor), Stadtpfarrkirche St. Nikolaus, Haberkasten. Mapový střed 48.2425, 12.5229, zoom 16. Hero fotografie Stadtplatz Mühldorf am Inn 01.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Mühldorf, Inn-Salzach Tourismus, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1127; seven-language city landing page"
+    },
+    {
+      "id": "de-muelheim-an-der-ruhr",
+      "name": "Mülheim an der Ruhr",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/muelheim-an-der-ruhr",
+      "source_file": "seo-pages/places/germany/muelheim-an-der-ruhr.js",
+      "coordinates": {
+        "lat": 51.4267,
+        "lon": 6.8703
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mülheim an der Ruhr",
+        "de": "Mülheim an der Ruhr",
+        "en": "Mülheim an der Ruhr",
+        "es": "Mülheim an der Ruhr",
+        "fr": "Mülheim an der Ruhr",
+        "it": "Mülheim an der Ruhr",
+        "nl": "Mülheim an der Ruhr"
+      },
+      "aliases": [
+        "Mülheim an der Ruhr",
+        "Mülheim, Nordrhein-Westfalen",
+        "Mülheim an der Ruhr, Germany",
+        "Mülheim Ruhr"
+      ],
+      "sources": [
+        "https://www.nrw-tourismus.de/schloesser-burgen/schloss-broich",
+        "https://geo.muelheim-ruhr.de/sehenswuerdigkeit/aquarius_wassermuseum/15683",
+        "https://www.camera-obscura-muelheim.de/",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Broich_Stadt_MH.JPG"
+      ],
+      "editorial_notes": "Mülheim an der Ruhr, kreisfreie Stadt im Ruhrgebiet am Fluss Ruhr. Schloss Broich mit Ursprüngen im 9. Jahrhundert, eine der ältesten erhaltenen karolingischen Burganlagen im deutschsprachigen Raum; früher bedeutender Ruhrübergang, später Adelssitz, Jugendaufenthalt der späteren preußischen Königin Luise. Grüner MüGa-Park nahe Zentrum. Aquarius-Wasserturm (1893 erbaut, 1982 stillgelegt) heute interaktives Wassermuseum und Aussichtspunkt; Camera Obscura im ehemaligen Eisenbahnwasserturm mit Ausstellung zur Vorgeschichte des Films. Ruhrpromenade, Wasser- und Industriekultur, grüne Flusslandschaft. Map-Center Schloss Broich/Innenstadt 51.4267,6.8703 zoom 17. Hero image Schloss Broich mit Blick auf die Innenstadt, Ruesterstaude, Wikimedia Commons, CC BY-SA 3.0. Quellen: NRW Tourismus, Stadt Mülheim, Camera Obscura, Wikimedia Commons."
     },
     {
       "id": "de-muhlacker",
@@ -51890,6 +52727,60 @@
         "https://commons.wikimedia.org/wiki/File:Neunkirchen_(Saar)_Altes_H%C3%BCttenareal_Gebl%C3%A4sehalle.JPG"
       ],
       "editorial_notes": "Neunkirchen je Kreisstadt Landkreis Neunkirchen, dříve významné hutní město na řece Blies v Saarlandu. První písemná zmínka 1281; první železárna založena 1593. Rodina Stummů ovlivnila rozvoj železáren a města. Poslední vysoká pec byla vyhasnuta 1982; bývalý areál byl přeměněn na Altes Hüttenareal (AHA), zhruba 40hektarovou industrální a kulturní krajinu s vysokými pecemi, Gebläsehalle, Wasserturm (dnes kino), Stummsche Reithalle, parkem a akcemi. Gruben- a Hüttenweg umožňují projít areál a jeho průmyslovou historii. Reprezentativní mapový bod AHA 49.346154,7.170620, zoom 16. Hero fotografie Gebläsehalle, autor atreyu, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Neunkirchen, Region Neunkirchen, Wege und Punkte, Wikimedia Commons."
+    },
+    {
+      "id": "de-neuss",
+      "name": "Neuss",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neuss",
+      "source_file": "seo-pages/places/germany/neuss.js",
+      "coordinates": {
+        "lat": 51.199,
+        "lon": 6.6932
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neuss",
+        "de": "Neuss",
+        "en": "Neuss",
+        "es": "Neuss",
+        "fr": "Neuss",
+        "it": "Neuss",
+        "nl": "Neuss"
+      },
+      "aliases": [
+        "Neuss",
+        "Neuss am Rhein",
+        "Neuß",
+        "Novaesium",
+        "Neuss, Nordrhein-Westfalen",
+        "Neuss, Germany"
+      ],
+      "sources": [
+        "https://www.neuss.de/erleben/geschichte/stadthistorie",
+        "https://www.neuss.de/erleben/geschichte/neuss-historisch/quirinus-muenster",
+        "https://www.neuss.de/erleben/geschichte/neuss-historisch/obertor",
+        "https://www.hanse.org/en/tourist/neuss",
+        "https://www.rheinischehanse.de/en/neuss-en/",
+        "https://commons.wikimedia.org/wiki/File:Neuss_StQuirin_von_SO3.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Neuss na levém břehu Rýna v Rhein-Kreis Neuss, Severní Porýní-Vestfálsko. Římské vojenské stanoviště Novaesium založeno 16 př. n. l. u ústí Erftu; civilní osada a obchodní význam. Quirinus-Münster: základní kámen 1209 Wolbero, pozdně románská bazilika a poutní centrum, barokní kopule po požáru 1741, Basilica minor od 2009. Obertor z počátku 13. století poslední zachovaná z původních šesti městských bran. Odolání burgundskému obléhání 1475 a hansovní privilegia. Neuss dnes historické centrum, kulturní město a velký vnitrozemský přístav. Reprezentativní mapový bod 51.1990,6.6932 u Quirinus-Münster/Münsterplatz, zoom 16. Hero fotografie St. Quirinus od jihovýchodu, Beckstet, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Neuss Historie/Quirinus/Obertor, Hanse.org, Rheinische Hanse, Commons."
     },
     {
       "id": "de-neustadt-an-der-aisch",
@@ -55813,6 +56704,59 @@
       "editorial_notes": "Významná samostatná městská destinace a průmyslové, kulturní i správní centrum Dolních Frank. Schweinfurt leží na Mohanu; historické kořeny jako svobodné říšské město, městská obnova po zkáze roku 1554. Renesanční radnice Nikolaus Hofmann, dokončena 1570–1572; staré čtvrti Zürch a Fischerrain, Schrotturm spojený s výrobou broků. Friedrich Fischer od roku 1883 používal vlastní kuličkovou brusku k sériové výrobě přesných kalených ocelových kuliček, klíčová inovace pro ložiskový průmysl. Museum Georg Schäfer s významnou sbírkou německého malířství 1760–1930 a Kunsthalle se současným uměním. Mapa: historické centrum/Marktplatz, 50.0450,10.2340, zoom 16. Hero fotografie renesanční radnice na Marktplatz: Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Schweinfurt Tourism, FrankenTourismus, městská Standortbeschreibung, Wikimedia Commons."
     },
     {
+      "id": "de-siegburg",
+      "name": "Siegburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/siegburg",
+      "source_file": "seo-pages/places/germany/siegburg.js",
+      "coordinates": {
+        "lat": 50.8009,
+        "lon": 7.2075
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Siegburg",
+        "de": "Siegburg",
+        "en": "Siegburg",
+        "es": "Siegburg",
+        "fr": "Siegburg",
+        "it": "Siegburg",
+        "nl": "Siegburg"
+      },
+      "aliases": [
+        "Siegburg",
+        "Siegburg, Nordrhein-Westfalen",
+        "Siegburg, Germany"
+      ],
+      "sources": [
+        "https://siegburg.de/stadtleben-aktuelles/stadtportraet/",
+        "https://siegburg.de/strukturierte-daten/orte/sehenswuerdigkeiten/abtei-michaelsberg/",
+        "https://tourismus-siegburg.de/sehenswertes-geschichtliches/sehenswertes/",
+        "https://naturregion-sieg.de/flussregion/unsere-orte/siegburg",
+        "https://commons.wikimedia.org/wiki/File:Siegburg_Abtei_von_SO.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Rhein-Sieg-Kreis mezi Kolínem a Bonnem, na Sieg a Agger; opatství na Michaelsbergu založil kolínský arcibiskup Anno II. roku 1064 a stalo se základem městského rozvoje. Siegburg proslula keramickou výrobou a historickým tržištěm, kolem něhož leží St. Servatius s významným středověkým pokladem a Stadtmuseum, rodný dům skladatele Engelberta Humperdincka. Michaelsberg s bývalým benediktinským klášterem, dnes využívaným KSI a karmelitány, tvoří výraznou dominantu. Okolí nabízí Siegaue, Siegsteig, cyklotrasu podél Sieg a Wahnbachtalsperre. Reprezentativní bod 50.8009,7.2075, mapový zoom 15 pro centrum a Michaelsberg.",
+      "editorial_summary": "Historické město na Sieg s opatstvím Michaelsberg, slavnou keramickou tradicí, středověkým pokladem St. Servatius a živým centrem mezi Kolínem a Bonnem.",
+      "source_notes": "Stadt Siegburg Stadtporträt a Stadtgeschichte; Tourismusförderung Siegburg Sehenswürdigkeiten; Naturregion Sieg. Fotografie Siegburg Abtei von SO.jpg, Beckstet, Wikimedia Commons, CC BY-SA 3.0.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "de-sigmaringen",
       "name": "Sigmaringen",
       "country_code": "DE",
@@ -56994,6 +57938,59 @@
       "editorial_notes": "Samostatné město (kreisfreie Stadt) na Mosele a významné historické centrum Porýní-Falce. Augusta Treverorum vznikla za císaře Augusta; ve 3.–4. století patřila k římským císařským rezidencím. Porta Nigra, Aula Palatina, císařské lázně, amfiteátr, římský most, katedrála a kostel Panny Marie jsou součástí římských památek UNESCO zapsaných roku 1986. Reprezentativní mapový bod historického centra u Porta Nigra: 49.7567, 6.6414, zoom 17. Hero fotografie Porta Nigra s uvedenou atribucí CC BY-SA 4.0."
     },
     {
+      "id": "de-troisdorf",
+      "name": "Troisdorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/troisdorf",
+      "source_file": "seo-pages/places/germany/troisdorf.js",
+      "coordinates": {
+        "lat": 50.8173,
+        "lon": 7.1658
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Troisdorf",
+        "de": "Troisdorf",
+        "en": "Troisdorf",
+        "es": "Troisdorf",
+        "fr": "Troisdorf",
+        "it": "Troisdorf",
+        "nl": "Troisdorf"
+      },
+      "aliases": [
+        "Troisdorf",
+        "Troisdorf, Nordrhein-Westfalen",
+        "Troisdorf, Germany"
+      ],
+      "sources": [
+        "https://www.troisdorf.de/de/rathaus-service/stadtportraet/burg-wissem/",
+        "https://www.troisdorf.de/de/freizeit-familie/troisdorf-entdecken/rund-um-die-burg-wissem/",
+        "https://www.troisdorf.de/de/rathaus-service/stadtportraet/sehenswuerdigkeiten/",
+        "https://www.troisdorf.de/de/natur-kultur/wahner-heide/",
+        "https://commons.wikimedia.org/wiki/File:Troisdorf_Burg_Wissem.jpg"
+      ],
+      "editorial_notes": "Troisdorf, největší město Rhein-Sieg-Kreis mezi Kolínem a Bonnem, se rozvíjelo průmyslem a dopravou od 19. století. Výrazná Burg Wissem, bývalé šlechtické sídlo s kořeny v merovejské době a první písemnou zmínkou 1474, dnes tvoří kulturní areál: od roku 1982 Bilderbuchmuseum, dále MUSIT (městské a průmyslové dějiny), Wahner Heide Portal a kreativní dílny. Zámecký park plynule navazuje na přírodní rezervaci Wahner Heide o rozloze zhruba 50 km², území s cennými stanovišti a asi 700 ohroženými druhy. Reprezentativní mapový bod Burg Wissem 50.8173,7.1658; zoom 14 pro město a zelené okolí.",
+      "editorial_summary": "Průmyslové město mezi Kolínem a Bonnem s kulturním areálem Burg Wissem a přímým vstupem do chráněné Wahner Heide.",
+      "source_notes": "Stadt Troisdorf: Burg Wissem, Rund um die Burg Wissem, Sehenswürdigkeiten a Wahner Heide. Fotografie Troisdorf Burg Wissem.jpg, Stadt Troisdorf, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "de-trossingen",
       "name": "Trossingen",
       "country_code": "DE",
@@ -57202,6 +58199,60 @@
       "editorial_notes": "Kreisfreie Stadt in Baden-Württemberg, historische Freie Reichsstadt an der Donau, gegenüber dem bayerischen Neu-Ulm. Erste erhaltene Erwähnung 854 in einer Urkunde Ludwigs des Deutschen zur Königspfalz Hulma. Mittelalterliches Handelszentrum, Münster-Grundstein 1377; Bürger finanzierten den gotischen Bau wesentlich selbst. Baupause ab 1543, Wiederaufnahme im 19. Jahrhundert, Hauptturm 1890 vollendet, 161,53 m, höchste Kirchturmspitze weltweit. Münsterplatz mit historischem Rathaus und moderner Stadthaus-Architektur. Fischerviertel und Gerberviertel mit Fachwerk, Gassen, Brücken und Wasserläufen der Blau, Häuser teils am Wasser; Schiefes Haus bekanntes Wahrzeichen. Map centre Münsterplatz/Ulmer Münster 48.3985,9.9915, zoom 17. Hero photo Ulmer Münster-Münsterplatz.jpg, Martin Kraft, Wikimedia Commons, CC BY-SA 3.0. Quellen Stadt Ulm Stadtgeschichte, Tourismus Ulm/Neu-Ulm Münster, Fischerviertel und Besuchsinformationen; Wikimedia Commons Bildseite."
     },
     {
+      "id": "de-velbert",
+      "name": "Velbert",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/velbert",
+      "source_file": "seo-pages/places/germany/velbert.js",
+      "coordinates": {
+        "lat": 51.3354,
+        "lon": 7.043
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Velbert",
+        "de": "Velbert",
+        "en": "Velbert",
+        "es": "Velbert",
+        "fr": "Velbert",
+        "it": "Velbert",
+        "nl": "Velbert"
+      },
+      "aliases": [
+        "Velbert",
+        "Velbert-Mitte",
+        "Velbert-Neviges",
+        "Velbert-Langenberg",
+        "Velbert, Nordrhein-Westfalen",
+        "Velbert, Germany"
+      ],
+      "sources": [
+        "https://www.velbert.de/tourismus",
+        "https://www.velbert.de/stadtleben/stadt-velbert/stadtrundgang",
+        "https://www.velbert.de/kultur/deutsches-schloss-und-beschlaegemuseum",
+        "https://www.velbert.de/stadtleben/stadt-velbert/stadtrundgang/velbert-neviges",
+        "https://www.neanderland.de/das-neanderland/zehn-staedte-eine-region/velbert",
+        "https://commons.wikimedia.org/wiki/File:2019-07-15-Neviges-5.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Velbert v Kreis Mettmann, Nordrhein-Westfalen, Německo; tři historické městské části Velbert-Mitte, Neviges a Langenberg byly sloučeny v komunální reformě 1975. Město má tradiční průmysl zámků a kování, Deutsches Schloss- und Beschlägemuseum prezentuje asi 4 000 let historie zabezpečovací techniky; poutní tradice Neviges sahá do roku 1681, moderní Mariendom navrhl Gottfried Böhm v 60. letech; Langenberg má zachované historické jádro s hrázděnými a břidlicovými domy, antikvariáty a Bürgerhaus. Zelené údolí, lesy a louky v Bergisches Land. Reprezentativní mapový bod: historické centrum Velbert-Mitte 51.3354,7.0430, zoom 16. Hero fotografie Mariendom v Neviges, Gunnar Klack, Wikimedia Commons, CC BY-SA 4.0, soubor 2019-07-15-Neviges-5.jpg. Zdroje: město Velbert, Stadtmarketing Velbert, neanderland a Wikimedia Commons."
+    },
+    {
       "id": "de-vellmar",
       "name": "Vellmar",
       "country_code": "DE",
@@ -57318,6 +58369,58 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-viersen",
+      "name": "Viersen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/viersen",
+      "source_file": "seo-pages/places/germany/viersen.js",
+      "coordinates": {
+        "lat": 51.25986,
+        "lon": 6.38778
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Viersen",
+        "de": "Viersen",
+        "en": "Viersen",
+        "es": "Viersen",
+        "fr": "Viersen",
+        "it": "Viersen",
+        "nl": "Viersen"
+      },
+      "aliases": [
+        "Viersen",
+        "Alt-Viersen",
+        "Viersen, Nordrhein-Westfalen",
+        "Viersen, Germany"
+      ],
+      "sources": [
+        "https://wm-viersen.de/stadt-viersen/",
+        "https://evr-viersen.de/die-stadt/die-stadt-viersen",
+        "https://st-remigius.de/pfarre/st-remigius",
+        "https://www.niederrhein-tourismus.de/attraktion/die-historische-meile-duelken-2656c584b3",
+        "https://heimatverein-viersen.de/was-fur-viersen-spricht/",
+        "https://commons.wikimedia.org/wiki/File:Pano_remigiusplatz.jpg"
+      ],
+      "editorial_notes": "Viersen is a tier-2 city landing page in Kreis Viersen, North Rhine-Westphalia, with a global discovery scope. Today's city was formed in 1970 by joining Alt-Viersen, Dülken, Süchteln and Boisheim; it became Kreis seat in 1975. Historic identity is expressed by St. Remigius, whose foundations trace to an early church before 843 and whose older remains can be seen through a floor glass panel; Dülken retains old lanes, remnants of town wall and Gefangenenturm, and the Narrenmühle carnival museum. The Städtische Galerie im Park is in a classical villa and a sculpture park complements it; Maas-Schwalm-Nette nature park provides green surroundings. Representative map center: Remigiusplatz/St. Remigius, 51.25986, 6.38778, zoom 16. Hero photo Pano remigiusplatz.jpg by Frokor, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Viersen https://wm-viersen.de/stadt-viersen/ ; EVR city page https://evr-viersen.de/die-stadt/die-stadt-viersen ; St. Remigius parish https://st-remigius.de/pfarre/st-remigius ; Niederrhein tourism https://www.niederrhein-tourismus.de/attraktion/die-historische-meile-duelken-2656c584b3 ; Heimatverein https://heimatverein-viersen.de/was-fur-viersen-spricht/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Pano_remigiusplatz.jpg."
     },
     {
       "id": "de-vierzehnheiligen",
@@ -58421,6 +59524,112 @@
       "created_from": "SEO_SEQUENCE.md item 1180; seven-language alpine destination landing page"
     },
     {
+      "id": "de-wermelskirchen",
+      "name": "Wermelskirchen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wermelskirchen",
+      "source_file": "seo-pages/places/germany/wermelskirchen.js",
+      "coordinates": {
+        "lat": 51.1401,
+        "lon": 7.2165
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wermelskirchen",
+        "de": "Wermelskirchen",
+        "en": "Wermelskirchen",
+        "es": "Wermelskirchen",
+        "fr": "Wermelskirchen",
+        "it": "Wermelskirchen",
+        "nl": "Wermelskirchen"
+      },
+      "aliases": [
+        "Wermelskirchen",
+        "Wermelskirchen, Nordrhein-Westfalen",
+        "Wermelskirchen, Germany"
+      ],
+      "sources": [
+        "https://www.wermelskirchen.de/aktuelles-rathaus/stadtinfos/stadtgeschichte",
+        "https://www.wermelskirchen.de/wirtschaft-tourismus/tourismus/sehenswuerdigkeiten-in-wermelskirchen",
+        "https://www.wermelskirchen.de/aktuelles-rathaus/stadtinfos/zahlen-daten-fakten",
+        "https://www.naturparkbergischesland.de/poi/historische-ortsansicht-wermelskirchen",
+        "https://www.wermelskirchen.de/wirtschaft-tourismus/tourismus/wandern",
+        "https://commons.wikimedia.org/wiki/File:Markt_15_(3)_(Wermelskirchen).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Wermelskirchen v Rheinisch-Bergischer Kreis, Bergisches Land. První doložená zmínka kolem 1150 jako Werenboldeskirken; historické jádro kolem Markt a evangelické Stadtkirche St. Bartholomäus (románská věž, kostel kolem 1200). Velký požár roku 1758 zničil téměř celé sídlo a centrum bylo následně obnoveno v typické bergské architektuře břidlice a hrázděných domů. Městská práva 2. 7. 1873; textilní výroba, železniční trať 1876 a pozdější prodloužení směrem k Opladenu/Lennepu. Město zahrnuje Dabringhausen a Dhünn od 1975. Důležité okolí: Eifgental, Große Dhünntalsperre, více než 200 km značených tras, Balkantrasse (bývalá železnice, panoramatická cyklotrasa). Reprezentativní mapový bod historického trhu 51.1401,7.2165, zoom 16. Hlavní foto: Markt 15 (3) (Wermelskirchen).jpg, DiAuras, Wikimedia Commons, CC BY-SA 4.0. Zdroje města Wermelskirchen a Naturpark Bergisches Land.",
+      "editorial_summary": "Historické bergské město znovu vystavěné po požáru roku 1758, s tržištěm, kostelní věží, hrázděnými domy a zeleným údolím Eifgen.",
+      "source_notes": "Město Wermelskirchen: Stadtgeschichte, Sehenswürdigkeiten, Zahlen-Daten-Fakten a Wandern; Naturpark Bergisches Land: Historische Ortsansicht; fotografie Markt 15 od DiAuras, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-wesel",
+      "name": "Wesel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wesel",
+      "source_file": "seo-pages/places/germany/wesel.js",
+      "coordinates": {
+        "lat": 51.65769,
+        "lon": 6.617087
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wesel",
+        "de": "Wesel",
+        "en": "Wesel",
+        "es": "Wesel",
+        "fr": "Wesel",
+        "it": "Wesel",
+        "nl": "Wesel"
+      },
+      "aliases": [
+        "Wesel",
+        "Wesel am Niederrhein",
+        "Wesel, Nordrhein-Westfalen",
+        "Wesel, Germany"
+      ],
+      "sources": [
+        "https://www.wesel-tourismus.de/",
+        "https://www.niederrhein-tourismus.de/ort/wesel-42117f3048",
+        "https://rheinischehanse.de/en/wesel-en/",
+        "https://www.hanse.org/en/hanse/wesel",
+        "https://www.niederrhein-tourismus.de/attraktion/zitadelle-wesel-049c6a1735",
+        "https://commons.wikimedia.org/wiki/File:Zitadelle_Wesel_(Haupttor).jpg"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Wesel, hanseovní město na Dolním Rýně u soutoku Rýna a Lippe. Městská práva 1241, vstup do Hanzy 1407; pozdně gotický Willibrordi-Dom a historická fasáda radnice na Großer Markt. Pruská pevnostní historie, citadela objednaná 1687, stavba 1688–1722, hlavní brána 1718. Těžké zničení za druhé světové války. Citadela dnes kulturním centrem s LVR-Niederrheinmuseum, městským archivem, hudební a uměleckou školou. Krajina Rýna a Lippe, nivy, cyklotrasy. Weselský osel a „Vesalia Hospitalis“ (1578). Reprezentativní mapový bod historického centra/Großer Markt 51.65769,6.617087 zoom 16. Hero photo Zitadelle Wesel (Haupttor).jpg, autor Xjvolker, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Wesel tourism, Niederrhein Tourismus, Rheinische Hanse, Hanse.org, Wikimedia Commons."
+    },
+    {
       "id": "de-wetzlar",
       "name": "Wetzlar",
       "country_code": "DE",
@@ -58632,6 +59841,59 @@
         "https://commons.wikimedia.org/wiki/File:Wieskirche_Steingaden.jpg"
       ],
       "editorial_notes": "Rokoková poutní kostelní památka v obci Wies u Steingadenu, Horní Bavorsko, zapsaná UNESCO 1983. Poutní příběh od 1738 po údajném zázraku se sochou Bičovaného Krista; stavba 1745–1754 podle Dominika Zimmermanna, freska Johanna Baptista Zimmermanna, významný příklad bavorského rokoka. Bod 47.6817,10.8985, zoom 16. Hero fotografie ověřit licence před CI. Zdroje UNESCO, Wieskirche official, Steingaden tourism."
+    },
+    {
+      "id": "de-willich",
+      "name": "Willich",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/willich",
+      "source_file": "seo-pages/places/germany/willich.js",
+      "coordinates": {
+        "lat": 51.2487,
+        "lon": 6.4787
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Willich",
+        "de": "Willich",
+        "en": "Willich",
+        "es": "Willich",
+        "fr": "Willich",
+        "it": "Willich",
+        "nl": "Willich"
+      },
+      "aliases": [
+        "Willich",
+        "Alt-Willich",
+        "Willich-Neersen",
+        "Willich, Nordrhein-Westfalen",
+        "Willich, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-willich.de/leben-willich/ueber-willich/schloss-neersen",
+        "https://www.niederrhein-tourismus.de/attraktion/schloss-neersen-8c6e56999f",
+        "https://eva-lorenz-umweltstation.de/ueber-uns/schlosspark-neersen/",
+        "https://www.archive.nrw.de/stadtarchiv-willich",
+        "https://www.niederrheinroute.de/ortsinformationen/willich.html",
+        "https://commons.wikimedia.org/wiki/File:Willich,_Neersen,_Schloss,_2025-03_CN-01.jpg"
+      ],
+      "editorial_notes": "Willich is a tier-2 city in Kreis Viersen, North Rhine-Westphalia, on the left Lower Rhine near Krefeld, Mönchengladbach and Düsseldorf. It formed around 1970 by joining Willich, Anrath, Schiefbahn and Neersen. Willich is first recorded as Wylike in 1137; Anrath is documented as an independent parish in 1010. Neersen Castle originated as a Romanesque moated fortress, was transformed into a representative residence in the 17th century, damaged by fire in 1859, and restored after the city acquired it in 1970; today it serves as town hall and cultural venue. Schlosspark includes sculpture displays, outdoor events, the Eva-Lorenz environmental station and nature discovery areas. Alt-Willich's centre is around Marktplatz and St. Katharina church; Anrath and Schiefbahn retain distinct historic cores. Representative map centre is Neersen Castle at 51.2487,6.4787, zoom 16. Hero photo Willich, Neersen, Schloss, 2025-03 CN-01.jpg by Steffen Schmitz (Carschten), Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Willich, Niederrhein Tourism, Eva-Lorenz Umweltstation, Archive NRW, Niederrheinroute and Wikimedia Commons."
     },
     {
       "id": "de-wittlich",
@@ -69579,1218 +70841,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-kerpen",
-      "name": "Kerpen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kerpen",
-      "source_file": "seo-pages/places/germany/kerpen.js",
-      "coordinates": {
-        "lat": 50.87194,
-        "lon": 6.69611
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kerpen",
-        "de": "Kerpen",
-        "en": "Kerpen",
-        "es": "Kerpen",
-        "fr": "Kerpen",
-        "it": "Kerpen",
-        "nl": "Kerpen"
-      },
-      "aliases": [
-        "Kerpen",
-        "Kerpen, Nordrhein-Westfalen",
-        "Kerpen, Germany"
-      ],
-      "sources": [
-        "https://www.stadt-kerpen.de/tourismus-kultur-freizeit/tourismus.php",
-        "https://www.rhein-erft-tourismus.de/erlebnisregion/orte-in-der-region/kerpen",
-        "https://www.schlossloersfeld.de/geschichte/",
-        "https://www.archive.nrw.de/stadtarchiv-kerpen/informationen-und-service",
-        "https://commons.wikimedia.org/wiki/File:Kerpen_Schloss_Loersfeld_Vorburg.jpg"
-      ],
-      "editorial_notes": "Kerpen, Stadt im Rhein-Erft-Kreis und Geburtsort Adolph Kolpings. Schloss Loersfeld: Besitz 1262 erwähnt, weitgehend spätmittelalterlich/renaissancezeitliche Anlage mit englischem Landschaftspark von rund 10 ha. Schloss Türnich, Burg Bergerhausen, Kolping-Museum und historische Ortskerne prägen die Stadtteile. Motorsporttradition in Verbindung mit der Schumacher-Familie und Kartbahn; Kerpen liegt nahe Köln und bietet grüne Bereiche, Erft-Radwege und vielfältige Ortsteile. Repräsentativer Punkt für städtischen Map-Ausschnitt: 50.87194,6.69611.",
-      "editorial_summary": "Rheinische Stadt nahe Köln zwischen Wasserburgen, Adolph Kolpings sozialem Erbe, Motorsportgeschichte und grünen Landschaften.",
-      "source_notes": "Stadt Kerpen, Rhein-Erft Tourismus, Schloss Loersfeld und Archivportal NRW; Foto A.Savin, Wikimedia Commons, Free Art License.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-bergisch-gladbach",
-      "name": "Bergisch Gladbach",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bergisch-gladbach",
-      "source_file": "seo-pages/places/germany/bergisch-gladbach.js",
-      "coordinates": {
-        "lat": 50.99164,
-        "lon": 7.13036
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bergisch Gladbach",
-        "de": "Bergisch Gladbach",
-        "en": "Bergisch Gladbach",
-        "es": "Bergisch Gladbach",
-        "fr": "Bergisch Gladbach",
-        "it": "Bergisch Gladbach",
-        "nl": "Bergisch Gladbach"
-      },
-      "aliases": [
-        "Bergisch Gladbach",
-        "Bergisch Gladbach, Nordrhein-Westfalen",
-        "Bergisch Gladbach, Germany"
-      ],
-      "sources": [
-        "https://www.bergischgladbach.de/namenskunde.aspx",
-        "https://www.bergischgladbach.de/zanders-eine-gladbacher-geschichte.aspx",
-        "https://www.bergischgladbach.de/broschueren.aspx",
-        "https://www.bergischgladbach.de/burgmauer.aspx",
-        "https://commons.wikimedia.org/wiki/File:Schloss_Bensberg,_Bergisch_Gladbach-40088.jpg"
-      ],
-      "editorial_notes": "Kreisstadt des Rheinisch-Bergischen Kreises zwischen Kölner Rheinebene und Bergischem Land; Stadtname verweist auf die Grafen von Berg und den Bach Strunde. Seit dem 16. Jahrhundert Papiermühlen am Strunde-Bach; Zanders-Papierfabrik 1829 gegründet, prägte Stadtentwicklung und Wirtschaft bis zur endgültigen Stilllegung im Mai 2021. Bensberg wurde 1975 mit Bergisch Gladbach vereinigt; dort das barocke kurfürstliche Schloss aus dem frühen 18. Jahrhundert und das Alte Schloss mit mittelalterlichen Bauteilen, in die Gottfried Böhms Rathausarchitektur integriert ist. Repräsentativer Map-Punkt 50.99164,7.13036; Karte soll Innenstadt, Strunde und Bensberg mit angemessenem Zoom abdecken.",
-      "editorial_summary": "Rheinische Papierstadt nahe Köln zwischen der Strunde, dem barocken Schloss Bensberg und grünen Höhen des Bergischen Landes.",
-      "source_notes": "Stadt Bergisch Gladbach: Namenskunde, Zanders-Chronologie, Freizeit-/Tourismusbroschüren und Burgmauer; Foto Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-wermelskirchen",
-      "name": "Wermelskirchen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/wermelskirchen",
-      "source_file": "seo-pages/places/germany/wermelskirchen.js",
-      "coordinates": {
-        "lat": 51.1401,
-        "lon": 7.2165
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wermelskirchen",
-        "de": "Wermelskirchen",
-        "en": "Wermelskirchen",
-        "es": "Wermelskirchen",
-        "fr": "Wermelskirchen",
-        "it": "Wermelskirchen",
-        "nl": "Wermelskirchen"
-      },
-      "aliases": [
-        "Wermelskirchen",
-        "Wermelskirchen, Nordrhein-Westfalen",
-        "Wermelskirchen, Germany"
-      ],
-      "sources": [
-        "https://www.wermelskirchen.de/aktuelles-rathaus/stadtinfos/stadtgeschichte",
-        "https://www.wermelskirchen.de/wirtschaft-tourismus/tourismus/sehenswuerdigkeiten-in-wermelskirchen",
-        "https://www.wermelskirchen.de/aktuelles-rathaus/stadtinfos/zahlen-daten-fakten",
-        "https://www.naturparkbergischesland.de/poi/historische-ortsansicht-wermelskirchen",
-        "https://www.wermelskirchen.de/wirtschaft-tourismus/tourismus/wandern",
-        "https://commons.wikimedia.org/wiki/File:Markt_15_(3)_(Wermelskirchen).jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Wermelskirchen v Rheinisch-Bergischer Kreis, Bergisches Land. První doložená zmínka kolem 1150 jako Werenboldeskirken; historické jádro kolem Markt a evangelické Stadtkirche St. Bartholomäus (románská věž, kostel kolem 1200). Velký požár roku 1758 zničil téměř celé sídlo a centrum bylo následně obnoveno v typické bergské architektuře břidlice a hrázděných domů. Městská práva 2. 7. 1873; textilní výroba, železniční trať 1876 a pozdější prodloužení směrem k Opladenu/Lennepu. Město zahrnuje Dabringhausen a Dhünn od 1975. Důležité okolí: Eifgental, Große Dhünntalsperre, více než 200 km značených tras, Balkantrasse (bývalá železnice, panoramatická cyklotrasa). Reprezentativní mapový bod historického trhu 51.1401,7.2165, zoom 16. Hlavní foto: Markt 15 (3) (Wermelskirchen).jpg, DiAuras, Wikimedia Commons, CC BY-SA 4.0. Zdroje města Wermelskirchen a Naturpark Bergisches Land.",
-      "editorial_summary": "Historické bergské město znovu vystavěné po požáru roku 1758, s tržištěm, kostelní věží, hrázděnými domy a zeleným údolím Eifgen.",
-      "source_notes": "Město Wermelskirchen: Stadtgeschichte, Sehenswürdigkeiten, Zahlen-Daten-Fakten a Wandern; Naturpark Bergisches Land: Historische Ortsansicht; fotografie Markt 15 od DiAuras, Wikimedia Commons, CC BY-SA 4.0.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-siegburg",
-      "name": "Siegburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/siegburg",
-      "source_file": "seo-pages/places/germany/siegburg.js",
-      "coordinates": {
-        "lat": 50.8009,
-        "lon": 7.2075
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Siegburg",
-        "de": "Siegburg",
-        "en": "Siegburg",
-        "es": "Siegburg",
-        "fr": "Siegburg",
-        "it": "Siegburg",
-        "nl": "Siegburg"
-      },
-      "aliases": [
-        "Siegburg",
-        "Siegburg, Nordrhein-Westfalen",
-        "Siegburg, Germany"
-      ],
-      "sources": [
-        "https://siegburg.de/stadtleben-aktuelles/stadtportraet/",
-        "https://siegburg.de/strukturierte-daten/orte/sehenswuerdigkeiten/abtei-michaelsberg/",
-        "https://tourismus-siegburg.de/sehenswertes-geschichtliches/sehenswertes/",
-        "https://naturregion-sieg.de/flussregion/unsere-orte/siegburg",
-        "https://commons.wikimedia.org/wiki/File:Siegburg_Abtei_von_SO.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Rhein-Sieg-Kreis mezi Kolínem a Bonnem, na Sieg a Agger; opatství na Michaelsbergu založil kolínský arcibiskup Anno II. roku 1064 a stalo se základem městského rozvoje. Siegburg proslula keramickou výrobou a historickým tržištěm, kolem něhož leží St. Servatius s významným středověkým pokladem a Stadtmuseum, rodný dům skladatele Engelberta Humperdincka. Michaelsberg s bývalým benediktinským klášterem, dnes využívaným KSI a karmelitány, tvoří výraznou dominantu. Okolí nabízí Siegaue, Siegsteig, cyklotrasu podél Sieg a Wahnbachtalsperre. Reprezentativní bod 50.8009,7.2075, mapový zoom 15 pro centrum a Michaelsberg.",
-      "editorial_summary": "Historické město na Sieg s opatstvím Michaelsberg, slavnou keramickou tradicí, středověkým pokladem St. Servatius a živým centrem mezi Kolínem a Bonnem.",
-      "source_notes": "Stadt Siegburg Stadtporträt a Stadtgeschichte; Tourismusförderung Siegburg Sehenswürdigkeiten; Naturregion Sieg. Fotografie Siegburg Abtei von SO.jpg, Beckstet, Wikimedia Commons, CC BY-SA 3.0.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-troisdorf",
-      "name": "Troisdorf",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/troisdorf",
-      "source_file": "seo-pages/places/germany/troisdorf.js",
-      "coordinates": {
-        "lat": 50.8173,
-        "lon": 7.1658
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Troisdorf",
-        "de": "Troisdorf",
-        "en": "Troisdorf",
-        "es": "Troisdorf",
-        "fr": "Troisdorf",
-        "it": "Troisdorf",
-        "nl": "Troisdorf"
-      },
-      "aliases": [
-        "Troisdorf",
-        "Troisdorf, Nordrhein-Westfalen",
-        "Troisdorf, Germany"
-      ],
-      "sources": [
-        "https://www.troisdorf.de/de/rathaus-service/stadtportraet/burg-wissem/",
-        "https://www.troisdorf.de/de/freizeit-familie/troisdorf-entdecken/rund-um-die-burg-wissem/",
-        "https://www.troisdorf.de/de/rathaus-service/stadtportraet/sehenswuerdigkeiten/",
-        "https://www.troisdorf.de/de/natur-kultur/wahner-heide/",
-        "https://commons.wikimedia.org/wiki/File:Troisdorf_Burg_Wissem.jpg"
-      ],
-      "editorial_notes": "Troisdorf, největší město Rhein-Sieg-Kreis mezi Kolínem a Bonnem, se rozvíjelo průmyslem a dopravou od 19. století. Výrazná Burg Wissem, bývalé šlechtické sídlo s kořeny v merovejské době a první písemnou zmínkou 1474, dnes tvoří kulturní areál: od roku 1982 Bilderbuchmuseum, dále MUSIT (městské a průmyslové dějiny), Wahner Heide Portal a kreativní dílny. Zámecký park plynule navazuje na přírodní rezervaci Wahner Heide o rozloze zhruba 50 km², území s cennými stanovišti a asi 700 ohroženými druhy. Reprezentativní mapový bod Burg Wissem 50.8173,7.1658; zoom 14 pro město a zelené okolí.",
-      "editorial_summary": "Průmyslové město mezi Kolínem a Bonnem s kulturním areálem Burg Wissem a přímým vstupem do chráněné Wahner Heide.",
-      "source_notes": "Stadt Troisdorf: Burg Wissem, Rund um die Burg Wissem, Sehenswürdigkeiten a Wahner Heide. Fotografie Troisdorf Burg Wissem.jpg, Stadt Troisdorf, Wikimedia Commons, CC BY-SA 4.0.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-bonn",
-      "name": "Bonn",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bonn",
-      "source_file": "seo-pages/places/germany/bonn.js",
-      "coordinates": {
-        "lat": 50.7342,
-        "lon": 7.0997
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bonn",
-        "de": "Bonn",
-        "en": "Bonn",
-        "es": "Bonn",
-        "fr": "Bonn",
-        "it": "Bonn",
-        "nl": "Bonn"
-      },
-      "aliases": [
-        "Bonn, Germany",
-        "Bonn, Nordrhein-Westfalen",
-        "Bonn am Rhein"
-      ],
-      "discovery_scope": "global",
-      "sources": [
-        "https://www.bonn.de/en/bonn-erleben/besichtigen-entdecken/kultur-freizeit-bonn",
-        "https://international.bonn.de/services/information-for-media/bonn-at-a-glance?loc=en",
-        "https://www.germany.travel/en/cities-culture/bonn.html",
-        "https://commons.wikimedia.org/wiki/File:Bonner_M%C3%BCnster.jpg"
-      ],
-      "editorial_notes": "Bonn, kreisfreie Bundesstadt am Rhein und ehemalige Hauptstadt der Bundesrepublik (1949–1990/1991 Übergangszeit), heute UN-Standort und Zentrum internationaler Kooperation. Stadtgeschichte vom römischen Legionslager bis zum mittelalterlichen Zentrum. Bonner Münster und Münsterplatz mit Beethoven-Denkmal; Beethoven-Haus in der Bonngasse; barockes Altes Rathaus am Markt. Kurfürstliche Residenzzeit mit Schloss (heute Universitätshauptgebäude) und Poppelsdorfer Schloss. Museumsmeile: Haus der Geschichte, Bundeskunsthalle, Kunstmuseum, Zoologisches Forschungsmuseum Alexander Koenig. Bundesviertel mit Weg der Demokratie und ehemaligen Regierungsstätten. Repräsentativer Map-Punkt 50.7342,7.0997 nahe Münsterplatz, Zoom 16 für Innenstadt und Kern-Sehenswürdigkeiten. Foto Bonner Münster.jpg, Thomas Wolf (www.foto-tw.de), Wikimedia Commons, CC BY-SA 3.0 DE.",
-      "editorial_summary": "Rheinische Kulturstadt mit Beethoven, romanischem Münster, kurfürstlicher Architektur und dem politischen Erbe der Bonner Republik.",
-      "source_notes": "Bundesstadt Bonn: Kultur/Freizeit, Bonn neu entdecken, Bonn at a glance, Tagesrouten; Germany Travel: Bonn; Foto Thomas Wolf, Wikimedia Commons, CC BY-SA 3.0 DE.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-koeln",
-      "name": "Köln",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/koeln",
-      "source_file": "seo-pages/places/germany/koeln.js",
-      "coordinates": {
-        "lat": 50.9407,
-        "lon": 6.9599
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kolín nad Rýnem",
-        "de": "Köln",
-        "en": "Cologne",
-        "es": "Colonia",
-        "fr": "Cologne",
-        "it": "Colonia",
-        "nl": "Keulen"
-      },
-      "aliases": [
-        "Cologne, Germany",
-        "Köln, Nordrhein-Westfalen",
-        "Cologne Cathedral",
-        "Kölner Dom"
-      ],
-      "discovery_scope": "global",
-      "sources": [
-        "https://www.cologne-tourism.com/arts-culture/sights",
-        "https://www.cologne-tourism.com/arts-culture/neighborhoods/detail/old-town",
-        "https://whc.unesco.org/en/list/292/",
-        "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_cathedral.jpg"
-      ],
-      "editorial_notes": "Köln, kreisfreie Stadt am Rhein und größte Stadt Nordrhein-Westfalens, mit rund zweitausendjähriger Stadtgeschichte. Römische Ursprünge als Colonia Claudia Ara Agrippinensium und bedeutendes Verwaltungs- und Handelszentrum. Historisches Zentrum mit Dom, UNESCO-Welterbe; Bau ab 1248, Vollendung 1880, Dreikönigenschrein als bedeutendes Pilgerziel. Altstadt mit Rathaus, Alter Markt, archäologischen Spuren und Rheinpromenade. Zwölf romanische Kirchen, Museum Ludwig, Wallraf-Richartz-Museum und Römisch-Germanisches Museum. Hohenzollernbrücke mit Blick auf den Dom und Verbindung zu Deutz. Repräsentativer Map-Punkt 50.9407,6.9599 am Dom/Altstadt; Zoom 16 für Dom, Altstadt, Rhein und zentrale Museen. Hero photo Köln cathedral.jpg, Bheemarasetty, Wikimedia Commons, CC BY-SA 4.0.",
-      "editorial_summary": "Rheinmetropole mit UNESCO-Dom, römischen Wurzeln, zwölf romanischen Kirchen, Museen und lebendiger Altstadt.",
-      "source_notes": "KölnTourismus: Sehenswürdigkeiten und Altstadt; UNESCO World Heritage Centre: Cologne Cathedral; Wikimedia Commons: Köln cathedral.jpg, Bheemarasetty, CC BY-SA 4.0.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-leverkusen",
-      "name": "Leverkusen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/leverkusen",
-      "source_file": "seo-pages/places/germany/leverkusen.js",
-      "coordinates": {
-        "lat": 51.0333,
-        "lon": 6.9833
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Leverkusen",
-        "de": "Leverkusen",
-        "en": "Leverkusen",
-        "es": "Leverkusen",
-        "fr": "Leverkusen",
-        "it": "Leverkusen",
-        "nl": "Leverkusen"
-      },
-      "aliases": [
-        "Leverkusen, Nordrhein-Westfalen",
-        "Leverkusen, Germany",
-        "Schloss Morsbroich",
-        "Bayer Leverkusen"
-      ],
-      "sources": [
-        "https://www.nrw-tourismus.de/bahntouren/kunstexpress",
-        "https://www.baukunst-nrw.de/objekte/742-schloss-morsbroich",
-        "https://www.leverkusen.com/denkmal/index.php?view=00001",
-        "https://commons.wikimedia.org/wiki/File:Schloss_Morsbroich_in_Leverkusen.jpg"
-      ],
-      "editorial_notes": "Leverkusen, Stadt am Rhein in Nordrhein-Westfalen, mit junger urbaner Geschichte und starkem Industriebezug. Chemiker Carl Leverkus gründete im 19. Jahrhundert eine Ultramarinproduktion, nach ihm wurde die Stadt benannt; Bayer übernahm 1891 Areale der Fabrik. Schloss Morsbroich, ab 1220 erwähnt und 1774 barock umgebaut, ist heute Museum für zeitgenössische Kunst mit Park und Skulpturen. Japanischer Garten, Neulandpark und Rheinufer ergänzen das Kultur- und Grünangebot; die Stadt ist auch für Fußball und Bayer 04 bekannt. Repräsentativer Map-Punkt 51.0333,6.9833 nahe Stadtmitte, Zoom 14 für Zentrum und wichtige Ziele. Hero-Foto Schloss Morsbroich in Leverkusen.jpg, TipFox, Wikimedia Commons, CC BY-SA 4.0.",
-      "editorial_summary": "Rheinische Industriestadt mit Bayer-Geschichte, barockem Schloss Morsbroich, zeitgenössischer Kunst, Japanischem Garten und grünen Rheinufern.",
-      "source_notes": "NRW Tourismus: Kunstexpress und Leverkusen; baukunst-nrw: Schloss Morsbroich; Leverkusen.com Denkmal; Wikimedia Commons: Schloss Morsbroich in Leverkusen.jpg, TipFox, CC BY-SA 4.0.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-kleve",
-      "name": "Kleve",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kleve",
-      "source_file": "seo-pages/places/germany/kleve.js",
-      "coordinates": {
-        "lat": 51.7878,
-        "lon": 6.1385
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kleve",
-        "de": "Kleve",
-        "en": "Kleve",
-        "es": "Kleve",
-        "fr": "Clèves",
-        "it": "Kleve",
-        "nl": "Kleef"
-      },
-      "aliases": [
-        "Kleve",
-        "Cleves",
-        "Kleef",
-        "Kleve am Niederrhein",
-        "Kleve, Nordrhein-Westfalen",
-        "Kleve, Germany"
-      ],
-      "sources": [
-        "https://www.kleve-erleben.de/en/Tourist-Attractions/",
-        "https://www.kleve-erleben.de/en/die-schwanenburg/",
-        "https://www.kleve-erleben.com/en/ein-tag-in-kleve/",
-        "https://www.niederrhein-tourismus.de/attraktion/schwanenburg-9df5db346d",
-        "https://commons.wikimedia.org/wiki/File:Schwanenburg_Kleve.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Kreis Kleve, historické centrum Dolního Rýna blízko nizozemské hranice. Schwanenburg je v pramenech zmiňován od 1020, labuť na věži souvisí s legendou o Lohengrinovi; hrad a město byly sídlem hrabat a vévodů z Kleve. Johann Moritz von Nassau-Siegen v 17. století přetvořil okolí v kulturní zahradní krajinu s alejemi, výhledy a historickými parky. Další hlavní body: gotická Stiftskirche St. Maria, Museum Kurhaus Kleve s vazbou na moderní umění a Josepha Beuyse. Reprezentativní mapový bod Schwanenburg/Schlossberg 51.7878,6.1385 zoom 17. Hero foto Schwanenburg Kleve.jpg, autor Maparial, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Kleve Erleben https://www.kleve-erleben.de/en/Tourist-Attractions/ ; https://www.kleve-erleben.de/en/die-schwanenburg/ ; Niederrhein Tourismus https://www.niederrhein-tourismus.de/attraktion/schwanenburg-9df5db346d ; Wikimedia https://commons.wikimedia.org/wiki/File:Schwanenburg_Kleve.jpg",
-      "created_from": "SEO_SEQUENCE.md item 1957; seven-language historical city landing page"
-    },
-    {
-      "id": "de-goch",
-      "name": "Goch",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/goch",
-      "source_file": "seo-pages/places/germany/goch.js",
-      "coordinates": {
-        "lat": 51.6784,
-        "lon": 6.1583
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Goch",
-        "de": "Goch",
-        "en": "Goch",
-        "es": "Goch",
-        "fr": "Goch",
-        "it": "Goch",
-        "nl": "Goch"
-      },
-      "aliases": [
-        "Goch",
-        "Goch, Nordrhein-Westfalen",
-        "Goch, Germany",
-        "Goch am Niederrhein"
-      ],
-      "sources": [
-        "https://www.goch.de/kultur-tourismus/goch-erleben/stadtgeschichte",
-        "https://www.goch.de/kultur-tourismus/goch-erleben/goch-und-seine-ortsteile",
-        "https://www.goch.de/kultur-tourismus/wallfahrtsort-goch",
-        "https://www.niederrhein-tourismus.de/attraktion/st.-maria-magdalena-83d3b90b18",
-        "https://commons.wikimedia.org/wiki/File:2024-09-08_Steintor_Goch_19.jpg"
-      ],
-      "editorial_notes": "Goch, významné město Kreis Kleve, historické centrum na Niers v dolnorýnské krajině blízko nizozemské hranice a Reichswaldu. První písemná zmínka 1259, roku 1261 se již označovalo jako město. Středověké opevnění mělo asi 2200 m, čtyři brány a 19 věží; zachovány části hradeb a Steintor. Gotický cihlový kostel St. Maria Magdalena; věž se zřítila 1993 a byla obnovena. Arnold Janssen se zde narodil/baptized; kostel poutním místem od 2005. Mapový bod historického centra/Steintor 51.6784,6.1583 zoom 17. Hero foto Steintor Goch, autor Ziko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Goch Stadtgeschichte, Ortsteile, Wallfahrtsort; Niederrhein Tourismus St. Maria Magdalena; Wikimedia Steintor.",
-      "created_from": "SEO_SEQUENCE.md item 1958; seven-language historical city landing page"
-    },
-    {
-      "id": "de-mettmann",
-      "name": "Mettmann",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/mettmann",
-      "source_file": "seo-pages/places/germany/mettmann.js",
-      "coordinates": {
-        "lat": 51.2506,
-        "lon": 6.9767
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mettmann",
-        "de": "Mettmann",
-        "en": "Mettmann",
-        "es": "Mettmann",
-        "fr": "Mettmann",
-        "it": "Mettmann",
-        "nl": "Mettmann"
-      },
-      "aliases": [
-        "Mettmann",
-        "Mettmann, Nordrhein-Westfalen",
-        "Mettmann, Germany",
-        "Neanderthal City"
-      ],
-      "sources": [
-        "https://www.neanderland.de/das-neanderland/zehn-staedte-eine-region/mettmann",
-        "https://www.neanderland.de/en/das-neanderland/zehn-staedte-eine-region/mettmann",
-        "https://www.mettmann.de/web/kunst-kultur/alte-buergermeisterei-und-stadtgeschichtshaus/alte-buergermeisterei-und-stadtgeschichtshaus-2-3/",
-        "https://www.mettmann.de/neandertal/fundstelle.php",
-        "https://commons.wikimedia.org/wiki/File:2026-08-07_Neanderthal_Museum_081.jpg"
-      ],
-      "editorial_notes": "Mettmann, Kreisstadt Kreis Mettmann v metropolitní oblasti Rhein-Ruhr, historická Oberstadt s tržištěm, klikatými uličkami a břidlicí obloženými bergisch domy. Medamana je doložena roku 904; tradice sahá ke královskému dvoru z doby Karla Velikého. St. Lambertus na Kirchplatz je kostel z 12. století. Alte Bürgermeisterei, hrázděný dům z roku 1584, dnes hostí Stadtgeschichtshaus s expozicí na třech podlažích. Údolí Neander leží nedaleko: v roce 1856 zde byly objeveny lidské pozůstatky, podle nichž vznikl název Neandertálce. Neanderthal Museum představuje čtyři miliony let lidských dějin; okolí nabízí místo nálezu, ledovou wildlife rezervaci a uměleckou stezku. Reprezentativní mapový bod 51.2506,6.9767 u historického trhu/St. Lambertus, zoom 16. Hero foto Neanderthal Museum 081, Ziko van Dijk, Wikimedia Commons, CC BY-SA 4.0.",
-      "editorial_summary": "Historická Oberstadt s kostelem sv. Lamberta a muzeem v hrázděné Alte Bürgermeisterei, poblíž světově proslulého Neanderthal Museum a údolí objevu neandertálců.",
-      "source_notes": "Neanderland Tourism: Mettmann city profile, Neanderthal Museum and Alte Bürgermeisterei; Stadtverwaltung Mettmann: Stadtgeschichtshaus and Neandertal; Wikimedia Commons: Neanderthal Museum 081, Ziko van Dijk, CC BY-SA 4.0.",
-      "created_from": "SEO_SEQUENCE.md item 1959; seven-language historical city landing page"
-    },
-    {
-      "id": "de-velbert",
-      "name": "Velbert",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/velbert",
-      "source_file": "seo-pages/places/germany/velbert.js",
-      "coordinates": {
-        "lat": 51.3354,
-        "lon": 7.043
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Velbert",
-        "de": "Velbert",
-        "en": "Velbert",
-        "es": "Velbert",
-        "fr": "Velbert",
-        "it": "Velbert",
-        "nl": "Velbert"
-      },
-      "aliases": [
-        "Velbert",
-        "Velbert-Mitte",
-        "Velbert-Neviges",
-        "Velbert-Langenberg",
-        "Velbert, Nordrhein-Westfalen",
-        "Velbert, Germany"
-      ],
-      "sources": [
-        "https://www.velbert.de/tourismus",
-        "https://www.velbert.de/stadtleben/stadt-velbert/stadtrundgang",
-        "https://www.velbert.de/kultur/deutsches-schloss-und-beschlaegemuseum",
-        "https://www.velbert.de/stadtleben/stadt-velbert/stadtrundgang/velbert-neviges",
-        "https://www.neanderland.de/das-neanderland/zehn-staedte-eine-region/velbert",
-        "https://commons.wikimedia.org/wiki/File:2019-07-15-Neviges-5.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Velbert v Kreis Mettmann, Nordrhein-Westfalen, Německo; tři historické městské části Velbert-Mitte, Neviges a Langenberg byly sloučeny v komunální reformě 1975. Město má tradiční průmysl zámků a kování, Deutsches Schloss- und Beschlägemuseum prezentuje asi 4 000 let historie zabezpečovací techniky; poutní tradice Neviges sahá do roku 1681, moderní Mariendom navrhl Gottfried Böhm v 60. letech; Langenberg má zachované historické jádro s hrázděnými a břidlicovými domy, antikvariáty a Bürgerhaus. Zelené údolí, lesy a louky v Bergisches Land. Reprezentativní mapový bod: historické centrum Velbert-Mitte 51.3354,7.0430, zoom 16. Hero fotografie Mariendom v Neviges, Gunnar Klack, Wikimedia Commons, CC BY-SA 4.0, soubor 2019-07-15-Neviges-5.jpg. Zdroje: město Velbert, Stadtmarketing Velbert, neanderland a Wikimedia Commons."
-    },
-    {
-      "id": "de-neuss",
-      "name": "Neuss",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/neuss",
-      "source_file": "seo-pages/places/germany/neuss.js",
-      "coordinates": {
-        "lat": 51.199,
-        "lon": 6.6932
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neuss",
-        "de": "Neuss",
-        "en": "Neuss",
-        "es": "Neuss",
-        "fr": "Neuss",
-        "it": "Neuss",
-        "nl": "Neuss"
-      },
-      "aliases": [
-        "Neuss",
-        "Neuss am Rhein",
-        "Neuß",
-        "Novaesium",
-        "Neuss, Nordrhein-Westfalen",
-        "Neuss, Germany"
-      ],
-      "sources": [
-        "https://www.neuss.de/erleben/geschichte/stadthistorie",
-        "https://www.neuss.de/erleben/geschichte/neuss-historisch/quirinus-muenster",
-        "https://www.neuss.de/erleben/geschichte/neuss-historisch/obertor",
-        "https://www.hanse.org/en/tourist/neuss",
-        "https://www.rheinischehanse.de/en/neuss-en/",
-        "https://commons.wikimedia.org/wiki/File:Neuss_StQuirin_von_SO3.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Neuss na levém břehu Rýna v Rhein-Kreis Neuss, Severní Porýní-Vestfálsko. Římské vojenské stanoviště Novaesium založeno 16 př. n. l. u ústí Erftu; civilní osada a obchodní význam. Quirinus-Münster: základní kámen 1209 Wolbero, pozdně románská bazilika a poutní centrum, barokní kopule po požáru 1741, Basilica minor od 2009. Obertor z počátku 13. století poslední zachovaná z původních šesti městských bran. Odolání burgundskému obléhání 1475 a hansovní privilegia. Neuss dnes historické centrum, kulturní město a velký vnitrozemský přístav. Reprezentativní mapový bod 51.1990,6.6932 u Quirinus-Münster/Münsterplatz, zoom 16. Hero fotografie St. Quirinus od jihovýchodu, Beckstet, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Neuss Historie/Quirinus/Obertor, Hanse.org, Rheinische Hanse, Commons."
-    },
-    {
-      "id": "de-dormagen",
-      "name": "Dormagen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/dormagen",
-      "source_file": "seo-pages/places/germany/dormagen.js",
-      "coordinates": {
-        "lat": 51.094,
-        "lon": 6.84
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dormagen",
-        "de": "Dormagen",
-        "en": "Dormagen",
-        "es": "Dormagen",
-        "fr": "Dormagen",
-        "it": "Dormagen",
-        "nl": "Dormagen"
-      },
-      "aliases": [
-        "Dormagen",
-        "Dormagen-Zons",
-        "Durnomagus",
-        "Dormagen, Nordrhein-Westfalen",
-        "Dormagen, Germany"
-      ],
-      "sources": [
-        "https://www.dormagen.de/tourismus-freizeit/stadtportraet/geschichte",
-        "https://www.dormagen.de/tourismus-freizeit/stadtportraet/stadtteile/zons",
-        "https://www.dormagen.de/tourismus-freizeit/stadtportraet/stadtteile/knechtsteden",
-        "https://www.dormagen.de/tourismus-freizeit/welterbe-durnomagus",
-        "https://commons.wikimedia.org/wiki/File:Zons_TurmMuehle.JPG"
-      ],
-      "editorial_notes": "Dormagen's Roman cavalry fort Durnomagus forms part of the UNESCO-listed Lower Germanic Limes; Zons was granted town rights in 1373 after the Rhine toll moved there in 1372, and its fortified medieval layout, Rheinturm and mill tower remain characteristic. Knechtsteden Abbey has a Romanesque basilica."
-    },
-    {
-      "id": "de-viersen",
-      "name": "Viersen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/viersen",
-      "source_file": "seo-pages/places/germany/viersen.js",
-      "coordinates": {
-        "lat": 51.25986,
-        "lon": 6.38778
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Viersen",
-        "de": "Viersen",
-        "en": "Viersen",
-        "es": "Viersen",
-        "fr": "Viersen",
-        "it": "Viersen",
-        "nl": "Viersen"
-      },
-      "aliases": [
-        "Viersen",
-        "Alt-Viersen",
-        "Viersen, Nordrhein-Westfalen",
-        "Viersen, Germany"
-      ],
-      "sources": [
-        "https://wm-viersen.de/stadt-viersen/",
-        "https://evr-viersen.de/die-stadt/die-stadt-viersen",
-        "https://st-remigius.de/pfarre/st-remigius",
-        "https://www.niederrhein-tourismus.de/attraktion/die-historische-meile-duelken-2656c584b3",
-        "https://heimatverein-viersen.de/was-fur-viersen-spricht/",
-        "https://commons.wikimedia.org/wiki/File:Pano_remigiusplatz.jpg"
-      ],
-      "editorial_notes": "Viersen is a tier-2 city landing page in Kreis Viersen, North Rhine-Westphalia, with a global discovery scope. Today's city was formed in 1970 by joining Alt-Viersen, Dülken, Süchteln and Boisheim; it became Kreis seat in 1975. Historic identity is expressed by St. Remigius, whose foundations trace to an early church before 843 and whose older remains can be seen through a floor glass panel; Dülken retains old lanes, remnants of town wall and Gefangenenturm, and the Narrenmühle carnival museum. The Städtische Galerie im Park is in a classical villa and a sculpture park complements it; Maas-Schwalm-Nette nature park provides green surroundings. Representative map center: Remigiusplatz/St. Remigius, 51.25986, 6.38778, zoom 16. Hero photo Pano remigiusplatz.jpg by Frokor, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Viersen https://wm-viersen.de/stadt-viersen/ ; EVR city page https://evr-viersen.de/die-stadt/die-stadt-viersen ; St. Remigius parish https://st-remigius.de/pfarre/st-remigius ; Niederrhein tourism https://www.niederrhein-tourismus.de/attraktion/die-historische-meile-duelken-2656c584b3 ; Heimatverein https://heimatverein-viersen.de/was-fur-viersen-spricht/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Pano_remigiusplatz.jpg."
-    },
-    {
-      "id": "de-willich",
-      "name": "Willich",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/willich",
-      "source_file": "seo-pages/places/germany/willich.js",
-      "coordinates": {
-        "lat": 51.2487,
-        "lon": 6.4787
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Willich",
-        "de": "Willich",
-        "en": "Willich",
-        "es": "Willich",
-        "fr": "Willich",
-        "it": "Willich",
-        "nl": "Willich"
-      },
-      "aliases": [
-        "Willich",
-        "Alt-Willich",
-        "Willich-Neersen",
-        "Willich, Nordrhein-Westfalen",
-        "Willich, Germany"
-      ],
-      "sources": [
-        "https://www.stadt-willich.de/leben-willich/ueber-willich/schloss-neersen",
-        "https://www.niederrhein-tourismus.de/attraktion/schloss-neersen-8c6e56999f",
-        "https://eva-lorenz-umweltstation.de/ueber-uns/schlosspark-neersen/",
-        "https://www.archive.nrw.de/stadtarchiv-willich",
-        "https://www.niederrheinroute.de/ortsinformationen/willich.html",
-        "https://commons.wikimedia.org/wiki/File:Willich,_Neersen,_Schloss,_2025-03_CN-01.jpg"
-      ],
-      "editorial_notes": "Willich is a tier-2 city in Kreis Viersen, North Rhine-Westphalia, on the left Lower Rhine near Krefeld, Mönchengladbach and Düsseldorf. It formed around 1970 by joining Willich, Anrath, Schiefbahn and Neersen. Willich is first recorded as Wylike in 1137; Anrath is documented as an independent parish in 1010. Neersen Castle originated as a Romanesque moated fortress, was transformed into a representative residence in the 17th century, damaged by fire in 1859, and restored after the city acquired it in 1970; today it serves as town hall and cultural venue. Schlosspark includes sculpture displays, outdoor events, the Eva-Lorenz environmental station and nature discovery areas. Alt-Willich's centre is around Marktplatz and St. Katharina church; Anrath and Schiefbahn retain distinct historic cores. Representative map centre is Neersen Castle at 51.2487,6.4787, zoom 16. Hero photo Willich, Neersen, Schloss, 2025-03 CN-01.jpg by Steffen Schmitz (Carschten), Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Willich, Niederrhein Tourism, Eva-Lorenz Umweltstation, Archive NRW, Niederrheinroute and Wikimedia Commons."
-    },
-    {
-      "id": "de-wesel",
-      "name": "Wesel",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/wesel",
-      "source_file": "seo-pages/places/germany/wesel.js",
-      "coordinates": {
-        "lat": 51.65769,
-        "lon": 6.617087
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wesel",
-        "de": "Wesel",
-        "en": "Wesel",
-        "es": "Wesel",
-        "fr": "Wesel",
-        "it": "Wesel",
-        "nl": "Wesel"
-      },
-      "aliases": [
-        "Wesel",
-        "Wesel am Niederrhein",
-        "Wesel, Nordrhein-Westfalen",
-        "Wesel, Germany"
-      ],
-      "sources": [
-        "https://www.wesel-tourismus.de/",
-        "https://www.niederrhein-tourismus.de/ort/wesel-42117f3048",
-        "https://rheinischehanse.de/en/wesel-en/",
-        "https://www.hanse.org/en/hanse/wesel",
-        "https://www.niederrhein-tourismus.de/attraktion/zitadelle-wesel-049c6a1735",
-        "https://commons.wikimedia.org/wiki/File:Zitadelle_Wesel_(Haupttor).jpg"
-      ],
-      "editorial_notes": "Kreisstadt Kreis Wesel, hanseovní město na Dolním Rýně u soutoku Rýna a Lippe. Městská práva 1241, vstup do Hanzy 1407; pozdně gotický Willibrordi-Dom a historická fasáda radnice na Großer Markt. Pruská pevnostní historie, citadela objednaná 1687, stavba 1688–1722, hlavní brána 1718. Těžké zničení za druhé světové války. Citadela dnes kulturním centrem s LVR-Niederrheinmuseum, městským archivem, hudební a uměleckou školou. Krajina Rýna a Lippe, nivy, cyklotrasy. Weselský osel a „Vesalia Hospitalis“ (1578). Reprezentativní mapový bod historického centra/Großer Markt 51.65769,6.617087 zoom 16. Hero photo Zitadelle Wesel (Haupttor).jpg, autor Xjvolker, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Wesel tourism, Niederrhein Tourismus, Rheinische Hanse, Hanse.org, Wikimedia Commons."
-    },
-    {
-      "id": "de-moers",
-      "name": "Moers",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/moers",
-      "source_file": "seo-pages/places/germany/moers.js",
-      "coordinates": {
-        "lat": 51.4499,
-        "lon": 6.6247
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Moers",
-        "de": "Moers",
-        "en": "Moers",
-        "es": "Moers",
-        "fr": "Moers",
-        "it": "Moers",
-        "nl": "Moers"
-      },
-      "aliases": [
-        "Moers",
-        "Moers, North Rhine-Westphalia",
-        "Moers, Nordrhein-Westfalen",
-        "Moers, Germany"
-      ],
-      "sources": [
-        "https://baukunst-nrw.de/objekte/679-moerser-schloss",
-        "https://gmgv-moers.de/schloss-moers/",
-        "https://www.niederrhein-tourismus.de/attraktion/schloss-moers-e69d59b696",
-        "https://commons.wikimedia.org/wiki/File:Moers,_Schloss,_2024-07_CN-01.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace na západním okraji Rhein-Ruhr v Dolním Rýně. Hlavním historickým tématem je Schloss Moers, bývalá vodní tvrz hrabat z Moers, původní věžový hrad kolem roku 1200 a dnešní kulturní areál s Grafschafter Museum (od 1908) a Schlosstheater; navazující Schlosspark a historické centrum. Městský požár 1605 zničil mnoho starších záznamů. Souřadnice reprezentativního centra hradu a starého města 51.4499,6.6247, zoom 16. Hero fotografie: Moers, Schloss, 2024-07 CN-01.jpg, Steffen Schmitz (Carschten), Wikimedia Commons, CC BY-SA 4.0. Zdroje: baukunst-nrw, Grafschafter Museums- und Geschichtsverein Moers, Niederrhein Tourismus, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1966; seven-language city landing page"
-    },
-    {
-      "id": "de-dusseldorf",
-      "name": "Düsseldorf",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/duesseldorf",
-      "source_file": "seo-pages/places/germany/duesseldorf.js",
-      "coordinates": {
-        "lat": 51.2256,
-        "lon": 6.7735
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Düsseldorf",
-        "de": "Düsseldorf",
-        "en": "Düsseldorf",
-        "es": "Düsseldorf",
-        "fr": "Düsseldorf",
-        "it": "Düsseldorf",
-        "nl": "Düsseldorf"
-      },
-      "aliases": [
-        "Düsseldorf",
-        "Duesseldorf",
-        "Düsseldorf, Nordrhein-Westfalen",
-        "Düsseldorf, Germany"
-      ],
-      "sources": [
-        "https://www.duesseldorf.de/int/duesseldorf-from-fishing-village-to-metropolis",
-        "https://www.duesseldorf.de/int/tourism/discover/old-town",
-        "https://www.visitduesseldorf.de/en/attractions/rhine-embankment-promenade-36aa00a3a7",
-        "https://www.visitduesseldorf.de/en/experience/sights",
-        "https://commons.wikimedia.org/wiki/File:Düsseldorf_(DE),_Rheinuferpromenade_--_2023_--_0027.jpg"
-      ],
-      "editorial_notes": "Düsseldorf, kreisfreie Stadt und Landeshauptstadt Nordrhein-Westfalens seit 1946, metropole am Rhein in der Rhein-Ruhr-Region. Der Ort an der Düssel-Mündung erhielt 1288 Stadtrechte. Altstadt mit Burgplatz, Schlossturm, St. Lambertus, historischem Rathaus und Jan-Wellem-Denkmal; die Altstadt ist ein halber Quadratkilometer mit mehr als 260 Gaststätten/Bars. Rheinuferpromenade mit Blick auf Oberkassel, Königsallee als berühmter Boulevard, MedienHafen mit umgenutzten Hafenbauten und moderner Architektur. Bedeutendes Kunstzentrum mit Kunstsammlung NRW/K20/K21, Kunstakademie und Museen. Repräsentativer Map-Center: Altstadt/Burgplatz und Rheinuferpromenade 51.2256,6.7735, zoom 16. Hero photo Rheinuferpromenade at blue hour, Anil Öztas, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Düsseldorf, Visit Düsseldorf, Wikimedia Commons."
-    },
-    {
-      "id": "de-duisburg",
-      "name": "Duisburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/duisburg",
-      "source_file": "seo-pages/places/germany/duisburg.js",
-      "coordinates": {
-        "lat": 51.4344,
-        "lon": 6.7623
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Duisburg",
-        "de": "Duisburg",
-        "en": "Duisburg",
-        "es": "Duisburgo",
-        "fr": "Duisbourg",
-        "it": "Duisburg",
-        "nl": "Duisburg"
-      },
-      "aliases": [
-        "Duisburg",
-        "Duisburg, Nordrhein-Westfalen",
-        "Duisburg, Germany",
-        "Duisburg am Rhein",
-        "Duisburg an der Ruhr"
-      ],
-      "sources": [
-        "https://www.duisburg.de/wohnenleben/historie/chronik",
-        "https://www.duisburg.de/tourismus/stadt_erleben/industriekultur/landschaftspark-duisburg-nord",
-        "https://www.duisburg.de/tourismus/stadt_erleben/industriekultur/duisburger-innenhafen",
-        "https://www.duisburg.de/tourismus/",
-        "https://www.duisburg.de/tourismus/stadt_erleben/museen/kultur-und-stadthistorisches-museum",
-        "https://commons.wikimedia.org/wiki/File:Landschaftspark_Duisburg-Nord,_Hochofen.jpg"
-      ],
-      "editorial_notes": "Samostatné velké město (kreisfreie Stadt) v západním Porúří na soutoku Rýna a Ruhr, významné obchodní, průmyslové a logistické centrum s největším vnitrozemským přístavem světa. Královský dvůr v raném středověku, první písemná zmínka 883, opětovné přijetí do Hanzy 1407. Po změně toku Rýna po 1200 se město rozvíjelo jako průmyslový a přístavní uzel. Gerhard Mercator zde žil a pracoval od 1552. Dnešní významné body: Landschaftspark Duisburg-Nord (bývalé hutě, vysoké pece, industriální park a večerní světelná instalace), Innenhafen (historické sklady, muzeum Küppersmühle, moderní architektura a promenády), Salvatorkirche, Mercatorův odkaz, Tiger & Turtle a Sechs-Seen-Platte. Reprezentativní mapový bod historického centra u Burgplatz/Salvatorkirche 51.4344,6.7623 zoom 16. Hero fotografie Landschaftspark Duisburg-Nord, Hochofen.jpg, autor TeKappa, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Duisburg Chronik, Duisburg Tourismus, Landschaftspark, Kultur- und Stadthistorisches Museum, Wikimedia Commons."
-    },
-    {
-      "id": "de-essen",
-      "name": "Essen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/essen",
-      "source_file": "seo-pages/places/germany/essen.js",
-      "coordinates": {
-        "lat": 51.4566,
-        "lon": 7.0126
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Essen",
-        "de": "Essen",
-        "en": "Essen",
-        "es": "Essen",
-        "fr": "Essen",
-        "it": "Essen",
-        "nl": "Essen"
-      },
-      "aliases": [
-        "Essen",
-        "Essen, Ruhr",
-        "Essen, Nordrhein-Westfalen",
-        "Essen, Germany"
-      ],
-      "sources": [
-        "https://visitessen.de/reiseplanung/das-ist-essen/",
-        "https://visitessen.de/business/standort-beratung/standort-essen/",
-        "https://www.zollverein.de/besuch-planen/was-ist-zollverein/",
-        "https://whc.unesco.org/en/list/975",
-        "https://www.germany.travel/en/cities-culture/essen.html",
-        "https://commons.wikimedia.org/wiki/File:Essen,_Zeche_Zollverein,_2013-07_CN-04.jpg"
-      ],
-      "editorial_notes": "Samostatné velké město (kreisfreie Stadt) v srdci Ruhrgebietu, s téměř 1 200letou historií. Kolem 850 založil biskup Altfrid ženský klášter; později město vyrostlo díky uhlí, Kruppovi a oceli v jedno z hlavních center těžkého průmyslu. Zeche Zollverein, monumentální důlní a koksárenský komplex s architekturou Fritz Schupp a Martin Kremmer, je od 2001 UNESCO; důl byl uzavřen 1986 a koksovna 1993, dnes areál funguje jako kulturní, muzejní, designové a vzdělávací centrum. Další výrazná místa: Museum Folkwang, Villa Hügel a rodinné dědictví Kruppů, Baldeneysee, Grugapark a zahradní město Margarethenhöhe. Essen bylo Evropským hlavním městem kultury 2010 a Evropským zeleným hlavním městem 2017. Reprezentativní mapový bod: historické centrum kolem Essener Dom/Marktplatz 51.4566,7.0126, zoom 16. Hero foto Zeche Zollverein, Essen – Zeche Zollverein – CC BY-SA 3.0 DE, autor Steffen Schmitz (Carschten). Sources: Visit Essen, Zollverein Foundation, UNESCO World Heritage Centre, Germany Travel, Wikimedia Commons."
-    },
-    {
-      "id": "de-krefeld",
-      "name": "Krefeld",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/krefeld",
-      "source_file": "seo-pages/places/germany/krefeld.js",
-      "coordinates": {
-        "lat": 51.3369,
-        "lon": 6.5619
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Krefeld",
-        "de": "Krefeld",
-        "en": "Krefeld",
-        "es": "Krefeld",
-        "fr": "Krefeld",
-        "it": "Krefeld",
-        "nl": "Krefeld"
-      },
-      "aliases": [
-        "Krefeld",
-        "Krefeld, Nordrhein-Westfalen",
-        "Krefeld, Germany",
-        "Seidenstadt Krefeld"
-      ],
-      "sources": [
-        "https://www.nrw-tourismus.de/staedte/krefeld",
-        "https://www.deutschestextilmuseum.de/en-gb/das-museum",
-        "https://kunstmuseenkrefeld.de/en/Museum/Haus-Lange-Haus-Esters",
-        "https://www.hso-nrw.de/historische-stadt-und-ortskerne/krefeld/",
-        "https://kunstmuseenkrefeld.de/de/Museum/Kaiser-Wilhelm-Museum"
-      ],
-      "editorial_notes": "Krefeld je samostatné město na Dolním Rýně, známé jako Seidenstadt. Mennonitští řemeslníci a obchodníci založili v 17. století hedvábnickou tradici; průmysl v 18. století podporoval Fridrich Veliký. Kaiser Wilhelm Museum bylo otevřeno roku 1897. Haus Lange a Haus Esters navrhl Ludwig Mies van der Rohe pro textilní průmyslníky Hermanna Langeho a Josefa Esterse v letech 1927–1928; Deutsches Textilmuseum v historické čtvrti Linn spravuje přibližně 30 000 textilních předmětů. Linn je součástí Krefeldu od roku 1901; vodní hrad má počátky ve 12. století, roku 1702 byl zničen a po převzetí městem v roce 1924 se začalo s obnovou. Reprezentativní mapový bod: centrum u Kaiser Wilhelm Museum/Karlsplatz 51.3369,6.5619, zoom 16. Hero fotografie Kaiser Wilhelm Museum; foto kredit Kunstmuseen Krefeld."
-    },
-    {
-      "id": "de-moenchengladbach",
-      "name": "Mönchengladbach",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/moenchengladbach",
-      "source_file": "seo-pages/places/germany/moenchengladbach.js",
-      "coordinates": {
-        "lat": 51.1924,
-        "lon": 6.431
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mönchengladbach",
-        "de": "Mönchengladbach",
-        "en": "Mönchengladbach",
-        "es": "Mönchengladbach",
-        "fr": "Mönchengladbach",
-        "it": "Mönchengladbach",
-        "nl": "Mönchengladbach"
-      },
-      "aliases": [
-        "Mönchengladbach",
-        "Moenchengladbach",
-        "Gladbach",
-        "Mönchengladbach, Nordrhein-Westfalen",
-        "Mönchengladbach, Germany"
-      ],
-      "sources": [
-        "https://www.moenchengladbach.de/erste-anfaenge",
-        "https://www.moenchengladbach.de/aktuell-aktiv/freizeit-in-der-stadt",
-        "https://www.moenchengladbach.de/aktuell-aktiv/freizeit-in-der-stadt/sehenswuerdigkeiten/",
-        "https://stadt-land-niederrhein.de/region/moenchengladbach/",
-        "https://www.museum-abteiberg.de/museum-und-stadt/stadt-und-region-entdecken/museum-schloss-rheydt",
-        "https://commons.wikimedia.org/wiki/File:M%C3%BCnster_M%C3%B6nchengladbach.jpg"
-      ],
-      "editorial_notes": "Samostatné město (kreisfreie Stadt) na západě oblasti Rhein-Ruhr, s Münster St. Vitus, Museum Abteiberg, Schloss Rheydt, historickými čtvrtěmi a fotbalovou tradicí. Historie města začíná založením benediktinského opatství roku 974 kolínským arcibiskupem Gerem; současná městská struktura vznikla sloučením Mönchengladbachu, Rheydtu a Wickrathu roku 1975. Textilní průmysl městu vynesl přezdívku Rheinisches Manchester. Museum Abteiberg otevřelo roku 1982, architekt Hans Hollein. Münster St. Vitus je románská bazilika z 12.–13. století. Schloss Rheydt je dochovaný renesanční zámek Dolního Rýna. Reprezentativní mapový bod: Münster St. Vitus, 51.1924, 6.4310, zoom 16. Hero fotografie: Münster Mönchengladbach.jpg, BjöRe, Wikimedia Commons, CC0 1.0. Zdroje: městský web, Stadt-Land-Niederrhein, Museum Abteiberg, Wikimedia Commons."
     }
   ],
   "version": 1441
