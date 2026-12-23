@@ -1,5 +1,5 @@
 {
-  "registry_version": 1369,
+  "registry_version": 1370,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -64851,6 +64851,58 @@
       "created_from": "seo_sequence_1829",
       "editorial_summary": "Schwalmstadt in northern Hesse unites the historic trading town of Treysa, with its half-timbered market square and Totenkirche ruins, and Ziegenhain, a Renaissance water fortress associated with the 1539 church order that helped establish Protestant confirmation.",
       "editorial_notes": "Schwalmstadt, largest city in Schwalm-Eder-Kreis and regional centre in the Schwalm, formed by merging Treysa, Ziegenhain and 11 other districts during municipal reform 1970–72; official city date 1 Jan 1971. Treysa first documented in Hersfeld monastery records in 8th c.; settlement around Totenkirche/Burggasse from 1186; town rights sometime 1229–1270; market, half-timbered houses, Rathaus and Johannisbrunnen (figure of market justice, 1683). St Martin's church built from c.1180, ruin known as Totenkirche. Town heavily damaged by Imperial troops in 1640; historic town hall rebuilt, weather vane year 1651. Railway station 1850 helped create rail junction. Ziegenhain first named 1144, town status 1274, castle transformed to water fortress 1537–46 by Landgrave Philip the Magnanimous, moat approx 40m wide and 8m deep. Ziegenhain Church Order 1539 under Martin Bucer's influence introduced church elders and confirmation, key fact for nickname Konfirmationsstadt. Museum der Schwalm in Steinerne Haus, converted 1659/60 from 14th c. knightly residence, preserves regional costumes and culture. City includes 13 districts. Map center at Ziegenhain water fortress 50.9118,9.1858, zoom 15. Photo: Water Fortress Ziegenhain.jpg, XLogiX, Wikimedia Commons CC BY-SA 4.0. Facts from official city pages, Deutsche Fachwerkstraße, Deutsche Märchenstraße, Hessen museum portal and Commons file page."
+    },
+    {
+      "id": "de-korbach",
+      "name": "Korbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/korbach",
+      "source_file": "seo-pages/places/germany/korbach.js",
+      "coordinates": {
+        "lat": 51.275,
+        "lon": 8.873
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Korbach",
+        "de": "Korbach",
+        "en": "Korbach",
+        "es": "Korbach",
+        "fr": "Korbach",
+        "it": "Korbach",
+        "nl": "Korbach"
+      },
+      "aliases": [
+        "Korbach",
+        "Hansestadt Korbach",
+        "Korbach, Hessen",
+        "Korbach, Germany"
+      ],
+      "sources": [
+        "https://www.korbach.de/erleben/altstadt",
+        "https://www.korbach.de/Tourismus/Erlebnisse/Natur-Aktiv/Pilgern/Kilianskirche-Korbach.php",
+        "https://www.korbach.de/Tourismus/Sehensw%C3%BCrdigkeiten/Altstadt/Tylenturm.php",
+        "https://visit.kassel.de/en/poi/historic-old-town-of-korbach-historische-altstadt-korbach",
+        "https://lagis.hessen.de/de/orte/historisches-ortslexikon/alle-eintraege/635015060",
+        "https://commons.wikimedia.org/wiki/File:Korbach_St.Killian_von_S%C3%BCdosten.jpg"
+      ],
+      "editorial_notes": "Samostatná historická Kreisstadt a jediná hesenská členská obec Hanzy. Počátky u karolinského královského dvorce, poprvé písemně doloženo 980; městská práva podle Soestu 1188. Ve středověku Altstadt a Neustadt, sjednocení 1377, radnice na bývalé hranici a dvojitý prstenec hradeb. Kilianskirche gotická trojlodní halová stavba 1335–1450; Tylenturm kolem 1325, vyhlídková plošina 25 m. Eisenberg u Goldhausenu je významná historická zlatá lokalita. Mapový bod Rathausplatz / historické centrum 51.2750, 8.8730, zoom 16. Hero fotografie Korbach St.Killian von Südosten.jpg, An-d, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Korbach, Visit Kassel, LAGIS Hessen, Wikimedia Commons."
     }
   ],
   "version": 1365
