@@ -1,5 +1,5 @@
 {
-  "registry_version": 1418,
+  "registry_version": 1419,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68719,9 +68719,105 @@
         "https://commons.wikimedia.org/wiki/File:HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg"
       ],
       "editorial_notes": "Stadt im Westerwaldkreis und Zentrum des Kannenbäckerlandes, weithin bekannt für Westerwälder salzglasiertes Steinzeug, Keramikhandwerk und Ausbildung/Forschung. Tonvorkommen der Region prägten seit etwa 1600 die lokale Keramikproduktion; graublaues Steinzeug mit Salzglasur wurde zu einem charakteristischen Exportgut. Keramikmuseum Westerwald wurde 1976 gegründet und dokumentiert historische und zeitgenössische Keramik auf großer Ausstellungsfläche. Rundwege mit keramischen Stelen verbinden Werkstätten, Stadtbild und Kunst im öffentlichen Raum. 31. Oktober 2025 Aufnahme ins UNESCO Creative Cities Network als Creative City of Crafts and Folk Art, erste deutsche Handwerks-Kreativstadt und erste Kleinstadt im Netzwerk. Map center 50.4350, 7.6711, zoom 16, Keramikmuseum/innerstädtische Keramikroute. Hero photo Keramikmuseum Westerwald exterior, LigaDue, Wikimedia Commons, license verify file page. Seven locale global city destination."
-    }
-    ,{
-      "id":"de-worms","name":"Worms","country_code":"DE","type":"city","significance_tier":"tier_1","record_status":"active","publication_status":"source_implemented","deployment_verified":false,"indexing_status":"unknown","route":"/places/germany/worms","source_file":"seo-pages/places/germany/worms.js","coordinates":{"lat":49.6329,"lon":8.3595},"parent_id":null,"discovery_scope":"global","supported_languages":["cs","de","en","es","fr","it","nl"],"localized_names":{"cs":"Worms","de":"Worms","en":"Worms","es":"Worms","fr":"Worms","it":"Worms","nl":"Worms"},"aliases":["Worms","Worms, Germany","Warmaisa"],"sources":["https://www.rheinhessen.de/staedte-entdecken/worms","https://www.worms-erleben.de/experience/entdecken-und-staunen/kulturprofile/","https://whc.unesco.org/en/list/1636/","https://commons.wikimedia.org/wiki/File:Wormser_Dom.jpg"],"editorial_notes":"Kreisfreie Stadt am Rhein in Rheinland-Pfalz, bedeutendes mittelalterliches Reichszentrum und eines der historischen Zentren jüdischer Gelehrsamkeit. Romanischer Dom St. Peter, SchUM-Welterbe (Synagogenbezirk, Mikwe, Heiliger Sand) seit 2021, Reichstag 1521 mit Martin Luther, Nibelungenlied und Weintradition Rheinhessens. Map center 49.6329, 8.3595, zoom 17, Dom und historische Innenstadt. Hero: Wormser Dom, Wikimedia Commons, Lizenz/Urheber vor Release unabhängig prüfen."
+    },
+    {
+      "id": "de-worms",
+      "name": "Worms",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/worms",
+      "source_file": "seo-pages/places/germany/worms.js",
+      "coordinates": {
+        "lat": 49.6329,
+        "lon": 8.3595
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Worms",
+        "de": "Worms",
+        "en": "Worms",
+        "es": "Worms",
+        "fr": "Worms",
+        "it": "Worms",
+        "nl": "Worms"
+      },
+      "aliases": [
+        "Worms",
+        "Worms, Germany",
+        "Warmaisa"
+      ],
+      "sources": [
+        "https://www.rheinhessen.de/staedte-entdecken/worms",
+        "https://www.worms-erleben.de/experience/entdecken-und-staunen/kulturprofile/",
+        "https://whc.unesco.org/en/list/1636/",
+        "https://commons.wikimedia.org/wiki/File:Wormser_Dom.jpg"
+      ],
+      "editorial_notes": "Kreisfreie Stadt am Rhein in Rheinland-Pfalz, bedeutendes mittelalterliches Reichszentrum und eines der historischen Zentren jüdischer Gelehrsamkeit. Romanischer Dom St. Peter, SchUM-Welterbe (Synagogenbezirk, Mikwe, Heiliger Sand) seit 2021, Reichstag 1521 mit Martin Luther, Nibelungenlied und Weintradition Rheinhessens. Map center 49.6329, 8.3595, zoom 17, Dom und historische Innenstadt. Hero: Wormser Dom, Wikimedia Commons, Lizenz/Urheber vor Release unabhängig prüfen."
+    },
+    {
+      "id": "de-alzey",
+      "name": "Alzey",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/alzey",
+      "source_file": "seo-pages/places/germany/alzey.js",
+      "coordinates": {
+        "lat": 49.7461,
+        "lon": 8.1152
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alzey",
+        "de": "Alzey",
+        "en": "Alzey",
+        "es": "Alzey",
+        "fr": "Alzey",
+        "it": "Alzey",
+        "nl": "Alzey"
+      },
+      "aliases": [
+        "Alzey",
+        "Alzey, Germany",
+        "Volkerstadt"
+      ],
+      "sources": [
+        "https://www.rheinhessen.de/staedte-entdecken/alzey",
+        "https://www.alzey.de/leben-freizeit/kultur-tourismus-wein/museum-der-stadt-alzey/",
+        "https://www.alzey.de/leben-freizeit/kultur-tourismus-wein/geschichte-stadtgeschichte/zeittafel/",
+        "https://www.rheinhessen.de/poi/rossmarkt",
+        "https://commons.wikimedia.org/wiki/File:Alzey,_Rossmarkt_20150805.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Alzey-Worms und historisches Zentrum im inneren Rheinhessen. Römische Siedlung; Nymphenstein mit Erstnennung VICANI ALTIAIENSES 223 n. Chr.; römisches Kastell ab 367–370. Staufische Reichsburg 1116–1118, Kurpfälzer Oberamtsstadt, Stadtrechte 1277. Verbindung zum Nibelungenlied über Volker von Alzey (Volkerstadt), Rossmarkt mit Volker-Brunnen und Fachwerkhäusern, Fischmarkt/Altes Rathaus, Nikolaikirche, Schloss und Museum mit römischer Steinhalle. Georg Scheu entwickelte 1916 die Scheurebe in Alzey; Weintradition Rheinhessens. Map center Rossmarkt/Altstadt 49.7461, 8.1152 zoom 17. Hero photo: Alzey, Rossmarkt 20150805.jpg, author P170, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Alzey, Rheinhessen Touristik, RLP Tourismus, Wikimedia Commons."
     }
   ],
   "version": 1401
