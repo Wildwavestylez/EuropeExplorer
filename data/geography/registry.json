@@ -1,5 +1,5 @@
 {
-  "registry_version": 1399,
+  "registry_version": 1400,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -67160,6 +67160,56 @@
         "https://www.bruchmuehlbach-miesau.de/freizeit-leben/kultur/sehenswuerdigkeiten/industriedenkmaeler/"
       ],
       "editorial_notes": "Bruchmühlbach-Miesau, Ortsgemeinde und Sitz der Verbandsgemeindeverwaltung im Landkreis Kaiserslautern, Rheinland-Pfalz. Repräsentativer Map-Punkt am Bahnhof/Ortszentrum: 49.3853, 7.4447, Zoom 16. Region Westrich am westlichen Rand des Pfälzerwaldes; historische Handels- und Heerstraßen, keltisch-römische Funde und Menhir Römerstein bei Martinshöhe. Tausendmühle in Bruchmühlbach 1598 erbaut, historisch 26 Besitzer, bis vor wenigen Jahren Getreidemühle; heute Mühlenladen und Führungen. Simultankirche Vogelbach 1131 erstmals erwähnt, später Pilger- und Spitalkirche, seit 1672 simultan für beide Konfessionen. Weitere regionale Besonderheiten: alter Sandstein-Wasserturm in Martinshöhe, Eisenbahnviadukt nahe Elschbach, älteste Brennereigenossenschaft Deutschlands in Gerhardsbrunn; Waldpfad, Natur- und Freizeitangebote. Hero photo Bahnhof Bruchmühlbach-Miesau, AnRo0002, Wikimedia Commons, CC0 1.0; file page https://commons.wikimedia.org/wiki/File:20180605Bruchmuehlbach-Miesau.jpg. Quellen: Verbandsgemeinde Bruchmühlbach-Miesau, Pfalz Touristik."
+    },
+    {
+      "id": "de-kusel",
+      "name": "Kusel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kusel",
+      "source_file": "seo-pages/places/germany/kusel.js",
+      "coordinates": {
+        "lat": 49.53744,
+        "lon": 7.40082
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kusel",
+        "de": "Kusel",
+        "en": "Kusel",
+        "es": "Kusel",
+        "fr": "Kusel",
+        "it": "Kusel",
+        "nl": "Kusel"
+      },
+      "aliases": [
+        "Kusel, Westpfalz",
+        "Kusel, Rheinland-Pfalz",
+        "Kusel, Germany",
+        "Kusel, Allemagne"
+      ],
+      "sources": [
+        "https://stadt.kusel.de/infos-zur-stadt/historie-der-stadt-kusel",
+        "https://www.pfalz.de/sehenswuerdigkeit/marktplatz-mit-historischem-rathaus/poi.html",
+        "https://www.vgka.de/de/tourismus/museen-u-ausstellungsraeume/stadt-und-heimatmuseum/",
+        "https://commons.wikimedia.org/wiki/File:Kusel,_der_Marktplatz_mit_Marktbrunnen.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Kusel und Mittelzentrum des Kuseler Musikantenlandes in der Westpfalz. Historie: fränkischer Königshof 7.–8. Jh.; „curtis cosla“ um 850 im Remigiusland erwähnt; Stadtrechte um 1350. Stadtbrände 1635, 1677, 1794; Wiederaufbau nach dem letzten Brand mit mittelalterlichem Grundriss und spätbarock/klassizistischen Formen. Marktplatz mit Rathaus-Glockenspiel (18 Bronzeglocken, täglich 12:20), evangelische Stadtkirche 1829–1831, Hutmacherbrunnen von 1925 und Altstadtfest/Hutmacherfest. Stadt- und Heimatmuseum im ehemaligen Apothekerhaus Marktstraße 27; drei Fritz-Wunderlich-Gedenkräume, Tenor 1930 in Kusel geboren, starb 1966; Sammlung Kostüme, Fotos, Briefe, Audio-Dokumente; historisches Artefakt Petrus-Ofenplatte um 1500 aus Kirchenbrandtrümmern. Map center: Marktplatz/Rathaus 49.53744,7.40082 zoom 17. Hero photo: „Kusel, der Marktplatz mit Marktbrunnen.jpg“, Dguendel, Wikimedia Commons, CC BY 4.0. Quellen: Stadt Kusel Historie; Pfalz.de Marktplatz mit historischem Rathaus; VG Kusel-Altenglan Stadt- und Heimatmuseum; Commons file page. Facts about town history, rebuilding, square and museum are backed by official/local tourism sources."
     }
   ],
   "version": 1394
