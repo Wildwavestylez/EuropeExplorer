@@ -1959,7 +1959,7 @@ První společně potvrzené destinace v pořadí výroby:
 1950. Wermelskirchen – druhé největší město Rheinisch-Bergischer Kreis, historické centrum v Bergisches Land s kostelem na tržišti, okolními lesy a tradičními vesnickými částmi — HOTOVO
 1951. Siegburg – Kreisstadt Rhein-Sieg-Kreis, historické město s benediktinským opatstvím Michaelsberg, keramickou tradicí a významným železničním spojením — HOTOVO
 1952. Troisdorf – největší další město Rhein-Sieg-Kreis, průmyslové a regionální centrum mezi Kolínem a Bonnem s přírodní rezervací Wahner Heide a muzeem Bilderbuchmuseum — HOTOVO
-1953. Bonn – samostatné město (kreisfreie Stadt) na Rýně, bývalé hlavní město západního Německa s univerzitou, Beethovenovým dědictvím, muzei a významnými institucemi OSN
+1953. Bonn – samostatné město (kreisfreie Stadt) na Rýně, bývalé hlavní město západního Německa s univerzitou, Beethovenovým dědictvím, muzei a významnými institucemi OSN — HOTOVO
 1954. Köln – samostatné město (kreisfreie Stadt), největší město Severního Porýní-Vestfálska s gotickou katedrálou UNESCO, římským dědictvím, historickým centrem a živou kulturní scénou
 1955. Leverkusen – samostatné město (kreisfreie Stadt) na Rýně, známé průmyslovou historií Bayeru, muzeem Morsbroich, zámeckým areálem a sportovní tradicí
 1956. Nordrhein-Westfalen – nejlidnatější spolková země Německa, průmyslové a kulturní srdce západu s metropolitními oblastmi Rhein-Ruhr, historickými městy, památkami UNESCO a přírodními regiony
