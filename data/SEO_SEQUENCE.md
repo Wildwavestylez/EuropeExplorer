@@ -1886,7 +1886,7 @@ První společně potvrzené destinace v pořadí výroby:
 1879. Eisenberg (Pfalz) – nejlidnatější město Donnersbergkreis, regionální centrum s historickým jádrem a polohou u okraje přírodního parku Pfälzerwald — HOTOVO
 1880. Rockenhausen – třetí nejlidnatější město Donnersbergkreis, historické centrum v údolí Alsenz s muzei, regionálními službami a okolní krajinou Donnersbergu — PSČ
 1881. Bitburg – Kreisstadt Eifelkreis Bitburg-Prüm, historické centrum s radnicí a tržištěm, pivovarnickou tradicí a významnou regionální funkcí v jižní Eifeli — HOTOVO
-1882. Prüm – druhé největší město Eifelkreis Bitburg-Prüm, historické centrum s benediktinským opatstvím a bazilikou sv. Salvátora, obklopené krajinou Eifelu
+1882. Prüm – druhé největší město Eifelkreis Bitburg-Prüm, historické centrum s benediktinským opatstvím a bazilikou sv. Salvátora, obklopené krajinou Eifelu — HOTOVO
 1883. Speicher – třetí největší město Eifelkreis Bitburg-Prüm, historické regionální centrum v údolí Kyll s tradiční keramikou a polohou v jižní Eifeli — PSČ
 1884. Germersheim – Kreisstadt Landkreis Germersheim, historické pevnostní město na Rýně s barokním půdorysem, muzeem a významnou regionální funkcí
 1885. Wörth am Rhein – druhé největší město Landkreis Germersheim, průmyslové a přístavní centrum na Rýně s rozsáhlou říční krajinou
