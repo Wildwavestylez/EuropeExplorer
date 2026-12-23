@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-kusel",
+      "name": "Kusel",
+      "route": "/places/germany/kusel",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.53744,
+        "lon": 7.40082
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kusel",
+        "de": "Kusel",
+        "en": "Kusel",
+        "es": "Kusel",
+        "fr": "Kusel",
+        "it": "Kusel",
+        "nl": "Kusel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-landstuhl",
       "name": "Landstuhl",
       "route": "/places/germany/landstuhl",
