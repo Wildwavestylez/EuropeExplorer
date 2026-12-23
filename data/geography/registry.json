@@ -1,5 +1,5 @@
 {
-  "registry_version": 1402,
+  "registry_version": 1403,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -67379,6 +67379,65 @@
         "https://www.ingelheim-erleben.de/en/culture-events/sights-attractions"
       ],
       "editorial_notes": "Kreisstadt Landkreis Mainz-Bingen in Rheinland-Pfalz, im Rheinhessischen Hügelland nahe dem Rhein. Karl der Große ließ um 800 in Nieder-Ingelheim eine Kaiserpfalz errichten; sie wurde später von weiteren Königen und Kaisern als zeitweiliger Regierungssitz genutzt. Archäologische Zone mit Resten der Aula regia, Toranlagen und freigelegten bzw. im Straßenbild markierten Grundrissen. Burgkirche in Ober-Ingelheim mit mittelalterlichen Wehrmauern und gestaffelten Verteidigungsringen; Museum bei der Kaiserpfalz mit archäologischen Funden und seltenem Goldsolidus mit Karls Porträt, 1996 in Ingelheim entdeckt. Stadt bekannt für Rheinhessen-Rotwein, Weinberge, Rotweinfest und Kultur. Rheinauen und Bismarckturm ergänzen die Stadtlandschaft. Repräsentativer Map-Punkt Kaiserpfalz/Aula Regia: 49.978253, 8.072756, Zoom 17. Hero image: Ingelheim, in der Kaiserpfalz.jpg, Dguendel, Wikimedia Commons, CC BY 3.0. Quellen: Rheinhessen Touristik, Stadt Ingelheim, Forschungsstelle Kaiserpfalz, Ingelheim erleben, Wikimedia Commons."
+    },
+    {
+      "id": "de-bingen-am-rhein",
+      "name": "Bingen am Rhein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bingen-am-rhein",
+      "source_file": "seo-pages/places/germany/bingen-am-rhein.js",
+      "coordinates": {
+        "lat": 49.9668,
+        "lon": 7.8966
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bingen nad Rýnem",
+        "de": "Bingen am Rhein",
+        "en": "Bingen on the Rhine",
+        "es": "Bingen del Rin",
+        "fr": "Bingen-sur-le-Rhin",
+        "it": "Bingen sul Reno",
+        "nl": "Bingen aan de Rijn"
+      },
+      "aliases": [
+        "Bingen",
+        "Bingen am Rhein, Rheinland-Pfalz",
+        "Bingen am Rhein, Germany",
+        "Bingium"
+      ],
+      "sources": [
+        "https://www.bingen.de/en/",
+        "https://www.bingen.de/en/culture/cultural-riverside-overview/mouse-tower",
+        "https://www.bingen.de/en/hildegard",
+        "https://www.bingen.de/leben/wohnen-in-bingen/stadtteile/innenstadt/historisches",
+        "https://www.rheinhessen.de/en/bingen",
+        "https://commons.wikimedia.org/wiki/File:Bingen_am_Rhein,_M%C3%A4useturm.jpg"
+      ],
+      "official_sources": [
+        "https://www.bingen.de/en/",
+        "https://www.bingen.de/en/culture/cultural-riverside-overview/mouse-tower",
+        "https://www.bingen.de/en/hildegard",
+        "https://www.bingen.de/leben/wohnen-in-bingen/stadtteile/innenstadt/historisches",
+        "https://www.rheinhessen.de/en/bingen"
+      ],
+      "editorial_notes": "Samostatná městská destinace na soutoku Nahe a Rýna, vstupní brána do UNESCO světového dědictví Horního středního Rýna. Římské Bingium vzniklo u strategického soutoku a pozdějšího dopravního uzlu. Mäuseturm na ostrově v Rýně byl od středověku strážní a celní věží; název souvisí se středohornoněmeckým musen (číhat/hlídat), populární legenda o biskupu Hattovi vznikla později. Burg Klopp, rýnské Kulturufer, Park am Mäuseturm a muzeum Museum am Strom představují hlavní návštěvnické body. Hildegarda z Bingenu založila kolem roku 1150 klášter na Rupertsbergu u soutoku a patří k nejvýznamnějším osobnostem města. Místní poloha na rozhraní čtyř vinařských oblastí se odráží ve vinařské tradici Rheinhessen-Nahe. Souřadnice 49.9668,7.8966 orientují mapu na historické centrum a říční nábřeží, zoom 16. Hero fotografie: Bingen am Rhein, Mäuseturm.jpg, HOWI (Willy Horsch), Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Bingen, Rheinhessen tourism, Wikimedia Commons."
     }
   ],
   "version": 1394
