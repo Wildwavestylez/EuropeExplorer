@@ -1932,7 +1932,7 @@ První společně potvrzené destinace v pořadí výroby:
 1925. Schweich – druhé největší město Landkreis Trier-Saarburg, regionální centrum na Mosele s vinařskou tradicí, římskou historií a polohou na Moselské vinné stezce — HOTOVO
 
 941. Stein am Rhein – malované hrázděné domy, historické centrum a hrad Hohenklingen na horním Rýnu — HOTOVO
-1926. Daun – Kreisstadt Landkreis Vulkaneifel, lázeňské a správní centrum v srdci Vulkaneifelu s vulkanickými jezery Dauner Maare, historickým centrem a přírodními stezkami
+1926. Daun – Kreisstadt Landkreis Vulkaneifel, lázeňské a správní centrum v srdci Vulkaneifelu s vulkanickými jezery Dauner Maare, historickým centrem a přírodními stezkami — HOTOVO
 1927. Gerolstein – druhé největší město Landkreis Vulkaneifel, lázeňské a železniční město v údolí Kyll známé minerálními prameny Gerolsteiner, skalním útvarem Gerolsteiner Dolomiten a vulkanickou krajinou
 1928. Montabaur – Kreisstadt a správní centrum Westerwaldkreis, historické město s renesančním zámkem, starým tržištěm a moderní architekturou obchodního centra Forum Mittelrhein
 1929. Höhr-Grenzhausen – druhé největší město Westerwaldkreis, centrum tradiční keramické výroby v Kannenbäckerlandu s Keramikmuseum Westerwald, řemeslnými dílnami a charakteristickou krajinou Westerwaldu
