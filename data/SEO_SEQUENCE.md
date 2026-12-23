@@ -1938,7 +1938,7 @@ První společně potvrzené destinace v pořadí výroby:
 1929. Höhr-Grenzhausen – druhé největší město Westerwaldkreis, centrum tradiční keramické výroby v Kannenbäckerlandu s Keramikmuseum Westerwald, řemeslnými dílnami a charakteristickou krajinou Westerwaldu — HOTOVO
 1930. Worms – samostatné město (kreisfreie Stadt) v Rheinland-Pfalz, významné historické centrum na Rýně s románským dómem sv. Petra, židovským dědictvím UNESCO a legendou o Nibelunzích — HOTOVO
 1931. Alzey – Kreisstadt Landkreis Alzey-Worms, historické správní centrum Rheinhessenu s tržištěm, zámkem a vinařskou tradicí — HOTOVO
-1932. Osthofen – druhé největší město Landkreis Alzey-Worms, historické vinařské město v Rheinhessenu známé starým centrem, vinařskou kulturou a památníkem bývalého koncentračního tábora
+1932. Osthofen – druhé největší město Landkreis Alzey-Worms, historické vinařské město v Rheinhessenu známé starým centrem, vinařskou kulturou a památníkem bývalého koncentračního tábora — HOTOVO
 1933. Frankenthal (Pfalz) – samostatné město (kreisfreie Stadt) v severní Falci, historické centrum s barokním kostelem Dreifaltigkeitskirche, městskými kulturními institucemi a významnou polohou v metropolitní oblasti Rhein-Neckar
 1934. Neustadt an der Weinstraße – samostatné město (kreisfreie Stadt) na Německé vinné stezce, historické centrum s tržištěm a gotickým kostelem, vinařskou tradicí a blízkostí hradu Hambach
 1935. Speyer – samostatné město (kreisfreie Stadt) na Rýně, proslulé románským dómem UNESCO, historickou židovskou tradicí, starým městem a technickým muzeem
