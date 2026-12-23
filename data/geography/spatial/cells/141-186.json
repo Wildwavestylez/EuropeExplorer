@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-duisburg",
+      "name": "Duisburg",
+      "route": "/places/germany/duisburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4344,
+        "lon": 6.7623
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Duisburg",
+        "de": "Duisburg",
+        "en": "Duisburg",
+        "es": "Duisburgo",
+        "fr": "Duisbourg",
+        "it": "Duisburg",
+        "nl": "Duisburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-dusseldorf",
       "name": "Düsseldorf",
       "route": "/places/germany/duesseldorf",
