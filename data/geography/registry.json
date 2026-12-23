@@ -66308,6 +66308,62 @@
       "editorial_notes": "Kreisstadt des früheren Verbandsgemeindegebiets Kirn-Land und historischer Ort im Nahetal. Kyrburg, erste urkundliche Erwähnung 1128; französische Zerstörung 1734. Fachwerk und Gebäude rund um den Marktplatz, Salm-Kyrburg-Bauten des 18. Jahrhunderts, Geschichte von Viehzucht, Gerberei und Steinindustrie. Hero photo: Blick von der Kyrburg aus auf Kirn 2008.jpg, Chris mz, Public domain.",
       "editorial_summary": "Kirn ist eine traditionsreiche Stadt im Nahetal, geprägt von der Kyrburg über der Altstadt, Fachwerkhäusern, der Geschichte der Wildgrafen und handwerklich-industrieller Vergangenheit.",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-wittlich",
+      "name": "Wittlich",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wittlich",
+      "source_file": "seo-pages/places/germany/wittlich.js",
+      "coordinates": {
+        "lat": 49.98612,
+        "lon": 6.88691
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittlich",
+        "de": "Wittlich",
+        "en": "Wittlich",
+        "es": "Wittlich",
+        "fr": "Wittlich",
+        "it": "Wittlich",
+        "nl": "Wittlich"
+      },
+      "aliases": [
+        "Wittlich an der Lieser",
+        "Wittlich an der Mosel"
+      ],
+      "sources": [
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/stadtgeschichte/",
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/museen/tuermchen/",
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/museen/staedtische-galerie-im-alten-rathaus/",
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/veranstaltungen/saeubrennerkirmes/geschichte-tradition/",
+        "https://www.rlp-tourismus.com/de/ausflugsziele/historischer-marktplatz-wittlich/poi.html",
+        "https://www.rlp-tourismus.com/de/touren/mundwaldrunde-wittlich-w6/tour.html",
+        "https://commons.wikimedia.org/wiki/File:Wittlich_-_Altes_Rathaus.jpg"
+      ],
+      "official_sources": [
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/stadtgeschichte/",
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/veranstaltungen/saeubrennerkirmes/geschichte-tradition/"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Bernkastel-Wittlich zwischen Mosel und Eifel im Liesertal. Römerzeitliche Villa aus dem 2. Jahrhundert (ca. 140 m); urkundliche Erwähnung von Weinbau 1065; Stadtrechte 1300; letztes Befestigungstürmchen als Museum; Rathaus nach Stadtbrand 1647 bis 1652 erneuert; Säubrennerkirmes seit 1950 mit Schweinesage. Hero image Altes Rathaus, Hoebele, CC BY-SA 4.0.",
+      "editorial_summary": "Wittlich ist eine Stadt zwischen Mosel und Eifel mit römischer Villa im Liesertal, historischem Marktplatz, mittelalterlichem Befestigungsturm und der traditionsreichen Säubrennerkirmes.",
+      "discovery_scope": "global"
     }
   ],
   "version": 1367
