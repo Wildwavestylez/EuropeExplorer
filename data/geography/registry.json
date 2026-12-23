@@ -54871,7 +54871,44 @@
         "lat": 51.179,
         "lon": 7.189
       },
+
+    {
+      "id": "de-solingen",
+      "name": "Solingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/solingen",
+      "source_file": "seo-pages/places/germany/solingen.js",
+      "coordinates": {
+        "lat": 51.165,
+        "lon": 7.067
+      },
       "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Solingen",
+        "de": "Solingen",
+        "en": "Solingen",
+        "es": "Solingen",
+        "fr": "Solingen",
+        "it": "Solingen",
+        "nl": "Solingen"
+      }
+    },      "parent_id": null,
       "discovery_scope": "global",
       "supported_languages": [
         "cs",
