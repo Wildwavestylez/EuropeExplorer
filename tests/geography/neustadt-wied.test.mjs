@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { onRequestGet } from '../../seo-pages/places/germany/neustadt-wied.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
-const page={slug:'/places/germany/neustadt-wied',name:'Neustadt (Wied)',lat:'50.62292',lon:'7.42713',entityType:'City',storyMinLength:700,storyMaxLength:800}
+const page={slug:'/places/germany/neustadt-wied',name:'Neustadt (Wied)',lat:'50.62292',lon:'7.42713',entityType:'Place',storyMinLength:700,storyMaxLength:800}
 const locales=['cs','de','en','es','fr','it','nl']
 
 test('Neustadt (Wied) renders seven localized pages about its medieval roots, Ehrenstein and Wied valley',async()=>{
