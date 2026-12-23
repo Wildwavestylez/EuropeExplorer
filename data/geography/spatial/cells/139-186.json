@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-voelklingen",
+      "name": "Völklingen",
+      "route": "/places/germany/voelklingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2472,
+        "lon": 6.8439
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Völklingen",
+        "de": "Völklingen",
+        "en": "Völklingen",
+        "es": "Völklingen",
+        "fr": "Völklingen",
+        "it": "Völklingen",
+        "nl": "Völklingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-wadern",
       "name": "Wadern",
       "route": "/places/germany/wadern",
