@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-cochem",
+      "name": "Cochem",
+      "route": "/places/germany/cochem",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1458,
+        "lon": 7.1639
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cochem",
+        "de": "Cochem",
+        "en": "Cochem",
+        "es": "Cochem",
+        "fr": "Cochem",
+        "it": "Cochem",
+        "nl": "Cochem"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-remagen",
       "name": "Remagen",
       "route": "/places/germany/remagen",
@@ -127,6 +158,37 @@
         "fr": "Remagen",
         "it": "Remagen",
         "nl": "Remagen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-zell-mosel",
+      "name": "Zell (Mosel)",
+      "route": "/places/germany/zell-mosel",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0264,
+        "lon": 7.1825
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zell (Mosel)",
+        "de": "Zell (Mosel)",
+        "en": "Zell (Mosel)",
+        "es": "Zell (Mosel)",
+        "fr": "Zell (Mosel)",
+        "it": "Zell (Mosel)",
+        "nl": "Zell (Mosel)"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
