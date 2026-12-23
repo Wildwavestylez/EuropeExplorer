@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'germany/boppard.js', slug: '/places/germany/boppard', name: 'Boppard', lat: '50.23083', lon: '7.59111', mapLat: '50.23083', mapLon: '7.59111', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/cochem.js', slug: '/places/germany/cochem', name: 'Cochem', lat: '50.1458', lon: '7.1639', mapLat: '50.1458', mapLon: '7.1639', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/zell-mosel.js', slug: '/places/germany/zell-mosel', name: 'Zell (Mosel)', lat: '50.0264', lon: '7.1825', mapLat: '50.0264', mapLon: '7.1825', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/homburg.js', slug: '/places/germany/homburg', name: 'Homburg', lat: '49.3268', lon: '7.3383', mapLat: '49.3268', mapLon: '7.3383', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
