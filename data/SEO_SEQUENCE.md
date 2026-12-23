@@ -1880,7 +1880,7 @@ První společně potvrzené destinace v pořadí výroby:
 1873. Idar-Oberstein – největší město Landkreis Birkenfeld, proslulé tradicí drahokamů, muzeem minerálů a hradem Oberstein — HOTOVO
 1874. Baumholder – druhé největší další město Landkreis Birkenfeld, historické městečko na okraji Hunsrücku a regionální centrum Verbandsgemeinde — PSČ
 1875. Cochem – Kreisstadt Landkreis Cochem-Zell, historické město na Mosele s proslulým hradem Reichsburg, starým centrem a významnou turistickou i správní funkcí — HOTOVO
-1876. Zell (Mosel) – největší město Landkreis Cochem-Zell po Kreisstadt, historické vinařské centrum na Mosele známé vínem Zeller Schwarze Katz
+1876. Zell (Mosel) – největší město Landkreis Cochem-Zell po Kreisstadt, historické vinařské centrum na Mosele známé vínem Zeller Schwarze Katz — HOTOVO
 1877. Kaisersesch – druhé největší další město Landkreis Cochem-Zell, regionální centrum v Eifelu s historickým jádrem a dobrou polohou mezi Moselou a vulkanickou krajinou — PSČ
 1878. Kirchheimbolanden – Kreisstadt Donnersbergkreis, historické centrum s renesančním zámkem, tržištěm a významnou správní funkcí v severní části Falce
 1879. Eisenberg (Pfalz) – nejlidnatější město Donnersbergkreis, regionální centrum s historickým jádrem a polohou u okraje přírodního parku Pfälzerwald
