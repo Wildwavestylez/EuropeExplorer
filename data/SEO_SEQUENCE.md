@@ -1970,7 +1970,7 @@ První společně potvrzené destinace v pořadí výroby:
 1961. Neuss – Kreisstadt Rhein-Kreis Neuss, jedno z nejstarších německých měst s římským dědictvím, bazilikou sv. Quirina, historickým centrem a polohou na Rýně — HOTOVO
 1962. Dormagen – jedno z největších měst Rhein-Kreis Neuss, historické centrum s římským dědictvím v městské části Zons, zachovalými hradbami a polohou na Rýně — HOTOVO
 1963. Viersen – Kreisstadt Kreis Viersen, historické a kulturní centrum s městskými parky, místními muzei a tradicí výroby textilu — HOTOVO
-1964. Willich – největší další město Kreis Viersen, moderní regionální centrum s historickými místními částmi, zámkem Neersen a dobrou dostupností do metropolitní oblasti Rhein-Ruhr
+1964. Willich – největší další město Kreis Viersen, moderní regionální centrum s historickými místními částmi, zámkem Neersen a dobrou dostupností do metropolitní oblasti Rhein-Ruhr — HOTOVO
 1965. Wesel – Kreisstadt Kreis Wesel, historické pevnostní město na Dolním Rýně s citadelou, starým centrem a významnou říční i regionální funkcí
 1966. Moers – největší město Kreis Wesel, historické centrum s hradem Moers, městským parkem a kulturní tradicí na západním okraji oblasti Rhein-Ruhr
 1967. Düsseldorf – hlavní město Nordrhein-Westfalen a samostatné město (kreisfreie Stadt), známé historickým Altstadtem, promenádou na Rýně, uměleckými institucemi a významným módním i obchodním centrem
