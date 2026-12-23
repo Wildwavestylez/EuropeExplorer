@@ -1956,7 +1956,7 @@ První společně potvrzené destinace v pořadí výroby:
 1947. Bergheim – Kreisstadt Rhein-Erft-Kreis, regionální centrum na Erftu s historickým starým městem, zámkem Paffendorf a průmyslovou historií rýnské hnědouhelné oblasti — HOTOVO
 1948. Kerpen – největší další město Rhein-Erft-Kreis, historické město s hradem Loersfeld, závodní tradicí Michaela Schumachera a významnou polohou v oblasti Kolína — HOTOVO
 1949. Bergisch Gladbach – Kreisstadt Rheinisch-Bergischer Kreis a největší město Bergisches Land, s historickou čtvrtí Bensberg, barokním zámkem a tradicí papírenského průmyslu — HOTOVO
-1950. Wermelskirchen – druhé největší město Rheinisch-Bergischer Kreis, historické centrum v Bergisches Land s kostelem na tržišti, okolními lesy a tradičními vesnickými částmi
+1950. Wermelskirchen – druhé největší město Rheinisch-Bergischer Kreis, historické centrum v Bergisches Land s kostelem na tržišti, okolními lesy a tradičními vesnickými částmi — HOTOVO
 1951. Siegburg – Kreisstadt Rhein-Sieg-Kreis, historické město s benediktinským opatstvím Michaelsberg, keramickou tradicí a významným železničním spojením
 1952. Troisdorf – největší další město Rhein-Sieg-Kreis, průmyslové a regionální centrum mezi Kolínem a Bonnem s přírodní rezervací Wahner Heide a muzeem Bilderbuchmuseum
 1953. Bonn – samostatné město (kreisfreie Stadt) na Rýně, bývalé hlavní město západního Německa s univerzitou, Beethovenovým dědictvím, muzei a významnými institucemi OSN
