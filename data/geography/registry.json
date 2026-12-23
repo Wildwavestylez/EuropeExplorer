@@ -1,5 +1,5 @@
 {
-  "registry_version": 1372,
+  "registry_version": 1373,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -65004,6 +65004,57 @@
         "https://commons.wikimedia.org/wiki/File:Eschwege_marktplatz.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, Kreisstadt Werra-Meißner-Kreis v severovýchodním Hesensku, městské centrum na řece Werra. Osada „eskinivvach“ (u jasanů a vody) podle regionálního turistického portálu vznikla v 6./7. století; královský dvůr je spojován s císařovnou Theophanu na konci 10. století; městská práva 1249. Historické centrum má více než 1000 hrázděných domů, místy řezbářsky zdobené trámy. Landgrafenschloss: hrad kolem 1385, rozšíření 1552 a renesanční štíty/turret 1581; Dietemann – figurka obchází hodinovou věž a troubí každou celou hodinu, v některých časech hraje Dietemannslied. Studna na nádvoří má reliéfy Frau Holle. Werratalsee nedaleko centra je rekreační jezero. Mapový bod tržiště/old town 51.1881,10.0539, zoom 16. Hero fotografie Eschwege marktplatz.jpg, autor 2micha, Wikimedia Commons, GFDL 1.2 or later; zobrazuje Marktplatz se starou radnicí a Nikolaiturm. Sources: Geo-Naturpark Frau-Holle-Land, Werratal Tourismus, Werratal.de, Stadt Eschwege, Wikimedia Commons."
+    },
+    {
+      "id": "de-eschwege",
+      "name": "Eschwege",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eschwege",
+      "source_file": "seo-pages/places/germany/eschwege.js",
+      "coordinates": {
+        "lat": 51.1881,
+        "lon": 10.0539
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eschwege",
+        "de": "Eschwege",
+        "en": "Eschwege",
+        "es": "Eschwege",
+        "fr": "Eschwege",
+        "it": "Eschwege",
+        "nl": "Eschwege"
+      },
+      "aliases": [
+        "Eschwege",
+        "Eschwege, Hessen",
+        "Eschwege, Germany",
+        "Eschwege, Werra-Meißner-Kreis"
+      ],
+      "sources": [
+        "https://www.naturparkfrauholle.land/tourismus/geschichte-erleben/burgen-schloesser/detail/eschwege",
+        "https://www.werratal-tourismus.de/de/eschwege-und-mehr/sehenswertes/fachwerkschaetze/landgrafenschloss.php",
+        "https://www.werratal.de/orte/eschwege/",
+        "https://www.eschwege.de/stadt/stadtportraet/feste-und-maerkte.php",
+        "https://commons.wikimedia.org/wiki/File:Eschwege_marktplatz.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Werra-Meißner-Kreis v severovýchodním Hesensku, centrum na řece Werra. Regionální turistický portál uvádí osadu „eskinivvach“ (u jasanů a vody) z 6./7. století; královský dvůr spojený s císařovnou Theophanu na konci 10. století; městská práva 1249. Historické centrum má více než 1000 hrázděných domů, místy řezbářsky zdobené trámy. Landgrafenschloss: hrad kolem 1385, rozšíření 1552 a renesanční štíty/turret 1581; Dietemann obchází hodinovou věž a troubí každou celou hodinu, v některých časech hraje Dietemannslied. Studna na nádvoří má reliéfy Frau Holle. Werratalsee nedaleko centra je rekreační jezero. Mapový bod tržiště 51.1881,10.0539, zoom 16. Hero fotografie Eschwege marktplatz.jpg, autor 2micha, Wikimedia Commons, GFDL 1.2 or later; zobrazuje Marktplatz se starou radnicí a Nikolaiturm. Sources: Geo-Naturpark Frau-Holle-Land, Werratal Tourismus, Werratal.de, Stadt Eschwege, Wikimedia Commons."
     }
   ],
   "version": 1365
