@@ -1,7 +1,7 @@
 {
-  "registry_version": 1450,
+  "registry_version": 1451,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "supported_languages": [
     "cs",
     "de",
@@ -71078,7 +71078,59 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-bocholt",
+      "name": "Bocholt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bocholt",
+      "source_file": "seo-pages/places/germany/bocholt.js",
+      "coordinates": {
+        "lat": 51.838,
+        "lon": 6.613
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bocholt",
+        "de": "Bocholt",
+        "en": "Bocholt",
+        "es": "Bocholt",
+        "fr": "Bocholt",
+        "it": "Bocholt",
+        "nl": "Bocholt"
+      },
+      "aliases": [
+        "Bocholt, Nordrhein-Westfalen",
+        "Bocholt, Münsterland",
+        "Bocholt, Kreis Borken",
+        "Bocholt, Germany"
+      ],
+      "sources": [
+        "https://www.bocholt.de/en/stadtportait",
+        "https://www.bocholt.de/freizeit-und-tourismus/erleben-und-entdecken/sehenswuerdigkeiten",
+        "https://textilwerk.lwl.org/en/",
+        "https://textilwerk.lwl.org/en/history/",
+        "https://commons.wikimedia.org/wiki/File:Bocholt_Historisches_Rathaus_Markt_1.jpg"
+      ],
+      "editorial_notes": "Stadt im westlichen Münsterland nahe der niederländischen Grenze, größte Stadt im Kreis Borken. Erste urkundliche Erwähnung 779, Stadtrechte 1222. Historisches Rathaus am Markt in niederländischer Renaissance (1618–1624), St.-Georg-Kirche spätgotisch (Grundstein 1415, Bau vollendet 1486). Baumwollspinnerei und Weberei prägten Bocholt; um 1900 zahlreiche Textilfabriken mit tausenden Beschäftigten. LWL-Museum Textilwerk mit Weberei und Spinnerei an beiden Ufern der Aa; kubaai Kulturquartier verbindet Innenstadt und AaSee. Map center: historische Innenstadt/Rathaus 51.8380,6.6130 zoom 16. Hero: Bocholt Historisches Rathaus Markt 1.jpg, Ingo G. Krasenbrink, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Bocholt, LWL-Museum Textilwerk, Münsterland Tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1978; seven-language city landing page"
     }
   ],
-  "version": 1442
+  "version": 1443
 }
