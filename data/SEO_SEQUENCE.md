@@ -1910,7 +1910,7 @@ První společně potvrzené destinace v pořadí výroby:
 1903. Asbach – nejlidnatější obec Landkreis Neuwied po Kreisstadt, regionální centrum severního Westerwaldu s historickým jádrem a správní funkcí Verbandsgemeinde — HOTOVO
 1904. Neustadt (Wied) – druhá nejlidnatější obec Landkreis Neuwied po Kreisstadt, rozptýlené regionální centrum v údolí Wied s okolní přírodou Westerwaldu — HOTOVO
 1905. Simmern/Hunsrück – Kreisstadt Rhein-Hunsrück-Kreis, historické správní centrum Hunsrücku s historickým jádrem, tržištěm a regionální funkcí — HOTOVO
-1906. Boppard – největší město Rhein-Hunsrück-Kreis, historické město na Rýně s promenádou, římskými památkami a polohou v údolí Horního středního Rýna
+1906. Boppard – největší město Rhein-Hunsrück-Kreis, historické město na Rýně s promenádou, římskými památkami a polohou v údolí Horního středního Rýna — HOTOVO
 1907. Kastellaun – druhé největší město Rhein-Hunsrück-Kreis, historické centrum Hunsrücku s hradem, starým městem a okolní přírodou — PSČ
 1908. Bad Ems – Kreisstadt Rhein-Lahn-Kreis, lázeňské město v údolí Lahn s historickou architekturou, promenádou a tradicí evropského lázeňství
 1909. Lahnstein – největší město Rhein-Lahn-Kreis, historické město na soutoku Rýna a Lahn s hradem Lahneck a starým centrem
