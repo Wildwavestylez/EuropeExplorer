@@ -5,7 +5,7 @@ const SLUG='/places/germany/bergisch-gladbach'
 const DESTINATION_ID='de-bergisch-gladbach'
 const CENTER={lat:'50.99164',lon:'7.13036',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/8/8e/Schloss_Bensberg%2C_Bergisch_Gladbach-40088.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Schloss_Bensberg,_Bergisch_Gladbach-40088.jpg',author:'Raimond Spekking',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Bensberg,_Bergisch_Gladbach-40088.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Schloss_Bensberg,_Bergisch_Gladbach-40088.jpg',author:'Raimond Spekking',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
