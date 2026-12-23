@@ -16,7 +16,7 @@ test('Simmern/Hunsrück renders seven localized pages about its princely past, p
   assert.ok(html.includes('Simmern-schloss01.jpg'),locale+' representative destination photo')
   assert.ok(html.includes('Markus Braun')&&html.includes('Public domain'),locale+' photo credit and license')
   assert.ok(html.includes('1330')&&html.includes('1410')&&html.includes('1689'),locale+' researched history')
-  assert.ok(html.includes('Hunsrück-Museum')&&html.includes('Schinderhannesturm'),locale+' regional museum and local heritage')
+  const museumTerms=['Hunsrück-Museum','Hunsrück-Museum','Hunsrück Museum','Museo del Hunsrück','musée du Hunsrück','Museo dell’Hunsrück','Hunsrückmuseum']\n  const towerTerms=['Schinderhannesturm','Schinderhannesturm','Schinderhannes Tower','torre Schinderhannes','tour Schinderhannes','torre Schinderhannes','Schinderhannesturm']\n  assert.ok(html.includes(museumTerms[locales.indexOf(locale)])&&html.includes(towerTerms[locales.indexOf(locale)]),locale+' localized regional museum and local heritage')
   const story=html.match(/<p class="story-text">([\s\S]*?)<\/p>/)?.[1]
   assert.ok(story&&story.length>=700&&story.length<=800,locale+' editorial story length')
  }
