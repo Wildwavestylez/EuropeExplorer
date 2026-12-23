@@ -1,5 +1,5 @@
 {
-  "registry_version": 1395,
+  "registry_version": 1396,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -66818,6 +66818,63 @@
       ],
       "editorial_notes": "Kreisstadt Eifelkreis Bitburg-Prüm in der Eifel, etwa 15.559 Einwohner (31.12.2025), 47,55 km². Keltischer Name Beda; seit dem 1. Jh. n. Chr. römischer Vicus an wichtiger Nord-Südstraße Trier–Köln, Handwerk und Handel. Um 330 unter Konstantin Ausbau zum spätantiken Straßenkastell, oval, zwei Tore, 13 Türme, teils knapp 4 m starke Mauern. Erhaltene Römermauer und archäologischer Parcours; Wiederverwendung des Kastells, neue Stadtmauer um 1340. Erste Erwähnung 715 als castrum bedense, Stadtrechte 1262. Spätere luxemburgische, burgundische, spanische, österreichisch-niederländische Herrschaft. Rund 85% zerstört 1944/45. Brauereitradition und Bitburger Erlebniswelt als moderne Identität. Map center Rathausplatz 49.9746,6.5238 zoom 16. Hero photo city center near former Roman fort/brewery, Oliver Tölkes, Wikimedia Commons CC BY-SA 3.0.",
       "editorial_summary": "Bitburg verbindet das römische Beda und sein spätantikes Straßenkastell mit mittelalterlichen Stadtmauern und der wechselvollen Geschichte der Eifel. Trotz der schweren Zerstörung im Zweiten Weltkrieg sind am Römermauer-Bereich und auf dem archäologischen Parcours historische Spuren erlebbar; die Brautradition prägt das heutige Stadtbild."
+    },
+    {
+      "id": "de-pruem",
+      "name": "Prüm",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/pruem",
+      "source_file": "seo-pages/places/germany/pruem.js",
+      "coordinates": {
+        "lat": 50.2072,
+        "lon": 6.42414
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prüm",
+        "de": "Prüm",
+        "en": "Prüm",
+        "es": "Prüm",
+        "fr": "Prüm",
+        "it": "Prüm",
+        "nl": "Prüm"
+      },
+      "aliases": [
+        "Prüm, Eifel",
+        "Prüm, Eifelkreis Bitburg-Prüm",
+        "Prüm, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.stadtpruem.de/stadtinfos/geschichte",
+        "https://www.rlp-tourismus.com/en/infosystem/st-salvator-basilika-pruem/poi.html",
+        "https://www.rlp-tourismus.com/en/infosystem/ehemalige-kurfuerstliche-abtei-pruem/poi.html",
+        "https://www.ferienregion-pruem.de/pois/kurfuerstliche-abtei-pruem",
+        "https://www.ferienregion-pruem.de/pois/salvator-basilika-pruem",
+        "https://commons.wikimedia.org/wiki/File:2024_Basilika_St._Salvator_Pr%C3%BCm.jpg"
+      ],
+      "official_sources": [
+        "https://www.stadtpruem.de/stadtinfos/geschichte",
+        "https://www.rlp-tourismus.com/en/infosystem/st-salvator-basilika-pruem/poi.html",
+        "https://www.rlp-tourismus.com/en/infosystem/ehemalige-kurfuerstliche-abtei-pruem/poi.html"
+      ],
+      "editorial_notes": "Stadt in der Westeifel und zweites bedeutendes Zentrum im Eifelkreis Bitburg-Prüm, 5.276 Einwohner (2025), 22,87 km², etwa 460 m Höhe. Keltische Burg auf dem Tettenbusch. Erste Erwähnung 720; 721 Klostergründung durch Bertrada, später Hauskloster der Karolinger durch Pippin III. Karl der Große förderte die Abtei; Golden Church mit Christus-Sandalen-Reliquie 799 geweiht. Kaiser Lothar I. starb 855 in Prüm und wurde in der Abteikirche begraben. Heute St. Salvator-Basilika, Wiederaufbau ab 1721 im barocken Stil, Minor Basilica seit 10.06.1950, Hochaltar, Kaisergrab, Reliquienschrein. Ehemaliges Abteigebäude heute Regino-Gymnasium. 80% Zerstörung im Zweiten Weltkrieg; 1949 schwere Munitionsexplosion auf Kalvarienberg. Stadtrecht 1856, Prüm ist Hauptort der Verbandsgemeinde und Westeifel Kultur-/Verwaltungszentrum. Map center basilica/old abbey 50.2072,6.42414 zoom 17. Hero photo: 2024 Basilika St. Salvator Prüm.jpg, Klaus Bärwinkel, Wikimedia Commons CC BY 4.0.",
+      "editorial_summary": "Prüm ist eine kleine Stadt mit großer karolingischer Geschichte: Aus dem 721 gegründeten Kloster wurde ein bedeutendes Hauskloster der Karolinger, in dem Kaiser Lothar I. begraben liegt. Die barocke St.-Salvator-Basilika und das ehemalige Abteigebäude erzählen von dieser europäischen Vergangenheit; Kriegszerstörung und die Explosion am Kalvarienberg prägten den Wiederaufbau."
     }
   ],
   "version": 1392
