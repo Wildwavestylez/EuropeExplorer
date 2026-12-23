@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'germany/neunkirchen.js', slug: '/places/germany/neunkirchen', name: 'Neunkirchen', lat: '49.346154', lon: '7.170620', mapLat: '49.346154', mapLon: '7.170620', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/bad-homburg-vor-der-hoehe.js', slug: '/places/germany/bad-homburg-vor-der-hoehe', name: 'Bad Homburg vor der Höhe', lat: '50.2277', lon: '8.6100', mapLat: '50.2277', mapLon: '8.6100', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/albstadt.js', slug: '/places/germany/albstadt', name: 'Albstadt', lat: '48.2127', lon: '9.0265', mapLat: '48.2127', mapLon: '9.0265', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/balingen.js', slug: '/places/germany/balingen', name: 'Balingen', lat: '48.2711', lon: '8.8514', mapLat: '48.2711', mapLon: '8.8514', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
