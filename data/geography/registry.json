@@ -1,5 +1,5 @@
 {
-  "registry_version": 1451,
+  "registry_version": 1452,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71131,57 +71131,107 @@
       "editorial_notes": "Stadt im westlichen Münsterland nahe der niederländischen Grenze, größte Stadt im Kreis Borken. Erste urkundliche Erwähnung 779, Stadtrechte 1222. Historisches Rathaus am Markt in niederländischer Renaissance (1618–1624), St.-Georg-Kirche spätgotisch (Grundstein 1415, Bau vollendet 1486). Baumwollspinnerei und Weberei prägten Bocholt; um 1900 zahlreiche Textilfabriken mit tausenden Beschäftigten. LWL-Museum Textilwerk mit Weberei und Spinnerei an beiden Ufern der Aa; kubaai Kulturquartier verbindet Innenstadt und AaSee. Map center: historische Innenstadt/Rathaus 51.8380,6.6130 zoom 16. Hero: Bocholt Historisches Rathaus Markt 1.jpg, Ingo G. Krasenbrink, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Bocholt, LWL-Museum Textilwerk, Münsterland Tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1978; seven-language city landing page"
     },
-  {
-    "id": "de-coesfeld",
-    "name": "Coesfeld",
-    "country_code": "DE",
-    "type": "city",
-    "significance_tier": "tier_2",
-    "record_status": "active",
-    "publication_status": "source_implemented",
-    "deployment_verified": false,
-    "indexing_status": "unknown",
-    "route": "/places/germany/coesfeld",
-    "source_file": "seo-pages/places/germany/coesfeld.js",
-    "coordinates": {
-      "lat": 51.9459,
-      "lon": 7.1684
+    {
+      "id": "de-coesfeld",
+      "name": "Coesfeld",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/coesfeld",
+      "source_file": "seo-pages/places/germany/coesfeld.js",
+      "coordinates": {
+        "lat": 51.9459,
+        "lon": 7.1684
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Coesfeld",
+        "de": "Coesfeld",
+        "en": "Coesfeld",
+        "es": "Coesfeld",
+        "fr": "Coesfeld",
+        "it": "Coesfeld",
+        "nl": "Coesfeld"
+      },
+      "aliases": [
+        "Coesfeld, Nordrhein-Westfalen",
+        "Coesfeld, Münsterland",
+        "Kreisstadt Coesfeld",
+        "Coesfeld, Germany"
+      ],
+      "sources": [
+        "https://www.coesfeld.de/stadt/stadtinfo/stadtportrait",
+        "https://www.coesfeld.de/stadt/stadtinfo/stadtgeschichte",
+        "https://www.coesfeld.de/freizeit/stadtfuehrungen/touren-auf-eigene-faust/historischer-stadtrundgang",
+        "https://www.muensterland.com/tourismus/orte-muensterland/orte-staedte-im-muensterland/coesfeld-tourismus/",
+        "https://commons.wikimedia.org/wiki/File:Coesfeld,_Lambertikirche_--_2014_--_7662.jpg"
+      ],
+      "editorial_notes": "Kreisstadt im Münsterland, Stadtrechte 1197. Kaufleute handelten über hansische Netzwerke bis London und Nowgorod; Waren u.a. Textilien, landwirtschaftliche Produkte und Baumberger Sandstein. Historisches Zentrum mit St.-Lamberti-Kirche, barockem Turm (1686–1703), Coesfelder Kreuz aus dem 14. Jahrhundert, gotischem Walkenbrückentor als Rest der Stadtbefestigung und grüner Promenade. Kurz vor Kriegsende wurden etwa 80 Prozent der Innenstadtbebauung zerstört. Berkel, Promenadenring, Schlosspark und kompakte Altstadt prägen das heutige Stadtbild. Map center: historische Innenstadt/St.-Lamberti, 51.9459,7.1684 zoom 16. Hero photo: Coesfeld, Lambertikirche -- 2014 -- 7662.jpg, Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Coesfeld Stadtportrait/Stadtgeschichte/historischer Rundgang, Münsterland Tourism, Wikimedia Commons."
     },
-    "parent_id": null,
-    "discovery_scope": "global",
-    "supported_languages": [
-      "cs",
-      "de",
-      "en",
-      "es",
-      "fr",
-      "it",
-      "nl"
-    ],
-    "localized_names": {
-      "cs": "Coesfeld",
-      "de": "Coesfeld",
-      "en": "Coesfeld",
-      "es": "Coesfeld",
-      "fr": "Coesfeld",
-      "it": "Coesfeld",
-      "nl": "Coesfeld"
-    },
-    "aliases": [
-      "Coesfeld, Nordrhein-Westfalen",
-      "Coesfeld, Münsterland",
-      "Kreisstadt Coesfeld",
-      "Coesfeld, Germany"
-    ],
-    "sources": [
-      "https://www.coesfeld.de/stadt/stadtinfo/stadtportrait",
-      "https://www.coesfeld.de/stadt/stadtinfo/stadtgeschichte",
-      "https://www.coesfeld.de/freizeit/stadtfuehrungen/touren-auf-eigene-faust/historischer-stadtrundgang",
-      "https://www.muensterland.com/tourismus/orte-muensterland/orte-staedte-im-muensterland/coesfeld-tourismus/",
-      "https://commons.wikimedia.org/wiki/File:Coesfeld,_Lambertikirche_--_2014_--_7662.jpg"
-    ],
-    "editorial_notes": "Kreisstadt im Münsterland, Stadtrechte 1197. Kaufleute handelten über hansische Netzwerke bis London und Nowgorod; Waren u.a. Textilien, landwirtschaftliche Produkte und Baumberger Sandstein. Historisches Zentrum mit St.-Lamberti-Kirche, barockem Turm (1686–1703), Coesfelder Kreuz aus dem 14. Jahrhundert, gotischem Walkenbrückentor als Rest der Stadtbefestigung und grüner Promenade. Kurz vor Kriegsende wurden etwa 80 Prozent der Innenstadtbebauung zerstört. Berkel, Promenadenring, Schlosspark und kompakte Altstadt prägen das heutige Stadtbild. Map center: historische Innenstadt/St.-Lamberti, 51.9459,7.1684 zoom 16. Hero photo: Coesfeld, Lambertikirche -- 2014 -- 7662.jpg, Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Coesfeld Stadtportrait/Stadtgeschichte/historischer Rundgang, Münsterland Tourism, Wikimedia Commons."
-  }
+    {
+      "id": "de-duelmen",
+      "name": "Dülmen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/duelmen",
+      "source_file": "seo-pages/places/germany/duelmen.js",
+      "coordinates": {
+        "lat": 51.8312,
+        "lon": 7.28
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dülmen",
+        "de": "Dülmen",
+        "en": "Dülmen",
+        "es": "Dülmen",
+        "fr": "Dülmen",
+        "it": "Dülmen",
+        "nl": "Dülmen"
+      },
+      "aliases": [
+        "Dülmen, Nordrhein-Westfalen",
+        "Dülmen, Münsterland",
+        "Dülmen, Germany",
+        "Stadt der Wildpferde"
+      ],
+      "sources": [
+        "https://www.duelmen.de/stadtportraet",
+        "https://www.duelmen.de/tourismus/wildpferde",
+        "https://www.muensterland.com/tourismus/orte-muensterland/orte-staedte-im-muensterland/duelmen-tourismus/",
+        "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche_--_2014_--_8034.jpg"
+      ],
+      "editorial_notes": "Größte weitere Stadt im Kreis Coesfeld, Stadt der Dülmener Wildpferde. Stadtrechte 1311, Stadtmauer im 15. Jahrhundert, Wahrzeichen Lüdinghauser Tor mit zwei Rundtürmen; St.-Viktor-Kirche mit Ursprüngen im 8. Jahrhundert, 250 ha großer Wildpark nahe Innenstadt. Merfelder Bruch westlich der Stadt: Wildpferde 1316 erstmals schriftlich erwähnt, heute rund 400 Tiere in ca. 400 ha Naturschutzgebiet; traditioneller Wildpferdefang am letzten Samstag im Mai. Hero photo: Lüdinghauser Tor; Wikimedia Commons, Dietmar Rabich, CC BY-SA 4.0 (verify filename/license). Map center historical core, 51.8312,7.2800 zoom 16. Quellen Stadt Dülmen Stadtporträt/Wildpferde, Münsterland Tourism, Wikimedia Commons."
+    }
   ],
   "version": 1443
 }
