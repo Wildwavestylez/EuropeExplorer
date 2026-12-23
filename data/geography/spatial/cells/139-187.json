@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-landstuhl",
+      "name": "Landstuhl",
+      "route": "/places/germany/landstuhl",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4168,
+        "lon": 7.5669
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Landstuhl",
+        "de": "Landstuhl",
+        "en": "Landstuhl",
+        "es": "Landstuhl",
+        "fr": "Landstuhl",
+        "it": "Landstuhl",
+        "nl": "Landstuhl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-neunkirchen",
       "name": "Neunkirchen",
       "route": "/places/germany/neunkirchen",
