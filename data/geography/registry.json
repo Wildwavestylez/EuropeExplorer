@@ -1,5 +1,5 @@
 {
-  "registry_version": 1435,
+  "registry_version": 1436,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -69685,8 +69685,7 @@
       "editorial_summary": "Rheinische Papierstadt nahe Köln zwischen der Strunde, dem barocken Schloss Bensberg und grünen Höhen des Bergischen Landes.",
       "source_notes": "Stadt Bergisch Gladbach: Namenskunde, Zanders-Chronologie, Freizeit-/Tourismusbroschüren und Burgmauer; Foto Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
-    }
-,
+    },
     {
       "id": "de-wermelskirchen",
       "name": "Wermelskirchen",
@@ -69699,12 +69698,35 @@
       "indexing_status": "unknown",
       "route": "/places/germany/wermelskirchen",
       "source_file": "seo-pages/places/germany/wermelskirchen.js",
-      "coordinates": {"lat": 51.1401, "lon": 7.2165},
+      "coordinates": {
+        "lat": 51.1401,
+        "lon": 7.2165
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": {"cs":"Wermelskirchen","de":"Wermelskirchen","en":"Wermelskirchen","es":"Wermelskirchen","fr":"Wermelskirchen","it":"Wermelskirchen","nl":"Wermelskirchen"},
-      "aliases": ["Wermelskirchen", "Wermelskirchen, Nordrhein-Westfalen", "Wermelskirchen, Germany"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wermelskirchen",
+        "de": "Wermelskirchen",
+        "en": "Wermelskirchen",
+        "es": "Wermelskirchen",
+        "fr": "Wermelskirchen",
+        "it": "Wermelskirchen",
+        "nl": "Wermelskirchen"
+      },
+      "aliases": [
+        "Wermelskirchen",
+        "Wermelskirchen, Nordrhein-Westfalen",
+        "Wermelskirchen, Germany"
+      ],
       "sources": [
         "https://www.wermelskirchen.de/aktuelles-rathaus/stadtinfos/stadtgeschichte",
         "https://www.wermelskirchen.de/wirtschaft-tourismus/tourismus/sehenswuerdigkeiten-in-wermelskirchen",
@@ -69717,7 +69739,8 @@
       "editorial_summary": "Historické bergské město znovu vystavěné po požáru roku 1758, s tržištěm, kostelní věží, hrázděnými domy a zeleným údolím Eifgen.",
       "source_notes": "Město Wermelskirchen: Stadtgeschichte, Sehenswürdigkeiten, Zahlen-Daten-Fakten a Wandern; Naturpark Bergisches Land: Historische Ortsansicht; fotografie Markt 15 od DiAuras, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
-    }  ,{
+    },
+    {
       "id": "de-siegburg",
       "name": "Siegburg",
       "country_code": "DE",
@@ -69729,12 +69752,35 @@
       "indexing_status": "unknown",
       "route": "/places/germany/siegburg",
       "source_file": "seo-pages/places/germany/siegburg.js",
-      "coordinates": {"lat": 50.8009, "lon": 7.2075},
+      "coordinates": {
+        "lat": 50.8009,
+        "lon": 7.2075
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": {"cs":"Siegburg","de":"Siegburg","en":"Siegburg","es":"Siegburg","fr":"Siegburg","it":"Siegburg","nl":"Siegburg"},
-      "aliases": ["Siegburg", "Siegburg, Nordrhein-Westfalen", "Siegburg, Germany"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Siegburg",
+        "de": "Siegburg",
+        "en": "Siegburg",
+        "es": "Siegburg",
+        "fr": "Siegburg",
+        "it": "Siegburg",
+        "nl": "Siegburg"
+      },
+      "aliases": [
+        "Siegburg",
+        "Siegburg, Nordrhein-Westfalen",
+        "Siegburg, Germany"
+      ],
       "sources": [
         "https://siegburg.de/stadtleben-aktuelles/stadtportraet/",
         "https://siegburg.de/strukturierte-daten/orte/sehenswuerdigkeiten/abtei-michaelsberg/",
@@ -69746,8 +69792,8 @@
       "editorial_summary": "Historické město na Sieg s opatstvím Michaelsberg, slavnou keramickou tradicí, středověkým pokladem St. Servatius a živým centrem mezi Kolínem a Bonnem.",
       "source_notes": "Stadt Siegburg Stadtporträt a Stadtgeschichte; Tourismusförderung Siegburg Sehenswürdigkeiten; Naturregion Sieg. Fotografie Siegburg Abtei von SO.jpg, Beckstet, Wikimedia Commons, CC BY-SA 3.0.",
       "created_from": "city_landing_page"
-    }
-  ,{
+    },
+    {
       "id": "de-troisdorf",
       "name": "Troisdorf",
       "country_code": "DE",
@@ -69759,12 +69805,35 @@
       "indexing_status": "unknown",
       "route": "/places/germany/troisdorf",
       "source_file": "seo-pages/places/germany/troisdorf.js",
-      "coordinates": {"lat": 50.8173, "lon": 7.1658},
+      "coordinates": {
+        "lat": 50.8173,
+        "lon": 7.1658
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": {"cs":"Troisdorf","de":"Troisdorf","en":"Troisdorf","es":"Troisdorf","fr":"Troisdorf","it":"Troisdorf","nl":"Troisdorf"},
-      "aliases": ["Troisdorf", "Troisdorf, Nordrhein-Westfalen", "Troisdorf, Germany"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Troisdorf",
+        "de": "Troisdorf",
+        "en": "Troisdorf",
+        "es": "Troisdorf",
+        "fr": "Troisdorf",
+        "it": "Troisdorf",
+        "nl": "Troisdorf"
+      },
+      "aliases": [
+        "Troisdorf",
+        "Troisdorf, Nordrhein-Westfalen",
+        "Troisdorf, Germany"
+      ],
       "sources": [
         "https://www.troisdorf.de/de/rathaus-service/stadtportraet/burg-wissem/",
         "https://www.troisdorf.de/de/freizeit-familie/troisdorf-entdecken/rund-um-die-burg-wissem/",
@@ -69776,8 +69845,8 @@
       "editorial_summary": "Průmyslové město mezi Kolínem a Bonnem s kulturním areálem Burg Wissem a přímým vstupem do chráněné Wahner Heide.",
       "source_notes": "Stadt Troisdorf: Burg Wissem, Rund um die Burg Wissem, Sehenswürdigkeiten a Wahner Heide. Fotografie Troisdorf Burg Wissem.jpg, Stadt Troisdorf, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
-    }
-    ,{
+    },
+    {
       "id": "de-bonn",
       "name": "Bonn",
       "country_code": "DE",
@@ -69827,6 +69896,59 @@
       "editorial_notes": "Bonn, kreisfreie Bundesstadt am Rhein und ehemalige Hauptstadt der Bundesrepublik (1949–1990/1991 Übergangszeit), heute UN-Standort und Zentrum internationaler Kooperation. Stadtgeschichte vom römischen Legionslager bis zum mittelalterlichen Zentrum. Bonner Münster und Münsterplatz mit Beethoven-Denkmal; Beethoven-Haus in der Bonngasse; barockes Altes Rathaus am Markt. Kurfürstliche Residenzzeit mit Schloss (heute Universitätshauptgebäude) und Poppelsdorfer Schloss. Museumsmeile: Haus der Geschichte, Bundeskunsthalle, Kunstmuseum, Zoologisches Forschungsmuseum Alexander Koenig. Bundesviertel mit Weg der Demokratie und ehemaligen Regierungsstätten. Repräsentativer Map-Punkt 50.7342,7.0997 nahe Münsterplatz, Zoom 16 für Innenstadt und Kern-Sehenswürdigkeiten. Foto Bonner Münster.jpg, Thomas Wolf (www.foto-tw.de), Wikimedia Commons, CC BY-SA 3.0 DE.",
       "editorial_summary": "Rheinische Kulturstadt mit Beethoven, romanischem Münster, kurfürstlicher Architektur und dem politischen Erbe der Bonner Republik.",
       "source_notes": "Bundesstadt Bonn: Kultur/Freizeit, Bonn neu entdecken, Bonn at a glance, Tagesrouten; Germany Travel: Bonn; Foto Thomas Wolf, Wikimedia Commons, CC BY-SA 3.0 DE.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-koeln",
+      "name": "Köln",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/koeln",
+      "source_file": "seo-pages/places/germany/koeln.js",
+      "coordinates": {
+        "lat": 50.9407,
+        "lon": 6.9599
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kolín nad Rýnem",
+        "de": "Köln",
+        "en": "Cologne",
+        "es": "Colonia",
+        "fr": "Cologne",
+        "it": "Colonia",
+        "nl": "Keulen"
+      },
+      "aliases": [
+        "Cologne, Germany",
+        "Köln, Nordrhein-Westfalen",
+        "Cologne Cathedral",
+        "Kölner Dom"
+      ],
+      "discovery_scope": "global",
+      "sources": [
+        "https://www.cologne-tourism.com/arts-culture/sights",
+        "https://www.cologne-tourism.com/arts-culture/neighborhoods/detail/old-town",
+        "https://whc.unesco.org/en/list/292/",
+        "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_cathedral.jpg"
+      ],
+      "editorial_notes": "Köln, kreisfreie Stadt am Rhein und größte Stadt Nordrhein-Westfalens, mit rund zweitausendjähriger Stadtgeschichte. Römische Ursprünge als Colonia Claudia Ara Agrippinensium und bedeutendes Verwaltungs- und Handelszentrum. Historisches Zentrum mit Dom, UNESCO-Welterbe; Bau ab 1248, Vollendung 1880, Dreikönigenschrein als bedeutendes Pilgerziel. Altstadt mit Rathaus, Alter Markt, archäologischen Spuren und Rheinpromenade. Zwölf romanische Kirchen, Museum Ludwig, Wallraf-Richartz-Museum und Römisch-Germanisches Museum. Hohenzollernbrücke mit Blick auf den Dom und Verbindung zu Deutz. Repräsentativer Map-Punkt 50.9407,6.9599 am Dom/Altstadt; Zoom 16 für Dom, Altstadt, Rhein und zentrale Museen. Hero photo Köln cathedral.jpg, Bheemarasetty, Wikimedia Commons, CC BY-SA 4.0.",
+      "editorial_summary": "Rheinmetropole mit UNESCO-Dom, römischen Wurzeln, zwölf romanischen Kirchen, Museen und lebendiger Altstadt.",
+      "source_notes": "KölnTourismus: Sehenswürdigkeiten und Altstadt; UNESCO World Heritage Centre: Cologne Cathedral; Wikimedia Commons: Köln cathedral.jpg, Bheemarasetty, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
     }
   ],
