@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-gerolstein",
+      "name": "Gerolstein",
+      "route": "/places/germany/gerolstein",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2228,
+        "lon": 6.6597
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gerolstein",
+        "de": "Gerolstein",
+        "en": "Gerolstein",
+        "es": "Gerolstein",
+        "fr": "Gerolstein",
+        "it": "Gerolstein",
+        "nl": "Gerolstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-pruem",
       "name": "Prüm",
       "route": "/places/germany/pruem",
