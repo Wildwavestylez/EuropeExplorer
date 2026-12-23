@@ -1,5 +1,5 @@
 {
-  "registry_version": 1428,
+  "registry_version": 1429,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -69349,11 +69349,34 @@
       "indexing_status": "unknown",
       "route": "/places/germany/heinsberg",
       "source_file": "seo-pages/places/germany/heinsberg.js",
-      "coordinates": {"lat": 51.0632, "lon": 6.0976},
+      "coordinates": {
+        "lat": 51.0632,
+        "lon": 6.0976
+      },
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": {"cs":"Heinsberg","de":"Heinsberg","en":"Heinsberg","es":"Heinsberg","fr":"Heinsberg","it":"Heinsberg","nl":"Heinsberg"},
-      "aliases": ["Heinsberg", "Kreisstadt Heinsberg", "Heinsberg am Niederrhein"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heinsberg",
+        "de": "Heinsberg",
+        "en": "Heinsberg",
+        "es": "Heinsberg",
+        "fr": "Heinsberg",
+        "it": "Heinsberg",
+        "nl": "Heinsberg"
+      },
+      "aliases": [
+        "Heinsberg",
+        "Kreisstadt Heinsberg",
+        "Heinsberg am Niederrhein"
+      ],
       "sources": [
         "https://www.heinsberg.de/stadt-heinsberg/kultur-freizeit-tourismus/historischer-stadtrundgang/burg-und-kirchberg/",
         "https://www.heinsberg.de/stadt-heinsberg/kultur-freizeit-tourismus/historischer-stadtrundgang/propsteikirche-sankt-gangolf/",
@@ -69363,6 +69386,50 @@
         "https://commons.wikimedia.org/wiki/File:Burgbergplateau_Heinsberg.jpg"
       ],
       "editorial_notes": "Kreisstadt of Kreis Heinsberg in the Lower Rhine region near the Dutch border. Burg- und Kirchberg was the medieval seat of local lords from the 11th century; settlement and market developed under its protection, and Heinsberg is first documented as a town in 1255. Oda von Heinsberg founded a church on the hill around 1130; the present late Gothic St. Gangolf collegiate church preserves a 13th-century crypt, medieval choir stalls and the tomb of the last Lords of Heinsberg. Popular nickname Selfkantdom; new 38m spire inaugurated in 2003. Castle was converted into Jülich fortress in 1538, including casemates and powder tower; French forces demolished it in 1678. Hill park preserves ruins and bastion remnants. Torbogenhaus and Haus Lennartz from 15th/16th centuries house BEGAS HAUS museum and form a rare pre-industrial historic ensemble, nearly intact after WWII. Nearby Lago Laprello is recreation lake; Rur and Wurm floodplains, fields and mills make the district landscape. Hero image Burgbergplateau Heinsberg.jpg, showing palace remains from northeast, by Alupus, Wikimedia Commons, CC BY-SA 3.0. Map focus Burg- und Kirchberg 51.0632,6.0976 zoom 16. Landing page has seven localized SSR variants and a map deep link. Verified city official historic-tour pages, Heinsberger Land tourism and Niederrhein tourism sources."
+    },
+    {
+      "id": "de-erkelenz",
+      "name": "Erkelenz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/erkelenz",
+      "source_file": "seo-pages/places/germany/erkelenz.js",
+      "coordinates": {
+        "lat": 51.0798,
+        "lon": 6.3154
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erkelenz",
+        "de": "Erkelenz",
+        "en": "Erkelenz",
+        "es": "Erkelenz",
+        "fr": "Erkelenz",
+        "it": "Erkelenz",
+        "nl": "Erkelenz"
+      },
+      "aliases": [
+        "Erkelenz",
+        "Stadt Erkelenz",
+        "Erkelenz, Kreis Heinsberg",
+        "Erkelenz, North Rhine-Westphalia, Germany"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, největší město Kreis Heinsberg. První písemná zmínka 17. 1. 966 (Ota I.); městská práva 1326 od Reinalda II. z Geldern. Markt: pozdně gotická stará radnice z 1546; věž farního kostela sv. Lamberta započata 1458 po pádu starší věže, charakteristické střídání cihel a světlého kamene; gelderský hrad součást středověkého opevnění, 26m věž z 1423. Město těžce bombardováno 1944, obnova téměř dokončena 1954. Reprezentativní mapový bod Markt / St. Lambertus: 51.0798, 6.3154 zoom 16. Hero fotografie St. Lambertus Erkelenz.jpg; autor Camillo-venrath; CC0 1.0; https://commons.wikimedia.org/wiki/File:St._Lambertus_Erkelenz.jpg. Zdroje: https://www.erkelenz.de/stadt-erkelenz/stadtportrait/ ; https://www.erkelenz.de/stadt-erkelenz/stadtportrait/historie/ ; https://www.erkelenz.de/erkelenz-entdecken/sehenswertes-und-museen/burg-erkelenz/ ; https://www.erkelenz.de/erkelenz-entdecken/sehenswertes-und-museen/altes-rathaus/ ; https://www.erkelenz.de/erkelenz-entdecken/sehenswertes-und-museen/weitere-bau-und-kunstwerke/ ; https://commons.wikimedia.org/wiki/File:St._Lambertus_Erkelenz.jpg."
     }
   ],
   "version": 1430
