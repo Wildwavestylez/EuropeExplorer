@@ -1,5 +1,5 @@
 {
-  "registry_version": 1432,
+  "registry_version": 1433,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -69579,7 +69579,60 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-kerpen",
+      "name": "Kerpen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kerpen",
+      "source_file": "seo-pages/places/germany/kerpen.js",
+      "coordinates": {
+        "lat": 50.87194,
+        "lon": 6.69611
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kerpen",
+        "de": "Kerpen",
+        "en": "Kerpen",
+        "es": "Kerpen",
+        "fr": "Kerpen",
+        "it": "Kerpen",
+        "nl": "Kerpen"
+      },
+      "aliases": [
+        "Kerpen",
+        "Kerpen, Nordrhein-Westfalen",
+        "Kerpen, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-kerpen.de/tourismus-kultur-freizeit/tourismus.php",
+        "https://www.rhein-erft-tourismus.de/erlebnisregion/orte-in-der-region/kerpen",
+        "https://www.schlossloersfeld.de/geschichte/",
+        "https://www.archive.nrw.de/stadtarchiv-kerpen/informationen-und-service",
+        "https://commons.wikimedia.org/wiki/File:Kerpen_Schloss_Loersfeld_Vorburg.jpg"
+      ],
+      "editorial_notes": "Kerpen, Stadt im Rhein-Erft-Kreis und Geburtsort Adolph Kolpings. Schloss Loersfeld: Besitz 1262 erwähnt, weitgehend spätmittelalterlich/renaissancezeitliche Anlage mit englischem Landschaftspark von rund 10 ha. Schloss Türnich, Burg Bergerhausen, Kolping-Museum und historische Ortskerne prägen die Stadtteile. Motorsporttradition in Verbindung mit der Schumacher-Familie und Kartbahn; Kerpen liegt nahe Köln und bietet grüne Bereiche, Erft-Radwege und vielfältige Ortsteile. Repräsentativer Punkt für städtischen Map-Ausschnitt: 50.87194,6.69611.",
+      "editorial_summary": "Rheinische Stadt nahe Köln zwischen Wasserburgen, Adolph Kolpings sozialem Erbe, Motorsportgeschichte und grünen Landschaften.",
+      "source_notes": "Stadt Kerpen, Rhein-Erft Tourismus, Schloss Loersfeld und Archivportal NRW; Foto A.Savin, Wikimedia Commons, Free Art License.",
+      "created_from": "city_landing_page"
     }
   ],
-  "version": 1430
+  "version": 1431
 }
