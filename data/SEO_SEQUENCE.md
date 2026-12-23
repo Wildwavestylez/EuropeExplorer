@@ -1917,7 +1917,7 @@ První společně potvrzené destinace v pořadí výroby:
 1910. Diez – druhé největší město Rhein-Lahn-Kreis, historické město na Lahn s hradem Oranienstein, zámkem a zachovalým centrem — PSČ
 1911. Ludwigshafen am Rhein – samostatné město (kreisfreie Stadt) a správní sídlo Rhein-Pfalz-Kreis, významné průmyslové a kulturní centrum na Rýně s rozsáhlou městskou promenádou a muzeem Wilhelm-Hack — HOTOVO
 1912. Schifferstadt – největší město Rhein-Pfalz-Kreis, historické centrum známé nálezem Zlatého klobouku z doby bronzové a regionálními službami — HOTOVO
-1913. Mutterstadt – druhá největší samostatná obec Rhein-Pfalz-Kreis, významné regionální centrum Vorderpfalz s historickým jádrem a zemědělskou tradicí
+1913. Mutterstadt – druhá největší samostatná obec Rhein-Pfalz-Kreis, významné regionální centrum Vorderpfalz s historickým jádrem a zemědělskou tradicí — HOTOVO
 1914. Limburgerhof – třetí největší samostatná obec Rhein-Pfalz-Kreis, moderní sídlo s parkem, historií zemědělského výzkumu a dobrou dostupností do metropolitní oblasti Rhein-Neckar — PSČ
 1915. Landau in der Pfalz – samostatné město (kreisfreie Stadt) a sídlo správy Landkreis Südliche Weinstraße, historické centrum na Německé vinné stezce s pevnostními prvky, tržištěm a vinařskou tradicí
 1916. Herxheim bei Landau/Pfalz – největší obec Landkreis Südliche Weinstraße, významné regionální centrum s historickými místními částmi a archeologickým dědictvím
