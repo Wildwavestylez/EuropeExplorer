@@ -1889,7 +1889,7 @@ První společně potvrzené destinace v pořadí výroby:
 1882. Prüm – druhé největší město Eifelkreis Bitburg-Prüm, historické centrum s benediktinským opatstvím a bazilikou sv. Salvátora, obklopené krajinou Eifelu — HOTOVO
 1883. Speicher – třetí největší město Eifelkreis Bitburg-Prüm, historické regionální centrum v údolí Kyll s tradiční keramikou a polohou v jižní Eifeli — PSČ
 1884. Germersheim – Kreisstadt Landkreis Germersheim, historické pevnostní město na Rýně s barokním půdorysem, muzeem a významnou regionální funkcí — HOTOVO
-1885. Wörth am Rhein – druhé největší město Landkreis Germersheim, průmyslové a přístavní centrum na Rýně s rozsáhlou říční krajinou
+1885. Wörth am Rhein – druhé největší město Landkreis Germersheim, průmyslové a přístavní centrum na Rýně s rozsáhlou říční krajinou — HOTOVO
 1886. Kandel – třetí nejlidnatější město Landkreis Germersheim, historické regionální centrum v jižní Falci s tržištěm a okolní zemědělskou krajinou — PSČ
 1887. Kaiserslautern – samostatné město (kreisfreie Stadt) a správní centrum regionu Westpfalz, významné historické a univerzitní město s průmyslovou tradicí, stadionem Fritz-Walter a blízkostí Pfälzerwaldu
 1888. Landstuhl – největší město Landkreis Kaiserslautern, historické centrum známé Sickingenovým hradem a regionální správní i zdravotnická funkce
