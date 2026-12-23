@@ -5,7 +5,7 @@ const SLUG='/places/germany/siegburg'
 const DESTINATION_ID='de-siegburg'
 const CENTER={lat:'50.8009',lon:'7.2075',zoom:'15'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Abtei_Michaelsberg_Siegburg.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Abtei_Michaelsberg_Siegburg.jpg',author:'Wikimedia Commons contributor',license:'verify license on file page',licenseUrl:'https://commons.wikimedia.org/wiki/File:Abtei_Michaelsberg_Siegburg.jpg'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Siegburg_Abtei_von_SO.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Siegburg_Abtei_von_SO.jpg',author:'Beckstet',license:'CC BY-SA 3.0',licenseUrl:'https://commons.wikimedia.org/wiki/File:Abtei_Michaelsberg_Siegburg.jpg'}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
