@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/homberg-efze'
-const CENTER={lat:'51.0336',lon:'9.4050',zoom:'16'}
+const CENTER={lat:'51.0328',lon:'9.4038',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Eco_Pfad_%22Hohenburg%22.JPG","filePage":"https://commons.wikimedia.org/wiki/File:Eco_Pfad_%22Hohenburg%22.JPG","author":"Feuermond16","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION={"cs":"Hesensko","de":"Hessen","en":"Hesse","es":"Hesse","fr":"Hesse","it":"Assia","nl":"Hessen"}
