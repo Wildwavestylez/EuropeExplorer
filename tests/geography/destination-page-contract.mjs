@@ -774,7 +774,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/bad-schwalbach.js', slug: '/places/germany/bad-schwalbach', name: 'Bad Schwalbach', lat: '50.1414', lon: '8.0718', mapLat: '50.1414', mapLon: '8.0718', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/germersheim.js', slug: '/places/germany/germersheim', name: 'Germersheim', lat: '49.216167463145', lon: '8.3760023117065', mapLat: '49.216167463145', mapLon: '8.3760023117065', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/pruem.js', slug: '/places/germany/pruem', name: 'Prüm', lat: '50.2072', lon: '6.42414', mapLat: '50.2072', mapLon: '6.42414', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
-  { file: 'germany/woerth-am-rhein.js', slug: '/places/germany/woerth-am-rhein', name: 'Wörth am Rhein', lat: '49.05202', lon: '8.26830', mapLat: '49.05202', mapLon: '8.26830', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/woerth-am-rhein.js', slug: '/places/germany/woerth-am-rhein', name: 'Wörth am Rhein', lat: '49.05202', lon: '8.26830', mapLat: '49.05202', mapLon: '8.26830', entityType: 'City', storyMinLength: 700, storyMaxLength: 1200 },
   { file: 'germany/taunusstein.js', slug: '/places/germany/taunusstein', name: 'Taunusstein', lat: '50.14993', lon: '8.15206', mapLat: '50.14993', mapLon: '8.15206', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ])
