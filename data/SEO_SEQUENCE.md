@@ -1929,7 +1929,7 @@ První společně potvrzené destinace v pořadí výroby:
 1922. Dahn – druhé největší město Landkreis Südwestpfalz, turistické centrum Dahner Felsenland známé pískovcovými skalními útvary, hrady a přírodními stezkami — HOTOVO
 1923. Trier – samostatné město (kreisfreie Stadt) a správní centrum Landkreis Trier-Saarburg, nejstarší město Německa s Porta Nigra, římskými památkami UNESCO, císařskými lázněmi a monumentální katedrálou — HOTOVO
 1924. Konz – největší město Landkreis Trier-Saarburg, historické centrum na soutoku Mosely a Saaru s říční krajinou, vinařskou tradicí a blízkostí Lucemburska — HOTOVO
-1925. Schweich – druhé největší město Landkreis Trier-Saarburg, regionální centrum na Mosele s vinařskou tradicí, římskou historií a polohou na Moselské vinné stezce
+1925. Schweich – druhé největší město Landkreis Trier-Saarburg, regionální centrum na Mosele s vinařskou tradicí, římskou historií a polohou na Moselské vinné stezce — HOTOVO
 
 941. Stein am Rhein – malované hrázděné domy, historické centrum a hrad Hohenklingen na horním Rýnu — HOTOVO
 1926. Daun – Kreisstadt Landkreis Vulkaneifel, lázeňské a správní centrum v srdci Vulkaneifelu s vulkanickými jezery Dauner Maare, historickým centrem a přírodními stezkami
