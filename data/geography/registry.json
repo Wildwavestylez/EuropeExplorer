@@ -1,5 +1,5 @@
 {
-  "registry_version": 1444,
+  "registry_version": 1445,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70582,6 +70582,59 @@
         "https://commons.wikimedia.org/wiki/File:Düsseldorf_(DE),_Rheinuferpromenade_--_2023_--_0027.jpg"
       ],
       "editorial_notes": "Düsseldorf, kreisfreie Stadt und Landeshauptstadt Nordrhein-Westfalens seit 1946, metropole am Rhein in der Rhein-Ruhr-Region. Der Ort an der Düssel-Mündung erhielt 1288 Stadtrechte. Altstadt mit Burgplatz, Schlossturm, St. Lambertus, historischem Rathaus und Jan-Wellem-Denkmal; die Altstadt ist ein halber Quadratkilometer mit mehr als 260 Gaststätten/Bars. Rheinuferpromenade mit Blick auf Oberkassel, Königsallee als berühmter Boulevard, MedienHafen mit umgenutzten Hafenbauten und moderner Architektur. Bedeutendes Kunstzentrum mit Kunstsammlung NRW/K20/K21, Kunstakademie und Museen. Repräsentativer Map-Center: Altstadt/Burgplatz und Rheinuferpromenade 51.2256,6.7735, zoom 16. Hero photo Rheinuferpromenade at blue hour, Anil Öztas, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Düsseldorf, Visit Düsseldorf, Wikimedia Commons."
+    },
+    {
+      "id": "de-duisburg",
+      "name": "Duisburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/duisburg",
+      "source_file": "seo-pages/places/germany/duisburg.js",
+      "coordinates": {
+        "lat": 51.4344,
+        "lon": 6.7623
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Duisburg",
+        "de": "Duisburg",
+        "en": "Duisburg",
+        "es": "Duisburgo",
+        "fr": "Duisbourg",
+        "it": "Duisburg",
+        "nl": "Duisburg"
+      },
+      "aliases": [
+        "Duisburg",
+        "Duisburg, Nordrhein-Westfalen",
+        "Duisburg, Germany",
+        "Duisburg am Rhein",
+        "Duisburg an der Ruhr"
+      ],
+      "sources": [
+        "https://www.duisburg.de/wohnenleben/historie/chronik",
+        "https://www.duisburg.de/tourismus/stadt_erleben/industriekultur/landschaftspark-duisburg-nord",
+        "https://www.duisburg.de/tourismus/stadt_erleben/industriekultur/duisburger-innenhafen",
+        "https://www.duisburg.de/tourismus/",
+        "https://www.duisburg.de/tourismus/stadt_erleben/museen/kultur-und-stadthistorisches-museum",
+        "https://commons.wikimedia.org/wiki/File:Landschaftspark_Duisburg-Nord,_Hochofen.jpg"
+      ],
+      "editorial_notes": "Samostatné velké město (kreisfreie Stadt) v západním Porúří na soutoku Rýna a Ruhr, významné obchodní, průmyslové a logistické centrum s největším vnitrozemským přístavem světa. Královský dvůr v raném středověku, první písemná zmínka 883, opětovné přijetí do Hanzy 1407. Po změně toku Rýna po 1200 se město rozvíjelo jako průmyslový a přístavní uzel. Gerhard Mercator zde žil a pracoval od 1552. Dnešní významné body: Landschaftspark Duisburg-Nord (bývalé hutě, vysoké pece, industriální park a večerní světelná instalace), Innenhafen (historické sklady, muzeum Küppersmühle, moderní architektura a promenády), Salvatorkirche, Mercatorův odkaz, Tiger & Turtle a Sechs-Seen-Platte. Reprezentativní mapový bod historického centra u Burgplatz/Salvatorkirche 51.4344,6.7623 zoom 16. Hero fotografie Landschaftspark Duisburg-Nord, Hochofen.jpg, autor TeKappa, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Duisburg Chronik, Duisburg Tourismus, Landschaftspark, Kultur- und Stadthistorisches Museum, Wikimedia Commons."
     }
   ],
   "version": 1439
