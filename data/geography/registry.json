@@ -1,7 +1,7 @@
 {
-  "registry_version": 1367,
+  "registry_version": 1368,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "supported_languages": [
     "cs",
     "de",
@@ -64730,6 +64730,57 @@
       "created_from": "seo_sequence_1827",
       "editorial_summary": "Vellmar north of Kassel traces its roots to the 775 mention of Filmare and grew from several villages that joined in 1967 and 1970 before town rights in 1975. Historic churches and fifteenth-century bells remain, while the Ahnepark, opened in 1986, links districts with ponds, old trees, sculpture and a summer miniature railway.",
       "editorial_notes": "Official Stadtgeschichte and Ahnepark pages; local city portrait and Märchenlandweg description; Wikimedia Commons image license page."
+    },
+    {
+      "id": "de-homberg-efze",
+      "name": "Homberg (Efze)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/homberg-efze",
+      "source_file": "seo-pages/places/germany/homberg-efze.js",
+      "coordinates": {
+        "lat": 51.0336,
+        "lon": 9.405
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Homberg (Efze)",
+        "de": "Homberg (Efze)",
+        "en": "Homberg (Efze)",
+        "es": "Homberg (Efze)",
+        "fr": "Homberg (Efze)",
+        "it": "Homberg (Efze)",
+        "nl": "Homberg (Efze)"
+      },
+      "aliases": [
+        "Homberg an der Efze",
+        "Homberg (Efze), Hessen",
+        "Homberg, Schwalm-Eder-Kreis"
+      ],
+      "sources": [
+        "https://www.homberg-efze.de/rathaus-politik/unsere-stadt/stadtgeschichte/",
+        "https://www.homberg-efze.de/freizeit-tourismus/lebendige-geschichte/stadtfuehrung/",
+        "https://www.homberg-efze.de/freizeit-tourismus/lebendige-geschichte/rundgang/",
+        "https://www.homberg-efze.de/rathaus-politik/unsere-stadt/stadtgeschichte/die-hohenburg/",
+        "https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Weserbergland-ueber-Nordhessen-zum-Vogelsberg-und-Spessart/Homberg-Efze.html",
+        "https://commons.wikimedia.org/wiki/File:Homberg_%28efze%29.jpg"
+      ],
+      "editorial_notes": "Historická Kreisstadt Schwalm-Eder-Kreis v severním Hesensku, pod zříceninou Hohenburg na čedičovém Schlossbergu, první písemná zmínka 1231. Staré tržiště má téměř souvislý soubor hrázděných domů, radnici a hostinec Krone; kostel St. Marien je místem Homberger Synode v říjnu 1526, která rozhodla o zavedení evangelické víry v Hesensku. Město prosperovalo z vlněného a soukenického obchodu, v třicetileté válce bylo silně poškozeno. Hohenburg má vyhlídkovou věž a 150 m hlubokou studnu vytesanou do čediče. Mapový bod 51.0336,9.4050; zoom 16. Hlavní fotografie Homberg (efze).jpg, autor Leeno-polo, Wikimedia Commons, CC BY-SA 4.0 (ověřeno na stránce souboru). Zdroje: městská historie, oficiální prohlídky a Hohenburg, Deutsche Fachwerkstraße, Wikimedia Commons."
     }
   ],
   "version": 1365
