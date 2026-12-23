@@ -1,5 +1,5 @@
 {
-  "registry_version": 1368,
+  "registry_version": 1369,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -64781,6 +64781,76 @@
         "https://commons.wikimedia.org/wiki/File:Homberg_%28efze%29.jpg"
       ],
       "editorial_notes": "Historická Kreisstadt Schwalm-Eder-Kreis v severním Hesensku, pod zříceninou Hohenburg na čedičovém Schlossbergu, první písemná zmínka 1231. Staré tržiště má téměř souvislý soubor hrázděných domů, radnici a hostinec Krone; kostel St. Marien je místem Homberger Synode v říjnu 1526, která rozhodla o zavedení evangelické víry v Hesensku. Město prosperovalo z vlněného a soukenického obchodu, v třicetileté válce bylo silně poškozeno. Hohenburg má vyhlídkovou věž a 150 m hlubokou studnu vytesanou do čediče. Mapový bod 51.0336,9.4050; zoom 16. Hlavní fotografie Homberg (efze).jpg, autor Leeno-polo, Wikimedia Commons, CC BY-SA 4.0 (ověřeno na stránce souboru). Zdroje: městská historie, oficiální prohlídky a Hohenburg, Deutsche Fachwerkstraße, Wikimedia Commons."
+    },
+    {
+      "id": "de-schwalmstadt",
+      "name": "Schwalmstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwalmstadt",
+      "source_file": "seo-pages/places/germany/schwalmstadt.js",
+      "coordinates": {
+        "lat": 50.9118,
+        "lon": 9.1858
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwalmstadt",
+        "de": "Schwalmstadt",
+        "en": "Schwalmstadt",
+        "es": "Schwalmstadt",
+        "fr": "Schwalmstadt",
+        "it": "Schwalmstadt",
+        "nl": "Schwalmstadt"
+      },
+      "aliases": [
+        "Schwalmstadt, Hessen",
+        "Schwalmstadt, Germany",
+        "Treysa",
+        "Ziegenhain"
+      ],
+      "sources": [
+        "https://schwalmstadt.de/gaesteinformationen/geschichte/geschichte-schwalmstadt.html",
+        "https://schwalmstadt.de/buergerinformationen/leben-gesundheit/leben/stadtteile-von-schwalmstadt/treysa.html",
+        "https://schwalmstadt.de/buergerinformationen/leben-gesundheit/leben/stadtteile-von-schwalmstadt/ziegenhain.html",
+        "https://schwalmstadt.de/gaesteinformationen/kultur/sehenswuerdigkeiten.html",
+        "https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Weserbergland-ueber-Nordhessen-zum-Vogelsberg-und-Spessart/Schwalmstadt.html",
+        "https://www.deutsche-maerchenstrasse.com/en/start/discover/cities-villages-regions/schwalmstadt",
+        "https://www.museen-in-hessen.de/de/museen/museum_der_schwalm",
+        "https://commons.wikimedia.org/wiki/File:Water_Fortress_Ziegenhain.jpg"
+      ],
+      "official_sources": [
+        "https://schwalmstadt.de/gaesteinformationen/geschichte/geschichte-schwalmstadt.html",
+        "https://schwalmstadt.de/buergerinformationen/leben-gesundheit/leben/stadtteile-von-schwalmstadt/treysa.html",
+        "https://schwalmstadt.de/buergerinformationen/leben-gesundheit/leben/stadtteile-von-schwalmstadt/ziegenhain.html",
+        "https://schwalmstadt.de/gaesteinformationen/kultur/sehenswuerdigkeiten.html",
+        "https://www.museen-in-hessen.de/de/museen/museum_der_schwalm"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_Fortress_Ziegenhain.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Water_Fortress_Ziegenhain.jpg",
+        "author": "XLogiX",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "created_from": "seo_sequence_1829",
+      "editorial_summary": "Schwalmstadt in northern Hesse unites the historic trading town of Treysa, with its half-timbered market square and Totenkirche ruins, and Ziegenhain, a Renaissance water fortress associated with the 1539 church order that helped establish Protestant confirmation.",
+      "editorial_notes": "Schwalmstadt, largest city in Schwalm-Eder-Kreis and regional centre in the Schwalm, formed by merging Treysa, Ziegenhain and 11 other districts during municipal reform 1970–72; official city date 1 Jan 1971. Treysa first documented in Hersfeld monastery records in 8th c.; settlement around Totenkirche/Burggasse from 1186; town rights sometime 1229–1270; market, half-timbered houses, Rathaus and Johannisbrunnen (figure of market justice, 1683). St Martin's church built from c.1180, ruin known as Totenkirche. Town heavily damaged by Imperial troops in 1640; historic town hall rebuilt, weather vane year 1651. Railway station 1850 helped create rail junction. Ziegenhain first named 1144, town status 1274, castle transformed to water fortress 1537–46 by Landgrave Philip the Magnanimous, moat approx 40m wide and 8m deep. Ziegenhain Church Order 1539 under Martin Bucer's influence introduced church elders and confirmation, key fact for nickname Konfirmationsstadt. Museum der Schwalm in Steinerne Haus, converted 1659/60 from 14th c. knightly residence, preserves regional costumes and culture. City includes 13 districts. Map center at Ziegenhain water fortress 50.9118,9.1858, zoom 15. Photo: Water Fortress Ziegenhain.jpg, XLogiX, Wikimedia Commons CC BY-SA 4.0. Facts from official city pages, Deutsche Fachwerkstraße, Deutsche Märchenstraße, Hessen museum portal and Commons file page."
     }
   ],
   "version": 1365
