@@ -1,5 +1,5 @@
 {
-  "registry_version": 1383,
+  "registry_version": 1384,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -65654,6 +65654,69 @@
       ],
       "editorial_summary": "St. Wendel verbindet gotickou Wendelinovu baziliku a poutní tradici s historickým tržištěm, muzeem a 17kilometrovou mezinárodní cestou soch.",
       "editorial_notes": "St. Wendel, Kreisstadt Landkreis St. Wendel v severovýchodním Sársku, město pojmenované po svatém Wendelinovi, patronovi pastýřů. Reprezentativní mapový bod Wendelinusbasilika/Altstadt 49.4679, 7.1708, zoom 16. Wendelinusbasilika, pozdně gotický halový kostel ze 14.–15. století: chór vysvěcen 1360, věž dokončena kolem 1400, loď do poloviny 15. století; tumba sv. Wendelina kolem 1370; poutníci dodnes procházejí pod hrobem. Roku 1960 papež Jan XXIII. povýšil kostel na basilica minor. Historické centrum kolem Fruchtmarkt má restaurované měšťanské domy, starou radnici a Schloßplatz. Mia-Münster-Haus hostí městské muzeum a uměleckou sbírku. Straße der Skulpturen je mezinárodní 17km open-air galerie směrem k Bostalsee s přibližně 40 díly; vznikla z uměleckého sympozia 1971/72 a pokračuje ideou mírové a kulturní spolupráce. Wendelinuskapelle u pramene ve Wendelstalu byla postavena roku 1755. Hero foto: 20210814 Wendalinusbasilika St. Wendel.jpg, Flocci Nivis, Wikimedia Commons, CC BY 4.0.",
+      "source_notes": "Oficiální město St. Wendel: Sehenswürdigkeiten, městský profil a turistická brožura; St. Wendel Erleben; foto Flocci Nivis / Wikimedia Commons, CC BY 4.0."
+    },
+    {
+      "id": "de-tholey",
+      "name": "Tholey",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tholey",
+      "source_file": "seo-pages/places/germany/tholey.js",
+      "coordinates": {
+        "lat": 49.4824,
+        "lon": 7.0367
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tholey",
+        "de": "Tholey",
+        "en": "Tholey",
+        "es": "Tholey",
+        "fr": "Tholey",
+        "it": "Tholey",
+        "nl": "Tholey"
+      },
+      "aliases": [
+        "Tholey, Saarland, Germany",
+        "Tholey, Saarland, Deutschland",
+        "Gemeinde Tholey",
+        "Benediktinerabtei Tholey",
+        "St. Mauritius Abbey Tholey"
+      ],
+      "created_from": "SEO_SEQUENCE item 1851; seven-language city landing page",
+      "sources": [
+        "https://www.tholey.de/sehenswertes/benediktinerabtei/",
+        "https://www.tholey.de/die-kirche/",
+        "https://www.tholey.de/ortsteile/tholey/",
+        "https://www.tholey.de/kultur-freizeit-tourismus/",
+        "https://www.tholey.de/sehenswertes/schaumberg/",
+        "https://commons.wikimedia.org/wiki/File:Tholey,_Benediktinerabtei_2025.jpg"
+      ],
+      "official_sources": [
+        "https://www.tholey.de/sehenswertes/benediktinerabtei/",
+        "https://www.tholey.de/die-kirche/",
+        "https://www.tholey.de/ortsteile/tholey/",
+        "https://www.tholey.de/kultur-freizeit-tourismus/",
+        "https://www.tholey.de/sehenswertes/schaumberg/"
+      ],
+      "editorial_summary": "Tholey verbindet eines der ältesten Klosterorte Deutschlands mit einer frühgotischen Abteikirche, neuen Glasfenstern von Mahbuba Maqsoodi und Gerhard Richter sowie dem Aussichtsturm auf dem Schaumberg.",
+      "editorial_notes": "Samostatná městská destinace Tholey, správní sídlo stejnojmenné obce v Landkreis St. Wendel, Saarland. Reprezentativní mapový bod Benediktinerabtei St. Mauritius/Ortskern 49.4824, 7.0367, zoom 16. Na místě opatství byla ve 3. století římská lázeňská stavba; franský diakon Adalgisel Grimo na jejích základech postavil kostel a roku 634 jej daroval biskupovi ve Verdunu. Benediktinské mnišství pravděpodobně od 8. století. Současný raně gotický kostel stavěn od 1260, dokončen kolem 1302; zrušen během revolučního období, znovu obnoven 1949. Renovace 2008–2020. V roce 2020 bylo nově vytvořeno 37 oken: 34 návrhů Mahbuby Maqsoodi, tři chórová okna Gerharda Richtera. Schaumberg vysoký 569 m, keltské opevněné útočiště, dnes rozhledna 37,5 m a 360° panorama Sárska. Hero foto: Tholey, Benediktinerabtei 2025.jpg, Cayambe, Wikimedia Commons, CC BY 4.0, 6290×4059. Zdroje: Gemeinde Tholey – Benediktinerabtei, Kirche, Ortsteil Tholey, Schaumberg, Kultur/Freizeit; Wikimedia Commons.",
       "source_notes": "Oficiální město St. Wendel: Sehenswürdigkeiten, městský profil a turistická brožura; St. Wendel Erleben; foto Flocci Nivis / Wikimedia Commons, CC BY 4.0."
     }
   ],
