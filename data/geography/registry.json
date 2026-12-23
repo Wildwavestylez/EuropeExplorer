@@ -1,7 +1,7 @@
 {
-  "registry_version": 1385,
+  "registry_version": 1386,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-23T03:16:46.426Z",
   "supported_languages": [
     "cs",
     "de",
@@ -65781,6 +65781,71 @@
       "editorial_summary": "Saarbrücken, Landeshauptstadt des Saarlandes, verbindet das barocke Stengel-Ensemble mit Schloss, Ludwigskirche, St. Johanner Markt, Saarufer und deutsch-französischer Grenzstadtkultur.",
       "editorial_notes": "Saarbrücken je hlavní a největší město Saarlandu, univerzitní a kulturní centrum na řece Saar, blízko francouzské hranice. První písemná zmínka o hradě „sarabruca“ roku 999 v listině Oty III.; moderní město vzniklo 1. 4. 1909 sloučením Saarbrückenu, St. Johannu a Malstatt-Burbachu. Barokní městský plán architekta Friedricha Joachima Stengela v 18. století propojuje Saarbrücker Schloss, Schlossplatz, Ludwigsplatz a Ludwigskirche, tvořící významný Place-Royale celek; kostel patří mezi nejvýznamnější protestantské barokní stavby Německa. St. Johanner Markt je historické srdce, pěší zóna od 1978, s barokní Stengelovou kašnou z 1759 a Fröschengasse. Rathaus St. Johann byl postaven 1897–1900 v novogotice architektem Georgem J. von Hauberrisserem, věž má 54 m a každodenní carillon. Zámek byl přestavěn v 18. století; po poškození a přestavbách dostal v roce 1989 moderní skleněno-ocelový střed od Gottfrieda Böhma. Město má přes tisíciletou historii, francouzský kulturní vliv, univerzitu a živou promenádu podél Saar. Reprezentativní mapový bod St. Johanner Markt/Rathaus St. Johann 49.2349,6.9967, zoom 16. Hero fotografie: 20200328 Rathaus Saarbrücken.jpg, Flocci Nivis, Wikimedia Commons, CC BY 4.0. Zdroje: oficiální Stadt Saarbrücken, Saarbrücken Tourismus, Germany Travel, Wikimedia Commons.",
       "source_notes": "Oficiální zdroje: Saarbrücken Tourismus – Stadtportrait, Top Sights, St. Johanner Markt; Stadt Saarbrücken – Geschichte, Schloss, Rathaus; Germany Travel; foto Flocci Nivis / Wikimedia Commons, CC BY 4.0."
+    },
+    {
+      "id": "de-voelklingen",
+      "name": "Völklingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/voelklingen",
+      "source_file": "seo-pages/places/germany/voelklingen.js",
+      "coordinates": {
+        "lat": 49.2472,
+        "lon": 6.8439
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Völklingen",
+        "de": "Völklingen",
+        "en": "Völklingen",
+        "es": "Völklingen",
+        "fr": "Völklingen",
+        "it": "Völklingen",
+        "nl": "Völklingen"
+      },
+      "aliases": [
+        "Völklingen",
+        "Voelklingen",
+        "Völklingen, Saarland, Germany",
+        "Weltkulturerbe Völklinger Hütte",
+        "Völklinger Hütte"
+      ],
+      "created_from": "SEO_SEQUENCE item 1854; seven-language city landing page",
+      "sources": [
+        "https://www.voelklingen.de/voelklingen/stadtportrait-statistik-geschichte/",
+        "https://www.voelklingen.de/voelklingen/stadtteile/",
+        "https://www.voelklingen.de/tourismus/weltkulturerbe-voelklinger-huette",
+        "https://www.voelklingen.de/tourismus/sehenswuerdigkeiten/",
+        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken_region/towns/voelklingen",
+        "https://whc.unesco.org/en/list/687",
+        "https://commons.wikimedia.org/wiki/File:Voelklinger_Huette-aussen-02-2013-gje.jpg"
+      ],
+      "official_sources": [
+        "https://www.voelklingen.de/voelklingen/stadtportrait-statistik-geschichte/",
+        "https://www.voelklingen.de/voelklingen/stadtteile/",
+        "https://www.voelklingen.de/tourismus/weltkulturerbe-voelklinger-huette",
+        "https://www.voelklingen.de/tourismus/sehenswuerdigkeiten/",
+        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken_region/towns/voelklingen",
+        "https://whc.unesco.org/en/list/687"
+      ],
+      "editorial_summary": "Völklingen, saarländische Industriestadt an der Saar, erzählt seine Geschichte vom fränkischen Königshof über den Aufstieg der Röchling-Eisenhütte bis zum UNESCO-Welterbe Völklinger Hütte, ergänzt durch historische Kirchen, Rathaus und bewaldete Umgebung.",
+      "editorial_notes": "Völklingen, viertgrößte Stadt Saarlands (über 40.000 Einwohner), gehört zum Regionalverband Saarbrücken; über die Hälfte der 67,1 km² Stadtfläche ist bewaldet. Name erstmals in Urkunde 27.10.822 als Fulcolingas; damals Königshof und Verwaltungszentrum. Eisenhütte gegründet 1873 durch Julius Buch; entscheidender Aufstieg nach Übernahme durch Röchling 1881. In Spitzenzeiten bis 17.000 Beschäftigte, Hütte prägte städtische Sozial- und Wirtschaftsstruktur. Letzter Hochofen stillgelegt 1986; UNESCO-Welterbe seit 1994, als erste industrielle Stätte aus dem Zeitalter der Industrialisierung auf UNESCO-Liste und einzigartig vollständig erhaltenes integriertes Roheisenwerk. Besucher können mehr als 7 km markierte Wege durch Anlage erkunden; Gichtbühne 27 m, Aussicht über Hochofengruppe, Gebläsehalle und Förderanlagen; Ausstellungen, Konzerte und Events. Stadtmitte: Altes Rathaus, St. Eligius, neobarocke Versöhnungskirche, Gründerzeithäuser; sechs Hauptsehenswürdigkeiten nahtlos propojené Stelenrundwegem. Hugenottenweg, přes 200 km značených tras a přes 57% lesní plochy. Mapový bod reprezentativního areálu UNESCO Völklinger Hütte 49.2472,6.8439 zoom 16. Hero photo: Voelklinger Huette-aussen-02-2013-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Völklingen (historie, části, turistické památky, Weltkulturerbe), Saarbrücken Tourismus, UNESCO World Heritage Centre.",
+      "source_notes": "Oficiální Stadt Völklingen – Stadtportrait, Stadtteile, Weltkulturerbe, Sehenswürdigkeiten; Saarbrücken Tourismus; UNESCO World Heritage Centre; foto Gerd Eichmann / Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 1365
