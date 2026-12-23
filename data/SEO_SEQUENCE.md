@@ -1867,7 +1867,7 @@ První společně potvrzené destinace v pořadí výroby:
 1860. Altenkirchen (Westerwald) – Kreisstadt Landkreis Altenkirchen, historické správní centrum Westerwaldu s tržištěm a kostelem sv. Jakuba — HOTOVO
 1861. Betzdorf – největší město Landkreis Altenkirchen, železniční a regionální centrum v údolí Sieg — HOTOVO
 1862. Wissen – druhé největší město Landkreis Altenkirchen, historické město na řece Sieg a centrum severní části Westerwaldu — PSČ
-1863. Bad Dürkheim – Kreisstadt Landkreis Bad Dürkheim, známé lázeňské město na Německé vinné stezce s historickým centrem a ruinami opatství Limburg
+1863. Bad Dürkheim – Kreisstadt Landkreis Bad Dürkheim, známé lázeňské město na Německé vinné stezce s historickým centrem a ruinami opatství Limburg — HOTOVO
 1864. Grünstadt – největší další město Landkreis Bad Dürkheim, historické regionální centrum v oblasti Pfälzerwald a vinic
 1865. Haßloch – druhá největší další obec Landkreis Bad Dürkheim, významné sídlo v oblasti Vorderpfalz s historickým jádrem a rekreačním parkem — PSČ
 1866. Bad Kreuznach – Kreisstadt Landkreis Bad Kreuznach, lázeňské město na řece Nahe s historickým centrem, mostními domy a vinicemi
