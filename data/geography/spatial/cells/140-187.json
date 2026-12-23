@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-altenkirchen-westerwald",
+      "name": "Altenkirchen (Westerwald)",
+      "route": "/places/germany/altenkirchen-westerwald",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6616,
+        "lon": 7.6468
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Altenkirchen (Westerwald)",
+        "de": "Altenkirchen (Westerwald)",
+        "en": "Altenkirchen (Westerwald)",
+        "es": "Altenkirchen (Westerwald)",
+        "fr": "Altenkirchen (Westerwald)",
+        "it": "Altenkirchen (Westerwald)",
+        "nl": "Altenkirchen (Westerwald)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bad-neuenahr-ahrweiler",
       "name": "Bad Neuenahr-Ahrweiler",
       "route": "/places/germany/bad-neuenahr-ahrweiler",
