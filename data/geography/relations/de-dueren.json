@@ -3,28 +3,20 @@
   "locales": {
     "cs": [
       {
+        "id": "de-eschweiler",
+        "name": "Eschweiler",
+        "route": "/places/germany/eschweiler",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-neuenahr-ahrweiler",
         "name": "Bad Neuenahr-Ahrweiler",
         "route": "/places/germany/bad-neuenahr-ahrweiler",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-pruem",
-        "name": "Prüm",
-        "route": "/places/germany/pruem",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 69
-      },
-      {
-        "id": "de-gerolstein",
-        "name": "Gerolstein",
-        "route": "/places/germany/gerolstein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 72
+        "distance_km": 53
       },
       {
         "id": "de-remagen",
@@ -32,15 +24,23 @@
         "route": "/places/germany/remagen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 58
       },
       {
-        "id": "de-daun",
-        "name": "Daun",
-        "route": "/places/germany/daun",
+        "id": "de-gerolstein",
+        "name": "Gerolstein",
+        "route": "/places/germany/gerolstein",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 80
+        "distance_km": 66
+      },
+      {
+        "id": "de-pruem",
+        "name": "Prüm",
+        "route": "/places/germany/pruem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       },
       {
         "id": "de-asbach",
@@ -48,7 +48,7 @@
         "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 83
+        "distance_km": 68
       },
       {
         "id": "de-neustadt-wied",
@@ -56,41 +56,33 @@
         "route": "/places/germany/neustadt-wied",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 84
+        "distance_km": 69
       },
       {
-        "id": "de-andernach",
-        "name": "Andernach",
-        "route": "/places/germany/andernach",
+        "id": "de-daun",
+        "name": "Daun",
+        "route": "/places/germany/daun",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 90
+        "distance_km": 72
       }
     ],
     "de": [
       {
+        "id": "de-eschweiler",
+        "name": "Eschweiler",
+        "route": "/places/germany/eschweiler",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-neuenahr-ahrweiler",
         "name": "Bad Neuenahr-Ahrweiler",
         "route": "/places/germany/bad-neuenahr-ahrweiler",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-pruem",
-        "name": "Prüm",
-        "route": "/places/germany/pruem",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 69
-      },
-      {
-        "id": "de-gerolstein",
-        "name": "Gerolstein",
-        "route": "/places/germany/gerolstein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 72
+        "distance_km": 53
       },
       {
         "id": "de-remagen",
@@ -98,15 +90,23 @@
         "route": "/places/germany/remagen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 58
       },
       {
-        "id": "de-daun",
-        "name": "Daun",
-        "route": "/places/germany/daun",
+        "id": "de-gerolstein",
+        "name": "Gerolstein",
+        "route": "/places/germany/gerolstein",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 80
+        "distance_km": 66
+      },
+      {
+        "id": "de-pruem",
+        "name": "Prüm",
+        "route": "/places/germany/pruem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       },
       {
         "id": "de-asbach",
@@ -114,7 +114,7 @@
         "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 83
+        "distance_km": 68
       },
       {
         "id": "de-neustadt-wied",
@@ -122,41 +122,33 @@
         "route": "/places/germany/neustadt-wied",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 84
+        "distance_km": 69
       },
       {
-        "id": "de-andernach",
-        "name": "Andernach",
-        "route": "/places/germany/andernach",
+        "id": "de-daun",
+        "name": "Daun",
+        "route": "/places/germany/daun",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 90
+        "distance_km": 72
       }
     ],
     "en": [
       {
+        "id": "de-eschweiler",
+        "name": "Eschweiler",
+        "route": "/places/germany/eschweiler",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-neuenahr-ahrweiler",
         "name": "Bad Neuenahr-Ahrweiler",
         "route": "/places/germany/bad-neuenahr-ahrweiler",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-pruem",
-        "name": "Prüm",
-        "route": "/places/germany/pruem",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 69
-      },
-      {
-        "id": "de-gerolstein",
-        "name": "Gerolstein",
-        "route": "/places/germany/gerolstein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 72
+        "distance_km": 53
       },
       {
         "id": "de-remagen",
@@ -164,15 +156,23 @@
         "route": "/places/germany/remagen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 58
       },
       {
-        "id": "de-daun",
-        "name": "Daun",
-        "route": "/places/germany/daun",
+        "id": "de-gerolstein",
+        "name": "Gerolstein",
+        "route": "/places/germany/gerolstein",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 80
+        "distance_km": 66
+      },
+      {
+        "id": "de-pruem",
+        "name": "Prüm",
+        "route": "/places/germany/pruem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       },
       {
         "id": "de-asbach",
@@ -180,7 +180,7 @@
         "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 83
+        "distance_km": 68
       },
       {
         "id": "de-neustadt-wied",
@@ -188,41 +188,33 @@
         "route": "/places/germany/neustadt-wied",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 84
+        "distance_km": 69
       },
       {
-        "id": "de-andernach",
-        "name": "Andernach",
-        "route": "/places/germany/andernach",
+        "id": "de-daun",
+        "name": "Daun",
+        "route": "/places/germany/daun",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 90
+        "distance_km": 72
       }
     ],
     "es": [
       {
+        "id": "de-eschweiler",
+        "name": "Eschweiler",
+        "route": "/places/germany/eschweiler",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-neuenahr-ahrweiler",
         "name": "Bad Neuenahr-Ahrweiler",
         "route": "/places/germany/bad-neuenahr-ahrweiler",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-pruem",
-        "name": "Prüm",
-        "route": "/places/germany/pruem",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 69
-      },
-      {
-        "id": "de-gerolstein",
-        "name": "Gerolstein",
-        "route": "/places/germany/gerolstein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 72
+        "distance_km": 53
       },
       {
         "id": "de-remagen",
@@ -230,15 +222,23 @@
         "route": "/places/germany/remagen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 58
       },
       {
-        "id": "de-daun",
-        "name": "Daun",
-        "route": "/places/germany/daun",
+        "id": "de-gerolstein",
+        "name": "Gerolstein",
+        "route": "/places/germany/gerolstein",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 80
+        "distance_km": 66
+      },
+      {
+        "id": "de-pruem",
+        "name": "Prüm",
+        "route": "/places/germany/pruem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       },
       {
         "id": "de-asbach",
@@ -246,7 +246,7 @@
         "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 83
+        "distance_km": 68
       },
       {
         "id": "de-neustadt-wied",
@@ -254,41 +254,33 @@
         "route": "/places/germany/neustadt-wied",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 84
+        "distance_km": 69
       },
       {
-        "id": "de-andernach",
-        "name": "Andernach",
-        "route": "/places/germany/andernach",
+        "id": "de-daun",
+        "name": "Daun",
+        "route": "/places/germany/daun",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 90
+        "distance_km": 72
       }
     ],
     "fr": [
       {
+        "id": "de-eschweiler",
+        "name": "Eschweiler",
+        "route": "/places/germany/eschweiler",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-neuenahr-ahrweiler",
         "name": "Bad Neuenahr-Ahrweiler",
         "route": "/places/germany/bad-neuenahr-ahrweiler",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-pruem",
-        "name": "Prüm",
-        "route": "/places/germany/pruem",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 69
-      },
-      {
-        "id": "de-gerolstein",
-        "name": "Gerolstein",
-        "route": "/places/germany/gerolstein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 72
+        "distance_km": 53
       },
       {
         "id": "de-remagen",
@@ -296,15 +288,23 @@
         "route": "/places/germany/remagen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 58
       },
       {
-        "id": "de-daun",
-        "name": "Daun",
-        "route": "/places/germany/daun",
+        "id": "de-gerolstein",
+        "name": "Gerolstein",
+        "route": "/places/germany/gerolstein",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 80
+        "distance_km": 66
+      },
+      {
+        "id": "de-pruem",
+        "name": "Prüm",
+        "route": "/places/germany/pruem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       },
       {
         "id": "de-asbach",
@@ -312,7 +312,7 @@
         "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 83
+        "distance_km": 68
       },
       {
         "id": "de-neustadt-wied",
@@ -320,41 +320,33 @@
         "route": "/places/germany/neustadt-wied",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 84
+        "distance_km": 69
       },
       {
-        "id": "de-andernach",
-        "name": "Andernach",
-        "route": "/places/germany/andernach",
+        "id": "de-daun",
+        "name": "Daun",
+        "route": "/places/germany/daun",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 90
+        "distance_km": 72
       }
     ],
     "it": [
       {
+        "id": "de-eschweiler",
+        "name": "Eschweiler",
+        "route": "/places/germany/eschweiler",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-neuenahr-ahrweiler",
         "name": "Bad Neuenahr-Ahrweiler",
         "route": "/places/germany/bad-neuenahr-ahrweiler",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-pruem",
-        "name": "Prüm",
-        "route": "/places/germany/pruem",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 69
-      },
-      {
-        "id": "de-gerolstein",
-        "name": "Gerolstein",
-        "route": "/places/germany/gerolstein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 72
+        "distance_km": 53
       },
       {
         "id": "de-remagen",
@@ -362,15 +354,23 @@
         "route": "/places/germany/remagen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 58
       },
       {
-        "id": "de-daun",
-        "name": "Daun",
-        "route": "/places/germany/daun",
+        "id": "de-gerolstein",
+        "name": "Gerolstein",
+        "route": "/places/germany/gerolstein",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 80
+        "distance_km": 66
+      },
+      {
+        "id": "de-pruem",
+        "name": "Prüm",
+        "route": "/places/germany/pruem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       },
       {
         "id": "de-asbach",
@@ -378,7 +378,7 @@
         "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 83
+        "distance_km": 68
       },
       {
         "id": "de-neustadt-wied",
@@ -386,41 +386,33 @@
         "route": "/places/germany/neustadt-wied",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 84
+        "distance_km": 69
       },
       {
-        "id": "de-andernach",
-        "name": "Andernach",
-        "route": "/places/germany/andernach",
+        "id": "de-daun",
+        "name": "Daun",
+        "route": "/places/germany/daun",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 90
+        "distance_km": 72
       }
     ],
     "nl": [
       {
+        "id": "de-eschweiler",
+        "name": "Eschweiler",
+        "route": "/places/germany/eschweiler",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-bad-neuenahr-ahrweiler",
         "name": "Bad Neuenahr-Ahrweiler",
         "route": "/places/germany/bad-neuenahr-ahrweiler",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-pruem",
-        "name": "Prüm",
-        "route": "/places/germany/pruem",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 69
-      },
-      {
-        "id": "de-gerolstein",
-        "name": "Gerolstein",
-        "route": "/places/germany/gerolstein",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 72
+        "distance_km": 53
       },
       {
         "id": "de-remagen",
@@ -428,15 +420,23 @@
         "route": "/places/germany/remagen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 58
       },
       {
-        "id": "de-daun",
-        "name": "Daun",
-        "route": "/places/germany/daun",
+        "id": "de-gerolstein",
+        "name": "Gerolstein",
+        "route": "/places/germany/gerolstein",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 80
+        "distance_km": 66
+      },
+      {
+        "id": "de-pruem",
+        "name": "Prüm",
+        "route": "/places/germany/pruem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       },
       {
         "id": "de-asbach",
@@ -444,7 +444,7 @@
         "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 83
+        "distance_km": 68
       },
       {
         "id": "de-neustadt-wied",
@@ -452,15 +452,15 @@
         "route": "/places/germany/neustadt-wied",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 84
+        "distance_km": 69
       },
       {
-        "id": "de-andernach",
-        "name": "Andernach",
-        "route": "/places/germany/andernach",
+        "id": "de-daun",
+        "name": "Daun",
+        "route": "/places/germany/daun",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 90
+        "distance_km": 72
       }
     ]
   }
