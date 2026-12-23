@@ -1977,7 +1977,7 @@ První společně potvrzené destinace v pořadí výroby:
 1968. Duisburg – samostatné město (kreisfreie Stadt) na soutoku Rýna a Ruhr, významné průmyslové a přístavní centrum s Landschaftspark Duisburg-Nord, vnitřním přístavem a muzei — HOTOVO
 1969. Essen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, kulturní a průmyslové centrum s památkou UNESCO Zeche Zollverein, muzeem Folkwang a historickou vilou Hügel — HOTOVO
 1970. Krefeld — HOTOVO
-1971. Mönchengladbach – samostatné město (kreisfreie Stadt) na západě oblasti Rhein-Ruhr, s münsterskou bazilikou, muzeem Abteiberg, historickými čtvrtěmi a fotbalovou tradicí
+1971. Mönchengladbach — HOTOVO
 1972. Mülheim an der Ruhr – samostatné město (kreisfreie Stadt) na řece Ruhr, známé vodní a říční krajinou, zámkem Broich, historickým centrem a industriálním dědictvím
 1973. Oberhausen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, průmyslové dědictví s Gasometrem, významným kulturním centrem a rozsáhlým nákupním i volnočasovým areálem
 1974. Remscheid – samostatné město (kreisfreie Stadt) v Bergisches Land, tradiční centrum nástrojářství a kovoprůmyslu s Deutsches Werkzeugmuseum a okolními lesnatými kopci
