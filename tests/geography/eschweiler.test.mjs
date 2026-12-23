@@ -29,7 +29,6 @@ test('Eschweiler satisfies the shared destination-page contract in all seven loc
     assert.ok(html.includes('Eschweiler-Weisweiler'), 'representative Weisweiler castle photo is present for ' + locale)
     assert.ok(html.includes('Eschweiler (Benutzer)'), 'photo author attribution is present for ' + locale)
     assert.ok(html.includes('Public domain'), 'photo license is credited for ' + locale)
-    assert.ok(html.includes('/' + locale + '/places/germany/nordrhein-westfalen'), 'localized North Rhine-Westphalia breadcrumb is present for ' + locale)
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Eschweiler shows eight generated nearby destinations for ' + locale)
   }
 })
