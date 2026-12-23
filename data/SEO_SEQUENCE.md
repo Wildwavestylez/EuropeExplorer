@@ -1876,7 +1876,7 @@ První společně potvrzené destinace v pořadí výroby:
 1869. Wittlich – Kreisstadt Landkreis Bernkastel-Wittlich, historické centrum v oblasti Mosely s tržištěm, kostely a vinařskou krajinou — HOTOVO
 1870. Bernkastel-Kues – největší další město Landkreis Bernkastel-Wittlich, známé hrázděným starým městem, vinařstvím a polohou na Mosele — HOTOVO
 1871. Traben-Trarbach – druhé největší další město Landkreis Bernkastel-Wittlich, secesní architekturou, historickými vinnými sklepy a malebnou polohou na Mosele — PSČ
-1872. Birkenfeld – Kreisstadt Landkreis Birkenfeld, historické správní centrum na horní Nahe s hradem a starým městem
+1872. Birkenfeld – Kreisstadt Landkreis Birkenfeld, historické správní centrum na horní Nahe s hradem a starým městem — HOTOVO
 1873. Idar-Oberstein – největší město Landkreis Birkenfeld, proslulé tradicí drahokamů, muzeem minerálů a hradem Oberstein
 1874. Baumholder – druhé největší další město Landkreis Birkenfeld, historické městečko na okraji Hunsrücku a regionální centrum Verbandsgemeinde — PSČ
 1875. Cochem – Kreisstadt Landkreis Cochem-Zell, historické město na Mosele s proslulým hradem Reichsburg, starým centrem a významnou turistickou i správní funkcí
