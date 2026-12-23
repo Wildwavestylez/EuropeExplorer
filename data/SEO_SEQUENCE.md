@@ -1960,7 +1960,7 @@ První společně potvrzené destinace v pořadí výroby:
 1951. Siegburg – Kreisstadt Rhein-Sieg-Kreis, historické město s benediktinským opatstvím Michaelsberg, keramickou tradicí a významným železničním spojením — HOTOVO
 1952. Troisdorf – největší další město Rhein-Sieg-Kreis, průmyslové a regionální centrum mezi Kolínem a Bonnem s přírodní rezervací Wahner Heide a muzeem Bilderbuchmuseum — HOTOVO
 1953. Bonn – samostatné město (kreisfreie Stadt) na Rýně, bývalé hlavní město západního Německa s univerzitou, Beethovenovým dědictvím, muzei a významnými institucemi OSN — HOTOVO
-1954. Köln – samostatné město (kreisfreie Stadt), největší město Severního Porýní-Vestfálska s gotickou katedrálou UNESCO, římským dědictvím, historickým centrem a živou kulturní scénou
+1954. Köln – samostatné město (kreisfreie Stadt), největší město Severního Porýní-Vestfálska s gotickou katedrálou UNESCO, římským dědictvím, historickým centrem a živou kulturní scénou — HOTOVO
 1955. Leverkusen – samostatné město (kreisfreie Stadt) na Rýně, známé průmyslovou historií Bayeru, muzeem Morsbroich, zámeckým areálem a sportovní tradicí
 1956. Nordrhein-Westfalen – nejlidnatější spolková země Německa, průmyslové a kulturní srdce západu s metropolitními oblastmi Rhein-Ruhr, historickými městy, památkami UNESCO a přírodními regiony
 1957. Kleve – Kreisstadt Kreis Kleve, historické centrum Dolního Rýna s hradem Schwanenburg, gotickým kostelem sv. Marie a významnou regionální funkcí u nizozemské hranice
