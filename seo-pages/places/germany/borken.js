@@ -10,7 +10,7 @@ const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_CZ",
     "country": "Německo",
