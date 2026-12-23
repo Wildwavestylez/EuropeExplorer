@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-mechernich",
+      "name": "Mechernich",
+      "route": "/places/germany/mechernich",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.591,
+        "lon": 6.65255
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mechernich",
+        "de": "Mechernich",
+        "en": "Mechernich",
+        "es": "Mechernich",
+        "fr": "Mechernich",
+        "it": "Mechernich",
+        "nl": "Mechernich"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-pruem",
       "name": "Prüm",
       "route": "/places/germany/pruem",

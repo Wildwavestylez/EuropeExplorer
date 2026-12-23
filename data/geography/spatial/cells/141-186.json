@@ -1,0 +1,42 @@
+{
+  "cell_id": "141-186",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 6,
+    "maxLon": 7
+  },
+  "destinations": [
+    {
+      "id": "de-heinsberg",
+      "name": "Heinsberg",
+      "route": "/places/germany/heinsberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0632,
+        "lon": 6.0976
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heinsberg",
+        "de": "Heinsberg",
+        "en": "Heinsberg",
+        "es": "Heinsberg",
+        "fr": "Heinsberg",
+        "it": "Heinsberg",
+        "nl": "Heinsberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
