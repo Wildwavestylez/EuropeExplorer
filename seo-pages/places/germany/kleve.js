@@ -5,7 +5,7 @@ const SLUG='/places/germany/kleve'
 const DESTINATION_ID='de-kleve'
 const CENTER={lat:'51.7878',lon:'6.1385',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Schwanenburg_Kleve.jpg/1280px-Schwanenburg_Kleve.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Schwanenburg_Kleve.jpg","author":"Maparial","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Schwanenburg_Kleve.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Schwanenburg_Kleve.jpg","author":"Maparial","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
