@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-koeln",
+      "name": "Köln",
+      "route": "/places/germany/koeln",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9407,
+        "lon": 6.9599
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kolín nad Rýnem",
+        "de": "Köln",
+        "en": "Cologne",
+        "es": "Colonia",
+        "fr": "Cologne",
+        "it": "Colonia",
+        "nl": "Keulen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-mechernich",
       "name": "Mechernich",
       "route": "/places/germany/mechernich",
