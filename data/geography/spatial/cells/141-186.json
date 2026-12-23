@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-leverkusen",
+      "name": "Leverkusen",
+      "route": "/places/germany/leverkusen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0333,
+        "lon": 6.9833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leverkusen",
+        "de": "Leverkusen",
+        "en": "Leverkusen",
+        "es": "Leverkusen",
+        "fr": "Leverkusen",
+        "it": "Leverkusen",
+        "nl": "Leverkusen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
