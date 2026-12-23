@@ -5,7 +5,7 @@ const SLUG='/places/germany/dormagen'
 const DESTINATION_ID='de-dormagen'
 const CENTER={lat:'51.0940',lon:'6.8400',zoom:'15'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Zons_TurmMuehle.JPG","filePage":"https://commons.wikimedia.org/wiki/File:Neuss_StQuirin_von_SO3.jpg","author":"Beckstet","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Zons_TurmMuehle.JPG","filePage":"https://commons.wikimedia.org/wiki/File:Zons_TurmMuehle.JPG","author":"Beckstet","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
