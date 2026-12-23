@@ -1,5 +1,5 @@
 {
-  "registry_version": 1391,
+  "registry_version": 1392,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -66536,7 +66536,63 @@
       "editorial_notes": "Kreisstadt Landkreis Birkenfeld, Rheinland-Pfalz, im Naheland am südlichen Rand des Hunsrück. Idar und Oberstein entwickelten sich als zwei getrennte Orte am Idarbach und an der Nahe und wurden 1933 vereinigt. Die Felsenkirche wurde 1482–1484 in einer natürlichen Felsnische über der Obersteiner Altstadt errichtet; der Zugang erfolgt durch einen Felsstollen mit 234 Stufen. Die Legende vom Brudermord ist als Sage zu behandeln. Burg Bosselstein (um 1150) und Schloss Oberstein (erstmals 1330 erwähnt; 1855 abgebrannt, nach 1980 teilweise wiederaufgebaut) bilden mit der Kirche das Stadtbild. Seit mehr als 500 Jahren prägt Edelstein- und Schmuckverarbeitung den Ort; Steinkaulenberg-Minen mit Achat, Amethyst, Jaspis und Bergkristall waren bis 1875 kommerziell aktiv, heute Europas einziges öffentlich zugängliches Edelsteinbergwerk. Historische Weiherschleife als wasserradangetriebene Schleifmühle; Deutsches Edelsteinmuseum mit umfangreicher Sammlung. Repräsentativer Map-Punkt 49.7050,7.3285 auf Altstadt/Felsenkirche, zoom 16. Hero image Felsenkirche (Idar-Oberstein) 2023.jpg, Jörg Braukmann, Wikimedia Commons CC BY-SA 4.0.",
       "editorial_summary": "Idar-Oberstein verbindet die mittelalterliche Felsenkirche und die Burgen über Oberstein mit einer über 500 Jahre alten Edelstein- und Schmucktradition, die in Besucherbergwerk und historischer Weiherschleife anschaulich wird.",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-cochem",
+      "name": "Cochem",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/cochem",
+      "source_file": "seo-pages/places/germany/cochem.js",
+      "coordinates": {
+        "lat": 50.1458,
+        "lon": 7.1639
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cochem",
+        "de": "Cochem",
+        "en": "Cochem",
+        "es": "Cochem",
+        "fr": "Cochem",
+        "it": "Cochem",
+        "nl": "Cochem"
+      },
+      "aliases": [
+        "Cochem an der Mosel",
+        "Cochem/Mosel"
+      ],
+      "sources": [
+        "https://cochem.de/history/?lang=en",
+        "https://cochem.de/galerie/cochemer-altstadt/?lang=en",
+        "https://www.ferienland-cochem.de/en/holiday-region/towns-and-villages/cochem",
+        "https://reichsburg-cochem.de/?lang=en",
+        "https://commons.wikimedia.org/wiki/File:Reichsburg_in_Cochem.jpg"
+      ],
+      "official_sources": [
+        "https://cochem.de/history/?lang=en",
+        "https://cochem.de/galerie/cochemer-altstadt/?lang=en",
+        "https://www.ferienland-cochem.de/en/holiday-region/towns-and-villages/cochem",
+        "https://reichsburg-cochem.de/?lang=en"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Cochem-Zell an der Mosel; erstmals urkundlich 866 erwähnt. Reichsburg mit mittelalterlichen Wurzeln, 1689 durch französische Truppen zerstört, von Louis Ravené 1869–1877 romantisch-neugotisch wiederaufgebaut. Historische Altstadt mit Fachwerkhäusern, Stadttorresten und Rathaus am Markt von 1739; steile Schieferweinberge der Mosel. Hero photo Reichsburg in Cochem.jpg, Phantom3Pix, CC BY-SA 4.0.",
+      "editorial_summary": "Cochem verbindet die Reichsburg auf einem Moselfelsen, die Fachwerkaltstadt und die steilen Weinberge des Moseltals. Die Burg wurde nach der Zerstörung von 1689 im 19. Jahrhundert romantisch-neugotisch wiederaufgebaut."
     }
   ],
-  "version": 1367
+  "version": 1392
 }
