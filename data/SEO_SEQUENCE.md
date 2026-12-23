@@ -1973,7 +1973,7 @@ První společně potvrzené destinace v pořadí výroby:
 1964. Willich – největší další město Kreis Viersen, moderní regionální centrum s historickými místními částmi, zámkem Neersen a dobrou dostupností do metropolitní oblasti Rhein-Ruhr — HOTOVO
 1965. Wesel – Kreisstadt Kreis Wesel, historické pevnostní město na Dolním Rýně s citadelou, starým centrem a významnou říční i regionální funkcí — HOTOVO
 1966. Moers – největší město Kreis Wesel, historické centrum s hradem Moers, městským parkem a kulturní tradicí na západním okraji oblasti Rhein-Ruhr — HOTOVO
-1967. Düsseldorf – hlavní město Nordrhein-Westfalen a samostatné město (kreisfreie Stadt), známé historickým Altstadtem, promenádou na Rýně, uměleckými institucemi a významným módním i obchodním centrem
+1967. Düsseldorf – hlavní město Nordrhein-Westfalen a samostatné město (kreisfreie Stadt), známé historickým Altstadtem, promenádou na Rýně, uměleckými institucemi a významným módním i obchodním centrem — HOTOVO
 1968. Duisburg – samostatné město (kreisfreie Stadt) na soutoku Rýna a Ruhr, významné průmyslové a přístavní centrum s Landschaftspark Duisburg-Nord, vnitřním přístavem a muzei
 1969. Essen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, kulturní a průmyslové centrum s památkou UNESCO Zeche Zollverein, muzeem Folkwang a historickou vilou Hügel
 1970. Krefeld – samostatné město (kreisfreie Stadt), historické centrum textilního průmyslu známé hedvábnickou tradicí, muzeem Haus der Seidenkultur a architekturou Bauhausu
