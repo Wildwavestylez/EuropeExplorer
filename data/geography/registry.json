@@ -1,5 +1,5 @@
 {
-  "registry_version": 1381,
+  "registry_version": 1382,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -65410,6 +65410,68 @@
         "https://commons.wikimedia.org/wiki/File:VaubanSaarlouis_1.jpg"
       ],
       "editorial_notes": "Saarlouis je Kreisstadt v Saarlandu, založená roku 1680 francouzským králem Ludvíkem XIV. jako pevnost na získaném území Lotrinska. Fortifikační plán připravili Thomas de Choisy a Sébastien Le Prestre de Vauban; šest bastionů utváří půdorys téměř pravidelného šestiúhelníku. Großer Markt byl Place d’Armes a přehlídkové a cvičištní náměstí. Dochované prvky: části hradeb a valů, kasematy z let 1824–1829, Kommandantur (1680–1683), Vaubaninsel / Contregarde Vauban, která chránila Schleusenbrücke, a stopa původních zdí v okružních ulicích. V 19. století ztratila pevnost vojenský význam a většina hradeb byla odstraněna. Vaubaninsel a Saaraltarm jsou dnes rekreační oblastí. Reprezentativní mapový bod: zachovaná pevnostní zeď 49.314863, 6.744986, zoom 16. Hero fotografie: VaubanSaarlouis 1.jpg, autor F. J. Reichert, Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-dillingen-saar",
+      "name": "Dillingen/Saar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dillingen-saar",
+      "source_file": "seo-pages/places/germany/dillingen-saar.js",
+      "coordinates": {
+        "lat": 49.35412,
+        "lon": 6.72756
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dillingen/Saar",
+        "de": "Dillingen/Saar",
+        "en": "Dillingen/Saar",
+        "es": "Dillingen/Saar",
+        "fr": "Dillingen/Saar",
+        "it": "Dillingen/Saar",
+        "nl": "Dillingen/Saar"
+      },
+      "aliases": [
+        "Dillingen/Saar",
+        "Dillingen (Saar)",
+        "Dillingen Saar",
+        "Dillingen, Saarland, Germany",
+        "Dillingen, Saarland, Deutschland"
+      ],
+      "created_from": "SEO_SEQUENCE item 1845; seven-language city landing page",
+      "sources": [
+        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/geschichte/",
+        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/stadtteile/",
+        "https://www.dillingen-saar.de/freizeit-kultur/sehenswertes/auf-den-spuren-der-roemer/",
+        "https://www.dillingen-saar.de/freizeit-kultur/naherholung/oekosee/",
+        "https://www.sankt-odilia-dillingen.de/ueber-uns/unsere-kirchen/hl.-sakrament/",
+        "https://mapcarta.com/de/W269480944",
+        "https://commons.wikimedia.org/wiki/File:DillingenSaarL1100561_(3).jpg"
+      ],
+      "official_sources": [
+        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/geschichte/",
+        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/stadtteile/",
+        "https://www.dillingen-saar.de/freizeit-kultur/sehenswertes/auf-den-spuren-der-roemer/",
+        "https://www.dillingen-saar.de/freizeit-kultur/naherholung/oekosee/",
+        "https://www.sankt-odilia-dillingen.de/ueber-uns/unsere-kirchen/hl.-sakrament/"
+      ],
+      "editorial_notes": "Dillingen/Saar liegt im Landkreis Saarlouis und hat rund 20.000 Einwohner in den Stadtteilen Innenstadt, Pachten und Diefflen. Repräsentativer Kartenpunkt: Odilienplatz 49.35412, 6.72756 (Fußgängerzone im Zentrum), Zoom 16. In Pachten lag der gallorömische Vicus Contiomagus an einer Saarfurt nahe der Prims-Mündung; die Fernstraßen Metz–Mainz und Trier–Straßburg kreuzten hier. Nach einer Erlaubnis Ludwigs XIV. von 1685 entwickelten sich Eisenhütten und die Dillinger Hütte. Das Wahrzeichen Saardom (Hl. Sakrament) ist eine neuromanische Basilika aus graurotem Sandstein, gebaut 1910–1913 nach Plänen von Peter Marx. Dillingen erhielt 1949 Stadtrechte. Der Ökosee ist seit 2004 Vogelschutzgebiet und besitzt einen barrierefreien Rundweg von 3,6 km. Hero-Foto: Odilienplatz mit Blick zum Saardom; Oktobersonne, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 1365
