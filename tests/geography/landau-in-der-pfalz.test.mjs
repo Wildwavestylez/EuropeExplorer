@@ -16,7 +16,7 @@ test('Landau in der Pfalz renders seven localized pages about Vauban fortress an
   assert.ok(html.includes('Landau-Rathausplatz-12-Nordostecke-2025-gje.jpg'),locale+' representative Rathausplatz photo')
   assert.ok(html.includes('Gerd Eichmann')&&html.includes('CC BY 4.0'),locale+' photo credit and license')
   assert.ok(html.includes('1688')&&html.includes('Vauban'),locale+' fortress history')
-  assert.ok(html.includes('Rathausplatz')&&html.includes('Wein'),locale+' town square and wine culture')
+  const localTerms={cs:['Rathausplatz','vin'],de:['Rathausplatz','Wein'],en:['Town Hall Square','wine'],es:['plaza del Ayuntamiento','viñed'],fr:['place de l’hôtel de ville','vignobl'],it:['piazza del municipio','vign'],nl:['Raadhuisplein','wijngaard']}[locale]\n  assert.ok(localTerms.every(term=>html.toLowerCase().includes(term.toLowerCase())),locale+' town square and wine culture')
  }
  assert.equal((await onRequestGet({params:{lang:'xx'}})).status,404)
 })
