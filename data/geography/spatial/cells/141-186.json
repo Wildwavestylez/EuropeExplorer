@@ -8,6 +8,68 @@
   },
   "destinations": [
     {
+      "id": "de-bocholt",
+      "name": "Bocholt",
+      "route": "/places/germany/bocholt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.838,
+        "lon": 6.613
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bocholt",
+        "de": "Bocholt",
+        "en": "Bocholt",
+        "es": "Bocholt",
+        "fr": "Bocholt",
+        "it": "Bocholt",
+        "nl": "Bocholt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-borken",
+      "name": "Borken",
+      "route": "/places/germany/borken",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.843,
+        "lon": 6.857
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Borken",
+        "de": "Borken",
+        "en": "Borken",
+        "es": "Borken",
+        "fr": "Borken",
+        "it": "Borken",
+        "nl": "Borken"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-dormagen",
       "name": "Dormagen",
       "route": "/places/germany/dormagen",
