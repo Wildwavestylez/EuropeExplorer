@@ -1,5 +1,5 @@
 {
-  "registry_version": 1409,
+  "registry_version": 1410,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68129,7 +68129,59 @@
         "https://commons.wikimedia.org/wiki/File:Kirche_Mari%C3%A4_Himmelfahrt_in_Herxheim_bei_Landau.jpg"
       ],
       "editorial_notes": "Größte Ortsgemeinde im Landkreis Südliche Weinstraße, Südpfälzer Kultur- und Tabakort nahe Landau. Museum Herxheim in einem historischen Tabakbauernhof präsentiert Alltagsgeschichte, Tabakanbau und außergewöhnliche Funde der Linearbandkeramik aus einem vor rund 7.000 Jahren genutzten Ritualplatz mit tausenden menschlichen Knochen; die Interpretation wird wissenschaftlich untersucht. Weitere lokale Merkmale: Fachwerkhäuser, Kirche Mariä Himmelfahrt, Villa Wieser mit Brunnen, Theater Chawwerusch, Tabakwiegehallen und Kapellenring mit acht Kapellen; Ortsteil Hayna erhielt 1983 Gold bei „Unser Dorf soll schöner werden“. Repräsentativer Kartenpunkt 49.14642, 8.21523 im Ortszentrum, Zoom 16. Hero-Foto Kirche Mariä Himmelfahrt, Johner, Wikimedia Commons, CC BY-SA 3.0. Quellen: herxheim.de, pfalz.de, Museumsportal Rheinland-Pfalz, rlp-tourismus.com, Wikimedia Commons. Eigenständige Ortsseite in sieben Sprachen, global discovery scope."
+    },
+    {
+      "id": "de-bad-bergzabern",
+      "name": "Bad Bergzabern",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-bergzabern",
+      "source_file": "seo-pages/places/germany/bad-bergzabern.js",
+      "coordinates": {
+        "lat": 49.10355,
+        "lon": 7.9995072
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Bergzabern",
+        "de": "Bad Bergzabern",
+        "en": "Bad Bergzabern",
+        "es": "Bad Bergzabern",
+        "fr": "Bad Bergzabern",
+        "it": "Bad Bergzabern",
+        "nl": "Bad Bergzabern"
+      },
+      "aliases": [
+        "Bad Bergzabern",
+        "Bergzabern",
+        "Bad Bergzabern, Südliche Weinstraße",
+        "Bad Bergzabern, Rhineland-Palatinate"
+      ],
+      "sources": [
+        "https://www.vg-bad-bergzabern.de/gemeinden/stadt-bad-bergzabern/",
+        "https://www.pfalz.de/de/sehenswuerdigkeit/schloss-bad-bergzabern",
+        "https://www.rlp-tourismus.com/de/erleben/heilbaeder-kurorte/bad-bergzabern",
+        "https://www.bad-bergzabern.de/tourismus-kultur/",
+        "https://www.suedpfalz-therme.de/en/",
+        "https://commons.wikimedia.org/wiki/File:Bad_Bergzabern_Schloss_01.jpg"
+      ],
+      "editorial_notes": "Historische Kurstadt in Südpfalz an der südlichen Deutschen Weinstraße, zwischen Weinbergen und Pfälzerwald/Wasgau. Stadtgeschichte geprägt von Pfalz-Zweibrücken; Wasserburg am Erlenbach im 12. Jh., heutiges Renaissance-Schloss auf deren Stelle, markant mit Rundtürmen und 1532 vollendetem Südflügel; mehrfach zerstört und 1720–1725 wiederaufgebaut. Verwinkelte Altstadt mit Stadtmauerresten, Marktplatz, Gasthaus Zum Engel. 1958 heilklimatischer Kurort, 1964 Kneippheilbad und Namenszusatz Bad; Petronella-Natriumchlorid-Thermalquelle, Südpfalz Therme und Kurpark ab 1970er. Repräsentativer Kartenpunkt 49.10355, 7.9995072 Schloss/Altstadt, Zoom 17. Hero-Foto Schloss Bergzabern, Andreas Praefcke, Wikimedia Commons, CC BY 4.0. Quellen: VG Bad Bergzabern, Pfalz.de, RLP Tourismus, Stadtportal, Südpfalz Therme, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     }
   ],
-  "version": 1396
+  "version": 1397
 }
