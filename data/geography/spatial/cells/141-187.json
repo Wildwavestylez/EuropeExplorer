@@ -1,0 +1,42 @@
+{
+  "cell_id": "141-187",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "de-gummersbach",
+      "name": "Gummersbach",
+      "route": "/places/germany/gummersbach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0261,
+        "lon": 7.5647
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gummersbach",
+        "de": "Gummersbach",
+        "en": "Gummersbach",
+        "es": "Gummersbach",
+        "fr": "Gummersbach",
+        "it": "Gummersbach",
+        "nl": "Gummersbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

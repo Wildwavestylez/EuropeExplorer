@@ -442,6 +442,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-wiehl",
+      "name": "Wiehl",
+      "route": "/places/germany/wiehl",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9615,
+        "lon": 7.538
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wiehl",
+        "de": "Wiehl",
+        "en": "Wiehl",
+        "es": "Wiehl",
+        "fr": "Wiehl",
+        "it": "Wiehl",
+        "nl": "Wiehl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-zell-mosel",
       "name": "Zell (Mosel)",
       "route": "/places/germany/zell-mosel",

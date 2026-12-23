@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bergheim",
+      "name": "Bergheim",
+      "route": "/places/germany/bergheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.95274,
+        "lon": 6.6351
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bergheim",
+        "de": "Bergheim",
+        "en": "Bergheim",
+        "es": "Bergheim",
+        "fr": "Bergheim",
+        "it": "Bergheim",
+        "nl": "Bergheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-daun",
       "name": "Daun",
       "route": "/places/germany/daun",
