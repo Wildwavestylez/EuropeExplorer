@@ -27,67 +27,9 @@
         "distance_km": 19
       },
       {
-        "id": "de-bensheim",
-        "name": "Bensheim",
-        "route": "/places/germany/bensheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "de-kirchheimbolanden",
-        "name": "Kirchheimbolanden",
-        "route": "/places/germany/kirchheimbolanden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "de-eisenberg-pfalz",
-        "name": "Eisenberg (Pfalz)",
-        "route": "/places/germany/eisenberg-pfalz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-heppenheim",
-        "name": "Heppenheim",
-        "route": "/places/germany/heppenheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-mannheim",
-        "name": "Mannheim",
-        "route": "/places/germany/mannheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
-      }
-    ],
-    "de": [
-      {
-        "id": "de-worms",
-        "name": "Worms",
-        "route": "/places/germany/worms",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "de-alzey",
-        "name": "Alzey",
-        "route": "/places/germany/alzey",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "de-gruenstadt",
-        "name": "Grünstadt",
-        "route": "/places/germany/gruenstadt",
+        "id": "de-frankenthal-pfalz",
+        "name": "Frankenthal (Pfalz)",
+        "route": "/places/germany/frankenthal-pfalz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
@@ -123,14 +65,72 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
-      },
+      }
+    ],
+    "de": [
       {
-        "id": "de-mannheim",
-        "name": "Mannheim",
-        "route": "/places/germany/mannheim",
+        "id": "de-worms",
+        "name": "Worms",
+        "route": "/places/germany/worms",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 8
+      },
+      {
+        "id": "de-alzey",
+        "name": "Alzey",
+        "route": "/places/germany/alzey",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-gruenstadt",
+        "name": "Grünstadt",
+        "route": "/places/germany/gruenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-frankenthal-pfalz",
+        "name": "Frankenthal (Pfalz)",
+        "route": "/places/germany/frankenthal-pfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-bensheim",
+        "name": "Bensheim",
+        "route": "/places/germany/bensheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-kirchheimbolanden",
+        "name": "Kirchheimbolanden",
+        "route": "/places/germany/kirchheimbolanden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-eisenberg-pfalz",
+        "name": "Eisenberg (Pfalz)",
+        "route": "/places/germany/eisenberg-pfalz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-heppenheim",
+        "name": "Heppenheim",
+        "route": "/places/germany/heppenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
       }
     ],
     "en": [
@@ -154,6 +154,14 @@
         "id": "de-gruenstadt",
         "name": "Grünstadt",
         "route": "/places/germany/gruenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-frankenthal-pfalz",
+        "name": "Frankenthal (Palatinate)",
+        "route": "/places/germany/frankenthal-pfalz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
@@ -189,14 +197,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "de-mannheim",
-        "name": "Mannheim",
-        "route": "/places/germany/mannheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
       }
     ],
     "es": [
@@ -220,6 +220,14 @@
         "id": "de-gruenstadt",
         "name": "Grünstadt",
         "route": "/places/germany/gruenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-frankenthal-pfalz",
+        "name": "Frankenthal (Palatinado)",
+        "route": "/places/germany/frankenthal-pfalz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
@@ -255,14 +263,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "de-mannheim",
-        "name": "Mannheim",
-        "route": "/places/germany/mannheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
       }
     ],
     "fr": [
@@ -286,6 +286,14 @@
         "id": "de-gruenstadt",
         "name": "Grünstadt",
         "route": "/places/germany/gruenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-frankenthal-pfalz",
+        "name": "Frankenthal (Palatinat)",
+        "route": "/places/germany/frankenthal-pfalz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
@@ -321,14 +329,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "de-mannheim",
-        "name": "Mannheim",
-        "route": "/places/germany/mannheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
       }
     ],
     "it": [
@@ -352,6 +352,14 @@
         "id": "de-gruenstadt",
         "name": "Grünstadt",
         "route": "/places/germany/gruenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-frankenthal-pfalz",
+        "name": "Frankenthal (Palatinato)",
+        "route": "/places/germany/frankenthal-pfalz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
@@ -387,14 +395,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "de-mannheim",
-        "name": "Mannheim",
-        "route": "/places/germany/mannheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
       }
     ],
     "nl": [
@@ -418,6 +418,14 @@
         "id": "de-gruenstadt",
         "name": "Grünstadt",
         "route": "/places/germany/gruenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "de-frankenthal-pfalz",
+        "name": "Frankenthal (Palts)",
+        "route": "/places/germany/frankenthal-pfalz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
@@ -453,14 +461,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "de-mannheim",
-        "name": "Mannheim",
-        "route": "/places/germany/mannheim",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
       }
     ]
   }

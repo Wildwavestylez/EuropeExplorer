@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-frankenthal-pfalz",
+      "name": "Frankenthal (Pfalz)",
+      "route": "/places/germany/frankenthal-pfalz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5344,
+        "lon": 8.3536
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankenthal (Pfalz)",
+        "de": "Frankenthal (Pfalz)",
+        "en": "Frankenthal (Palatinate)",
+        "es": "Frankenthal (Palatinado)",
+        "fr": "Frankenthal (Palatinat)",
+        "it": "Frankenthal (Palatinato)",
+        "nl": "Frankenthal (Palts)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-germersheim",
       "name": "Germersheim",
       "route": "/places/germany/germersheim",
