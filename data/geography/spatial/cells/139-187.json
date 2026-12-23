@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-st-ingbert",
+      "name": "St. Ingbert",
+      "route": "/places/germany/st-ingbert",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2765,
+        "lon": 7.1028
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Ingbert",
+        "de": "St. Ingbert",
+        "en": "St. Ingbert",
+        "es": "St. Ingbert",
+        "fr": "St. Ingbert",
+        "it": "St. Ingbert",
+        "nl": "St. Ingbert"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
