@@ -1844,7 +1844,7 @@ První společně potvrzené destinace v pořadí výroby:
 1837. Saarland – nejmenší německá spolková země na západě Německa, s hlavním městem Saarbrücken, průmyslovou a francouzsko-německou historií, památkami UNESCO Völklinger Hütte a přírodní krajinou údolí Sáry, Saarschleife a Hunsrücku — HOTOVO
 1838. Merzig – Kreisstadt Landkreis Merzig-Wadern, největší sídlo okresu s historickým centrem na řece Saar, románským kostelem St. Peter a významnou správní i regionální funkcí — HOTOVO
 1839. Losheim am See – největší další obec Landkreis Merzig-Wadern, významné regionální centrum s přibližně 16,5 tisíci obyvateli, polohou v přírodním parku Saar-Hunsrück a jezerem Losheimer Stausee — HOTOVO
-1840. Wadern – druhé největší další město Landkreis Merzig-Wadern, historické regionální centrum s přibližně 16,5 tisíci obyvateli, hradem Dagstuhl a polohou u Schwarzwälder Hochwald — PSČ
+1840. Wadern – druhé největší další město Landkreis Merzig-Wadern, historické regionální centrum s přibližně 16,5 tisíci obyvateli, hradem Dagstuhl a polohou u Schwarzwälder Hochwald — PSČ — HOTOVO
 1841. Neunkirchen – Kreisstadt Landkreis Neunkirchen, největší město okresu a významné průmyslové i kulturní centrum Sárska
 1842. Eppelborn – nejlidnatější obec Landkreis Neunkirchen po Kreisstadt, regionální centrum s venkovským charakterem a historickými místními částmi
 1843. Illingen – třetí největší obec Landkreis Neunkirchen, regionální centrum v severní části okresu s historickým jádrem a okolní přírodou — PSČ
