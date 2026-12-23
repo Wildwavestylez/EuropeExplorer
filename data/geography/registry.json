@@ -1,5 +1,5 @@
 {
-  "registry_version": 1387,
+  "registry_version": 1388,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -66035,6 +66035,69 @@
       "editorial_summary": "Altenkirchen im Westerwald verbindet die erste urkundliche Erwähnung 1131, Stadtrecht und Marktrecht von 1314 mit alten Fernstraßen, einem durch Brände mehrfach zerstörten und erneuerten Zentrum sowie dem Bismarckturm über dem Wiedtal.",
       "editorial_notes": "Kreisstadt Landkreis Altenkirchen, Rheinland-Pfalz, im vorderen Westerwald; representative center map point 50.6616,7.6468 zoom 16. First documentary mention 1131; town/market rights 1314. Old long-distance trade routes passed through area; fires in 1728 and 1893 and wartime damage destroyed historic core. Current points include Marktplatz, Schlossplatz/Christuskirche, St. Jakobus, surviving town wall traces, old Privilegierte Apotheke, Bismarckturm on Dorn (14 m, foundation laid 1 April 1914, delayed opening due WWI, restored 2009–10), green Wiesental. Hero photo: Altenkirchen (Westerwald), St. Jakobus major.JPG, F.baumgarten, Wikimedia Commons, CC BY-SA 3.0. Sources: Verbandsgemeinde Altenkirchen-Flammersfeld city profile/markets; Westerwald Touristik city walk; WW Kirche parish history; Rheinland-Pfalz tourism and KuLaDig for Bismarckturm; AKdia local history.",
       "source_notes": "Verbandsgemeinde Altenkirchen-Flammersfeld – city profile and market traditions; Westerwald Touristik – city walk; Catholic parish St. Jakobus – history; Rheinland-Pfalz tourism / KuLaDig – Bismarckturm; AKdia city chronicle; photo F.baumgarten / Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-betzdorf",
+      "name": "Betzdorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/betzdorf",
+      "source_file": "seo-pages/places/germany/betzdorf.js",
+      "coordinates": {
+        "lat": 50.78556,
+        "lon": 7.87278
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Betzdorf",
+        "de": "Betzdorf",
+        "en": "Betzdorf",
+        "es": "Betzdorf",
+        "fr": "Betzdorf",
+        "it": "Betzdorf",
+        "nl": "Betzdorf"
+      },
+      "aliases": [
+        "Betzdorf",
+        "Betzdorf (Sieg)",
+        "Betzdorf, Rheinland-Pfalz, Germany",
+        "Eisenbahnstadt Betzdorf",
+        "Betzdorf-Gebhardshain"
+      ],
+      "created_from": "SEO_SEQUENCE item 1861; seven-language city landing page",
+      "sources": [
+        "https://www.betzdorf.de/stadt-und-politik/die-stadt-an-sieg-und-heller.html",
+        "https://www.betzdorf.de/wirtschaft/eaw-historie.html",
+        "https://www.westerwald.info/en/d/eisenbahnstadt-betzdorf-1/",
+        "https://www.westerwald.info/en/d/catholic-church-st-ignatius/",
+        "https://naturregion-sieg.de/flussregion/unsere-orte/betzdorf",
+        "https://commons.wikimedia.org/wiki/File:Katholische_Kirche_St._Ignatius,_57518_Betzdorf,_Deutschland.jpg"
+      ],
+      "official_sources": [
+        "https://www.betzdorf.de/stadt-und-politik/die-stadt-an-sieg-und-heller.html",
+        "https://www.betzdorf.de/wirtschaft/eaw-historie.html",
+        "https://www.westerwald.info/en/d/eisenbahnstadt-betzdorf-1/",
+        "https://www.westerwald.info/en/d/catholic-church-st-ignatius/",
+        "https://naturregion-sieg.de/flussregion/unsere-orte/betzdorf"
+      ],
+      "editorial_summary": "Betzdorf am Zusammenfluss von Sieg und Heller entwickelte sich durch die Bahnstrecke Köln–Gießen und den Anschluss nach Siegen ab 1861 zum bedeutenden Eisenbahnknoten des Westerwalds. Die alten Reparaturwerkstätten prägen die Stadtgeschichte und werden heute zu einem neuen Innenstadtquartier umgestaltet; die neugotische St.-Ignatius-Kirche erinnert an den raschen Aufstieg im späten 19. Jahrhundert.",
+      "editorial_notes": "Stadt Betzdorf, Landkreis Altenkirchen, Rheinland-Pfalz, am Zusammenfluss von Sieg und Heller zwischen Westerwald und Siegerland. Representative registry coordinates 50.78556,7.87278 (city center), map deep-link center 50.7863,7.8715, zoom 16 (St. Ignatius/central town). In 1817 only 188 residents; Cologne–Giessen railway construction began 1855, branch to Siegen completed 1861; rail hub, ore transport and repair workshops drove growth; population 341 in 1846 and 6,245 in 1905; town rights in 1953. Former railway repair works approx. 50,000 m² are listed historic buildings being converted into new downtown district with retail, services, housing and event spaces. St. Ignatius neo-Gothic church: foundation stone 1880, consecrated 1882. City is largest in Landkreis Altenkirchen, over 10,000 population; districts Bruche and Dauersberg; RE9 and regional rail links. Hero photo: Katholische Kirche St. Ignatius, 57518 Betzdorf, Deutschland.jpg, Juan Emilio Prades Bel, Wikimedia Commons, CC BY 4.0. Sources: Stadt Betzdorf city profile and EAW history; Westerwald tourism; Naturregion Sieg; Wikimedia Commons.",
+      "source_notes": "Stadt Betzdorf – Die Stadt an Sieg und Heller and EAW-Historie; Westerwald Touristik – Railway town of Betzdorf and Catholic Church St. Ignatius; Naturregion Sieg; photo Juan Emilio Prades Bel / Wikimedia Commons, CC BY 4.0."
     }
   ],
   "version": 1367
