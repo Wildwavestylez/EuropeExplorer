@@ -1,5 +1,5 @@
 {
-  "registry_version": 1388,
+  "registry_version": 1389,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -38643,6 +38643,68 @@
       "editorial_notes": "Samostatná městská destinace v Landkreis Nürnberger Land, Mittelfranken, globální scope. První písemná zmínka 1129; městská práva 1387 a opevnění, dochované dvě brány a věž. Norimberské akademické gymnázium založeno 1575, akademie 1578, univerzitní privilegium 1622; univerzita působila do 1809. Albrecht von Wallenstein zde studoval 1599–1600, Gottfried Wilhelm Leibniz získal doktorát 1666. Bývalá univerzita dnes komplex Wichernhaus. Historické Oberer Markt s radnicí z 1565 a kostelem sv. Vavřince, jehož věž tvoří dominantu města; kostel byl rozšířen pro univerzitní potřeby a má bohatý pozdně barokní štukový interiér. Map focus historický Oberer Markt/St. Laurentius, 49.3858,11.3558, zoom 16. Hero fotografie St. Laurentius, DALIBRI, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Altdorf historické památky, městský průvodce a historické materiály, oficiální kostelní stránka a Wikimedia Commons."
     },
     {
+      "id": "de-altenkirchen-westerwald",
+      "name": "Altenkirchen (Westerwald)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/altenkirchen-westerwald",
+      "source_file": "seo-pages/places/germany/altenkirchen-westerwald.js",
+      "coordinates": {
+        "lat": 50.6616,
+        "lon": 7.6468
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Altenkirchen (Westerwald)",
+        "de": "Altenkirchen (Westerwald)",
+        "en": "Altenkirchen (Westerwald)",
+        "es": "Altenkirchen (Westerwald)",
+        "fr": "Altenkirchen (Westerwald)",
+        "it": "Altenkirchen (Westerwald)",
+        "nl": "Altenkirchen (Westerwald)"
+      },
+      "aliases": [
+        "Altenkirchen",
+        "Altenkirchen im Westerwald",
+        "Altenkirchen (Westerwald), Rheinland-Pfalz, Germany",
+        "Kreisstadt Altenkirchen",
+        "Altenkirchen-Westerwald"
+      ],
+      "created_from": "SEO_SEQUENCE item 1860; seven-language city landing page",
+      "sources": [
+        "https://www.vg-altenkirchen-flammersfeld.de/altenkirchen",
+        "https://www.westerwald.info/d/stadtrundgang-durch-altenkirchen-westerwald/",
+        "https://www.wwkirche.de/unsere-kirchen/st.-jakobus-altenkirchen/",
+        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Bismarckturm_Altenkirchen/infosystem.html",
+        "https://akdia.altenkirchen.de/index.php?title=Geschichte_Altenkirchens",
+        "https://commons.wikimedia.org/wiki/File:Altenkirchen_(Westerwald),_St._Jakobus_major.JPG"
+      ],
+      "official_sources": [
+        "https://www.vg-altenkirchen-flammersfeld.de/altenkirchen",
+        "https://www.westerwald.info/d/stadtrundgang-durch-altenkirchen-westerwald/",
+        "https://www.wwkirche.de/unsere-kirchen/st.-jakobus-altenkirchen/",
+        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Bismarckturm_Altenkirchen/infosystem.html"
+      ],
+      "editorial_summary": "Altenkirchen im Westerwald verbindet die erste urkundliche Erwähnung 1131, Stadtrecht und Marktrecht von 1314 mit alten Fernstraßen, einem durch Brände mehrfach zerstörten und erneuerten Zentrum sowie dem Bismarckturm über dem Wiedtal.",
+      "editorial_notes": "Kreisstadt Landkreis Altenkirchen, Rheinland-Pfalz, im vorderen Westerwald; representative center map point 50.6616,7.6468 zoom 16. First documentary mention 1131; town/market rights 1314. Old long-distance trade routes passed through area; fires in 1728 and 1893 and wartime damage destroyed historic core. Current points include Marktplatz, Schlossplatz/Christuskirche, St. Jakobus, surviving town wall traces, old Privilegierte Apotheke, Bismarckturm on Dorn (14 m, foundation laid 1 April 1914, delayed opening due WWI, restored 2009–10), green Wiesental. Hero photo: Altenkirchen (Westerwald), St. Jakobus major.JPG, F.baumgarten, Wikimedia Commons, CC BY-SA 3.0. Sources: Verbandsgemeinde Altenkirchen-Flammersfeld city profile/markets; Westerwald Touristik city walk; WW Kirche parish history; Rheinland-Pfalz tourism and KuLaDig for Bismarckturm; AKdia local history.",
+      "source_notes": "Verbandsgemeinde Altenkirchen-Flammersfeld – city profile and market traditions; Westerwald Touristik – city walk; Catholic parish St. Jakobus – history; Rheinland-Pfalz tourism / KuLaDig – Bismarckturm; AKdia city chronicle; photo F.baumgarten / Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
       "id": "de-altes-rathaus-bamberg",
       "name": "Altes Rathaus Bamberg",
       "country_code": "DE",
@@ -39077,6 +39139,57 @@
       "editorial_notes": "Stadt und Kneipp-Kurort im Landkreis Limburg-Weilburg, Fachwerkaltstadt im Goldenen Grund am Taunusrand. Camberg erstmals 1000 als Königshof Cagenberg erwähnt, Stadtrechte 1281; Stadtmauer mit rund 1000 m und 13 Türmen in der zweiten Hälfte des 14. Jahrhunderts. Obertorturm 1392 erbaut, 33 m hoch, Wahrzeichen und Stadt-/Turmmuseum; Zugang mit 133 Stufen über Hohenfeldkapelle. Amthof ist ein markantes langes Fachwerkensemble aus historischen Hofanlagen, mit städtischer Nutzung und Kultur. Marktplatz mit Fachwerkhäusern aus mehreren Jahrhunderten, ältestes erhaltenes Wohnhaus Alte Apotheke 1492. Bad Camberg gilt als ältestes hessisches Kneippheilbad; Kurpark, Kräutergarten und Wassertretbecken. Map center historical core, Obertorturm/Amthof/market: 50.2980, 8.2660 zoom 16. Hero photo Obertorturm, Bayreuth2009, Wikimedia Commons, CC BY 3.0. Sources: Stadt Bad Camberg, Deutsche Fachwerkstraße, Wikimedia Commons."
     },
     {
+      "id": "de-bad-duerkheim",
+      "name": "Bad Dürkheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-duerkheim",
+      "source_file": "seo-pages/places/germany/bad-duerkheim.js",
+      "coordinates": {
+        "lat": 49.46465,
+        "lon": 8.17043
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Dürkheim",
+        "de": "Bad Dürkheim",
+        "en": "Bad Dürkheim",
+        "es": "Bad Dürkheim",
+        "fr": "Bad Dürkheim",
+        "it": "Bad Dürkheim",
+        "nl": "Bad Dürkheim"
+      },
+      "aliases": [
+        "Bad Dürkheim",
+        "Dürkheim",
+        "Kurstadt Bad Dürkheim",
+        "Bad Dürkheim, Rheinland-Pfalz",
+        "Bad Dürkheim, Germany"
+      ],
+      "sources": [
+        "https://www.kreis-bad-duerkheim.de/landkreis/standort/staedte-und-gemeinden/stadt-bad-duerkheim/",
+        "https://www.bad-duerkheim.de/kultur-tourismus/veranstaltungen-feste/duerkheimer-wurstmarkt/historisches/",
+        "https://www.bad-duerkheim.de/kultur-tourismus/sehen-erleben/urlaub-in-bad-duerkheim/herbst/herbstmomente/",
+        "https://commons.wikimedia.org/wiki/File:Bad_D%C3%BCrkheim.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Bad Dürkheim a lázeňské vinařské centrum na Německé vinné stezce u okraje Pfälzerwald. Místní osídlení sahá ke Keltům, římské stopy zahrnují vinařství a lom Krimhildenstuhl; místo písemně doloženo 778. Císař Konrád II. založil roku 1025 benediktinský klášter Limburg, jehož monumentální ruiny jsou významnou falckou památkou. Wurstmarkt doložen 1417, nyní devítidenní vinařský festival, tradičně s vínem z místních poloh. Lázeňství založené na solných pramenech, Gradierbau dlouhý 333 m (jedno z velkých venkovních inhalatorií), Solbad otevřen 1847; titul Bad 1905. Oficiální okresní profil uvádí přibližně 1300 ha vinic. Mapový bod historického centra: 49.46465, 8.17043, zoom 16. Hero fotografie Bad Dürkheim.jpg, Wolkenkratzer, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Kreis Bad Dürkheim – Stadt Bad Dürkheim; Stadt Bad Dürkheim – Wurstmarkt-Historie, Herbstmomente; Wikimedia Commons – Bad Dürkheim.jpg."
+    },
+    {
       "id": "de-bad-fuessing",
       "name": "Bad Füssing",
       "country_code": "DE",
@@ -39486,6 +39599,70 @@
       "created_from": "seo_sequence_1801",
       "editorial_summary": "Bad Nauheim is a renowned Hessian spa town shaped by salt extraction and mineral springs. Celtic salt-making is attested in the 5th century BC and the Frankish settlement Niwiheim around 900 AD. It became a prestigious spa in the 19th century, receiving the prefix Bad in 1869. The Sprudelhof, built 1905–1911 under architect Wilhelm Jost, is a remarkable Art Nouveau ensemble of six bathhouses, decorated courtyards, fountains and original bathing cubicles; the historic spa quarter also includes the Kurpark and Trinkkuranlage.",
       "editorial_notes": "Bad Nauheim city landing page in Wetteraukreis, Hesse; distinct from Friedberg, its county seat. Representative map focus Sprudelhof / historic spa district: 50.3673, 8.7448, zoom 17. Editorial highlights Celtic salt extraction in the 5th century BC, Niwiheim documented around 900, healing brine spa status and prefix Bad from 1869, and Sprudelhof Art Nouveau complex designed by Wilhelm Jost and built 1905–1911 with six bathhouses and 265 original bathing cubicles per official city pages. Hero photo: Sprudelhof Bad Nauheim (01).jpg, Hydro, Wikimedia Commons CC BY-SA 4.0. Global city destination; not a landmark child. Official sources linked."
+    },
+    {
+      "id": "de-bad-neuenahr-ahrweiler",
+      "name": "Bad Neuenahr-Ahrweiler",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-neuenahr-ahrweiler",
+      "source_file": "seo-pages/places/germany/bad-neuenahr-ahrweiler.js",
+      "coordinates": {
+        "lat": 50.54472,
+        "lon": 7.11333
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Neuenahr-Ahrweiler",
+        "de": "Bad Neuenahr-Ahrweiler",
+        "en": "Bad Neuenahr-Ahrweiler",
+        "es": "Bad Neuenahr-Ahrweiler",
+        "fr": "Bad Neuenahr-Ahrweiler",
+        "it": "Bad Neuenahr-Ahrweiler",
+        "nl": "Bad Neuenahr-Ahrweiler"
+      },
+      "aliases": [
+        "Bad Neuenahr-Ahrweiler",
+        "Ahrweiler",
+        "Bad Neuenahr",
+        "Bad Neuenahr-Ahrweiler, Rheinland-Pfalz, Germany",
+        "Kreisstadt Landkreis Ahrweiler"
+      ],
+      "created_from": "SEO_SEQUENCE item 1857; seven-language city landing page",
+      "sources": [
+        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/",
+        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/stadtteile/ahrweiler/",
+        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/stadtteile/bad-neuenahr/",
+        "https://www.bad-neuenahr-ahrweiler.de/freizeit/tourismus/",
+        "https://www.ahrtal.com/en/the-ahr-valley/at-a-glance/ahrweiler-old-town/",
+        "https://www.bad-neuenahr-ahrweiler.de/buergerservice/presse-aktuelles/pressemitteilungen/2026/juli/die-zukunft-ist-sichtbar-fuenf-jahre-wiederaufbau-in-bad-neuenahr-ahrweiler/",
+        "https://commons.wikimedia.org/wiki/File:Bad_Neuenahr_-_Ahrweiler.jpg"
+      ],
+      "official_sources": [
+        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/",
+        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/stadtteile/ahrweiler/",
+        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/stadtteile/bad-neuenahr/",
+        "https://www.bad-neuenahr-ahrweiler.de/freizeit/tourismus/",
+        "https://www.ahrtal.com/en/the-ahr-valley/at-a-glance/ahrweiler-old-town/"
+      ],
+      "editorial_summary": "Bad Neuenahr-Ahrweiler vereint die mittelalterlich ummauerte Altstadt Ahrweiler mit dem traditionsreichen Heilbad Bad Neuenahr, Ahrweinlandschaft und dem aktuellen Wiederaufbau nach der Flut 2021.",
+      "editorial_notes": "Kreisstadt im Landkreis Ahrweiler, Rheinland-Pfalz; heutige Doppelstadt seit 1969. Repräsentativer map point 50.54472, 7.11333, zoom 16, Stadt-/Ahrweiler-Altstadtbereich. Ahrweiler als Arwilere erstmals 893 erwähnt; mittelalterliche Stadtmauer mit vier Toren, Fachwerk und St.-Laurentius-Kirche mit gotischem Bau ab 13. Jh. Bad Neuenahr entwickelte sich nach Entdeckung der Augusta- und Victoria-Quellen 1854 zum Heilbad; erste Badesaison 1859. Ahrtal Weinbau, vor allem Spätburgunder; Rotweinwanderweg 36 km. Flutkatastrophe Juli 2021 prägt Stadt und Wiederaufbau; 2026 kommunale Meldung nennt über 1.000 Wiederaufbauprojekte und mehrere wichtige fertiggestellte Brücken/Innenstadtbereiche. Hero photo: Bad Neuenahr - Ahrweiler.jpg, Ahrtaler2, Wikimedia Commons, CC0 1.0.",
+      "source_notes": "Stadt Bad Neuenahr-Ahrweiler – Stadtportrait, Stadtteile Ahrweiler und Bad Neuenahr, Tourismus sowie Wiederaufbau-Update 2026; Ahrtal-Tourismus – Ahrweiler Altstadt; Foto Ahrtaler2 / Wikimedia Commons, CC0 1.0."
     },
     {
       "id": "de-bad-neustadt-an-der-saale",
@@ -40593,6 +40770,69 @@
         "https://commons.wikimedia.org/wiki/File:Berchtesgaden-Panorama.jpg"
       ],
       "editorial_notes": "Historická alpská městská destinace v jihovýchodním Bavorsku pod masivem Watzmann, centrum oblasti Berchtesgadener Land. Augustiniánské klášterní kanonie založeno kolem 1102; z ní vznikla knížecí proboštství, které bylo samostatným církevním územím do sekularizace 1803. Místní historie úzce spjata s těžbou soli; Berchtesgaden definitivně připojeno k Bavorsku 1810. Historické centrum kolem kolegiátního kostela a bývalé rezidence; poblíž Königssee a Nationalpark Berchtesgaden. Reprezentativní mapový bod 47.6324,13.0019 zoom 16. Hero fotografie Berchtesgaden-Panorama.jpg, Bernd Thaller, Wikimedia Commons, licenční údaje ověřit na souborové stránce. Zdroje: Markt Berchtesgaden Ortsgeschichte, Berchtesgaden Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-betzdorf",
+      "name": "Betzdorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/betzdorf",
+      "source_file": "seo-pages/places/germany/betzdorf.js",
+      "coordinates": {
+        "lat": 50.78556,
+        "lon": 7.87278
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Betzdorf",
+        "de": "Betzdorf",
+        "en": "Betzdorf",
+        "es": "Betzdorf",
+        "fr": "Betzdorf",
+        "it": "Betzdorf",
+        "nl": "Betzdorf"
+      },
+      "aliases": [
+        "Betzdorf",
+        "Betzdorf (Sieg)",
+        "Betzdorf, Rheinland-Pfalz, Germany",
+        "Eisenbahnstadt Betzdorf",
+        "Betzdorf-Gebhardshain"
+      ],
+      "created_from": "SEO_SEQUENCE item 1861; seven-language city landing page",
+      "sources": [
+        "https://www.betzdorf.de/stadt-und-politik/die-stadt-an-sieg-und-heller.html",
+        "https://www.betzdorf.de/wirtschaft/eaw-historie.html",
+        "https://www.westerwald.info/en/d/eisenbahnstadt-betzdorf-1/",
+        "https://www.westerwald.info/en/d/catholic-church-st-ignatius/",
+        "https://naturregion-sieg.de/flussregion/unsere-orte/betzdorf",
+        "https://commons.wikimedia.org/wiki/File:Katholische_Kirche_St._Ignatius,_57518_Betzdorf,_Deutschland.jpg"
+      ],
+      "official_sources": [
+        "https://www.betzdorf.de/stadt-und-politik/die-stadt-an-sieg-und-heller.html",
+        "https://www.betzdorf.de/wirtschaft/eaw-historie.html",
+        "https://www.westerwald.info/en/d/eisenbahnstadt-betzdorf-1/",
+        "https://www.westerwald.info/en/d/catholic-church-st-ignatius/",
+        "https://naturregion-sieg.de/flussregion/unsere-orte/betzdorf"
+      ],
+      "editorial_summary": "Betzdorf am Zusammenfluss von Sieg und Heller entwickelte sich durch die Bahnstrecke Köln–Gießen und den Anschluss nach Siegen ab 1861 zum bedeutenden Eisenbahnknoten des Westerwalds. Die alten Reparaturwerkstätten prägen die Stadtgeschichte und werden heute zu einem neuen Innenstadtquartier umgestaltet; die neugotische St.-Ignatius-Kirche erinnert an den raschen Aufstieg im späten 19. Jahrhundert.",
+      "editorial_notes": "Stadt Betzdorf, Landkreis Altenkirchen, Rheinland-Pfalz, am Zusammenfluss von Sieg und Heller zwischen Westerwald und Siegerland. Representative registry coordinates 50.78556,7.87278 (city center), map deep-link center 50.7863,7.8715, zoom 16 (St. Ignatius/central town). In 1817 only 188 residents; Cologne–Giessen railway construction began 1855, branch to Siegen completed 1861; rail hub, ore transport and repair workshops drove growth; population 341 in 1846 and 6,245 in 1905; town rights in 1953. Former railway repair works approx. 50,000 m² are listed historic buildings being converted into new downtown district with retail, services, housing and event spaces. St. Ignatius neo-Gothic church: foundation stone 1880, consecrated 1882. City is largest in Landkreis Altenkirchen, over 10,000 population; districts Bruche and Dauersberg; RE9 and regional rail links. Hero photo: Katholische Kirche St. Ignatius, 57518 Betzdorf, Deutschland.jpg, Juan Emilio Prades Bel, Wikimedia Commons, CC BY 4.0. Sources: Stadt Betzdorf city profile and EAW history; Westerwald tourism; Naturregion Sieg; Wikimedia Commons.",
+      "source_notes": "Stadt Betzdorf – Die Stadt an Sieg und Heller and EAW-Historie; Westerwald Touristik – Railway town of Betzdorf and Catholic Church St. Ignatius; Naturregion Sieg; photo Juan Emilio Prades Bel / Wikimedia Commons, CC BY 4.0."
     },
     {
       "id": "de-biberach-an-der-riss",
@@ -41744,6 +41984,68 @@
       "editorial_notes": "Große Kreisstadt a správní sídlo Landkreis Dillingen v Bayerisch-Schwaben, na Dunaji. Místo „Dilinga“ je poprvé písemně doloženo 973; 1258 připadlo Hochstift Augsburg a do sekularizace 1802 bylo rezidencí knížecích biskupů. Historické centrum: zámek na středověkých základech, Königstraße, radnice kolem 1500, poslední dochovaná městská brána Mitteltorturm (cca 1230; 32 m; dnešní podoba po požáru 1753), Basilika St. Peter dokončená 1628, bývalá jezuitská univerzita a Goldener Saal s rokoko freskami a štukem kolem 1740. Dillingen souvisí se Sebastianem Kneippem, který zde studoval, a Wilhelmem Bauerem, zdejším rodákem a průkopníkem ponorky. Centrum/map point 48.5816,10.4952; map zoom 16. Hero Mitteltorturm, Harald Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Dillingen, Dillinger Land, Bayerisch-Schwaben, Erlebe Bayern a Wikimedia Commons. Editorialní příběh zdůrazňuje rezidenční univerzitní dědictví a historickou bránu."
     },
     {
+      "id": "de-dillingen-saar",
+      "name": "Dillingen/Saar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dillingen-saar",
+      "source_file": "seo-pages/places/germany/dillingen-saar.js",
+      "coordinates": {
+        "lat": 49.35412,
+        "lon": 6.72756
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dillingen/Saar",
+        "de": "Dillingen/Saar",
+        "en": "Dillingen/Saar",
+        "es": "Dillingen/Saar",
+        "fr": "Dillingen/Saar",
+        "it": "Dillingen/Saar",
+        "nl": "Dillingen/Saar"
+      },
+      "aliases": [
+        "Dillingen/Saar",
+        "Dillingen (Saar)",
+        "Dillingen Saar",
+        "Dillingen, Saarland, Germany",
+        "Dillingen, Saarland, Deutschland"
+      ],
+      "created_from": "SEO_SEQUENCE item 1845; seven-language city landing page",
+      "sources": [
+        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/geschichte/",
+        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/stadtteile/",
+        "https://www.dillingen-saar.de/freizeit-kultur/sehenswertes/auf-den-spuren-der-roemer/",
+        "https://www.dillingen-saar.de/freizeit-kultur/naherholung/oekosee/",
+        "https://www.sankt-odilia-dillingen.de/ueber-uns/unsere-kirchen/hl.-sakrament/",
+        "https://mapcarta.com/de/W269480944",
+        "https://commons.wikimedia.org/wiki/File:DillingenSaarL1100561_(3).jpg"
+      ],
+      "official_sources": [
+        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/geschichte/",
+        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/stadtteile/",
+        "https://www.dillingen-saar.de/freizeit-kultur/sehenswertes/auf-den-spuren-der-roemer/",
+        "https://www.dillingen-saar.de/freizeit-kultur/naherholung/oekosee/",
+        "https://www.sankt-odilia-dillingen.de/ueber-uns/unsere-kirchen/hl.-sakrament/"
+      ],
+      "editorial_notes": "Dillingen/Saar liegt im Landkreis Saarlouis und hat rund 20.000 Einwohner in den Stadtteilen Innenstadt, Pachten und Diefflen. Repräsentativer Kartenpunkt: Odilienplatz 49.35412, 6.72756 (Fußgängerzone im Zentrum), Zoom 16. In Pachten lag der gallorömische Vicus Contiomagus an einer Saarfurt nahe der Prims-Mündung; die Fernstraßen Metz–Mainz und Trier–Straßburg kreuzten hier. Nach einer Erlaubnis Ludwigs XIV. von 1685 entwickelten sich Eisenhütten und die Dillinger Hütte. Das Wahrzeichen Saardom (Hl. Sakrament) ist eine neuromanische Basilika aus graurotem Sandstein, gebaut 1910–1913 nach Plänen von Peter Marx. Dillingen erhielt 1949 Stadtrechte. Der Ökosee ist seit 2004 Vogelschutzgebiet und besitzt einen barrierefreien Rundweg von 3,6 km. Hero-Foto: Odilienplatz mit Blick zum Saardom; Oktobersonne, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
       "id": "de-dinkelsbuehl",
       "name": "Dinkelsbühl",
       "country_code": "DE",
@@ -42322,6 +42624,58 @@
       "editorial_notes": "Samostatná městská destinace Emmendingen, globální discovery scope. Reprezentativní mapový bod 48.12022,7.84983, zoom 17, historický Marktplatz a Altes Rathaus. První písemná zmínka 1091; tržní právo 1418, Marktplatz vznikal v polovině 15. století; stará radnice 1729 dnes hostí Deutsches Tagebucharchiv; městská práva udělil markrabě Jacob III. 1. 1. 1590. V okolí Markgrafenschloss, Stadttor, Jüdisches Museum/Mikwe a zřícenina Hochburg. Hero photo Marktplatz (Emmendingen) 7914.jpg, joergens.mi, Wikimedia Commons, CC BY-SA 3.0."
     },
     {
+      "id": "de-eppelborn",
+      "name": "Eppelborn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eppelborn",
+      "source_file": "seo-pages/places/germany/eppelborn.js",
+      "coordinates": {
+        "lat": 49.41345,
+        "lon": 6.94941
+      },
+      "parent_id": "de-saarland",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eppelborn",
+        "de": "Eppelborn",
+        "en": "Eppelborn",
+        "es": "Eppelborn",
+        "fr": "Eppelborn",
+        "it": "Eppelborn",
+        "nl": "Eppelborn"
+      },
+      "aliases": [
+        "Eppelborn, Saarland, Germany",
+        "Eppelborn, Saarland, Deutschland",
+        "Gemeinde Eppelborn",
+        "Eppelborn-Bubach-Calmesweiler"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "sources": [
+        "https://www.eppelborn.de/schloss-buseck/",
+        "https://www.eppelborn.de/gemeinde/",
+        "https://www.eppelborn.de/jean-lurcat-museum/",
+        "https://www.eppelborn.de/gemeinde/eppelborn/",
+        "https://commons.wikimedia.org/wiki/File:2020_08_Schloss_Buseck.jpg"
+      ],
+      "editorial_notes": "Eppelborn je obec v západní části Landkreis Neunkirchen v Saarlandu, tvořená osmi místními částmi: Bubach-Calmesweiler, Dirmingen, Eppelborn, Habach, Hierscheid, Humes, Macherbach a Wiesbach. Obec Eppelborn poprvé písemně zmíněna 1235; současná obec vznikla územní reformou 1.1.1974. Schloss Buseck v Bubach-Calmesweiler bylo postaveno roku 1735 jako správní sídlo panství Eppelborn-Calmesweiler a vdovské sídlo; nyní kulturní prostory a kavárna u rybníka. Jean-Lurçat-Museum v bývalé škole vystavuje přes 400 děl francouzského umělce; otevřeno 2002. Zelená krajina Illtalu, cyklotrasy a zahrady Finkenrech v Dirmingenu. Reprezentativní mapový bod Schloss Buseck: 49.41345, 6.94941, zoom 16. Hero fotografie: 2020 08 Schloss Buseck.jpg, autor Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
       "id": "de-erbach",
       "name": "Erbach",
       "country_code": "DE",
@@ -42557,6 +42911,57 @@
       "created_from": "seo_sequence_1804",
       "editorial_summary": "Eschborn, in the Main-Taunus district of Hesse beside Frankfurt, balances an old village core with a modern business skyline. Archaeological finds along the Westerbach point to settlement around 3,500 years ago; the place is first recorded as Aschebrunne on 12 June 770 in a deed involving Lorsch Abbey. The railway to Kronberg opened in 1874, Eschborn received town rights in 1970, and Niederhöchstadt joined in 1972. The historic Eschenplatz features half-timbered buildings and the city museum, while public art, Westerbach paths and the 76-hectare Arboretum Main-Taunus highlight its green cultural side.",
       "editorial_notes": "Eschborn city landing page in Main-Taunus-Kreis, Hesse, directly bordering Frankfurt. Map centre 50.1437,8.5688 zoom 17, focused on historic Eschenplatz, the Protestant church and city museum. Official city portrait records early archaeological finds, first mention as Aschebrunne in 770, railway opening in 1874, city status in 1970 and merger with Niederhöchstadt in 1972. Official museum page documents the 1989 glass-and-steel extension to the neighbouring half-timbered former inn Zur Krone, with medieval finds and the 1389 battle in its collection. Hero image: Eschenplatz 1 museum and registry office, Karsten Ratzke, Wikimedia Commons CC0 1.0. Global city destination."
+    },
+    {
+      "id": "de-eschwege",
+      "name": "Eschwege",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eschwege",
+      "source_file": "seo-pages/places/germany/eschwege.js",
+      "coordinates": {
+        "lat": 51.1881,
+        "lon": 10.0539
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eschwege",
+        "de": "Eschwege",
+        "en": "Eschwege",
+        "es": "Eschwege",
+        "fr": "Eschwege",
+        "it": "Eschwege",
+        "nl": "Eschwege"
+      },
+      "aliases": [
+        "Eschwege",
+        "Eschwege, Hessen",
+        "Eschwege, Germany",
+        "Eschwege, Werra-Meißner-Kreis"
+      ],
+      "sources": [
+        "https://www.naturparkfrauholle.land/tourismus/geschichte-erleben/burgen-schloesser/detail/eschwege",
+        "https://www.werratal-tourismus.de/de/eschwege-und-mehr/sehenswertes/fachwerkschaetze/landgrafenschloss.php",
+        "https://www.werratal.de/orte/eschwege/",
+        "https://www.eschwege.de/stadt/stadtportraet/feste-und-maerkte.php",
+        "https://commons.wikimedia.org/wiki/File:Eschwege_marktplatz.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Werra-Meißner-Kreis v severovýchodním Hesensku, městské centrum na řece Werra. Osada „eskinivvach“ (u jasanů a vody) podle regionálního turistického portálu vznikla v 6./7. století; královský dvůr je spojován s císařovnou Theophanu na konci 10. století; městská práva 1249. Historické centrum má více než 1000 hrázděných domů, místy řezbářsky zdobené trámy. Landgrafenschloss: hrad kolem 1385, rozšíření 1552 a renesanční štíty/turret 1581; Dietemann – figurka obchází hodinovou věž a troubí každou celou hodinu, v některých časech hraje Dietemannslied. Studna na nádvoří má reliéfy Frau Holle. Werratalsee nedaleko centra je rekreační jezero. Mapový bod tržiště/old town 51.1881,10.0539, zoom 16. Hero fotografie Eschwege marktplatz.jpg, autor 2micha, Wikimedia Commons, GFDL 1.2 or later; zobrazuje Marktplatz se starou radnicí a Nikolaiturm. Sources: Geo-Naturpark Frau-Holle-Land, Werratal Tourismus, Werratal.de, Stadt Eschwege, Wikimedia Commons."
     },
     {
       "id": "de-esslingen-am-neckar",
@@ -45005,6 +45410,67 @@
         "https://commons.wikimedia.org/wiki/File:Homberg_%28efze%29.jpg"
       ],
       "editorial_notes": "Historická Kreisstadt Schwalm-Eder-Kreis v severním Hesensku, pod zříceninou Hohenburg na čedičovém Schlossbergu, první písemná zmínka 1231. Staré tržiště má téměř souvislý soubor hrázděných domů, radnici a hostinec Krone; kostel St. Marien je místem Homberger Synode v říjnu 1526, která rozhodla o zavedení evangelické víry v Hesensku. Město prosperovalo z vlněného a soukenického obchodu, v třicetileté válce bylo silně poškozeno. Hohenburg má vyhlídkovou věž a 150 m hlubokou studnu vytesanou do čediče. Mapový bod 51.0336,9.4050; zoom 16. Hlavní fotografie Homberg (efze).jpg, autor Leeno-polo, Wikimedia Commons, CC BY-SA 4.0 (ověřeno na stránce souboru). Zdroje: městská historie, oficiální prohlídky a Hohenburg, Deutsche Fachwerkstraße, Wikimedia Commons."
+    },
+    {
+      "id": "de-homburg",
+      "name": "Homburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/homburg",
+      "source_file": "seo-pages/places/germany/homburg.js",
+      "coordinates": {
+        "lat": 49.3268,
+        "lon": 7.3383
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Homburg",
+        "de": "Homburg",
+        "en": "Homburg",
+        "es": "Homburg",
+        "fr": "Homburg",
+        "it": "Homburg",
+        "nl": "Homburg"
+      },
+      "aliases": [
+        "Homburg (Saar)",
+        "Homburg, Saarland, Germany",
+        "Homburg, Saarland, Deutschland",
+        "Kreisstadt Homburg",
+        "Homburg im Saarland"
+      ],
+      "created_from": "SEO_SEQUENCE item 1847; seven-language city landing page",
+      "sources": [
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/",
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/stadtgeschichte/stadtgeschichte/",
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/daten-und-fakten/",
+        "https://www.homburg.de/leben-in-homburg/touristisches/sehenswertes/festung-homburg/",
+        "https://commons.wikimedia.org/wiki/File:Festungsruine_Hohenburg.jpg"
+      ],
+      "official_sources": [
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/",
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/stadtgeschichte/stadtgeschichte/",
+        "https://www.homburg.de/leben-in-homburg/stadtportrait/daten-und-fakten/",
+        "https://www.homburg.de/leben-in-homburg/touristisches/sehenswertes/festung-homburg/"
+      ],
+      "editorial_summary": "Homburg, Kreisstadt des Saarpfalz-Kreises, verbindet die mittelalterliche Hohenburg und Vaubans Festungsgeschichte mit den Schlossberghöhlen aus Buntsandstein, dem römisch-keltischen Schwarzenacker sowie Universität und Universitätskliniken.",
+      "editorial_notes": "Samostatná městská destinace Homburg v Saarlandu (nikoli Bad Homburg vor der Höhe v Hesensku). Reprezentativní bod historického centra/Marktplatz 49.3268, 7.3383, zoom 16. Hohenburg byla ve 12. století sídlem hrabat; městská práva roku 1330. Nassau-Saarbrücken rozšířil hrad, za Ludvíka XIV. přestavba na citadelu dle Vaubana; opevnění strženo 1697 a 1714, ruiny odkrývány od 1981. Schlossberghöhlen jsou rozsáhlé podzemní prostory v červeném pískovci, město je označuje za největší barevné pískovcové jeskyně Evropy. Schwarzenacker uchovává římsko-keltské osídlení; Homburg je třetí největší město Saarlandu a centrum zdravotnictví a univerzitní medicíny. Hero foto: Festungsruine Hohenburg.jpg, Tom S.66, Wikimedia Commons, CC BY-SA 3.0.",
+      "source_notes": "Oficiální zdroje: Stadt Homburg – Stadtportrait, Stadtgeschichte, Daten und Fakten a Festung Homburg; fotografie: Tom S.66 / Wikimedia Commons, CC BY-SA 3.0."
     },
     {
       "id": "de-horb-am-neckar",
@@ -48944,6 +49410,57 @@
       ]
     },
     {
+      "id": "de-neunkirchen",
+      "name": "Neunkirchen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neunkirchen",
+      "source_file": "seo-pages/places/germany/neunkirchen.js",
+      "coordinates": {
+        "lat": 49.346154,
+        "lon": 7.17062
+      },
+      "parent_id": "de-saarland",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neunkirchen",
+        "de": "Neunkirchen",
+        "en": "Neunkirchen",
+        "es": "Neunkirchen",
+        "fr": "Neunkirchen",
+        "it": "Neunkirchen",
+        "nl": "Neunkirchen"
+      },
+      "aliases": [
+        "Neunkirchen (Saar)",
+        "Neunkirchen, Saarland, Germany",
+        "Neunkirchen, Saarland, Deutschland",
+        "Kreisstadt Neunkirchen"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "sources": [
+        "https://www.neunkirchen.de/leben-in-neunkirchen/unsere-stadt/stadtgeschichte/kurzueberblick",
+        "https://www.regionneunkirchen.de/attraktion/altes-huettenareal-neunkirchen-5ffd68d9cc",
+        "https://www.wegeundpunkte.de/wegpunkt_detail.php?wp_nr=280",
+        "https://commons.wikimedia.org/wiki/File:Neunkirchen_(Saar)_Altes_H%C3%BCttenareal_Gebl%C3%A4sehalle.JPG"
+      ],
+      "editorial_notes": "Neunkirchen je Kreisstadt Landkreis Neunkirchen, dříve významné hutní město na řece Blies v Saarlandu. První písemná zmínka 1281; první železárna založena 1593. Rodina Stummů ovlivnila rozvoj železáren a města. Poslední vysoká pec byla vyhasnuta 1982; bývalý areál byl přeměněn na Altes Hüttenareal (AHA), zhruba 40hektarovou industrální a kulturní krajinu s vysokými pecemi, Gebläsehalle, Wasserturm (dnes kino), Stummsche Reithalle, parkem a akcemi. Gruben- a Hüttenweg umožňují projít areál a jeho průmyslovou historii. Reprezentativní mapový bod AHA 49.346154,7.170620, zoom 16. Hero fotografie Gebläsehalle, autor atreyu, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Neunkirchen, Region Neunkirchen, Wege und Punkte, Wikimedia Commons."
+    },
+    {
       "id": "de-neustadt-an-der-aisch",
       "name": "Neustadt an der Aisch",
       "country_code": "DE",
@@ -50580,6 +51097,69 @@
       "editorial_notes": "Chiemgau alpine village in Landkreis Traunstein, Bavaria, Germany. First documented in 1160; name relates to forest clearing and settlement in a mountain corner. Local Schellunter playing-card legend links its allocation to Bavaria in 1806; King Maximilian II visit in 1858 marks tourism beginning. Parish St Pankratius mentioned 1393, current church consecrated 1913. Village centre representative coordinates 47.6769,12.4648; map zoom 16. Main image St Pankratius church, Wikimedia Commons file by Simon Scharfenberger, CC BY-SA 4.0."
     },
     {
+      "id": "de-remagen",
+      "name": "Remagen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/remagen",
+      "source_file": "seo-pages/places/germany/remagen.js",
+      "coordinates": {
+        "lat": 50.5788,
+        "lon": 7.227
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Remagen",
+        "de": "Remagen",
+        "en": "Remagen",
+        "es": "Remagen",
+        "fr": "Remagen",
+        "it": "Remagen",
+        "nl": "Remagen"
+      },
+      "aliases": [
+        "Remagen",
+        "Remagen am Rhein",
+        "Remagen, Rheinland-Pfalz, Germany",
+        "RIGOMAGUS",
+        "Ludendorffbrücke"
+      ],
+      "created_from": "SEO_SEQUENCE item 1858; seven-language city landing page",
+      "sources": [
+        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/stadtrundgang/",
+        "https://www.remagen.de/Tourismus-Veranstaltungen/Touristische-Highlights/Stadtrundgang/Remagen-Stadt/",
+        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/sehenswuerdigkeiten-in-remagen/apollinariskirche-remagen/",
+        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/sehenswuerdigkeiten-in-remagen/friedensmuseum-bruecke-von-remagen/",
+        "https://www.limesstrasse.de/deutsche-limes-strasse/limes-strasse/mitgliedsorte/remagen",
+        "https://commons.wikimedia.org/wiki/File:Apollinariskirche_Remagen_2019.jpg"
+      ],
+      "official_sources": [
+        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/stadtrundgang/",
+        "https://www.remagen.de/Tourismus-Veranstaltungen/Touristische-Highlights/Stadtrundgang/Remagen-Stadt/",
+        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/sehenswuerdigkeiten-in-remagen/apollinariskirche-remagen/",
+        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/sehenswuerdigkeiten-in-remagen/friedensmuseum-bruecke-von-remagen/",
+        "https://www.limesstrasse.de/deutsche-limes-strasse/limes-strasse/mitgliedsorte/remagen"
+      ],
+      "editorial_summary": "Remagen am Mittelrhein verbindet das römische Kastell Rigomagus und den UNESCO-geschützten Niedergermanischen Limes mit der neugotischen Apollinariskirche, der Geschichte der Ludendorffbrücke und dem Friedensmuseum in ihren erhaltenen Türmen.",
+      "editorial_notes": "Kreisstadt? Remagen is second-largest town in Landkreis Ahrweiler; located along Romantic Rhine in Rheinland-Pfalz. Repräsentativer Kartenpunkt 50.5788,7.2270, zoom 16 (Rheinpromenade/Altstadt). Roman Rigomagus fort (1st–4th century), section of Lower Germanic Limes included UNESCO World Heritage 2021; historic Dreieck area. Apollinariskirche built 1839–1857 to design by Cologne cathedral architect Ernst Friedrich Zwirner, Neo-Gothic pilgrimage church, frescoes by Nazarene painters, panoramic hilltop; Roman relic/bust in crypt. Ludendorffbrücke designed 1912, built 1916–1918, finished 1919; famous 7 March 1945 bridge crossing, collapse 17 March 1945; towers house Peace Museum since 1980. Rhine promenade cafes and views towards Siebengebirge; nearby Rolandsbogen vista and Arp Museum Bahnhof Rolandseck. Hero photo: Apollinariskirche Remagen 2019.jpg, Joschi71, Wikimedia Commons, CC BY-SA 4.0. Editorial sources: Remagen municipal visitor pages and history; Deutsche Limes-Straße; Rheinland-Pfalz tourism and UNESCO heritage info.",
+      "source_notes": "Stadt Remagen – official city tour, Roman museum, Apollinariskirche and Friedensmuseum pages; Deutsche Limes-Straße; Rheinland-Pfalz tourism; photo Joschi71 / Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
       "id": "de-residenz-ansbach",
       "name": "Residenz Ansbach",
       "country_code": "DE",
@@ -51212,6 +51792,172 @@
       ],
       "editorial_notes": "Obec a alpské turistické středisko v Chiemgauských Alpách, v širokém Miesenbachertalu. Ruhpoldingen poprvé písemně doloženo kolem 1193; Ruhpolding, Vachenau a Zell sloučeny do velké obce 1882. Farní kostel St. Georg stavěn od 1738, vysvěcen 1754, rokokový interiér a románská Madona z 12. století. St. Valentin v Zell má románské části a gotický chór s freskami; kaple a Totenbretter odrážejí místní tradice. Železnice z Traunsteinu od 1895. Biatlonová mezinárodní pověst od první světové soutěže v roce 1979, Chiemgau Arena. Mapový bod v centru Ruhpoldingu 47.7628, 12.6481, zoom 15. Hero: Pfarrkirche St. Georg, Flodur63, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Rathaus Ruhpolding, Ruhpolding Tourismus, Erzdiözese München und Freising, Commons.",
       "created_from": "SEO_SEQUENCE.md item 1209; seven-language city landing page"
+    },
+    {
+      "id": "de-saarbruecken",
+      "name": "Saarbrücken",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/saarbruecken",
+      "source_file": "seo-pages/places/germany/saarbruecken.js",
+      "coordinates": {
+        "lat": 49.2349,
+        "lon": 6.9967
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saarbrücken",
+        "de": "Saarbrücken",
+        "en": "Saarbrücken",
+        "es": "Saarbrücken",
+        "fr": "Saarbrücken",
+        "it": "Saarbrücken",
+        "nl": "Saarbrücken"
+      },
+      "aliases": [
+        "Saarbrücken",
+        "Sarrebruck",
+        "Saarbruecken",
+        "Saarbrücken, Saarland, Germany",
+        "Landeshauptstadt Saarbrücken"
+      ],
+      "created_from": "SEO_SEQUENCE item 1853; seven-language city landing page",
+      "sources": [
+        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken",
+        "https://tourismus.saarbruecken.de/en/discovering/top_sights",
+        "https://www.saarbruecken.de/im/kultur/stadtgeschichte/stengelarchitektur/stengel_werke_in_saarbruecken/saarbruecker_schloss",
+        "https://tourismus.saarbruecken.de/en/discovering/sights_alt/st_johanner_markt_st_johanner_market_square",
+        "https://www.saarbruecken.de/en/town_hall",
+        "https://commons.wikimedia.org/wiki/File:20200328_Rathaus_Saarbr%C3%BCcken.jpg"
+      ],
+      "official_sources": [
+        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken",
+        "https://tourismus.saarbruecken.de/en/discovering/top_sights",
+        "https://www.saarbruecken.de/im/kultur/stadtgeschichte/stengelarchitektur/stengel_werke_in_saarbruecken/saarbruecker_schloss",
+        "https://tourismus.saarbruecken.de/en/discovering/sights_alt/st_johanner_markt_st_johanner_market_square",
+        "https://www.saarbruecken.de/en/town_hall"
+      ],
+      "editorial_summary": "Saarbrücken, Landeshauptstadt des Saarlandes, verbindet das barocke Stengel-Ensemble mit Schloss, Ludwigskirche, St. Johanner Markt, Saarufer und deutsch-französischer Grenzstadtkultur.",
+      "editorial_notes": "Saarbrücken je hlavní a největší město Saarlandu, univerzitní a kulturní centrum na řece Saar, blízko francouzské hranice. První písemná zmínka o hradě „sarabruca“ roku 999 v listině Oty III.; moderní město vzniklo 1. 4. 1909 sloučením Saarbrückenu, St. Johannu a Malstatt-Burbachu. Barokní městský plán architekta Friedricha Joachima Stengela v 18. století propojuje Saarbrücker Schloss, Schlossplatz, Ludwigsplatz a Ludwigskirche, tvořící významný Place-Royale celek; kostel patří mezi nejvýznamnější protestantské barokní stavby Německa. St. Johanner Markt je historické srdce, pěší zóna od 1978, s barokní Stengelovou kašnou z 1759 a Fröschengasse. Rathaus St. Johann byl postaven 1897–1900 v novogotice architektem Georgem J. von Hauberrisserem, věž má 54 m a každodenní carillon. Zámek byl přestavěn v 18. století; po poškození a přestavbách dostal v roce 1989 moderní skleněno-ocelový střed od Gottfrieda Böhma. Město má přes tisíciletou historii, francouzský kulturní vliv, univerzitu a živou promenádu podél Saar. Reprezentativní mapový bod St. Johanner Markt/Rathaus St. Johann 49.2349,6.9967, zoom 16. Hero fotografie: 20200328 Rathaus Saarbrücken.jpg, Flocci Nivis, Wikimedia Commons, CC BY 4.0. Zdroje: oficiální Stadt Saarbrücken, Saarbrücken Tourismus, Germany Travel, Wikimedia Commons.",
+      "source_notes": "Oficiální zdroje: Saarbrücken Tourismus – Stadtportrait, Top Sights, St. Johanner Markt; Stadt Saarbrücken – Geschichte, Schloss, Rathaus; Germany Travel; foto Flocci Nivis / Wikimedia Commons, CC BY 4.0."
+    },
+    {
+      "id": "de-saarland",
+      "name": "Saarland",
+      "country_code": "DE",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/saarland",
+      "source_file": "seo-pages/places/germany/saarland.js",
+      "coordinates": {
+        "lat": 49.5077,
+        "lon": 6.5421
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saarland",
+        "de": "Saarland",
+        "en": "Saarland",
+        "es": "Sarre",
+        "fr": "Sarre",
+        "it": "Saarland",
+        "nl": "Saarland"
+      },
+      "aliases": [
+        "Saarland, Germany",
+        "Saarland, Deutschland",
+        "Sarre, Allemagne",
+        "Sarre, Alemania"
+      ],
+      "sources": [
+        "https://www.saarland.de/DE/land-leute/tourismus-freizeit",
+        "https://www.germany.travel/en/inspiring-germany/saarland.html",
+        "https://www.unesco.de/staette/voelklinger-huette/",
+        "https://www.urlaub.saarland/tipps-stories/unsere-reisetipps/6-highlights-im-saarland",
+        "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Saarschleife.jpg"
+      ],
+      "editorial_notes": "Německá spolková země v jihozápadní části Německa, sousedí s Francií a Lucemburskem; nejmenší německá země podle rozlohy. Saarland má složitou francouzsko-německou politickou historii, po druhé světové válce zvláštní status a začlenění do SRN v roce 1957. Völklinger Hütte je zachovalý železářský komplex z vrcholu průmyslové éry, první průmyslová památka UNESCO, zapsána 1994. Přírodní ikonou je Saarschleife u Mettlachu, výhled z Cloef a Baumwipfelpfad; lesy, Saar-Hunsrück-Steig, Bostalsee, římská Villa Borg. Mapový bod 49.5077,6.5421 u Saarschleife, zoom 9 jako široký regionální pohled. Hlavní foto: Aerial image of the Saarschleife.jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, licenční stránka https://creativecommons.org/licenses/by-sa/4.0/. Sources: Saarland official tourism, Germany Travel, Deutsche UNESCO-Kommission, Urlaub Saarland."
+    },
+    {
+      "id": "de-saarlouis",
+      "name": "Saarlouis",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/saarlouis",
+      "source_file": "seo-pages/places/germany/saarlouis.js",
+      "coordinates": {
+        "lat": 49.314863,
+        "lon": 6.744986
+      },
+      "parent_id": "de-saarland",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saarlouis",
+        "de": "Saarlouis",
+        "en": "Saarlouis",
+        "es": "Saarlouis",
+        "fr": "Saarlouis",
+        "it": "Saarlouis",
+        "nl": "Saarlouis"
+      },
+      "aliases": [
+        "Saarlouis, Saarland, Germany",
+        "Saarlouis, Saarland, Deutschland",
+        "Kreisstadt Saarlouis",
+        "Festungsstadt Saarlouis"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "sources": [
+        "https://www.saarlouis.de/leben-in-saarlouis/touristisches/sehenswurdigkeiten/",
+        "https://www.urlaub.saarland/attraktion/festung-saarlouis-9327847d6a",
+        "https://www.visitsaarland.co.uk/poi/detail/saarlouis-731ced4a46",
+        "https://www.saarlouis.de/leben-in-saarlouis/touristisches/naherholung/saaraltarm-mit-vaubaninsel/",
+        "https://commons.wikimedia.org/wiki/File:VaubanSaarlouis_1.jpg"
+      ],
+      "editorial_notes": "Saarlouis je Kreisstadt v Saarlandu, založená roku 1680 francouzským králem Ludvíkem XIV. jako pevnost na získaném území Lotrinska. Fortifikační plán připravili Thomas de Choisy a Sébastien Le Prestre de Vauban; šest bastionů utváří půdorys téměř pravidelného šestiúhelníku. Großer Markt byl Place d’Armes a přehlídkové a cvičištní náměstí. Dochované prvky: části hradeb a valů, kasematy z let 1824–1829, Kommandantur (1680–1683), Vaubaninsel / Contregarde Vauban, která chránila Schleusenbrücke, a stopa původních zdí v okružních ulicích. V 19. století ztratila pevnost vojenský význam a většina hradeb byla odstraněna. Vaubaninsel a Saaraltarm jsou dnes rekreační oblastí. Reprezentativní mapový bod: zachovaná pevnostní zeď 49.314863, 6.744986, zoom 16. Hero fotografie: VaubanSaarlouis 1.jpg, autor F. J. Reichert, Wikimedia Commons, CC BY-SA 3.0."
     },
     {
       "id": "de-schliersee",
@@ -52371,6 +53117,128 @@
       "editorial_notes": "Samostatná městská destinace Sonthofen, Kreisstadt Oberallgäu a nejjižnější město Německa, leží v horním Illertalu mezi Illerem a Ostrach. Město 21,641 obyvatel (2025), 17 částí, nadmořská výška sídel 730–1050 m. Farnost St. Michael sahá do 9. století, kostel ve starém jádru byl po škodách 1945 rekonstruován do 1954. Městský status 1963, Kreisstadt nového Landkreis Oberallgäu od 1972. Rathaus z 1985 čtvrtou radnicí v historii. AlpenStadtMuseum v historickém selském domě s jádrem ze 16. století, nové otevření 2023. Mapový bod historického centra u St. Michael 47.5110,10.2805 zoom 16. Hero fotografie SonthofenKirche.jpg, autor Lokilech, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Sonthofen official pages and Wikimedia Commons. Sedmijazyčná landing page, globální scope."
     },
     {
+      "id": "de-st-ingbert",
+      "name": "St. Ingbert",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/st-ingbert",
+      "source_file": "seo-pages/places/germany/st-ingbert.js",
+      "coordinates": {
+        "lat": 49.2765,
+        "lon": 7.1028
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Ingbert",
+        "de": "St. Ingbert",
+        "en": "St. Ingbert",
+        "es": "St. Ingbert",
+        "fr": "St. Ingbert",
+        "it": "St. Ingbert",
+        "nl": "St. Ingbert"
+      },
+      "aliases": [
+        "Sankt Ingbert",
+        "St. Ingbert, Saarland, Germany",
+        "St. Ingbert, Saarland, Deutschland",
+        "Mittelstadt St. Ingbert"
+      ],
+      "created_from": "SEO_SEQUENCE item 1848; seven-language city landing page",
+      "sources": [
+        "https://www.st-ingbert.de/wirtschaft-sankt-ingbert/standort/",
+        "https://www.st-ingbert.de/industrieweg/",
+        "https://www.st-ingbert.de/kultur-tourismus/freizeit-tourismus/ausflugsziele-sehenswertes/",
+        "https://www.saarpfalz-touristik.de/en/poi/detail/st.-ingbert-552d25bdd6",
+        "https://www.saarpfalz-touristik.de/en/poi/detail/st.-engelbert-church-st.-ingbert-fdb08b1f3b",
+        "https://commons.wikimedia.org/wiki/File:Alte_Schmelz_1,3,5,_St._Ingbert.jpg"
+      ],
+      "official_sources": [
+        "https://www.st-ingbert.de/wirtschaft-sankt-ingbert/standort/",
+        "https://www.st-ingbert.de/industrieweg/",
+        "https://www.st-ingbert.de/kultur-tourismus/freizeit-tourismus/ausflugsziele-sehenswertes/",
+        "https://www.saarpfalz-touristik.de/en/poi/detail/st.-ingbert-552d25bdd6",
+        "https://www.saarpfalz-touristik.de/en/poi/detail/st.-engelbert-church-st.-ingbert-fdb08b1f3b"
+      ],
+      "editorial_summary": "St. Ingbert verbindet die erhaltene Industrieanlage Alte Schmelz, Bergbau- und Eisenwerkgeschichte, kulturelle Angebote und bewaldete Landschaften innerhalb der Biosphäre Bliesgau.",
+      "editorial_notes": "St. Ingbert, fünftgrößte Stadt im Saarland, Kreisstadt im Saarpfalz-Kreis mit fünf Stadtteilen. Repräsentativer Map-Punkt Innenstadt/Kaiserstraße ca. 49.2765, 7.1028, zoom 16. Erste Eisenhütte Schmelz nahm 1733 Betrieb auf; danach Industrie, Drahtwerke und Steinkohlebergbau. Alte Schmelz ist denkmalgeschütztes Ensemble aus Produktions-/Verwaltungsgebäuden, mechanischer Werkstatt, Möllerhalle und früher Arbeitersiedlung, heute auch Kulturveranstaltungsort. Barocke St.-Engelbert-Kirche in Kaiserstraße aus 1755 mit 23-Glocken-Carillon, das werktags mittags Bergmannslied Glück auf spielt. Von 1816 bis 1920 gehörte St. Ingbert zum Königreich Bayern. Ganze Stadt in Biosphäre Bliesgau; über 50 Prozent der Fläche Wald. Highlights: Stiefeler Fels, Glashütter Weiher, Spellenstein-Menhir in Rentrisch, Industrieweg und historische Innenstadt. Hero-Bild Alte Schmelz 1,3,5: IGB-Saar, Wikimedia Commons, CC BY-SA 4.0.",
+      "source_notes": "Stadt St. Ingbert: Standort, Industrieweg und Ausflugsziele; Saarpfalz-Touristik: Stadtportrait, Engelbert-Kirche und Stadtrundgang; Foto IGB-Saar / Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-st-wendel",
+      "name": "St. Wendel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/st-wendel",
+      "source_file": "seo-pages/places/germany/st-wendel.js",
+      "coordinates": {
+        "lat": 49.4679,
+        "lon": 7.1708
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Wendel",
+        "de": "St. Wendel",
+        "en": "St. Wendel",
+        "es": "St. Wendel",
+        "fr": "St. Wendel",
+        "it": "St. Wendel",
+        "nl": "St. Wendel"
+      },
+      "aliases": [
+        "Sankt Wendel",
+        "St. Wendel, Saarland, Germany",
+        "St. Wendel, Saarland, Deutschland",
+        "Kreisstadt St. Wendel"
+      ],
+      "created_from": "SEO_SEQUENCE item 1850; seven-language city landing page",
+      "sources": [
+        "https://www.sankt-wendel.de/tourismus/sehenswertes/",
+        "https://www.sankt-wendel.de/buergerservice-rathaus/st-wendel/",
+        "https://www.sankt-wendel.de/wp-content/uploads/2024/07/Imagebroschuere_WND_NEU_Juli_2024_web-komprimiert.pdf",
+        "https://www.st-wendel-erleben.de/st-wendel-erleben/",
+        "https://commons.wikimedia.org/wiki/File:20210814_Wendalinusbasilika_St._Wendel.jpg"
+      ],
+      "official_sources": [
+        "https://www.sankt-wendel.de/tourismus/sehenswertes/",
+        "https://www.sankt-wendel.de/buergerservice-rathaus/st-wendel/",
+        "https://www.sankt-wendel.de/wp-content/uploads/2024/07/Imagebroschuere_WND_NEU_Juli_2024_web-komprimiert.pdf",
+        "https://www.st-wendel-erleben.de/st-wendel-erleben/"
+      ],
+      "editorial_summary": "St. Wendel verbindet gotickou Wendelinovu baziliku a poutní tradici s historickým tržištěm, muzeem a 17kilometrovou mezinárodní cestou soch.",
+      "editorial_notes": "St. Wendel, Kreisstadt Landkreis St. Wendel v severovýchodním Sársku, město pojmenované po svatém Wendelinovi, patronovi pastýřů. Reprezentativní mapový bod Wendelinusbasilika/Altstadt 49.4679, 7.1708, zoom 16. Wendelinusbasilika, pozdně gotický halový kostel ze 14.–15. století: chór vysvěcen 1360, věž dokončena kolem 1400, loď do poloviny 15. století; tumba sv. Wendelina kolem 1370; poutníci dodnes procházejí pod hrobem. Roku 1960 papež Jan XXIII. povýšil kostel na basilica minor. Historické centrum kolem Fruchtmarkt má restaurované měšťanské domy, starou radnici a Schloßplatz. Mia-Münster-Haus hostí městské muzeum a uměleckou sbírku. Straße der Skulpturen je mezinárodní 17km open-air galerie směrem k Bostalsee s přibližně 40 díly; vznikla z uměleckého sympozia 1971/72 a pokračuje ideou mírové a kulturní spolupráce. Wendelinuskapelle u pramene ve Wendelstalu byla postavena roku 1755. Hero foto: 20210814 Wendalinusbasilika St. Wendel.jpg, Flocci Nivis, Wikimedia Commons, CC BY 4.0.",
+      "source_notes": "Oficiální město St. Wendel: Sehenswürdigkeiten, městský profil a turistická brožura; St. Wendel Erleben; foto Flocci Nivis / Wikimedia Commons, CC BY 4.0."
+    },
+    {
       "id": "de-starnberg",
       "name": "Starnberg",
       "country_code": "DE",
@@ -52850,6 +53718,69 @@
         "https://commons.wikimedia.org/wiki/File:Tegernsee_from_above.jpg"
       ],
       "editorial_notes": "Samostatná přírodní destinace – jezero Tegernsee (nikoli již existující městská stránka Tegernsee). Alpské ledovcové jezero v Horním Bavorsku, přibližně 50 km jižně od Mnichova, 726 m n. m., rozloha cca 8,9 km², maximální hloubka 72,6 m, obvod cca 21 km. Břehy sdílí Gmund am Tegernsee, město Tegernsee, Rottach-Egern, Bad Wiessee a Kreuth. Ledovcová kotlina vznikla v poslední době ledové; jediným odtokem je Mangfall. Jezero má význam pro zásobování Mnichova vodou; kruhová kanalizace vybudovaná v 60. letech chrání kvalitu vody. Ringseeinsel na jižním břehu je neobydlená chráněná přírodní rezervace. Wallberg (1 722 m) poskytuje panoramatický pohled na jezero. Mapový bod střední jezerní oblasti 47.7200, 11.7450, zoom 12. Hero fotografie: Tegernsee from above.jpg, Fatemeh Deyhim, Wikimedia Commons, CC0 1.0. Zdroje: Tegernsee Tourismus (geografie, facts, swimming), Bayerische Schlösserverwaltung, Wikimedia Commons."
+    },
+    {
+      "id": "de-tholey",
+      "name": "Tholey",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tholey",
+      "source_file": "seo-pages/places/germany/tholey.js",
+      "coordinates": {
+        "lat": 49.4824,
+        "lon": 7.0367
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tholey",
+        "de": "Tholey",
+        "en": "Tholey",
+        "es": "Tholey",
+        "fr": "Tholey",
+        "it": "Tholey",
+        "nl": "Tholey"
+      },
+      "aliases": [
+        "Tholey, Saarland, Germany",
+        "Tholey, Saarland, Deutschland",
+        "Gemeinde Tholey",
+        "Benediktinerabtei Tholey",
+        "St. Mauritius Abbey Tholey"
+      ],
+      "created_from": "SEO_SEQUENCE item 1851; seven-language city landing page",
+      "sources": [
+        "https://www.tholey.de/sehenswertes/benediktinerabtei/",
+        "https://www.tholey.de/die-kirche/",
+        "https://www.tholey.de/ortsteile/tholey/",
+        "https://www.tholey.de/kultur-freizeit-tourismus/",
+        "https://www.tholey.de/sehenswertes/schaumberg/",
+        "https://commons.wikimedia.org/wiki/File:Tholey,_Benediktinerabtei_2025.jpg"
+      ],
+      "official_sources": [
+        "https://www.tholey.de/sehenswertes/benediktinerabtei/",
+        "https://www.tholey.de/die-kirche/",
+        "https://www.tholey.de/ortsteile/tholey/",
+        "https://www.tholey.de/kultur-freizeit-tourismus/",
+        "https://www.tholey.de/sehenswertes/schaumberg/"
+      ],
+      "editorial_summary": "Tholey verbindet eines der ältesten Klosterorte Deutschlands mit einer frühgotischen Abteikirche, neuen Glasfenstern von Mahbuba Maqsoodi und Gerhard Richter sowie dem Aussichtsturm auf dem Schaumberg.",
+      "editorial_notes": "Samostatná městská destinace Tholey, správní sídlo stejnojmenné obce v Landkreis St. Wendel, Saarland. Reprezentativní mapový bod Benediktinerabtei St. Mauritius/Ortskern 49.4824, 7.0367, zoom 16. Na místě opatství byla ve 3. století římská lázeňská stavba; franský diakon Adalgisel Grimo na jejích základech postavil kostel a roku 634 jej daroval biskupovi ve Verdunu. Benediktinské mnišství pravděpodobně od 8. století. Současný raně gotický kostel stavěn od 1260, dokončen kolem 1302; zrušen během revolučního období, znovu obnoven 1949. Renovace 2008–2020. V roce 2020 bylo nově vytvořeno 37 oken: 34 návrhů Mahbuby Maqsoodi, tři chórová okna Gerharda Richtera. Schaumberg vysoký 569 m, keltské opevněné útočiště, dnes rozhledna 37,5 m a 360° panorama Sárska. Hero foto: Tholey, Benediktinerabtei 2025.jpg, Cayambe, Wikimedia Commons, CC BY 4.0, 6290×4059. Zdroje: Gemeinde Tholey – Benediktinerabtei, Kirche, Ortsteil Tholey, Schaumberg, Kultur/Freizeit; Wikimedia Commons.",
+      "source_notes": "Oficiální zdroje: Gemeinde Tholey – Benediktinerabtei, Kirche, Ortsteil Tholey, Schaumberg a Kultur/Freizeit; fotografie Cayambe / Wikimedia Commons, CC BY 4.0."
     },
     {
       "id": "de-tirschenreuth",
@@ -53444,6 +54375,71 @@
       "editorial_notes": "Samostatná městská destinace na soutoku Vilsu, Wolfachu a Dunaje. Vilusa je poprvé písemně doložena roku 776 při darování klášteru Mondsee; městská práva 1206. Historické jádro leží na výběžku mezi Dunajem a Vilsou; Stadtplatz, Stadtturm, kostel St. Johannes, staré říční uličky, bývalé Mauthaus a opatství Schweiklberg s dvojicí věží jsou hlavními motivy. Velký požár 1794 a následná obnova v Inn-Salzach stylu. Reprezentativní bod 48.6344,13.1856, zoom 16. Hlavní foto Stadtplatz von Vilshofen an der Donau - 2014.jpg, High Contrast, Wikimedia Commons, CC BY 3.0 DE. Zdroje: městský oficiální portál, jubilejní brožura 1250 let, Ostbayern Tourismus."
     },
     {
+      "id": "de-voelklingen",
+      "name": "Völklingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/voelklingen",
+      "source_file": "seo-pages/places/germany/voelklingen.js",
+      "coordinates": {
+        "lat": 49.2472,
+        "lon": 6.8439
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Völklingen",
+        "de": "Völklingen",
+        "en": "Völklingen",
+        "es": "Völklingen",
+        "fr": "Völklingen",
+        "it": "Völklingen",
+        "nl": "Völklingen"
+      },
+      "aliases": [
+        "Völklingen",
+        "Voelklingen",
+        "Völklingen, Saarland, Germany",
+        "Weltkulturerbe Völklinger Hütte",
+        "Völklinger Hütte"
+      ],
+      "created_from": "SEO_SEQUENCE item 1854; seven-language city landing page",
+      "sources": [
+        "https://www.voelklingen.de/voelklingen/stadtportrait-statistik-geschichte/",
+        "https://www.voelklingen.de/voelklingen/stadtteile/",
+        "https://www.voelklingen.de/tourismus/weltkulturerbe-voelklinger-huette",
+        "https://www.voelklingen.de/tourismus/sehenswuerdigkeiten/",
+        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken_region/towns/voelklingen",
+        "https://whc.unesco.org/en/list/687",
+        "https://commons.wikimedia.org/wiki/File:Voelklinger_Huette-aussen-02-2013-gje.jpg"
+      ],
+      "official_sources": [
+        "https://www.voelklingen.de/voelklingen/stadtportrait-statistik-geschichte/",
+        "https://www.voelklingen.de/voelklingen/stadtteile/",
+        "https://www.voelklingen.de/tourismus/weltkulturerbe-voelklinger-huette",
+        "https://www.voelklingen.de/tourismus/sehenswuerdigkeiten/",
+        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken_region/towns/voelklingen",
+        "https://whc.unesco.org/en/list/687"
+      ],
+      "editorial_summary": "Völklingen, saarländische Industriestadt an der Saar, erzählt seine Geschichte vom fränkischen Königshof über den Aufstieg der Röchling-Eisenhütte bis zum UNESCO-Welterbe Völklinger Hütte, ergänzt durch historische Kirchen, Rathaus und bewaldete Umgebung.",
+      "editorial_notes": "Völklingen, viertgrößte Stadt Saarlands (über 40.000 Einwohner), gehört zum Regionalverband Saarbrücken; über die Hälfte der 67,1 km² Stadtfläche ist bewaldet. Name erstmals in Urkunde 27.10.822 als Fulcolingas; damals Königshof und Verwaltungszentrum. Eisenhütte gegründet 1873 durch Julius Buch; entscheidender Aufstieg nach Übernahme durch Röchling 1881. In Spitzenzeiten bis 17.000 Beschäftigte, Hütte prägte städtische Sozial- und Wirtschaftsstruktur. Letzter Hochofen stillgelegt 1986; UNESCO-Welterbe seit 1994, als erste industrielle Stätte aus dem Zeitalter der Industrialisierung auf UNESCO-Liste und einzigartig vollständig erhaltenes integriertes Roheisenwerk. Besucher können mehr als 7 km markierte Wege durch Anlage erkunden; Gichtbühne 27 m, Aussicht über Hochofengruppe, Gebläsehalle und Förderanlagen; Ausstellungen, Konzerte und Events. Stadtmitte: Altes Rathaus, St. Eligius, neobarocke Versöhnungskirche, Gründerzeithäuser; sechs Hauptsehenswürdigkeiten nahtlos propojené Stelenrundwegem. Hugenottenweg, přes 200 km značených tras a přes 57% lesní plochy. Mapový bod reprezentativního areálu UNESCO Völklinger Hütte 49.2472,6.8439 zoom 16. Hero photo: Voelklinger Huette-aussen-02-2013-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Völklingen (historie, části, turistické památky, Weltkulturerbe), Saarbrücken Tourismus, UNESCO World Heritage Centre.",
+      "source_notes": "Oficiální Stadt Völklingen – Stadtportrait, Stadtteile, Weltkulturerbe, Sehenswürdigkeiten; Saarbrücken Tourismus; UNESCO World Heritage Centre; foto Gerd Eichmann / Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
       "id": "de-volkach",
       "name": "Volkach",
       "country_code": "DE",
@@ -53495,6 +54491,57 @@
         "https://commons.wikimedia.org/wiki/File:Volkach-06-Marktplatz-2007-gje.jpg"
       ],
       "editorial_notes": "Volkach, Stadt im Landkreis Kitzingen in Unterfranken, historisches Zentrum der fränkischen Weinregion Mainschleife. Erster urkundlicher Nachweis 906, 1258 als Stadt erwähnt; 1406 Marktrecht, 1432 Blutgerichtsbarkeit. Historisches Rathaus am Marktplatz 1544 errichtet, Renaissancegiebel und Fachwerk-Verkünd-Erker; Marktbrunnen mittelalterliche Wurzeln, heutige Madonnenfigur um 1720. Volkacher Salbuch von Niklas Brobst 1504, reich illustrierte Rechts- und Alltagschronik. Wallfahrtskirche Maria im Weingarten erstmals 1158 erwähnt; berühmte Rosenkranzmadonna Tilman Riemenschneider 1524. Main loop vineyard landscape, historic old town and wine heritage. Representative historic center coordinates near Rathaus/Marktplatz 49.8657,10.2257 zoom 17. Hero photo Volkach-06-Marktplatz-2007-gje.jpg by Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Volkach Stadtbummel and ISEK chronology; FrankenTourismus Volkach; Museum Barockscheune history; official Volkach Maria im Weingarten page; Commons image page."
+    },
+    {
+      "id": "de-wadern",
+      "name": "Wadern",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wadern",
+      "source_file": "seo-pages/places/germany/wadern.js",
+      "coordinates": {
+        "lat": 49.54102,
+        "lon": 6.88893
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wadern",
+        "de": "Wadern",
+        "en": "Wadern",
+        "es": "Wadern",
+        "fr": "Wadern",
+        "it": "Wadern",
+        "nl": "Wadern"
+      },
+      "aliases": [
+        "Wadern, Saarland, Germany",
+        "Wadern, Saarland, Deutschland",
+        "Wadern, Merzig-Wadern"
+      ],
+      "sources": [
+        "https://ssl.wadern.de/service-rathaus/unsere-stadt/stadtgeschichte",
+        "https://ssl.wadern.de/wadern",
+        "https://www.burgdagstuhl.de/ruins-of-dagstuhl",
+        "https://www.schlossdagstuhl.de/",
+        "https://www.stadtmuseum-wadern.de/museumsgeschichte",
+        "https://commons.wikimedia.org/wiki/File:Burg_Dagstuhl_Saarland_bei_Wadern.JPG"
+      ],
+      "editorial_notes": "Wadern, město v Landkreis Merzig-Wadern na úpatí Schwarzwälder Hochwald v přírodním parku Saar-Hunsrück. První písemná zmínka o Wadern kolem roku 950; regionální osídlení sahá ke keltským Treverům, Římanům a Frankům. Hlavní historickou dominantou je Burgruine Dagstuhl, založená kolem 1270 rytířem Boemundem von Saarbrücken, písemně poprvé zmíněná 1290; horská pevnost s předhradím, příkopy, valy a bastiony má přes 300 m. Pod ní nechal hrabě Joseph Anton von Öttingen-Sötern v letech 1760–1762 vybudovat barokní Schloss Dagstuhl, dnes mezinárodní centrum informatiky; návštěvníkům je přístupná kaple a zahrada, ne celé výzkumné sídlo. V roce 1764 získalo Wadern tržiště a tržní právo, městská práva až 1978. Öttinger Schlösschen sloužilo jako městské muzeum; dočasný muzeální prostor je nyní v Posthaus Klauck, sousedící s Allerheiligenkirche. Další výletní body: Noswendeler See, Hochwaldalm Wadrill, Schloss Münchweiler, pěší a cyklistické trasy. Mapový bod reprezentativního centra Wadern 49.54102,6.88893, zoom 15. Hero: Burg Dagstuhl Saarland bei Wadern.JPG, L.Sieht, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Wadern official history and community profile, Burgruine Dagstuhl official, Schloss Dagstuhl official, Stadtmuseum Wadern, Wikimedia Commons."
     },
     {
       "id": "de-waiblingen",
@@ -54429,6 +55476,55 @@
         "https://commons.wikimedia.org/wiki/File:Wieskirche_Steingaden.jpg"
       ],
       "editorial_notes": "Rokoková poutní kostelní památka v obci Wies u Steingadenu, Horní Bavorsko, zapsaná UNESCO 1983. Poutní příběh od 1738 po údajném zázraku se sochou Bičovaného Krista; stavba 1745–1754 podle Dominika Zimmermanna, freska Johanna Baptista Zimmermanna, významný příklad bavorského rokoka. Bod 47.6817,10.8985, zoom 16. Hero fotografie ověřit licence před CI. Zdroje UNESCO, Wieskirche official, Steingaden tourism."
+    },
+    {
+      "id": "de-witzenhausen",
+      "name": "Witzenhausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/witzenhausen",
+      "source_file": "seo-pages/places/germany/witzenhausen.js",
+      "coordinates": {
+        "lat": 51.3419,
+        "lon": 9.8554
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Witzenhausen",
+        "de": "Witzenhausen",
+        "en": "Witzenhausen",
+        "es": "Witzenhausen",
+        "fr": "Witzenhausen",
+        "it": "Witzenhausen",
+        "nl": "Witzenhausen"
+      },
+      "aliases": [
+        "Witzenhausen, Hessen",
+        "Witzenhausen, Germany",
+        "Witzenhausen, Werra-Meißner-Kreis"
+      ],
+      "sources": [
+        "https://www.friedland-tourismus.de/umgebung/witzenhausen/",
+        "https://www.werratal-tourismus.de/de/eschwege-und-mehr/umgebung/witzenhausen.php",
+        "https://www.naturparkfrauholle.land/tourismus/geschichte-erleben/detail/witzenhausen",
+        "https://www.corvinushaus.de/orte/liebfrauenkirche-zu-witzenhausen"
+      ],
+      "editorial_notes": "Samostatná městská destinace, druhé největší město Werra-Meißner-Kreis v severním Hesensku, v údolí Werra. Městská práva 1225. Historické centrum s hrázděnými domy, renesanční radnicí, Liebfrauenkirche (gotická trojlodní halová stavba kolem 1250), zbytky středověké městské hradby a Diebesturm (letní vyhlídková věž). Okolí je jednou z největších evropských oblastí pěstování třešní; jarní květ a letní Kesperkirmes. Univerzitní tradice: Fachbereich Ökologische Agrarwissenschaften Universität Kassel, tropický skleník v bývalém Wilhelmitenkloster a etnologické muzeum. Jacob Grimm byl přijat ve Witzenhausenu po útěku z Hannoveru v roce 1837 jako jeden z Göttinger Sieben. Reprezentativní mapový bod historického centra/Marktplatz 51.3419,9.8554, zoom 16. Hero fotografie vynechána, protože nebyla ověřena konkrétní reuse licence pro vhodný charakteristický obrázek. Zdroje: Friedland Tourismus, Werratal Tourismus, Geo-Naturpark Frau-Holle-Land, evangelická farnost Witzenhausen."
     },
     {
       "id": "de-wuerzburg",
@@ -65053,1051 +66149,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-eschwege",
-      "name": "Eschwege",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/eschwege",
-      "source_file": "seo-pages/places/germany/eschwege.js",
-      "coordinates": {
-        "lat": 51.1881,
-        "lon": 10.0539
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Eschwege",
-        "de": "Eschwege",
-        "en": "Eschwege",
-        "es": "Eschwege",
-        "fr": "Eschwege",
-        "it": "Eschwege",
-        "nl": "Eschwege"
-      },
-      "aliases": [
-        "Eschwege",
-        "Eschwege, Hessen",
-        "Eschwege, Germany",
-        "Eschwege, Werra-Meißner-Kreis"
-      ],
-      "sources": [
-        "https://www.naturparkfrauholle.land/tourismus/geschichte-erleben/burgen-schloesser/detail/eschwege",
-        "https://www.werratal-tourismus.de/de/eschwege-und-mehr/sehenswertes/fachwerkschaetze/landgrafenschloss.php",
-        "https://www.werratal.de/orte/eschwege/",
-        "https://www.eschwege.de/stadt/stadtportraet/feste-und-maerkte.php",
-        "https://commons.wikimedia.org/wiki/File:Eschwege_marktplatz.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace, Kreisstadt Werra-Meißner-Kreis v severovýchodním Hesensku, městské centrum na řece Werra. Osada „eskinivvach“ (u jasanů a vody) podle regionálního turistického portálu vznikla v 6./7. století; královský dvůr je spojován s císařovnou Theophanu na konci 10. století; městská práva 1249. Historické centrum má více než 1000 hrázděných domů, místy řezbářsky zdobené trámy. Landgrafenschloss: hrad kolem 1385, rozšíření 1552 a renesanční štíty/turret 1581; Dietemann – figurka obchází hodinovou věž a troubí každou celou hodinu, v některých časech hraje Dietemannslied. Studna na nádvoří má reliéfy Frau Holle. Werratalsee nedaleko centra je rekreační jezero. Mapový bod tržiště/old town 51.1881,10.0539, zoom 16. Hero fotografie Eschwege marktplatz.jpg, autor 2micha, Wikimedia Commons, GFDL 1.2 or later; zobrazuje Marktplatz se starou radnicí a Nikolaiturm. Sources: Geo-Naturpark Frau-Holle-Land, Werratal Tourismus, Werratal.de, Stadt Eschwege, Wikimedia Commons."
-    },
-    {
-      "id": "de-witzenhausen",
-      "name": "Witzenhausen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/witzenhausen",
-      "source_file": "seo-pages/places/germany/witzenhausen.js",
-      "coordinates": {
-        "lat": 51.3419,
-        "lon": 9.8554
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Witzenhausen",
-        "de": "Witzenhausen",
-        "en": "Witzenhausen",
-        "es": "Witzenhausen",
-        "fr": "Witzenhausen",
-        "it": "Witzenhausen",
-        "nl": "Witzenhausen"
-      },
-      "aliases": [
-        "Witzenhausen, Hessen",
-        "Witzenhausen, Germany",
-        "Witzenhausen, Werra-Meißner-Kreis"
-      ],
-      "sources": [
-        "https://www.friedland-tourismus.de/umgebung/witzenhausen/",
-        "https://www.werratal-tourismus.de/de/eschwege-und-mehr/umgebung/witzenhausen.php",
-        "https://www.naturparkfrauholle.land/tourismus/geschichte-erleben/detail/witzenhausen",
-        "https://www.corvinushaus.de/orte/liebfrauenkirche-zu-witzenhausen"
-      ],
-      "editorial_notes": "Samostatná městská destinace, druhé největší město Werra-Meißner-Kreis v severním Hesensku, v údolí Werra. Městská práva 1225. Historické centrum s hrázděnými domy, renesanční radnicí, Liebfrauenkirche (gotická trojlodní halová stavba kolem 1250), zbytky středověké městské hradby a Diebesturm (letní vyhlídková věž). Okolí je jednou z největších evropských oblastí pěstování třešní; jarní květ a letní Kesperkirmes. Univerzitní tradice: Fachbereich Ökologische Agrarwissenschaften Universität Kassel, tropický skleník v bývalém Wilhelmitenkloster a etnologické muzeum. Jacob Grimm byl přijat ve Witzenhausenu po útěku z Hannoveru v roce 1837 jako jeden z Göttinger Sieben. Reprezentativní mapový bod historického centra/Marktplatz 51.3419,9.8554, zoom 16. Hero fotografie vynechána, protože nebyla ověřena konkrétní reuse licence pro vhodný charakteristický obrázek. Zdroje: Friedland Tourismus, Werratal Tourismus, Geo-Naturpark Frau-Holle-Land, evangelická farnost Witzenhausen."
-    },
-    {
-      "id": "de-saarland",
-      "name": "Saarland",
-      "country_code": "DE",
-      "type": "region",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/saarland",
-      "source_file": "seo-pages/places/germany/saarland.js",
-      "coordinates": {
-        "lat": 49.5077,
-        "lon": 6.5421
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Saarland",
-        "de": "Saarland",
-        "en": "Saarland",
-        "es": "Sarre",
-        "fr": "Sarre",
-        "it": "Saarland",
-        "nl": "Saarland"
-      },
-      "aliases": [
-        "Saarland, Germany",
-        "Saarland, Deutschland",
-        "Sarre, Allemagne",
-        "Sarre, Alemania"
-      ],
-      "sources": [
-        "https://www.saarland.de/DE/land-leute/tourismus-freizeit",
-        "https://www.germany.travel/en/inspiring-germany/saarland.html",
-        "https://www.unesco.de/staette/voelklinger-huette/",
-        "https://www.urlaub.saarland/tipps-stories/unsere-reisetipps/6-highlights-im-saarland",
-        "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Saarschleife.jpg"
-      ],
-      "editorial_notes": "Německá spolková země v jihozápadní části Německa, sousedí s Francií a Lucemburskem; nejmenší německá země podle rozlohy. Saarland má složitou francouzsko-německou politickou historii, po druhé světové válce zvláštní status a začlenění do SRN v roce 1957. Völklinger Hütte je zachovalý železářský komplex z vrcholu průmyslové éry, první průmyslová památka UNESCO, zapsána 1994. Přírodní ikonou je Saarschleife u Mettlachu, výhled z Cloef a Baumwipfelpfad; lesy, Saar-Hunsrück-Steig, Bostalsee, římská Villa Borg. Mapový bod 49.5077,6.5421 u Saarschleife, zoom 9 jako široký regionální pohled. Hlavní foto: Aerial image of the Saarschleife.jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, licenční stránka https://creativecommons.org/licenses/by-sa/4.0/. Sources: Saarland official tourism, Germany Travel, Deutsche UNESCO-Kommission, Urlaub Saarland."
-    },
-    {
-      "id": "de-wadern",
-      "name": "Wadern",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/wadern",
-      "source_file": "seo-pages/places/germany/wadern.js",
-      "coordinates": {
-        "lat": 49.54102,
-        "lon": 6.88893
-      },
-      "parent_id": "de-saarland",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wadern",
-        "de": "Wadern",
-        "en": "Wadern",
-        "es": "Wadern",
-        "fr": "Wadern",
-        "it": "Wadern",
-        "nl": "Wadern"
-      },
-      "aliases": [
-        "Wadern, Saarland, Germany",
-        "Wadern, Saarland, Deutschland",
-        "Wadern, Merzig-Wadern"
-      ],
-      "sources": [
-        "https://ssl.wadern.de/service-rathaus/unsere-stadt/stadtgeschichte",
-        "https://ssl.wadern.de/wadern",
-        "https://www.burgdagstuhl.de/ruins-of-dagstuhl",
-        "https://www.schlossdagstuhl.de/",
-        "https://www.stadtmuseum-wadern.de/museumsgeschichte",
-        "https://commons.wikimedia.org/wiki/File:Burg_Dagstuhl_Saarland_bei_Wadern.JPG"
-      ],
-      "editorial_notes": "Wadern, město v Landkreis Merzig-Wadern na úpatí Schwarzwälder Hochwald v přírodním parku Saar-Hunsrück. První písemná zmínka o Wadern kolem roku 950; regionální osídlení sahá ke keltským Treverům, Římanům a Frankům. Hlavní historickou dominantou je Burgruine Dagstuhl, založená kolem 1270 rytířem Boemundem von Saarbrücken, písemně poprvé zmíněná 1290; horská pevnost s předhradím, příkopy, valy a bastiony má přes 300 m. Pod ní nechal hrabě Joseph Anton von Öttingen-Sötern v letech 1760–1762 vybudovat barokní Schloss Dagstuhl, dnes mezinárodní centrum informatiky; návštěvníkům je přístupná kaple a zahrada, ne celé výzkumné sídlo. V roce 1764 získalo Wadern tržiště a tržní právo, městská práva až 1978. Öttinger Schlösschen sloužilo jako městské muzeum; dočasný muzeální prostor je nyní v Posthaus Klauck, sousedící s Allerheiligenkirche. Další výletní body: Noswendeler See, Hochwaldalm Wadrill, Schloss Münchweiler, pěší a cyklistické trasy. Mapový bod reprezentativního centra Wadern 49.54102,6.88893, zoom 15. Hero: Burg Dagstuhl Saarland bei Wadern.JPG, L.Sieht, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Wadern official history and community profile, Burgruine Dagstuhl official, Schloss Dagstuhl official, Stadtmuseum Wadern, Wikimedia Commons."
-    },
-    {
-      "id": "de-neunkirchen",
-      "name": "Neunkirchen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/neunkirchen",
-      "source_file": "seo-pages/places/germany/neunkirchen.js",
-      "coordinates": {
-        "lat": 49.346154,
-        "lon": 7.17062
-      },
-      "parent_id": "de-saarland",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neunkirchen",
-        "de": "Neunkirchen",
-        "en": "Neunkirchen",
-        "es": "Neunkirchen",
-        "fr": "Neunkirchen",
-        "it": "Neunkirchen",
-        "nl": "Neunkirchen"
-      },
-      "aliases": [
-        "Neunkirchen (Saar)",
-        "Neunkirchen, Saarland, Germany",
-        "Neunkirchen, Saarland, Deutschland",
-        "Kreisstadt Neunkirchen"
-      ],
-      "discovery_scope": "global",
-      "created_from": "seo_sequence",
-      "sources": [
-        "https://www.neunkirchen.de/leben-in-neunkirchen/unsere-stadt/stadtgeschichte/kurzueberblick",
-        "https://www.regionneunkirchen.de/attraktion/altes-huettenareal-neunkirchen-5ffd68d9cc",
-        "https://www.wegeundpunkte.de/wegpunkt_detail.php?wp_nr=280",
-        "https://commons.wikimedia.org/wiki/File:Neunkirchen_(Saar)_Altes_H%C3%BCttenareal_Gebl%C3%A4sehalle.JPG"
-      ],
-      "editorial_notes": "Neunkirchen je Kreisstadt Landkreis Neunkirchen, dříve významné hutní město na řece Blies v Saarlandu. První písemná zmínka 1281; první železárna založena 1593. Rodina Stummů ovlivnila rozvoj železáren a města. Poslední vysoká pec byla vyhasnuta 1982; bývalý areál byl přeměněn na Altes Hüttenareal (AHA), zhruba 40hektarovou industrální a kulturní krajinu s vysokými pecemi, Gebläsehalle, Wasserturm (dnes kino), Stummsche Reithalle, parkem a akcemi. Gruben- a Hüttenweg umožňují projít areál a jeho průmyslovou historii. Reprezentativní mapový bod AHA 49.346154,7.170620, zoom 16. Hero fotografie Gebläsehalle, autor atreyu, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Neunkirchen, Region Neunkirchen, Wege und Punkte, Wikimedia Commons."
-    },
-    {
-      "id": "de-eppelborn",
-      "name": "Eppelborn",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/eppelborn",
-      "source_file": "seo-pages/places/germany/eppelborn.js",
-      "coordinates": {
-        "lat": 49.41345,
-        "lon": 6.94941
-      },
-      "parent_id": "de-saarland",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Eppelborn",
-        "de": "Eppelborn",
-        "en": "Eppelborn",
-        "es": "Eppelborn",
-        "fr": "Eppelborn",
-        "it": "Eppelborn",
-        "nl": "Eppelborn"
-      },
-      "aliases": [
-        "Eppelborn, Saarland, Germany",
-        "Eppelborn, Saarland, Deutschland",
-        "Gemeinde Eppelborn",
-        "Eppelborn-Bubach-Calmesweiler"
-      ],
-      "discovery_scope": "global",
-      "created_from": "seo_sequence",
-      "sources": [
-        "https://www.eppelborn.de/schloss-buseck/",
-        "https://www.eppelborn.de/gemeinde/",
-        "https://www.eppelborn.de/jean-lurcat-museum/",
-        "https://www.eppelborn.de/gemeinde/eppelborn/",
-        "https://commons.wikimedia.org/wiki/File:2020_08_Schloss_Buseck.jpg"
-      ],
-      "editorial_notes": "Eppelborn je obec v západní části Landkreis Neunkirchen v Saarlandu, tvořená osmi místními částmi: Bubach-Calmesweiler, Dirmingen, Eppelborn, Habach, Hierscheid, Humes, Macherbach a Wiesbach. Obec Eppelborn poprvé písemně zmíněna 1235; současná obec vznikla územní reformou 1.1.1974. Schloss Buseck v Bubach-Calmesweiler bylo postaveno roku 1735 jako správní sídlo panství Eppelborn-Calmesweiler a vdovské sídlo; nyní kulturní prostory a kavárna u rybníka. Jean-Lurçat-Museum v bývalé škole vystavuje přes 400 děl francouzského umělce; otevřeno 2002. Zelená krajina Illtalu, cyklotrasy a zahrady Finkenrech v Dirmingenu. Reprezentativní mapový bod Schloss Buseck: 49.41345, 6.94941, zoom 16. Hero fotografie: 2020 08 Schloss Buseck.jpg, autor Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0."
-    },
-    {
-      "id": "de-saarlouis",
-      "name": "Saarlouis",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/saarlouis",
-      "source_file": "seo-pages/places/germany/saarlouis.js",
-      "coordinates": {
-        "lat": 49.314863,
-        "lon": 6.744986
-      },
-      "parent_id": "de-saarland",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Saarlouis",
-        "de": "Saarlouis",
-        "en": "Saarlouis",
-        "es": "Saarlouis",
-        "fr": "Saarlouis",
-        "it": "Saarlouis",
-        "nl": "Saarlouis"
-      },
-      "aliases": [
-        "Saarlouis, Saarland, Germany",
-        "Saarlouis, Saarland, Deutschland",
-        "Kreisstadt Saarlouis",
-        "Festungsstadt Saarlouis"
-      ],
-      "discovery_scope": "global",
-      "created_from": "seo_sequence",
-      "sources": [
-        "https://www.saarlouis.de/leben-in-saarlouis/touristisches/sehenswurdigkeiten/",
-        "https://www.urlaub.saarland/attraktion/festung-saarlouis-9327847d6a",
-        "https://www.visitsaarland.co.uk/poi/detail/saarlouis-731ced4a46",
-        "https://www.saarlouis.de/leben-in-saarlouis/touristisches/naherholung/saaraltarm-mit-vaubaninsel/",
-        "https://commons.wikimedia.org/wiki/File:VaubanSaarlouis_1.jpg"
-      ],
-      "editorial_notes": "Saarlouis je Kreisstadt v Saarlandu, založená roku 1680 francouzským králem Ludvíkem XIV. jako pevnost na získaném území Lotrinska. Fortifikační plán připravili Thomas de Choisy a Sébastien Le Prestre de Vauban; šest bastionů utváří půdorys téměř pravidelného šestiúhelníku. Großer Markt byl Place d’Armes a přehlídkové a cvičištní náměstí. Dochované prvky: části hradeb a valů, kasematy z let 1824–1829, Kommandantur (1680–1683), Vaubaninsel / Contregarde Vauban, která chránila Schleusenbrücke, a stopa původních zdí v okružních ulicích. V 19. století ztratila pevnost vojenský význam a většina hradeb byla odstraněna. Vaubaninsel a Saaraltarm jsou dnes rekreační oblastí. Reprezentativní mapový bod: zachovaná pevnostní zeď 49.314863, 6.744986, zoom 16. Hero fotografie: VaubanSaarlouis 1.jpg, autor F. J. Reichert, Wikimedia Commons, CC BY-SA 3.0."
-    },
-    {
-      "id": "de-dillingen-saar",
-      "name": "Dillingen/Saar",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/dillingen-saar",
-      "source_file": "seo-pages/places/germany/dillingen-saar.js",
-      "coordinates": {
-        "lat": 49.35412,
-        "lon": 6.72756
-      },
-      "parent_id": "de-saarland",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dillingen/Saar",
-        "de": "Dillingen/Saar",
-        "en": "Dillingen/Saar",
-        "es": "Dillingen/Saar",
-        "fr": "Dillingen/Saar",
-        "it": "Dillingen/Saar",
-        "nl": "Dillingen/Saar"
-      },
-      "aliases": [
-        "Dillingen/Saar",
-        "Dillingen (Saar)",
-        "Dillingen Saar",
-        "Dillingen, Saarland, Germany",
-        "Dillingen, Saarland, Deutschland"
-      ],
-      "created_from": "SEO_SEQUENCE item 1845; seven-language city landing page",
-      "sources": [
-        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/geschichte/",
-        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/stadtteile/",
-        "https://www.dillingen-saar.de/freizeit-kultur/sehenswertes/auf-den-spuren-der-roemer/",
-        "https://www.dillingen-saar.de/freizeit-kultur/naherholung/oekosee/",
-        "https://www.sankt-odilia-dillingen.de/ueber-uns/unsere-kirchen/hl.-sakrament/",
-        "https://mapcarta.com/de/W269480944",
-        "https://commons.wikimedia.org/wiki/File:DillingenSaarL1100561_(3).jpg"
-      ],
-      "official_sources": [
-        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/geschichte/",
-        "https://www.dillingen-saar.de/rathaus/dillinger-steckbrief/stadtteile/",
-        "https://www.dillingen-saar.de/freizeit-kultur/sehenswertes/auf-den-spuren-der-roemer/",
-        "https://www.dillingen-saar.de/freizeit-kultur/naherholung/oekosee/",
-        "https://www.sankt-odilia-dillingen.de/ueber-uns/unsere-kirchen/hl.-sakrament/"
-      ],
-      "editorial_notes": "Dillingen/Saar liegt im Landkreis Saarlouis und hat rund 20.000 Einwohner in den Stadtteilen Innenstadt, Pachten und Diefflen. Repräsentativer Kartenpunkt: Odilienplatz 49.35412, 6.72756 (Fußgängerzone im Zentrum), Zoom 16. In Pachten lag der gallorömische Vicus Contiomagus an einer Saarfurt nahe der Prims-Mündung; die Fernstraßen Metz–Mainz und Trier–Straßburg kreuzten hier. Nach einer Erlaubnis Ludwigs XIV. von 1685 entwickelten sich Eisenhütten und die Dillinger Hütte. Das Wahrzeichen Saardom (Hl. Sakrament) ist eine neuromanische Basilika aus graurotem Sandstein, gebaut 1910–1913 nach Plänen von Peter Marx. Dillingen erhielt 1949 Stadtrechte. Der Ökosee ist seit 2004 Vogelschutzgebiet und besitzt einen barrierefreien Rundweg von 3,6 km. Hero-Foto: Odilienplatz mit Blick zum Saardom; Oktobersonne, Wikimedia Commons, CC BY-SA 4.0."
-    },
-    {
-      "id": "de-homburg",
-      "name": "Homburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/homburg",
-      "source_file": "seo-pages/places/germany/homburg.js",
-      "coordinates": {
-        "lat": 49.3268,
-        "lon": 7.3383
-      },
-      "parent_id": "de-saarland",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Homburg",
-        "de": "Homburg",
-        "en": "Homburg",
-        "es": "Homburg",
-        "fr": "Homburg",
-        "it": "Homburg",
-        "nl": "Homburg"
-      },
-      "aliases": [
-        "Homburg (Saar)",
-        "Homburg, Saarland, Germany",
-        "Homburg, Saarland, Deutschland",
-        "Kreisstadt Homburg",
-        "Homburg im Saarland"
-      ],
-      "created_from": "SEO_SEQUENCE item 1847; seven-language city landing page",
-      "sources": [
-        "https://www.homburg.de/leben-in-homburg/stadtportrait/",
-        "https://www.homburg.de/leben-in-homburg/stadtportrait/stadtgeschichte/stadtgeschichte/",
-        "https://www.homburg.de/leben-in-homburg/stadtportrait/daten-und-fakten/",
-        "https://www.homburg.de/leben-in-homburg/touristisches/sehenswertes/festung-homburg/",
-        "https://commons.wikimedia.org/wiki/File:Festungsruine_Hohenburg.jpg"
-      ],
-      "official_sources": [
-        "https://www.homburg.de/leben-in-homburg/stadtportrait/",
-        "https://www.homburg.de/leben-in-homburg/stadtportrait/stadtgeschichte/stadtgeschichte/",
-        "https://www.homburg.de/leben-in-homburg/stadtportrait/daten-und-fakten/",
-        "https://www.homburg.de/leben-in-homburg/touristisches/sehenswertes/festung-homburg/"
-      ],
-      "editorial_summary": "Homburg, Kreisstadt des Saarpfalz-Kreises, verbindet die mittelalterliche Hohenburg und Vaubans Festungsgeschichte mit den Schlossberghöhlen aus Buntsandstein, dem römisch-keltischen Schwarzenacker sowie Universität und Universitätskliniken.",
-      "editorial_notes": "Samostatná městská destinace Homburg v Saarlandu (nikoli Bad Homburg vor der Höhe v Hesensku). Reprezentativní bod historického centra/Marktplatz 49.3268, 7.3383, zoom 16. Hohenburg byla ve 12. století sídlem hrabat; městská práva roku 1330. Nassau-Saarbrücken rozšířil hrad, za Ludvíka XIV. přestavba na citadelu dle Vaubana; opevnění strženo 1697 a 1714, ruiny odkrývány od 1981. Schlossberghöhlen jsou rozsáhlé podzemní prostory v červeném pískovci, město je označuje za největší barevné pískovcové jeskyně Evropy. Schwarzenacker uchovává římsko-keltské osídlení; Homburg je třetí největší město Saarlandu a centrum zdravotnictví a univerzitní medicíny. Hero foto: Festungsruine Hohenburg.jpg, Tom S.66, Wikimedia Commons, CC BY-SA 3.0.",
-      "source_notes": "Oficiální zdroje: Stadt Homburg – Stadtportrait, Stadtgeschichte, Daten und Fakten a Festung Homburg; fotografie: Tom S.66 / Wikimedia Commons, CC BY-SA 3.0."
-    },
-    {
-      "id": "de-st-ingbert",
-      "name": "St. Ingbert",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/st-ingbert",
-      "source_file": "seo-pages/places/germany/st-ingbert.js",
-      "coordinates": {
-        "lat": 49.2765,
-        "lon": 7.1028
-      },
-      "parent_id": "de-saarland",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "St. Ingbert",
-        "de": "St. Ingbert",
-        "en": "St. Ingbert",
-        "es": "St. Ingbert",
-        "fr": "St. Ingbert",
-        "it": "St. Ingbert",
-        "nl": "St. Ingbert"
-      },
-      "aliases": [
-        "Sankt Ingbert",
-        "St. Ingbert, Saarland, Germany",
-        "St. Ingbert, Saarland, Deutschland",
-        "Mittelstadt St. Ingbert"
-      ],
-      "created_from": "SEO_SEQUENCE item 1848; seven-language city landing page",
-      "sources": [
-        "https://www.st-ingbert.de/wirtschaft-sankt-ingbert/standort/",
-        "https://www.st-ingbert.de/industrieweg/",
-        "https://www.st-ingbert.de/kultur-tourismus/freizeit-tourismus/ausflugsziele-sehenswertes/",
-        "https://www.saarpfalz-touristik.de/en/poi/detail/st.-ingbert-552d25bdd6",
-        "https://www.saarpfalz-touristik.de/en/poi/detail/st.-engelbert-church-st.-ingbert-fdb08b1f3b",
-        "https://commons.wikimedia.org/wiki/File:Alte_Schmelz_1,3,5,_St._Ingbert.jpg"
-      ],
-      "official_sources": [
-        "https://www.st-ingbert.de/wirtschaft-sankt-ingbert/standort/",
-        "https://www.st-ingbert.de/industrieweg/",
-        "https://www.st-ingbert.de/kultur-tourismus/freizeit-tourismus/ausflugsziele-sehenswertes/",
-        "https://www.saarpfalz-touristik.de/en/poi/detail/st.-ingbert-552d25bdd6",
-        "https://www.saarpfalz-touristik.de/en/poi/detail/st.-engelbert-church-st.-ingbert-fdb08b1f3b"
-      ],
-      "editorial_summary": "St. Ingbert verbindet die erhaltene Industrieanlage Alte Schmelz, Bergbau- und Eisenwerkgeschichte, kulturelle Angebote und bewaldete Landschaften innerhalb der Biosphäre Bliesgau.",
-      "editorial_notes": "St. Ingbert, fünftgrößte Stadt im Saarland, Kreisstadt im Saarpfalz-Kreis mit fünf Stadtteilen. Repräsentativer Map-Punkt Innenstadt/Kaiserstraße ca. 49.2765, 7.1028, zoom 16. Erste Eisenhütte Schmelz nahm 1733 Betrieb auf; danach Industrie, Drahtwerke und Steinkohlebergbau. Alte Schmelz ist denkmalgeschütztes Ensemble aus Produktions-/Verwaltungsgebäuden, mechanischer Werkstatt, Möllerhalle und früher Arbeitersiedlung, heute auch Kulturveranstaltungsort. Barocke St.-Engelbert-Kirche in Kaiserstraße aus 1755 mit 23-Glocken-Carillon, das werktags mittags Bergmannslied Glück auf spielt. Von 1816 bis 1920 gehörte St. Ingbert zum Königreich Bayern. Ganze Stadt in Biosphäre Bliesgau; über 50 Prozent der Fläche Wald. Highlights: Stiefeler Fels, Glashütter Weiher, Spellenstein-Menhir in Rentrisch, Industrieweg und historische Innenstadt. Hero-Bild Alte Schmelz 1,3,5: IGB-Saar, Wikimedia Commons, CC BY-SA 4.0.",
-      "source_notes": "Stadt St. Ingbert: Standort, Industrieweg und Ausflugsziele; Saarpfalz-Touristik: Stadtportrait, Engelbert-Kirche und Stadtrundgang; Foto IGB-Saar / Wikimedia Commons, CC BY-SA 4.0."
-    },
-    {
-      "id": "de-st-wendel",
-      "name": "St. Wendel",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/st-wendel",
-      "source_file": "seo-pages/places/germany/st-wendel.js",
-      "coordinates": {
-        "lat": 49.4679,
-        "lon": 7.1708
-      },
-      "parent_id": "de-saarland",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "St. Wendel",
-        "de": "St. Wendel",
-        "en": "St. Wendel",
-        "es": "St. Wendel",
-        "fr": "St. Wendel",
-        "it": "St. Wendel",
-        "nl": "St. Wendel"
-      },
-      "aliases": [
-        "Sankt Wendel",
-        "St. Wendel, Saarland, Germany",
-        "St. Wendel, Saarland, Deutschland",
-        "Kreisstadt St. Wendel"
-      ],
-      "created_from": "SEO_SEQUENCE item 1850; seven-language city landing page",
-      "sources": [
-        "https://www.sankt-wendel.de/tourismus/sehenswertes/",
-        "https://www.sankt-wendel.de/buergerservice-rathaus/st-wendel/",
-        "https://www.sankt-wendel.de/wp-content/uploads/2024/07/Imagebroschuere_WND_NEU_Juli_2024_web-komprimiert.pdf",
-        "https://www.st-wendel-erleben.de/st-wendel-erleben/",
-        "https://commons.wikimedia.org/wiki/File:20210814_Wendalinusbasilika_St._Wendel.jpg"
-      ],
-      "official_sources": [
-        "https://www.sankt-wendel.de/tourismus/sehenswertes/",
-        "https://www.sankt-wendel.de/buergerservice-rathaus/st-wendel/",
-        "https://www.sankt-wendel.de/wp-content/uploads/2024/07/Imagebroschuere_WND_NEU_Juli_2024_web-komprimiert.pdf",
-        "https://www.st-wendel-erleben.de/st-wendel-erleben/"
-      ],
-      "editorial_summary": "St. Wendel verbindet gotickou Wendelinovu baziliku a poutní tradici s historickým tržištěm, muzeem a 17kilometrovou mezinárodní cestou soch.",
-      "editorial_notes": "St. Wendel, Kreisstadt Landkreis St. Wendel v severovýchodním Sársku, město pojmenované po svatém Wendelinovi, patronovi pastýřů. Reprezentativní mapový bod Wendelinusbasilika/Altstadt 49.4679, 7.1708, zoom 16. Wendelinusbasilika, pozdně gotický halový kostel ze 14.–15. století: chór vysvěcen 1360, věž dokončena kolem 1400, loď do poloviny 15. století; tumba sv. Wendelina kolem 1370; poutníci dodnes procházejí pod hrobem. Roku 1960 papež Jan XXIII. povýšil kostel na basilica minor. Historické centrum kolem Fruchtmarkt má restaurované měšťanské domy, starou radnici a Schloßplatz. Mia-Münster-Haus hostí městské muzeum a uměleckou sbírku. Straße der Skulpturen je mezinárodní 17km open-air galerie směrem k Bostalsee s přibližně 40 díly; vznikla z uměleckého sympozia 1971/72 a pokračuje ideou mírové a kulturní spolupráce. Wendelinuskapelle u pramene ve Wendelstalu byla postavena roku 1755. Hero foto: 20210814 Wendalinusbasilika St. Wendel.jpg, Flocci Nivis, Wikimedia Commons, CC BY 4.0.",
-      "source_notes": "Oficiální město St. Wendel: Sehenswürdigkeiten, městský profil a turistická brožura; St. Wendel Erleben; foto Flocci Nivis / Wikimedia Commons, CC BY 4.0."
-    },
-    {
-      "id": "de-tholey",
-      "name": "Tholey",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/tholey",
-      "source_file": "seo-pages/places/germany/tholey.js",
-      "coordinates": {
-        "lat": 49.4824,
-        "lon": 7.0367
-      },
-      "parent_id": "de-saarland",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Tholey",
-        "de": "Tholey",
-        "en": "Tholey",
-        "es": "Tholey",
-        "fr": "Tholey",
-        "it": "Tholey",
-        "nl": "Tholey"
-      },
-      "aliases": [
-        "Tholey, Saarland, Germany",
-        "Tholey, Saarland, Deutschland",
-        "Gemeinde Tholey",
-        "Benediktinerabtei Tholey",
-        "St. Mauritius Abbey Tholey"
-      ],
-      "created_from": "SEO_SEQUENCE item 1851; seven-language city landing page",
-      "sources": [
-        "https://www.tholey.de/sehenswertes/benediktinerabtei/",
-        "https://www.tholey.de/die-kirche/",
-        "https://www.tholey.de/ortsteile/tholey/",
-        "https://www.tholey.de/kultur-freizeit-tourismus/",
-        "https://www.tholey.de/sehenswertes/schaumberg/",
-        "https://commons.wikimedia.org/wiki/File:Tholey,_Benediktinerabtei_2025.jpg"
-      ],
-      "official_sources": [
-        "https://www.tholey.de/sehenswertes/benediktinerabtei/",
-        "https://www.tholey.de/die-kirche/",
-        "https://www.tholey.de/ortsteile/tholey/",
-        "https://www.tholey.de/kultur-freizeit-tourismus/",
-        "https://www.tholey.de/sehenswertes/schaumberg/"
-      ],
-      "editorial_summary": "Tholey verbindet eines der ältesten Klosterorte Deutschlands mit einer frühgotischen Abteikirche, neuen Glasfenstern von Mahbuba Maqsoodi und Gerhard Richter sowie dem Aussichtsturm auf dem Schaumberg.",
-      "editorial_notes": "Samostatná městská destinace Tholey, správní sídlo stejnojmenné obce v Landkreis St. Wendel, Saarland. Reprezentativní mapový bod Benediktinerabtei St. Mauritius/Ortskern 49.4824, 7.0367, zoom 16. Na místě opatství byla ve 3. století římská lázeňská stavba; franský diakon Adalgisel Grimo na jejích základech postavil kostel a roku 634 jej daroval biskupovi ve Verdunu. Benediktinské mnišství pravděpodobně od 8. století. Současný raně gotický kostel stavěn od 1260, dokončen kolem 1302; zrušen během revolučního období, znovu obnoven 1949. Renovace 2008–2020. V roce 2020 bylo nově vytvořeno 37 oken: 34 návrhů Mahbuby Maqsoodi, tři chórová okna Gerharda Richtera. Schaumberg vysoký 569 m, keltské opevněné útočiště, dnes rozhledna 37,5 m a 360° panorama Sárska. Hero foto: Tholey, Benediktinerabtei 2025.jpg, Cayambe, Wikimedia Commons, CC BY 4.0, 6290×4059. Zdroje: Gemeinde Tholey – Benediktinerabtei, Kirche, Ortsteil Tholey, Schaumberg, Kultur/Freizeit; Wikimedia Commons.",
-      "source_notes": "Oficiální zdroje: Gemeinde Tholey – Benediktinerabtei, Kirche, Ortsteil Tholey, Schaumberg a Kultur/Freizeit; fotografie Cayambe / Wikimedia Commons, CC BY 4.0."
-    },
-    {
-      "id": "de-saarbruecken",
-      "name": "Saarbrücken",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/saarbruecken",
-      "source_file": "seo-pages/places/germany/saarbruecken.js",
-      "coordinates": {
-        "lat": 49.2349,
-        "lon": 6.9967
-      },
-      "parent_id": "de-saarland",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Saarbrücken",
-        "de": "Saarbrücken",
-        "en": "Saarbrücken",
-        "es": "Saarbrücken",
-        "fr": "Saarbrücken",
-        "it": "Saarbrücken",
-        "nl": "Saarbrücken"
-      },
-      "aliases": [
-        "Saarbrücken",
-        "Sarrebruck",
-        "Saarbruecken",
-        "Saarbrücken, Saarland, Germany",
-        "Landeshauptstadt Saarbrücken"
-      ],
-      "created_from": "SEO_SEQUENCE item 1853; seven-language city landing page",
-      "sources": [
-        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken",
-        "https://tourismus.saarbruecken.de/en/discovering/top_sights",
-        "https://www.saarbruecken.de/im/kultur/stadtgeschichte/stengelarchitektur/stengel_werke_in_saarbruecken/saarbruecker_schloss",
-        "https://tourismus.saarbruecken.de/en/discovering/sights_alt/st_johanner_markt_st_johanner_market_square",
-        "https://www.saarbruecken.de/en/town_hall",
-        "https://commons.wikimedia.org/wiki/File:20200328_Rathaus_Saarbr%C3%BCcken.jpg"
-      ],
-      "official_sources": [
-        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken",
-        "https://tourismus.saarbruecken.de/en/discovering/top_sights",
-        "https://www.saarbruecken.de/im/kultur/stadtgeschichte/stengelarchitektur/stengel_werke_in_saarbruecken/saarbruecker_schloss",
-        "https://tourismus.saarbruecken.de/en/discovering/sights_alt/st_johanner_markt_st_johanner_market_square",
-        "https://www.saarbruecken.de/en/town_hall"
-      ],
-      "editorial_summary": "Saarbrücken, Landeshauptstadt des Saarlandes, verbindet das barocke Stengel-Ensemble mit Schloss, Ludwigskirche, St. Johanner Markt, Saarufer und deutsch-französischer Grenzstadtkultur.",
-      "editorial_notes": "Saarbrücken je hlavní a největší město Saarlandu, univerzitní a kulturní centrum na řece Saar, blízko francouzské hranice. První písemná zmínka o hradě „sarabruca“ roku 999 v listině Oty III.; moderní město vzniklo 1. 4. 1909 sloučením Saarbrückenu, St. Johannu a Malstatt-Burbachu. Barokní městský plán architekta Friedricha Joachima Stengela v 18. století propojuje Saarbrücker Schloss, Schlossplatz, Ludwigsplatz a Ludwigskirche, tvořící významný Place-Royale celek; kostel patří mezi nejvýznamnější protestantské barokní stavby Německa. St. Johanner Markt je historické srdce, pěší zóna od 1978, s barokní Stengelovou kašnou z 1759 a Fröschengasse. Rathaus St. Johann byl postaven 1897–1900 v novogotice architektem Georgem J. von Hauberrisserem, věž má 54 m a každodenní carillon. Zámek byl přestavěn v 18. století; po poškození a přestavbách dostal v roce 1989 moderní skleněno-ocelový střed od Gottfrieda Böhma. Město má přes tisíciletou historii, francouzský kulturní vliv, univerzitu a živou promenádu podél Saar. Reprezentativní mapový bod St. Johanner Markt/Rathaus St. Johann 49.2349,6.9967, zoom 16. Hero fotografie: 20200328 Rathaus Saarbrücken.jpg, Flocci Nivis, Wikimedia Commons, CC BY 4.0. Zdroje: oficiální Stadt Saarbrücken, Saarbrücken Tourismus, Germany Travel, Wikimedia Commons.",
-      "source_notes": "Oficiální zdroje: Saarbrücken Tourismus – Stadtportrait, Top Sights, St. Johanner Markt; Stadt Saarbrücken – Geschichte, Schloss, Rathaus; Germany Travel; foto Flocci Nivis / Wikimedia Commons, CC BY 4.0."
-    },
-    {
-      "id": "de-voelklingen",
-      "name": "Völklingen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/voelklingen",
-      "source_file": "seo-pages/places/germany/voelklingen.js",
-      "coordinates": {
-        "lat": 49.2472,
-        "lon": 6.8439
-      },
-      "parent_id": "de-saarland",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Völklingen",
-        "de": "Völklingen",
-        "en": "Völklingen",
-        "es": "Völklingen",
-        "fr": "Völklingen",
-        "it": "Völklingen",
-        "nl": "Völklingen"
-      },
-      "aliases": [
-        "Völklingen",
-        "Voelklingen",
-        "Völklingen, Saarland, Germany",
-        "Weltkulturerbe Völklinger Hütte",
-        "Völklinger Hütte"
-      ],
-      "created_from": "SEO_SEQUENCE item 1854; seven-language city landing page",
-      "sources": [
-        "https://www.voelklingen.de/voelklingen/stadtportrait-statistik-geschichte/",
-        "https://www.voelklingen.de/voelklingen/stadtteile/",
-        "https://www.voelklingen.de/tourismus/weltkulturerbe-voelklinger-huette",
-        "https://www.voelklingen.de/tourismus/sehenswuerdigkeiten/",
-        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken_region/towns/voelklingen",
-        "https://whc.unesco.org/en/list/687",
-        "https://commons.wikimedia.org/wiki/File:Voelklinger_Huette-aussen-02-2013-gje.jpg"
-      ],
-      "official_sources": [
-        "https://www.voelklingen.de/voelklingen/stadtportrait-statistik-geschichte/",
-        "https://www.voelklingen.de/voelklingen/stadtteile/",
-        "https://www.voelklingen.de/tourismus/weltkulturerbe-voelklinger-huette",
-        "https://www.voelklingen.de/tourismus/sehenswuerdigkeiten/",
-        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken_region/towns/voelklingen",
-        "https://whc.unesco.org/en/list/687"
-      ],
-      "editorial_summary": "Völklingen, saarländische Industriestadt an der Saar, erzählt seine Geschichte vom fränkischen Königshof über den Aufstieg der Röchling-Eisenhütte bis zum UNESCO-Welterbe Völklinger Hütte, ergänzt durch historische Kirchen, Rathaus und bewaldete Umgebung.",
-      "editorial_notes": "Völklingen, viertgrößte Stadt Saarlands (über 40.000 Einwohner), gehört zum Regionalverband Saarbrücken; über die Hälfte der 67,1 km² Stadtfläche ist bewaldet. Name erstmals in Urkunde 27.10.822 als Fulcolingas; damals Königshof und Verwaltungszentrum. Eisenhütte gegründet 1873 durch Julius Buch; entscheidender Aufstieg nach Übernahme durch Röchling 1881. In Spitzenzeiten bis 17.000 Beschäftigte, Hütte prägte städtische Sozial- und Wirtschaftsstruktur. Letzter Hochofen stillgelegt 1986; UNESCO-Welterbe seit 1994, als erste industrielle Stätte aus dem Zeitalter der Industrialisierung auf UNESCO-Liste und einzigartig vollständig erhaltenes integriertes Roheisenwerk. Besucher können mehr als 7 km markierte Wege durch Anlage erkunden; Gichtbühne 27 m, Aussicht über Hochofengruppe, Gebläsehalle und Förderanlagen; Ausstellungen, Konzerte und Events. Stadtmitte: Altes Rathaus, St. Eligius, neobarocke Versöhnungskirche, Gründerzeithäuser; sechs Hauptsehenswürdigkeiten nahtlos propojené Stelenrundwegem. Hugenottenweg, přes 200 km značených tras a přes 57% lesní plochy. Mapový bod reprezentativního areálu UNESCO Völklinger Hütte 49.2472,6.8439 zoom 16. Hero photo: Voelklinger Huette-aussen-02-2013-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Völklingen (historie, části, turistické památky, Weltkulturerbe), Saarbrücken Tourismus, UNESCO World Heritage Centre.",
-      "source_notes": "Oficiální Stadt Völklingen – Stadtportrait, Stadtteile, Weltkulturerbe, Sehenswürdigkeiten; Saarbrücken Tourismus; UNESCO World Heritage Centre; foto Gerd Eichmann / Wikimedia Commons, CC BY-SA 4.0."
-    },
-    {
-      "id": "de-bad-neuenahr-ahrweiler",
-      "name": "Bad Neuenahr-Ahrweiler",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-neuenahr-ahrweiler",
-      "source_file": "seo-pages/places/germany/bad-neuenahr-ahrweiler.js",
-      "coordinates": {
-        "lat": 50.54472,
-        "lon": 7.11333
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Neuenahr-Ahrweiler",
-        "de": "Bad Neuenahr-Ahrweiler",
-        "en": "Bad Neuenahr-Ahrweiler",
-        "es": "Bad Neuenahr-Ahrweiler",
-        "fr": "Bad Neuenahr-Ahrweiler",
-        "it": "Bad Neuenahr-Ahrweiler",
-        "nl": "Bad Neuenahr-Ahrweiler"
-      },
-      "aliases": [
-        "Bad Neuenahr-Ahrweiler",
-        "Ahrweiler",
-        "Bad Neuenahr",
-        "Bad Neuenahr-Ahrweiler, Rheinland-Pfalz, Germany",
-        "Kreisstadt Landkreis Ahrweiler"
-      ],
-      "created_from": "SEO_SEQUENCE item 1857; seven-language city landing page",
-      "sources": [
-        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/",
-        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/stadtteile/ahrweiler/",
-        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/stadtteile/bad-neuenahr/",
-        "https://www.bad-neuenahr-ahrweiler.de/freizeit/tourismus/",
-        "https://www.ahrtal.com/en/the-ahr-valley/at-a-glance/ahrweiler-old-town/",
-        "https://www.bad-neuenahr-ahrweiler.de/buergerservice/presse-aktuelles/pressemitteilungen/2026/juli/die-zukunft-ist-sichtbar-fuenf-jahre-wiederaufbau-in-bad-neuenahr-ahrweiler/",
-        "https://commons.wikimedia.org/wiki/File:Bad_Neuenahr_-_Ahrweiler.jpg"
-      ],
-      "official_sources": [
-        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/",
-        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/stadtteile/ahrweiler/",
-        "https://www.bad-neuenahr-ahrweiler.de/die-stadt/stadtportrait/stadtteile/bad-neuenahr/",
-        "https://www.bad-neuenahr-ahrweiler.de/freizeit/tourismus/",
-        "https://www.ahrtal.com/en/the-ahr-valley/at-a-glance/ahrweiler-old-town/"
-      ],
-      "editorial_summary": "Bad Neuenahr-Ahrweiler vereint die mittelalterlich ummauerte Altstadt Ahrweiler mit dem traditionsreichen Heilbad Bad Neuenahr, Ahrweinlandschaft und dem aktuellen Wiederaufbau nach der Flut 2021.",
-      "editorial_notes": "Kreisstadt im Landkreis Ahrweiler, Rheinland-Pfalz; heutige Doppelstadt seit 1969. Repräsentativer map point 50.54472, 7.11333, zoom 16, Stadt-/Ahrweiler-Altstadtbereich. Ahrweiler als Arwilere erstmals 893 erwähnt; mittelalterliche Stadtmauer mit vier Toren, Fachwerk und St.-Laurentius-Kirche mit gotischem Bau ab 13. Jh. Bad Neuenahr entwickelte sich nach Entdeckung der Augusta- und Victoria-Quellen 1854 zum Heilbad; erste Badesaison 1859. Ahrtal Weinbau, vor allem Spätburgunder; Rotweinwanderweg 36 km. Flutkatastrophe Juli 2021 prägt Stadt und Wiederaufbau; 2026 kommunale Meldung nennt über 1.000 Wiederaufbauprojekte und mehrere wichtige fertiggestellte Brücken/Innenstadtbereiche. Hero photo: Bad Neuenahr - Ahrweiler.jpg, Ahrtaler2, Wikimedia Commons, CC0 1.0.",
-      "source_notes": "Stadt Bad Neuenahr-Ahrweiler – Stadtportrait, Stadtteile Ahrweiler und Bad Neuenahr, Tourismus sowie Wiederaufbau-Update 2026; Ahrtal-Tourismus – Ahrweiler Altstadt; Foto Ahrtaler2 / Wikimedia Commons, CC0 1.0."
-    },
-    {
-      "id": "de-remagen",
-      "name": "Remagen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/remagen",
-      "source_file": "seo-pages/places/germany/remagen.js",
-      "coordinates": {
-        "lat": 50.5788,
-        "lon": 7.227
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Remagen",
-        "de": "Remagen",
-        "en": "Remagen",
-        "es": "Remagen",
-        "fr": "Remagen",
-        "it": "Remagen",
-        "nl": "Remagen"
-      },
-      "aliases": [
-        "Remagen",
-        "Remagen am Rhein",
-        "Remagen, Rheinland-Pfalz, Germany",
-        "RIGOMAGUS",
-        "Ludendorffbrücke"
-      ],
-      "created_from": "SEO_SEQUENCE item 1858; seven-language city landing page",
-      "sources": [
-        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/stadtrundgang/",
-        "https://www.remagen.de/Tourismus-Veranstaltungen/Touristische-Highlights/Stadtrundgang/Remagen-Stadt/",
-        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/sehenswuerdigkeiten-in-remagen/apollinariskirche-remagen/",
-        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/sehenswuerdigkeiten-in-remagen/friedensmuseum-bruecke-von-remagen/",
-        "https://www.limesstrasse.de/deutsche-limes-strasse/limes-strasse/mitgliedsorte/remagen",
-        "https://commons.wikimedia.org/wiki/File:Apollinariskirche_Remagen_2019.jpg"
-      ],
-      "official_sources": [
-        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/stadtrundgang/",
-        "https://www.remagen.de/Tourismus-Veranstaltungen/Touristische-Highlights/Stadtrundgang/Remagen-Stadt/",
-        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/sehenswuerdigkeiten-in-remagen/apollinariskirche-remagen/",
-        "https://www.remagen.de/tourismus-veranstaltungen/touristische-highlights/sehenswuerdigkeiten-in-remagen/friedensmuseum-bruecke-von-remagen/",
-        "https://www.limesstrasse.de/deutsche-limes-strasse/limes-strasse/mitgliedsorte/remagen"
-      ],
-      "editorial_summary": "Remagen am Mittelrhein verbindet das römische Kastell Rigomagus und den UNESCO-geschützten Niedergermanischen Limes mit der neugotischen Apollinariskirche, der Geschichte der Ludendorffbrücke und dem Friedensmuseum in ihren erhaltenen Türmen.",
-      "editorial_notes": "Kreisstadt? Remagen is second-largest town in Landkreis Ahrweiler; located along Romantic Rhine in Rheinland-Pfalz. Repräsentativer Kartenpunkt 50.5788,7.2270, zoom 16 (Rheinpromenade/Altstadt). Roman Rigomagus fort (1st–4th century), section of Lower Germanic Limes included UNESCO World Heritage 2021; historic Dreieck area. Apollinariskirche built 1839–1857 to design by Cologne cathedral architect Ernst Friedrich Zwirner, Neo-Gothic pilgrimage church, frescoes by Nazarene painters, panoramic hilltop; Roman relic/bust in crypt. Ludendorffbrücke designed 1912, built 1916–1918, finished 1919; famous 7 March 1945 bridge crossing, collapse 17 March 1945; towers house Peace Museum since 1980. Rhine promenade cafes and views towards Siebengebirge; nearby Rolandsbogen vista and Arp Museum Bahnhof Rolandseck. Hero photo: Apollinariskirche Remagen 2019.jpg, Joschi71, Wikimedia Commons, CC BY-SA 4.0. Editorial sources: Remagen municipal visitor pages and history; Deutsche Limes-Straße; Rheinland-Pfalz tourism and UNESCO heritage info.",
-      "source_notes": "Stadt Remagen – official city tour, Roman museum, Apollinariskirche and Friedensmuseum pages; Deutsche Limes-Straße; Rheinland-Pfalz tourism; photo Joschi71 / Wikimedia Commons, CC BY-SA 4.0."
-    },
-    {
-      "id": "de-altenkirchen-westerwald",
-      "name": "Altenkirchen (Westerwald)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/altenkirchen-westerwald",
-      "source_file": "seo-pages/places/germany/altenkirchen-westerwald.js",
-      "coordinates": {
-        "lat": 50.6616,
-        "lon": 7.6468
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Altenkirchen (Westerwald)",
-        "de": "Altenkirchen (Westerwald)",
-        "en": "Altenkirchen (Westerwald)",
-        "es": "Altenkirchen (Westerwald)",
-        "fr": "Altenkirchen (Westerwald)",
-        "it": "Altenkirchen (Westerwald)",
-        "nl": "Altenkirchen (Westerwald)"
-      },
-      "aliases": [
-        "Altenkirchen",
-        "Altenkirchen im Westerwald",
-        "Altenkirchen (Westerwald), Rheinland-Pfalz, Germany",
-        "Kreisstadt Altenkirchen",
-        "Altenkirchen-Westerwald"
-      ],
-      "created_from": "SEO_SEQUENCE item 1860; seven-language city landing page",
-      "sources": [
-        "https://www.vg-altenkirchen-flammersfeld.de/altenkirchen",
-        "https://www.westerwald.info/d/stadtrundgang-durch-altenkirchen-westerwald/",
-        "https://www.wwkirche.de/unsere-kirchen/st.-jakobus-altenkirchen/",
-        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Bismarckturm_Altenkirchen/infosystem.html",
-        "https://akdia.altenkirchen.de/index.php?title=Geschichte_Altenkirchens",
-        "https://commons.wikimedia.org/wiki/File:Altenkirchen_(Westerwald),_St._Jakobus_major.JPG"
-      ],
-      "official_sources": [
-        "https://www.vg-altenkirchen-flammersfeld.de/altenkirchen",
-        "https://www.westerwald.info/d/stadtrundgang-durch-altenkirchen-westerwald/",
-        "https://www.wwkirche.de/unsere-kirchen/st.-jakobus-altenkirchen/",
-        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Bismarckturm_Altenkirchen/infosystem.html"
-      ],
-      "editorial_summary": "Altenkirchen im Westerwald verbindet die erste urkundliche Erwähnung 1131, Stadtrecht und Marktrecht von 1314 mit alten Fernstraßen, einem durch Brände mehrfach zerstörten und erneuerten Zentrum sowie dem Bismarckturm über dem Wiedtal.",
-      "editorial_notes": "Kreisstadt Landkreis Altenkirchen, Rheinland-Pfalz, im vorderen Westerwald; representative center map point 50.6616,7.6468 zoom 16. First documentary mention 1131; town/market rights 1314. Old long-distance trade routes passed through area; fires in 1728 and 1893 and wartime damage destroyed historic core. Current points include Marktplatz, Schlossplatz/Christuskirche, St. Jakobus, surviving town wall traces, old Privilegierte Apotheke, Bismarckturm on Dorn (14 m, foundation laid 1 April 1914, delayed opening due WWI, restored 2009–10), green Wiesental. Hero photo: Altenkirchen (Westerwald), St. Jakobus major.JPG, F.baumgarten, Wikimedia Commons, CC BY-SA 3.0. Sources: Verbandsgemeinde Altenkirchen-Flammersfeld city profile/markets; Westerwald Touristik city walk; WW Kirche parish history; Rheinland-Pfalz tourism and KuLaDig for Bismarckturm; AKdia local history.",
-      "source_notes": "Verbandsgemeinde Altenkirchen-Flammersfeld – city profile and market traditions; Westerwald Touristik – city walk; Catholic parish St. Jakobus – history; Rheinland-Pfalz tourism / KuLaDig – Bismarckturm; AKdia city chronicle; photo F.baumgarten / Wikimedia Commons, CC BY-SA 3.0."
-    },
-    {
-      "id": "de-betzdorf",
-      "name": "Betzdorf",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/betzdorf",
-      "source_file": "seo-pages/places/germany/betzdorf.js",
-      "coordinates": {
-        "lat": 50.78556,
-        "lon": 7.87278
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Betzdorf",
-        "de": "Betzdorf",
-        "en": "Betzdorf",
-        "es": "Betzdorf",
-        "fr": "Betzdorf",
-        "it": "Betzdorf",
-        "nl": "Betzdorf"
-      },
-      "aliases": [
-        "Betzdorf",
-        "Betzdorf (Sieg)",
-        "Betzdorf, Rheinland-Pfalz, Germany",
-        "Eisenbahnstadt Betzdorf",
-        "Betzdorf-Gebhardshain"
-      ],
-      "created_from": "SEO_SEQUENCE item 1861; seven-language city landing page",
-      "sources": [
-        "https://www.betzdorf.de/stadt-und-politik/die-stadt-an-sieg-und-heller.html",
-        "https://www.betzdorf.de/wirtschaft/eaw-historie.html",
-        "https://www.westerwald.info/en/d/eisenbahnstadt-betzdorf-1/",
-        "https://www.westerwald.info/en/d/catholic-church-st-ignatius/",
-        "https://naturregion-sieg.de/flussregion/unsere-orte/betzdorf",
-        "https://commons.wikimedia.org/wiki/File:Katholische_Kirche_St._Ignatius,_57518_Betzdorf,_Deutschland.jpg"
-      ],
-      "official_sources": [
-        "https://www.betzdorf.de/stadt-und-politik/die-stadt-an-sieg-und-heller.html",
-        "https://www.betzdorf.de/wirtschaft/eaw-historie.html",
-        "https://www.westerwald.info/en/d/eisenbahnstadt-betzdorf-1/",
-        "https://www.westerwald.info/en/d/catholic-church-st-ignatius/",
-        "https://naturregion-sieg.de/flussregion/unsere-orte/betzdorf"
-      ],
-      "editorial_summary": "Betzdorf am Zusammenfluss von Sieg und Heller entwickelte sich durch die Bahnstrecke Köln–Gießen und den Anschluss nach Siegen ab 1861 zum bedeutenden Eisenbahnknoten des Westerwalds. Die alten Reparaturwerkstätten prägen die Stadtgeschichte und werden heute zu einem neuen Innenstadtquartier umgestaltet; die neugotische St.-Ignatius-Kirche erinnert an den raschen Aufstieg im späten 19. Jahrhundert.",
-      "editorial_notes": "Stadt Betzdorf, Landkreis Altenkirchen, Rheinland-Pfalz, am Zusammenfluss von Sieg und Heller zwischen Westerwald und Siegerland. Representative registry coordinates 50.78556,7.87278 (city center), map deep-link center 50.7863,7.8715, zoom 16 (St. Ignatius/central town). In 1817 only 188 residents; Cologne–Giessen railway construction began 1855, branch to Siegen completed 1861; rail hub, ore transport and repair workshops drove growth; population 341 in 1846 and 6,245 in 1905; town rights in 1953. Former railway repair works approx. 50,000 m² are listed historic buildings being converted into new downtown district with retail, services, housing and event spaces. St. Ignatius neo-Gothic church: foundation stone 1880, consecrated 1882. City is largest in Landkreis Altenkirchen, over 10,000 population; districts Bruche and Dauersberg; RE9 and regional rail links. Hero photo: Katholische Kirche St. Ignatius, 57518 Betzdorf, Deutschland.jpg, Juan Emilio Prades Bel, Wikimedia Commons, CC BY 4.0. Sources: Stadt Betzdorf city profile and EAW history; Westerwald tourism; Naturregion Sieg; Wikimedia Commons.",
-      "source_notes": "Stadt Betzdorf – Die Stadt an Sieg und Heller and EAW-Historie; Westerwald Touristik – Railway town of Betzdorf and Catholic Church St. Ignatius; Naturregion Sieg; photo Juan Emilio Prades Bel / Wikimedia Commons, CC BY 4.0."
     }
   ],
   "version": 1367
