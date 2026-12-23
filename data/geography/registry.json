@@ -1,5 +1,5 @@
 {
-  "registry_version": 1390,
+  "registry_version": 1391,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -66364,6 +66364,62 @@
       "editorial_notes": "Kreisstadt Landkreis Bernkastel-Wittlich zwischen Mosel und Eifel im Liesertal. Römerzeitliche Villa aus dem 2. Jahrhundert (ca. 140 m); urkundliche Erwähnung von Weinbau 1065; Stadtrechte 1300; letztes Befestigungstürmchen als Museum; Rathaus nach Stadtbrand 1647 bis 1652 erneuert; Säubrennerkirmes seit 1950 mit Schweinesage. Hero image Altes Rathaus, Hoebele, CC BY-SA 4.0.",
       "editorial_summary": "Wittlich ist eine Stadt zwischen Mosel und Eifel mit römischer Villa im Liesertal, historischem Marktplatz, mittelalterlichem Befestigungsturm und der traditionsreichen Säubrennerkirmes.",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-bernkastel-kues",
+      "name": "Bernkastel-Kues",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bernkastel-kues",
+      "source_file": "seo-pages/places/germany/bernkastel-kues.js",
+      "coordinates": {
+        "lat": 49.9169,
+        "lon": 7.0767
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bernkastel-Kues",
+        "de": "Bernkastel-Kues",
+        "en": "Bernkastel-Kues",
+        "es": "Bernkastel-Kues",
+        "fr": "Bernkastel-Kues",
+        "it": "Bernkastel-Kues",
+        "nl": "Bernkastel-Kues"
+      },
+      "aliases": [
+        "Bernkastel",
+        "Kues",
+        "Bernkastel an der Mosel",
+        "Bernkastel-Kues, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.bernkastel.de/bernkastel-kues",
+        "https://en.bernkastel.de/bernkastel-kues/chronicle-of-bernkastel-kues",
+        "https://www.visitmosel.de/en/cities-and-towns/bernkastel-kues",
+        "https://www.rlp-tourismus.com/en/experience/culture/stories/cusanus-doctor-wine-and-landshut-castle",
+        "https://commons.wikimedia.org/wiki/File:Bernkastel-Kues_mit_Burg_Landshut.jpg"
+      ],
+      "official_sources": [
+        "https://www.bernkastel.de/bernkastel-kues",
+        "https://en.bernkastel.de/bernkastel-kues/chronicle-of-bernkastel-kues"
+      ],
+      "editorial_notes": "Doppelstadt an der Mittelmosel mit Bernkastel und Kues. Altstadt mit Fachwerkhäusern des 16./17. Jahrhunderts und Spitzhäuschen; Burg Landshut auf römischer Befestigung, nach Brand 1692 Ruine. Nikolaus von Kues/Cusanus 1401 in Kues geboren; gründete St.-Nikolaus-Hospital/Cusanusstift 1458, noch als Pflegeeinrichtung aktiv. Weinbau und steile Schieferlagen, berühmte Bernkasteler Doctor-Lage. Repräsentativer Map-Punkt 49.9169,7.0767, zoom 16. Hero image Bernkastel-Kues mit Burg Landshut.jpg, Holger Uwe Schmitt, CC BY-SA 4.0.",
+      "editorial_summary": "Bernkastel-Kues verbindet Fachwerkaltstadt, Burg Landshut, die Weinberge der Mittelmosel und das geistige Erbe von Nikolaus von Kues/Cusanus."
     }
   ],
   "version": 1367
