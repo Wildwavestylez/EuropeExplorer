@@ -1,5 +1,5 @@
 {
-  "registry_version": 1384,
+  "registry_version": 1385,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -65718,6 +65718,69 @@
       "editorial_summary": "Tholey verbindet eines der ältesten Klosterorte Deutschlands mit einer frühgotischen Abteikirche, neuen Glasfenstern von Mahbuba Maqsoodi und Gerhard Richter sowie dem Aussichtsturm auf dem Schaumberg.",
       "editorial_notes": "Samostatná městská destinace Tholey, správní sídlo stejnojmenné obce v Landkreis St. Wendel, Saarland. Reprezentativní mapový bod Benediktinerabtei St. Mauritius/Ortskern 49.4824, 7.0367, zoom 16. Na místě opatství byla ve 3. století římská lázeňská stavba; franský diakon Adalgisel Grimo na jejích základech postavil kostel a roku 634 jej daroval biskupovi ve Verdunu. Benediktinské mnišství pravděpodobně od 8. století. Současný raně gotický kostel stavěn od 1260, dokončen kolem 1302; zrušen během revolučního období, znovu obnoven 1949. Renovace 2008–2020. V roce 2020 bylo nově vytvořeno 37 oken: 34 návrhů Mahbuby Maqsoodi, tři chórová okna Gerharda Richtera. Schaumberg vysoký 569 m, keltské opevněné útočiště, dnes rozhledna 37,5 m a 360° panorama Sárska. Hero foto: Tholey, Benediktinerabtei 2025.jpg, Cayambe, Wikimedia Commons, CC BY 4.0, 6290×4059. Zdroje: Gemeinde Tholey – Benediktinerabtei, Kirche, Ortsteil Tholey, Schaumberg, Kultur/Freizeit; Wikimedia Commons.",
       "source_notes": "Oficiální zdroje: Gemeinde Tholey – Benediktinerabtei, Kirche, Ortsteil Tholey, Schaumberg a Kultur/Freizeit; fotografie Cayambe / Wikimedia Commons, CC BY 4.0."
+    },
+    {
+      "id": "de-saarbruecken",
+      "name": "Saarbrücken",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/saarbruecken",
+      "source_file": "seo-pages/places/germany/saarbruecken.js",
+      "coordinates": {
+        "lat": 49.2349,
+        "lon": 6.9967
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saarbrücken",
+        "de": "Saarbrücken",
+        "en": "Saarbrücken",
+        "es": "Saarbrücken",
+        "fr": "Saarbrücken",
+        "it": "Saarbrücken",
+        "nl": "Saarbrücken"
+      },
+      "aliases": [
+        "Saarbrücken",
+        "Sarrebruck",
+        "Saarbruecken",
+        "Saarbrücken, Saarland, Germany",
+        "Landeshauptstadt Saarbrücken"
+      ],
+      "created_from": "SEO_SEQUENCE item 1853; seven-language city landing page",
+      "sources": [
+        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken",
+        "https://tourismus.saarbruecken.de/en/discovering/top_sights",
+        "https://www.saarbruecken.de/im/kultur/stadtgeschichte/stengelarchitektur/stengel_werke_in_saarbruecken/saarbruecker_schloss",
+        "https://tourismus.saarbruecken.de/en/discovering/sights_alt/st_johanner_markt_st_johanner_market_square",
+        "https://www.saarbruecken.de/en/town_hall",
+        "https://commons.wikimedia.org/wiki/File:20200328_Rathaus_Saarbr%C3%BCcken.jpg"
+      ],
+      "official_sources": [
+        "https://tourismus.saarbruecken.de/en/discovering/saarbruecken",
+        "https://tourismus.saarbruecken.de/en/discovering/top_sights",
+        "https://www.saarbruecken.de/im/kultur/stadtgeschichte/stengelarchitektur/stengel_werke_in_saarbruecken/saarbruecker_schloss",
+        "https://tourismus.saarbruecken.de/en/discovering/sights_alt/st_johanner_markt_st_johanner_market_square",
+        "https://www.saarbruecken.de/en/town_hall"
+      ],
+      "editorial_summary": "Saarbrücken, Landeshauptstadt des Saarlandes, verbindet das barocke Stengel-Ensemble mit Schloss, Ludwigskirche, St. Johanner Markt, Saarufer und deutsch-französischer Grenzstadtkultur.",
+      "editorial_notes": "Saarbrücken je hlavní a největší město Saarlandu, univerzitní a kulturní centrum na řece Saar, blízko francouzské hranice. První písemná zmínka o hradě „sarabruca“ roku 999 v listině Oty III.; moderní město vzniklo 1. 4. 1909 sloučením Saarbrückenu, St. Johannu a Malstatt-Burbachu. Barokní městský plán architekta Friedricha Joachima Stengela v 18. století propojuje Saarbrücker Schloss, Schlossplatz, Ludwigsplatz a Ludwigskirche, tvořící významný Place-Royale celek; kostel patří mezi nejvýznamnější protestantské barokní stavby Německa. St. Johanner Markt je historické srdce, pěší zóna od 1978, s barokní Stengelovou kašnou z 1759 a Fröschengasse. Rathaus St. Johann byl postaven 1897–1900 v novogotice architektem Georgem J. von Hauberrisserem, věž má 54 m a každodenní carillon. Zámek byl přestavěn v 18. století; po poškození a přestavbách dostal v roce 1989 moderní skleněno-ocelový střed od Gottfrieda Böhma. Město má přes tisíciletou historii, francouzský kulturní vliv, univerzitu a živou promenádu podél Saar. Reprezentativní mapový bod St. Johanner Markt/Rathaus St. Johann 49.2349,6.9967, zoom 16. Hero fotografie: 20200328 Rathaus Saarbrücken.jpg, Flocci Nivis, Wikimedia Commons, CC BY 4.0. Zdroje: oficiální Stadt Saarbrücken, Saarbrücken Tourismus, Germany Travel, Wikimedia Commons.",
+      "source_notes": "Oficiální zdroje: Saarbrücken Tourismus – Stadtportrait, Top Sights, St. Johanner Markt; Stadt Saarbrücken – Geschichte, Schloss, Rathaus; Germany Travel; foto Flocci Nivis / Wikimedia Commons, CC BY 4.0."
     }
   ],
   "version": 1365
