@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
 const SITE="https://europe-explorer.org", SLUG="/places/germany/mutterstadt", DESTINATION_ID="de-mutterstadt";
 const CENTER={lat:"49.4427",lon:"8.3561",zoom:"16"}, SUPPORTED=["cs","de","en","es","fr","it","nl"];
-const PHOTO={src:"https://commons.wikimedia.org/wiki/Special:FilePath/Wasserturm_Mutterstadt.jpg?width=1800",filePage:"https://commons.wikimedia.org/wiki/File:Wasserturm_Mutterstadt.jpg",author:"",license:"",licenseUrl:""};
+const PHOTO={src:"https://commons.wikimedia.org/wiki/Special:FilePath/Mutterstadt_Wasserturm_in_der_Morgensonne_von_S%C3%BCdost.JPG?width=1800",filePage:"https://commons.wikimedia.org/wiki/File:Mutterstadt_Wasserturm_in_der_Morgensonne_von_S%C3%BCdost.JPG",author:"Oliver Orschiedt",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"};
 const COUNTRY={cs:"Německo",de:"Deutschland",en:"Germany",es:"Alemania",fr:"Allemagne",it:"Germania",nl:"Duitsland"};
 const REGION={cs:"Porýní-Falc",de:"Rheinland-Pfalz",en:"Rhineland-Palatinate",es:"Renania-Palatinado",fr:"Rhénanie-Palatinat",it:"Renania-Palatinato",nl:"Rijnland-Palts"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
