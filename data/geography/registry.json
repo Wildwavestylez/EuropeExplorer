@@ -1,5 +1,5 @@
 {
-  "registry_version": 1389,
+  "registry_version": 1390,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -66252,6 +66252,61 @@
       ],
       "editorial_notes": "Kreisstadt des Landkreises Bad Kreuznach; Nahebrücke mit Brückenhäusern, historische Neustadt, Kurtradition und Salinental. Rotenfels sowie Bad Münster am Stein-Ebernburg als nahegelegene landschaftliche Highlights. Hero image Brueckenhaeuser Kreuznach 1.jpg by Axolotl Nr. 733, CC BY-SA 3.0.",
       "editorial_summary": "Bad Kreuznach ist eine traditionsreiche Kurstadt an der Nahe, bekannt für ihre historischen Brückenhäuser, die Neustadt, Gradierwerke im Salinental und das römische Erbe.",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "de-kirn",
+      "name": "Kirn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kirn",
+      "source_file": "seo-pages/places/germany/kirn.js",
+      "coordinates": {
+        "lat": 49.78632,
+        "lon": 7.45268
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kirn",
+        "de": "Kirn",
+        "en": "Kirn",
+        "es": "Kirn",
+        "fr": "Kirn",
+        "it": "Kirn",
+        "nl": "Kirn"
+      },
+      "aliases": [
+        "Kirn an der Nahe",
+        "Kirner Land"
+      ],
+      "sources": [
+        "https://www.kirn.de/unsere-stadt/geschichte",
+        "https://www.kirn.de/touristik/sehenswuerdigkeiten",
+        "https://www.kirn.de/touristik/sehenswuerdigkeiten/standard-titel-7",
+        "https://www.kirner-land.de/tourismus/kultur-geschichte/sehenswuerdigkeiten",
+        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Ruine-Kyrburg_Kirn/infosystem.html",
+        "https://commons.wikimedia.org/wiki/File:Blick_von_der_Kyrburg_aus_auf_Kirn_2008.jpg"
+      ],
+      "official_sources": [
+        "https://www.kirn.de/unsere-stadt/geschichte",
+        "https://www.kirn.de/touristik/sehenswuerdigkeiten"
+      ],
+      "editorial_notes": "Kreisstadt des früheren Verbandsgemeindegebiets Kirn-Land und historischer Ort im Nahetal. Kyrburg, erste urkundliche Erwähnung 1128; französische Zerstörung 1734. Fachwerk und Gebäude rund um den Marktplatz, Salm-Kyrburg-Bauten des 18. Jahrhunderts, Geschichte von Viehzucht, Gerberei und Steinindustrie. Hero photo: Blick von der Kyrburg aus auf Kirn 2008.jpg, Chris mz, Public domain.",
+      "editorial_summary": "Kirn ist eine traditionsreiche Stadt im Nahetal, geprägt von der Kyrburg über der Altstadt, Fachwerkhäusern, der Geschichte der Wildgrafen und handwerklich-industrieller Vergangenheit.",
       "discovery_scope": "global"
     }
   ],
