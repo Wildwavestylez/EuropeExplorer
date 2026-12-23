@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bingen-am-rhein",
+      "name": "Bingen am Rhein",
+      "route": "/places/germany/bingen-am-rhein",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9668,
+        "lon": 7.8966
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bingen nad Rýnem",
+        "de": "Bingen am Rhein",
+        "en": "Bingen on the Rhine",
+        "es": "Bingen del Rin",
+        "fr": "Bingen-sur-le-Rhin",
+        "it": "Bingen sul Reno",
+        "nl": "Bingen aan de Rijn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-birkenfeld",
       "name": "Birkenfeld",
       "route": "/places/germany/birkenfeld",

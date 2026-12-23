@@ -411,6 +411,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-ingelheim-am-rhein",
+      "name": "Ingelheim am Rhein",
+      "route": "/places/germany/ingelheim-am-rhein",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.978253,
+        "lon": 8.072756
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ingelheim am Rýně",
+        "de": "Ingelheim am Rhein",
+        "en": "Ingelheim am Rhine",
+        "es": "Ingelheim am Rin",
+        "fr": "Ingelheim-sur-le-Rhin",
+        "it": "Ingelheim sul Reno",
+        "nl": "Ingelheim aan de Rijn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-karlsruhe",
       "name": "Karlsruhe",
       "route": "/places/germany/karlsruhe",
