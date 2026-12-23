@@ -1871,7 +1871,7 @@ První společně potvrzené destinace v pořadí výroby:
 1864. Grünstadt – největší další město Landkreis Bad Dürkheim, historické regionální centrum v oblasti Pfälzerwald a vinic — HOTOVO
 1865. Haßloch – druhá největší další obec Landkreis Bad Dürkheim, významné sídlo v oblasti Vorderpfalz s historickým jádrem a rekreačním parkem — PSČ
 1866. Bad Kreuznach – Kreisstadt Landkreis Bad Kreuznach, lázeňské město na řece Nahe s historickým centrem, mostními domy a vinicemi — HOTOVO
-1867. Kirn – největší další město Landkreis Bad Kreuznach, historické centrum v údolí Nahe s hradem Kyrburg a vinařskou tradicí
+1867. Kirn – největší další město Landkreis Bad Kreuznach, historické centrum v údolí Nahe s hradem Kyrburg a vinařskou tradicí — HOTOVO
 1868. Meisenheim – druhé největší další město Landkreis Bad Kreuznach, zachovalé historické město s hrázděnými domy a středověkým půdorysem — PSČ
 1869. Wittlich – Kreisstadt Landkreis Bernkastel-Wittlich, historické centrum v oblasti Mosely s tržištěm, kostely a vinařskou krajinou
 1870. Bernkastel-Kues – největší další město Landkreis Bernkastel-Wittlich, známé hrázděným starým městem, vinařstvím a polohou na Mosele
