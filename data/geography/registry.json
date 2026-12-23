@@ -1,5 +1,5 @@
 {
-  "registry_version": 1392,
+  "registry_version": 1393,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -66648,6 +66648,62 @@
       ],
       "editorial_notes": "Historische Weinstadt am Moselmäander Zeller Hamm mit über 2.000 Jahren Geschichte. Römische Raststation an Moselfurt; mittelalterliche Befestigung mit Rundem und Viereckigem Turm. Weinlage Zeller Schwarze Katz, deren Name der lokalen Legende von 1863 um eine schwarze Katze und drei Weinfässer folgt. Marktplatz mit Katzbrunnen; Moselpromenade, steile Schieferweinberge und Collis-Turm. Hero photo Schwarze-Katz-Brunnen, Dietmar Rabich, CC BY-SA 4.0.",
       "editorial_summary": "Zell verbindet römische Wurzeln, mittelalterliche Stadtbefestigung und die Mosel-Weinkultur. Bekannt ist die Weinlage Zeller Schwarze Katz, deren Name laut lokaler Legende auf eine Weinprobe von 1863 zurückgeht; die Katzbrunnen-Fontäne prägt den Marktplatz."
+    },
+    {
+      "id": "de-kirchheimbolanden",
+      "name": "Kirchheimbolanden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kirchheimbolanden",
+      "source_file": "seo-pages/places/germany/kirchheimbolanden.js",
+      "coordinates": {
+        "lat": 49.6669,
+        "lon": 8.0118
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kirchheimbolanden",
+        "de": "Kirchheimbolanden",
+        "en": "Kirchheimbolanden",
+        "es": "Kirchheimbolanden",
+        "fr": "Kirchheimbolanden",
+        "it": "Kirchheimbolanden",
+        "nl": "Kirchheimbolanden"
+      },
+      "aliases": [
+        "Kirchheimbolanden, Rheinland-Pfalz",
+        "Kibo",
+        "Kerchem"
+      ],
+      "sources": [
+        "https://www.kirchheimbolanden.de/de/stadt-kirchheimbolanden-politik-geschichte-und-partnerschaft/geschichte-von-kirchheimbolanden.html",
+        "https://visit-kirchheimbolanden.de/ueber-kirchheimbolanden/",
+        "https://visit-kirchheimbolanden.de/sehen-entdecken/sehenswuerdigkeiten/",
+        "https://mera.vrn.de/freizeit/stadtrundgang/kirchheimbolanden/index.html",
+        "https://commons.wikimedia.org/wiki/File:Kirchheimbolanden,_Blick_vom_Schloss_zum_Turm_der_Peterskirche.jpg"
+      ],
+      "official_sources": [
+        "https://www.kirchheimbolanden.de/de/stadt-kirchheimbolanden-politik-geschichte-und-partnerschaft/geschichte-von-kirchheimbolanden.html",
+        "https://visit-kirchheimbolanden.de/ueber-kirchheimbolanden/",
+        "https://visit-kirchheimbolanden.de/sehen-entdecken/sehenswuerdigkeiten/"
+      ],
+      "editorial_notes": "Kreisstadt Donnersbergkreis, Rheinland-Pfalz, historische Kleinstadt mit Beinamen Kleine Residenz. Erwähnung Kirchheims 774; Stift/Remigiuskirche um 900; Stadtrechte 1368 unter Karl IV.; mittelalterliche Befestigung mit 850 m Mauer und acht Türmen, erhaltene Teile und mehrere Türme/Tore. Im 18. Jh. Residenz der Fürsten Nassau-Weilburg, barocke Hofanlage mit Schloss, Paulskirche, Orangerie, Ballhaus und Kavaliershäusern an Neue Allee. Stumm-Orgel in St. Paul, Mozarts Konzert 1778 als Überlieferung/Legende formulieren. Museum im Stadtpalais mit Regionalgeschichte bis 1848/49; Schillerhain und Donnersberg (687 m, höchster Berg der Pfalz). Map center 49.6669,8.0118, zoom 16. Hero photo Blick vom Schloss zum Turm der Peterskirche, Dguendel, Wikimedia Commons CC BY 3.0.",
+      "editorial_summary": "Kirchheimbolanden, die Kleine Residenz, verbindet mittelalterliche Stadtmauer und Türme mit dem barocken Schlossviertel und der Stumm-Orgel in der Paulskirche. Das Stadtpalais-Museum und die Landschaft am Schillerhain und Donnersberg ergänzen das historische Stadtbild."
     }
   ],
   "version": 1392
