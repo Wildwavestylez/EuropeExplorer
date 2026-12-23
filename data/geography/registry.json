@@ -1,5 +1,5 @@
 {
-  "registry_version": 1437,
+  "registry_version": 1438,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70003,6 +70003,60 @@
       "editorial_summary": "Rheinische Industriestadt mit Bayer-Geschichte, barockem Schloss Morsbroich, zeitgenössischer Kunst, Japanischem Garten und grünen Rheinufern.",
       "source_notes": "NRW Tourismus: Kunstexpress und Leverkusen; baukunst-nrw: Schloss Morsbroich; Leverkusen.com Denkmal; Wikimedia Commons: Schloss Morsbroich in Leverkusen.jpg, TipFox, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-kleve",
+      "name": "Kleve",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kleve",
+      "source_file": "seo-pages/places/germany/kleve.js",
+      "coordinates": {
+        "lat": 51.7878,
+        "lon": 6.1385
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kleve",
+        "de": "Kleve",
+        "en": "Kleve",
+        "es": "Kleve",
+        "fr": "Clèves",
+        "it": "Kleve",
+        "nl": "Kleef"
+      },
+      "aliases": [
+        "Kleve",
+        "Cleves",
+        "Kleef",
+        "Kleve am Niederrhein",
+        "Kleve, Nordrhein-Westfalen",
+        "Kleve, Germany"
+      ],
+      "sources": [
+        "https://www.kleve-erleben.de/en/Tourist-Attractions/",
+        "https://www.kleve-erleben.de/en/die-schwanenburg/",
+        "https://www.kleve-erleben.com/en/ein-tag-in-kleve/",
+        "https://www.niederrhein-tourismus.de/attraktion/schwanenburg-9df5db346d",
+        "https://commons.wikimedia.org/wiki/File:Schwanenburg_Kleve.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Kleve, historické centrum Dolního Rýna blízko nizozemské hranice. Schwanenburg je v pramenech zmiňován od 1020, labuť na věži souvisí s legendou o Lohengrinovi; hrad a město byly sídlem hrabat a vévodů z Kleve. Johann Moritz von Nassau-Siegen v 17. století přetvořil okolí v kulturní zahradní krajinu s alejemi, výhledy a historickými parky. Další hlavní body: gotická Stiftskirche St. Maria, Museum Kurhaus Kleve s vazbou na moderní umění a Josepha Beuyse. Reprezentativní mapový bod Schwanenburg/Schlossberg 51.7878,6.1385 zoom 17. Hero foto Schwanenburg Kleve.jpg, autor Maparial, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Kleve Erleben https://www.kleve-erleben.de/en/Tourist-Attractions/ ; https://www.kleve-erleben.de/en/die-schwanenburg/ ; Niederrhein Tourismus https://www.niederrhein-tourismus.de/attraktion/schwanenburg-9df5db346d ; Wikimedia https://commons.wikimedia.org/wiki/File:Schwanenburg_Kleve.jpg",
+      "created_from": "SEO_SEQUENCE.md item 1957; seven-language historical city landing page"
     }
   ],
   "version": 1436
