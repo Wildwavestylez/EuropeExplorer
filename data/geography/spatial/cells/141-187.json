@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-coesfeld",
+      "name": "Coesfeld",
+      "route": "/places/germany/coesfeld",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9459,
+        "lon": 7.1684
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Coesfeld",
+        "de": "Coesfeld",
+        "en": "Coesfeld",
+        "es": "Coesfeld",
+        "fr": "Coesfeld",
+        "it": "Coesfeld",
+        "nl": "Coesfeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-essen",
       "name": "Essen",
       "route": "/places/germany/essen",
