@@ -1,5 +1,5 @@
 {
-  "registry_version": 1436,
+  "registry_version": 1437,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -69950,7 +69950,60 @@
       "editorial_summary": "Rheinmetropole mit UNESCO-Dom, römischen Wurzeln, zwölf romanischen Kirchen, Museen und lebendiger Altstadt.",
       "source_notes": "KölnTourismus: Sehenswürdigkeiten und Altstadt; UNESCO World Heritage Centre: Cologne Cathedral; Wikimedia Commons: Köln cathedral.jpg, Bheemarasetty, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-leverkusen",
+      "name": "Leverkusen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/leverkusen",
+      "source_file": "seo-pages/places/germany/leverkusen.js",
+      "coordinates": {
+        "lat": 51.0333,
+        "lon": 6.9833
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leverkusen",
+        "de": "Leverkusen",
+        "en": "Leverkusen",
+        "es": "Leverkusen",
+        "fr": "Leverkusen",
+        "it": "Leverkusen",
+        "nl": "Leverkusen"
+      },
+      "aliases": [
+        "Leverkusen, Nordrhein-Westfalen",
+        "Leverkusen, Germany",
+        "Schloss Morsbroich",
+        "Bayer Leverkusen"
+      ],
+      "sources": [
+        "https://www.nrw-tourismus.de/bahntouren/kunstexpress",
+        "https://www.baukunst-nrw.de/objekte/742-schloss-morsbroich",
+        "https://www.leverkusen.com/denkmal/index.php?view=00001",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Morsbroich_in_Leverkusen.jpg"
+      ],
+      "editorial_notes": "Leverkusen, Stadt am Rhein in Nordrhein-Westfalen, mit junger urbaner Geschichte und starkem Industriebezug. Chemiker Carl Leverkus gründete im 19. Jahrhundert eine Ultramarinproduktion, nach ihm wurde die Stadt benannt; Bayer übernahm 1891 Areale der Fabrik. Schloss Morsbroich, ab 1220 erwähnt und 1774 barock umgebaut, ist heute Museum für zeitgenössische Kunst mit Park und Skulpturen. Japanischer Garten, Neulandpark und Rheinufer ergänzen das Kultur- und Grünangebot; die Stadt ist auch für Fußball und Bayer 04 bekannt. Repräsentativer Map-Punkt 51.0333,6.9833 nahe Stadtmitte, Zoom 14 für Zentrum und wichtige Ziele. Hero-Foto Schloss Morsbroich in Leverkusen.jpg, TipFox, Wikimedia Commons, CC BY-SA 4.0.",
+      "editorial_summary": "Rheinische Industriestadt mit Bayer-Geschichte, barockem Schloss Morsbroich, zeitgenössischer Kunst, Japanischem Garten und grünen Rheinufern.",
+      "source_notes": "NRW Tourismus: Kunstexpress und Leverkusen; baukunst-nrw: Schloss Morsbroich; Leverkusen.com Denkmal; Wikimedia Commons: Schloss Morsbroich in Leverkusen.jpg, TipFox, CC BY-SA 4.0.",
+      "created_from": "city_landing_page"
     }
   ],
-  "version": 1435
+  "version": 1436
 }
