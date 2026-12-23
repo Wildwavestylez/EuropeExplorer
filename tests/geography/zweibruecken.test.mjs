@@ -20,7 +20,7 @@ test('Zweibrücken registry and seven-locale destination landing page',async()=>
   assert.match(html,/Zweibrücken/)
   assert.match(html,/canonical/)
   assert.match(html,/hreflang/)
-  assert.match(html,/Rosengarten|Rose Garden|roseraie|roseto|rozentuin|rosaleda/)
+  assert.match(html,/Rosengarten|Rose Garden|růžová zahrada|roseraie|roseto|rozentuin|rosaleda/)
   assert.match(html,/CC BY-SA 4\.0/)
   assert.match(html,/49\.2484/)
   assert.match(html,/7\.3643/)
