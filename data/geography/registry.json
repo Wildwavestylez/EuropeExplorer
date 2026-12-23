@@ -1,5 +1,5 @@
 {
-  "registry_version": 1410,
+  "registry_version": 1411,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68181,6 +68181,57 @@
         "https://commons.wikimedia.org/wiki/File:Bad_Bergzabern_Schloss_01.jpg"
       ],
       "editorial_notes": "Historische Kurstadt in Südpfalz an der südlichen Deutschen Weinstraße, zwischen Weinbergen und Pfälzerwald/Wasgau. Stadtgeschichte geprägt von Pfalz-Zweibrücken; Wasserburg am Erlenbach im 12. Jh., heutiges Renaissance-Schloss auf deren Stelle, markant mit Rundtürmen und 1532 vollendetem Südflügel; mehrfach zerstört und 1720–1725 wiederaufgebaut. Verwinkelte Altstadt mit Stadtmauerresten, Marktplatz, Gasthaus Zum Engel. 1958 heilklimatischer Kurort, 1964 Kneippheilbad und Namenszusatz Bad; Petronella-Natriumchlorid-Thermalquelle, Südpfalz Therme und Kurpark ab 1970er. Repräsentativer Kartenpunkt 49.10355, 7.9995072 Schloss/Altstadt, Zoom 17. Hero-Foto Schloss Bergzabern, Andreas Praefcke, Wikimedia Commons, CC BY 4.0. Quellen: VG Bad Bergzabern, Pfalz.de, RLP Tourismus, Stadtportal, Südpfalz Therme, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
+    },
+    {
+      "id": "de-pirmasens",
+      "name": "Pirmasens",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/pirmasens",
+      "source_file": "seo-pages/places/germany/pirmasens.js",
+      "coordinates": {
+        "lat": 49.2017,
+        "lon": 7.6053
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pirmasens",
+        "de": "Pirmasens",
+        "en": "Pirmasens",
+        "es": "Pirmasens",
+        "fr": "Pirmasens",
+        "it": "Pirmasens",
+        "nl": "Pirmasens"
+      },
+      "aliases": [
+        "Pirmasens",
+        "Pirmasens, Südwestpfalz",
+        "Pirmasens, Rhineland-Palatinate",
+        "Schuhstadt Pirmasens"
+      ],
+      "sources": [
+        "https://www.pirmasens.de/tourismus/",
+        "https://www.pirmasens.de/tourismus/zu-gast-in-pirmasens/stadtgeschichte/",
+        "https://www.pirmasens.de/tourismus/zu-gast-in-pirmasens/sehenswuerdigkeiten/",
+        "https://dynamikum.de/region/?lang=en",
+        "https://commons.wikimedia.org/wiki/File:Pirmasens-Rheinberger-02-gje.jpg"
+      ],
+      "editorial_notes": "Kreisfreie Stadt und Zentrum der Südwestpfalz auf sieben Hügeln am Rand des Pfälzerwalds. Erstbeleg um 850 als pirminiseusna; Landgraf Ludwig IX. machte den Ort zur Garnison und 1763 zur Residenzstadt. Nach Ende der Garnison entwickelten Schuhherstellung und Handel den Ort zur deutschen Schuhmetropole; heute weiter Schuhkompetenz, Deutsche Schuhfachschule und ISC. Sehenswürdigkeiten: Exerzierplatz, Schlossplatz mit Schlossbrunnen und Treppen, St. Pirminius, Forum Alte Post mit Bürkel-Galerie und Hugo-Ball-Kabinett, Altes Rathaus/Stadtmuseum, Schusterbrunnen, ehemaliges Rheinberger-Schuhfabrikgebäude mit Dynamikum Science Center und Strecktalpark. Repräsentativer Kartenpunkt 49.2017, 7.6053 Exerzierplatz/Innenstadt, Zoom 16. Hero-Foto Rheinberger-Gebäude, Gerd Eichmann, Wikimedia Commons, CC BY-SA 3.0. Quellen: Stadt Pirmasens, Dynamikum, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     }
   ],
   "version": 1397
