@@ -1895,7 +1895,7 @@ První společně potvrzené destinace v pořadí výroby:
 1888. Landstuhl – největší město Landkreis Kaiserslautern, historické centrum známé Sickingenovým hradem a regionální správní i zdravotnická funkce — HOTOVO
 1889. Bruchmühlbach-Miesau – druhá nejlidnatější obec Landkreis Kaiserslautern, regionální sídlo s dopravním napojením a okolní krajinou Westrichu — HOTOVO
 1890. Ramstein-Miesenbach – třetí největší město Landkreis Kaiserslautern, regionální centrum u letecké základny Ramstein s historickým jádrem a významným dopravním napojením — PSČ
-1891. Kusel – Kreisstadt Landkreis Kusel, historické správní centrum západní Falce s tržištěm, muzeem a okolní krajinou
+1891. Kusel – Kreisstadt Landkreis Kusel, historické správní centrum západní Falce s tržištěm, muzeem a okolní krajinou — HOTOVO
 1892. Schönenberg-Kübelberg – největší další obec Landkreis Kusel, regionální centrum v oblasti Westrichu s historickými místními částmi
 1893. Waldmohr – druhá největší další obec Landkreis Kusel, regionální sídlo poblíž hranice Sárska s okolní venkovskou krajinou — PSČ
 1894. Mainz – hlavní město Rheinland-Pfalz a samostatné město (kreisfreie Stadt), historické centrum na Rýně s katedrálou, římským dědictvím a významnou kulturní i univerzitní funkcí
