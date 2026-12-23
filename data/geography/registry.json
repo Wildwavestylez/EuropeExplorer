@@ -1,5 +1,5 @@
 {
-  "registry_version": 1422,
+  "registry_version": 1423,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68973,6 +68973,61 @@
         "https://commons.wikimedia.org/wiki/File:20201011Stiftskirche_Neustadt1.jpg"
       ],
       "editorial_notes": "Kreisfreie Stadt im Herzen der Pfalz, Deutsche Weinstraße, Tor zum UNESCO-Biosphärenreservat Pfälzerwald; historische Altstadt mit Fachwerk, Marktplatz, Marktbrunnen, Scheffelhaus, gotischer Stiftskirche mit ungleichen Türmen. Kurfürst Ruprecht I. stiftete Stiftskirche 1356, Baubeginn 1368. Neustadt umfasst neun Weindörfer. Hambacher Schloss: mittelalterliche Kestenburg, Hambacher Fest 27. Mai 1832, Forderungen nach Bürgerrechten, Pressefreiheit und nationaler Einheit, schwarz-rot-goldene Flagge als Demokratiezeichen. Weinlesefest und Weinkultur. Map center Stiftskirche/Marktplatz 49.353756, 8.136163 zoom 17. Hero photo 20201011Stiftskirche Neustadt1.jpg, AnRo0002, Wikimedia Commons, CC0 1.0. Quellen Stadt Neustadt, Hambacher Schloss, Wikimedia Commons."
+    },
+    {
+      "id": "de-speyer",
+      "name": "Speyer",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/speyer",
+      "source_file": "seo-pages/places/germany/speyer.js",
+      "coordinates": {
+        "lat": 49.3172,
+        "lon": 8.4412
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Speyer",
+        "de": "Speyer",
+        "en": "Speyer",
+        "es": "Speyer",
+        "fr": "Speyer",
+        "it": "Speyer",
+        "nl": "Speyer"
+      },
+      "aliases": [
+        "Spira",
+        "Špýr"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/168",
+        "https://whc.unesco.org/en/list/1636",
+        "https://www.visitspeyer.de/en/speyer-cathedral-unesco-world-heritage",
+        "https://www.visitspeyer.de/en/jewish-heritage-and-jewish-life-in-speyer"
+      ],
+      "official_sources": [
+        "https://www.visitspeyer.de/en/speyer-cathedral-unesco-world-heritage",
+        "https://www.visitspeyer.de/en/jewish-heritage-and-jewish-life-in-speyer"
+      ],
+      "editorial_notes": "Imperial Romanesque cathedral, UNESCO ShUM Jewish heritage Judenhof/mikveh, old town and Technik Museum.",
+      "editorial_summary": "Speyer on the Rhine, shaped by the Imperial Cathedral and medieval Jewish SchUM heritage.",
+      "source_notes": "Coordinates use cathedral/old-town visitor core; main image Wikimedia Commons file 20140706Speyrer Dom.jpg by AnRo0002, CC0 1.0.",
+      "created_from": "SEO_SEQUENCE.md item 1935"
     }
   ],
   "version": 1402
