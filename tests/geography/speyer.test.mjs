@@ -10,3 +10,5 @@ test('Speyer registry and seven-locale landing page',async()=>{
  for(const lang of locales){const response=await onRequestGet({params:{lang}});assert.equal(response.status,200,lang);const html=await response.text();assert.match(html,/Speyer/);assert.match(html,/canonical/);assert.match(html,/hreflang/);assert.match(html,/UNESCO/);assert.match(html,/CC0 1\.0/);assert.match(html,/49\.3172/);assert.match(html,/8\.4412/);assert.match(html,/view=map/)}
  assert.equal((await onRequestGet({params:{lang:'xx'}})).status,404)
 })
+
+// Speyer's page uses the cathedral-centred map viewport and verified CC0 image attribution.
