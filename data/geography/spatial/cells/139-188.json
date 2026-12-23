@@ -504,6 +504,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-ludwigshafen-am-rhein",
+      "name": "Ludwigshafen am Rhein",
+      "route": "/places/germany/ludwigshafen-am-rhein",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.48121,
+        "lon": 8.44519
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ludwigshafen nad Rýnem",
+        "de": "Ludwigshafen am Rhein",
+        "en": "Ludwigshafen am Rhine",
+        "es": "Ludwigshafen am Rin",
+        "fr": "Ludwigshafen-sur-le-Rhin",
+        "it": "Ludwigshafen sul Reno",
+        "nl": "Ludwigshafen aan de Rijn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-mainz",
       "name": "Mainz",
       "route": "/places/germany/mainz",

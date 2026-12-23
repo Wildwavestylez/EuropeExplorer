@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-boppard",
+      "name": "Boppard",
+      "route": "/places/germany/boppard",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.23083,
+        "lon": 7.59111
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Boppard",
+        "de": "Boppard",
+        "en": "Boppard",
+        "es": "Boppard",
+        "fr": "Boppard",
+        "it": "Boppard",
+        "nl": "Boppard"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-cochem",
       "name": "Cochem",
       "route": "/places/germany/cochem",
@@ -220,6 +251,68 @@
         "fr": "Coblence",
         "it": "Coblenza",
         "nl": "Koblenz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lahnstein",
+      "name": "Lahnstein",
+      "route": "/places/germany/lahnstein",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.30962,
+        "lon": 7.59285
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lahnstein",
+        "de": "Lahnstein",
+        "en": "Lahnstein",
+        "es": "Lahnstein",
+        "fr": "Lahnstein",
+        "it": "Lahnstein",
+        "nl": "Lahnstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-neustadt-wied",
+      "name": "Neustadt (Wied)",
+      "route": "/places/germany/neustadt-wied",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.62292,
+        "lon": 7.42713
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neustadt (Wied)",
+        "de": "Neustadt (Wied)",
+        "en": "Neustadt (Wied)",
+        "es": "Neustadt (Wied)",
+        "fr": "Neustadt (Wied)",
+        "it": "Neustadt (Wied)",
+        "nl": "Neustadt (Wied)"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
