@@ -7,6 +7,7 @@ import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destina
 test('Euskirchen satisfies the shared destination-page contract in all seven locales', async () => {
   const relation = JSON.parse(await readFile(new URL('../../data/geography/relations/de-euskirchen.json', import.meta.url), 'utf8'))
   assert.equal(relation.destination_id, 'de-euskirchen')
+  assert.equal(relation.locales.cs[0].id, 'de-bad-neuenahr-ahrweiler', 'generated nearest-eight shard starts with the closest city')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     assert.equal(relation.locales[locale]?.length, 8, locale + ' has exactly eight nearest destinations')
     const response = await onRequestGet({ params: { lang: locale } })
