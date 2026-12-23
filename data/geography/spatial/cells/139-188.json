@@ -473,6 +473,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-mainz",
+      "name": "Mainz",
+      "route": "/places/germany/mainz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.99892,
+        "lon": 8.27412
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mainz",
+        "de": "Mainz",
+        "en": "Mainz",
+        "es": "Mainz",
+        "fr": "Mayence",
+        "it": "Magonza",
+        "nl": "Mainz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-mannheim",
       "name": "Mannheim",
       "route": "/places/germany/mannheim",
