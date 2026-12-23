@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-witzenhausen",
+      "name": "Witzenhausen",
+      "route": "/places/germany/witzenhausen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3419,
+        "lon": 9.8554
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Witzenhausen",
+        "de": "Witzenhausen",
+        "en": "Witzenhausen",
+        "es": "Witzenhausen",
+        "fr": "Witzenhausen",
+        "it": "Witzenhausen",
+        "nl": "Witzenhausen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
