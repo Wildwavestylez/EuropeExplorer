@@ -223,6 +223,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-schwalmstadt",
+      "name": "Schwalmstadt",
+      "route": "/places/germany/schwalmstadt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9118,
+        "lon": 9.1858
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwalmstadt",
+        "de": "Schwalmstadt",
+        "en": "Schwalmstadt",
+        "es": "Schwalmstadt",
+        "fr": "Schwalmstadt",
+        "it": "Schwalmstadt",
+        "nl": "Schwalmstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

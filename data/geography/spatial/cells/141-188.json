@@ -1,0 +1,73 @@
+{
+  "cell_id": "141-188",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "de-frankenberg-eder",
+      "name": "Frankenberg (Eder)",
+      "route": "/places/germany/frankenberg-eder",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.064,
+        "lon": 8.8
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankenberg (Eder)",
+        "de": "Frankenberg (Eder)",
+        "en": "Frankenberg (Eder)",
+        "es": "Frankenberg (Eder)",
+        "fr": "Frankenberg (Eder)",
+        "it": "Frankenberg (Eder)",
+        "nl": "Frankenberg (Eder)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-korbach",
+      "name": "Korbach",
+      "route": "/places/germany/korbach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.275,
+        "lon": 8.873
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Korbach",
+        "de": "Korbach",
+        "en": "Korbach",
+        "es": "Korbach",
+        "fr": "Korbach",
+        "it": "Korbach",
+        "nl": "Korbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
