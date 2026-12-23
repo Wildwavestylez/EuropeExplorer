@@ -1943,7 +1943,7 @@ První společně potvrzené destinace v pořadí výroby:
 1934. Neustadt an der Weinstraße – samostatné město (kreisfreie Stadt) na Německé vinné stezce, historické centrum s tržištěm a gotickým kostelem, vinařskou tradicí a blízkostí hradu Hambach — HOTOVO
 1935. Speyer – samostatné město (kreisfreie Stadt) na Rýně, proslulé románským dómem UNESCO, historickou židovskou tradicí, starým městem a technickým muzeem — HOTOVO
 1936. Zweibrücken – samostatné město (kreisfreie Stadt) v jihozápadní Falci, historické vévodské centrum s barokním zámkem, rozsáhlou růžovou zahradou a tradicí chovu koní — HOTOVO
-1937. Aachen – správní sídlo StädteRegion Aachen a historické císařské město s dómem UNESCO, katedrálou, karolínským dědictvím a významnou univerzitní i kulturní funkcí
+1937. Aachen – správní sídlo StädteRegion Aachen a historické císařské město s dómem UNESCO, katedrálou, karolínským dědictvím a významnou univerzitní i kulturní funkcí — HOTOVO
 1938. Eschweiler – druhé největší město StädteRegion Aachen, historické centrum na Inde s průmyslovou minulostí, zámkem Weisweiler a blízkostí přírodního parku Eifel
 1939. Düren – Kreisstadt Kreis Düren, regionální centrum na řece Rur s historickým městským jádrem, muzeem Leopolda-Hoesch a významnou průmyslovou i kulturní tradicí
 1940. Jülich – druhé největší město Kreis Düren, renesanční pevnostní město s citadelou, historickým centrem a výzkumným kampusem Forschungszentrum Jülich
