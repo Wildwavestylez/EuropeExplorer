@@ -1854,7 +1854,7 @@ První společně potvrzené destinace v pořadí výroby:
 1847. Homburg – Kreisstadt Saarpfalz-Kreis, historické centrum s tržištěm a římským dědictvím, významné zdravotnické, univerzitní a regionální centrum — HOTOVO
 1848. St. Ingbert – největší další město Saarpfalz-Kreis, historické průmyslové a kulturní centrum na západě okresu — HOTOVO
 1849. Blieskastel – třetí největší město Saarpfalz-Kreis, barokní historické centrum a brána do biosférické rezervace Bliesgau — PSČ
-1850. St. Wendel – Kreisstadt Landkreis St. Wendel, historické centrum s bazilikou, tržištěm a významnou regionální funkcí v severním Sársku
+1850. St. Wendel – Kreisstadt Landkreis St. Wendel, historické centrum s bazilikou, tržištěm a významnou regionální funkcí v severním Sársku — HOTOVO
 1851. Tholey – největší další obec Landkreis St. Wendel, známá benediktinským opatstvím a bazilikou sv. Mauritius i polohou pod vrchem Schaumberg
 1852. Marpingen – druhá největší další obec Landkreis St. Wendel, regionální centrum s poutním místem Härtelwald a venkovskou krajinou — PSČ
 1853. Saarbrücken – Verwaltungssitz Regionalverband Saarbrücken a hlavní město Sárska, historické centrum, barokní Ludwigskirche a významná francouzsko-německá kulturní metropole
