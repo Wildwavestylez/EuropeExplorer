@@ -15,7 +15,7 @@ test('Neuwied renders seven localized pages about its tolerant foundation and Rh
   assert.ok(html.includes('view=map')&&html.includes('country=DE')&&html.includes('lat=50.4289')&&html.includes('lon=7.4612')&&html.includes('zoom=16'),locale+' map deep link')
   assert.ok(html.includes('Neuwied%2C_Schloss_Neuwied.jpg'),locale+' representative castle photo')
   assert.ok(html.includes('Wolkenkratzer')&&html.includes('CC BY-SA 3.0'),locale+' photo credit and license')
-  assert.ok(html.includes('1653')&&html.includes('Rhein'),locale+' foundation and river history')
+  assert.ok(html.includes('1653')&&['Rhein','Rhine','Rin','Rhin','Reno','Rijn','Rýn'].some(word=>html.includes(word)),locale+' foundation and river history')
   assert.ok(html.includes('1928')&&html.includes('7,5')||html.includes('7.5'),locale+' flood embankment facts')
  }
  assert.equal((await onRequestGet({params:{lang:'xx'}})).status,404)
