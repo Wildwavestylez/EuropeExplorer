@@ -70841,7 +70841,56 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-oberhausen",
+      "name": "Oberhausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberhausen",
+      "source_file": "seo-pages/places/germany/oberhausen.js",
+      "coordinates": {
+        "lat": 51.4963,
+        "lon": 6.8638
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberhausen",
+        "de": "Oberhausen",
+        "en": "Oberhausen",
+        "es": "Oberhausen",
+        "fr": "Oberhausen",
+        "it": "Oberhausen",
+        "nl": "Oberhausen"
+      },
+      "aliases": [
+        "Oberhausen, Ruhr",
+        "Oberhausen, North Rhine-Westphalia",
+        "Oberhausen, Germany"
+      ],
+      "sources": [
+        "https://www.gasometer.de/en/the-gasometer/history",
+        "https://www.gasometer.de/en/the-gasometer/change",
+        "https://www.oberhausen.de/de/index/tourismus-freizeit/stadtportrait/sehenswuerdigkeiten/gasometer.php",
+        "https://commons.wikimedia.org/wiki/File:Gasometer_in_Oberhausen.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Porúří, Severní Porýní-Vestfálsko. Městská identita vychází z těžby uhlí, koksoven a železáren; Gasometer u kanálu Rýn-Herne byl uveden do provozu roku 1929, měří 117,5 m na výšku a 67,6 m v průměru, sloužil jako průmyslový zásobník plynu a byl odstaven roku 1988. V letech 1993–94 přestavěn na výstavní halu, nyní kulturní dominanta s vyhlídkou. Neue Mitte zahrnuje CentrO, arénu, restaurace a promenády. Hero fotografie Gasometer in Oberhausen.jpg, Oliver Freisenich, Wikimedia Commons, CC BY-SA 3.0 Germany. Souřadnice reprezentativního centra/Gasometer: 51.4963, 6.8638. Zdroje Gasometer official history/change, city tourism portal a Wikimedia Commons."
     }
   ],
-  "version": 1441
+  "version": 1442
 }
