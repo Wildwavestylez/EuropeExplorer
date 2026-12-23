@@ -1952,7 +1952,7 @@ První společně potvrzené destinace v pořadí výroby:
 1943. Heinsberg – Kreisstadt Kreis Heinsberg, historické město na řece Wurm s pozůstatky opevnění, kostely a významnou funkcí v západním pohraničí Německa — HOTOVO
 1944. Erkelenz – největší další město Kreis Heinsberg, historické centrum s bazilikou sv. Lamberta, tržištěm a regionální tradicí v oblasti Dolního Rýna — HOTOVO
 1945. Gummersbach – Kreisstadt Oberbergischer Kreis, historické a průmyslové centrum Bergisches Land s městským jádrem, kulturními institucemi a okolními lesnatými kopci — HOTOVO
-1946. Wiehl – druhé největší město Oberbergischer Kreis, malebné regionální centrum s historickými místními částmi, jeskyní Wiehler Tropfsteinhöhle a přírodou Oberbergisches Land
+1946. Wiehl – druhé největší město Oberbergischer Kreis, malebné regionální centrum s historickými místními částmi, jeskyní Wiehler Tropfsteinhöhle a přírodou Oberbergisches Land — HOTOVO
 1947. Bergheim – Kreisstadt Rhein-Erft-Kreis, regionální centrum na Erftu s historickým starým městem, zámkem Paffendorf a průmyslovou historií rýnské hnědouhelné oblasti
 1948. Kerpen – největší další město Rhein-Erft-Kreis, historické město s hradem Loersfeld, závodní tradicí Michaela Schumachera a významnou polohou v oblasti Kolína
 1949. Bergisch Gladbach – Kreisstadt Rheinisch-Bergischer Kreis a největší město Bergisches Land, s historickou čtvrtí Bensberg, barokním zámkem a tradicí papírenského průmyslu
