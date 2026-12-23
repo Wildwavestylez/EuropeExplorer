@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bebra",
+      "name": "Bebra",
+      "route": "/places/germany/bebra",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.969,
+        "lon": 9.795
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bebra",
+        "de": "Bebra",
+        "en": "Bebra",
+        "es": "Bebra",
+        "fr": "Bebra",
+        "it": "Bebra",
+        "nl": "Bebra"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-gelnhausen",
       "name": "Gelnhausen",
       "route": "/places/germany/gelnhausen",

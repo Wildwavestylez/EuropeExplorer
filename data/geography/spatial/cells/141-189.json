@@ -1,0 +1,104 @@
+{
+  "cell_id": "141-189",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "de-baunatal",
+      "name": "Baunatal",
+      "route": "/places/germany/baunatal",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2518,
+        "lon": 9.4154
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baunatal",
+        "de": "Baunatal",
+        "en": "Baunatal",
+        "es": "Baunatal",
+        "fr": "Baunatal",
+        "it": "Baunatal",
+        "nl": "Baunatal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-kassel",
+      "name": "Kassel",
+      "route": "/places/germany/kassel",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3159,
+        "lon": 9.3936
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kassel",
+        "de": "Kassel",
+        "en": "Kassel",
+        "es": "Kassel",
+        "fr": "Cassel",
+        "it": "Kassel",
+        "nl": "Kassel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-vellmar",
+      "name": "Vellmar",
+      "route": "/places/germany/vellmar",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3592,
+        "lon": 9.4631
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vellmar",
+        "de": "Vellmar",
+        "en": "Vellmar",
+        "es": "Vellmar",
+        "fr": "Vellmar",
+        "it": "Vellmar",
+        "nl": "Vellmar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
