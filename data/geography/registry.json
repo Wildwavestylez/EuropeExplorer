@@ -1,5 +1,5 @@
 {
-  "registry_version": 1374,
+  "registry_version": 1375,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -65053,6 +65053,57 @@
         "https://www.corvinushaus.de/orte/liebfrauenkirche-zu-witzenhausen"
       ],
       "editorial_notes": "Samostatná městská destinace, druhé největší město Werra-Meißner-Kreis v severním Hesensku, v údolí Werra. Městská práva 1225. Historické centrum s hrázděnými domy, renesanční radnicí, Liebfrauenkirche (gotická trojlodní halová stavba kolem 1250), zbytky středověké městské hradby a Diebesturm (letní vyhlídková věž). Okolí je jednou z největších evropských oblastí pěstování třešní; jarní květ a letní Kesperkirmes. Univerzitní tradice: Fachbereich Ökologische Agrarwissenschaften Universität Kassel, tropický skleník v bývalém Wilhelmitenkloster a etnologické muzeum. Jacob Grimm byl přijat ve Witzenhausenu po útěku z Hannoveru v roce 1837 jako jeden z Göttinger Sieben. Reprezentativní mapový bod historického centra/Marktplatz 51.3419,9.8554, zoom 16. Hero fotografie vynechána, protože nebyla ověřena konkrétní reuse licence pro vhodný charakteristický obrázek. Zdroje: Friedland Tourismus, Werratal Tourismus, Geo-Naturpark Frau-Holle-Land, evangelická farnost Witzenhausen."
+    },
+    {
+      "id": "de-saarland",
+      "name": "Saarland",
+      "country_code": "DE",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/saarland",
+      "source_file": "seo-pages/places/germany/saarland.js",
+      "coordinates": {
+        "lat": 49.5077,
+        "lon": 6.5421
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saarland",
+        "de": "Saarland",
+        "en": "Saarland",
+        "es": "Sarre",
+        "fr": "Sarre",
+        "it": "Saarland",
+        "nl": "Saarland"
+      },
+      "aliases": [
+        "Saarland, Germany",
+        "Saarland, Deutschland",
+        "Sarre, Allemagne",
+        "Sarre, Alemania"
+      ],
+      "sources": [
+        "https://www.saarland.de/DE/land-leute/tourismus-freizeit",
+        "https://www.germany.travel/en/inspiring-germany/saarland.html",
+        "https://www.unesco.de/staette/voelklinger-huette/",
+        "https://www.urlaub.saarland/tipps-stories/unsere-reisetipps/6-highlights-im-saarland",
+        "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Saarschleife.jpg"
+      ],
+      "editorial_notes": "Německá spolková země v jihozápadní části Německa, sousedí s Francií a Lucemburskem; nejmenší německá země podle rozlohy. Saarland má složitou francouzsko-německou politickou historii, po druhé světové válce zvláštní status a začlenění do SRN v roce 1957. Völklinger Hütte je zachovalý železářský komplex z vrcholu průmyslové éry, první průmyslová památka UNESCO, zapsána 1994. Přírodní ikonou je Saarschleife u Mettlachu, výhled z Cloef a Baumwipfelpfad; lesy, Saar-Hunsrück-Steig, Bostalsee, římská Villa Borg. Mapový bod 49.5077,6.5421 u Saarschleife, zoom 9 jako široký regionální pohled. Hlavní foto: Aerial image of the Saarschleife.jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, licenční stránka https://creativecommons.org/licenses/by-sa/4.0/. Sources: Saarland official tourism, Germany Travel, Deutsche UNESCO-Kommission, Urlaub Saarland."
     }
   ],
   "version": 1365
