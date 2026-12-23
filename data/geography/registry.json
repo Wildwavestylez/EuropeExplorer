@@ -1,5 +1,5 @@
 {
-  "registry_version": 1408,
+  "registry_version": 1409,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68077,7 +68077,59 @@
         "https://commons.wikimedia.org/wiki/File:Landau-Rathausplatz-12-Nordostecke-2025-gje.jpg"
       ],
       "editorial_notes": "Kreisfreie Stadt im Süden von Rheinland-Pfalz und Verwaltungssitz des Landkreises Südliche Weinstraße, an der südlichen Deutschen Weinstraße zwischen Vorderpfalz und Pfälzerwald. Vauban-Festung ab 1688 für Ludwig XIV. erbaut, nach 1872 weitgehend geschleift; erhaltene Teile, Glacis und Anlagen entlang der 7,6 km langen Route Vauban. Rathausplatz nach Stadtbrand 1689 als Waffen- und Paradeplatz angelegt; heutiges Stadtzentrum mit Rathaus, Altem Kaufhaus, Böckingschem Haus und Reiterdenkmal Luitpold (1892). Deutsches Tor als nordöstlicher Zugang, Französisches Tor im Süden; gotische Stiftskirche, Jugendstil-Festhalle, Universität und acht Weinbau-Stadtteile. Repräsentativer Kartenpunkt 49.19828, 8.11230 Rathausplatz, Zoom 16. Hero-Foto Rathausplatz, Gerd Eichmann, Wikimedia Commons, CC BY 4.0. Quellen: visitlandau.de, rlp-tourismus.com, pfalz.de, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
+    },
+    {
+      "id": "de-herxheim-bei-landau-pfalz",
+      "name": "Herxheim bei Landau/Pfalz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/herxheim-bei-landau-pfalz",
+      "source_file": "seo-pages/places/germany/herxheim-bei-landau-pfalz.js",
+      "coordinates": {
+        "lat": 49.14642,
+        "lon": 8.21523
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herxheim bei Landau/Pfalz",
+        "de": "Herxheim bei Landau/Pfalz",
+        "en": "Herxheim bei Landau/Pfalz",
+        "es": "Herxheim bei Landau/Pfalz",
+        "fr": "Herxheim bei Landau/Pfalz",
+        "it": "Herxheim bei Landau/Pfalz",
+        "nl": "Herxheim bei Landau/Pfalz"
+      },
+      "aliases": [
+        "Herxheim bei Landau/Pfalz",
+        "Herxheim bei Landau",
+        "Herxheim",
+        "Herxheim, Südliche Weinstraße"
+      ],
+      "sources": [
+        "https://herxheim.suedlicheweinstrasse.de/",
+        "https://www.herxheim.de/kultur/museum/",
+        "https://www.pfalz.de/de/sehenswuerdigkeit/herxheim-mit-hayna",
+        "https://www.museumsportal-rlp.de/museen/museum-herxheim",
+        "https://www.rlp-tourismus.com/de/touren/kapellen-rundwanderweg-herxheim-bei/tour.html",
+        "https://commons.wikimedia.org/wiki/File:Kirche_Mari%C3%A4_Himmelfahrt_in_Herxheim_bei_Landau.jpg"
+      ],
+      "editorial_notes": "Größte Ortsgemeinde im Landkreis Südliche Weinstraße, Südpfälzer Kultur- und Tabakort nahe Landau. Museum Herxheim in einem historischen Tabakbauernhof präsentiert Alltagsgeschichte, Tabakanbau und außergewöhnliche Funde der Linearbandkeramik aus einem vor rund 7.000 Jahren genutzten Ritualplatz mit tausenden menschlichen Knochen; die Interpretation wird wissenschaftlich untersucht. Weitere lokale Merkmale: Fachwerkhäuser, Kirche Mariä Himmelfahrt, Villa Wieser mit Brunnen, Theater Chawwerusch, Tabakwiegehallen und Kapellenring mit acht Kapellen; Ortsteil Hayna erhielt 1983 Gold bei „Unser Dorf soll schöner werden“. Repräsentativer Kartenpunkt 49.14642, 8.21523 im Ortszentrum, Zoom 16. Hero-Foto Kirche Mariä Himmelfahrt, Johner, Wikimedia Commons, CC BY-SA 3.0. Quellen: herxheim.de, pfalz.de, Museumsportal Rheinland-Pfalz, rlp-tourismus.com, Wikimedia Commons. Eigenständige Ortsseite in sieben Sprachen, global discovery scope."
     }
   ],
-  "version": 1395
+  "version": 1396
 }
