@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-koblenz",
+      "name": "Koblenz",
+      "route": "/places/germany/koblenz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.36309,
+        "lon": 7.60556
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Koblenz",
+        "de": "Koblenz",
+        "en": "Koblenz",
+        "es": "Coblenza",
+        "fr": "Coblence",
+        "it": "Coblenza",
+        "nl": "Koblenz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-remagen",
       "name": "Remagen",
       "route": "/places/germany/remagen",
