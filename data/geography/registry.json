@@ -69085,7 +69085,57 @@
       "editorial_summary": "Zweibrücken in der Südwestpfalz, ehemalige herzogliche Residenz mit Barockschloss, Rosengarten und jahrhundertealter Pferdetradition.",
       "source_notes": "Map centre at Schlossplatz/Residenzschloss, 49.2484, 7.3643, zoom 17. Main photo Schloss Zweibrücken 2026.jpg by TeKaBe, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 1936"
+    },
+    {
+      "id": "de-eschweiler",
+      "name": "Eschweiler",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eschweiler",
+      "source_file": "seo-pages/places/germany/eschweiler.js",
+      "coordinates": {
+        "lat": 50.8185,
+        "lon": 6.2711
+      },
+      "parent_id": "de-nordrhein-westfalen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eschweiler",
+        "de": "Eschweiler",
+        "en": "Eschweiler",
+        "es": "Eschweiler",
+        "fr": "Eschweiler",
+        "it": "Eschweiler",
+        "nl": "Eschweiler"
+      },
+      "aliases": [
+        "Eschweiler",
+        "Eschweiler an der Inde",
+        "Eschweiler, Städteregion Aachen"
+      ],
+      "sources": [
+        "https://www.eschweiler.de/stadt-rathaus/eschweiler-in-zahlen-fakten/stadtgeschichte/",
+        "https://www.eschweiler.de/stadt-rathaus/eschweiler-in-zahlen-fakten/stadtportait/",
+        "https://www.freizeitportal.staedteregion-aachen.de/service-informationen/die-10-kommunen/eschweiler",
+        "https://www.eschweiler.de/freizeit-erleben/erleben/sehenswuerdigkeiten/burg-weisweiler/",
+        "https://commons.wikimedia.org/wiki/File:Eschweiler-Weisweiler,_Burg_Weisweiler.jpg"
+      ],
+      "editorial_notes": "Zweitgrößte Stadt der StädteRegion Aachen (laut Stadtportal rund 58.500 Einwohner), an der Inde am Nordrand der Eifel. Schriftlich 828 als karolingisches Königsgut Ascvilare erwähnt, Stadtrechte 1858. Bergbau und Metallverarbeitung, später Braunkohletagebau bei Weisweiler prägten Stadt und Umgebung; Blausteinsee ist heutiges Erholungsgebiet auf ehemaligem Abbauareal. Weitere markante Ziele: Ruinen der Wasserburg Weisweiler, Innenstadt/Markt, Kulturzentrum Talbahnhof, rheinischer Karneval. City landing page in sieben Sprachen, global discovery. Map center 50.8185, 6.2711 zoom 16; hero image of Burg Weisweiler from Wikimedia Commons, author Eschweiler, public domain dedication, exact Commons file page."
     }
   ],
-  "version": 1403
+  "version": 1404
 }
