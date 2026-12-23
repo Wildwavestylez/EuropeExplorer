@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bonn",
+      "name": "Bonn",
+      "route": "/places/germany/bonn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7342,
+        "lon": 7.0997
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bonn",
+        "de": "Bonn",
+        "en": "Bonn",
+        "es": "Bonn",
+        "fr": "Bonn",
+        "it": "Bonn",
+        "nl": "Bonn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-boppard",
       "name": "Boppard",
       "route": "/places/germany/boppard",
@@ -468,6 +499,68 @@
         "fr": "Remagen",
         "it": "Remagen",
         "nl": "Remagen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-siegburg",
+      "name": "Siegburg",
+      "route": "/places/germany/siegburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8009,
+        "lon": 7.2075
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Siegburg",
+        "de": "Siegburg",
+        "en": "Siegburg",
+        "es": "Siegburg",
+        "fr": "Siegburg",
+        "it": "Siegburg",
+        "nl": "Siegburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-troisdorf",
+      "name": "Troisdorf",
+      "route": "/places/germany/troisdorf",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8173,
+        "lon": 7.1658
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Troisdorf",
+        "de": "Troisdorf",
+        "en": "Troisdorf",
+        "es": "Troisdorf",
+        "fr": "Troisdorf",
+        "it": "Troisdorf",
+        "nl": "Troisdorf"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
