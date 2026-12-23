@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-goch",
+      "name": "Goch",
+      "route": "/places/germany/goch",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.6784,
+        "lon": 6.1583
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Goch",
+        "de": "Goch",
+        "en": "Goch",
+        "es": "Goch",
+        "fr": "Goch",
+        "it": "Goch",
+        "nl": "Goch"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-heinsberg",
       "name": "Heinsberg",
       "route": "/places/germany/heinsberg",
