@@ -1,5 +1,5 @@
 {
-  "registry_version": 1443,
+  "registry_version": 1444,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70531,6 +70531,57 @@
       ],
       "editorial_notes": "Samostatná městská destinace na západním okraji Rhein-Ruhr v Dolním Rýně. Hlavním historickým tématem je Schloss Moers, bývalá vodní tvrz hrabat z Moers, původní věžový hrad kolem roku 1200 a dnešní kulturní areál s Grafschafter Museum (od 1908) a Schlosstheater; navazující Schlosspark a historické centrum. Městský požár 1605 zničil mnoho starších záznamů. Souřadnice reprezentativního centra hradu a starého města 51.4499,6.6247, zoom 16. Hero fotografie: Moers, Schloss, 2024-07 CN-01.jpg, Steffen Schmitz (Carschten), Wikimedia Commons, CC BY-SA 4.0. Zdroje: baukunst-nrw, Grafschafter Museums- und Geschichtsverein Moers, Niederrhein Tourismus, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1966; seven-language city landing page"
+    },
+    {
+      "id": "de-dusseldorf",
+      "name": "Düsseldorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/duesseldorf",
+      "source_file": "seo-pages/places/germany/duesseldorf.js",
+      "coordinates": {
+        "lat": 51.2256,
+        "lon": 6.7735
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Düsseldorf",
+        "de": "Düsseldorf",
+        "en": "Düsseldorf",
+        "es": "Düsseldorf",
+        "fr": "Düsseldorf",
+        "it": "Düsseldorf",
+        "nl": "Düsseldorf"
+      },
+      "aliases": [
+        "Düsseldorf",
+        "Duesseldorf",
+        "Düsseldorf, Nordrhein-Westfalen",
+        "Düsseldorf, Germany"
+      ],
+      "sources": [
+        "https://www.duesseldorf.de/int/duesseldorf-from-fishing-village-to-metropolis",
+        "https://www.duesseldorf.de/int/tourism/discover/old-town",
+        "https://www.visitduesseldorf.de/en/attractions/rhine-embankment-promenade-36aa00a3a7",
+        "https://www.visitduesseldorf.de/en/experience/sights",
+        "https://commons.wikimedia.org/wiki/File:Düsseldorf_(DE),_Rheinuferpromenade_--_2023_--_0027.jpg"
+      ],
+      "editorial_notes": "Düsseldorf, kreisfreie Stadt und Landeshauptstadt Nordrhein-Westfalens seit 1946, metropole am Rhein in der Rhein-Ruhr-Region. Der Ort an der Düssel-Mündung erhielt 1288 Stadtrechte. Altstadt mit Burgplatz, Schlossturm, St. Lambertus, historischem Rathaus und Jan-Wellem-Denkmal; die Altstadt ist ein halber Quadratkilometer mit mehr als 260 Gaststätten/Bars. Rheinuferpromenade mit Blick auf Oberkassel, Königsallee als berühmter Boulevard, MedienHafen mit umgenutzten Hafenbauten und moderner Architektur. Bedeutendes Kunstzentrum mit Kunstsammlung NRW/K20/K21, Kunstakademie und Museen. Repräsentativer Map-Center: Altstadt/Burgplatz und Rheinuferpromenade 51.2256,6.7735, zoom 16. Hero photo Rheinuferpromenade at blue hour, Anil Öztas, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Düsseldorf, Visit Düsseldorf, Wikimedia Commons."
     }
   ],
   "version": 1439
