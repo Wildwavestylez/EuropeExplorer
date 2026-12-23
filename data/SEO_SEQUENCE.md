@@ -1975,7 +1975,7 @@ První společně potvrzené destinace v pořadí výroby:
 1966. Moers – největší město Kreis Wesel, historické centrum s hradem Moers, městským parkem a kulturní tradicí na západním okraji oblasti Rhein-Ruhr — HOTOVO
 1967. Düsseldorf – hlavní město Nordrhein-Westfalen a samostatné město (kreisfreie Stadt), známé historickým Altstadtem, promenádou na Rýně, uměleckými institucemi a významným módním i obchodním centrem — HOTOVO
 1968. Duisburg – samostatné město (kreisfreie Stadt) na soutoku Rýna a Ruhr, významné průmyslové a přístavní centrum s Landschaftspark Duisburg-Nord, vnitřním přístavem a muzei — HOTOVO
-1969. Essen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, kulturní a průmyslové centrum s památkou UNESCO Zeche Zollverein, muzeem Folkwang a historickou vilou Hügel
+1969. Essen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, kulturní a průmyslové centrum s památkou UNESCO Zeche Zollverein, muzeem Folkwang a historickou vilou Hügel — HOTOVO
 1970. Krefeld – samostatné město (kreisfreie Stadt), historické centrum textilního průmyslu známé hedvábnickou tradicí, muzeem Haus der Seidenkultur a architekturou Bauhausu
 1971. Mönchengladbach – samostatné město (kreisfreie Stadt) na západě oblasti Rhein-Ruhr, s münsterskou bazilikou, muzeem Abteiberg, historickými čtvrtěmi a fotbalovou tradicí
 1972. Mülheim an der Ruhr – samostatné město (kreisfreie Stadt) na řece Ruhr, známé vodní a říční krajinou, zámkem Broich, historickým centrem a industriálním dědictvím
