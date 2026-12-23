@@ -1,5 +1,5 @@
 {
-  "registry_version": 1375,
+  "registry_version": 1376,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -47705,6 +47705,56 @@
         "https://commons.wikimedia.org/wiki/File:Marktplatz_1_Memmingen_20190517_002.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page Memmingen, bývalé svobodné říšské město v bavorském Švábsku. První zmínka 1128; rozvoj říšského města od 1268, cechovní ústava 1347. Historické centrum s Marktplatz, Rathaus (pozdně středověké jádro 1488, rokoková fasáda 1765), Steuerhaus (1495), Großzunft, Hermansbau/Stadtmuseum (1766), Antonierhaus s muzei, Siebendächerhaus hrázděný dům koželuhů z 1601 (poškozen 1945 a obnoven), Weinmarkt s cechovními domy a Freiheitsbrunnen. V Kramerzunft se roku 1525 setkali zástupci sedláků a Sebastian Lotzer sepsal Dvanáct článků, důležitý raný text evropských dějin svobody a práv. Reprezentativní mapový bod historického Marktplatz 47.9878,10.1817, zoom 16. Hero fotografie Marktplatz 1 Memmingen 20190517 002.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Memmingen Tourismus (historické budovy a městská brožura), městský portál Denkmalpflege, Wikimedia Commons. Sedm jazyků CS/DE/EN/ES/FR/IT/NL, global discovery scope."
+    },
+    {
+      "id": "de-merzig",
+      "name": "Merzig",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/merzig",
+      "source_file": "seo-pages/places/germany/merzig.js",
+      "coordinates": {
+        "lat": 49.4432,
+        "lon": 6.642
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Merzig",
+        "de": "Merzig",
+        "en": "Merzig",
+        "es": "Merzig",
+        "fr": "Merzig",
+        "it": "Merzig",
+        "nl": "Merzig"
+      },
+      "aliases": [
+        "Merzig, Saarland, Germany",
+        "Merzig, Saarland, Deutschland"
+      ],
+      "sources": [
+        "https://www.merzig.de/leben-in-merzig/merzig-auf-einen-blick/",
+        "https://www.merzig.de/tourismus-kultur/",
+        "https://www.merzig.de/leben-in-merzig/ortsteile/merzig-kernstadt/",
+        "https://www.merzig-wadern.de/Region-Freizeit/St%C3%A4dte-Gemeinden/Merzig",
+        "https://www.saarschleifenland.de/ort/merzig-63559accb4",
+        "https://commons.wikimedia.org/wiki/File:Merzig,_the_church_%22St.Peter%22.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Merzig-Wadern im Saarland, am Fluss Saar in der Saar-Lor-Lux-Region nahe Frankreich und Luxemburg. Bedeutende historische Merkmale: St. Peter als romanischer Sakralbau mit barockem Interieur, historisches Rathaus, Fellenberg-Schlösschen/Museum. Wolfspark Werner Freund im Kammerforst prägte den Beinamen „Stadt der Wölfe“; Garten der Sinne auf dem Kreuzberg, Viez (saarländischer Apfelwein), Wander- und Radwege, Flusslandschaft und Weinberge. Offizielle Stadtinformationen nennen keltisch-römische Ursprünge, mittelalterliche Verwaltungsgeschichte des Merzig-Saargau und formelle Stadtrechte im 19. Jahrhundert. Map center 49.4432, 6.6420 bei St. Peter, zoom 15. Hero photo: Merzig, the church St.Peter.jpg, author Dguendel, Wikimedia Commons, CC BY 3.0, license https://creativecommons.org/licenses/by/3.0/. Sources: Stadt Merzig, Landkreis Merzig-Wadern, Saarschleifenland tourism, Wikimedia Commons."
     },
     {
       "id": "de-metzingen",
