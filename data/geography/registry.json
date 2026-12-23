@@ -1,5 +1,5 @@
 {
-  "registry_version": 1403,
+  "registry_version": 1404,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -39139,57 +39139,6 @@
       "editorial_notes": "Stadt und Kneipp-Kurort im Landkreis Limburg-Weilburg, Fachwerkaltstadt im Goldenen Grund am Taunusrand. Camberg erstmals 1000 als Königshof Cagenberg erwähnt, Stadtrechte 1281; Stadtmauer mit rund 1000 m und 13 Türmen in der zweiten Hälfte des 14. Jahrhunderts. Obertorturm 1392 erbaut, 33 m hoch, Wahrzeichen und Stadt-/Turmmuseum; Zugang mit 133 Stufen über Hohenfeldkapelle. Amthof ist ein markantes langes Fachwerkensemble aus historischen Hofanlagen, mit städtischer Nutzung und Kultur. Marktplatz mit Fachwerkhäusern aus mehreren Jahrhunderten, ältestes erhaltenes Wohnhaus Alte Apotheke 1492. Bad Camberg gilt als ältestes hessisches Kneippheilbad; Kurpark, Kräutergarten und Wassertretbecken. Map center historical core, Obertorturm/Amthof/market: 50.2980, 8.2660 zoom 16. Hero photo Obertorturm, Bayreuth2009, Wikimedia Commons, CC BY 3.0. Sources: Stadt Bad Camberg, Deutsche Fachwerkstraße, Wikimedia Commons."
     },
     {
-      "id": "de-gruenstadt",
-      "name": "Grünstadt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/gruenstadt",
-      "source_file": "seo-pages/places/germany/gruenstadt.js",
-      "coordinates": {
-        "lat": 49.56621,
-        "lon": 8.1632
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Grünstadt",
-        "de": "Grünstadt",
-        "en": "Grünstadt",
-        "es": "Grünstadt",
-        "fr": "Grünstadt",
-        "it": "Grünstadt",
-        "nl": "Grünstadt"
-      },
-      "aliases": [
-        "Grünstadt",
-        "Gruenstadt",
-        "Grünstadt im Leiningerland",
-        "Grünstadt, Rheinland-Pfalz",
-        "Grünstadt, Germany"
-      ],
-      "sources": [
-        "https://www.kreis-bad-duerkheim.de/landkreis/standort/staedte-und-gemeinden/stadt-gruenstadt/",
-        "https://www.pfalz.de/erlebnisse/kultur-sehenswuerdigkeiten/martinskirche-gruenstadt/poi.html",
-        "https://www.pfalz.de/erlebnisse/parks-spielplaetze/peterspark-gruenstadt/poi.html",
-        "https://commons.wikimedia.org/wiki/File:Martinskirche_(Gruenstadt)_01.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace a historické regionální centrum Leiningerlandu na severním okraji vinařské oblasti Pfalz. Okolí bylo osídleno v pravěku, následovali Keltové a Římané. Středověké město vzniklo spojením dvou sídelních jader: jižního kolem Martinskirche (pravděpodobně před rokem 1000, písemně doložena 1121) a severního kolem Peterskirche/Peterspark, popsaného ve Weißenburské listině z roku 900. Grünstadt bylo rezidencí hrabat z Leiningen. Dominantou je evangelická Martinskirche s 60m věží; kostel byl přestavěn od 1727, po požáru 1942 znovu obnoven do 1960 a obsahuje hraběcí krypty. Staré Rathaus zhruba z roku 1600 hostí místní muzeum. Peterspark vznikl 1874 na starém hřbitově; zvon někdejší Peterskirche se zachoval a čtvrthodinově odbíjí ze střechy Staré radnice. Mapa: centrum u Staré radnice 49.56621, 8.16320, zoom 16. Hero foto Martinskirche, Immanuel Giel, Wikimedia Commons, CC BY-SA 4.0."
-    },
-    {
       "id": "de-bad-duerkheim",
       "name": "Bad Dürkheim",
       "country_code": "DE",
@@ -39482,6 +39431,59 @@
         "https://commons.wikimedia.org/wiki/File:Bad_K%C3%B6nigshofen_im_Grabfeld%2C_Marktplatz%2C_Rathaus-001.jpg"
       ],
       "editorial_notes": "Bad Königshofen im Grabfeld is a historic spa town in Landkreis Rhön-Grabfeld, Lower Franconia; item in SEO sequence describes it as second-largest town in district. Official municipal tourism: Marktplatz with fountains and medieval Kornstein, Schlundhaus formerly Ratsschenke, Rathaus, Stadtpfarrkirche, Brauhaus and Schranne; Fachwerk and sandstone facades, narrow lanes in regular right-angle grid; natural healing-water lake. Official town profile: Grabfeld ancient settlement area; royal manor named Chuningshaoba; foundation possibly late 7th/early 8th c. but exact date unknown; Rathaus rebuilt in 16th c after fire; tower approx 65m. Hassberge Tourism: first written mention 741, historic square, Rathaus, remnants of old wall, protected Mariä Himmelfahrt church, late Gothic tower around 62m, local mineral springs Urbani and Regius, FrankenTherme lake, Kurpark, Wandelhalle, Gradierwerk, Kneipp. Municipal historic fortification tour mentions Pulverturm, Kasematten, old arsenal, gate and historic wells. Hero photo Marktplatz and Rathaus, Tilman2007, CC BY-SA 3.0. Map focus historical market square 50.3000,10.4680 zoom 16. Editorial story focuses early mention, fortified layout, market square, late Gothic church tower, preserved fortifications and modern spa tradition."
+    },
+    {
+      "id": "de-bad-kreuznach",
+      "name": "Bad Kreuznach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-kreuznach",
+      "source_file": "seo-pages/places/germany/bad-kreuznach.js",
+      "coordinates": {
+        "lat": 49.8452,
+        "lon": 7.8579
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kreuznach",
+        "de": "Bad Kreuznach",
+        "en": "Bad Kreuznach",
+        "es": "Bad Kreuznach",
+        "fr": "Bad Kreuznach",
+        "it": "Bad Kreuznach",
+        "nl": "Bad Kreuznach"
+      },
+      "aliases": [
+        "Kreuznach",
+        "Bad Kreuznach an der Nahe"
+      ],
+      "sources": [
+        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/bad-kreuznach-kurz-und-buendig/",
+        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/kreuznacher-neustadt-historischer-stadtkern/",
+        "https://www.rheinhessen.de/staedte-entdecken/bad-kreuznach",
+        "https://www.kreis-badkreuznach.de/landkreis/leader-tourismus/sehenswertes-im-landkreis/"
+      ],
+      "official_sources": [
+        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/bad-kreuznach-kurz-und-buendig/",
+        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/kreuznacher-neustadt-historischer-stadtkern/"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Bad Kreuznach; Nahebrücke mit Brückenhäusern, historische Neustadt, Kurtradition und Salinental. Rotenfels sowie Bad Münster am Stein-Ebernburg als nahegelegene landschaftliche Highlights. Hero image Brueckenhaeuser Kreuznach 1.jpg by Axolotl Nr. 733, CC BY-SA 3.0.",
+      "editorial_summary": "Bad Kreuznach ist eine traditionsreiche Kurstadt an der Nahe, bekannt für ihre historischen Brückenhäuser, die Neustadt, Gradierwerke im Salinental und das römische Erbe.",
+      "discovery_scope": "global"
     },
     {
       "id": "de-bad-krozingen",
@@ -40823,6 +40825,62 @@
       "editorial_notes": "Historická alpská městská destinace v jihovýchodním Bavorsku pod masivem Watzmann, centrum oblasti Berchtesgadener Land. Augustiniánské klášterní kanonie založeno kolem 1102; z ní vznikla knížecí proboštství, které bylo samostatným církevním územím do sekularizace 1803. Místní historie úzce spjata s těžbou soli; Berchtesgaden definitivně připojeno k Bavorsku 1810. Historické centrum kolem kolegiátního kostela a bývalé rezidence; poblíž Königssee a Nationalpark Berchtesgaden. Reprezentativní mapový bod 47.6324,13.0019 zoom 16. Hero fotografie Berchtesgaden-Panorama.jpg, Bernd Thaller, Wikimedia Commons, licenční údaje ověřit na souborové stránce. Zdroje: Markt Berchtesgaden Ortsgeschichte, Berchtesgaden Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-bernkastel-kues",
+      "name": "Bernkastel-Kues",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bernkastel-kues",
+      "source_file": "seo-pages/places/germany/bernkastel-kues.js",
+      "coordinates": {
+        "lat": 49.9169,
+        "lon": 7.0767
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bernkastel-Kues",
+        "de": "Bernkastel-Kues",
+        "en": "Bernkastel-Kues",
+        "es": "Bernkastel-Kues",
+        "fr": "Bernkastel-Kues",
+        "it": "Bernkastel-Kues",
+        "nl": "Bernkastel-Kues"
+      },
+      "aliases": [
+        "Bernkastel",
+        "Kues",
+        "Bernkastel an der Mosel",
+        "Bernkastel-Kues, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.bernkastel.de/bernkastel-kues",
+        "https://en.bernkastel.de/bernkastel-kues/chronicle-of-bernkastel-kues",
+        "https://www.visitmosel.de/en/cities-and-towns/bernkastel-kues",
+        "https://www.rlp-tourismus.com/en/experience/culture/stories/cusanus-doctor-wine-and-landshut-castle",
+        "https://commons.wikimedia.org/wiki/File:Bernkastel-Kues_mit_Burg_Landshut.jpg"
+      ],
+      "official_sources": [
+        "https://www.bernkastel.de/bernkastel-kues",
+        "https://en.bernkastel.de/bernkastel-kues/chronicle-of-bernkastel-kues"
+      ],
+      "editorial_notes": "Doppelstadt an der Mittelmosel mit Bernkastel und Kues. Altstadt mit Fachwerkhäusern des 16./17. Jahrhunderts und Spitzhäuschen; Burg Landshut auf römischer Befestigung, nach Brand 1692 Ruine. Nikolaus von Kues/Cusanus 1401 in Kues geboren; gründete St.-Nikolaus-Hospital/Cusanusstift 1458, noch als Pflegeeinrichtung aktiv. Weinbau und steile Schieferlagen, berühmte Bernkasteler Doctor-Lage. Repräsentativer Map-Punkt 49.9169,7.0767, zoom 16. Hero image Bernkastel-Kues mit Burg Landshut.jpg, Holger Uwe Schmitt, CC BY-SA 4.0.",
+      "editorial_summary": "Bernkastel-Kues verbindet Fachwerkaltstadt, Burg Landshut, die Weinberge der Mittelmosel und das geistige Erbe von Nikolaus von Kues/Cusanus."
+    },
+    {
       "id": "de-betzdorf",
       "name": "Betzdorf",
       "country_code": "DE",
@@ -41057,6 +41115,179 @@
       "editorial_notes": "Samostatná globální městská destinace a druhé největší město Landkreis Ludwigsburg v Bádensko-Württembersku, tvořené historickými sídly Bietigheim a Bissingen. Bietigheim je poprvé doložen 13. 6. 789 jako Budinc-heim; Bissingen přibližně roku 870. Přírodní brod přes Enz a přítok Metter vytvořily strategický přechod. Bietigheim získal městská práva roku 1364. Staré město prosperovalo z obchodu a vinařství v 15.–16. století. Historická radnice je hrázděná stavba z roku 1507, potvrzená dendrochronologií; původně měla otevřenou přízemní halu, sál a arkýře, v 18. století byla omítnuta a později doplněna charakteristickou malbou. Kamenný most přes Enz byl stavěn 1456–1467; železniční napojení přišlo 1847 a viadukt přes Enz byl dokončen 1853. Moderní město vzniklo sloučením Bietigheimu a Bissingenu v roce 1975. Reprezentativní mapový bod: historická radnice/Marktplatz, 48.95929,9.12567, zoom 17. Hero fotografie: https://commons.wikimedia.org/wiki/File:Bietigheim-Bissingen_Rathaus.jpg, autor Heidas, CC BY-SA 3.0. Zdroje: Stadt Bietigheim-Bissingen Stadtgeschichte; Stadtarchiv – Rathaus-Geschichte a Bietigheim; Stuttgart Marketing; Wikimedia Commons."
     },
     {
+      "id": "de-bingen-am-rhein",
+      "name": "Bingen am Rhein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bingen-am-rhein",
+      "source_file": "seo-pages/places/germany/bingen-am-rhein.js",
+      "coordinates": {
+        "lat": 49.9668,
+        "lon": 7.8966
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bingen nad Rýnem",
+        "de": "Bingen am Rhein",
+        "en": "Bingen on the Rhine",
+        "es": "Bingen del Rin",
+        "fr": "Bingen-sur-le-Rhin",
+        "it": "Bingen sul Reno",
+        "nl": "Bingen aan de Rijn"
+      },
+      "aliases": [
+        "Bingen",
+        "Bingen am Rhein, Rheinland-Pfalz",
+        "Bingen am Rhein, Germany",
+        "Bingium"
+      ],
+      "sources": [
+        "https://www.bingen.de/en/",
+        "https://www.bingen.de/en/culture/cultural-riverside-overview/mouse-tower",
+        "https://www.bingen.de/en/hildegard",
+        "https://www.bingen.de/leben/wohnen-in-bingen/stadtteile/innenstadt/historisches",
+        "https://www.rheinhessen.de/en/bingen",
+        "https://commons.wikimedia.org/wiki/File:Bingen_am_Rhein,_M%C3%A4useturm.jpg"
+      ],
+      "official_sources": [
+        "https://www.bingen.de/en/",
+        "https://www.bingen.de/en/culture/cultural-riverside-overview/mouse-tower",
+        "https://www.bingen.de/en/hildegard",
+        "https://www.bingen.de/leben/wohnen-in-bingen/stadtteile/innenstadt/historisches",
+        "https://www.rheinhessen.de/en/bingen"
+      ],
+      "editorial_notes": "Samostatná městská destinace na soutoku Nahe a Rýna, vstupní brána do UNESCO světového dědictví Horního středního Rýna. Římské Bingium vzniklo u strategického soutoku a pozdějšího dopravního uzlu. Mäuseturm na ostrově v Rýně byl od středověku strážní a celní věží; název souvisí se středohornoněmeckým musen (číhat/hlídat), populární legenda o biskupu Hattovi vznikla později. Burg Klopp, rýnské Kulturufer, Park am Mäuseturm a muzeum Museum am Strom představují hlavní návštěvnické body. Hildegarda z Bingenu založila kolem roku 1150 klášter na Rupertsbergu u soutoku a patří k nejvýznamnějším osobnostem města. Místní poloha na rozhraní čtyř vinařských oblastí se odráží ve vinařské tradici Rheinhessen-Nahe. Souřadnice 49.9668,7.8966 orientují mapu na historické centrum a říční nábřeží, zoom 16. Hero fotografie: Bingen am Rhein, Mäuseturm.jpg, HOWI (Willy Horsch), Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Bingen, Rheinhessen tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-birkenfeld",
+      "name": "Birkenfeld",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/birkenfeld",
+      "source_file": "seo-pages/places/germany/birkenfeld.js",
+      "coordinates": {
+        "lat": 49.649228,
+        "lon": 7.163664
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Birkenfeld",
+        "de": "Birkenfeld",
+        "en": "Birkenfeld",
+        "es": "Birkenfeld",
+        "fr": "Birkenfeld",
+        "it": "Birkenfeld",
+        "nl": "Birkenfeld"
+      },
+      "aliases": [
+        "Birkenfeld an der Nahe",
+        "Birkenfeld, Rheinland-Pfalz",
+        "Birkenfeld (Nahe)"
+      ],
+      "sources": [
+        "https://www.stadt-birkenfeld.de/leben-in-bir.html",
+        "https://www.stadt-birkenfeld.de/tourismus/kultur/geschichte-birkenfelder-land.html",
+        "https://www.stadt-birkenfeld.de/tourismus/historische-sehenswuerdigkeiten.html",
+        "https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/burgruine-birkenfeld",
+        "https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/das-oldenburgische-birkenfelder-schloss",
+        "https://commons.wikimedia.org/wiki/File:Birkenfeld-nahe-vom-burgberg.jpg"
+      ],
+      "official_sources": [
+        "https://www.stadt-birkenfeld.de/leben-in-bir.html",
+        "https://www.stadt-birkenfeld.de/tourismus/kultur/geschichte-birkenfelder-land.html",
+        "https://www.stadt-birkenfeld.de/tourismus/historische-sehenswuerdigkeiten.html"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Birkenfeld in Rheinland-Pfalz, im oberen Naheland am Rand des Hunsrück. Ort erstmals 981 erwähnt, Stadtrechte 1332. Burg Birkenfeld 1293 als sponheimischer Besitz urkundlich; im 16. Jahrhundert Renaissance-Fürstenschloss der Wittelsbacher Linie Pfalz-Zweibrücken-Birkenfeld, aus der später die bayerischen Könige hervorgingen. Burgreste mit Torhaus, Mauerabschnitten und Aussichtsturm; panoramischer Blick auf Stadt und Hochwald. Oldenburgisches klassizistisches Schloss 1819–1821 nach Bildung des Fürstentums Birkenfeld (1817) erbaut, heute Kreissitz. Stadtgeschichte mit wechselnder Zugehörigkeit zu Baden, französischer Verwaltung, Oldenburg und Preußen, seit 1946 Kreisstadt Rheinland-Pfalz. Repräsentativer Map-Punkt 49.649228,7.163664 auf dem Burgberg/Altstadtnähe, zoom 16. Hero image Birkenfeld-nahe-vom-burgberg.jpg, Blueduck4711, Wikimedia Commons CC BY-SA 3.0.",
+      "editorial_summary": "Birkenfeld an der oberen Nahe verbindet die Reste einer Sponheimer Burg, das klassizistische Oldenburgische Schloss und eine überraschende Geschichte als Ursprung der Wittelsbacher Linie, aus der die bayerischen Könige hervorgingen."
+    },
+    {
+      "id": "de-bitburg",
+      "name": "Bitburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bitburg",
+      "source_file": "seo-pages/places/germany/bitburg.js",
+      "coordinates": {
+        "lat": 49.9746,
+        "lon": 6.5238
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bitburg",
+        "de": "Bitburg",
+        "en": "Bitburg",
+        "es": "Bitburg",
+        "fr": "Bitburg",
+        "it": "Bitburg",
+        "nl": "Bitburg"
+      },
+      "aliases": [
+        "Beda",
+        "Bitburg, Eifelkreis Bitburg-Prüm",
+        "Bitburg, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.bitburg.de/historie/geschichte/",
+        "https://www.bitburg.de/leben-in-bitburg/stadtrundgang/",
+        "https://www.bitburg.de/leben-in-bitburg/archaeologischer-parcours/01-starter/",
+        "https://www.rlp-tourismus.com/en/infosystem/bitburg-archeological-trail/poi.html",
+        "https://www.bitburg.de/leben-in-bitburg/kreismuseum-bitburg-pruem/",
+        "https://commons.wikimedia.org/wiki/File:Bitburg.jpg"
+      ],
+      "official_sources": [
+        "https://www.bitburg.de/historie/geschichte/",
+        "https://www.bitburg.de/leben-in-bitburg/stadtrundgang/",
+        "https://www.bitburg.de/leben-in-bitburg/archaeologischer-parcours/01-starter/"
+      ],
+      "editorial_notes": "Kreisstadt Eifelkreis Bitburg-Prüm in der Eifel, etwa 15.559 Einwohner (31.12.2025), 47,55 km². Keltischer Name Beda; seit dem 1. Jh. n. Chr. römischer Vicus an wichtiger Nord-Südstraße Trier–Köln, Handwerk und Handel. Um 330 unter Konstantin Ausbau zum spätantiken Straßenkastell, oval, zwei Tore, 13 Türme, teils knapp 4 m starke Mauern. Erhaltene Römermauer und archäologischer Parcours; Wiederverwendung des Kastells, neue Stadtmauer um 1340. Erste Erwähnung 715 als castrum bedense, Stadtrechte 1262. Spätere luxemburgische, burgundische, spanische, österreichisch-niederländische Herrschaft. Rund 85% zerstört 1944/45. Brauereitradition und Bitburger Erlebniswelt als moderne Identität. Map center Rathausplatz 49.9746,6.5238 zoom 16. Hero photo city center near former Roman fort/brewery, Oliver Tölkes, Wikimedia Commons CC BY-SA 3.0.",
+      "editorial_summary": "Bitburg verbindet das römische Beda und sein spätantikes Straßenkastell mit mittelalterlichen Stadtmauern und der wechselvollen Geschichte der Eifel. Trotz der schweren Zerstörung im Zweiten Weltkrieg sind am Römermauer-Bereich und auf dem archäologischen Parcours historische Spuren erlebbar; die Brautradition prägt das heutige Stadtbild."
+    },
+    {
       "id": "de-blaustein",
       "name": "Blaustein",
       "country_code": "DE",
@@ -41209,6 +41440,65 @@
         "https://commons.wikimedia.org/wiki/File:St._Dionysius_B%C3%B6blingen_02.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Böblingen und eigenständige Stadtlandingpage, globaler Discovery-Scope. Altstadt auf Schlossberg mit Marktstraße; erste schriftliche Erwähnung um 1100, planmäßige Stadtgründung in der zweiten Hälfte des 13. Jh. unter den Pfalzgrafen von Tübingen. Stadtkirche St. Dionysius am Marktplatz ist Wahrzeichen, gotischer Chor aus dem 15. Jh. blieb trotz Zerstörung im Zweiten Weltkrieg erhalten; Wiederaufbau 1949–50. Böblingen war Schauplatz einer entscheidenden Bauernkriegsschlacht am 12. Mai 1525. Eisenbahnanschluss 1879, danach industrieller Aufschwung; heute Museumsstadt, Kongresszentrum, zwei Seen und Naherholung Schönbuch. Hero-Bild St. Dionysius Böblingen 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Map point Altstadt/Marktplatz 48.6833,9.0117, zoom 17. Quellen: Stadt Böblingen Altstadt; Stuttgart Tourismus; Stadt Böblingen Museen; Wikimedia Commons Bilddatei."
+    },
+    {
+      "id": "de-bruchmuehlbach-miesau",
+      "name": "Bruchmühlbach-Miesau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bruchmuehlbach-miesau",
+      "source_file": "seo-pages/places/germany/bruchmuehlbach-miesau.js",
+      "coordinates": {
+        "lat": 49.3853,
+        "lon": 7.4447
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bruchmühlbach-Miesau",
+        "de": "Bruchmühlbach-Miesau",
+        "en": "Bruchmühlbach-Miesau",
+        "es": "Bruchmühlbach-Miesau",
+        "fr": "Bruchmühlbach-Miesau",
+        "it": "Bruchmühlbach-Miesau",
+        "nl": "Bruchmühlbach-Miesau"
+      },
+      "aliases": [
+        "Bruchmuehlbach-Miesau",
+        "Bruchmühlbach",
+        "Miesau",
+        "Verbandsgemeinde Bruchmühlbach-Miesau",
+        "Bruchmühlbach-Miesau, Rheinland-Pfalz",
+        "Bruchmühlbach-Miesau, Germany"
+      ],
+      "sources": [
+        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/geschichte/geschichtlicher-ueberblick/",
+        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/kultur/sehenswuerdigkeiten/museen/",
+        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/kultur/sehenswuerdigkeiten/industriedenkmaeler/",
+        "https://www.pfalz.de/de/urlaub-in-der-verbandsgemeinde-bruchmuehlbach-miesau",
+        "https://www.pfalz.de/pois/simultankirche-vogelbach/poi.html",
+        "https://commons.wikimedia.org/wiki/File:20180605Bruchmuehlbach-Miesau.jpg"
+      ],
+      "official_sources": [
+        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/geschichte/geschichtlicher-ueberblick/",
+        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/kultur/sehenswuerdigkeiten/museen/",
+        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/kultur/sehenswuerdigkeiten/industriedenkmaeler/"
+      ],
+      "editorial_notes": "Bruchmühlbach-Miesau, Ortsgemeinde und Sitz der Verbandsgemeindeverwaltung im Landkreis Kaiserslautern, Rheinland-Pfalz. Repräsentativer Map-Punkt am Bahnhof/Ortszentrum: 49.3853, 7.4447, Zoom 16. Region Westrich am westlichen Rand des Pfälzerwaldes; historische Handels- und Heerstraßen, keltisch-römische Funde und Menhir Römerstein bei Martinshöhe. Tausendmühle in Bruchmühlbach 1598 erbaut, historisch 26 Besitzer, bis vor wenigen Jahren Getreidemühle; heute Mühlenladen und Führungen. Simultankirche Vogelbach 1131 erstmals erwähnt, später Pilger- und Spitalkirche, seit 1672 simultan für beide Konfessionen. Weitere regionale Besonderheiten: alter Sandstein-Wasserturm in Martinshöhe, Eisenbahnviadukt nahe Elschbach, älteste Brennereigenossenschaft Deutschlands in Gerhardsbrunn; Waldpfad, Natur- und Freizeitangebote. Hero photo Bahnhof Bruchmühlbach-Miesau, AnRo0002, Wikimedia Commons, CC0 1.0; file page https://commons.wikimedia.org/wiki/File:20180605Bruchmuehlbach-Miesau.jpg. Quellen: Verbandsgemeinde Bruchmühlbach-Miesau, Pfalz Touristik."
     },
     {
       "id": "de-bruchsal",
@@ -41613,6 +41903,62 @@
         "https://commons.wikimedia.org/wiki/File:Coburg-Veste-20-2018-gje.jpg"
       ],
       "editorial_notes": "Významná městská destinace Horních Frank; historické vévodské město pod dominantou Veste Coburg, poprvé písemně doloženou roku 1056. Pevnostní areál patří k nejrozsáhlejším v Německu; Martin Luther zde pobýval roku 1530 během říšského sněmu v Augsburgu. Historické centrum s Marktplatz, renesanční radnicí, vévodskou rezidencí Schloss Ehrenburg a Hofgarten. Coburg byl sídlem rodu Sachsen-Coburg und Gotha, jehož dynastické vazby zasáhly evropské panovnické domy; nedaleký Schloss Rosenau je rodištěm prince Alberta, manžela královny Viktorie. Reprezentativní bod 50.2597,10.9639, Marktplatz; mapový výřez zoom 17. Hero photo Coburg-Veste-20-2018-gje.jpg, Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje Stadt Coburg, Bayerische Schlösserverwaltung, Veste Coburg a Wikimedia Commons."
+    },
+    {
+      "id": "de-cochem",
+      "name": "Cochem",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/cochem",
+      "source_file": "seo-pages/places/germany/cochem.js",
+      "coordinates": {
+        "lat": 50.1458,
+        "lon": 7.1639
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cochem",
+        "de": "Cochem",
+        "en": "Cochem",
+        "es": "Cochem",
+        "fr": "Cochem",
+        "it": "Cochem",
+        "nl": "Cochem"
+      },
+      "aliases": [
+        "Cochem an der Mosel",
+        "Cochem/Mosel"
+      ],
+      "sources": [
+        "https://cochem.de/history/?lang=en",
+        "https://cochem.de/galerie/cochemer-altstadt/?lang=en",
+        "https://www.ferienland-cochem.de/en/holiday-region/towns-and-villages/cochem",
+        "https://reichsburg-cochem.de/?lang=en",
+        "https://commons.wikimedia.org/wiki/File:Reichsburg_in_Cochem.jpg"
+      ],
+      "official_sources": [
+        "https://cochem.de/history/?lang=en",
+        "https://cochem.de/galerie/cochemer-altstadt/?lang=en",
+        "https://www.ferienland-cochem.de/en/holiday-region/towns-and-villages/cochem",
+        "https://reichsburg-cochem.de/?lang=en"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Cochem-Zell an der Mosel; erstmals urkundlich 866 erwähnt. Reichsburg mit mittelalterlichen Wurzeln, 1689 durch französische Truppen zerstört, von Louis Ravené 1869–1877 romantisch-neugotisch wiederaufgebaut. Historische Altstadt mit Fachwerkhäusern, Stadttorresten und Rathaus am Markt von 1739; steile Schieferweinberge der Mosel. Hero photo Reichsburg in Cochem.jpg, Phantom3Pix, CC BY-SA 4.0.",
+      "editorial_summary": "Cochem verbindet die Reichsburg auf einem Moselfelsen, die Fachwerkaltstadt und die steilen Weinberge des Moseltals. Die Burg wurde nach der Zerstörung von 1689 im 19. Jahrhundert romantisch-neugotisch wiederaufgebaut."
     },
     {
       "id": "de-crailsheim",
@@ -42623,6 +42969,63 @@
         "https://commons.wikimedia.org/wiki/File:Eichst%C3%A4tt_Willibaldsburg_von_NW.JPG"
       ],
       "editorial_notes": "Historická biskupská a univerzitní městská destinace v srdci Naturpark Altmühltal, globální city node (ne lokální landmark). Biskupství zde vzniklo v 8. století; historické centrum je známé barokním Residenzplatzem, katedrálou s křížovou chodbou, sakrálními muzei a architekturou bývalých knížecích biskupů. Willibaldsburg založena 1355, později přestavěna na reprezentativní rezidenci; zachovány opevnění, bastiony, Gemmingenbau, dnes Jura-Museum a muzeum pravěku/raných dějin. Bastionsgarten inspirovaný Hortus Eystettensis. Solnhofenské vápence zachovávají fosilie tropické lagunové krajiny před cca 150 miliony let; Jura-Museum vystavuje Archaeopteryx a Juravenator, mimo jiné. Eichstätt je kulturní výchozí bod Altmühltal-Panoramaweg a pěších/cyklistických tras. Mapa: historické centrum Residenzplatz, souřadnice 48.8924,11.1846 zoom 16. Hero fotografie Eichstätt Willibaldsburg von NW.JPG, Heinrich Stürzl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Eichstätt, Willibaldsburg, Jura-Museum, Franken Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-eisenberg-pfalz",
+      "name": "Eisenberg (Pfalz)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eisenberg-pfalz",
+      "source_file": "seo-pages/places/germany/eisenberg-pfalz.js",
+      "coordinates": {
+        "lat": 49.5585,
+        "lon": 8.0718
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenberg (Pfalz)",
+        "de": "Eisenberg (Pfalz)",
+        "en": "Eisenberg (Palatinate)",
+        "es": "Eisenberg (Palatinado)",
+        "fr": "Eisenberg (Palatinat)",
+        "it": "Eisenberg (Palatinato)",
+        "nl": "Eisenberg (Palts)"
+      },
+      "aliases": [
+        "Eisenberg, Donnersbergkreis",
+        "Eisenberg, Rheinland-Pfalz",
+        "Isanburc"
+      ],
+      "sources": [
+        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/",
+        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/geschichte/",
+        "https://www.rlp-tourismus.com/en/infosystem/roman-vicus-eisenberg/poi.html",
+        "https://www.donnersberg-touristik.de/de/eisenberg-historische-stadtfuehrung",
+        "https://www.pfalz.de/de/sehenswuerdigkeit/roemischer-vicus-eisenberg",
+        "https://commons.wikimedia.org/wiki/File:Vicus-Eisenberg-03.JPG"
+      ],
+      "official_sources": [
+        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/",
+        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/geschichte/",
+        "https://www.rlp-tourismus.com/en/infosystem/roman-vicus-eisenberg/poi.html"
+      ],
+      "editorial_notes": "Größte Stadt im Donnersbergkreis, Verwaltungssitz der Verbandsgemeinde, rund 9.500 Einwohner und 18,73 km², am nordöstlichen Rand des Naturparks/Biosphärenreservats Pfälzerwald. Siedlung und keltische Eisenverarbeitung um ca. 500 v. Chr. belegt; römischer Vicus vom 1. Jh. v. Chr. bis 5. Jh. n. Chr., etwa 4,6 ha, Mauern, Sarkophage/Grabstrukturen, Öfen, Feuerstelle und originale Heizsysteme. Erste urkundliche Erwähnung 763 als Isanburc. Gienanthsche Eisenwerke und Ton-/Klebsandabbau prägen Industriegeschichte. Stadtrecht am 16.03.1963. Historischer Rundgang Rathaus, Altstadt, protestantische Kirche, Storchenturm, Freiheitsplatz, katholische Kirche. Map center 49.5585,8.0718 zoom 16. Hero photo Roman Vicus, Immanuel Giel, Wikimedia Commons CC BY-SA 3.0.",
+      "editorial_summary": "Eisenberg verbindet eine keltisch-römische Siedlungsgeschichte mit der Eisenverhüttung und dem späteren Ton- und Klebsandabbau. Der römische Vicus, historische Altstadt und die Landschaft am Pfälzerwald erzählen von einem Ort, dessen Entwicklung eng mit natürlichen Rohstoffen verbunden war."
     },
     {
       "id": "de-emmendingen",
@@ -44259,6 +44662,62 @@
       "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Main-Kinzig-Kreis. Gelnhausen založil císař Friedrich I. Barbarossa roku 1170 jako říšské město na Via Regia mezi Frankfurtem a Lipskem; privilegia a trh podpořily středověký rozkvět. Kaiserpfalz, románská vodní hradní rezidence, stojí na ostrově v Kinzig; Barbarossa zde roku 1180 svolal říšský sněm a vedl řízení proti Jindřichu Lvovi. Historické centrum zahrnuje Obermarkt, Untermarkt, hrázděné domy, Marienkirche (významný přechod románského a gotického slohu), Hexenturm, Peterskirche, bývalou synagogu a Romanisches Haus. Město je rodištěm Grimmelshausena. Reprezentativní mapový bod historického centra: 50.2015, 9.1872, zoom 16. Hero fotografie: Die Altstadt von Gelnhausen .jpg, Geschichtsfanatiker, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský oficiální historický a turistický portál, Staatliche Schlösser und Gärten Hessen, Wikimedia Commons."
     },
     {
+      "id": "de-germersheim",
+      "name": "Germersheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/germersheim",
+      "source_file": "seo-pages/places/germany/germersheim.js",
+      "coordinates": {
+        "lat": 49.216167463145,
+        "lon": 8.3760023117065
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Germersheim",
+        "de": "Germersheim",
+        "en": "Germersheim",
+        "es": "Germersheim",
+        "fr": "Germersheim",
+        "it": "Germersheim",
+        "nl": "Germersheim"
+      },
+      "aliases": [
+        "Germersheim, Südpfalz",
+        "Germersheim, Landkreis Germersheim",
+        "Germersheim, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.germersheim.eu/lokales-soziales/germersheim-stellt-sich-vor/stadtportrait/geschichte-der-stadt-germersheim/",
+        "https://www.rlp-tourismus.com/en/infosystem/germersheim-fortress/poi.html",
+        "https://www.rlp-tourismus.com/en/infosystem/ludwigstor/poi.html",
+        "https://www.germersheim.eu/kultur-tourismus/museen-kulturstaetten/museen/",
+        "https://commons.wikimedia.org/wiki/File:Germersheim,_Festung,_Wei%C3%9Fenburger_Tor_20170531_001.jpg"
+      ],
+      "official_sources": [
+        "https://www.germersheim.eu/lokales-soziales/germersheim-stellt-sich-vor/stadtportrait/geschichte-der-stadt-germersheim/",
+        "https://www.rlp-tourismus.com/en/infosystem/germersheim-fortress/poi.html",
+        "https://www.germersheim.eu/kultur-tourismus/museen-kulturstaetten/museen/"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Germersheim in der Südpfalz, Rheinland-Pfalz, am Rhein. Römische Nutzung des Orts; erste urkundliche Erwähnung 1090. Stadtrechte durch König Rudolf von Habsburg 1276. Verwaltungszentrum der Pfalz. Bayerischer König Ludwig I. beauftragte Bau einer Festung 1834–1861 zur Sicherung der Westgrenze/Rhein; Bauplan und Leitung Friedrich Schmauß. Festung umschloss historische Innenstadt mit Toren, Bastionen, Kasernen, Wehrmauern, unterirdischen Gängen und Exerzierplätzen. Teilweise Schleifung 1920–1922 nach Versailler Vertrag, viele Anlagen erhalten. Weißenburger Tor als markantes Wahrzeichen, Ludwigstor, Fronte Beckers, Fronte Lamotte, Zeughaus, Kommandantur, Festungsrundweg. Deutsches Straßenmuseum im alten Zeughaus; Stadt- und Festungsmuseum im Ludwigstor. Map center Weißenburger Tor 49.216167463145,8.3760023117065 zoom 16. Hero photo: Weißenburger Tor fortress gate, Tilman2007, Wikimedia Commons CC BY-SA 4.0.",
+      "editorial_summary": "Germersheim ist ein historisches Rheinstädtchen, dessen Innenstadt bis heute von der im 19. Jahrhundert errichteten bayerischen Festung geprägt wird. Das Weißenburger Tor, ehemalige Kasernen und unterirdische Anlagen machen die Militärarchitektur sichtbar; Museen und Universität geben den alten Gebäuden eine neue Nutzung."
+    },
+    {
       "id": "de-gerolzhofen",
       "name": "Gerolzhofen",
       "country_code": "DE",
@@ -44732,6 +45191,57 @@
         "https://commons.wikimedia.org/wiki/File:Gipfel-Plateau_Gro%C3%9Fer_Arber.jpg"
       ],
       "editorial_notes": "Samostatná přírodní horská destinace na bavorsko-české hranici, 1 456 m, nejvyšší hora Bavorského lesa i Bavorského a Českého hraničního masivu. Výrazné skalní bloky na otevřené vrcholové plošině, panorama Bavorského lesa, Šumavy a při dobré viditelnosti Alp. Vrcholová stanoviště s postglaciálními reliktními druhy, součást Natura 2000; návštěvníci mají zůstat na značených cestách. Pěší trasy i lanovka, v zimě lyžařské středisko; okolní přírodní prvky zahrnují Velké a Malé Javorské jezero, mokřady, lesy a vodopády Rißloch. Reprezentativní bod 49.1120,13.1370, zoom 15. Hero fotografie: Gipfel-Plateau Großer Arber.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Bayerischer Wald, Naturpark Bayerischer Wald, Arberland, Wikimedia Commons."
+    },
+    {
+      "id": "de-gruenstadt",
+      "name": "Grünstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gruenstadt",
+      "source_file": "seo-pages/places/germany/gruenstadt.js",
+      "coordinates": {
+        "lat": 49.56621,
+        "lon": 8.1632
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grünstadt",
+        "de": "Grünstadt",
+        "en": "Grünstadt",
+        "es": "Grünstadt",
+        "fr": "Grünstadt",
+        "it": "Grünstadt",
+        "nl": "Grünstadt"
+      },
+      "aliases": [
+        "Grünstadt",
+        "Gruenstadt",
+        "Grünstadt im Leiningerland",
+        "Grünstadt, Rheinland-Pfalz",
+        "Grünstadt, Germany"
+      ],
+      "sources": [
+        "https://www.kreis-bad-duerkheim.de/landkreis/standort/staedte-und-gemeinden/stadt-gruenstadt/",
+        "https://www.pfalz.de/erlebnisse/kultur-sehenswuerdigkeiten/martinskirche-gruenstadt/poi.html",
+        "https://www.pfalz.de/erlebnisse/parks-spielplaetze/peterspark-gruenstadt/poi.html",
+        "https://commons.wikimedia.org/wiki/File:Martinskirche_(Gruenstadt)_01.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a historické regionální centrum Leiningerlandu na severním okraji vinařské oblasti Pfalz. Okolí bylo osídleno v pravěku, následovali Keltové a Římané. Středověké město vzniklo spojením dvou sídelních jader: jižního kolem Martinskirche (pravděpodobně před rokem 1000, písemně doložena 1121) a severního kolem Peterskirche/Peterspark, popsaného ve Weißenburské listině z roku 900. Grünstadt bylo rezidencí hrabat z Leiningen. Dominantou je evangelická Martinskirche s 60m věží; kostel byl přestavěn od 1727, po požáru 1942 znovu obnoven do 1960 a obsahuje hraběcí krypty. Staré Rathaus zhruba z roku 1600 hostí místní muzeum. Peterspark vznikl 1874 na starém hřbitově; zvon někdejší Peterskirche se zachoval a čtvrthodinově odbíjí ze střechy Staré radnice. Mapa: centrum u Staré radnice 49.56621, 8.16320, zoom 16. Hero foto Martinskirche, Immanuel Giel, Wikimedia Commons, CC BY-SA 4.0."
     },
     {
       "id": "de-guenzburg",
@@ -45574,6 +46084,65 @@
       "editorial_notes": "Historische Stadt am oberen Neckar im Landkreis Freudenstadt, Baden-Württemberg. Altstadt mit Stiftskirche Heilig Kreuz (Ursprünge Mitte 13. Jh.; Wiederaufbau nach Stadtbrand 1725 im Barock), Schurkenturm (Wehrturm, wohl Mitte 14. Jh., später Gefängnis), Fachwerk, steilen Stäpfele-Gassen und Rathaus am Marktplatz mit Horber Bilderbuch. Stadtporträt nennt über 900-jährige Geschichte. Repräsentativer Punkt 48.4450,8.6914, Zoom 16. Hero: Horb am Neckar mit Stiftskirche und Schütteberg (2019), Olga Ernst, Wikimedia Commons CC BY-SA 4.0. Quellen Stadt Horb und Wikimedia Commons."
     },
     {
+      "id": "de-idar-oberstein",
+      "name": "Idar-Oberstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/idar-oberstein",
+      "source_file": "seo-pages/places/germany/idar-oberstein.js",
+      "coordinates": {
+        "lat": 49.705,
+        "lon": 7.3285
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Idar-Oberstein",
+        "de": "Idar-Oberstein",
+        "en": "Idar-Oberstein",
+        "es": "Idar-Oberstein",
+        "fr": "Idar-Oberstein",
+        "it": "Idar-Oberstein",
+        "nl": "Idar-Oberstein"
+      },
+      "aliases": [
+        "Idar-Oberstein, Rheinland-Pfalz",
+        "Idar Oberstein",
+        "Edelsteinstadt Idar-Oberstein"
+      ],
+      "sources": [
+        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/felsenkirche/",
+        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/edelsteinminen-im-steinkaulenberg/",
+        "https://www.idar-oberstein.de/bauen-wohnen-wirtschaft/wirtschaft/edelsteinmetropole-idar-oberstein/",
+        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/deutsches-edelsteinmuseum/",
+        "https://www.edelsteinland.de/de/sehenswert/alle-sehenswuerdigkeiten/schmuck-und-edelsteinstadt-idar-oberstein.html",
+        "https://www.museumsportal-rlp.de/museen/steinkaulenbergwerk",
+        "https://commons.wikimedia.org/wiki/File:Felsenkirche_(Idar-Oberstein)_2023.jpg"
+      ],
+      "official_sources": [
+        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/felsenkirche/",
+        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/edelsteinminen-im-steinkaulenberg/",
+        "https://www.idar-oberstein.de/bauen-wohnen-wirtschaft/wirtschaft/edelsteinmetropole-idar-oberstein/",
+        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/deutsches-edelsteinmuseum/"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Birkenfeld, Rheinland-Pfalz, im Naheland am südlichen Rand des Hunsrück. Idar und Oberstein entwickelten sich als zwei getrennte Orte am Idarbach und an der Nahe und wurden 1933 vereinigt. Die Felsenkirche wurde 1482–1484 in einer natürlichen Felsnische über der Obersteiner Altstadt errichtet; der Zugang erfolgt durch einen Felsstollen mit 234 Stufen. Die Legende vom Brudermord ist als Sage zu behandeln. Burg Bosselstein (um 1150) und Schloss Oberstein (erstmals 1330 erwähnt; 1855 abgebrannt, nach 1980 teilweise wiederaufgebaut) bilden mit der Kirche das Stadtbild. Seit mehr als 500 Jahren prägt Edelstein- und Schmuckverarbeitung den Ort; Steinkaulenberg-Minen mit Achat, Amethyst, Jaspis und Bergkristall waren bis 1875 kommerziell aktiv, heute Europas einziges öffentlich zugängliches Edelsteinbergwerk. Historische Weiherschleife als wasserradangetriebene Schleifmühle; Deutsches Edelsteinmuseum mit umfangreicher Sammlung. Repräsentativer Map-Punkt 49.7050,7.3285 auf Altstadt/Felsenkirche, zoom 16. Hero image Felsenkirche (Idar-Oberstein) 2023.jpg, Jörg Braukmann, Wikimedia Commons CC BY-SA 4.0.",
+      "editorial_summary": "Idar-Oberstein verbindet die mittelalterliche Felsenkirche und die Burgen über Oberstein mit einer über 500 Jahre alten Edelstein- und Schmucktradition, die in Besucherbergwerk und historischer Weiherschleife anschaulich wird.",
+      "discovery_scope": "global"
+    },
+    {
       "id": "de-illertissen",
       "name": "Illertissen",
       "country_code": "DE",
@@ -45673,6 +46242,63 @@
       "editorial_notes": "Samostatná městská destinace Immenstadt im Allgäu v Landkreis Oberallgäu, historická rezidenční a tržní městská obec pod Allgäuskými Alpami. První písemná zmínka 1275, městská práva a tržní privilegia 22. 7. 1360; tradičně uváděna jako nejstarší město Oberallgäu. Marienplatz s historickou radnicí, bývalým hraběcím úřadem a městským zámkem; význam obchodu na solné cestě Tyrolsko–Bodamské jezero, v 16. století také plátenictví. Obec zahrnuje Bühl am Großen Alpsee s poutní tradicí od 17. století; Großer Alpsee, Kleiner Alpsee, Mittag a Naturpark Nagelfluhkette jsou klíčovým přírodním zázemím. Mapový bod Marienplatz 47.5597,10.2192 zoom 16. Hero fotografie historické radnice Rathaus Immenstadt i. Allgäu.jpg, autor Stephan Möller, Wikimedia Commons, Public domain. Sedmijazyčná landing page, globální scope."
     },
     {
+      "id": "de-ingelheim-am-rhein",
+      "name": "Ingelheim am Rhein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ingelheim-am-rhein",
+      "source_file": "seo-pages/places/germany/ingelheim-am-rhein.js",
+      "coordinates": {
+        "lat": 49.978253,
+        "lon": 8.072756
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ingelheim am Rýně",
+        "de": "Ingelheim am Rhein",
+        "en": "Ingelheim am Rhine",
+        "es": "Ingelheim am Rin",
+        "fr": "Ingelheim-sur-le-Rhin",
+        "it": "Ingelheim sul Reno",
+        "nl": "Ingelheim aan de Rijn"
+      },
+      "aliases": [
+        "Ingelheim",
+        "Ingelheim am Rhein, Rheinland-Pfalz",
+        "Ingelheim am Rhein, Germany",
+        "Rotweinstadt Ingelheim"
+      ],
+      "sources": [
+        "https://www.rheinhessen.de/en/explore-our-cities-and-towns/ingelheim",
+        "https://www.ingelheim.de/leben-freizeit/kultur-und-tourismus/sehenswuerdigkeiten/",
+        "https://kaiserpfalz-ingelheim.de/en/home/",
+        "https://www.ingelheim-erleben.de/en/culture-events/sights-attractions",
+        "https://commons.wikimedia.org/wiki/File:Ingelheim,_in_der_Kaiserpfalz.jpg"
+      ],
+      "official_sources": [
+        "https://www.rheinhessen.de/en/explore-our-cities-and-towns/ingelheim",
+        "https://www.ingelheim.de/leben-freizeit/kultur-und-tourismus/sehenswuerdigkeiten/",
+        "https://kaiserpfalz-ingelheim.de/en/home/",
+        "https://www.ingelheim-erleben.de/en/culture-events/sights-attractions"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Mainz-Bingen in Rheinland-Pfalz, im Rheinhessischen Hügelland nahe dem Rhein. Karl der Große ließ um 800 in Nieder-Ingelheim eine Kaiserpfalz errichten; sie wurde später von weiteren Königen und Kaisern als zeitweiliger Regierungssitz genutzt. Archäologische Zone mit Resten der Aula regia, Toranlagen und freigelegten bzw. im Straßenbild markierten Grundrissen. Burgkirche in Ober-Ingelheim mit mittelalterlichen Wehrmauern und gestaffelten Verteidigungsringen; Museum bei der Kaiserpfalz mit archäologischen Funden und seltenem Goldsolidus mit Karls Porträt, 1996 in Ingelheim entdeckt. Stadt bekannt für Rheinhessen-Rotwein, Weinberge, Rotweinfest und Kultur. Rheinauen und Bismarckturm ergänzen die Stadtlandschaft. Repräsentativer Map-Punkt Kaiserpfalz/Aula Regia: 49.978253, 8.072756, Zoom 17. Hero image: Ingelheim, in der Kaiserpfalz.jpg, Dguendel, Wikimedia Commons, CC BY 3.0. Quellen: Rheinhessen Touristik, Stadt Ingelheim, Forschungsstelle Kaiserpfalz, Ingelheim erleben, Wikimedia Commons."
+    },
+    {
       "id": "de-ingolstadt",
       "name": "Ingolstadt",
       "country_code": "DE",
@@ -45769,6 +46395,65 @@
         "https://commons.wikimedia.org/wiki/File:00_3965_Kaiserburg_N%C3%BCrnberg.jpg"
       ],
       "editorial_notes": "Samostatná památková destinace v lokálním clusteru Norimberku; parent_id de-nuernberg, local_discovery_mode nearest_eight, group landmarks, nikoli součást globální městské sítě. Kaiserburg je významná staufská císařská falc nad norimberským starým městem, vystavěná nad staršími stavbami. V období středověké putovní vlády sloužila panovníkům jako reprezentativní sídlo a základna; Nürnberg hostil říšská shromáždění. Zlatá bula Karla IV. z roku 1356 stanovila, že nově zvolený král zde uspořádá první říšský sněm. Komplex zahrnuje románskou dvojkapli, Palas, Sinwellturm a Tiefen Brunnen, jehož šachta je asi 47 m hluboká. Map focus hradní komplex, souřadnice 49.4579,11.0753, zoom 17. Hero photo 00 3965 Kaiserburg Nürnberg by Berthold Werner, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Bayerische Schlösserverwaltung, oficiální Kaiserburg Nürnberg, Tourism Nuremberg a Wikimedia Commons."
+    },
+    {
+      "id": "de-kaiserslautern",
+      "name": "Kaiserslautern",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kaiserslautern",
+      "source_file": "seo-pages/places/germany/kaiserslautern.js",
+      "coordinates": {
+        "lat": 49.44472,
+        "lon": 7.77083
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kaiserslautern",
+        "de": "Kaiserslautern",
+        "en": "Kaiserslautern",
+        "es": "Kaiserslautern",
+        "fr": "Kaiserslautern",
+        "it": "Kaiserslautern",
+        "nl": "Kaiserslautern"
+      },
+      "aliases": [
+        "Kaiserslautern, Rheinland-Pfalz",
+        "Kaiserslautern, Westpfalz",
+        "Kaiserslautern, Germany",
+        "Lautern",
+        "Lautrer",
+        "Barbarossastadt"
+      ],
+      "sources": [
+        "https://kaiserslautern.de/sozial_leben_wohnen/stadtportrait/stadtgeschichte/chronik/index.html.de",
+        "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/kirchen/stiftskirche/index.html.de",
+        "https://kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/bauten_denkmaeler_brunnen/kaiserpfalz/index.html.de",
+        "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/gaerten_und_parks/index.html.de",
+        "https://commons.wikimedia.org/wiki/File:Kaiserslautern,_die_Stiftskirche.jpg"
+      ],
+      "official_sources": [
+        "https://kaiserslautern.de/sozial_leben_wohnen/stadtportrait/stadtgeschichte/chronik/index.html.de",
+        "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/kirchen/stiftskirche/index.html.de",
+        "https://kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/bauten_denkmaeler_brunnen/kaiserpfalz/index.html.de",
+        "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/gaerten_und_parks/index.html.de"
+      ],
+      "editorial_notes": "Kaiserslautern, kreisfreie Stadt und Zentrum der Westpfalz, Rheinland-Pfalz. Römische Besiedlung im Bereich Stiftskirche; villa Luthra urkundlich um 830. Barbarossa errichtete ab etwa 1158 Kaiserpfalz und Hospital. Spätgotische Stiftskirche ab ca. 1250/60, Pfälzische Kirchen-Union 1818. Industrieller Aufstieg ab Mitte 19. Jh. mit Kammgarnspinnerei 1857 und Pfaff 1862. Bedeutende heutige Hochschul- und Technologiestadt, 1. FC Kaiserslautern und Fritz-Walter-Stadion am Betzenberg, Pfälzerwald nahe Stadt. Map center Stiftskirche/Marktstraße 49.44472,7.77083 zoom 17. Hero image Stiftskirche: Dguendel, Wikimedia Commons CC BY 4.0."
     },
     {
       "id": "de-kampenwand",
@@ -46092,6 +46777,117 @@
       "editorial_notes": "Historische Kreisstadt in Niederbayern am Zusammenfluss von Donau und Altmühl bzw. Main-Donau-Kanal; im Mittelalter eng mit den Wittelsbachern verbunden. Altstadt mit Donautor, Mittertor, historischen Häusern und Ludwigsplatz mit Altem Rathaus. Befreiungshalle auf dem Michelsberg: von König Ludwig I. als Denkmal für die Befreiungskriege gegen Napoleon 1813–1815 beauftragt, von Friedrich Gärtner begonnen und 1863 von Leo von Klenze nach geänderten Plänen vollendet; innen 34 Siegesgöttinnen, außen 18 Kolossalstatuen. Kelheim ist Ausgangspunkt zum Donaudurchbruch/Weltenburger Enge und Kloster Weltenburg. Map center Ludwigsplatz 48.91858,11.87268 zoom 16. Hero photo: Befreiungshalle Kelheim Aussenansicht.jpg, KW2506, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Kelheim, Kelheim Tourismus, Naturpark Altmühltal, Wikimedia Commons."
     },
     {
+      "id": "de-kirchheimbolanden",
+      "name": "Kirchheimbolanden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kirchheimbolanden",
+      "source_file": "seo-pages/places/germany/kirchheimbolanden.js",
+      "coordinates": {
+        "lat": 49.6669,
+        "lon": 8.0118
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kirchheimbolanden",
+        "de": "Kirchheimbolanden",
+        "en": "Kirchheimbolanden",
+        "es": "Kirchheimbolanden",
+        "fr": "Kirchheimbolanden",
+        "it": "Kirchheimbolanden",
+        "nl": "Kirchheimbolanden"
+      },
+      "aliases": [
+        "Kirchheimbolanden, Rheinland-Pfalz",
+        "Kibo",
+        "Kerchem"
+      ],
+      "sources": [
+        "https://www.kirchheimbolanden.de/de/stadt-kirchheimbolanden-politik-geschichte-und-partnerschaft/geschichte-von-kirchheimbolanden.html",
+        "https://visit-kirchheimbolanden.de/ueber-kirchheimbolanden/",
+        "https://visit-kirchheimbolanden.de/sehen-entdecken/sehenswuerdigkeiten/",
+        "https://mera.vrn.de/freizeit/stadtrundgang/kirchheimbolanden/index.html",
+        "https://commons.wikimedia.org/wiki/File:Kirchheimbolanden,_Blick_vom_Schloss_zum_Turm_der_Peterskirche.jpg"
+      ],
+      "official_sources": [
+        "https://www.kirchheimbolanden.de/de/stadt-kirchheimbolanden-politik-geschichte-und-partnerschaft/geschichte-von-kirchheimbolanden.html",
+        "https://visit-kirchheimbolanden.de/ueber-kirchheimbolanden/",
+        "https://visit-kirchheimbolanden.de/sehen-entdecken/sehenswuerdigkeiten/"
+      ],
+      "editorial_notes": "Kreisstadt Donnersbergkreis, Rheinland-Pfalz, historische Kleinstadt mit Beinamen Kleine Residenz. Erwähnung Kirchheims 774; Stift/Remigiuskirche um 900; Stadtrechte 1368 unter Karl IV.; mittelalterliche Befestigung mit 850 m Mauer und acht Türmen, erhaltene Teile und mehrere Türme/Tore. Im 18. Jh. Residenz der Fürsten Nassau-Weilburg, barocke Hofanlage mit Schloss, Paulskirche, Orangerie, Ballhaus und Kavaliershäusern an Neue Allee. Stumm-Orgel in St. Paul, Mozarts Konzert 1778 als Überlieferung/Legende formulieren. Museum im Stadtpalais mit Regionalgeschichte bis 1848/49; Schillerhain und Donnersberg (687 m, höchster Berg der Pfalz). Map center 49.6669,8.0118, zoom 16. Hero photo Blick vom Schloss zum Turm der Peterskirche, Dguendel, Wikimedia Commons CC BY 3.0.",
+      "editorial_summary": "Kirchheimbolanden, die Kleine Residenz, verbindet mittelalterliche Stadtmauer und Türme mit dem barocken Schlossviertel und der Stumm-Orgel in der Paulskirche. Das Stadtpalais-Museum und die Landschaft am Schillerhain und Donnersberg ergänzen das historische Stadtbild."
+    },
+    {
+      "id": "de-kirn",
+      "name": "Kirn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kirn",
+      "source_file": "seo-pages/places/germany/kirn.js",
+      "coordinates": {
+        "lat": 49.78632,
+        "lon": 7.45268
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kirn",
+        "de": "Kirn",
+        "en": "Kirn",
+        "es": "Kirn",
+        "fr": "Kirn",
+        "it": "Kirn",
+        "nl": "Kirn"
+      },
+      "aliases": [
+        "Kirn an der Nahe",
+        "Kirner Land"
+      ],
+      "sources": [
+        "https://www.kirn.de/unsere-stadt/geschichte",
+        "https://www.kirn.de/touristik/sehenswuerdigkeiten",
+        "https://www.kirn.de/touristik/sehenswuerdigkeiten/standard-titel-7",
+        "https://www.kirner-land.de/tourismus/kultur-geschichte/sehenswuerdigkeiten",
+        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Ruine-Kyrburg_Kirn/infosystem.html",
+        "https://commons.wikimedia.org/wiki/File:Blick_von_der_Kyrburg_aus_auf_Kirn_2008.jpg"
+      ],
+      "official_sources": [
+        "https://www.kirn.de/unsere-stadt/geschichte",
+        "https://www.kirn.de/touristik/sehenswuerdigkeiten"
+      ],
+      "editorial_notes": "Kreisstadt des früheren Verbandsgemeindegebiets Kirn-Land und historischer Ort im Nahetal. Kyrburg, erste urkundliche Erwähnung 1128; französische Zerstörung 1734. Fachwerk und Gebäude rund um den Marktplatz, Salm-Kyrburg-Bauten des 18. Jahrhunderts, Geschichte von Viehzucht, Gerberei und Steinindustrie. Hero photo: Blick von der Kyrburg aus auf Kirn 2008.jpg, Chris mz, Public domain.",
+      "editorial_summary": "Kirn ist eine traditionsreiche Stadt im Nahetal, geprägt von der Kyrburg über der Altstadt, Fachwerkhäusern, der Geschichte der Wildgrafen und handwerklich-industrieller Vergangenheit.",
+      "discovery_scope": "global"
+    },
+    {
       "id": "de-kitzingen",
       "name": "Kitzingen",
       "country_code": "DE",
@@ -46352,6 +47148,43 @@
       ],
       "editorial_notes": "Benediktinské opatství v Horním Bavorsku založené roku 1330 císařem Ludvíkem IV. Bavorským. Monumentální barokní bazilika s kupolí, aktivní klášter, klášterní pivovar a dlouhá kulturní tradice. Mapa: klášterní areál 47.5698,11.0945, zoom 16. Hero photo metadata must be verified before release; image link currently uses Wikimedia Commons category fallback and should be replaced with exact file/source and license.",
       "created_from": "SEO_SEQUENCE.md item 1103; seven-language landmark landing page"
+    },
+    {
+      "id": "de-koblenz",
+      "name": "Koblenz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/koblenz",
+      "source_file": "seo-pages/places/germany/koblenz.js",
+      "coordinates": {
+        "lat": 50.36309,
+        "lon": 7.60556
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Koblenz",
+        "de": "Koblenz",
+        "en": "Koblenz",
+        "es": "Coblenza",
+        "fr": "Coblence",
+        "it": "Coblenza",
+        "nl": "Koblenz"
+      }
     },
     {
       "id": "de-koenigsbrunn",
@@ -46836,6 +47669,57 @@
       ]
     },
     {
+      "id": "de-kusel",
+      "name": "Kusel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kusel",
+      "source_file": "seo-pages/places/germany/kusel.js",
+      "coordinates": {
+        "lat": 49.53744,
+        "lon": 7.40082
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kusel",
+        "de": "Kusel",
+        "en": "Kusel",
+        "es": "Kusel",
+        "fr": "Kusel",
+        "it": "Kusel",
+        "nl": "Kusel"
+      },
+      "aliases": [
+        "Kusel, Westpfalz",
+        "Kusel, Rheinland-Pfalz",
+        "Kusel, Germany",
+        "Kusel, Allemagne",
+        "Kuseler Musikantenland"
+      ],
+      "sources": [
+        "https://stadt.kusel.de/infos-zur-stadt/historie-der-stadt-kusel",
+        "https://www.pfalz.de/sehenswuerdigkeit/marktplatz-mit-historischem-rathaus/poi.html",
+        "https://www.vgka.de/de/tourismus/museen-u-ausstellungsraeume/stadt-und-heimatmuseum/",
+        "https://commons.wikimedia.org/wiki/File:Kusel,_der_Marktplatz_mit_Marktbrunnen.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Kusel und Mittelzentrum des Kuseler Musikantenlandes in der Westpfalz. Historie: fränkischer Königshof 7.–8. Jh.; „curtis cosla“ um 850 im Remigiusland erwähnt; Stadtrechte um 1350. Stadtbrände 1635, 1677, 1794; Wiederaufbau nach dem letzten Brand mit mittelalterlichem Grundriss und spätbarock/klassizistischen Formen. Marktplatz mit Rathaus-Glockenspiel (18 Bronzeglocken, täglich 12:20), evangelische Stadtkirche 1829–1831, Hutmacherbrunnen von 1925 und Altstadtfest/Hutmacherfest. Stadt- und Heimatmuseum im ehemaligen Apothekerhaus Marktstraße 27; drei Fritz-Wunderlich-Gedenkräume, Tenor 1930 in Kusel geboren, starb 1966; Sammlung Kostüme, Fotos, Briefe, Audio-Dokumente; historisches Artefakt Petrus-Ofenplatte um 1500 aus Kirchenbrandtrümmern. Map center: Marktplatz/Rathaus 49.53744,7.40082 zoom 17. Hero photo: „Kusel, der Marktplatz mit Marktbrunnen.jpg“, Dguendel, Wikimedia Commons, CC BY 4.0. Quellen: Stadt Kusel Historie; Pfalz.de Marktplatz mit historischem Rathaus; VG Kusel-Altenglan Stadt- und Heimatmuseum; Commons file page. Facts about town history, rebuilding, square and museum are backed by official/local tourism sources."
+    },
+    {
       "id": "de-kz-gedenkstaette-dachau",
       "name": "KZ-Gedenkstätte Dachau",
       "country_code": "DE",
@@ -47154,6 +48038,61 @@
       ],
       "editorial_notes": "Historické město na Isaru a správní centrum Dolního Bavorska, založené vévodou Ludvíkem I. Kelheimským roku 1204 spolu s hradem Trausnitz. Od 1231 wittelsbašská rezidence, 1255–1503 sídlo dolnobavorských vévodů. Gotické centrum tvoří Altstadt a Neustadt s barevnými měšťanskými domy, vysokými štíty a historickými náměstími. Bazilika sv. Martina má cihlovou věž přibližně 130 m, nejvyšší cihlovou kostelní věž na světě. Hrad Trausnitz se stal wittelsbašskou rezidencí a později získal renesanční prvky. Radniční slavnostní sál připomíná Landshutskou svatbu 1475: vévoda Jiří Bohatý si vzal Hedviku, dceru polského krále. Historická slavnost se koná každé čtyři roky. Mapový bod Altstadt/St. Martin 48.5369,12.1517, zoom 16. Hero photo Landshut St. Martin 2.JPG, Zairon, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Landshut Geschichte & Heimat, Stadt Landshut welcome guide, Bayerische Schlösserverwaltung, Burg Trausnitz, Landshut erleben, simply Munich tourism, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1281; seven-language historical city landing page"
+    },
+    {
+      "id": "de-landstuhl",
+      "name": "Landstuhl",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/landstuhl",
+      "source_file": "seo-pages/places/germany/landstuhl.js",
+      "coordinates": {
+        "lat": 49.4168,
+        "lon": 7.5669
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Landstuhl",
+        "de": "Landstuhl",
+        "en": "Landstuhl",
+        "es": "Landstuhl",
+        "fr": "Landstuhl",
+        "it": "Landstuhl",
+        "nl": "Landstuhl"
+      },
+      "aliases": [
+        "Sickingenstadt Landstuhl",
+        "Landstuhl, Rheinland-Pfalz",
+        "Landstuhl, Landkreis Kaiserslautern",
+        "Landstuhl, Germany"
+      ],
+      "sources": [
+        "https://www.landstuhl.de/verbandsgemeinde-landstuhl/die-verbandsgemeinde/die-ortsgemeinden/sickingenstadt-landstuhl/",
+        "https://www.landstuhl.de/verbandsgemeinde-landstuhl/tourismus/sehenswertes/burg-nanstein/",
+        "https://burgenlandschaft-pfalz.de/weitere-monumente/burg-und-schlossruine-nanstein",
+        "https://commons.wikimedia.org/wiki/File:Landstuhl-Nanstein-04-2017-gje.jpg"
+      ],
+      "official_sources": [
+        "https://www.landstuhl.de/verbandsgemeinde-landstuhl/die-verbandsgemeinde/die-ortsgemeinden/sickingenstadt-landstuhl/",
+        "https://www.landstuhl.de/verbandsgemeinde-landstuhl/tourismus/sehenswertes/burg-nanstein/",
+        "https://burgenlandschaft-pfalz.de/weitere-monumente/burg-und-schlossruine-nanstein"
+      ],
+      "editorial_notes": "Landstuhl, Sickingenstadt, Rheinland-Pfalz, Landkreis Kaiserslautern, etwa 8.500 Einwohner und anerkanntes Erholungsgebiet sowie voll ausgestattetes Mittelzentrum. Historische Erwähnung 1326 als Stadt Nanstul; Stadtrecht wahrscheinlich 1323. Wahrzeichen Burg Nanstein, 1253 erstmals urkundlich erwähnt, im 12. Jahrhundert erbaut, ab 1518 Ausbau durch Franz von Sickingen zur Feuerwaffenfestung, Belagerung 1523 durch Koalition aus Pfälzer Kurfürst, Trierer Erzbischof und Landgraf von Hessen; Sickingen starb nach schwerer Verwundung am 7. Mai 1523. Ab 1543 Renaissanceumbau durch Nachfahren, teilweise Zerstörung 1668 und 1689, Restaurierung ab 1869. Batterieturm, Palas, Bergfried, Schildmauer, Große Bastion; Burgberg etwa 80 m über der Stadt, Ausblick über Westpfalz. Landstuhl ist regionales Verwaltungs-, Verkehrs- und Gesundheitszentrum. Map center Landstuhl/Nanstein 49.4168,7.5669 zoom 16. Hero photo Burg Nanstein: Gerd Eichmann, Wikimedia Commons CC BY 4.0."
     },
     {
       "id": "de-lauf-an-der-pegnitz",
@@ -47909,6 +48848,65 @@
       "editorial_summary": "Maintal: 1974 formed from Dörnigheim, Bischofsheim, Hochstadt and Wachenbuchen; four historic districts with old Fachwerk cores, Main river greenbelt, orchards and woodland between Frankfurt and Hanau. Dörnigheim first documented in 793; Hochstadt in 846; Wachenbuchen in 798.",
       "editorial_notes": "Stadt Maintal official sources describe formation on 1 July 1974 from Dörnigheim and the communities Bischofsheim, Hochstadt and Wachenbuchen; Dörnigheim recorded 793, Hochstadt 846, Wachenbuchen 798. Hochstadt has a preserved Fachwerk historic centre and former wine-growing tradition; Maintal lies north of the Main between Frankfurt and Hanau, with Main river recreation areas, orchards, fields and woodland. Representative point 50.1508,8.8331 near Hochstadt historic town centre, map zoom 14. Hero image: Maintal-Hochstadt Historisches Rathaus 20101028.jpg, Rudolf Stricker, Wikimedia Commons, Attribution-only reuse permission. Sources: Stadt Maintal history, information, Stadtportrait and 50th anniversary; KulturRegion FrankfurtRheinMain; Wikimedia Commons image page.",
       "source_notes": "Official Stadt Maintal history, Stadtportrait, information and anniversary pages; KulturRegion FrankfurtRheinMain. Photograph Rudolf Stricker, Wikimedia Commons, attribution-only reuse permission."
+    },
+    {
+      "id": "de-mainz",
+      "name": "Mainz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mainz",
+      "source_file": "seo-pages/places/germany/mainz.js",
+      "coordinates": {
+        "lat": 49.99892,
+        "lon": 8.27412
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mainz",
+        "de": "Mainz",
+        "en": "Mainz",
+        "es": "Mainz",
+        "fr": "Mayence",
+        "it": "Magonza",
+        "nl": "Mainz"
+      },
+      "aliases": [
+        "Mainz, Rheinland-Pfalz",
+        "Mainz, Germany",
+        "Mayence",
+        "Magonza",
+        "Mainz am Rhein"
+      ],
+      "sources": [
+        "https://www.mainz-tourismus.com/en/explore-experience/roman-mainz",
+        "https://www.mainz-tourismus.com/en/explore-experience/gutenberg-in-mainz",
+        "https://www.mainz-tourismus.com/en/explore-experience/exploring-the-history-of-mainz",
+        "https://www.mainz.de/en/startseite-mainz.de/stadtteile/altstadt/altstadt",
+        "https://www.rheinhessen.de/en/mainz",
+        "https://commons.wikimedia.org/wiki/File:Mainzer_Dom_-_Mainz_Cathedral.jpg"
+      ],
+      "official_sources": [
+        "https://www.mainz-tourismus.com/en/explore-experience/roman-mainz",
+        "https://www.mainz-tourismus.com/en/explore-experience/gutenberg-in-mainz",
+        "https://www.mainz-tourismus.com/en/explore-experience/exploring-the-history-of-mainz",
+        "https://www.mainz.de/en/startseite-mainz.de/stadtteile/altstadt/altstadt"
+      ],
+      "editorial_notes": "Landeshauptstadt Rheinland-Pfalz, kreisfreie Stadt am Rhein. Römergründung des Legionslagers um 13 v. Chr., Mogontiacum als Zentrum der Provinz Germania Superior; römisches Theater, Römersteine (Aquäduktreste), Drususstein und Isis/Mater-Magna-Heiligtum. Dom St. Martin: Grundsteinlegung unter Erzbischof Willigis um 975, romanischer Dom, bedeutendes mittelalterliches Erzbistum und Kurfürstentum. Johannes Gutenberg entwickelte um 1440 den Buchdruck mit beweglichen Lettern in Mainz; Gutenberg-Museum derzeit als MOVED-Ausstellung im Naturhistorischen Museum während Neubau. Historische Altstadt, Markt und Domplatz, Augustinerstraße, Kirschgarten, Rheinpromenade, Wein aus Rheinhessen und Mainzer Fastnacht. Mainz ist Teil des SchUM-Welterbes mit Speyer und Worms, jüdische mittelalterliche Stätten UNESCO 2021. Repräsentativer map center Dom/Altstadt 49.99892, 8.27412 zoom 17. Hero photo: Mainzer Dom - Mainz Cathedral.jpg, Jorge Láscar, Wikimedia Commons, CC BY 2.0. Quellen: Mainz Tourismus, Stadt Mainz, Rheinhessen Touristik, Wikimedia Commons."
     },
     {
       "id": "de-mannheim",
@@ -50687,6 +51685,63 @@
       "created_from": "SEO_SEQUENCE.md item 1173; seven-language city landing page"
     },
     {
+      "id": "de-pruem",
+      "name": "Prüm",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/pruem",
+      "source_file": "seo-pages/places/germany/pruem.js",
+      "coordinates": {
+        "lat": 50.2072,
+        "lon": 6.42414
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prüm",
+        "de": "Prüm",
+        "en": "Prüm",
+        "es": "Prüm",
+        "fr": "Prüm",
+        "it": "Prüm",
+        "nl": "Prüm"
+      },
+      "aliases": [
+        "Prüm, Eifel",
+        "Prüm, Eifelkreis Bitburg-Prüm",
+        "Prüm, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.stadtpruem.de/stadtinfos/geschichte",
+        "https://www.rlp-tourismus.com/en/infosystem/st-salvator-basilika-pruem/poi.html",
+        "https://www.rlp-tourismus.com/en/infosystem/ehemalige-kurfuerstliche-abtei-pruem/poi.html",
+        "https://www.ferienregion-pruem.de/pois/kurfuerstliche-abtei-pruem",
+        "https://www.ferienregion-pruem.de/pois/salvator-basilika-pruem",
+        "https://commons.wikimedia.org/wiki/File:2024_Basilika_St._Salvator_Pr%C3%BCm.jpg"
+      ],
+      "official_sources": [
+        "https://www.stadtpruem.de/stadtinfos/geschichte",
+        "https://www.rlp-tourismus.com/en/infosystem/st-salvator-basilika-pruem/poi.html",
+        "https://www.rlp-tourismus.com/en/infosystem/ehemalige-kurfuerstliche-abtei-pruem/poi.html"
+      ],
+      "editorial_notes": "Stadt in der Westeifel und zweites bedeutendes Zentrum im Eifelkreis Bitburg-Prüm, 5.276 Einwohner (2025), 22,87 km², etwa 460 m Höhe. Keltische Burg auf dem Tettenbusch. Erste Erwähnung 720; 721 Klostergründung durch Bertrada, später Hauskloster der Karolinger durch Pippin III. Karl der Große förderte die Abtei; Golden Church mit Christus-Sandalen-Reliquie 799 geweiht. Kaiser Lothar I. starb 855 in Prüm und wurde in der Abteikirche begraben. Heute St. Salvator-Basilika, Wiederaufbau ab 1721 im barocken Stil, Minor Basilica seit 10.06.1950, Hochaltar, Kaisergrab, Reliquienschrein. Ehemaliges Abteigebäude heute Regino-Gymnasium. 80% Zerstörung im Zweiten Weltkrieg; 1949 schwere Munitionsexplosion auf Kalvarienberg. Stadtrecht 1856, Prüm ist Hauptort der Verbandsgemeinde und Westeifel Kultur-/Verwaltungszentrum. Map center basilica/old abbey 50.2072,6.42414 zoom 17. Hero photo: 2024 Basilika St. Salvator Prüm.jpg, Klaus Bärwinkel, Wikimedia Commons CC BY 4.0.",
+      "editorial_summary": "Prüm ist eine kleine Stadt mit großer karolingischer Geschichte: Aus dem 721 gegründeten Kloster wurde ein bedeutendes Hauskloster der Karolinger, in dem Kaiser Lothar I. begraben liegt. Die barocke St.-Salvator-Basilika und das ehemalige Abteigebäude erzählen von dieser europäischen Vergangenheit; Kriegszerstörung und die Explosion am Kalvarienberg prägten den Wiederaufbau."
+    },
+    {
       "id": "de-radolfzell-am-bodensee",
       "name": "Radolfzell am Bodensee",
       "country_code": "DE",
@@ -52371,6 +53426,58 @@
         "https://www.denkmalschutz.de/denkmal/Schloss-Pommersfelden.html"
       ],
       "editorial_notes": "Barokní tříkřídlý zámecký komplex s čestným dvorem a protilehlým Marstallem, vybudovaný v letech 1711–1718 pro Lothara Franze von Schönborn jako soukromá letní rezidence. Architektonický návrh spojil Johanna Dientzenhofera, Johanna Lukase von Hildebrandta a Maximiliana von Welsche. Reprezentativní bod 49.76274, 10.82049, map zoom 16. Hlavní fotografie 2017SchlossWeissensteinPommersfelden.jpg, Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0. Zdroje obec Pommersfelden, rodina Schönborn a Deutsche Stiftung Denkmalschutz."
+    },
+    {
+      "id": "de-schoenenberg-kuebelberg",
+      "name": "Schönenberg-Kübelberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schoenenberg-kuebelberg",
+      "source_file": "seo-pages/places/germany/schoenenberg-kuebelberg.js",
+      "coordinates": {
+        "lat": 49.4119,
+        "lon": 7.36
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schönenberg-Kübelberg",
+        "de": "Schönenberg-Kübelberg",
+        "en": "Schönenberg-Kübelberg",
+        "es": "Schönenberg-Kübelberg",
+        "fr": "Schönenberg-Kübelberg",
+        "it": "Schönenberg-Kübelberg",
+        "nl": "Schönenberg-Kübelberg"
+      },
+      "aliases": [
+        "Schönenberg-Kübelberg, Westpfalz",
+        "Schönenberg-Kübelberg, Rheinland-Pfalz",
+        "Schönenberg-Kübelberg, Germany",
+        "Schönenberg-Kübelberg, Allemagne"
+      ],
+      "sources": [
+        "https://www.schoenenberg-kuebelberg.de/gemeinde-infos/geschichte.html",
+        "https://www.schoenenberg-kuebelberg.de/gemeinde-infos/schoenenberg-kuebelberg-ortsteile.html",
+        "https://www.schoenenberg-kuebelberg.de/kultur-freizeit/kulturhaus-kuebelberg.html",
+        "https://www.schoenenberg-kuebelberg.de/kultur-freizeit/wanderwege.html",
+        "https://www.vgog.de/vg_oberes_glantal/Gemeinden/Sch%C3%B6nenberg-K%C3%BCbelberg/",
+        "https://commons.wikimedia.org/wiki/File:Katholische_Pfarrkirche_St._Valentinus_Sch%C3%B6nenberg-K%C3%BCbelberg_Dezember_2020.jpg"
+      ],
+      "editorial_notes": "Größte Ortsgemeinde im Landkreis Kusel und Sitzgemeinde der Verbandsgemeinde Oberes Glantal in der Westpfalz. Am 7. Juni 1969 aus den vier zuvor selbstständigen Gemeinden Schönenberg, Kübelberg, Sand und Schmittweiler gebildet. Kübelberg 937 erstmals urkundlich erwähnt; örtliche Markttradition seit dem Mittelalter und 2018 gefeiertes tausendjähriges Marktrecht. Historisches Gericht Kübelberg, Ritter-Gerin-Weg (27 km), Spuren einer mittelalterlichen Turmhügelburg (1297 belegt), Galgenhügel/Rabentisch/Pranger und alte Bierkeller. Kulturhaus Kübelberg in denkmalgeschütztem über 300 Jahre altem ehemaligem Schulgebäude, seit 2011 als Kulturzentrum; Ausstellung zur Geschichte des Gerichts und Werke des Malers Alois Metzger. Ohmbachsee mit 15 ha Wasserfläche und Freizeitpark/Camping; Glan-Blies-Rad- und Wanderweg. Repräsentativer Map-Punkt am St.-Valentinus-Kirche/zentraler Ortsbereich 49.4119,7.3600, Zoom 16. Hero photo: Katholische Pfarrkirche St. Valentinus Schönenberg-Kübelberg Dezember 2020.jpg, Leiflive, Wikimedia Commons, CC BY-SA 4.0. Quellen: offizielle Gemeinde Geschichte/Ortsteile/Kulturhaus/Wanderwege; Verbandsgemeinde Oberes Glantal; Wikimedia file page."
     },
     {
       "id": "de-schongau",
@@ -55529,6 +56636,62 @@
       "editorial_notes": "Rokoková poutní kostelní památka v obci Wies u Steingadenu, Horní Bavorsko, zapsaná UNESCO 1983. Poutní příběh od 1738 po údajném zázraku se sochou Bičovaného Krista; stavba 1745–1754 podle Dominika Zimmermanna, freska Johanna Baptista Zimmermanna, významný příklad bavorského rokoka. Bod 47.6817,10.8985, zoom 16. Hero fotografie ověřit licence před CI. Zdroje UNESCO, Wieskirche official, Steingaden tourism."
     },
     {
+      "id": "de-wittlich",
+      "name": "Wittlich",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wittlich",
+      "source_file": "seo-pages/places/germany/wittlich.js",
+      "coordinates": {
+        "lat": 49.98612,
+        "lon": 6.88691
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittlich",
+        "de": "Wittlich",
+        "en": "Wittlich",
+        "es": "Wittlich",
+        "fr": "Wittlich",
+        "it": "Wittlich",
+        "nl": "Wittlich"
+      },
+      "aliases": [
+        "Wittlich an der Lieser",
+        "Wittlich an der Mosel"
+      ],
+      "sources": [
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/stadtgeschichte/",
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/museen/tuermchen/",
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/museen/staedtische-galerie-im-alten-rathaus/",
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/veranstaltungen/saeubrennerkirmes/geschichte-tradition/",
+        "https://www.rlp-tourismus.com/de/ausflugsziele/historischer-marktplatz-wittlich/poi.html",
+        "https://www.rlp-tourismus.com/de/touren/mundwaldrunde-wittlich-w6/tour.html",
+        "https://commons.wikimedia.org/wiki/File:Wittlich_-_Altes_Rathaus.jpg"
+      ],
+      "official_sources": [
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/stadtgeschichte/",
+        "https://www.wittlich.de/de/leben-in-wittlich/kultur/veranstaltungen/saeubrennerkirmes/geschichte-tradition/"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Bernkastel-Wittlich zwischen Mosel und Eifel im Liesertal. Römerzeitliche Villa aus dem 2. Jahrhundert (ca. 140 m); urkundliche Erwähnung von Weinbau 1065; Stadtrechte 1300; letztes Befestigungstürmchen als Museum; Rathaus nach Stadtbrand 1647 bis 1652 erneuert; Säubrennerkirmes seit 1950 mit Schweinesage. Hero image Altes Rathaus, Hoebele, CC BY-SA 4.0.",
+      "editorial_summary": "Wittlich ist eine Stadt zwischen Mosel und Eifel mit römischer Villa im Liesertal, historischem Marktplatz, mittelalterlichem Befestigungsturm und der traditionsreichen Säubrennerkirmes.",
+      "discovery_scope": "global"
+    },
+    {
       "id": "de-witzenhausen",
       "name": "Witzenhausen",
       "country_code": "DE",
@@ -55576,6 +56739,62 @@
         "https://www.corvinushaus.de/orte/liebfrauenkirche-zu-witzenhausen"
       ],
       "editorial_notes": "Samostatná městská destinace, druhé největší město Werra-Meißner-Kreis v severním Hesensku, v údolí Werra. Městská práva 1225. Historické centrum s hrázděnými domy, renesanční radnicí, Liebfrauenkirche (gotická trojlodní halová stavba kolem 1250), zbytky středověké městské hradby a Diebesturm (letní vyhlídková věž). Okolí je jednou z největších evropských oblastí pěstování třešní; jarní květ a letní Kesperkirmes. Univerzitní tradice: Fachbereich Ökologische Agrarwissenschaften Universität Kassel, tropický skleník v bývalém Wilhelmitenkloster a etnologické muzeum. Jacob Grimm byl přijat ve Witzenhausenu po útěku z Hannoveru v roce 1837 jako jeden z Göttinger Sieben. Reprezentativní mapový bod historického centra/Marktplatz 51.3419,9.8554, zoom 16. Hero fotografie vynechána, protože nebyla ověřena konkrétní reuse licence pro vhodný charakteristický obrázek. Zdroje: Friedland Tourismus, Werratal Tourismus, Geo-Naturpark Frau-Holle-Land, evangelická farnost Witzenhausen."
+    },
+    {
+      "id": "de-woerth-am-rhein",
+      "name": "Wörth am Rhein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/woerth-am-rhein",
+      "source_file": "seo-pages/places/germany/woerth-am-rhein.js",
+      "coordinates": {
+        "lat": 49.05202,
+        "lon": 8.2683
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wörth am Rhein",
+        "de": "Wörth am Rhein",
+        "en": "Wörth am Rhein",
+        "es": "Wörth am Rhein",
+        "fr": "Wörth am Rhein",
+        "it": "Wörth am Rhein",
+        "nl": "Wörth am Rhein"
+      },
+      "aliases": [
+        "Wörth",
+        "Wörth/Rhein",
+        "Wörth am Rhein, Rheinland-Pfalz",
+        "Wörth am Rhein, Landkreis Germersheim"
+      ],
+      "sources": [
+        "https://www.woerth.de/sv_woerth/Freizeit%20%26%20Kultur/Museen%20%26%20Kunst/",
+        "https://www.suedpfalz-tourismus.de/de/suedpfalz-entdecken/suedpfalz-urlaubsorte/woerth-am-rhein",
+        "https://www.woerth.de/sv_woerth/Wirtschaft%20%26%20Verkehr/Verkehr/",
+        "https://www.kuladig.de/Objektansicht/KLD-312671",
+        "https://commons.wikimedia.org/wiki/File:20240521_W%C3%B6rth%28Rhein%29_B%C3%BCrgerpark.jpg"
+      ],
+      "official_sources": [
+        "https://www.woerth.de/sv_woerth/Freizeit%20%26%20Kultur/Museen%20%26%20Kunst/",
+        "https://www.suedpfalz-tourismus.de/de/suedpfalz-entdecken/suedpfalz-urlaubsorte/woerth-am-rhein",
+        "https://www.woerth.de/sv_woerth/Wirtschaft%20%26%20Verkehr/Verkehr/"
+      ],
+      "editorial_notes": "Samostatná městská destinace na levém břehu Rýna naproti Karlsruhe, Landkreis Germersheim, Rheinland-Pfalz; čtyři Ortsbezirke: Wörth, Maximiliansau, Schaidt a Büchelberg. Nejstarší známá písemná zmínka o původní osadě 1280; v 17. století starou ves postupně odplavil Rýn a osídlení se přesunulo na místo Forlach. Malíř Heinrich von Zügel a jeho žáci zde tvořili v lužní krajině; Wörth získalo pověst Malerdorf. Galerie Altes Rathaus uchovává uměleckou tradici, Bürgerpark hostí sochařskou zahradu Volker Krebs z červeného pískovce a mědi, osm tematických stanic. Od 60. let město výrazně proměnila průmyslová výstavba a velký vnitrozemský přístav; dopravní uzel na Rýně, železnici a silnicích. Mapový bod historického jádra Altes Rathaus 49.05202, 8.26830, zoom 16. Hero fotografie Bürgerpark: Mkkagain, Wikimedia Commons, CC0 1.0, soubor 20240521 Wörth(Rhein) Bürgerpark.jpg. Zdroje: Stadt Wörth am Rhein, Südpfalz Tourismus, KuLaDig, Wikimedia Commons."
     },
     {
       "id": "de-wuerzburg",
@@ -55679,6 +56898,62 @@
         "https://commons.wikimedia.org/wiki/File:Wunsiedel,_Markt_1-001.jpg"
       ],
       "editorial_notes": "Historische Kreisstadt im Fichtelgebirge am Rösla-Tal, unterhalb der Kösseine. Erstnennung 1163, Stadtrecht 1326 und Hohenzollern-Verwaltungs- und Bergbauzentrum. Stadtbrände 1607 und 1731; letzter Großbrand 1834, danach geplanter Wiederaufbau mit breiten geraden Straßen und klassizistischem Marktplatz. Überreste: Koppetentor, Stadtmauerfragmente, Spitalhof, Katharinenberg-Ruine. Jean Paul (Johann Paul Friedrich Richter) wurde 1763 in Wunsiedel geboren; Geburtshaus am Jean-Paul-Platz bei Stadtkirche St. Veit. Luisenburg-Felsenlabyrinth wurde um 1800 erschlossen; Luisenburg-Festspiele seit 1914 professionelle Naturbühne. Map focus: Rathaus/Marktplatz, coordinates 50.03800,12.00423, zoom 17. Hero photo: Wunsiedel, Markt 1-001.jpg by Tilman2007, Wikimedia Commons CC BY-SA 3.0. Sources: Stadt Wunsiedel history, historic tour and Jean Paul pages; Franken Tourismus; Literaturportal Bayern; Wikimedia Commons."
+    },
+    {
+      "id": "de-zell-mosel",
+      "name": "Zell (Mosel)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/zell-mosel",
+      "source_file": "seo-pages/places/germany/zell-mosel.js",
+      "coordinates": {
+        "lat": 50.0264,
+        "lon": 7.1825
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zell (Mosel)",
+        "de": "Zell (Mosel)",
+        "en": "Zell (Mosel)",
+        "es": "Zell (Mosel)",
+        "fr": "Zell (Mosel)",
+        "it": "Zell (Mosel)",
+        "nl": "Zell (Mosel)"
+      },
+      "aliases": [
+        "Zell an der Mosel",
+        "Zell (Moselle)"
+      ],
+      "sources": [
+        "https://www.stadt-zell-mosel.de/en/town/facts-and-history",
+        "https://www.stadt-zell-mosel.de/en/wine/zeller-schwarze-katz",
+        "https://www.visitmosel.de/en/tour/walking-tour-through-zell-mosel",
+        "https://www.zellerland.de/en/your-zeller-land/our-holiday-region/zell-mosel",
+        "https://commons.wikimedia.org/wiki/File:Zell_(Mosel),_Schwarze-Katz-Brunnen_--_2015_--_7592.jpg"
+      ],
+      "official_sources": [
+        "https://www.stadt-zell-mosel.de/en/town/facts-and-history",
+        "https://www.stadt-zell-mosel.de/en/wine/zeller-schwarze-katz",
+        "https://www.visitmosel.de/en/tour/walking-tour-through-zell-mosel",
+        "https://www.zellerland.de/en/your-zeller-land/our-holiday-region/zell-mosel"
+      ],
+      "editorial_notes": "Historische Weinstadt am Moselmäander Zeller Hamm mit über 2.000 Jahren Geschichte. Römische Raststation an Moselfurt; mittelalterliche Befestigung mit Rundem und Viereckigem Turm. Weinlage Zeller Schwarze Katz, deren Name der lokalen Legende von 1863 um eine schwarze Katze und drei Weinfässer folgt. Marktplatz mit Katzbrunnen; Moselpromenade, steile Schieferweinberge und Collis-Turm. Hero photo Schwarze-Katz-Brunnen, Dietmar Rabich, CC BY-SA 4.0.",
+      "editorial_summary": "Zell verbindet römische Wurzeln, mittelalterliche Stadtbefestigung und die Mosel-Weinkultur. Bekannt ist die Weinlage Zeller Schwarze Katz, deren Name laut lokaler Legende auf eine Weinprobe von 1863 zurückgeht; die Katzbrunnen-Fontäne prägt den Marktplatz."
     },
     {
       "id": "de-zirndorf",
@@ -66200,1244 +67475,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-bad-kreuznach",
-      "name": "Bad Kreuznach",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-kreuznach",
-      "source_file": "seo-pages/places/germany/bad-kreuznach.js",
-      "coordinates": {
-        "lat": 49.8452,
-        "lon": 7.8579
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Kreuznach",
-        "de": "Bad Kreuznach",
-        "en": "Bad Kreuznach",
-        "es": "Bad Kreuznach",
-        "fr": "Bad Kreuznach",
-        "it": "Bad Kreuznach",
-        "nl": "Bad Kreuznach"
-      },
-      "aliases": [
-        "Kreuznach",
-        "Bad Kreuznach an der Nahe"
-      ],
-      "sources": [
-        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/bad-kreuznach-kurz-und-buendig/",
-        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/kreuznacher-neustadt-historischer-stadtkern/",
-        "https://www.rheinhessen.de/staedte-entdecken/bad-kreuznach",
-        "https://www.kreis-badkreuznach.de/landkreis/leader-tourismus/sehenswertes-im-landkreis/"
-      ],
-      "official_sources": [
-        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/bad-kreuznach-kurz-und-buendig/",
-        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/kreuznacher-neustadt-historischer-stadtkern/"
-      ],
-      "editorial_notes": "Kreisstadt des Landkreises Bad Kreuznach; Nahebrücke mit Brückenhäusern, historische Neustadt, Kurtradition und Salinental. Rotenfels sowie Bad Münster am Stein-Ebernburg als nahegelegene landschaftliche Highlights. Hero image Brueckenhaeuser Kreuznach 1.jpg by Axolotl Nr. 733, CC BY-SA 3.0.",
-      "editorial_summary": "Bad Kreuznach ist eine traditionsreiche Kurstadt an der Nahe, bekannt für ihre historischen Brückenhäuser, die Neustadt, Gradierwerke im Salinental und das römische Erbe.",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "de-kirn",
-      "name": "Kirn",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kirn",
-      "source_file": "seo-pages/places/germany/kirn.js",
-      "coordinates": {
-        "lat": 49.78632,
-        "lon": 7.45268
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kirn",
-        "de": "Kirn",
-        "en": "Kirn",
-        "es": "Kirn",
-        "fr": "Kirn",
-        "it": "Kirn",
-        "nl": "Kirn"
-      },
-      "aliases": [
-        "Kirn an der Nahe",
-        "Kirner Land"
-      ],
-      "sources": [
-        "https://www.kirn.de/unsere-stadt/geschichte",
-        "https://www.kirn.de/touristik/sehenswuerdigkeiten",
-        "https://www.kirn.de/touristik/sehenswuerdigkeiten/standard-titel-7",
-        "https://www.kirner-land.de/tourismus/kultur-geschichte/sehenswuerdigkeiten",
-        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Ruine-Kyrburg_Kirn/infosystem.html",
-        "https://commons.wikimedia.org/wiki/File:Blick_von_der_Kyrburg_aus_auf_Kirn_2008.jpg"
-      ],
-      "official_sources": [
-        "https://www.kirn.de/unsere-stadt/geschichte",
-        "https://www.kirn.de/touristik/sehenswuerdigkeiten"
-      ],
-      "editorial_notes": "Kreisstadt des früheren Verbandsgemeindegebiets Kirn-Land und historischer Ort im Nahetal. Kyrburg, erste urkundliche Erwähnung 1128; französische Zerstörung 1734. Fachwerk und Gebäude rund um den Marktplatz, Salm-Kyrburg-Bauten des 18. Jahrhunderts, Geschichte von Viehzucht, Gerberei und Steinindustrie. Hero photo: Blick von der Kyrburg aus auf Kirn 2008.jpg, Chris mz, Public domain.",
-      "editorial_summary": "Kirn ist eine traditionsreiche Stadt im Nahetal, geprägt von der Kyrburg über der Altstadt, Fachwerkhäusern, der Geschichte der Wildgrafen und handwerklich-industrieller Vergangenheit.",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "de-wittlich",
-      "name": "Wittlich",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/wittlich",
-      "source_file": "seo-pages/places/germany/wittlich.js",
-      "coordinates": {
-        "lat": 49.98612,
-        "lon": 6.88691
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wittlich",
-        "de": "Wittlich",
-        "en": "Wittlich",
-        "es": "Wittlich",
-        "fr": "Wittlich",
-        "it": "Wittlich",
-        "nl": "Wittlich"
-      },
-      "aliases": [
-        "Wittlich an der Lieser",
-        "Wittlich an der Mosel"
-      ],
-      "sources": [
-        "https://www.wittlich.de/de/leben-in-wittlich/kultur/stadtgeschichte/",
-        "https://www.wittlich.de/de/leben-in-wittlich/kultur/museen/tuermchen/",
-        "https://www.wittlich.de/de/leben-in-wittlich/kultur/museen/staedtische-galerie-im-alten-rathaus/",
-        "https://www.wittlich.de/de/leben-in-wittlich/kultur/veranstaltungen/saeubrennerkirmes/geschichte-tradition/",
-        "https://www.rlp-tourismus.com/de/ausflugsziele/historischer-marktplatz-wittlich/poi.html",
-        "https://www.rlp-tourismus.com/de/touren/mundwaldrunde-wittlich-w6/tour.html",
-        "https://commons.wikimedia.org/wiki/File:Wittlich_-_Altes_Rathaus.jpg"
-      ],
-      "official_sources": [
-        "https://www.wittlich.de/de/leben-in-wittlich/kultur/stadtgeschichte/",
-        "https://www.wittlich.de/de/leben-in-wittlich/kultur/veranstaltungen/saeubrennerkirmes/geschichte-tradition/"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Bernkastel-Wittlich zwischen Mosel und Eifel im Liesertal. Römerzeitliche Villa aus dem 2. Jahrhundert (ca. 140 m); urkundliche Erwähnung von Weinbau 1065; Stadtrechte 1300; letztes Befestigungstürmchen als Museum; Rathaus nach Stadtbrand 1647 bis 1652 erneuert; Säubrennerkirmes seit 1950 mit Schweinesage. Hero image Altes Rathaus, Hoebele, CC BY-SA 4.0.",
-      "editorial_summary": "Wittlich ist eine Stadt zwischen Mosel und Eifel mit römischer Villa im Liesertal, historischem Marktplatz, mittelalterlichem Befestigungsturm und der traditionsreichen Säubrennerkirmes.",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "de-bernkastel-kues",
-      "name": "Bernkastel-Kues",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bernkastel-kues",
-      "source_file": "seo-pages/places/germany/bernkastel-kues.js",
-      "coordinates": {
-        "lat": 49.9169,
-        "lon": 7.0767
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bernkastel-Kues",
-        "de": "Bernkastel-Kues",
-        "en": "Bernkastel-Kues",
-        "es": "Bernkastel-Kues",
-        "fr": "Bernkastel-Kues",
-        "it": "Bernkastel-Kues",
-        "nl": "Bernkastel-Kues"
-      },
-      "aliases": [
-        "Bernkastel",
-        "Kues",
-        "Bernkastel an der Mosel",
-        "Bernkastel-Kues, Rheinland-Pfalz"
-      ],
-      "sources": [
-        "https://www.bernkastel.de/bernkastel-kues",
-        "https://en.bernkastel.de/bernkastel-kues/chronicle-of-bernkastel-kues",
-        "https://www.visitmosel.de/en/cities-and-towns/bernkastel-kues",
-        "https://www.rlp-tourismus.com/en/experience/culture/stories/cusanus-doctor-wine-and-landshut-castle",
-        "https://commons.wikimedia.org/wiki/File:Bernkastel-Kues_mit_Burg_Landshut.jpg"
-      ],
-      "official_sources": [
-        "https://www.bernkastel.de/bernkastel-kues",
-        "https://en.bernkastel.de/bernkastel-kues/chronicle-of-bernkastel-kues"
-      ],
-      "editorial_notes": "Doppelstadt an der Mittelmosel mit Bernkastel und Kues. Altstadt mit Fachwerkhäusern des 16./17. Jahrhunderts und Spitzhäuschen; Burg Landshut auf römischer Befestigung, nach Brand 1692 Ruine. Nikolaus von Kues/Cusanus 1401 in Kues geboren; gründete St.-Nikolaus-Hospital/Cusanusstift 1458, noch als Pflegeeinrichtung aktiv. Weinbau und steile Schieferlagen, berühmte Bernkasteler Doctor-Lage. Repräsentativer Map-Punkt 49.9169,7.0767, zoom 16. Hero image Bernkastel-Kues mit Burg Landshut.jpg, Holger Uwe Schmitt, CC BY-SA 4.0.",
-      "editorial_summary": "Bernkastel-Kues verbindet Fachwerkaltstadt, Burg Landshut, die Weinberge der Mittelmosel und das geistige Erbe von Nikolaus von Kues/Cusanus."
-    },
-    {
-      "id": "de-birkenfeld",
-      "name": "Birkenfeld",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/birkenfeld",
-      "source_file": "seo-pages/places/germany/birkenfeld.js",
-      "coordinates": {
-        "lat": 49.649228,
-        "lon": 7.163664
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Birkenfeld",
-        "de": "Birkenfeld",
-        "en": "Birkenfeld",
-        "es": "Birkenfeld",
-        "fr": "Birkenfeld",
-        "it": "Birkenfeld",
-        "nl": "Birkenfeld"
-      },
-      "aliases": [
-        "Birkenfeld an der Nahe",
-        "Birkenfeld, Rheinland-Pfalz",
-        "Birkenfeld (Nahe)"
-      ],
-      "sources": [
-        "https://www.stadt-birkenfeld.de/leben-in-bir.html",
-        "https://www.stadt-birkenfeld.de/tourismus/kultur/geschichte-birkenfelder-land.html",
-        "https://www.stadt-birkenfeld.de/tourismus/historische-sehenswuerdigkeiten.html",
-        "https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/burgruine-birkenfeld",
-        "https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/das-oldenburgische-birkenfelder-schloss",
-        "https://commons.wikimedia.org/wiki/File:Birkenfeld-nahe-vom-burgberg.jpg"
-      ],
-      "official_sources": [
-        "https://www.stadt-birkenfeld.de/leben-in-bir.html",
-        "https://www.stadt-birkenfeld.de/tourismus/kultur/geschichte-birkenfelder-land.html",
-        "https://www.stadt-birkenfeld.de/tourismus/historische-sehenswuerdigkeiten.html"
-      ],
-      "editorial_notes": "Kreisstadt des Landkreises Birkenfeld in Rheinland-Pfalz, im oberen Naheland am Rand des Hunsrück. Ort erstmals 981 erwähnt, Stadtrechte 1332. Burg Birkenfeld 1293 als sponheimischer Besitz urkundlich; im 16. Jahrhundert Renaissance-Fürstenschloss der Wittelsbacher Linie Pfalz-Zweibrücken-Birkenfeld, aus der später die bayerischen Könige hervorgingen. Burgreste mit Torhaus, Mauerabschnitten und Aussichtsturm; panoramischer Blick auf Stadt und Hochwald. Oldenburgisches klassizistisches Schloss 1819–1821 nach Bildung des Fürstentums Birkenfeld (1817) erbaut, heute Kreissitz. Stadtgeschichte mit wechselnder Zugehörigkeit zu Baden, französischer Verwaltung, Oldenburg und Preußen, seit 1946 Kreisstadt Rheinland-Pfalz. Repräsentativer Map-Punkt 49.649228,7.163664 auf dem Burgberg/Altstadtnähe, zoom 16. Hero image Birkenfeld-nahe-vom-burgberg.jpg, Blueduck4711, Wikimedia Commons CC BY-SA 3.0.",
-      "editorial_summary": "Birkenfeld an der oberen Nahe verbindet die Reste einer Sponheimer Burg, das klassizistische Oldenburgische Schloss und eine überraschende Geschichte als Ursprung der Wittelsbacher Linie, aus der die bayerischen Könige hervorgingen."
-    },
-    {
-      "id": "de-idar-oberstein",
-      "name": "Idar-Oberstein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/idar-oberstein",
-      "source_file": "seo-pages/places/germany/idar-oberstein.js",
-      "coordinates": {
-        "lat": 49.705,
-        "lon": 7.3285
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Idar-Oberstein",
-        "de": "Idar-Oberstein",
-        "en": "Idar-Oberstein",
-        "es": "Idar-Oberstein",
-        "fr": "Idar-Oberstein",
-        "it": "Idar-Oberstein",
-        "nl": "Idar-Oberstein"
-      },
-      "aliases": [
-        "Idar-Oberstein, Rheinland-Pfalz",
-        "Idar Oberstein",
-        "Edelsteinstadt Idar-Oberstein"
-      ],
-      "sources": [
-        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/felsenkirche/",
-        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/edelsteinminen-im-steinkaulenberg/",
-        "https://www.idar-oberstein.de/bauen-wohnen-wirtschaft/wirtschaft/edelsteinmetropole-idar-oberstein/",
-        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/deutsches-edelsteinmuseum/",
-        "https://www.edelsteinland.de/de/sehenswert/alle-sehenswuerdigkeiten/schmuck-und-edelsteinstadt-idar-oberstein.html",
-        "https://www.museumsportal-rlp.de/museen/steinkaulenbergwerk",
-        "https://commons.wikimedia.org/wiki/File:Felsenkirche_(Idar-Oberstein)_2023.jpg"
-      ],
-      "official_sources": [
-        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/felsenkirche/",
-        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/edelsteinminen-im-steinkaulenberg/",
-        "https://www.idar-oberstein.de/bauen-wohnen-wirtschaft/wirtschaft/edelsteinmetropole-idar-oberstein/",
-        "https://www.idar-oberstein.de/strukturierte-daten/unsere-stadt/deutsches-edelsteinmuseum/"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Birkenfeld, Rheinland-Pfalz, im Naheland am südlichen Rand des Hunsrück. Idar und Oberstein entwickelten sich als zwei getrennte Orte am Idarbach und an der Nahe und wurden 1933 vereinigt. Die Felsenkirche wurde 1482–1484 in einer natürlichen Felsnische über der Obersteiner Altstadt errichtet; der Zugang erfolgt durch einen Felsstollen mit 234 Stufen. Die Legende vom Brudermord ist als Sage zu behandeln. Burg Bosselstein (um 1150) und Schloss Oberstein (erstmals 1330 erwähnt; 1855 abgebrannt, nach 1980 teilweise wiederaufgebaut) bilden mit der Kirche das Stadtbild. Seit mehr als 500 Jahren prägt Edelstein- und Schmuckverarbeitung den Ort; Steinkaulenberg-Minen mit Achat, Amethyst, Jaspis und Bergkristall waren bis 1875 kommerziell aktiv, heute Europas einziges öffentlich zugängliches Edelsteinbergwerk. Historische Weiherschleife als wasserradangetriebene Schleifmühle; Deutsches Edelsteinmuseum mit umfangreicher Sammlung. Repräsentativer Map-Punkt 49.7050,7.3285 auf Altstadt/Felsenkirche, zoom 16. Hero image Felsenkirche (Idar-Oberstein) 2023.jpg, Jörg Braukmann, Wikimedia Commons CC BY-SA 4.0.",
-      "editorial_summary": "Idar-Oberstein verbindet die mittelalterliche Felsenkirche und die Burgen über Oberstein mit einer über 500 Jahre alten Edelstein- und Schmucktradition, die in Besucherbergwerk und historischer Weiherschleife anschaulich wird.",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "de-cochem",
-      "name": "Cochem",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/cochem",
-      "source_file": "seo-pages/places/germany/cochem.js",
-      "coordinates": {
-        "lat": 50.1458,
-        "lon": 7.1639
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Cochem",
-        "de": "Cochem",
-        "en": "Cochem",
-        "es": "Cochem",
-        "fr": "Cochem",
-        "it": "Cochem",
-        "nl": "Cochem"
-      },
-      "aliases": [
-        "Cochem an der Mosel",
-        "Cochem/Mosel"
-      ],
-      "sources": [
-        "https://cochem.de/history/?lang=en",
-        "https://cochem.de/galerie/cochemer-altstadt/?lang=en",
-        "https://www.ferienland-cochem.de/en/holiday-region/towns-and-villages/cochem",
-        "https://reichsburg-cochem.de/?lang=en",
-        "https://commons.wikimedia.org/wiki/File:Reichsburg_in_Cochem.jpg"
-      ],
-      "official_sources": [
-        "https://cochem.de/history/?lang=en",
-        "https://cochem.de/galerie/cochemer-altstadt/?lang=en",
-        "https://www.ferienland-cochem.de/en/holiday-region/towns-and-villages/cochem",
-        "https://reichsburg-cochem.de/?lang=en"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Cochem-Zell an der Mosel; erstmals urkundlich 866 erwähnt. Reichsburg mit mittelalterlichen Wurzeln, 1689 durch französische Truppen zerstört, von Louis Ravené 1869–1877 romantisch-neugotisch wiederaufgebaut. Historische Altstadt mit Fachwerkhäusern, Stadttorresten und Rathaus am Markt von 1739; steile Schieferweinberge der Mosel. Hero photo Reichsburg in Cochem.jpg, Phantom3Pix, CC BY-SA 4.0.",
-      "editorial_summary": "Cochem verbindet die Reichsburg auf einem Moselfelsen, die Fachwerkaltstadt und die steilen Weinberge des Moseltals. Die Burg wurde nach der Zerstörung von 1689 im 19. Jahrhundert romantisch-neugotisch wiederaufgebaut."
-    },
-    {
-      "id": "de-zell-mosel",
-      "name": "Zell (Mosel)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/zell-mosel",
-      "source_file": "seo-pages/places/germany/zell-mosel.js",
-      "coordinates": {
-        "lat": 50.0264,
-        "lon": 7.1825
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zell (Mosel)",
-        "de": "Zell (Mosel)",
-        "en": "Zell (Mosel)",
-        "es": "Zell (Mosel)",
-        "fr": "Zell (Mosel)",
-        "it": "Zell (Mosel)",
-        "nl": "Zell (Mosel)"
-      },
-      "aliases": [
-        "Zell an der Mosel",
-        "Zell (Moselle)"
-      ],
-      "sources": [
-        "https://www.stadt-zell-mosel.de/en/town/facts-and-history",
-        "https://www.stadt-zell-mosel.de/en/wine/zeller-schwarze-katz",
-        "https://www.visitmosel.de/en/tour/walking-tour-through-zell-mosel",
-        "https://www.zellerland.de/en/your-zeller-land/our-holiday-region/zell-mosel",
-        "https://commons.wikimedia.org/wiki/File:Zell_(Mosel),_Schwarze-Katz-Brunnen_--_2015_--_7592.jpg"
-      ],
-      "official_sources": [
-        "https://www.stadt-zell-mosel.de/en/town/facts-and-history",
-        "https://www.stadt-zell-mosel.de/en/wine/zeller-schwarze-katz",
-        "https://www.visitmosel.de/en/tour/walking-tour-through-zell-mosel",
-        "https://www.zellerland.de/en/your-zeller-land/our-holiday-region/zell-mosel"
-      ],
-      "editorial_notes": "Historische Weinstadt am Moselmäander Zeller Hamm mit über 2.000 Jahren Geschichte. Römische Raststation an Moselfurt; mittelalterliche Befestigung mit Rundem und Viereckigem Turm. Weinlage Zeller Schwarze Katz, deren Name der lokalen Legende von 1863 um eine schwarze Katze und drei Weinfässer folgt. Marktplatz mit Katzbrunnen; Moselpromenade, steile Schieferweinberge und Collis-Turm. Hero photo Schwarze-Katz-Brunnen, Dietmar Rabich, CC BY-SA 4.0.",
-      "editorial_summary": "Zell verbindet römische Wurzeln, mittelalterliche Stadtbefestigung und die Mosel-Weinkultur. Bekannt ist die Weinlage Zeller Schwarze Katz, deren Name laut lokaler Legende auf eine Weinprobe von 1863 zurückgeht; die Katzbrunnen-Fontäne prägt den Marktplatz."
-    },
-    {
-      "id": "de-kirchheimbolanden",
-      "name": "Kirchheimbolanden",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kirchheimbolanden",
-      "source_file": "seo-pages/places/germany/kirchheimbolanden.js",
-      "coordinates": {
-        "lat": 49.6669,
-        "lon": 8.0118
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kirchheimbolanden",
-        "de": "Kirchheimbolanden",
-        "en": "Kirchheimbolanden",
-        "es": "Kirchheimbolanden",
-        "fr": "Kirchheimbolanden",
-        "it": "Kirchheimbolanden",
-        "nl": "Kirchheimbolanden"
-      },
-      "aliases": [
-        "Kirchheimbolanden, Rheinland-Pfalz",
-        "Kibo",
-        "Kerchem"
-      ],
-      "sources": [
-        "https://www.kirchheimbolanden.de/de/stadt-kirchheimbolanden-politik-geschichte-und-partnerschaft/geschichte-von-kirchheimbolanden.html",
-        "https://visit-kirchheimbolanden.de/ueber-kirchheimbolanden/",
-        "https://visit-kirchheimbolanden.de/sehen-entdecken/sehenswuerdigkeiten/",
-        "https://mera.vrn.de/freizeit/stadtrundgang/kirchheimbolanden/index.html",
-        "https://commons.wikimedia.org/wiki/File:Kirchheimbolanden,_Blick_vom_Schloss_zum_Turm_der_Peterskirche.jpg"
-      ],
-      "official_sources": [
-        "https://www.kirchheimbolanden.de/de/stadt-kirchheimbolanden-politik-geschichte-und-partnerschaft/geschichte-von-kirchheimbolanden.html",
-        "https://visit-kirchheimbolanden.de/ueber-kirchheimbolanden/",
-        "https://visit-kirchheimbolanden.de/sehen-entdecken/sehenswuerdigkeiten/"
-      ],
-      "editorial_notes": "Kreisstadt Donnersbergkreis, Rheinland-Pfalz, historische Kleinstadt mit Beinamen Kleine Residenz. Erwähnung Kirchheims 774; Stift/Remigiuskirche um 900; Stadtrechte 1368 unter Karl IV.; mittelalterliche Befestigung mit 850 m Mauer und acht Türmen, erhaltene Teile und mehrere Türme/Tore. Im 18. Jh. Residenz der Fürsten Nassau-Weilburg, barocke Hofanlage mit Schloss, Paulskirche, Orangerie, Ballhaus und Kavaliershäusern an Neue Allee. Stumm-Orgel in St. Paul, Mozarts Konzert 1778 als Überlieferung/Legende formulieren. Museum im Stadtpalais mit Regionalgeschichte bis 1848/49; Schillerhain und Donnersberg (687 m, höchster Berg der Pfalz). Map center 49.6669,8.0118, zoom 16. Hero photo Blick vom Schloss zum Turm der Peterskirche, Dguendel, Wikimedia Commons CC BY 3.0.",
-      "editorial_summary": "Kirchheimbolanden, die Kleine Residenz, verbindet mittelalterliche Stadtmauer und Türme mit dem barocken Schlossviertel und der Stumm-Orgel in der Paulskirche. Das Stadtpalais-Museum und die Landschaft am Schillerhain und Donnersberg ergänzen das historische Stadtbild."
-    },
-    {
-      "id": "de-eisenberg-pfalz",
-      "name": "Eisenberg (Pfalz)",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/eisenberg-pfalz",
-      "source_file": "seo-pages/places/germany/eisenberg-pfalz.js",
-      "coordinates": {
-        "lat": 49.5585,
-        "lon": 8.0718
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Eisenberg (Pfalz)",
-        "de": "Eisenberg (Pfalz)",
-        "en": "Eisenberg (Palatinate)",
-        "es": "Eisenberg (Palatinado)",
-        "fr": "Eisenberg (Palatinat)",
-        "it": "Eisenberg (Palatinato)",
-        "nl": "Eisenberg (Palts)"
-      },
-      "aliases": [
-        "Eisenberg, Donnersbergkreis",
-        "Eisenberg, Rheinland-Pfalz",
-        "Isanburc"
-      ],
-      "sources": [
-        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/",
-        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/geschichte/",
-        "https://www.rlp-tourismus.com/en/infosystem/roman-vicus-eisenberg/poi.html",
-        "https://www.donnersberg-touristik.de/de/eisenberg-historische-stadtfuehrung",
-        "https://www.pfalz.de/de/sehenswuerdigkeit/roemischer-vicus-eisenberg",
-        "https://commons.wikimedia.org/wiki/File:Vicus-Eisenberg-03.JPG"
-      ],
-      "official_sources": [
-        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/",
-        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/geschichte/",
-        "https://www.rlp-tourismus.com/en/infosystem/roman-vicus-eisenberg/poi.html"
-      ],
-      "editorial_notes": "Größte Stadt im Donnersbergkreis, Verwaltungssitz der Verbandsgemeinde, rund 9.500 Einwohner und 18,73 km², am nordöstlichen Rand des Naturparks/Biosphärenreservats Pfälzerwald. Siedlung und keltische Eisenverarbeitung um ca. 500 v. Chr. belegt; römischer Vicus vom 1. Jh. v. Chr. bis 5. Jh. n. Chr., etwa 4,6 ha, Mauern, Sarkophage/Grabstrukturen, Öfen, Feuerstelle und originale Heizsysteme. Erste urkundliche Erwähnung 763 als Isanburc. Gienanthsche Eisenwerke und Ton-/Klebsandabbau prägen Industriegeschichte. Stadtrecht am 16.03.1963. Historischer Rundgang Rathaus, Altstadt, protestantische Kirche, Storchenturm, Freiheitsplatz, katholische Kirche. Map center 49.5585,8.0718 zoom 16. Hero photo Roman Vicus, Immanuel Giel, Wikimedia Commons CC BY-SA 3.0.",
-      "editorial_summary": "Eisenberg verbindet eine keltisch-römische Siedlungsgeschichte mit der Eisenverhüttung und dem späteren Ton- und Klebsandabbau. Der römische Vicus, historische Altstadt und die Landschaft am Pfälzerwald erzählen von einem Ort, dessen Entwicklung eng mit natürlichen Rohstoffen verbunden war."
-    },
-    {
-      "id": "de-bitburg",
-      "name": "Bitburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bitburg",
-      "source_file": "seo-pages/places/germany/bitburg.js",
-      "coordinates": {
-        "lat": 49.9746,
-        "lon": 6.5238
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bitburg",
-        "de": "Bitburg",
-        "en": "Bitburg",
-        "es": "Bitburg",
-        "fr": "Bitburg",
-        "it": "Bitburg",
-        "nl": "Bitburg"
-      },
-      "aliases": [
-        "Beda",
-        "Bitburg, Eifelkreis Bitburg-Prüm",
-        "Bitburg, Rheinland-Pfalz"
-      ],
-      "sources": [
-        "https://www.bitburg.de/historie/geschichte/",
-        "https://www.bitburg.de/leben-in-bitburg/stadtrundgang/",
-        "https://www.bitburg.de/leben-in-bitburg/archaeologischer-parcours/01-starter/",
-        "https://www.rlp-tourismus.com/en/infosystem/bitburg-archeological-trail/poi.html",
-        "https://www.bitburg.de/leben-in-bitburg/kreismuseum-bitburg-pruem/",
-        "https://commons.wikimedia.org/wiki/File:Bitburg.jpg"
-      ],
-      "official_sources": [
-        "https://www.bitburg.de/historie/geschichte/",
-        "https://www.bitburg.de/leben-in-bitburg/stadtrundgang/",
-        "https://www.bitburg.de/leben-in-bitburg/archaeologischer-parcours/01-starter/"
-      ],
-      "editorial_notes": "Kreisstadt Eifelkreis Bitburg-Prüm in der Eifel, etwa 15.559 Einwohner (31.12.2025), 47,55 km². Keltischer Name Beda; seit dem 1. Jh. n. Chr. römischer Vicus an wichtiger Nord-Südstraße Trier–Köln, Handwerk und Handel. Um 330 unter Konstantin Ausbau zum spätantiken Straßenkastell, oval, zwei Tore, 13 Türme, teils knapp 4 m starke Mauern. Erhaltene Römermauer und archäologischer Parcours; Wiederverwendung des Kastells, neue Stadtmauer um 1340. Erste Erwähnung 715 als castrum bedense, Stadtrechte 1262. Spätere luxemburgische, burgundische, spanische, österreichisch-niederländische Herrschaft. Rund 85% zerstört 1944/45. Brauereitradition und Bitburger Erlebniswelt als moderne Identität. Map center Rathausplatz 49.9746,6.5238 zoom 16. Hero photo city center near former Roman fort/brewery, Oliver Tölkes, Wikimedia Commons CC BY-SA 3.0.",
-      "editorial_summary": "Bitburg verbindet das römische Beda und sein spätantikes Straßenkastell mit mittelalterlichen Stadtmauern und der wechselvollen Geschichte der Eifel. Trotz der schweren Zerstörung im Zweiten Weltkrieg sind am Römermauer-Bereich und auf dem archäologischen Parcours historische Spuren erlebbar; die Brautradition prägt das heutige Stadtbild."
-    },
-    {
-      "id": "de-pruem",
-      "name": "Prüm",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/pruem",
-      "source_file": "seo-pages/places/germany/pruem.js",
-      "coordinates": {
-        "lat": 50.2072,
-        "lon": 6.42414
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Prüm",
-        "de": "Prüm",
-        "en": "Prüm",
-        "es": "Prüm",
-        "fr": "Prüm",
-        "it": "Prüm",
-        "nl": "Prüm"
-      },
-      "aliases": [
-        "Prüm, Eifel",
-        "Prüm, Eifelkreis Bitburg-Prüm",
-        "Prüm, Rheinland-Pfalz"
-      ],
-      "sources": [
-        "https://www.stadtpruem.de/stadtinfos/geschichte",
-        "https://www.rlp-tourismus.com/en/infosystem/st-salvator-basilika-pruem/poi.html",
-        "https://www.rlp-tourismus.com/en/infosystem/ehemalige-kurfuerstliche-abtei-pruem/poi.html",
-        "https://www.ferienregion-pruem.de/pois/kurfuerstliche-abtei-pruem",
-        "https://www.ferienregion-pruem.de/pois/salvator-basilika-pruem",
-        "https://commons.wikimedia.org/wiki/File:2024_Basilika_St._Salvator_Pr%C3%BCm.jpg"
-      ],
-      "official_sources": [
-        "https://www.stadtpruem.de/stadtinfos/geschichte",
-        "https://www.rlp-tourismus.com/en/infosystem/st-salvator-basilika-pruem/poi.html",
-        "https://www.rlp-tourismus.com/en/infosystem/ehemalige-kurfuerstliche-abtei-pruem/poi.html"
-      ],
-      "editorial_notes": "Stadt in der Westeifel und zweites bedeutendes Zentrum im Eifelkreis Bitburg-Prüm, 5.276 Einwohner (2025), 22,87 km², etwa 460 m Höhe. Keltische Burg auf dem Tettenbusch. Erste Erwähnung 720; 721 Klostergründung durch Bertrada, später Hauskloster der Karolinger durch Pippin III. Karl der Große förderte die Abtei; Golden Church mit Christus-Sandalen-Reliquie 799 geweiht. Kaiser Lothar I. starb 855 in Prüm und wurde in der Abteikirche begraben. Heute St. Salvator-Basilika, Wiederaufbau ab 1721 im barocken Stil, Minor Basilica seit 10.06.1950, Hochaltar, Kaisergrab, Reliquienschrein. Ehemaliges Abteigebäude heute Regino-Gymnasium. 80% Zerstörung im Zweiten Weltkrieg; 1949 schwere Munitionsexplosion auf Kalvarienberg. Stadtrecht 1856, Prüm ist Hauptort der Verbandsgemeinde und Westeifel Kultur-/Verwaltungszentrum. Map center basilica/old abbey 50.2072,6.42414 zoom 17. Hero photo: 2024 Basilika St. Salvator Prüm.jpg, Klaus Bärwinkel, Wikimedia Commons CC BY 4.0.",
-      "editorial_summary": "Prüm ist eine kleine Stadt mit großer karolingischer Geschichte: Aus dem 721 gegründeten Kloster wurde ein bedeutendes Hauskloster der Karolinger, in dem Kaiser Lothar I. begraben liegt. Die barocke St.-Salvator-Basilika und das ehemalige Abteigebäude erzählen von dieser europäischen Vergangenheit; Kriegszerstörung und die Explosion am Kalvarienberg prägten den Wiederaufbau."
-    },
-    {
-      "id": "de-germersheim",
-      "name": "Germersheim",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/germersheim",
-      "source_file": "seo-pages/places/germany/germersheim.js",
-      "coordinates": {
-        "lat": 49.216167463145,
-        "lon": 8.3760023117065
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Germersheim",
-        "de": "Germersheim",
-        "en": "Germersheim",
-        "es": "Germersheim",
-        "fr": "Germersheim",
-        "it": "Germersheim",
-        "nl": "Germersheim"
-      },
-      "aliases": [
-        "Germersheim, Südpfalz",
-        "Germersheim, Landkreis Germersheim",
-        "Germersheim, Rheinland-Pfalz"
-      ],
-      "sources": [
-        "https://www.germersheim.eu/lokales-soziales/germersheim-stellt-sich-vor/stadtportrait/geschichte-der-stadt-germersheim/",
-        "https://www.rlp-tourismus.com/en/infosystem/germersheim-fortress/poi.html",
-        "https://www.rlp-tourismus.com/en/infosystem/ludwigstor/poi.html",
-        "https://www.germersheim.eu/kultur-tourismus/museen-kulturstaetten/museen/",
-        "https://commons.wikimedia.org/wiki/File:Germersheim,_Festung,_Wei%C3%9Fenburger_Tor_20170531_001.jpg"
-      ],
-      "official_sources": [
-        "https://www.germersheim.eu/lokales-soziales/germersheim-stellt-sich-vor/stadtportrait/geschichte-der-stadt-germersheim/",
-        "https://www.rlp-tourismus.com/en/infosystem/germersheim-fortress/poi.html",
-        "https://www.germersheim.eu/kultur-tourismus/museen-kulturstaetten/museen/"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Germersheim in der Südpfalz, Rheinland-Pfalz, am Rhein. Römische Nutzung des Orts; erste urkundliche Erwähnung 1090. Stadtrechte durch König Rudolf von Habsburg 1276. Verwaltungszentrum der Pfalz. Bayerischer König Ludwig I. beauftragte Bau einer Festung 1834–1861 zur Sicherung der Westgrenze/Rhein; Bauplan und Leitung Friedrich Schmauß. Festung umschloss historische Innenstadt mit Toren, Bastionen, Kasernen, Wehrmauern, unterirdischen Gängen und Exerzierplätzen. Teilweise Schleifung 1920–1922 nach Versailler Vertrag, viele Anlagen erhalten. Weißenburger Tor als markantes Wahrzeichen, Ludwigstor, Fronte Beckers, Fronte Lamotte, Zeughaus, Kommandantur, Festungsrundweg. Deutsches Straßenmuseum im alten Zeughaus; Stadt- und Festungsmuseum im Ludwigstor. Map center Weißenburger Tor 49.216167463145,8.3760023117065 zoom 16. Hero photo: Weißenburger Tor fortress gate, Tilman2007, Wikimedia Commons CC BY-SA 4.0.",
-      "editorial_summary": "Germersheim ist ein historisches Rheinstädtchen, dessen Innenstadt bis heute von der im 19. Jahrhundert errichteten bayerischen Festung geprägt wird. Das Weißenburger Tor, ehemalige Kasernen und unterirdische Anlagen machen die Militärarchitektur sichtbar; Museen und Universität geben den alten Gebäuden eine neue Nutzung."
-    },
-    {
-      "id": "de-woerth-am-rhein",
-      "name": "Wörth am Rhein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/woerth-am-rhein",
-      "source_file": "seo-pages/places/germany/woerth-am-rhein.js",
-      "coordinates": {
-        "lat": 49.05202,
-        "lon": 8.2683
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wörth am Rhein",
-        "de": "Wörth am Rhein",
-        "en": "Wörth am Rhein",
-        "es": "Wörth am Rhein",
-        "fr": "Wörth am Rhein",
-        "it": "Wörth am Rhein",
-        "nl": "Wörth am Rhein"
-      },
-      "aliases": [
-        "Wörth",
-        "Wörth/Rhein",
-        "Wörth am Rhein, Rheinland-Pfalz",
-        "Wörth am Rhein, Landkreis Germersheim"
-      ],
-      "sources": [
-        "https://www.woerth.de/sv_woerth/Freizeit%20%26%20Kultur/Museen%20%26%20Kunst/",
-        "https://www.suedpfalz-tourismus.de/de/suedpfalz-entdecken/suedpfalz-urlaubsorte/woerth-am-rhein",
-        "https://www.woerth.de/sv_woerth/Wirtschaft%20%26%20Verkehr/Verkehr/",
-        "https://www.kuladig.de/Objektansicht/KLD-312671",
-        "https://commons.wikimedia.org/wiki/File:20240521_W%C3%B6rth%28Rhein%29_B%C3%BCrgerpark.jpg"
-      ],
-      "official_sources": [
-        "https://www.woerth.de/sv_woerth/Freizeit%20%26%20Kultur/Museen%20%26%20Kunst/",
-        "https://www.suedpfalz-tourismus.de/de/suedpfalz-entdecken/suedpfalz-urlaubsorte/woerth-am-rhein",
-        "https://www.woerth.de/sv_woerth/Wirtschaft%20%26%20Verkehr/Verkehr/"
-      ],
-      "editorial_notes": "Samostatná městská destinace na levém břehu Rýna naproti Karlsruhe, Landkreis Germersheim, Rheinland-Pfalz; čtyři Ortsbezirke: Wörth, Maximiliansau, Schaidt a Büchelberg. Nejstarší známá písemná zmínka o původní osadě 1280; v 17. století starou ves postupně odplavil Rýn a osídlení se přesunulo na místo Forlach. Malíř Heinrich von Zügel a jeho žáci zde tvořili v lužní krajině; Wörth získalo pověst Malerdorf. Galerie Altes Rathaus uchovává uměleckou tradici, Bürgerpark hostí sochařskou zahradu Volker Krebs z červeného pískovce a mědi, osm tematických stanic. Od 60. let město výrazně proměnila průmyslová výstavba a velký vnitrozemský přístav; dopravní uzel na Rýně, železnici a silnicích. Mapový bod historického jádra Altes Rathaus 49.05202, 8.26830, zoom 16. Hero fotografie Bürgerpark: Mkkagain, Wikimedia Commons, CC0 1.0, soubor 20240521 Wörth(Rhein) Bürgerpark.jpg. Zdroje: Stadt Wörth am Rhein, Südpfalz Tourismus, KuLaDig, Wikimedia Commons."
-    },
-    {
-      "id": "de-kaiserslautern",
-      "name": "Kaiserslautern",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kaiserslautern",
-      "source_file": "seo-pages/places/germany/kaiserslautern.js",
-      "coordinates": {
-        "lat": 49.44472,
-        "lon": 7.77083
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kaiserslautern",
-        "de": "Kaiserslautern",
-        "en": "Kaiserslautern",
-        "es": "Kaiserslautern",
-        "fr": "Kaiserslautern",
-        "it": "Kaiserslautern",
-        "nl": "Kaiserslautern"
-      },
-      "aliases": [
-        "Kaiserslautern, Rheinland-Pfalz",
-        "Kaiserslautern, Westpfalz",
-        "Kaiserslautern, Germany",
-        "Lautern",
-        "Lautrer",
-        "Barbarossastadt"
-      ],
-      "sources": [
-        "https://kaiserslautern.de/sozial_leben_wohnen/stadtportrait/stadtgeschichte/chronik/index.html.de",
-        "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/kirchen/stiftskirche/index.html.de",
-        "https://kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/bauten_denkmaeler_brunnen/kaiserpfalz/index.html.de",
-        "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/gaerten_und_parks/index.html.de",
-        "https://commons.wikimedia.org/wiki/File:Kaiserslautern,_die_Stiftskirche.jpg"
-      ],
-      "official_sources": [
-        "https://kaiserslautern.de/sozial_leben_wohnen/stadtportrait/stadtgeschichte/chronik/index.html.de",
-        "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/kirchen/stiftskirche/index.html.de",
-        "https://kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/bauten_denkmaeler_brunnen/kaiserpfalz/index.html.de",
-        "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/gaerten_und_parks/index.html.de"
-      ],
-      "editorial_notes": "Kaiserslautern, kreisfreie Stadt und Zentrum der Westpfalz, Rheinland-Pfalz. Römische Besiedlung im Bereich Stiftskirche; villa Luthra urkundlich um 830. Barbarossa errichtete ab etwa 1158 Kaiserpfalz und Hospital. Spätgotische Stiftskirche ab ca. 1250/60, Pfälzische Kirchen-Union 1818. Industrieller Aufstieg ab Mitte 19. Jh. mit Kammgarnspinnerei 1857 und Pfaff 1862. Bedeutende heutige Hochschul- und Technologiestadt, 1. FC Kaiserslautern und Fritz-Walter-Stadion am Betzenberg, Pfälzerwald nahe Stadt. Map center Stiftskirche/Marktstraße 49.44472,7.77083 zoom 17. Hero image Stiftskirche: Dguendel, Wikimedia Commons CC BY 4.0."
-    },
-    {
-      "id": "de-landstuhl",
-      "name": "Landstuhl",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/landstuhl",
-      "source_file": "seo-pages/places/germany/landstuhl.js",
-      "coordinates": {
-        "lat": 49.4168,
-        "lon": 7.5669
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Landstuhl",
-        "de": "Landstuhl",
-        "en": "Landstuhl",
-        "es": "Landstuhl",
-        "fr": "Landstuhl",
-        "it": "Landstuhl",
-        "nl": "Landstuhl"
-      },
-      "aliases": [
-        "Sickingenstadt Landstuhl",
-        "Landstuhl, Rheinland-Pfalz",
-        "Landstuhl, Landkreis Kaiserslautern",
-        "Landstuhl, Germany"
-      ],
-      "sources": [
-        "https://www.landstuhl.de/verbandsgemeinde-landstuhl/die-verbandsgemeinde/die-ortsgemeinden/sickingenstadt-landstuhl/",
-        "https://www.landstuhl.de/verbandsgemeinde-landstuhl/tourismus/sehenswertes/burg-nanstein/",
-        "https://burgenlandschaft-pfalz.de/weitere-monumente/burg-und-schlossruine-nanstein",
-        "https://commons.wikimedia.org/wiki/File:Landstuhl-Nanstein-04-2017-gje.jpg"
-      ],
-      "official_sources": [
-        "https://www.landstuhl.de/verbandsgemeinde-landstuhl/die-verbandsgemeinde/die-ortsgemeinden/sickingenstadt-landstuhl/",
-        "https://www.landstuhl.de/verbandsgemeinde-landstuhl/tourismus/sehenswertes/burg-nanstein/",
-        "https://burgenlandschaft-pfalz.de/weitere-monumente/burg-und-schlossruine-nanstein"
-      ],
-      "editorial_notes": "Landstuhl, Sickingenstadt, Rheinland-Pfalz, Landkreis Kaiserslautern, etwa 8.500 Einwohner und anerkanntes Erholungsgebiet sowie voll ausgestattetes Mittelzentrum. Historische Erwähnung 1326 als Stadt Nanstul; Stadtrecht wahrscheinlich 1323. Wahrzeichen Burg Nanstein, 1253 erstmals urkundlich erwähnt, im 12. Jahrhundert erbaut, ab 1518 Ausbau durch Franz von Sickingen zur Feuerwaffenfestung, Belagerung 1523 durch Koalition aus Pfälzer Kurfürst, Trierer Erzbischof und Landgraf von Hessen; Sickingen starb nach schwerer Verwundung am 7. Mai 1523. Ab 1543 Renaissanceumbau durch Nachfahren, teilweise Zerstörung 1668 und 1689, Restaurierung ab 1869. Batterieturm, Palas, Bergfried, Schildmauer, Große Bastion; Burgberg etwa 80 m über der Stadt, Ausblick über Westpfalz. Landstuhl ist regionales Verwaltungs-, Verkehrs- und Gesundheitszentrum. Map center Landstuhl/Nanstein 49.4168,7.5669 zoom 16. Hero photo Burg Nanstein: Gerd Eichmann, Wikimedia Commons CC BY 4.0."
-    },
-    {
-      "id": "de-bruchmuehlbach-miesau",
-      "name": "Bruchmühlbach-Miesau",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bruchmuehlbach-miesau",
-      "source_file": "seo-pages/places/germany/bruchmuehlbach-miesau.js",
-      "coordinates": {
-        "lat": 49.3853,
-        "lon": 7.4447
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bruchmühlbach-Miesau",
-        "de": "Bruchmühlbach-Miesau",
-        "en": "Bruchmühlbach-Miesau",
-        "es": "Bruchmühlbach-Miesau",
-        "fr": "Bruchmühlbach-Miesau",
-        "it": "Bruchmühlbach-Miesau",
-        "nl": "Bruchmühlbach-Miesau"
-      },
-      "aliases": [
-        "Bruchmuehlbach-Miesau",
-        "Bruchmühlbach",
-        "Miesau",
-        "Verbandsgemeinde Bruchmühlbach-Miesau",
-        "Bruchmühlbach-Miesau, Rheinland-Pfalz",
-        "Bruchmühlbach-Miesau, Germany"
-      ],
-      "sources": [
-        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/geschichte/geschichtlicher-ueberblick/",
-        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/kultur/sehenswuerdigkeiten/museen/",
-        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/kultur/sehenswuerdigkeiten/industriedenkmaeler/",
-        "https://www.pfalz.de/de/urlaub-in-der-verbandsgemeinde-bruchmuehlbach-miesau",
-        "https://www.pfalz.de/pois/simultankirche-vogelbach/poi.html",
-        "https://commons.wikimedia.org/wiki/File:20180605Bruchmuehlbach-Miesau.jpg"
-      ],
-      "official_sources": [
-        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/geschichte/geschichtlicher-ueberblick/",
-        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/kultur/sehenswuerdigkeiten/museen/",
-        "https://www.bruchmuehlbach-miesau.de/freizeit-leben/kultur/sehenswuerdigkeiten/industriedenkmaeler/"
-      ],
-      "editorial_notes": "Bruchmühlbach-Miesau, Ortsgemeinde und Sitz der Verbandsgemeindeverwaltung im Landkreis Kaiserslautern, Rheinland-Pfalz. Repräsentativer Map-Punkt am Bahnhof/Ortszentrum: 49.3853, 7.4447, Zoom 16. Region Westrich am westlichen Rand des Pfälzerwaldes; historische Handels- und Heerstraßen, keltisch-römische Funde und Menhir Römerstein bei Martinshöhe. Tausendmühle in Bruchmühlbach 1598 erbaut, historisch 26 Besitzer, bis vor wenigen Jahren Getreidemühle; heute Mühlenladen und Führungen. Simultankirche Vogelbach 1131 erstmals erwähnt, später Pilger- und Spitalkirche, seit 1672 simultan für beide Konfessionen. Weitere regionale Besonderheiten: alter Sandstein-Wasserturm in Martinshöhe, Eisenbahnviadukt nahe Elschbach, älteste Brennereigenossenschaft Deutschlands in Gerhardsbrunn; Waldpfad, Natur- und Freizeitangebote. Hero photo Bahnhof Bruchmühlbach-Miesau, AnRo0002, Wikimedia Commons, CC0 1.0; file page https://commons.wikimedia.org/wiki/File:20180605Bruchmuehlbach-Miesau.jpg. Quellen: Verbandsgemeinde Bruchmühlbach-Miesau, Pfalz Touristik."
-    },
-    {
-      "id": "de-kusel",
-      "name": "Kusel",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/kusel",
-      "source_file": "seo-pages/places/germany/kusel.js",
-      "coordinates": {
-        "lat": 49.53744,
-        "lon": 7.40082
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kusel",
-        "de": "Kusel",
-        "en": "Kusel",
-        "es": "Kusel",
-        "fr": "Kusel",
-        "it": "Kusel",
-        "nl": "Kusel"
-      },
-      "aliases": [
-        "Kusel, Westpfalz",
-        "Kusel, Rheinland-Pfalz",
-        "Kusel, Germany",
-        "Kusel, Allemagne",
-        "Kuseler Musikantenland"
-      ],
-      "sources": [
-        "https://stadt.kusel.de/infos-zur-stadt/historie-der-stadt-kusel",
-        "https://www.pfalz.de/sehenswuerdigkeit/marktplatz-mit-historischem-rathaus/poi.html",
-        "https://www.vgka.de/de/tourismus/museen-u-ausstellungsraeume/stadt-und-heimatmuseum/",
-        "https://commons.wikimedia.org/wiki/File:Kusel,_der_Marktplatz_mit_Marktbrunnen.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Kusel und Mittelzentrum des Kuseler Musikantenlandes in der Westpfalz. Historie: fränkischer Königshof 7.–8. Jh.; „curtis cosla“ um 850 im Remigiusland erwähnt; Stadtrechte um 1350. Stadtbrände 1635, 1677, 1794; Wiederaufbau nach dem letzten Brand mit mittelalterlichem Grundriss und spätbarock/klassizistischen Formen. Marktplatz mit Rathaus-Glockenspiel (18 Bronzeglocken, täglich 12:20), evangelische Stadtkirche 1829–1831, Hutmacherbrunnen von 1925 und Altstadtfest/Hutmacherfest. Stadt- und Heimatmuseum im ehemaligen Apothekerhaus Marktstraße 27; drei Fritz-Wunderlich-Gedenkräume, Tenor 1930 in Kusel geboren, starb 1966; Sammlung Kostüme, Fotos, Briefe, Audio-Dokumente; historisches Artefakt Petrus-Ofenplatte um 1500 aus Kirchenbrandtrümmern. Map center: Marktplatz/Rathaus 49.53744,7.40082 zoom 17. Hero photo: „Kusel, der Marktplatz mit Marktbrunnen.jpg“, Dguendel, Wikimedia Commons, CC BY 4.0. Quellen: Stadt Kusel Historie; Pfalz.de Marktplatz mit historischem Rathaus; VG Kusel-Altenglan Stadt- und Heimatmuseum; Commons file page. Facts about town history, rebuilding, square and museum are backed by official/local tourism sources."
-    },
-    {
-      "id": "de-schoenenberg-kuebelberg",
-      "name": "Schönenberg-Kübelberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schoenenberg-kuebelberg",
-      "source_file": "seo-pages/places/germany/schoenenberg-kuebelberg.js",
-      "coordinates": {
-        "lat": 49.4119,
-        "lon": 7.36
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schönenberg-Kübelberg",
-        "de": "Schönenberg-Kübelberg",
-        "en": "Schönenberg-Kübelberg",
-        "es": "Schönenberg-Kübelberg",
-        "fr": "Schönenberg-Kübelberg",
-        "it": "Schönenberg-Kübelberg",
-        "nl": "Schönenberg-Kübelberg"
-      },
-      "aliases": [
-        "Schönenberg-Kübelberg, Westpfalz",
-        "Schönenberg-Kübelberg, Rheinland-Pfalz",
-        "Schönenberg-Kübelberg, Germany",
-        "Schönenberg-Kübelberg, Allemagne"
-      ],
-      "sources": [
-        "https://www.schoenenberg-kuebelberg.de/gemeinde-infos/geschichte.html",
-        "https://www.schoenenberg-kuebelberg.de/gemeinde-infos/schoenenberg-kuebelberg-ortsteile.html",
-        "https://www.schoenenberg-kuebelberg.de/kultur-freizeit/kulturhaus-kuebelberg.html",
-        "https://www.schoenenberg-kuebelberg.de/kultur-freizeit/wanderwege.html",
-        "https://www.vgog.de/vg_oberes_glantal/Gemeinden/Sch%C3%B6nenberg-K%C3%BCbelberg/",
-        "https://commons.wikimedia.org/wiki/File:Katholische_Pfarrkirche_St._Valentinus_Sch%C3%B6nenberg-K%C3%BCbelberg_Dezember_2020.jpg"
-      ],
-      "editorial_notes": "Größte Ortsgemeinde im Landkreis Kusel und Sitzgemeinde der Verbandsgemeinde Oberes Glantal in der Westpfalz. Am 7. Juni 1969 aus den vier zuvor selbstständigen Gemeinden Schönenberg, Kübelberg, Sand und Schmittweiler gebildet. Kübelberg 937 erstmals urkundlich erwähnt; örtliche Markttradition seit dem Mittelalter und 2018 gefeiertes tausendjähriges Marktrecht. Historisches Gericht Kübelberg, Ritter-Gerin-Weg (27 km), Spuren einer mittelalterlichen Turmhügelburg (1297 belegt), Galgenhügel/Rabentisch/Pranger und alte Bierkeller. Kulturhaus Kübelberg in denkmalgeschütztem über 300 Jahre altem ehemaligem Schulgebäude, seit 2011 als Kulturzentrum; Ausstellung zur Geschichte des Gerichts und Werke des Malers Alois Metzger. Ohmbachsee mit 15 ha Wasserfläche und Freizeitpark/Camping; Glan-Blies-Rad- und Wanderweg. Repräsentativer Map-Punkt am St.-Valentinus-Kirche/zentraler Ortsbereich 49.4119,7.3600, Zoom 16. Hero photo: Katholische Pfarrkirche St. Valentinus Schönenberg-Kübelberg Dezember 2020.jpg, Leiflive, Wikimedia Commons, CC BY-SA 4.0. Quellen: offizielle Gemeinde Geschichte/Ortsteile/Kulturhaus/Wanderwege; Verbandsgemeinde Oberes Glantal; Wikimedia file page."
-    },
-    {
-      "id": "de-mainz",
-      "name": "Mainz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/mainz",
-      "source_file": "seo-pages/places/germany/mainz.js",
-      "coordinates": {
-        "lat": 49.99892,
-        "lon": 8.27412
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mainz",
-        "de": "Mainz",
-        "en": "Mainz",
-        "es": "Mainz",
-        "fr": "Mayence",
-        "it": "Magonza",
-        "nl": "Mainz"
-      },
-      "aliases": [
-        "Mainz, Rheinland-Pfalz",
-        "Mainz, Germany",
-        "Mayence",
-        "Magonza",
-        "Mainz am Rhein"
-      ],
-      "sources": [
-        "https://www.mainz-tourismus.com/en/explore-experience/roman-mainz",
-        "https://www.mainz-tourismus.com/en/explore-experience/gutenberg-in-mainz",
-        "https://www.mainz-tourismus.com/en/explore-experience/exploring-the-history-of-mainz",
-        "https://www.mainz.de/en/startseite-mainz.de/stadtteile/altstadt/altstadt",
-        "https://www.rheinhessen.de/en/mainz",
-        "https://commons.wikimedia.org/wiki/File:Mainzer_Dom_-_Mainz_Cathedral.jpg"
-      ],
-      "official_sources": [
-        "https://www.mainz-tourismus.com/en/explore-experience/roman-mainz",
-        "https://www.mainz-tourismus.com/en/explore-experience/gutenberg-in-mainz",
-        "https://www.mainz-tourismus.com/en/explore-experience/exploring-the-history-of-mainz",
-        "https://www.mainz.de/en/startseite-mainz.de/stadtteile/altstadt/altstadt"
-      ],
-      "editorial_notes": "Landeshauptstadt Rheinland-Pfalz, kreisfreie Stadt am Rhein. Römergründung des Legionslagers um 13 v. Chr., Mogontiacum als Zentrum der Provinz Germania Superior; römisches Theater, Römersteine (Aquäduktreste), Drususstein und Isis/Mater-Magna-Heiligtum. Dom St. Martin: Grundsteinlegung unter Erzbischof Willigis um 975, romanischer Dom, bedeutendes mittelalterliches Erzbistum und Kurfürstentum. Johannes Gutenberg entwickelte um 1440 den Buchdruck mit beweglichen Lettern in Mainz; Gutenberg-Museum derzeit als MOVED-Ausstellung im Naturhistorischen Museum während Neubau. Historische Altstadt, Markt und Domplatz, Augustinerstraße, Kirschgarten, Rheinpromenade, Wein aus Rheinhessen und Mainzer Fastnacht. Mainz ist Teil des SchUM-Welterbes mit Speyer und Worms, jüdische mittelalterliche Stätten UNESCO 2021. Repräsentativer map center Dom/Altstadt 49.99892, 8.27412 zoom 17. Hero photo: Mainzer Dom - Mainz Cathedral.jpg, Jorge Láscar, Wikimedia Commons, CC BY 2.0. Quellen: Mainz Tourismus, Stadt Mainz, Rheinhessen Touristik, Wikimedia Commons."
-    },
-    {
-      "id": "de-ingelheim-am-rhein",
-      "name": "Ingelheim am Rhein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ingelheim-am-rhein",
-      "source_file": "seo-pages/places/germany/ingelheim-am-rhein.js",
-      "coordinates": {
-        "lat": 49.978253,
-        "lon": 8.072756
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ingelheim am Rýně",
-        "de": "Ingelheim am Rhein",
-        "en": "Ingelheim am Rhine",
-        "es": "Ingelheim am Rin",
-        "fr": "Ingelheim-sur-le-Rhin",
-        "it": "Ingelheim sul Reno",
-        "nl": "Ingelheim aan de Rijn"
-      },
-      "aliases": [
-        "Ingelheim",
-        "Ingelheim am Rhein, Rheinland-Pfalz",
-        "Ingelheim am Rhein, Germany",
-        "Rotweinstadt Ingelheim"
-      ],
-      "sources": [
-        "https://www.rheinhessen.de/en/explore-our-cities-and-towns/ingelheim",
-        "https://www.ingelheim.de/leben-freizeit/kultur-und-tourismus/sehenswuerdigkeiten/",
-        "https://kaiserpfalz-ingelheim.de/en/home/",
-        "https://www.ingelheim-erleben.de/en/culture-events/sights-attractions",
-        "https://commons.wikimedia.org/wiki/File:Ingelheim,_in_der_Kaiserpfalz.jpg"
-      ],
-      "official_sources": [
-        "https://www.rheinhessen.de/en/explore-our-cities-and-towns/ingelheim",
-        "https://www.ingelheim.de/leben-freizeit/kultur-und-tourismus/sehenswuerdigkeiten/",
-        "https://kaiserpfalz-ingelheim.de/en/home/",
-        "https://www.ingelheim-erleben.de/en/culture-events/sights-attractions"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Mainz-Bingen in Rheinland-Pfalz, im Rheinhessischen Hügelland nahe dem Rhein. Karl der Große ließ um 800 in Nieder-Ingelheim eine Kaiserpfalz errichten; sie wurde später von weiteren Königen und Kaisern als zeitweiliger Regierungssitz genutzt. Archäologische Zone mit Resten der Aula regia, Toranlagen und freigelegten bzw. im Straßenbild markierten Grundrissen. Burgkirche in Ober-Ingelheim mit mittelalterlichen Wehrmauern und gestaffelten Verteidigungsringen; Museum bei der Kaiserpfalz mit archäologischen Funden und seltenem Goldsolidus mit Karls Porträt, 1996 in Ingelheim entdeckt. Stadt bekannt für Rheinhessen-Rotwein, Weinberge, Rotweinfest und Kultur. Rheinauen und Bismarckturm ergänzen die Stadtlandschaft. Repräsentativer Map-Punkt Kaiserpfalz/Aula Regia: 49.978253, 8.072756, Zoom 17. Hero image: Ingelheim, in der Kaiserpfalz.jpg, Dguendel, Wikimedia Commons, CC BY 3.0. Quellen: Rheinhessen Touristik, Stadt Ingelheim, Forschungsstelle Kaiserpfalz, Ingelheim erleben, Wikimedia Commons."
-    },
-    {
-      "id": "de-bingen-am-rhein",
-      "name": "Bingen am Rhein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bingen-am-rhein",
-      "source_file": "seo-pages/places/germany/bingen-am-rhein.js",
-      "coordinates": {
-        "lat": 49.9668,
-        "lon": 7.8966
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bingen nad Rýnem",
-        "de": "Bingen am Rhein",
-        "en": "Bingen on the Rhine",
-        "es": "Bingen del Rin",
-        "fr": "Bingen-sur-le-Rhin",
-        "it": "Bingen sul Reno",
-        "nl": "Bingen aan de Rijn"
-      },
-      "aliases": [
-        "Bingen",
-        "Bingen am Rhein, Rheinland-Pfalz",
-        "Bingen am Rhein, Germany",
-        "Bingium"
-      ],
-      "sources": [
-        "https://www.bingen.de/en/",
-        "https://www.bingen.de/en/culture/cultural-riverside-overview/mouse-tower",
-        "https://www.bingen.de/en/hildegard",
-        "https://www.bingen.de/leben/wohnen-in-bingen/stadtteile/innenstadt/historisches",
-        "https://www.rheinhessen.de/en/bingen",
-        "https://commons.wikimedia.org/wiki/File:Bingen_am_Rhein,_M%C3%A4useturm.jpg"
-      ],
-      "official_sources": [
-        "https://www.bingen.de/en/",
-        "https://www.bingen.de/en/culture/cultural-riverside-overview/mouse-tower",
-        "https://www.bingen.de/en/hildegard",
-        "https://www.bingen.de/leben/wohnen-in-bingen/stadtteile/innenstadt/historisches",
-        "https://www.rheinhessen.de/en/bingen"
-      ],
-      "editorial_notes": "Samostatná městská destinace na soutoku Nahe a Rýna, vstupní brána do UNESCO světového dědictví Horního středního Rýna. Římské Bingium vzniklo u strategického soutoku a pozdějšího dopravního uzlu. Mäuseturm na ostrově v Rýně byl od středověku strážní a celní věží; název souvisí se středohornoněmeckým musen (číhat/hlídat), populární legenda o biskupu Hattovi vznikla později. Burg Klopp, rýnské Kulturufer, Park am Mäuseturm a muzeum Museum am Strom představují hlavní návštěvnické body. Hildegarda z Bingenu založila kolem roku 1150 klášter na Rupertsbergu u soutoku a patří k nejvýznamnějším osobnostem města. Místní poloha na rozhraní čtyř vinařských oblastí se odráží ve vinařské tradici Rheinhessen-Nahe. Souřadnice 49.9668,7.8966 orientují mapu na historické centrum a říční nábřeží, zoom 16. Hero fotografie: Bingen am Rhein, Mäuseturm.jpg, HOWI (Willy Horsch), Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Bingen, Rheinhessen tourism, Wikimedia Commons."
     }
   ],
   "version": 1394
