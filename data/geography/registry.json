@@ -1,5 +1,5 @@
 {
-  "registry_version": 1438,
+  "registry_version": 1439,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70057,6 +70057,58 @@
       ],
       "editorial_notes": "Kreisstadt Kreis Kleve, historické centrum Dolního Rýna blízko nizozemské hranice. Schwanenburg je v pramenech zmiňován od 1020, labuť na věži souvisí s legendou o Lohengrinovi; hrad a město byly sídlem hrabat a vévodů z Kleve. Johann Moritz von Nassau-Siegen v 17. století přetvořil okolí v kulturní zahradní krajinu s alejemi, výhledy a historickými parky. Další hlavní body: gotická Stiftskirche St. Maria, Museum Kurhaus Kleve s vazbou na moderní umění a Josepha Beuyse. Reprezentativní mapový bod Schwanenburg/Schlossberg 51.7878,6.1385 zoom 17. Hero foto Schwanenburg Kleve.jpg, autor Maparial, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Kleve Erleben https://www.kleve-erleben.de/en/Tourist-Attractions/ ; https://www.kleve-erleben.de/en/die-schwanenburg/ ; Niederrhein Tourismus https://www.niederrhein-tourismus.de/attraktion/schwanenburg-9df5db346d ; Wikimedia https://commons.wikimedia.org/wiki/File:Schwanenburg_Kleve.jpg",
       "created_from": "SEO_SEQUENCE.md item 1957; seven-language historical city landing page"
+    },
+    {
+      "id": "de-goch",
+      "name": "Goch",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/goch",
+      "source_file": "seo-pages/places/germany/goch.js",
+      "coordinates": {
+        "lat": 51.6784,
+        "lon": 6.1583
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Goch",
+        "de": "Goch",
+        "en": "Goch",
+        "es": "Goch",
+        "fr": "Goch",
+        "it": "Goch",
+        "nl": "Goch"
+      },
+      "aliases": [
+        "Goch",
+        "Goch, Nordrhein-Westfalen",
+        "Goch, Germany",
+        "Goch am Niederrhein"
+      ],
+      "sources": [
+        "https://www.goch.de/kultur-tourismus/goch-erleben/stadtgeschichte",
+        "https://www.goch.de/kultur-tourismus/goch-erleben/goch-und-seine-ortsteile",
+        "https://www.goch.de/kultur-tourismus/wallfahrtsort-goch",
+        "https://www.niederrhein-tourismus.de/attraktion/st.-maria-magdalena-83d3b90b18",
+        "https://commons.wikimedia.org/wiki/File:2024-09-08_Steintor_Goch_19.jpg"
+      ],
+      "editorial_notes": "Goch, významné město Kreis Kleve, historické centrum na Niers v dolnorýnské krajině blízko nizozemské hranice a Reichswaldu. První písemná zmínka 1259, roku 1261 se již označovalo jako město. Středověké opevnění mělo asi 2200 m, čtyři brány a 19 věží; zachovány části hradeb a Steintor. Gotický cihlový kostel St. Maria Magdalena; věž se zřítila 1993 a byla obnovena. Arnold Janssen se zde narodil/baptized; kostel poutním místem od 2005. Mapový bod historického centra/Steintor 51.6784,6.1583 zoom 17. Hero foto Steintor Goch, autor Ziko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Goch Stadtgeschichte, Ortsteile, Wallfahrtsort; Niederrhein Tourismus St. Maria Magdalena; Wikimedia Steintor.",
+      "created_from": "SEO_SEQUENCE.md item 1958; seven-language historical city landing page"
     }
   ],
   "version": 1436
