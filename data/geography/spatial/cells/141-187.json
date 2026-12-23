@@ -70,6 +70,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-remscheid",
+      "name": "Remscheid",
+      "route": "/places/germany/remscheid",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.179,
+        "lon": 7.189
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Remscheid",
+        "de": "Remscheid",
+        "en": "Remscheid",
+        "es": "Remscheid",
+        "fr": "Remscheid",
+        "it": "Remscheid",
+        "nl": "Remscheid"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-solingen",
+      "name": "Solingen",
+      "route": "/places/germany/solingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.165,
+        "lon": 7.067
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Solingen",
+        "de": "Solingen",
+        "en": "Solingen",
+        "es": "Solingen",
+        "fr": "Solingen",
+        "it": "Solingen",
+        "nl": "Solingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-velbert",
       "name": "Velbert",
       "route": "/places/germany/velbert",
