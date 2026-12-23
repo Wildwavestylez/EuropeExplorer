@@ -1,5 +1,5 @@
 {
-  "registry_version": 1423,
+  "registry_version": 1424,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -69028,7 +69028,64 @@
       "editorial_summary": "Speyer on the Rhine, shaped by the Imperial Cathedral and medieval Jewish SchUM heritage.",
       "source_notes": "Coordinates use cathedral/old-town visitor core; main image Wikimedia Commons file 20140706Speyrer Dom.jpg by AnRo0002, CC0 1.0.",
       "created_from": "SEO_SEQUENCE.md item 1935"
+    },
+    {
+      "id": "de-zweibruecken",
+      "name": "Zweibrücken",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/zweibruecken",
+      "source_file": "seo-pages/places/germany/zweibruecken.js",
+      "coordinates": {
+        "lat": 49.2484,
+        "lon": 7.3643
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zweibrücken",
+        "de": "Zweibrücken",
+        "en": "Zweibrücken",
+        "es": "Zweibrücken",
+        "fr": "Zweibrücken",
+        "it": "Zweibrücken",
+        "nl": "Zweibrücken"
+      },
+      "aliases": [
+        "Zweibrücken",
+        "Zweibruecken",
+        "Zweibrücken, Rheinland-Pfalz",
+        "Zweibrücken, Germany"
+      ],
+      "sources": [
+        "https://www.zweibruecken.de/de/kultur-tourismus/kultur-erleben/kulturelle-einrichtungen/stadtmuseum/stadtgeschichte/chronologie/",
+        "https://www.zweibruecken.de/de/kultur-tourismus/tourismus-entdecken/gaerten/rosengarten-zweibruecken/",
+        "https://www.rlp-tourismus.com/en/infosystem/alexanderskirche/poi.html",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Zweibr%C3%BCcken_2026.jpg"
+      ],
+      "official_sources": [
+        "https://www.zweibruecken.de/de/kultur-tourismus/kultur-erleben/kulturelle-einrichtungen/stadtmuseum/stadtgeschichte/chronologie/",
+        "https://www.zweibruecken.de/de/kultur-tourismus/tourismus-entdecken/gaerten/rosengarten-zweibruecken/"
+      ],
+      "editorial_notes": "Kreisfreie Stadt in der Südwestpfalz, einst Residenz des Herzogtums Pfalz-Zweibrücken. Burggründung um 1150 nahe Schwarzbach/Hornbach, erste urkundliche Erwähnung um 1170, Stadtrechte 1352 durch Karl IV., Residenz ab 1410. Barockes Residenzschloss heute Sitz des Pfälzischen Oberlandesgerichts; Alexanderskirche 1493–1515 und herzogliche Grablege, nach Kriegsschäden vereinfacht wiederaufgebaut. Rosengarten 1914 eröffnet, ca. 5 ha, zehntausende Rosen; Landgestüt 1755 gegründet. Repräsentativer Map-Punkt Schlossplatz/Residenzschloss 49.2484, 7.3643, Zoom 17. Hero photo Schloss Zweibrücken 2026.jpg, TeKaBe, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Zweibrücken, Rheinland-Pfalz Tourismus und Wikimedia Commons. Siebensprachige eigenständige Stadtseite, global discovery scope.",
+      "editorial_summary": "Zweibrücken in der Südwestpfalz, ehemalige herzogliche Residenz mit Barockschloss, Rosengarten und jahrhundertealter Pferdetradition.",
+      "source_notes": "Map centre at Schlossplatz/Residenzschloss, 49.2484, 7.3643, zoom 17. Main photo Schloss Zweibrücken 2026.jpg by TeKaBe, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 1936"
     }
   ],
-  "version": 1402
+  "version": 1403
 }
