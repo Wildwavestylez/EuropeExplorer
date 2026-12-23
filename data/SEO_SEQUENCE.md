@@ -1902,7 +1902,7 @@ První společně potvrzené destinace v pořadí výroby:
 1895. Ingelheim am Rhein – Kreisstadt Landkreis Mainz-Bingen, historické město známé císařským palácem Karla Velikého, vinařstvím a polohou na Rýně — HOTOVO
 1896. Bingen am Rhein – největší další město Landkreis Mainz-Bingen, historické město na soutoku Rýna a Nahe s památkami UNESCO v údolí Horního středního Rýna — HOTOVO
 1897. Nieder-Olm – druhé největší další město Landkreis Mainz-Bingen, rostoucí regionální centrum v Rheinhessenu s vinařskou tradicí — PSČ
-1898. Koblenz – samostatné město (kreisfreie Stadt) a správní sídlo Landkreis Mayen-Koblenz, významné historické město na soutoku Rýna a Mosely s Deutsches Eck, pevností Ehrenbreitstein a rozsáhlým historickým centrem
+1898. Koblenz – samostatné město (kreisfreie Stadt) a správní sídlo Landkreis Mayen-Koblenz, významné historické město na soutoku Rýna a Mosely s Deutsches Eck, pevností Ehrenbreitstein a rozsáhlým historickým centrem — HOTOVO
 1899. Andernach – největší město Landkreis Mayen-Koblenz, historické město na Rýně známé městskými hradbami, kulatou věží a římským dědictvím
 1900. Mayen – druhé největší město Landkreis Mayen-Koblenz, historické centrum s hradem Genovevaburg, tržištěm a tradicí výroby čedičových kamenů — PSČ
 1901. Bendorf – třetí největší město Landkreis Mayen-Koblenz, historické město na Rýně známé zámkem Sayn, zámeckým parkem a průmyslovou tradicí — PSČ
