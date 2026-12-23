@@ -1,0 +1,42 @@
+{
+  "cell_id": "140-186",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 6,
+    "maxLon": 7
+  },
+  "destinations": [
+    {
+      "id": "de-pruem",
+      "name": "Prüm",
+      "route": "/places/germany/pruem",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2072,
+        "lon": 6.42414
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prüm",
+        "de": "Prüm",
+        "en": "Prüm",
+        "es": "Prüm",
+        "fr": "Prüm",
+        "it": "Prüm",
+        "nl": "Prüm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

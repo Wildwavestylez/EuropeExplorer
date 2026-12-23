@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bitburg",
+      "name": "Bitburg",
+      "route": "/places/germany/bitburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9746,
+        "lon": 6.5238
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bitburg",
+        "de": "Bitburg",
+        "en": "Bitburg",
+        "es": "Bitburg",
+        "fr": "Bitburg",
+        "it": "Bitburg",
+        "nl": "Bitburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-dillingen-saar",
       "name": "Dillingen/Saar",
       "route": "/places/germany/dillingen-saar",
