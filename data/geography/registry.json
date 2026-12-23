@@ -1,5 +1,5 @@
 {
-  "registry_version": 1440,
+  "registry_version": 1441,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70271,8 +70271,8 @@
         "https://commons.wikimedia.org/wiki/File:Neuss_StQuirin_von_SO3.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Neuss na levém břehu Rýna v Rhein-Kreis Neuss, Severní Porýní-Vestfálsko. Římské vojenské stanoviště Novaesium založeno 16 př. n. l. u ústí Erftu; civilní osada a obchodní význam. Quirinus-Münster: základní kámen 1209 Wolbero, pozdně románská bazilika a poutní centrum, barokní kopule po požáru 1741, Basilica minor od 2009. Obertor z počátku 13. století poslední zachovaná z původních šesti městských bran. Odolání burgundskému obléhání 1475 a hansovní privilegia. Neuss dnes historické centrum, kulturní město a velký vnitrozemský přístav. Reprezentativní mapový bod 51.1990,6.6932 u Quirinus-Münster/Münsterplatz, zoom 16. Hero fotografie St. Quirinus od jihovýchodu, Beckstet, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Neuss Historie/Quirinus/Obertor, Hanse.org, Rheinische Hanse, Commons."
-    }
-    ,{
+    },
+    {
       "id": "de-dormagen",
       "name": "Dormagen",
       "country_code": "DE",
@@ -70284,14 +70284,97 @@
       "indexing_status": "unknown",
       "route": "/places/germany/dormagen",
       "source_file": "seo-pages/places/germany/dormagen.js",
-      "coordinates": { "lat": 51.094, "lon": 6.84 },
+      "coordinates": {
+        "lat": 51.094,
+        "lon": 6.84
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": { "cs": "Dormagen", "de": "Dormagen", "en": "Dormagen", "es": "Dormagen", "fr": "Dormagen", "it": "Dormagen", "nl": "Dormagen" },
-      "aliases": ["Dormagen", "Dormagen-Zons", "Durnomagus", "Dormagen, Nordrhein-Westfalen", "Dormagen, Germany"],
-      "sources": ["https://www.dormagen.de/tourismus-freizeit/stadtportraet/geschichte", "https://www.dormagen.de/tourismus-freizeit/stadtportraet/stadtteile/zons", "https://www.dormagen.de/tourismus-freizeit/stadtportraet/stadtteile/knechtsteden", "https://www.dormagen.de/tourismus-freizeit/welterbe-durnomagus", "https://commons.wikimedia.org/wiki/File:Zons_TurmMuehle.JPG"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dormagen",
+        "de": "Dormagen",
+        "en": "Dormagen",
+        "es": "Dormagen",
+        "fr": "Dormagen",
+        "it": "Dormagen",
+        "nl": "Dormagen"
+      },
+      "aliases": [
+        "Dormagen",
+        "Dormagen-Zons",
+        "Durnomagus",
+        "Dormagen, Nordrhein-Westfalen",
+        "Dormagen, Germany"
+      ],
+      "sources": [
+        "https://www.dormagen.de/tourismus-freizeit/stadtportraet/geschichte",
+        "https://www.dormagen.de/tourismus-freizeit/stadtportraet/stadtteile/zons",
+        "https://www.dormagen.de/tourismus-freizeit/stadtportraet/stadtteile/knechtsteden",
+        "https://www.dormagen.de/tourismus-freizeit/welterbe-durnomagus",
+        "https://commons.wikimedia.org/wiki/File:Zons_TurmMuehle.JPG"
+      ],
       "editorial_notes": "Dormagen's Roman cavalry fort Durnomagus forms part of the UNESCO-listed Lower Germanic Limes; Zons was granted town rights in 1373 after the Rhine toll moved there in 1372, and its fortified medieval layout, Rheinturm and mill tower remain characteristic. Knechtsteden Abbey has a Romanesque basilica."
+    },
+    {
+      "id": "de-viersen",
+      "name": "Viersen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/viersen",
+      "source_file": "seo-pages/places/germany/viersen.js",
+      "coordinates": {
+        "lat": 51.25986,
+        "lon": 6.38778
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Viersen",
+        "de": "Viersen",
+        "en": "Viersen",
+        "es": "Viersen",
+        "fr": "Viersen",
+        "it": "Viersen",
+        "nl": "Viersen"
+      },
+      "aliases": [
+        "Viersen",
+        "Alt-Viersen",
+        "Viersen, Nordrhein-Westfalen",
+        "Viersen, Germany"
+      ],
+      "sources": [
+        "https://wm-viersen.de/stadt-viersen/",
+        "https://evr-viersen.de/die-stadt/die-stadt-viersen",
+        "https://st-remigius.de/pfarre/st-remigius",
+        "https://www.niederrhein-tourismus.de/attraktion/die-historische-meile-duelken-2656c584b3",
+        "https://heimatverein-viersen.de/was-fur-viersen-spricht/",
+        "https://commons.wikimedia.org/wiki/File:Pano_remigiusplatz.jpg"
+      ],
+      "editorial_notes": "Viersen is a tier-2 city landing page in Kreis Viersen, North Rhine-Westphalia, with a global discovery scope. Today's city was formed in 1970 by joining Alt-Viersen, Dülken, Süchteln and Boisheim; it became Kreis seat in 1975. Historic identity is expressed by St. Remigius, whose foundations trace to an early church before 843 and whose older remains can be seen through a floor glass panel; Dülken retains old lanes, remnants of town wall and Gefangenenturm, and the Narrenmühle carnival museum. The Städtische Galerie im Park is in a classical villa and a sculpture park complements it; Maas-Schwalm-Nette nature park provides green surroundings. Representative map center: Remigiusplatz/St. Remigius, 51.25986, 6.38778, zoom 16. Hero photo Pano remigiusplatz.jpg by Frokor, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Viersen https://wm-viersen.de/stadt-viersen/ ; EVR city page https://evr-viersen.de/die-stadt/die-stadt-viersen ; St. Remigius parish https://st-remigius.de/pfarre/st-remigius ; Niederrhein tourism https://www.niederrhein-tourismus.de/attraktion/die-historische-meile-duelken-2656c584b3 ; Heimatverein https://heimatverein-viersen.de/was-fur-viersen-spricht/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Pano_remigiusplatz.jpg."
     }
   ],
   "version": 1437
