@@ -1,5 +1,5 @@
 {
-  "registry_version": 1433,
+  "registry_version": 1434,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -69631,6 +69631,59 @@
       "editorial_notes": "Kerpen, Stadt im Rhein-Erft-Kreis und Geburtsort Adolph Kolpings. Schloss Loersfeld: Besitz 1262 erwähnt, weitgehend spätmittelalterlich/renaissancezeitliche Anlage mit englischem Landschaftspark von rund 10 ha. Schloss Türnich, Burg Bergerhausen, Kolping-Museum und historische Ortskerne prägen die Stadtteile. Motorsporttradition in Verbindung mit der Schumacher-Familie und Kartbahn; Kerpen liegt nahe Köln und bietet grüne Bereiche, Erft-Radwege und vielfältige Ortsteile. Repräsentativer Punkt für städtischen Map-Ausschnitt: 50.87194,6.69611.",
       "editorial_summary": "Rheinische Stadt nahe Köln zwischen Wasserburgen, Adolph Kolpings sozialem Erbe, Motorsportgeschichte und grünen Landschaften.",
       "source_notes": "Stadt Kerpen, Rhein-Erft Tourismus, Schloss Loersfeld und Archivportal NRW; Foto A.Savin, Wikimedia Commons, Free Art License.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-bergisch-gladbach",
+      "name": "Bergisch Gladbach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bergisch-gladbach",
+      "source_file": "seo-pages/places/germany/bergisch-gladbach.js",
+      "coordinates": {
+        "lat": 50.99164,
+        "lon": 7.13036
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bergisch Gladbach",
+        "de": "Bergisch Gladbach",
+        "en": "Bergisch Gladbach",
+        "es": "Bergisch Gladbach",
+        "fr": "Bergisch Gladbach",
+        "it": "Bergisch Gladbach",
+        "nl": "Bergisch Gladbach"
+      },
+      "aliases": [
+        "Bergisch Gladbach",
+        "Bergisch Gladbach, Nordrhein-Westfalen",
+        "Bergisch Gladbach, Germany"
+      ],
+      "sources": [
+        "https://www.bergischgladbach.de/namenskunde.aspx",
+        "https://www.bergischgladbach.de/zanders-eine-gladbacher-geschichte.aspx",
+        "https://www.bergischgladbach.de/broschueren.aspx",
+        "https://www.bergischgladbach.de/burgmauer.aspx",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Bensberg,_Bergisch_Gladbach-40088.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Rheinisch-Bergischen Kreises zwischen Kölner Rheinebene und Bergischem Land; Stadtname verweist auf die Grafen von Berg und den Bach Strunde. Seit dem 16. Jahrhundert Papiermühlen am Strunde-Bach; Zanders-Papierfabrik 1829 gegründet, prägte Stadtentwicklung und Wirtschaft bis zur endgültigen Stilllegung im Mai 2021. Bensberg wurde 1975 mit Bergisch Gladbach vereinigt; dort das barocke kurfürstliche Schloss aus dem frühen 18. Jahrhundert und das Alte Schloss mit mittelalterlichen Bauteilen, in die Gottfried Böhms Rathausarchitektur integriert ist. Repräsentativer Map-Punkt 50.99164,7.13036; Karte soll Innenstadt, Strunde und Bensberg mit angemessenem Zoom abdecken.",
+      "editorial_summary": "Rheinische Papierstadt nahe Köln zwischen der Strunde, dem barocken Schloss Bensberg und grünen Höhen des Bergischen Landes.",
+      "source_notes": "Stadt Bergisch Gladbach: Namenskunde, Zanders-Chronologie, Freizeit-/Tourismusbroschüren und Burgmauer; Foto Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
     }
   ],
