@@ -1962,7 +1962,7 @@ První společně potvrzené destinace v pořadí výroby:
 1953. Bonn – samostatné město (kreisfreie Stadt) na Rýně, bývalé hlavní město západního Německa s univerzitou, Beethovenovým dědictvím, muzei a významnými institucemi OSN — HOTOVO
 1954. Köln – samostatné město (kreisfreie Stadt), největší město Severního Porýní-Vestfálska s gotickou katedrálou UNESCO, římským dědictvím, historickým centrem a živou kulturní scénou — HOTOVO
 1955. Leverkusen – samostatné město (kreisfreie Stadt) na Rýně, známé průmyslovou historií Bayeru, muzeem Morsbroich, zámeckým areálem a sportovní tradicí — HOTOVO
-1956. Nordrhein-Westfalen – nejlidnatější spolková země Německa, průmyslové a kulturní srdce západu s metropolitními oblastmi Rhein-Ruhr, historickými městy, památkami UNESCO a přírodními regiony
+1956. Nordrhein-Westfalen – nejlidnatější spolková země Německa, průmyslové a kulturní srdce západu s metropolitními oblastmi Rhein-Ruhr, historickými městy, památkami UNESCO a přírodními regiony — HOTOVO
 1957. Kleve – Kreisstadt Kreis Kleve, historické centrum Dolního Rýna s hradem Schwanenburg, gotickým kostelem sv. Marie a významnou regionální funkcí u nizozemské hranice
 1958. Goch – jedno z největších měst Kreis Kleve po Kreisstadt, historické centrum s kostelem sv. Marie Magdalény, městskými hradbami a polohou v dolnorýnské krajině
 1959. Mettmann – Kreisstadt Kreis Mettmann, historické centrum s tržištěm, Neanderthal Museum v blízkém údolí Neander a polohou mezi Düsseldorfem a Wuppertalem
