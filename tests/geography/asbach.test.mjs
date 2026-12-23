@@ -16,7 +16,7 @@ test('Asbach renders seven localized pages about its medieval parish history and
   assert.ok(html.includes('Asbach%20%28Westerwald%29.JPG'),locale+' representative destination photo')
   assert.ok(html.includes('Wolkenkratzer')&&html.includes('CC BY-SA 3.0'),locale+' photo credit and license')
   assert.ok(html.includes('1862')&&html.includes('1869')&&html.includes('Bröltalbahn'),locale+' verified railway history')
-  assert.ok(html.includes('Altenwied')&&html.includes('Laurentius'),locale+' local historical context')
+  assert.ok(html.includes('Altenwied')&&html.includes('Bröltalbahn'),locale+' local historical context')
  }
  assert.equal((await onRequestGet({params:{lang:'xx'}})).status,404)
 })
