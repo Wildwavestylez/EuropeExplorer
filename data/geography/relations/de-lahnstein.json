@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-lahnstein",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-koblenz",
+        "name": "Koblenz",
+        "route": "/places/germany/koblenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-boppard",
+        "name": "Boppard",
+        "route": "/places/germany/boppard",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-neuwied",
+        "name": "Neuwied",
+        "route": "/places/germany/neuwied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-andernach",
+        "name": "Andernach",
+        "route": "/places/germany/andernach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-limburg-an-der-lahn",
+        "name": "Limburg an der Lahn",
+        "route": "/places/germany/limburg-an-der-lahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-cochem",
+        "name": "Cochem",
+        "route": "/places/germany/cochem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-simmern-hunsrueck",
+        "name": "Simmern/Hunsrück",
+        "route": "/places/germany/simmern-hunsrueck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-neustadt-wied",
+        "name": "Neustadt (Wied)",
+        "route": "/places/germany/neustadt-wied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "de": [
+      {
+        "id": "de-koblenz",
+        "name": "Koblenz",
+        "route": "/places/germany/koblenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-boppard",
+        "name": "Boppard",
+        "route": "/places/germany/boppard",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-neuwied",
+        "name": "Neuwied",
+        "route": "/places/germany/neuwied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-andernach",
+        "name": "Andernach",
+        "route": "/places/germany/andernach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-limburg-an-der-lahn",
+        "name": "Limburg an der Lahn",
+        "route": "/places/germany/limburg-an-der-lahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-cochem",
+        "name": "Cochem",
+        "route": "/places/germany/cochem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-simmern-hunsrueck",
+        "name": "Simmern/Hunsrück",
+        "route": "/places/germany/simmern-hunsrueck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-neustadt-wied",
+        "name": "Neustadt (Wied)",
+        "route": "/places/germany/neustadt-wied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "en": [
+      {
+        "id": "de-koblenz",
+        "name": "Koblenz",
+        "route": "/places/germany/koblenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-boppard",
+        "name": "Boppard",
+        "route": "/places/germany/boppard",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-neuwied",
+        "name": "Neuwied",
+        "route": "/places/germany/neuwied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-andernach",
+        "name": "Andernach",
+        "route": "/places/germany/andernach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-limburg-an-der-lahn",
+        "name": "Limburg an der Lahn",
+        "route": "/places/germany/limburg-an-der-lahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-cochem",
+        "name": "Cochem",
+        "route": "/places/germany/cochem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-simmern-hunsrueck",
+        "name": "Simmern/Hunsrück",
+        "route": "/places/germany/simmern-hunsrueck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-neustadt-wied",
+        "name": "Neustadt (Wied)",
+        "route": "/places/germany/neustadt-wied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "es": [
+      {
+        "id": "de-koblenz",
+        "name": "Coblenza",
+        "route": "/places/germany/koblenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-boppard",
+        "name": "Boppard",
+        "route": "/places/germany/boppard",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-neuwied",
+        "name": "Neuwied",
+        "route": "/places/germany/neuwied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-andernach",
+        "name": "Andernach",
+        "route": "/places/germany/andernach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-limburg-an-der-lahn",
+        "name": "Limburg an der Lahn",
+        "route": "/places/germany/limburg-an-der-lahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-cochem",
+        "name": "Cochem",
+        "route": "/places/germany/cochem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-simmern-hunsrueck",
+        "name": "Simmern/Hunsrück",
+        "route": "/places/germany/simmern-hunsrueck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-neustadt-wied",
+        "name": "Neustadt (Wied)",
+        "route": "/places/germany/neustadt-wied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-koblenz",
+        "name": "Coblence",
+        "route": "/places/germany/koblenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-boppard",
+        "name": "Boppard",
+        "route": "/places/germany/boppard",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-neuwied",
+        "name": "Neuwied",
+        "route": "/places/germany/neuwied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-andernach",
+        "name": "Andernach",
+        "route": "/places/germany/andernach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-limburg-an-der-lahn",
+        "name": "Limburg an der Lahn",
+        "route": "/places/germany/limburg-an-der-lahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-cochem",
+        "name": "Cochem",
+        "route": "/places/germany/cochem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-simmern-hunsrueck",
+        "name": "Simmern/Hunsrück",
+        "route": "/places/germany/simmern-hunsrueck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-neustadt-wied",
+        "name": "Neustadt (Wied)",
+        "route": "/places/germany/neustadt-wied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "it": [
+      {
+        "id": "de-koblenz",
+        "name": "Coblenza",
+        "route": "/places/germany/koblenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-boppard",
+        "name": "Boppard",
+        "route": "/places/germany/boppard",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-neuwied",
+        "name": "Neuwied",
+        "route": "/places/germany/neuwied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-andernach",
+        "name": "Andernach",
+        "route": "/places/germany/andernach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-limburg-an-der-lahn",
+        "name": "Limburg an der Lahn",
+        "route": "/places/germany/limburg-an-der-lahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-cochem",
+        "name": "Cochem",
+        "route": "/places/germany/cochem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-simmern-hunsrueck",
+        "name": "Simmern/Hunsrück",
+        "route": "/places/germany/simmern-hunsrueck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-neustadt-wied",
+        "name": "Neustadt (Wied)",
+        "route": "/places/germany/neustadt-wied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-koblenz",
+        "name": "Koblenz",
+        "route": "/places/germany/koblenz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "de-boppard",
+        "name": "Boppard",
+        "route": "/places/germany/boppard",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "de-neuwied",
+        "name": "Neuwied",
+        "route": "/places/germany/neuwied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-andernach",
+        "name": "Andernach",
+        "route": "/places/germany/andernach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-limburg-an-der-lahn",
+        "name": "Limburg an der Lahn",
+        "route": "/places/germany/limburg-an-der-lahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-cochem",
+        "name": "Cochem",
+        "route": "/places/germany/cochem",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-simmern-hunsrueck",
+        "name": "Simmern/Hunsrück",
+        "route": "/places/germany/simmern-hunsrueck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-neustadt-wied",
+        "name": "Neustadt (Wied)",
+        "route": "/places/germany/neustadt-wied",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      }
+    ]
+  }
+}
