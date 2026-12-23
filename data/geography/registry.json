@@ -1,5 +1,5 @@
 {
-  "registry_version": 1414,
+  "registry_version": 1415,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68428,6 +68428,49 @@
         "Trier, Germany"
       ],
       "editorial_notes": "Samostatné město (kreisfreie Stadt) na Mosele a významné historické centrum Porýní-Falce. Augusta Treverorum vznikla za císaře Augusta; ve 3.–4. století patřila k římským císařským rezidencím. Porta Nigra, Aula Palatina, císařské lázně, amfiteátr, římský most, katedrála a kostel Panny Marie jsou součástí římských památek UNESCO zapsaných roku 1986. Reprezentativní mapový bod historického centra u Porta Nigra: 49.7567, 6.6414, zoom 17. Hero fotografie Porta Nigra s uvedenou atribucí CC BY-SA 4.0."
+    },
+    {
+      "id": "de-konz",
+      "name": "Konz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/konz",
+      "source_file": "seo-pages/places/germany/konz.js",
+      "coordinates": {
+        "lat": 49.7008,
+        "lon": 6.5753
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Konz",
+        "de": "Konz",
+        "en": "Konz",
+        "es": "Konz",
+        "fr": "Konz",
+        "it": "Konz",
+        "nl": "Konz"
+      },
+      "aliases": [
+        "Konz",
+        "Contionacum",
+        "Konz, Germany"
+      ],
+      "editorial_notes": "Samostatné město v Landkreis Trier-Saarburg na soutoku Saaru a Mosely, cca 8 km od Trieru. V antice Contionacum; pozdně antická císařská letní rezidence a doložené edikty Valentiniana I. z léta 371. Zajímavosti: soutok Saaru a Mosely, zbytky římského paláce u St. Nikolaus, Roscheider Hof a železniční dědictví. Mapový bod centra 49.7008, 6.5753, zoom 16. Fotografie soutoku Saar-Mosel, autor Saar-Obermosel, CC BY-SA 4.0."
     }
   ],
   "version": 1398
