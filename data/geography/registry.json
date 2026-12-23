@@ -1,5 +1,5 @@
 {
-  "registry_version": 1449,
+  "registry_version": 1450,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -53265,6 +53265,55 @@
       "created_from": "SEO_SEQUENCE item 1584; seven-language city landing page"
     },
     {
+      "id": "de-oberhausen",
+      "name": "Oberhausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oberhausen",
+      "source_file": "seo-pages/places/germany/oberhausen.js",
+      "coordinates": {
+        "lat": 51.4963,
+        "lon": 6.8638
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oberhausen",
+        "de": "Oberhausen",
+        "en": "Oberhausen",
+        "es": "Oberhausen",
+        "fr": "Oberhausen",
+        "it": "Oberhausen",
+        "nl": "Oberhausen"
+      },
+      "aliases": [
+        "Oberhausen, Ruhr",
+        "Oberhausen, North Rhine-Westphalia",
+        "Oberhausen, Germany"
+      ],
+      "sources": [
+        "https://www.gasometer.de/en/the-gasometer/history",
+        "https://www.gasometer.de/en/the-gasometer/change",
+        "https://www.oberhausen.de/de/index/tourismus-freizeit/stadtportrait/sehenswuerdigkeiten/gasometer.php",
+        "https://commons.wikimedia.org/wiki/File:Gasometer_in_Oberhausen.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Porúří, Severní Porýní-Vestfálsko. Městská identita vychází z těžby uhlí, koksoven a železáren; Gasometer u kanálu Rýn-Herne byl uveden do provozu roku 1929, měří 117,5 m na výšku a 67,6 m v průměru, sloužil jako průmyslový zásobník plynu a byl odstaven roku 1988. V letech 1993–94 přestavěn na výstavní halu, nyní kulturní dominanta s vyhlídkou. Neue Mitte zahrnuje CentrO, arénu, restaurace a promenády. Hero fotografie Gasometer in Oberhausen.jpg, Oliver Freisenich, Wikimedia Commons, CC BY-SA 3.0 Germany. Souřadnice reprezentativního centra/Gasometer: 51.4963, 6.8638. Zdroje Gasometer official history/change, city tourism portal a Wikimedia Commons."
+    },
+    {
       "id": "de-oberursel-taunus",
       "name": "Oberursel (Taunus)",
       "country_code": "DE",
@@ -54805,6 +54854,57 @@
       "editorial_summary": "Remagen am Mittelrhein verbindet das römische Kastell Rigomagus und den UNESCO-geschützten Niedergermanischen Limes mit der neugotischen Apollinariskirche, der Geschichte der Ludendorffbrücke und dem Friedensmuseum in ihren erhaltenen Türmen.",
       "editorial_notes": "Kreisstadt? Remagen is second-largest town in Landkreis Ahrweiler; located along Romantic Rhine in Rheinland-Pfalz. Repräsentativer Kartenpunkt 50.5788,7.2270, zoom 16 (Rheinpromenade/Altstadt). Roman Rigomagus fort (1st–4th century), section of Lower Germanic Limes included UNESCO World Heritage 2021; historic Dreieck area. Apollinariskirche built 1839–1857 to design by Cologne cathedral architect Ernst Friedrich Zwirner, Neo-Gothic pilgrimage church, frescoes by Nazarene painters, panoramic hilltop; Roman relic/bust in crypt. Ludendorffbrücke designed 1912, built 1916–1918, finished 1919; famous 7 March 1945 bridge crossing, collapse 17 March 1945; towers house Peace Museum since 1980. Rhine promenade cafes and views towards Siebengebirge; nearby Rolandsbogen vista and Arp Museum Bahnhof Rolandseck. Hero photo: Apollinariskirche Remagen 2019.jpg, Joschi71, Wikimedia Commons, CC BY-SA 4.0. Editorial sources: Remagen municipal visitor pages and history; Deutsche Limes-Straße; Rheinland-Pfalz tourism and UNESCO heritage info.",
       "source_notes": "Stadt Remagen – official city tour, Roman museum, Apollinariskirche and Friedensmuseum pages; Deutsche Limes-Straße; Rheinland-Pfalz tourism; photo Joschi71 / Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-remscheid",
+      "name": "Remscheid",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/remscheid",
+      "source_file": "seo-pages/places/germany/remscheid.js",
+      "coordinates": {
+        "lat": 51.179,
+        "lon": 7.189
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Remscheid",
+        "de": "Remscheid",
+        "en": "Remscheid",
+        "es": "Remscheid",
+        "fr": "Remscheid",
+        "it": "Remscheid",
+        "nl": "Remscheid"
+      },
+      "aliases": [
+        "Remscheid, Bergisches Land",
+        "Remscheid, North Rhine-Westphalia",
+        "Remscheid, Germany",
+        "Lennep, Remscheid"
+      ],
+      "sources": [
+        "https://www.remscheid-tourismus.de/entdecken/historie",
+        "https://www.remscheid-tourismus.de/destinationdata-details/poi/deutsches-werkzeugmuseum",
+        "https://www.remscheid-tourismus.de/entdecken/sehenswertes/sehenswuerdigkeiten",
+        "https://www.remscheid-tourismus.de/entdecken/sehenswertes/highlights",
+        "https://commons.wikimedia.org/wiki/File:Remscheid_-_Theodor-Heuss-Platz_-_Rathaus_%2B_Allee-Center_01_ies.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Bergisches Land, Severní Porýní-Vestfálsko, s tradicí nástrojářství, kovoprůmyslu a technických inovací. Historické Lennep je rodištěm Wilhelma Conrada Röntgena (1845), prvního laureáta Nobelovy ceny za fyziku (1901). Deutsches Werkzeugmuseum mapuje vývoj nástrojů od pravěku po moderní technologie; aktuálně je podle města dočasně uzavřeno kvůli rekonstrukci od dubna 2026. Müngstenský most nad údolím Wupper je nejvyšší železniční most Německa (107 m) a regionální symbol Remscheidu, Solingenu a Wuppertalu. Reprezentativní mapový bod: centrum / Theodor-Heuss-Platz 51.179, 7.189, zoom 15. Hero fotografie Rathaus und Allee-Center am Theodor-Heuss-Platz, Frank Vincentz, Wikimedia Commons, GFDL (self-made). Zdroje Remscheid Tourism / Stadtarchiv, Deutsches Werkzeugmuseum city info, attractions/highlights and Wikimedia Commons."
     },
     {
       "id": "de-residenz-ansbach",
@@ -70841,55 +70941,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-oberhausen",
-      "name": "Oberhausen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/oberhausen",
-      "source_file": "seo-pages/places/germany/oberhausen.js",
-      "coordinates": {
-        "lat": 51.4963,
-        "lon": 6.8638
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Oberhausen",
-        "de": "Oberhausen",
-        "en": "Oberhausen",
-        "es": "Oberhausen",
-        "fr": "Oberhausen",
-        "it": "Oberhausen",
-        "nl": "Oberhausen"
-      },
-      "aliases": [
-        "Oberhausen, Ruhr",
-        "Oberhausen, North Rhine-Westphalia",
-        "Oberhausen, Germany"
-      ],
-      "sources": [
-        "https://www.gasometer.de/en/the-gasometer/history",
-        "https://www.gasometer.de/en/the-gasometer/change",
-        "https://www.oberhausen.de/de/index/tourismus-freizeit/stadtportrait/sehenswuerdigkeiten/gasometer.php",
-        "https://commons.wikimedia.org/wiki/File:Gasometer_in_Oberhausen.jpg"
-      ],
-      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Porúří, Severní Porýní-Vestfálsko. Městská identita vychází z těžby uhlí, koksoven a železáren; Gasometer u kanálu Rýn-Herne byl uveden do provozu roku 1929, měří 117,5 m na výšku a 67,6 m v průměru, sloužil jako průmyslový zásobník plynu a byl odstaven roku 1988. V letech 1993–94 přestavěn na výstavní halu, nyní kulturní dominanta s vyhlídkou. Neue Mitte zahrnuje CentrO, arénu, restaurace a promenády. Hero fotografie Gasometer in Oberhausen.jpg, Oliver Freisenich, Wikimedia Commons, CC BY-SA 3.0 Germany. Souřadnice reprezentativního centra/Gasometer: 51.4963, 6.8638. Zdroje Gasometer official history/change, city tourism portal a Wikimedia Commons."
     }
   ],
   "version": 1442
