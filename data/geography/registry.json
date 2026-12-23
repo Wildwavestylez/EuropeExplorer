@@ -1,5 +1,5 @@
 {
-  "registry_version": 1439,
+  "registry_version": 1440,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70163,6 +70163,60 @@
       "editorial_summary": "Historická Oberstadt s kostelem sv. Lamberta a muzeem v hrázděné Alte Bürgermeisterei, poblíž světově proslulého Neanderthal Museum a údolí objevu neandertálců.",
       "source_notes": "Neanderland Tourism: Mettmann city profile, Neanderthal Museum and Alte Bürgermeisterei; Stadtverwaltung Mettmann: Stadtgeschichtshaus and Neandertal; Wikimedia Commons: Neanderthal Museum 081, Ziko van Dijk, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE.md item 1959; seven-language historical city landing page"
+    },
+    {
+      "id": "de-velbert",
+      "name": "Velbert",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/velbert",
+      "source_file": "seo-pages/places/germany/velbert.js",
+      "coordinates": {
+        "lat": 51.3354,
+        "lon": 7.043
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Velbert",
+        "de": "Velbert",
+        "en": "Velbert",
+        "es": "Velbert",
+        "fr": "Velbert",
+        "it": "Velbert",
+        "nl": "Velbert"
+      },
+      "aliases": [
+        "Velbert",
+        "Velbert-Mitte",
+        "Velbert-Neviges",
+        "Velbert-Langenberg",
+        "Velbert, Nordrhein-Westfalen",
+        "Velbert, Germany"
+      ],
+      "sources": [
+        "https://www.velbert.de/tourismus",
+        "https://www.velbert.de/stadtleben/stadt-velbert/stadtrundgang",
+        "https://www.velbert.de/kultur/deutsches-schloss-und-beschlaegemuseum",
+        "https://www.velbert.de/stadtleben/stadt-velbert/stadtrundgang/velbert-neviges",
+        "https://www.neanderland.de/das-neanderland/zehn-staedte-eine-region/velbert",
+        "https://commons.wikimedia.org/wiki/File:2019-07-15-Neviges-5.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Velbert v Kreis Mettmann, Nordrhein-Westfalen, Německo; tři historické městské části Velbert-Mitte, Neviges a Langenberg byly sloučeny v komunální reformě 1975. Město má tradiční průmysl zámků a kování, Deutsches Schloss- und Beschlägemuseum prezentuje asi 4 000 let historie zabezpečovací techniky; poutní tradice Neviges sahá do roku 1681, moderní Mariendom navrhl Gottfried Böhm v 60. letech; Langenberg má zachované historické jádro s hrázděnými a břidlicovými domy, antikvariáty a Bürgerhaus. Zelené údolí, lesy a louky v Bergisches Land. Reprezentativní mapový bod: historické centrum Velbert-Mitte 51.3354,7.0430, zoom 16. Hero fotografie Mariendom v Neviges, Gunnar Klack, Wikimedia Commons, CC BY-SA 4.0, soubor 2019-07-15-Neviges-5.jpg. Zdroje: město Velbert, Stadtmarketing Velbert, neanderland a Wikimedia Commons."
     }
   ],
   "version": 1437
