@@ -285,6 +285,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wittlich",
+      "name": "Wittlich",
+      "route": "/places/germany/wittlich",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.98612,
+        "lon": 6.88691
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittlich",
+        "de": "Wittlich",
+        "en": "Wittlich",
+        "es": "Wittlich",
+        "fr": "Wittlich",
+        "it": "Wittlich",
+        "nl": "Wittlich"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
