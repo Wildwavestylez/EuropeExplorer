@@ -1,5 +1,5 @@
 {
-  "registry_version": 1376,
+  "registry_version": 1377,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -47172,6 +47172,56 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Lohr_am_Main_2024.jpg"
       ],
       "editorial_notes": "Lohr am Main, významné město v Landkreis Main-Spessart v Dolních Frankách, historické centrum u Mohanu a regionální hospodářské i kulturní středisko. Zachovalé hrázděné domy, úzké uličky, Fischerviertel, zbytky městských hradeb a Bayersturm. Kurmainzer Schloss: základní kámen položen hrabaty z Rienecku roku 1340, později přestavováno za mohučských kurfiřtů; Spessartmuseum zde sídlí od 1972 a představuje les, řemesla, sklářství, zpracování dřeva i místní příběhy. Lohr je spojováno s legendou o Sněhurce a historickým „Sněhurčiným zrcadlem“; místní tradice uvádí Marii Sophii von Erthal, ale původ pohádky není doložen jako jednoznačný historický fakt. Bayersturm je poslední zachovaný městský obranný věžový prvek, měří asi 40 m a nabízí pohled na Altstadt, Main a Spessart. Hero: Schloss Lohr am Main 2024.jpg, Benreis, Wikimedia Commons, CC BY-SA 4.0. Representative historic centre / castle coordinates 49.9957,9.57334, zoom 17. Sources: Stadt Lohr Sehenswürdigkeiten and Schloss/Schlossplatz; Landkreis Main-Spessart town profile; Spessartmuseum official website; Commons image page."
+    },
+    {
+      "id": "de-losheim-am-see",
+      "name": "Losheim am See",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/losheim-am-see",
+      "source_file": "seo-pages/places/germany/losheim-am-see.js",
+      "coordinates": {
+        "lat": 49.5174,
+        "lon": 6.7362
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Losheim am See",
+        "de": "Losheim am See",
+        "en": "Losheim am See",
+        "es": "Losheim am See",
+        "fr": "Losheim am See",
+        "it": "Losheim am See",
+        "nl": "Losheim am See"
+      },
+      "aliases": [
+        "Losheim am See, Saarland, Germany",
+        "Losheim am See, Saarland, Deutschland",
+        "Losheim Reservoir"
+      ],
+      "sources": [
+        "https://www.losheim.de/en/leben-in-losheim/our-community/history-coat-of-arms",
+        "https://www.losheim.de/leben-in-losheim/unsere-gemeinde/gemeindeportraet-leitbild",
+        "https://www.losheim-saarschleifenland.de/en/active-in-nature/losheim-reservoir",
+        "https://www.losheim-saarschleifenland.de/en/poi/detail/losheim-reservoir-9b7a1a8f17",
+        "https://commons.wikimedia.org/wiki/File:Stausee_Losheim_(Staudamm).jpg"
+      ],
+      "editorial_notes": "Samostatná destinace Losheim am See v Landkreis Merzig-Wadern, severní Saarland, na okraji lesnatého Hochwaldu v přírodním parku Saar-Hunsrück a v pohraničním regionu Saar-Lor-Lux. Archeologické nálezy naznačují osídlení v keltské době, jsou známy římské lokality v okolí. Ikonou obce je Losheimer Stausee: přehrada vytvořená v roce 1974, cca 31 ha, v nadmořské výšce cca 330 m; rekreační centrum s koupalištěm, vodními sporty, okružní cestou, SeeGarten (5 ha tematické zahrady; zdroje uvádí 2000m² dětské vodní hřiště), výchozí bod na Saar-Hunsrück-Steig a místní Traumschleifen. Další zvláštnost: Museumsbahn/heritage railway s historickými jízdami, historické železniční muzeum v nádraží. Mapový bod u hráze jezera 49.5174,6.7362, zoom 14. Hero foto Stausee Losheim (Staudamm).jpg, autor ProfessorX, Wikimedia Commons, CC0 1.0; přehrada a jezero jako charakteristická dominanta. Sources: Gemeinde Losheim am See official history and community profile, Saarschleifenland tourism, Wikimedia Commons."
     },
     {
       "id": "de-ludwigsburg",
