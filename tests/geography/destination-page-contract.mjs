@@ -10,6 +10,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/cochem.js', slug: '/places/germany/cochem', name: 'Cochem', lat: '50.1458', lon: '7.1639', mapLat: '50.1458', mapLon: '7.1639', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/zell-mosel.js', slug: '/places/germany/zell-mosel', name: 'Zell (Mosel)', lat: '50.0264', lon: '7.1825', mapLat: '50.0264', mapLon: '7.1825', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/homburg.js', slug: '/places/germany/homburg', name: 'Homburg', lat: '49.3268', lon: '7.3383', mapLat: '49.3268', mapLon: '7.3383', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/dillingen-saar.js', slug: '/places/germany/dillingen-saar', name: 'Dillingen/Saar', lat: '49.35412', lon: '6.72756', mapLat: '49.35412', mapLon: '6.72756', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/saarlouis.js', slug: '/places/germany/saarlouis', name: 'Saarlouis', lat: '49.314863', lon: '6.744986', mapLat: '49.314863', mapLon: '6.744986', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
