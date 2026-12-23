@@ -1923,7 +1923,7 @@ První společně potvrzené destinace v pořadí výroby:
 1916. Herxheim bei Landau/Pfalz – největší obec Landkreis Südliche Weinstraße, významné regionální centrum s historickými místními částmi a archeologickým dědictvím — HOTOVO
 1917. Bad Bergzabern – druhé největší město Landkreis Südliche Weinstraße, lázeňské centrum na jižní Německé vinné stezce s historickým jádrem a zámkem — HOTOVO
 1918. Annweiler am Trifels – třetí největší město Landkreis Südliche Weinstraße, historické město pod hradem Trifels s malebným centrem a polohou u Pfälzerwaldu — PSČ
-1919. Pirmasens – samostatné město (kreisfreie Stadt) a sídlo správy Landkreis Südwestpfalz, historické centrum obuvnického průmyslu s Dynamikum Science Center a okolní krajinou Pfälzerwaldu
+1919. Pirmasens – samostatné město (kreisfreie Stadt) a sídlo správy Landkreis Südwestpfalz, historické centrum obuvnického průmyslu s Dynamikum Science Center a okolní krajinou Pfälzerwaldu — HOTOVO
 1920. Rodalben – největší město Landkreis Südwestpfalz, regionální centrum u řeky Rodalb s historickým jádrem a přístupem do přírodního parku Pfälzerwald
 1921. Contwig – největší obec Landkreis Südwestpfalz po Rodalben, regionální sídlo v oblasti Zweibrücken-Land s venkovským charakterem a dobrou dostupností
 1922. Dahn – druhé největší město Landkreis Südwestpfalz, turistické centrum Dahner Felsenland známé pískovcovými skalními útvary, hrady a přírodními stezkami
