@@ -22,7 +22,7 @@ test('Wittlich registry entry and complete seven-language destination page', asy
   assert.match(html, /canonical/)
   assert.match(html, /hreflang/)
   assert.match(html, /Säubrennerkirmes|Säubrenner|Säubern|Säubrennerkirmes/i)
-  assert.match(html, /Roman villa|römischen Villa|villa romana|villa romaine|villa romana|Romeinse villa|römische Villa/i)
+  assert.match(html, /Roman villa|römischen Villa|římské vily|villa romana|villa romaine|Romeinse villa|römische Villa/i)
   assert.match(html, /CC BY-SA 4\.0/)
   assert.match(html, /49\.98612/)
   assert.match(html, /6\.88691/)
