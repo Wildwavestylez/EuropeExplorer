@@ -1,5 +1,5 @@
 {
-  "registry_version": 1446,
+  "registry_version": 1447,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70687,7 +70687,58 @@
         "https://commons.wikimedia.org/wiki/File:Essen,_Zeche_Zollverein,_2013-07_CN-04.jpg"
       ],
       "editorial_notes": "Samostatné velké město (kreisfreie Stadt) v srdci Ruhrgebietu, s téměř 1 200letou historií. Kolem 850 založil biskup Altfrid ženský klášter; později město vyrostlo díky uhlí, Kruppovi a oceli v jedno z hlavních center těžkého průmyslu. Zeche Zollverein, monumentální důlní a koksárenský komplex s architekturou Fritz Schupp a Martin Kremmer, je od 2001 UNESCO; důl byl uzavřen 1986 a koksovna 1993, dnes areál funguje jako kulturní, muzejní, designové a vzdělávací centrum. Další výrazná místa: Museum Folkwang, Villa Hügel a rodinné dědictví Kruppů, Baldeneysee, Grugapark a zahradní město Margarethenhöhe. Essen bylo Evropským hlavním městem kultury 2010 a Evropským zeleným hlavním městem 2017. Reprezentativní mapový bod: historické centrum kolem Essener Dom/Marktplatz 51.4566,7.0126, zoom 16. Hero foto Zeche Zollverein, Essen – Zeche Zollverein – CC BY-SA 3.0 DE, autor Steffen Schmitz (Carschten). Sources: Visit Essen, Zollverein Foundation, UNESCO World Heritage Centre, Germany Travel, Wikimedia Commons."
+    },
+    {
+      "id": "de-krefeld",
+      "name": "Krefeld",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/krefeld",
+      "source_file": "seo-pages/places/germany/krefeld.js",
+      "coordinates": {
+        "lat": 51.3369,
+        "lon": 6.5619
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krefeld",
+        "de": "Krefeld",
+        "en": "Krefeld",
+        "es": "Krefeld",
+        "fr": "Krefeld",
+        "it": "Krefeld",
+        "nl": "Krefeld"
+      },
+      "aliases": [
+        "Krefeld",
+        "Krefeld, Nordrhein-Westfalen",
+        "Krefeld, Germany",
+        "Seidenstadt Krefeld"
+      ],
+      "sources": [
+        "https://www.nrw-tourismus.de/staedte/krefeld",
+        "https://www.deutschestextilmuseum.de/en-gb/das-museum",
+        "https://kunstmuseenkrefeld.de/en/Museum/Haus-Lange-Haus-Esters",
+        "https://www.hso-nrw.de/historische-stadt-und-ortskerne/krefeld/",
+        "https://kunstmuseenkrefeld.de/de/Museum/Kaiser-Wilhelm-Museum"
+      ],
+      "editorial_notes": "Krefeld je samostatné město na Dolním Rýně, známé jako Seidenstadt. Mennonitští řemeslníci a obchodníci založili v 17. století hedvábnickou tradici; průmysl v 18. století podporoval Fridrich Veliký. Kaiser Wilhelm Museum bylo otevřeno roku 1897. Haus Lange a Haus Esters navrhl Ludwig Mies van der Rohe pro textilní průmyslníky Hermanna Langeho a Josefa Esterse v letech 1927–1928; Deutsches Textilmuseum v historické čtvrti Linn spravuje přibližně 30 000 textilních předmětů. Linn je součástí Krefeldu od roku 1901; vodní hrad má počátky ve 12. století, roku 1702 byl zničen a po převzetí městem v roce 1924 se začalo s obnovou. Reprezentativní mapový bod: centrum u Kaiser Wilhelm Museum/Karlsplatz 51.3369,6.5619, zoom 16. Hero fotografie Kaiser Wilhelm Museum; foto kredit Kunstmuseen Krefeld."
     }
   ],
-  "version": 1439
+  "version": 1440
 }
