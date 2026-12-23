@@ -1874,7 +1874,7 @@ První společně potvrzené destinace v pořadí výroby:
 1867. Kirn – největší další město Landkreis Bad Kreuznach, historické centrum v údolí Nahe s hradem Kyrburg a vinařskou tradicí — HOTOVO
 1868. Meisenheim – druhé největší další město Landkreis Bad Kreuznach, zachovalé historické město s hrázděnými domy a středověkým půdorysem — PSČ
 1869. Wittlich – Kreisstadt Landkreis Bernkastel-Wittlich, historické centrum v oblasti Mosely s tržištěm, kostely a vinařskou krajinou — HOTOVO
-1870. Bernkastel-Kues – největší další město Landkreis Bernkastel-Wittlich, známé hrázděným starým městem, vinařstvím a polohou na Mosele
+1870. Bernkastel-Kues – největší další město Landkreis Bernkastel-Wittlich, známé hrázděným starým městem, vinařstvím a polohou na Mosele — HOTOVO
 1871. Traben-Trarbach – druhé největší další město Landkreis Bernkastel-Wittlich, secesní architekturou, historickými vinnými sklepy a malebnou polohou na Mosele — PSČ
 1872. Birkenfeld – Kreisstadt Landkreis Birkenfeld, historické správní centrum na horní Nahe s hradem a starým městem
 1873. Idar-Oberstein – největší město Landkreis Birkenfeld, proslulé tradicí drahokamů, muzeem minerálů a hradem Oberstein
