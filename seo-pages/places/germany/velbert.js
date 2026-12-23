@@ -7,7 +7,7 @@ const CENTER={lat:'51.3354',lon:'7.0430',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/2019-07-15-Neviges-5.jpg","filePage":"https://commons.wikimedia.org/wiki/File:2019-07-15-Neviges-5.jpg","author":"Gunnar Klack","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
-const COUNTRY_PATH='/places/germany'='/places/germany/nordrhein-westfalen'
+const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
