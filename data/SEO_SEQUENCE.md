@@ -1907,7 +1907,7 @@ První společně potvrzené destinace v pořadí výroby:
 1900. Mayen – druhé největší město Landkreis Mayen-Koblenz, historické centrum s hradem Genovevaburg, tržištěm a tradicí výroby čedičových kamenů — PSČ
 1901. Bendorf – třetí největší město Landkreis Mayen-Koblenz, historické město na Rýně známé zámkem Sayn, zámeckým parkem a průmyslovou tradicí — PSČ
 1902. Neuwied – Kreisstadt Landkreis Neuwied, velké město na Rýně známé jako Deichstadt, s historickým centrem, nábřežím a významnou průmyslovou i regionální funkcí — HOTOVO
-1903. Asbach – nejlidnatější obec Landkreis Neuwied po Kreisstadt, regionální centrum severního Westerwaldu s historickým jádrem a správní funkcí Verbandsgemeinde
+1903. Asbach – nejlidnatější obec Landkreis Neuwied po Kreisstadt, regionální centrum severního Westerwaldu s historickým jádrem a správní funkcí Verbandsgemeinde — HOTOVO
 1904. Neustadt (Wied) – druhá nejlidnatější obec Landkreis Neuwied po Kreisstadt, rozptýlené regionální centrum v údolí Wied s okolní přírodou Westerwaldu
 1905. Simmern/Hunsrück – Kreisstadt Rhein-Hunsrück-Kreis, historické správní centrum Hunsrücku s historickým jádrem, tržištěm a regionální funkcí
 1906. Boppard – největší město Rhein-Hunsrück-Kreis, historické město na Rýně s promenádou, římskými památkami a polohou v údolí Horního středního Rýna
