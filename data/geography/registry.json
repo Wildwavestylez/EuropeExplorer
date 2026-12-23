@@ -39152,7 +39152,7 @@
       "source_file": "seo-pages/places/germany/gruenstadt.js",
       "coordinates": {
         "lat": 49.56621,
-        "lon": 8.16320
+        "lon": 8.1632
       },
       "parent_id": null,
       "discovery_scope": "global",
@@ -66200,6 +66200,58 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-bad-kreuznach",
+      "name": "Bad Kreuznach",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-kreuznach",
+      "source_file": "seo-pages/places/germany/bad-kreuznach.js",
+      "coordinates": {
+        "lat": 49.8452,
+        "lon": 7.8579
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Kreuznach",
+        "de": "Bad Kreuznach",
+        "en": "Bad Kreuznach",
+        "es": "Bad Kreuznach",
+        "fr": "Bad Kreuznach",
+        "it": "Bad Kreuznach",
+        "nl": "Bad Kreuznach"
+      },
+      "aliases": [
+        "Kreuznach",
+        "Bad Kreuznach an der Nahe"
+      ],
+      "sources": [
+        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/bad-kreuznach-kurz-und-buendig/",
+        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/kreuznacher-neustadt-historischer-stadtkern/",
+        "https://www.rheinhessen.de/staedte-entdecken/bad-kreuznach",
+        "https://www.kreis-badkreuznach.de/landkreis/leader-tourismus/sehenswertes-im-landkreis/"
+      ],
+      "official_sources": [
+        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/bad-kreuznach-kurz-und-buendig/",
+        "https://www.bad-kreuznach.de/buergerservice/tourismus-kultur-sport/stadtportraet/kreuznacher-neustadt-historischer-stadtkern/"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Bad Kreuznach; Nahebrücke mit Brückenhäusern, historische Neustadt, Kurtradition und Salinental. Rotenfels sowie Bad Münster am Stein-Ebernburg als nahegelegene landschaftliche Highlights. Hero image Brueckenhaeuser Kreuznach 1.jpg by Axolotl Nr. 733, CC BY-SA 3.0.",
+      "editorial_summary": "Bad Kreuznach ist eine traditionsreiche Kurstadt an der Nahe, bekannt für ihre historischen Brückenhäuser, die Neustadt, Gradierwerke im Salinental und das römische Erbe."
     }
   ],
   "version": 1367
