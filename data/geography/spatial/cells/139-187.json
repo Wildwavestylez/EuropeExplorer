@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-kaiserslautern",
+      "name": "Kaiserslautern",
+      "route": "/places/germany/kaiserslautern",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.44472,
+        "lon": 7.77083
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kaiserslautern",
+        "de": "Kaiserslautern",
+        "en": "Kaiserslautern",
+        "es": "Kaiserslautern",
+        "fr": "Kaiserslautern",
+        "it": "Kaiserslautern",
+        "nl": "Kaiserslautern"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-kirn",
       "name": "Kirn",
       "route": "/places/germany/kirn",
