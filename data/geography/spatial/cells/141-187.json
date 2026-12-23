@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-velbert",
+      "name": "Velbert",
+      "route": "/places/germany/velbert",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3354,
+        "lon": 7.043
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Velbert",
+        "de": "Velbert",
+        "en": "Velbert",
+        "es": "Velbert",
+        "fr": "Velbert",
+        "it": "Velbert",
+        "nl": "Velbert"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-wermelskirchen",
       "name": "Wermelskirchen",
       "route": "/places/germany/wermelskirchen",

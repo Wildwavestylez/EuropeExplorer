@@ -8,6 +8,68 @@
   },
   "destinations": [
     {
+      "id": "de-dormagen",
+      "name": "Dormagen",
+      "route": "/places/germany/dormagen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.094,
+        "lon": 6.84
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dormagen",
+        "de": "Dormagen",
+        "en": "Dormagen",
+        "es": "Dormagen",
+        "fr": "Dormagen",
+        "it": "Dormagen",
+        "nl": "Dormagen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-dusseldorf",
+      "name": "Düsseldorf",
+      "route": "/places/germany/duesseldorf",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2256,
+        "lon": 6.7735
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Düsseldorf",
+        "de": "Düsseldorf",
+        "en": "Düsseldorf",
+        "es": "Düsseldorf",
+        "fr": "Düsseldorf",
+        "it": "Düsseldorf",
+        "nl": "Düsseldorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-erkelenz",
       "name": "Erkelenz",
       "route": "/places/germany/erkelenz",
@@ -189,6 +251,161 @@
         "fr": "Mettmann",
         "it": "Mettmann",
         "nl": "Mettmann"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-moers",
+      "name": "Moers",
+      "route": "/places/germany/moers",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4499,
+        "lon": 6.6247
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moers",
+        "de": "Moers",
+        "en": "Moers",
+        "es": "Moers",
+        "fr": "Moers",
+        "it": "Moers",
+        "nl": "Moers"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-neuss",
+      "name": "Neuss",
+      "route": "/places/germany/neuss",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.199,
+        "lon": 6.6932
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neuss",
+        "de": "Neuss",
+        "en": "Neuss",
+        "es": "Neuss",
+        "fr": "Neuss",
+        "it": "Neuss",
+        "nl": "Neuss"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-viersen",
+      "name": "Viersen",
+      "route": "/places/germany/viersen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.25986,
+        "lon": 6.38778
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Viersen",
+        "de": "Viersen",
+        "en": "Viersen",
+        "es": "Viersen",
+        "fr": "Viersen",
+        "it": "Viersen",
+        "nl": "Viersen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wesel",
+      "name": "Wesel",
+      "route": "/places/germany/wesel",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.65769,
+        "lon": 6.617087
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wesel",
+        "de": "Wesel",
+        "en": "Wesel",
+        "es": "Wesel",
+        "fr": "Wesel",
+        "it": "Wesel",
+        "nl": "Wesel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-willich",
+      "name": "Willich",
+      "route": "/places/germany/willich",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2487,
+        "lon": 6.4787
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Willich",
+        "de": "Willich",
+        "en": "Willich",
+        "es": "Willich",
+        "fr": "Willich",
+        "it": "Willich",
+        "nl": "Willich"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
