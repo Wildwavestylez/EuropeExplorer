@@ -1,5 +1,5 @@
 {
-  "registry_version": 1441,
+  "registry_version": 1442,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70375,7 +70375,60 @@
         "https://commons.wikimedia.org/wiki/File:Pano_remigiusplatz.jpg"
       ],
       "editorial_notes": "Viersen is a tier-2 city landing page in Kreis Viersen, North Rhine-Westphalia, with a global discovery scope. Today's city was formed in 1970 by joining Alt-Viersen, Dülken, Süchteln and Boisheim; it became Kreis seat in 1975. Historic identity is expressed by St. Remigius, whose foundations trace to an early church before 843 and whose older remains can be seen through a floor glass panel; Dülken retains old lanes, remnants of town wall and Gefangenenturm, and the Narrenmühle carnival museum. The Städtische Galerie im Park is in a classical villa and a sculpture park complements it; Maas-Schwalm-Nette nature park provides green surroundings. Representative map center: Remigiusplatz/St. Remigius, 51.25986, 6.38778, zoom 16. Hero photo Pano remigiusplatz.jpg by Frokor, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Viersen https://wm-viersen.de/stadt-viersen/ ; EVR city page https://evr-viersen.de/die-stadt/die-stadt-viersen ; St. Remigius parish https://st-remigius.de/pfarre/st-remigius ; Niederrhein tourism https://www.niederrhein-tourismus.de/attraktion/die-historische-meile-duelken-2656c584b3 ; Heimatverein https://heimatverein-viersen.de/was-fur-viersen-spricht/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Pano_remigiusplatz.jpg."
+    },
+    {
+        "id": "de-willich",
+        "name": "Willich",
+        "country_code": "DE",
+        "type": "city",
+        "significance_tier": "tier_2",
+        "record_status": "active",
+        "publication_status": "source_implemented",
+        "deployment_verified": false,
+        "indexing_status": "unknown",
+        "route": "/places/germany/willich",
+        "source_file": "seo-pages/places/germany/willich.js",
+        "coordinates": {
+            "lat": 51.2487,
+            "lon": 6.4787
+        },
+        "parent_id": null,
+        "discovery_scope": "global",
+        "supported_languages": [
+            "cs",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "it",
+            "nl"
+        ],
+        "localized_names": {
+            "cs": "Willich",
+            "de": "Willich",
+            "en": "Willich",
+            "es": "Willich",
+            "fr": "Willich",
+            "it": "Willich",
+            "nl": "Willich"
+        },
+        "aliases": [
+            "Willich",
+            "Alt-Willich",
+            "Willich-Neersen",
+            "Willich, Nordrhein-Westfalen",
+            "Willich, Germany"
+        ],
+        "sources": [
+            "https://www.stadt-willich.de/leben-willich/ueber-willich/schloss-neersen",
+            "https://www.niederrhein-tourismus.de/attraktion/schloss-neersen-8c6e56999f",
+            "https://eva-lorenz-umweltstation.de/ueber-uns/schlosspark-neersen/",
+            "https://www.archive.nrw.de/stadtarchiv-willich",
+            "https://www.niederrheinroute.de/ortsinformationen/willich.html",
+            "https://commons.wikimedia.org/wiki/File:Willich,_Neersen,_Schloss,_2025-03_CN-01.jpg"
+        ],
+        "editorial_notes": "Willich is a tier-2 city in Kreis Viersen, North Rhine-Westphalia, on the left Lower Rhine near Krefeld, Mönchengladbach and Düsseldorf. It formed around 1970 by joining Willich, Anrath, Schiefbahn and Neersen. Willich is first recorded as Wylike in 1137; Anrath is documented as an independent parish in 1010. Neersen Castle originated as a Romanesque moated fortress, was transformed into a representative residence in the 17th century, damaged by fire in 1859, and restored after the city acquired it in 1970; today it serves as town hall and cultural venue. Schlosspark includes sculpture displays, outdoor events, the Eva-Lorenz environmental station and nature discovery areas. Alt-Willich's centre is around Marktplatz and St. Katharina church; Anrath and Schiefbahn retain distinct historic cores. Representative map centre is Neersen Castle at 51.2487,6.4787, zoom 16. Hero photo Willich, Neersen, Schloss, 2025-03 CN-01.jpg by Steffen Schmitz (Carschten), Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Willich, Niederrhein Tourism, Eva-Lorenz Umweltstation, Archive NRW, Niederrheinroute and Wikimedia Commons."
     }
   ],
-  "version": 1437
+  "version": 1438
 }
