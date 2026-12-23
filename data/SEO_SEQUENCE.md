@@ -1966,7 +1966,7 @@ První společně potvrzené destinace v pořadí výroby:
 1957. Kleve – Kreisstadt Kreis Kleve, historické centrum Dolního Rýna s hradem Schwanenburg, gotickým kostelem sv. Marie a významnou regionální funkcí u nizozemské hranice — HOTOVO
 1958. Goch – jedno z největších měst Kreis Kleve po Kreisstadt, historické centrum s kostelem sv. Marie Magdalény, městskými hradbami a polohou v dolnorýnské krajině — HOTOVO
 1959. Mettmann – Kreisstadt Kreis Mettmann, historické centrum s tržištěm, Neanderthal Museum v blízkém údolí Neander a polohou mezi Düsseldorfem a Wuppertalem — HOTOVO
-1960. Velbert – největší město Kreis Mettmann, průmyslové centrum známé výrobou zámků a bezpečnostní techniky, s muzeem Deutsches Schloss- und Beschlägemuseum a historickými čtvrtěmi
+1960. Velbert – největší město Kreis Mettmann, průmyslové centrum známé výrobou zámků a bezpečnostní techniky, s muzeem Deutsches Schloss- und Beschlägemuseum a historickými čtvrtěmi — HOTOVO
 1961. Neuss – Kreisstadt Rhein-Kreis Neuss, jedno z nejstarších německých měst s římským dědictvím, bazilikou sv. Quirina, historickým centrem a polohou na Rýně
 1962. Dormagen – jedno z největších měst Rhein-Kreis Neuss, historické centrum s římským dědictvím v městské části Zons, zachovalými hradbami a polohou na Rýně
 1963. Viersen – Kreisstadt Kreis Viersen, historické a kulturní centrum s městskými parky, místními muzei a tradicí výroby textilu
