@@ -1,5 +1,5 @@
 {
-  "registry_version": 1377,
+  "registry_version": 1378,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -65204,6 +65204,57 @@
         "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Saarschleife.jpg"
       ],
       "editorial_notes": "Německá spolková země v jihozápadní části Německa, sousedí s Francií a Lucemburskem; nejmenší německá země podle rozlohy. Saarland má složitou francouzsko-německou politickou historii, po druhé světové válce zvláštní status a začlenění do SRN v roce 1957. Völklinger Hütte je zachovalý železářský komplex z vrcholu průmyslové éry, první průmyslová památka UNESCO, zapsána 1994. Přírodní ikonou je Saarschleife u Mettlachu, výhled z Cloef a Baumwipfelpfad; lesy, Saar-Hunsrück-Steig, Bostalsee, římská Villa Borg. Mapový bod 49.5077,6.5421 u Saarschleife, zoom 9 jako široký regionální pohled. Hlavní foto: Aerial image of the Saarschleife.jpg, autor Carsten Steger, Wikimedia Commons, CC BY-SA 4.0, licenční stránka https://creativecommons.org/licenses/by-sa/4.0/. Sources: Saarland official tourism, Germany Travel, Deutsche UNESCO-Kommission, Urlaub Saarland."
+    },
+    {
+      "id": "de-wadern",
+      "name": "Wadern",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wadern",
+      "source_file": "seo-pages/places/germany/wadern.js",
+      "coordinates": {
+        "lat": 49.54102,
+        "lon": 6.88893
+      },
+      "parent_id": "de-saarland",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wadern",
+        "de": "Wadern",
+        "en": "Wadern",
+        "es": "Wadern",
+        "fr": "Wadern",
+        "it": "Wadern",
+        "nl": "Wadern"
+      },
+      "aliases": [
+        "Wadern, Saarland, Germany",
+        "Wadern, Saarland, Deutschland",
+        "Wadern, Merzig-Wadern"
+      ],
+      "sources": [
+        "https://ssl.wadern.de/service-rathaus/unsere-stadt/stadtgeschichte",
+        "https://ssl.wadern.de/wadern",
+        "https://www.burgdagstuhl.de/ruins-of-dagstuhl",
+        "https://www.schlossdagstuhl.de/",
+        "https://www.stadtmuseum-wadern.de/museumsgeschichte",
+        "https://commons.wikimedia.org/wiki/File:Burg_Dagstuhl_Saarland_bei_Wadern.JPG"
+      ],
+      "editorial_notes": "Wadern, město v Landkreis Merzig-Wadern na úpatí Schwarzwälder Hochwald v přírodním parku Saar-Hunsrück. První písemná zmínka o Wadern kolem roku 950; regionální osídlení sahá ke keltským Treverům, Římanům a Frankům. Hlavní historickou dominantou je Burgruine Dagstuhl, založená kolem 1270 rytířem Boemundem von Saarbrücken, písemně poprvé zmíněná 1290; horská pevnost s předhradím, příkopy, valy a bastiony má přes 300 m. Pod ní nechal hrabě Joseph Anton von Öttingen-Sötern v letech 1760–1762 vybudovat barokní Schloss Dagstuhl, dnes mezinárodní centrum informatiky; návštěvníkům je přístupná kaple a zahrada, ne celé výzkumné sídlo. V roce 1764 získalo Wadern tržiště a tržní právo, městská práva až 1978. Öttinger Schlösschen sloužilo jako městské muzeum; dočasný muzeální prostor je nyní v Posthaus Klauck, sousedící s Allerheiligenkirche. Další výletní body: Noswendeler See, Hochwaldalm Wadrill, Schloss Münchweiler, pěší a cyklistické trasy. Mapový bod reprezentativního centra Wadern 49.54102,6.88893, zoom 15. Hero: Burg Dagstuhl Saarland bei Wadern.JPG, L.Sieht, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Wadern official history and community profile, Burgruine Dagstuhl official, Schloss Dagstuhl official, Stadtmuseum Wadern, Wikimedia Commons."
     }
   ],
   "version": 1365
