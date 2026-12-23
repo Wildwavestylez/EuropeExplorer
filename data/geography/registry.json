@@ -1,5 +1,5 @@
 {
-  "registry_version": 1412,
+  "registry_version": 1413,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68331,7 +68331,59 @@
         "https://commons.wikimedia.org/wiki/File:LaurentiusKircheContwig.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Contwig, Landkreis Südwestpfalz, Rheinland-Pfalz, globální discovery scope. První zmínka 1237 jako Kuntwich v regestech kláštera Hornbach. Místní tradice kamenictví trvala více než 300 let; Steinhauerweg má cca 16 km, vede přes kamenné detaily, kostely, červený pískovec, vyhlídky směrem k Vogézám a Schwarzbachtal. Protestantský kostel s románskou věží a pozdně gotickým chórem, loď 18. století; St. Laurentius postaven 1906. Contwig zahrnuje Stambach, Verbandsgemeinde Zweibrücken-Land. Centrum 49.2558, 7.3745, zoom 16. Hero fotografie St. Laurentius: Ramessos, Wikimedia Commons, public domain. Zdroje obecní web, pfalz.de, Wikimedia Commons."
+    },
+    {
+      "id": "de-dahn",
+      "name": "Dahn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dahn",
+      "source_file": "seo-pages/places/germany/dahn.js",
+      "coordinates": {
+        "lat": 49.1508,
+        "lon": 7.7797
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dahn",
+        "de": "Dahn",
+        "en": "Dahn",
+        "es": "Dahn",
+        "fr": "Dahn",
+        "it": "Dahn",
+        "nl": "Dahn"
+      },
+      "aliases": [
+        "Dahn",
+        "Dahn, Rheinland-Pfalz",
+        "Dahn, Südwestpfalz",
+        "Dahner Felsenland"
+      ],
+      "sources": [
+        "https://www.dahner-felsenland.net/vg_dahner_felsenland//Ortsgemeinden/Stadt%20Dahn/",
+        "https://dahn.de/",
+        "https://www.pfalz.de/touren/dahner-rundwanderweg/tour.html",
+        "https://www.burgenlandschaft-pfalz.de/weitere-monumente/dahner-burgen",
+        "https://www.rlp-tourismus.com/de/infosystem/infosystem/Burgenmassiv-Alt-Dahn-Grafendahn-Tanstein_Da/infosystem.html",
+        "https://commons.wikimedia.org/wiki/File:Jungfernsprung_in_Dahn_(Naturdenkmal).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Dahn v Landkreis Südwestpfalz, Rheinland-Pfalz, globální discovery scope. První písemná zmínka 1148 jako Thanne, historicky rytíři von Dahn; městská práva 1963, staatlich anerkannter Luftkurort 1973. Turistické centrum Dahner Felsenland ve Wasgau mezi Pfälzerwald a Nordvogesen, přírodní park/biosférická krajina. Jungfernsprung cca 70m vysoký skalní symbol nad městem. Hradní skupina Alt-Dahn, Grafendahn, Tanstein z 12.–13. století na pískovcovém skalním hřebeni, jedny z největších hradních komplexů Falce; ruiny Neudahn, dvojitá dělostřelecká věž ze 16. století. Dahner Rundwanderweg téměř 18.7–19 km, propojuje Hochstein, Alt-Dahn, Römerfelsen, Jungfernsprung, Neudahn, Moosbachtal a lesní údolí. Reprezentativní mapový bod 49.1508, 7.7797, zoom 16, městské centrum s orientací na Jungfernsprung. Hero foto Jungfernsprung in Dahn (Naturdenkmal).jpg, CatalpaSpirit, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální VG Dahner Felsenland, dahn.de, Pfalz.de, Burgenlandschaft Pfalz, RLP Tourismus, Wikimedia Commons."
     }
   ],
-  "version": 1397
+  "version": 1398
 }
