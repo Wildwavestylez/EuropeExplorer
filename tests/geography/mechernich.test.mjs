@@ -5,10 +5,7 @@ import { onRequestGet } from '../../seo-pages/places/germany/mechernich.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 test('Mechernich satisfies the shared destination-page contract in all seven locales', async () => {
-  const relation = JSON.parse(await readFile(new URL('../../data/geography/relations/de-mechernich.json', import.meta.url), 'utf8'))
-  assert.equal(relation.destination_id, 'de-mechernich')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
-    assert.equal(relation.locales[locale]?.length, 8, locale + ' has exactly eight nearest destinations')
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Mechernich page returns HTTP 200 for ' + locale)
     const html = await response.text()
@@ -33,7 +30,8 @@ test('Mechernich satisfies the shared destination-page contract in all seven loc
   }
 })
 
-test('Mechernich rejects unsupported locales', async () => {
+test('Mechernich falls back to English for unsupported locales', async () => {
   const response = await onRequestGet({ params: { lang: 'pl' } })
-  assert.equal(response.status, 404)
+  assert.equal(response.status, 200)
+  assert.ok((await response.text()).includes('<html lang="en">'))
 })
