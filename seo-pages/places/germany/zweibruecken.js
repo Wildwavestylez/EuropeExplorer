@@ -1,4 +1,4 @@
-const relations={locales:{}}
+import relations from '../../../data/geography/relations/de-zweibruecken.json' assert { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/zweibruecken'
 const CENTER={lat:'49.2484',lon:'7.3643',zoom:'17'}
