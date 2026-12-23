@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-alzey",
+      "name": "Alzey",
+      "route": "/places/germany/alzey",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7461,
+        "lon": 8.1152
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alzey",
+        "de": "Alzey",
+        "en": "Alzey",
+        "es": "Alzey",
+        "fr": "Alzey",
+        "it": "Alzey",
+        "nl": "Alzey"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bad-duerkheim",
       "name": "Bad Dürkheim",
       "route": "/places/germany/bad-duerkheim",
@@ -690,6 +721,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-osthofen",
+      "name": "Osthofen",
+      "route": "/places/germany/osthofen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.70205,
+        "lon": 8.31873
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Osthofen",
+        "de": "Osthofen",
+        "en": "Osthofen",
+        "es": "Osthofen",
+        "fr": "Osthofen",
+        "it": "Osthofen",
+        "nl": "Osthofen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-ruesselsheim-am-main",
       "name": "Rüsselsheim am Main",
       "route": "/places/germany/ruesselsheim-am-main",
@@ -840,6 +902,37 @@
         "fr": "Wörth am Rhein",
         "it": "Wörth am Rhein",
         "nl": "Wörth am Rhein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-worms",
+      "name": "Worms",
+      "route": "/places/germany/worms",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6329,
+        "lon": 8.3595
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Worms",
+        "de": "Worms",
+        "en": "Worms",
+        "es": "Worms",
+        "fr": "Worms",
+        "it": "Worms",
+        "nl": "Worms"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
