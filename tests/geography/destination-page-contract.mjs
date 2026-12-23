@@ -782,6 +782,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/taunusstein.js', slug: '/places/germany/taunusstein', name: 'Taunusstein', lat: '50.14993', lon: '8.15206', mapLat: '50.14993', mapLon: '8.15206', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'germany/osthofen.js', slug: '/places/germany/osthofen', name: 'Osthofen', lat: '49.70205', lon: '8.31873', mapLat: '49.70205', mapLon: '8.31873', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/frankenthal-pfalz.js', slug: '/places/germany/frankenthal-pfalz', name: 'Frankenthal (Pfalz)', lat: '49.5344', lon: '8.3536', mapLat: '49.5344', mapLon: '8.3536', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/alzey.js', slug: '/places/germany/alzey', name: 'Alzey', lat: '49.7461', lon: '8.1152', mapLat: '49.7461', mapLon: '8.1152', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 

@@ -1,5 +1,5 @@
 {
-  "registry_version": 1420,
+  "registry_version": 1421,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68871,7 +68871,59 @@
         "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Osthofen.jpeg"
       ],
       "editorial_notes": "Stadt im Landkreis Alzey-Worms und Verwaltungssitz der Verbandsgemeinde Wonnegau. Erste urkundliche Erwähnung 784 im Lorscher Codex als Ostova; fränkisch-merowingische Remigiuskapelle/bergkirchliche Ursprünge, Goldberg, historische Bergkirche mit romanischen und barocken Elementen und Katharinenkapelle. Ortskern mit Fachwerk, historischem Rathaus, Kleine Kirche, alten Mühlen am Seebach und Schill-Mälzerei. Weinbauort im Wonnegau; RheinTerrassenWeg, Weinbergstürme und Miniaturburg Leckzapfen. 1933–1934 befand sich in einer stillgelegten Papierfabrik ein frühes NS-Konzentrationslager; heutige Gedenkstätte NS-Dokumentationszentrum Rheinland-Pfalz. Repräsentativer Map-Punkt Bergkirche/Altstadt 49.70205,8.31873, zoom 17. Hero photo Blick über Osthofen.jpeg, Peter Schill, Wikimedia Commons, CC BY-SA 3.0 DE. Quellen: Stadt Osthofen, Rheinhessen Touristik, Gedenkstätte KZ Osthofen, Wikimedia Commons."
+    },
+    {
+      "id": "de-frankenthal-pfalz",
+      "name": "Frankenthal (Pfalz)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/frankenthal-pfalz",
+      "source_file": "seo-pages/places/germany/frankenthal-pfalz.js",
+      "coordinates": {
+        "lat": 49.5344,
+        "lon": 8.3536
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankenthal (Pfalz)",
+        "de": "Frankenthal (Pfalz)",
+        "en": "Frankenthal (Palatinate)",
+        "es": "Frankenthal (Palatinado)",
+        "fr": "Frankenthal (Palatinat)",
+        "it": "Frankenthal (Palatinato)",
+        "nl": "Frankenthal (Palts)"
+      },
+      "aliases": [
+        "Frankenthal (Pfalz)",
+        "Frankenthal",
+        "Frankenthal, Germany",
+        "Frankenthal, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/stadtportraet/die-stadt/",
+        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/stadtportraet/stadtgeschichte/",
+        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/stadtportraet/tourismus/sehenswertes/5-kirche-st-dreifaltigkeit/",
+        "https://www.frankenthal.de/stadt-frankenthal/de/kultur/kulturhaeuser/erkenbert-museum/",
+        "https://www.rlp-tourismus.com/en/infosystem/wormser-tor/poi.html",
+        "https://commons.wikimedia.org/wiki/File:Frankenthal_(Pfalz)_Dreifaltigkeitskirche.JPG"
+      ],
+      "editorial_notes": "Kreisfreie Stadt in Rheinland-Pfalz, Nordosten der Pfalz, Metropolregion Rhein-Neckar. Frühmittelalterliche Siedlung Franconodale im Lorscher Codex 772; Augustiner-Chorherrenstift St. Maria Magdalena gegründet 1119, aufgehoben 1562, danach Aufnahme niederländischer Glaubensflüchtlinge. Stadtrechte 1577 durch Pfalzgraf Johann Casimir; im 18. Jahrhundert Kurpfälzer Stadt, Manufakturen und Porzellan unter Kurfürst Carl Theodor, Frankenthaler Malerschule mit flämisch-niederländischen Künstlern. Barocke Wormser Tor (1770–1772) und Speyerer Tor (1772/73), Dreifaltigkeitskirche 1709–1732, klassizistische Zwölf-Apostel-Kirche, Erkenbertruine mit romanischem Portal und Frankenthaler Bibel von 1148. Stadtzentrum im Zweiten Weltkrieg nahezu vollständig zerstört. Repräsentativer Map-Punkt Rathausplatz/Dreifaltigkeitskirche 49.5344,8.3536, zoom 17. Hero photo Frankenthal (Pfalz) Dreifaltigkeitskirche.JPG, Kvikk, Wikimedia Commons, CC BY-SA 3.0. Quellen Stadt Frankenthal, Rheinland-Pfalz Tourismus, Wikimedia Commons."
     }
   ],
-  "version": 1401
+  "version": 1402
 }
