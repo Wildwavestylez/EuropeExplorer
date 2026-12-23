@@ -1979,7 +1979,7 @@ První společně potvrzené destinace v pořadí výroby:
 1970. Krefeld — HOTOVO
 1971. Mönchengladbach — HOTOVO
 1972. Mülheim an der Ruhr — HOTOVO
-1973. Oberhausen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, průmyslové dědictví s Gasometrem, významným kulturním centrem a rozsáhlým nákupním i volnočasovým areálem
+1973. Oberhausen – samostatné město (kreisfreie Stadt) v oblasti Ruhr, průmyslové dědictví s Gasometrem, významným kulturním centrem a rozsáhlým nákupním i volnočasovým areálem — HOTOVO
 1974. Remscheid – samostatné město (kreisfreie Stadt) v Bergisches Land, tradiční centrum nástrojářství a kovoprůmyslu s Deutsches Werkzeugmuseum a okolními lesnatými kopci
 1975. Solingen – samostatné město (kreisfreie Stadt), proslulé výrobou nožů a příborů, s muzeem Deutsches Klingenmuseum, hradem Schloss Burg a historickou průmyslovou krajinou
 1976. Wuppertal – samostatné město (kreisfreie Stadt) v Bergisches Land, známé visutou dráhou Schwebebahn, muzeem Von der Heydt, údolím řeky Wupper a industriální architekturou
