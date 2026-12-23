@@ -1,0 +1,42 @@
+{
+  "cell_id": "141-190",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "de-eschwege",
+      "name": "Eschwege",
+      "route": "/places/germany/eschwege",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.1881,
+        "lon": 10.0539
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eschwege",
+        "de": "Eschwege",
+        "en": "Eschwege",
+        "es": "Eschwege",
+        "fr": "Eschwege",
+        "it": "Eschwege",
+        "nl": "Eschwege"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
