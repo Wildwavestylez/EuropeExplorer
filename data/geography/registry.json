@@ -1,5 +1,5 @@
 {
-  "registry_version": 1417,
+  "registry_version": 1418,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68626,6 +68626,48 @@
         "https://commons.wikimedia.org/wiki/File:Gerolstein_90.jpg"
       ],
       "editorial_notes": "Stadt im Landkreis Vulkaneifel und Zentrum im Kylltal, bekannt für Mineralquellen/Gerolsteiner Wasser sowie die markanten Gerolsteiner Dolomiten mit Munterley, Hustley, Drohende Ley, Große Kanzel und Auberg. Felsformationen entstanden aus Riffen eines subtropischen Meeres vor rund 380 Mio. Jahren; Gebiet ca. 102 ha Naturschutzgebiet seit 1990. Munterley/Buchenlochhöhle mit Funden früher Besiedlung und Steinzeit. Erlöserkirche wurde auf Initiative Wilhelms II. 1911–1913 gebaut, mit Millionen Goldmosaiken; bei Ausschachtung römische Villa-Fundamente entdeckt. Repräsentativer Map-Punkt 50.2228, 6.6597 im Ortszentrum/Brunnenplatz, Zoom 16. Hero-Foto Gerolstein 90.jpg, Thomas Hummel, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Gerolstein, Gerolsteiner Land, Natur- und Geopark Vulkaneifel, Stadtarchiv Gerolstein und Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
+    },
+    {
+      "id": "de-montabaur",
+      "name": "Montabaur",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/montabaur",
+      "source_file": "seo-pages/places/germany/montabaur.js",
+      "coordinates": {
+        "lat": 50.439,
+        "lon": 7.827
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montabaur",
+        "de": "Montabaur",
+        "en": "Montabaur",
+        "es": "Montabaur",
+        "fr": "Montabaur",
+        "it": "Montabaur",
+        "nl": "Montabaur"
+      },
+      "aliases": [
+        "Montabaur",
+        "Montabaur, Westerwald"
+      ],
+      "description": "Kreisstadt des Westerwaldkreises mit gelbem Barockschloss, historischer Fachwerkaltstadt und regionaler Verkehrsbedeutung. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     }
   ],
   "version": 1399
