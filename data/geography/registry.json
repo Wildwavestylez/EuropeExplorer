@@ -69717,6 +69717,36 @@
       "editorial_summary": "Historické bergské město znovu vystavěné po požáru roku 1758, s tržištěm, kostelní věží, hrázděnými domy a zeleným údolím Eifgen.",
       "source_notes": "Město Wermelskirchen: Stadtgeschichte, Sehenswürdigkeiten, Zahlen-Daten-Fakten a Wandern; Naturpark Bergisches Land: Historische Ortsansicht; fotografie Markt 15 od DiAuras, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
-    }  ],
-  "version": 1432
+    }  ,{
+      "id": "de-siegburg",
+      "name": "Siegburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/siegburg",
+      "source_file": "seo-pages/places/germany/siegburg.js",
+      "coordinates": {"lat": 50.8009, "lon": 7.2075},
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {"cs":"Siegburg","de":"Siegburg","en":"Siegburg","es":"Siegburg","fr":"Siegburg","it":"Siegburg","nl":"Siegburg"},
+      "aliases": ["Siegburg", "Siegburg, Nordrhein-Westfalen", "Siegburg, Germany"],
+      "sources": [
+        "https://siegburg.de/stadtleben-aktuelles/stadtportraet/",
+        "https://siegburg.de/strukturierte-daten/orte/sehenswuerdigkeiten/abtei-michaelsberg/",
+        "https://tourismus-siegburg.de/sehenswertes-geschichtliches/sehenswertes/",
+        "https://naturregion-sieg.de/flussregion/unsere-orte/siegburg",
+        "https://commons.wikimedia.org/wiki/File:Siegburg_Abtei_von_SO.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Rhein-Sieg-Kreis mezi Kolínem a Bonnem, na Sieg a Agger; opatství na Michaelsbergu založil kolínský arcibiskup Anno II. roku 1064 a stalo se základem městského rozvoje. Siegburg proslula keramickou výrobou a historickým tržištěm, kolem něhož leží St. Servatius s významným středověkým pokladem a Stadtmuseum, rodný dům skladatele Engelberta Humperdincka. Michaelsberg s bývalým benediktinským klášterem, dnes využívaným KSI a karmelitány, tvoří výraznou dominantu. Okolí nabízí Siegaue, Siegsteig, cyklotrasu podél Sieg a Wahnbachtalsperre. Reprezentativní bod 50.8009,7.2075, mapový zoom 15 pro centrum a Michaelsberg.",
+      "editorial_summary": "Historické město na Sieg s opatstvím Michaelsberg, slavnou keramickou tradicí, středověkým pokladem St. Servatius a živým centrem mezi Kolínem a Bonnem.",
+      "source_notes": "Stadt Siegburg Stadtporträt a Stadtgeschichte; Tourismusförderung Siegburg Sehenswürdigkeiten; Naturregion Sieg. Fotografie Siegburg Abtei von SO.jpg, Beckstet, Wikimedia Commons, CC BY-SA 3.0.",
+      "created_from": "city_landing_page"
+    }
+  ],
+  "version": 1433
 }
