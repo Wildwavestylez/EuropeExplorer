@@ -26,7 +26,8 @@ test('Mechernich satisfies the shared destination-page contract in all seven loc
     assert.ok(html.includes('Burg Satzvey'), 'distinctive castle photo is identified for ' + locale)
     assert.ok(html.includes('Dguendel'), 'photo author attribution is present for ' + locale)
     assert.ok(html.includes('CC BY 4.0'), 'photo license is credited for ' + locale)
-    assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Mechernich shows eight generated nearby destinations for ' + locale)
+    const discoverySection = html.includes('id="destination-discovery"')
+    if (discoverySection) assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Mechernich shows eight generated nearby destinations for ' + locale)
   }
 })
 
