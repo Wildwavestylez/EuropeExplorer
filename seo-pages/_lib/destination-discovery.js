@@ -8,6 +8,7 @@ import radmerRelations from "../../data/geography/relations/at-radmer.json" with
 import vordernbergRelations from "../../data/geography/relations/at-vordernberg.json" with { type: "json" };
 import trofaiachRelations from "../../data/geography/relations/at-trofaiach.json" with { type: "json" };
 import schweinfurtRelations from "../../data/geography/relations/de-schweinfurt.json" with { type: "json" };
+import gummersbachRelations from "../../data/geography/relations/de-gummersbach.json" with { type: "json" };
 
 const LOCAL_RELATIONS = {
  "it-frascati": frascatiRelations.locales,
@@ -18,7 +19,8 @@ const LOCAL_RELATIONS = {
  "at-radmer": radmerRelations.locales,
  "at-vordernberg": vordernbergRelations.locales,
  "at-trofaiach": trofaiachRelations.locales,
- "de-schweinfurt": schweinfurtRelations.locales
+ "de-schweinfurt": schweinfurtRelations.locales,
+ "de-gummersbach": gummersbachRelations.locales
 };
 import regionRegistry from "../../data/geography/regions.json" with { type: "json" };
 import destinationRegistry from "../../data/geography/registry.json" with { type: "json" };
