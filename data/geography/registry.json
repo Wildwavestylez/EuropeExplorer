@@ -1,5 +1,5 @@
 {
-  "registry_version": 1431,
+  "registry_version": 1432,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -41038,6 +41038,59 @@
       "editorial_notes": "Historická alpská městská destinace v jihovýchodním Bavorsku pod masivem Watzmann, centrum oblasti Berchtesgadener Land. Augustiniánské klášterní kanonie založeno kolem 1102; z ní vznikla knížecí proboštství, které bylo samostatným církevním územím do sekularizace 1803. Místní historie úzce spjata s těžbou soli; Berchtesgaden definitivně připojeno k Bavorsku 1810. Historické centrum kolem kolegiátního kostela a bývalé rezidence; poblíž Königssee a Nationalpark Berchtesgaden. Reprezentativní mapový bod 47.6324,13.0019 zoom 16. Hero fotografie Berchtesgaden-Panorama.jpg, Bernd Thaller, Wikimedia Commons, licenční údaje ověřit na souborové stránce. Zdroje: Markt Berchtesgaden Ortsgeschichte, Berchtesgaden Tourismus, Wikimedia Commons."
     },
     {
+      "id": "de-bergheim",
+      "name": "Bergheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bergheim",
+      "source_file": "seo-pages/places/germany/bergheim.js",
+      "coordinates": {
+        "lat": 50.95274,
+        "lon": 6.6351
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bergheim",
+        "de": "Bergheim",
+        "en": "Bergheim",
+        "es": "Bergheim",
+        "fr": "Bergheim",
+        "it": "Bergheim",
+        "nl": "Bergheim"
+      },
+      "aliases": [
+        "Bergheim",
+        "Bergheim, Nordrhein-Westfalen",
+        "Bergheim, Germany"
+      ],
+      "sources": [
+        "https://city.bergheim.de/sehenswertes/aachener-tor",
+        "https://city.bergheim.de/sehenswertes/altstadt",
+        "https://city.bergheim.de/sehenswuerdigkeiten/schloesser-burgen/schloss-paffendorf",
+        "https://www.rhein-erft-tourismus.de/erlebnisregion/orte-in-der-region/bergheim",
+        "https://commons.wikimedia.org/wiki/File:Aachener_Tor_Bergheim,_NRW.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Rhein-Erft-Kreis, regionální centrum u Erftu. Historie osídlení u říčního přechodu a obchodní cesty Kolín–Cáchy; Bergheimerdorf a St. Remigius, město kolem 1300, Aachener Tor z počátku 14. století, historické centrum a opevnění. Zámek Paffendorf, renesanční vodní zámek 1531–1546, park 7,5 ha s mammutovci a ginky. Rheinisches Revier: těžba hnědého uhlí a současná rekultivace krajiny, cyklotrasy a rekreační plochy.",
+      "editorial_summary": "Město na Erftu, kde středověké obchodní centrum, Aachener Tor a zámek Paffendorf potkávají proměněnou krajinu rýnské hnědouhelné oblasti.",
+      "source_notes": "Městský oficiální portál a Rhein-Erft Tourismus; ověřené historické údaje a fotografická licence Wikimedia Commons.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "de-bernkastel-kues",
       "name": "Bernkastel-Kues",
       "country_code": "DE",
@@ -58419,6 +58472,54 @@
       "editorial_notes": "Kreisstadt und Stadt mit Sonderstatus im Lahn-Dill-Kreis, historische Stadt an der Lahn. Kernstadt mit mittelalterlicher Altstadt, Fachwerk, Alte Lahnbrücke (historisch über 700 Jahre, Brücke als wichtiger Handelsweg), Dom Unserer Lieben Frau: gotischer Neubau ab ca. 1230, aufgrund Geldmangels unvollendet, Stile von Romanik bis Barock; simultane Nutzung durch katholische und evangelische Gemeinde. Goethe wohnte im Sommer 1772 in Wetzlar; Begegnung mit Charlotte Buff und Geschichte Karl Wilhelm Jerusalems inspirierten Die Leiden des jungen Werthers. Optiktradition: Carl Kellner gründete Optisches Institut 1849, Ernst Leitz begründete 1869 Leitz-Werke; Oskar Barnack entwickelte 35mm-Kamera, Leica-Marke; Leica Camera AG zog 2014 in Leitz-Park zurück nach Wetzlar. Map center historical core/Alte Lahnbrücke and Dom: 50.5549,8.4988 zoom 16. Hero photo: Wetzlar Alte Lahnbrücke01 2013-05-18.jpg, KlausFoehl, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Wetzlar tourism pages, Hessen Tourismus, Leica Camera AG, Wikimedia Commons."
     },
     {
+      "id": "de-wiehl",
+      "name": "Wiehl",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wiehl",
+      "source_file": "seo-pages/places/germany/wiehl.js",
+      "coordinates": {
+        "lat": 50.9615,
+        "lon": 7.538
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wiehl",
+        "de": "Wiehl",
+        "en": "Wiehl",
+        "es": "Wiehl",
+        "fr": "Wiehl",
+        "it": "Wiehl",
+        "nl": "Wiehl"
+      },
+      "aliases": [
+        "Wiehl",
+        "Wiehl, Nordrhein-Westfalen",
+        "Wiehl, Germany"
+      ],
+      "sources": [
+        "https://www.wiehl.de/",
+        "https://www.naturparkbergischesland.de/poi/tropfsteinhoehle-wiehl",
+        "https://commons.wikimedia.org/wiki/File:Altstadt_Wiehl.JPG"
+      ],
+      "editorial_notes": "Město Oberbergischer Kreis v Oberbergisches Land; první písemná zmínka 1131 (Wila), historické centrum s evangelickým kostelem a hrázděnými domy, typické zelené okenice. Průmyslový rozvoj: Ohler Hammer od 1860, železnice 1897, BPW založena 1898; městská práva 1971. Wiehler Tropfsteinhöhle objevena při těžbě vápence kolem 1860, zpřístupněna veřejnosti 1927; devonský vápenec, stopy korálového útesu. Mapový bod 50.9615,7.5380 zoom 16. Hero fotografie Altstadt Wiehl.JPG, autor Sebastian Hirsch, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Wiehl, Naturpark Bergisches Land, Wikimedia Commons."
+    },
+    {
       "id": "de-wiesbaden",
       "name": "Wiesbaden",
       "country_code": "DE",
@@ -69478,54 +69579,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-wiehl",
-      "name": "Wiehl",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/wiehl",
-      "source_file": "seo-pages/places/germany/wiehl.js",
-      "coordinates": {
-        "lat": 50.9615,
-        "lon": 7.538
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Wiehl",
-        "de": "Wiehl",
-        "en": "Wiehl",
-        "es": "Wiehl",
-        "fr": "Wiehl",
-        "it": "Wiehl",
-        "nl": "Wiehl"
-      },
-      "aliases": [
-        "Wiehl",
-        "Wiehl, Nordrhein-Westfalen",
-        "Wiehl, Germany"
-      ],
-      "sources": [
-        "https://www.wiehl.de/",
-        "https://www.naturparkbergischesland.de/poi/tropfsteinhoehle-wiehl",
-        "https://commons.wikimedia.org/wiki/File:Altstadt_Wiehl.JPG"
-      ],
-      "editorial_notes": "Město Oberbergischer Kreis v Oberbergisches Land; první písemná zmínka 1131 (Wila), historické centrum s evangelickým kostelem a hrázděnými domy, typické zelené okenice. Průmyslový rozvoj: Ohler Hammer od 1860, železnice 1897, BPW založena 1898; městská práva 1971. Wiehler Tropfsteinhöhle objevena při těžbě vápence kolem 1860, zpřístupněna veřejnosti 1927; devonský vápenec, stopy korálového útesu. Mapový bod 50.9615,7.5380 zoom 16. Hero fotografie Altstadt Wiehl.JPG, autor Sebastian Hirsch, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Wiehl, Naturpark Bergisches Land, Wikimedia Commons."
     }
   ],
   "version": 1430
