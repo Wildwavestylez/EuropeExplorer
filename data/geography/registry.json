@@ -1,5 +1,5 @@
 {
-  "registry_version": 1430,
+  "registry_version": 1431,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -69478,6 +69478,54 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-wiehl",
+      "name": "Wiehl",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wiehl",
+      "source_file": "seo-pages/places/germany/wiehl.js",
+      "coordinates": {
+        "lat": 50.9615,
+        "lon": 7.538
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wiehl",
+        "de": "Wiehl",
+        "en": "Wiehl",
+        "es": "Wiehl",
+        "fr": "Wiehl",
+        "it": "Wiehl",
+        "nl": "Wiehl"
+      },
+      "aliases": [
+        "Wiehl",
+        "Wiehl, Nordrhein-Westfalen",
+        "Wiehl, Germany"
+      ],
+      "sources": [
+        "https://www.wiehl.de/",
+        "https://www.naturparkbergischesland.de/poi/tropfsteinhoehle-wiehl",
+        "https://commons.wikimedia.org/wiki/File:Altstadt_Wiehl.JPG"
+      ],
+      "editorial_notes": "Město Oberbergischer Kreis v Oberbergisches Land; první písemná zmínka 1131 (Wila), historické centrum s evangelickým kostelem a hrázděnými domy, typické zelené okenice. Průmyslový rozvoj: Ohler Hammer od 1860, železnice 1897, BPW založena 1898; městská práva 1971. Wiehler Tropfsteinhöhle objevena při těžbě vápence kolem 1860, zpřístupněna veřejnosti 1927; devonský vápenec, stopy korálového útesu. Mapový bod 50.9615,7.5380 zoom 16. Hero fotografie Altstadt Wiehl.JPG, autor Sebastian Hirsch, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Wiehl, Naturpark Bergisches Land, Wikimedia Commons."
     }
   ],
   "version": 1430
