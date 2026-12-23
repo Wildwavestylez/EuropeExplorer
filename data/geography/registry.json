@@ -1,5 +1,5 @@
 {
-  "registry_version": 1378,
+  "registry_version": 1379,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -65255,6 +65255,57 @@
         "https://commons.wikimedia.org/wiki/File:Burg_Dagstuhl_Saarland_bei_Wadern.JPG"
       ],
       "editorial_notes": "Wadern, město v Landkreis Merzig-Wadern na úpatí Schwarzwälder Hochwald v přírodním parku Saar-Hunsrück. První písemná zmínka o Wadern kolem roku 950; regionální osídlení sahá ke keltským Treverům, Římanům a Frankům. Hlavní historickou dominantou je Burgruine Dagstuhl, založená kolem 1270 rytířem Boemundem von Saarbrücken, písemně poprvé zmíněná 1290; horská pevnost s předhradím, příkopy, valy a bastiony má přes 300 m. Pod ní nechal hrabě Joseph Anton von Öttingen-Sötern v letech 1760–1762 vybudovat barokní Schloss Dagstuhl, dnes mezinárodní centrum informatiky; návštěvníkům je přístupná kaple a zahrada, ne celé výzkumné sídlo. V roce 1764 získalo Wadern tržiště a tržní právo, městská práva až 1978. Öttinger Schlösschen sloužilo jako městské muzeum; dočasný muzeální prostor je nyní v Posthaus Klauck, sousedící s Allerheiligenkirche. Další výletní body: Noswendeler See, Hochwaldalm Wadrill, Schloss Münchweiler, pěší a cyklistické trasy. Mapový bod reprezentativního centra Wadern 49.54102,6.88893, zoom 15. Hero: Burg Dagstuhl Saarland bei Wadern.JPG, L.Sieht, Wikimedia Commons, CC BY-SA 3.0. Sources: Stadt Wadern official history and community profile, Burgruine Dagstuhl official, Schloss Dagstuhl official, Stadtmuseum Wadern, Wikimedia Commons."
+    },
+    {
+      "id": "de-neunkirchen",
+      "name": "Neunkirchen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neunkirchen",
+      "source_file": "seo-pages/places/germany/neunkirchen.js",
+      "coordinates": {
+        "lat": 49.346154,
+        "lon": 7.17062
+      },
+      "parent_id": "de-saarland",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neunkirchen",
+        "de": "Neunkirchen",
+        "en": "Neunkirchen",
+        "es": "Neunkirchen",
+        "fr": "Neunkirchen",
+        "it": "Neunkirchen",
+        "nl": "Neunkirchen"
+      },
+      "aliases": [
+        "Neunkirchen (Saar)",
+        "Neunkirchen, Saarland, Germany",
+        "Neunkirchen, Saarland, Deutschland",
+        "Kreisstadt Neunkirchen"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "sources": [
+        "https://www.neunkirchen.de/leben-in-neunkirchen/unsere-stadt/stadtgeschichte/kurzueberblick",
+        "https://www.regionneunkirchen.de/attraktion/altes-huettenareal-neunkirchen-5ffd68d9cc",
+        "https://www.wegeundpunkte.de/wegpunkt_detail.php?wp_nr=280",
+        "https://commons.wikimedia.org/wiki/File:Neunkirchen_(Saar)_Altes_H%C3%BCttenareal_Gebl%C3%A4sehalle.JPG"
+      ],
+      "editorial_notes": "Neunkirchen je Kreisstadt Landkreis Neunkirchen, dříve významné hutní město na řece Blies v Saarlandu. První písemná zmínka 1281; první železárna založena 1593. Rodina Stummů ovlivnila rozvoj železáren a města. Poslední vysoká pec byla vyhasnuta 1982; bývalý areál byl přeměněn na Altes Hüttenareal (AHA), zhruba 40hektarovou industrální a kulturní krajinu s vysokými pecemi, Gebläsehalle, Wasserturm (dnes kino), Stummsche Reithalle, parkem a akcemi. Gruben- a Hüttenweg umožňují projít areál a jeho průmyslovou historii. Reprezentativní mapový bod AHA 49.346154,7.170620, zoom 16. Hero fotografie Gebläsehalle, autor atreyu, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Neunkirchen, Region Neunkirchen, Wege und Punkte, Wikimedia Commons."
     }
   ],
   "version": 1365
