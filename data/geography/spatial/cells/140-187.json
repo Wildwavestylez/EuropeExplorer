@@ -1,0 +1,73 @@
+{
+  "cell_id": "140-187",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "de-bad-neuenahr-ahrweiler",
+      "name": "Bad Neuenahr-Ahrweiler",
+      "route": "/places/germany/bad-neuenahr-ahrweiler",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.54472,
+        "lon": 7.11333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Neuenahr-Ahrweiler",
+        "de": "Bad Neuenahr-Ahrweiler",
+        "en": "Bad Neuenahr-Ahrweiler",
+        "es": "Bad Neuenahr-Ahrweiler",
+        "fr": "Bad Neuenahr-Ahrweiler",
+        "it": "Bad Neuenahr-Ahrweiler",
+        "nl": "Bad Neuenahr-Ahrweiler"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-remagen",
+      "name": "Remagen",
+      "route": "/places/germany/remagen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5788,
+        "lon": 7.227
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Remagen",
+        "de": "Remagen",
+        "en": "Remagen",
+        "es": "Remagen",
+        "fr": "Remagen",
+        "it": "Remagen",
+        "nl": "Remagen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
