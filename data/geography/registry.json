@@ -1,5 +1,5 @@
 {
-  "registry_version": 1442,
+  "registry_version": 1443,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70480,6 +70480,57 @@
         "https://commons.wikimedia.org/wiki/File:Zitadelle_Wesel_(Haupttor).jpg"
       ],
       "editorial_notes": "Kreisstadt Kreis Wesel, hanseovní město na Dolním Rýně u soutoku Rýna a Lippe. Městská práva 1241, vstup do Hanzy 1407; pozdně gotický Willibrordi-Dom a historická fasáda radnice na Großer Markt. Pruská pevnostní historie, citadela objednaná 1687, stavba 1688–1722, hlavní brána 1718. Těžké zničení za druhé světové války. Citadela dnes kulturním centrem s LVR-Niederrheinmuseum, městským archivem, hudební a uměleckou školou. Krajina Rýna a Lippe, nivy, cyklotrasy. Weselský osel a „Vesalia Hospitalis“ (1578). Reprezentativní mapový bod historického centra/Großer Markt 51.65769,6.617087 zoom 16. Hero photo Zitadelle Wesel (Haupttor).jpg, autor Xjvolker, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Wesel tourism, Niederrhein Tourismus, Rheinische Hanse, Hanse.org, Wikimedia Commons."
+    },
+    {
+      "id": "de-moers",
+      "name": "Moers",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/moers",
+      "source_file": "seo-pages/places/germany/moers.js",
+      "coordinates": {
+        "lat": 51.4499,
+        "lon": 6.6247
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moers",
+        "de": "Moers",
+        "en": "Moers",
+        "es": "Moers",
+        "fr": "Moers",
+        "it": "Moers",
+        "nl": "Moers"
+      },
+      "aliases": [
+        "Moers",
+        "Moers, North Rhine-Westphalia",
+        "Moers, Nordrhein-Westfalen",
+        "Moers, Germany"
+      ],
+      "sources": [
+        "https://baukunst-nrw.de/objekte/679-moerser-schloss",
+        "https://gmgv-moers.de/schloss-moers/",
+        "https://www.niederrhein-tourismus.de/attraktion/schloss-moers-e69d59b696",
+        "https://commons.wikimedia.org/wiki/File:Moers,_Schloss,_2024-07_CN-01.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace na západním okraji Rhein-Ruhr v Dolním Rýně. Hlavním historickým tématem je Schloss Moers, bývalá vodní tvrz hrabat z Moers, původní věžový hrad kolem roku 1200 a dnešní kulturní areál s Grafschafter Museum (od 1908) a Schlosstheater; navazující Schlosspark a historické centrum. Městský požár 1605 zničil mnoho starších záznamů. Souřadnice reprezentativního centra hradu a starého města 51.4499,6.6247, zoom 16. Hero fotografie: Moers, Schloss, 2024-07 CN-01.jpg, Steffen Schmitz (Carschten), Wikimedia Commons, CC BY-SA 4.0. Zdroje: baukunst-nrw, Grafschafter Museums- und Geschichtsverein Moers, Niederrhein Tourismus, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1966; seven-language city landing page"
     }
   ],
   "version": 1439
