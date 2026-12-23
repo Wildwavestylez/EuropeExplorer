@@ -69777,6 +69777,58 @@
       "source_notes": "Stadt Troisdorf: Burg Wissem, Rund um die Burg Wissem, Sehenswürdigkeiten a Wahner Heide. Fotografie Troisdorf Burg Wissem.jpg, Stadt Troisdorf, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
     }
+    ,{
+      "id": "de-bonn",
+      "name": "Bonn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bonn",
+      "source_file": "seo-pages/places/germany/bonn.js",
+      "coordinates": {
+        "lat": 50.7342,
+        "lon": 7.0997
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bonn",
+        "de": "Bonn",
+        "en": "Bonn",
+        "es": "Bonn",
+        "fr": "Bonn",
+        "it": "Bonn",
+        "nl": "Bonn"
+      },
+      "aliases": [
+        "Bonn, Germany",
+        "Bonn, Nordrhein-Westfalen",
+        "Bonn am Rhein"
+      ],
+      "discovery_scope": "global",
+      "sources": [
+        "https://www.bonn.de/en/bonn-erleben/besichtigen-entdecken/kultur-freizeit-bonn",
+        "https://international.bonn.de/services/information-for-media/bonn-at-a-glance?loc=en",
+        "https://www.germany.travel/en/cities-culture/bonn.html",
+        "https://commons.wikimedia.org/wiki/File:Bonner_M%C3%BCnster.jpg"
+      ],
+      "editorial_notes": "Bonn, kreisfreie Bundesstadt am Rhein und ehemalige Hauptstadt der Bundesrepublik (1949–1990/1991 Übergangszeit), heute UN-Standort und Zentrum internationaler Kooperation. Stadtgeschichte vom römischen Legionslager bis zum mittelalterlichen Zentrum. Bonner Münster und Münsterplatz mit Beethoven-Denkmal; Beethoven-Haus in der Bonngasse; barockes Altes Rathaus am Markt. Kurfürstliche Residenzzeit mit Schloss (heute Universitätshauptgebäude) und Poppelsdorfer Schloss. Museumsmeile: Haus der Geschichte, Bundeskunsthalle, Kunstmuseum, Zoologisches Forschungsmuseum Alexander Koenig. Bundesviertel mit Weg der Demokratie und ehemaligen Regierungsstätten. Repräsentativer Map-Punkt 50.7342,7.0997 nahe Münsterplatz, Zoom 16 für Innenstadt und Kern-Sehenswürdigkeiten. Foto Bonner Münster.jpg, Thomas Wolf (www.foto-tw.de), Wikimedia Commons, CC BY-SA 3.0 DE.",
+      "editorial_summary": "Rheinische Kulturstadt mit Beethoven, romanischem Münster, kurfürstlicher Architektur und dem politischen Erbe der Bonner Republik.",
+      "source_notes": "Bundesstadt Bonn: Kultur/Freizeit, Bonn neu entdecken, Bonn at a glance, Tagesrouten; Germany Travel: Bonn; Foto Thomas Wolf, Wikimedia Commons, CC BY-SA 3.0 DE.",
+      "created_from": "city_landing_page"
+    }
   ],
-  "version": 1434
+  "version": 2434
 }
