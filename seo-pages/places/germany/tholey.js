@@ -4,7 +4,7 @@ const SITE='https://europe-explorer.org',SLUG='/places/germany/tholey',ID='de-th
 const CENTER={lat:'49.4824',lon:'7.0367',zoom:'16'},LANGS=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Tholey%2C%20Benediktinerabtei%202025.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Tholey,_Benediktinerabtei_2025.jpg',author:'Cayambe',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',width:6290,height:4059}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_DE",
     "country": "Německo",
