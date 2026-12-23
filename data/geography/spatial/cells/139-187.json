@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-bergzabern",
+      "name": "Bad Bergzabern",
+      "route": "/places/germany/bad-bergzabern",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.10355,
+        "lon": 7.9995072
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Bergzabern",
+        "de": "Bad Bergzabern",
+        "en": "Bad Bergzabern",
+        "es": "Bad Bergzabern",
+        "fr": "Bad Bergzabern",
+        "it": "Bad Bergzabern",
+        "nl": "Bad Bergzabern"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bad-kreuznach",
       "name": "Bad Kreuznach",
       "route": "/places/germany/bad-kreuznach",
@@ -375,6 +406,68 @@
         "fr": "Neunkirchen",
         "it": "Neunkirchen",
         "nl": "Neunkirchen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-pirmasens",
+      "name": "Pirmasens",
+      "route": "/places/germany/pirmasens",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2017,
+        "lon": 7.6053
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pirmasens",
+        "de": "Pirmasens",
+        "en": "Pirmasens",
+        "es": "Pirmasens",
+        "fr": "Pirmasens",
+        "it": "Pirmasens",
+        "nl": "Pirmasens"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-rodalben",
+      "name": "Rodalben",
+      "route": "/places/germany/rodalben",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2369,
+        "lon": 7.6393
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rodalben",
+        "de": "Rodalben",
+        "en": "Rodalben",
+        "es": "Rodalben",
+        "fr": "Rodalben",
+        "it": "Rodalben",
+        "nl": "Rodalben"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
