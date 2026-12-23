@@ -1925,7 +1925,7 @@ První společně potvrzené destinace v pořadí výroby:
 1918. Annweiler am Trifels – třetí největší město Landkreis Südliche Weinstraße, historické město pod hradem Trifels s malebným centrem a polohou u Pfälzerwaldu — PSČ
 1919. Pirmasens – samostatné město (kreisfreie Stadt) a sídlo správy Landkreis Südwestpfalz, historické centrum obuvnického průmyslu s Dynamikum Science Center a okolní krajinou Pfälzerwaldu — HOTOVO
 1920. Rodalben – největší město Landkreis Südwestpfalz, regionální centrum u řeky Rodalb s historickým jádrem a přístupem do přírodního parku Pfälzerwald — HOTOVO
-1921. Contwig – největší obec Landkreis Südwestpfalz po Rodalben, regionální sídlo v oblasti Zweibrücken-Land s venkovským charakterem a dobrou dostupností
+1921. Contwig – největší obec Landkreis Südwestpfalz po Rodalben, regionální sídlo v oblasti Zweibrücken-Land s venkovským charakterem a dobrou dostupností — HOTOVO
 1922. Dahn – druhé největší město Landkreis Südwestpfalz, turistické centrum Dahner Felsenland známé pískovcovými skalními útvary, hrady a přírodními stezkami
 1923. Trier – samostatné město (kreisfreie Stadt) a správní centrum Landkreis Trier-Saarburg, nejstarší město Německa s Porta Nigra, římskými památkami UNESCO, císařskými lázněmi a monumentální katedrálou
 1924. Konz – největší město Landkreis Trier-Saarburg, historické centrum na soutoku Mosely a Saaru s říční krajinou, vinařskou tradicí a blízkostí Lucemburska
