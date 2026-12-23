@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-mettmann",
+      "name": "Mettmann",
+      "route": "/places/germany/mettmann",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2506,
+        "lon": 6.9767
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mettmann",
+        "de": "Mettmann",
+        "en": "Mettmann",
+        "es": "Mettmann",
+        "fr": "Mettmann",
+        "it": "Mettmann",
+        "nl": "Mettmann"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
