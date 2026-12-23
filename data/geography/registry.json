@@ -1,5 +1,5 @@
 {
-  "registry_version": 1393,
+  "registry_version": 1394,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -66704,6 +66704,63 @@
       ],
       "editorial_notes": "Kreisstadt Donnersbergkreis, Rheinland-Pfalz, historische Kleinstadt mit Beinamen Kleine Residenz. Erwähnung Kirchheims 774; Stift/Remigiuskirche um 900; Stadtrechte 1368 unter Karl IV.; mittelalterliche Befestigung mit 850 m Mauer und acht Türmen, erhaltene Teile und mehrere Türme/Tore. Im 18. Jh. Residenz der Fürsten Nassau-Weilburg, barocke Hofanlage mit Schloss, Paulskirche, Orangerie, Ballhaus und Kavaliershäusern an Neue Allee. Stumm-Orgel in St. Paul, Mozarts Konzert 1778 als Überlieferung/Legende formulieren. Museum im Stadtpalais mit Regionalgeschichte bis 1848/49; Schillerhain und Donnersberg (687 m, höchster Berg der Pfalz). Map center 49.6669,8.0118, zoom 16. Hero photo Blick vom Schloss zum Turm der Peterskirche, Dguendel, Wikimedia Commons CC BY 3.0.",
       "editorial_summary": "Kirchheimbolanden, die Kleine Residenz, verbindet mittelalterliche Stadtmauer und Türme mit dem barocken Schlossviertel und der Stumm-Orgel in der Paulskirche. Das Stadtpalais-Museum und die Landschaft am Schillerhain und Donnersberg ergänzen das historische Stadtbild."
+    },
+    {
+      "id": "de-eisenberg-pfalz",
+      "name": "Eisenberg (Pfalz)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eisenberg-pfalz",
+      "source_file": "seo-pages/places/germany/eisenberg-pfalz.js",
+      "coordinates": {
+        "lat": 49.5585,
+        "lon": 8.0718
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenberg (Pfalz)",
+        "de": "Eisenberg (Pfalz)",
+        "en": "Eisenberg (Palatinate)",
+        "es": "Eisenberg (Palatinado)",
+        "fr": "Eisenberg (Palatinat)",
+        "it": "Eisenberg (Palatinato)",
+        "nl": "Eisenberg (Palts)"
+      },
+      "aliases": [
+        "Eisenberg, Donnersbergkreis",
+        "Eisenberg, Rheinland-Pfalz",
+        "Isanburc"
+      ],
+      "sources": [
+        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/",
+        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/geschichte/",
+        "https://www.rlp-tourismus.com/en/infosystem/roman-vicus-eisenberg/poi.html",
+        "https://www.donnersberg-touristik.de/de/eisenberg-historische-stadtfuehrung",
+        "https://www.pfalz.de/de/sehenswuerdigkeit/roemischer-vicus-eisenberg",
+        "https://commons.wikimedia.org/wiki/File:Vicus-Eisenberg-03.JPG"
+      ],
+      "official_sources": [
+        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/",
+        "https://www.vg-eisenberg.de/gemeinden/eisenberg-pfalz/geschichte/",
+        "https://www.rlp-tourismus.com/en/infosystem/roman-vicus-eisenberg/poi.html"
+      ],
+      "editorial_notes": "Größte Stadt im Donnersbergkreis, Verwaltungssitz der Verbandsgemeinde, rund 9.500 Einwohner und 18,73 km², am nordöstlichen Rand des Naturparks/Biosphärenreservats Pfälzerwald. Siedlung und keltische Eisenverarbeitung um ca. 500 v. Chr. belegt; römischer Vicus vom 1. Jh. v. Chr. bis 5. Jh. n. Chr., etwa 4,6 ha, Mauern, Sarkophage/Grabstrukturen, Öfen, Feuerstelle und originale Heizsysteme. Erste urkundliche Erwähnung 763 als Isanburc. Gienanthsche Eisenwerke und Ton-/Klebsandabbau prägen Industriegeschichte. Stadtrecht am 16.03.1963. Historischer Rundgang Rathaus, Altstadt, protestantische Kirche, Storchenturm, Freiheitsplatz, katholische Kirche. Map center 49.5585,8.0718 zoom 16. Hero photo Roman Vicus, Immanuel Giel, Wikimedia Commons CC BY-SA 3.0.",
+      "editorial_summary": "Eisenberg verbindet eine keltisch-römische Siedlungsgeschichte mit der Eisenverhüttung und dem späteren Ton- und Klebsandabbau. Der römische Vicus, historische Altstadt und die Landschaft am Pfälzerwald erzählen von einem Ort, dessen Entwicklung eng mit natürlichen Rohstoffen verbunden war."
     }
   ],
   "version": 1392
