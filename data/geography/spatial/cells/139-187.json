@@ -1,0 +1,42 @@
+{
+  "cell_id": "139-187",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "de-neunkirchen",
+      "name": "Neunkirchen",
+      "route": "/places/germany/neunkirchen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.346154,
+        "lon": 7.17062
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neunkirchen",
+        "de": "Neunkirchen",
+        "en": "Neunkirchen",
+        "es": "Neunkirchen",
+        "fr": "Neunkirchen",
+        "it": "Neunkirchen",
+        "nl": "Neunkirchen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

@@ -8,6 +8,68 @@
   },
   "destinations": [
     {
+      "id": "de-dillingen-saar",
+      "name": "Dillingen/Saar",
+      "route": "/places/germany/dillingen-saar",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.35412,
+        "lon": 6.72756
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dillingen/Saar",
+        "de": "Dillingen/Saar",
+        "en": "Dillingen/Saar",
+        "es": "Dillingen/Saar",
+        "fr": "Dillingen/Saar",
+        "it": "Dillingen/Saar",
+        "nl": "Dillingen/Saar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-eppelborn",
+      "name": "Eppelborn",
+      "route": "/places/germany/eppelborn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.41345,
+        "lon": 6.94941
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eppelborn",
+        "de": "Eppelborn",
+        "en": "Eppelborn",
+        "es": "Eppelborn",
+        "fr": "Eppelborn",
+        "it": "Eppelborn",
+        "nl": "Eppelborn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-losheim-am-see",
       "name": "Losheim am See",
       "route": "/places/germany/losheim-am-see",
@@ -96,6 +158,68 @@
         "fr": "Sarre",
         "it": "Saarland",
         "nl": "Saarland"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-saarlouis",
+      "name": "Saarlouis",
+      "route": "/places/germany/saarlouis",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.314863,
+        "lon": 6.744986
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saarlouis",
+        "de": "Saarlouis",
+        "en": "Saarlouis",
+        "es": "Saarlouis",
+        "fr": "Saarlouis",
+        "it": "Saarlouis",
+        "nl": "Saarlouis"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wadern",
+      "name": "Wadern",
+      "route": "/places/germany/wadern",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.54102,
+        "lon": 6.88893
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wadern",
+        "de": "Wadern",
+        "en": "Wadern",
+        "es": "Wadern",
+        "fr": "Wadern",
+        "it": "Wadern",
+        "nl": "Wadern"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
