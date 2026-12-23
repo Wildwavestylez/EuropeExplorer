@@ -2,9 +2,13 @@ import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
 installRelationAssetFetch()
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFile } from 'node:fs/promises'
 import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
-test('Homburg localized stories and licensed fortress photo satisfy the seven-locale contract', async () => {
+test('Homburg localized stories, licensed fortress photo and nearest-eight data satisfy the seven-locale contract', async () => {
+  const relation = JSON.parse(await readFile(new URL('../../data/geography/relations/de-homburg.json', import.meta.url), 'utf8'))
+  assert.equal(relation.destination_id, 'de-homburg')
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relation.locales[locale]?.length, 8, locale + ' has exactly eight nearest destinations')
   const route = await import(new URL('../../seo-pages/places/germany/homburg.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
