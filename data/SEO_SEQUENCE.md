@@ -1842,7 +1842,7 @@ První společně potvrzené destinace v pořadí výroby:
 1835. Witzenhausen – druhé největší město Werra-Meißner-Kreis, historické hrázděné centrum, univerzitní a zemědělská tradice, známé také jako město třešní — HOTOVO
 1836. Sontra – třetí významné město Werra-Meißner-Kreis, historické centrum s hrázděnými domy a kostelem sv. Jiří, obklopené kopcovitou krajinou východního Hesenska — PSČ
 1837. Saarland – nejmenší německá spolková země na západě Německa, s hlavním městem Saarbrücken, průmyslovou a francouzsko-německou historií, památkami UNESCO Völklinger Hütte a přírodní krajinou údolí Sáry, Saarschleife a Hunsrücku — HOTOVO
-1838. Merzig – Kreisstadt Landkreis Merzig-Wadern, největší sídlo okresu s historickým centrem na řece Saar, románským kostelem St. Peter a významnou správní i regionální funkcí
+1838. Merzig – Kreisstadt Landkreis Merzig-Wadern, největší sídlo okresu s historickým centrem na řece Saar, románským kostelem St. Peter a významnou správní i regionální funkcí — HOTOVO
 1839. Losheim am See – největší další obec Landkreis Merzig-Wadern, významné regionální centrum s přibližně 16,5 tisíci obyvateli, polohou v přírodním parku Saar-Hunsrück a jezerem Losheimer Stausee
 1840. Wadern – druhé největší další město Landkreis Merzig-Wadern, historické regionální centrum s přibližně 16,5 tisíci obyvateli, hradem Dagstuhl a polohou u Schwarzwälder Hochwald — PSČ
 1841. Neunkirchen – Kreisstadt Landkreis Neunkirchen, největší město okresu a významné průmyslové i kulturní centrum Sárska
