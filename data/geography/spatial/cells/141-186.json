@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-kleve",
+      "name": "Kleve",
+      "route": "/places/germany/kleve",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7878,
+        "lon": 6.1385
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kleve",
+        "de": "Kleve",
+        "en": "Kleve",
+        "es": "Kleve",
+        "fr": "Clèves",
+        "it": "Kleve",
+        "nl": "Kleef"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-leverkusen",
       "name": "Leverkusen",
       "route": "/places/germany/leverkusen",
