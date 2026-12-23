@@ -1,5 +1,5 @@
 {
-  "registry_version": 1380,
+  "registry_version": 1381,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -65358,6 +65358,58 @@
         "https://commons.wikimedia.org/wiki/File:2020_08_Schloss_Buseck.jpg"
       ],
       "editorial_notes": "Eppelborn je obec v západní části Landkreis Neunkirchen v Saarlandu, tvořená osmi místními částmi: Bubach-Calmesweiler, Dirmingen, Eppelborn, Habach, Hierscheid, Humes, Macherbach a Wiesbach. Obec Eppelborn poprvé písemně zmíněna 1235; současná obec vznikla územní reformou 1.1.1974. Schloss Buseck v Bubach-Calmesweiler bylo postaveno roku 1735 jako správní sídlo panství Eppelborn-Calmesweiler a vdovské sídlo; nyní kulturní prostory a kavárna u rybníka. Jean-Lurçat-Museum v bývalé škole vystavuje přes 400 děl francouzského umělce; otevřeno 2002. Zelená krajina Illtalu, cyklotrasy a zahrady Finkenrech v Dirmingenu. Reprezentativní mapový bod Schloss Buseck: 49.41345, 6.94941, zoom 16. Hero fotografie: 2020 08 Schloss Buseck.jpg, autor Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-saarlouis",
+      "name": "Saarlouis",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/saarlouis",
+      "source_file": "seo-pages/places/germany/saarlouis.js",
+      "coordinates": {
+        "lat": 49.314863,
+        "lon": 6.744986
+      },
+      "parent_id": "de-saarland",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saarlouis",
+        "de": "Saarlouis",
+        "en": "Saarlouis",
+        "es": "Saarlouis",
+        "fr": "Saarlouis",
+        "it": "Saarlouis",
+        "nl": "Saarlouis"
+      },
+      "aliases": [
+        "Saarlouis, Saarland, Germany",
+        "Saarlouis, Saarland, Deutschland",
+        "Kreisstadt Saarlouis",
+        "Festungsstadt Saarlouis"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "sources": [
+        "https://www.saarlouis.de/leben-in-saarlouis/touristisches/sehenswurdigkeiten/",
+        "https://www.urlaub.saarland/attraktion/festung-saarlouis-9327847d6a",
+        "https://www.visitsaarland.co.uk/poi/detail/saarlouis-731ced4a46",
+        "https://www.saarlouis.de/leben-in-saarlouis/touristisches/naherholung/saaraltarm-mit-vaubaninsel/",
+        "https://commons.wikimedia.org/wiki/File:VaubanSaarlouis_1.jpg"
+      ],
+      "editorial_notes": "Saarlouis je Kreisstadt v Saarlandu, založená roku 1680 francouzským králem Ludvíkem XIV. jako pevnost na získaném území Lotrinska. Fortifikační plán připravili Thomas de Choisy a Sébastien Le Prestre de Vauban; šest bastionů utváří půdorys téměř pravidelného šestiúhelníku. Großer Markt byl Place d’Armes a přehlídkové a cvičištní náměstí. Dochované prvky: části hradeb a valů, kasematy z let 1824–1829, Kommandantur (1680–1683), Vaubaninsel / Contregarde Vauban, která chránila Schleusenbrücke, a stopa původních zdí v okružních ulicích. V 19. století ztratila pevnost vojenský význam a většina hradeb byla odstraněna. Vaubaninsel a Saaraltarm jsou dnes rekreační oblastí. Reprezentativní mapový bod: zachovaná pevnostní zeď 49.314863, 6.744986, zoom 16. Hero fotografie: VaubanSaarlouis 1.jpg, autor F. J. Reichert, Wikimedia Commons, CC BY-SA 3.0."
     }
   ],
   "version": 1365
