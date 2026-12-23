@@ -1,5 +1,5 @@
 {
-  "registry_version": 1434,
+  "registry_version": 1435,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -69686,6 +69686,37 @@
       "source_notes": "Stadt Bergisch Gladbach: Namenskunde, Zanders-Chronologie, Freizeit-/Tourismusbroschüren und Burgmauer; Foto Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
     }
-  ],
-  "version": 1431
+,
+    {
+      "id": "de-wermelskirchen",
+      "name": "Wermelskirchen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wermelskirchen",
+      "source_file": "seo-pages/places/germany/wermelskirchen.js",
+      "coordinates": {"lat": 51.1401, "lon": 7.2165},
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {"cs":"Wermelskirchen","de":"Wermelskirchen","en":"Wermelskirchen","es":"Wermelskirchen","fr":"Wermelskirchen","it":"Wermelskirchen","nl":"Wermelskirchen"},
+      "aliases": ["Wermelskirchen", "Wermelskirchen, Nordrhein-Westfalen", "Wermelskirchen, Germany"],
+      "sources": [
+        "https://www.wermelskirchen.de/aktuelles-rathaus/stadtinfos/stadtgeschichte",
+        "https://www.wermelskirchen.de/wirtschaft-tourismus/tourismus/sehenswuerdigkeiten-in-wermelskirchen",
+        "https://www.wermelskirchen.de/aktuelles-rathaus/stadtinfos/zahlen-daten-fakten",
+        "https://www.naturparkbergischesland.de/poi/historische-ortsansicht-wermelskirchen",
+        "https://www.wermelskirchen.de/wirtschaft-tourismus/tourismus/wandern",
+        "https://commons.wikimedia.org/wiki/File:Markt_15_(3)_(Wermelskirchen).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Wermelskirchen v Rheinisch-Bergischer Kreis, Bergisches Land. První doložená zmínka kolem 1150 jako Werenboldeskirken; historické jádro kolem Markt a evangelické Stadtkirche St. Bartholomäus (románská věž, kostel kolem 1200). Velký požár roku 1758 zničil téměř celé sídlo a centrum bylo následně obnoveno v typické bergské architektuře břidlice a hrázděných domů. Městská práva 2. 7. 1873; textilní výroba, železniční trať 1876 a pozdější prodloužení směrem k Opladenu/Lennepu. Město zahrnuje Dabringhausen a Dhünn od 1975. Důležité okolí: Eifgental, Große Dhünntalsperre, více než 200 km značených tras, Balkantrasse (bývalá železnice, panoramatická cyklotrasa). Reprezentativní mapový bod historického trhu 51.1401,7.2165, zoom 16. Hlavní foto: Markt 15 (3) (Wermelskirchen).jpg, DiAuras, Wikimedia Commons, CC BY-SA 4.0. Zdroje města Wermelskirchen a Naturpark Bergisches Land.",
+      "editorial_summary": "Historické bergské město znovu vystavěné po požáru roku 1758, s tržištěm, kostelní věží, hrázděnými domy a zeleným údolím Eifgen.",
+      "source_notes": "Město Wermelskirchen: Stadtgeschichte, Sehenswürdigkeiten, Zahlen-Daten-Fakten a Wandern; Naturpark Bergisches Land: Historische Ortsansicht; fotografie Markt 15 od DiAuras, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page"
+    }  ],
+  "version": 1432
 }
