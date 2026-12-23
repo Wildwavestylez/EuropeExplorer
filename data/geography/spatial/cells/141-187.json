@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wuppertal",
+      "name": "Wuppertal",
+      "route": "/places/germany/wuppertal",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.256,
+        "lon": 7.15
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wuppertal",
+        "de": "Wuppertal",
+        "en": "Wuppertal",
+        "es": "Wuppertal",
+        "fr": "Wuppertal",
+        "it": "Wuppertal",
+        "nl": "Wuppertal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
