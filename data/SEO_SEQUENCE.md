@@ -1983,7 +1983,7 @@ První společně potvrzené destinace v pořadí výroby:
 1974. Remscheid — HOTOVO
 1975. Solingen – samostatné město (kreisfreie Stadt), proslulé výrobou nožů a příborů, s muzeem Deutsches Klingenmuseum, hradem Schloss Burg a historickou průmyslovou krajinou — HOTOVO
 1976. Wuppertal – samostatné město (kreisfreie Stadt) v Bergisches Land, známé visutou dráhou Schwebebahn, muzeem Von der Heydt, údolím řeky Wupper a industriální architekturou — HOTOVO
-1977. Borken – Kreisstadt Kreis Borken, historické centrum západního Münsterlandu s gotickým kostelem sv. Remigia, tržištěm a regionální správní funkcí
+1977. Borken – Kreisstadt Kreis Borken, historické centrum západního Münsterlandu s gotickým kostelem sv. Remigia, tržištěm a regionální správní funkcí — HOTOVO
 1978. Bocholt – největší město Kreis Borken, historické centrum s radnicí, textilním dědictvím, muzeem LWL-Industriemuseum a cykloturistickými trasami u nizozemské hranice
 1979. Coesfeld – Kreisstadt Kreis Coesfeld, historické město s tržištěm, barokními branami, kostelem sv. Lamberta a významnou regionální funkcí
 1980. Dülmen – největší další město Kreis Coesfeld, známé divokými koňmi Dülmener Wildpferde, historickým centrem, zámkem a přírodní krajinou Münsterlandu
