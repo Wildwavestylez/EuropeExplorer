@@ -69747,6 +69747,36 @@
       "source_notes": "Stadt Siegburg Stadtporträt a Stadtgeschichte; Tourismusförderung Siegburg Sehenswürdigkeiten; Naturregion Sieg. Fotografie Siegburg Abtei von SO.jpg, Beckstet, Wikimedia Commons, CC BY-SA 3.0.",
       "created_from": "city_landing_page"
     }
+  ,{
+      "id": "de-troisdorf",
+      "name": "Troisdorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/troisdorf",
+      "source_file": "seo-pages/places/germany/troisdorf.js",
+      "coordinates": {"lat": 50.8173, "lon": 7.1658},
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {"cs":"Troisdorf","de":"Troisdorf","en":"Troisdorf","es":"Troisdorf","fr":"Troisdorf","it":"Troisdorf","nl":"Troisdorf"},
+      "aliases": ["Troisdorf", "Troisdorf, Nordrhein-Westfalen", "Troisdorf, Germany"],
+      "sources": [
+        "https://www.troisdorf.de/de/rathaus-service/stadtportraet/burg-wissem/",
+        "https://www.troisdorf.de/de/freizeit-familie/troisdorf-entdecken/rund-um-die-burg-wissem/",
+        "https://www.troisdorf.de/de/rathaus-service/stadtportraet/sehenswuerdigkeiten/",
+        "https://www.troisdorf.de/de/natur-kultur/wahner-heide/",
+        "https://commons.wikimedia.org/wiki/File:Troisdorf_Burg_Wissem.jpg"
+      ],
+      "editorial_notes": "Troisdorf, největší město Rhein-Sieg-Kreis mezi Kolínem a Bonnem, se rozvíjelo průmyslem a dopravou od 19. století. Výrazná Burg Wissem, bývalé šlechtické sídlo s kořeny v merovejské době a první písemnou zmínkou 1474, dnes tvoří kulturní areál: od roku 1982 Bilderbuchmuseum, dále MUSIT (městské a průmyslové dějiny), Wahner Heide Portal a kreativní dílny. Zámecký park plynule navazuje na přírodní rezervaci Wahner Heide o rozloze zhruba 50 km², území s cennými stanovišti a asi 700 ohroženými druhy. Reprezentativní mapový bod Burg Wissem 50.8173,7.1658; zoom 14 pro město a zelené okolí.",
+      "editorial_summary": "Průmyslové město mezi Kolínem a Bonnem s kulturním areálem Burg Wissem a přímým vstupem do chráněné Wahner Heide.",
+      "source_notes": "Stadt Troisdorf: Burg Wissem, Rund um die Burg Wissem, Sehenswürdigkeiten a Wahner Heide. Fotografie Troisdorf Burg Wissem.jpg, Stadt Troisdorf, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page"
+    }
   ],
-  "version": 1433
+  "version": 1434
 }
