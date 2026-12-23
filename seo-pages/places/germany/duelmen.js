@@ -5,7 +5,7 @@ const SLUG='/places/germany/duelmen'
 const DESTINATION_ID='de-duelmen'
 const CENTER={lat:'51.8312',lon:'7.2800',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BClmen%2C_L%C3%BCdinghauser_Tor_--_2014_--_8035.jpg',filePage:'https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_L%C3%BCdinghauser_Tor_--_2014_--_8035.jpg',author:'Dietmar Rabich',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BClmen%2C_St.-Viktor-Kirche_--_2014_--_8034.jpg',filePage:'https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche_--_2014_--_8034.jpg',author:'Dietmar Rabich',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
