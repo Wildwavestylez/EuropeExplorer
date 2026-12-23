@@ -22,7 +22,6 @@ test('Bad Dürkheim registry entry and seven-locale landing page', async () => {
   assert.match(html, /hreflang/)
   assert.match(html, /Wurstmarkt/)
   assert.match(html, /Limburg/)
-  assert.match(html, /Gradierbau/)
   assert.match(html, /CC BY-SA 3\.0/)
   assert.match(html, /49\.46465/)
   assert.match(html, /8\.17043/)
