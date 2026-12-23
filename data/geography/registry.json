@@ -1,5 +1,5 @@
 {
-  "registry_version": 1445,
+  "registry_version": 1446,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -70635,6 +70635,58 @@
         "https://commons.wikimedia.org/wiki/File:Landschaftspark_Duisburg-Nord,_Hochofen.jpg"
       ],
       "editorial_notes": "Samostatné velké město (kreisfreie Stadt) v západním Porúří na soutoku Rýna a Ruhr, významné obchodní, průmyslové a logistické centrum s největším vnitrozemským přístavem světa. Královský dvůr v raném středověku, první písemná zmínka 883, opětovné přijetí do Hanzy 1407. Po změně toku Rýna po 1200 se město rozvíjelo jako průmyslový a přístavní uzel. Gerhard Mercator zde žil a pracoval od 1552. Dnešní významné body: Landschaftspark Duisburg-Nord (bývalé hutě, vysoké pece, industriální park a večerní světelná instalace), Innenhafen (historické sklady, muzeum Küppersmühle, moderní architektura a promenády), Salvatorkirche, Mercatorův odkaz, Tiger & Turtle a Sechs-Seen-Platte. Reprezentativní mapový bod historického centra u Burgplatz/Salvatorkirche 51.4344,6.7623 zoom 16. Hero fotografie Landschaftspark Duisburg-Nord, Hochofen.jpg, autor TeKappa, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Duisburg Chronik, Duisburg Tourismus, Landschaftspark, Kultur- und Stadthistorisches Museum, Wikimedia Commons."
+    },
+    {
+      "id": "de-essen",
+      "name": "Essen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/essen",
+      "source_file": "seo-pages/places/germany/essen.js",
+      "coordinates": {
+        "lat": 51.4566,
+        "lon": 7.0126
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Essen",
+        "de": "Essen",
+        "en": "Essen",
+        "es": "Essen",
+        "fr": "Essen",
+        "it": "Essen",
+        "nl": "Essen"
+      },
+      "aliases": [
+        "Essen",
+        "Essen, Ruhr",
+        "Essen, Nordrhein-Westfalen",
+        "Essen, Germany"
+      ],
+      "sources": [
+        "https://visitessen.de/reiseplanung/das-ist-essen/",
+        "https://visitessen.de/business/standort-beratung/standort-essen/",
+        "https://www.zollverein.de/besuch-planen/was-ist-zollverein/",
+        "https://whc.unesco.org/en/list/975",
+        "https://www.germany.travel/en/cities-culture/essen.html",
+        "https://commons.wikimedia.org/wiki/File:Essen,_Zeche_Zollverein,_2013-07_CN-04.jpg"
+      ],
+      "editorial_notes": "Samostatné velké město (kreisfreie Stadt) v srdci Ruhrgebietu, s téměř 1 200letou historií. Kolem 850 založil biskup Altfrid ženský klášter; později město vyrostlo díky uhlí, Kruppovi a oceli v jedno z hlavních center těžkého průmyslu. Zeche Zollverein, monumentální důlní a koksárenský komplex s architekturou Fritz Schupp a Martin Kremmer, je od 2001 UNESCO; důl byl uzavřen 1986 a koksovna 1993, dnes areál funguje jako kulturní, muzejní, designové a vzdělávací centrum. Další výrazná místa: Museum Folkwang, Villa Hügel a rodinné dědictví Kruppů, Baldeneysee, Grugapark a zahradní město Margarethenhöhe. Essen bylo Evropským hlavním městem kultury 2010 a Evropským zeleným hlavním městem 2017. Reprezentativní mapový bod: historické centrum kolem Essener Dom/Marktplatz 51.4566,7.0126, zoom 16. Hero foto Zeche Zollverein, Essen – Zeche Zollverein – CC BY-SA 3.0 DE, autor Steffen Schmitz (Carschten). Sources: Visit Essen, Zollverein Foundation, UNESCO World Heritage Centre, Germany Travel, Wikimedia Commons."
     }
   ],
   "version": 1439
