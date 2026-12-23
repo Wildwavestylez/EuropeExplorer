@@ -1,5 +1,5 @@
 {
-  "registry_version": 1407,
+  "registry_version": 1408,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -41552,6 +41552,59 @@
       "editorial_notes": "Kreisstadt Landkreis Böblingen und eigenständige Stadtlandingpage, globaler Discovery-Scope. Altstadt auf Schlossberg mit Marktstraße; erste schriftliche Erwähnung um 1100, planmäßige Stadtgründung in der zweiten Hälfte des 13. Jh. unter den Pfalzgrafen von Tübingen. Stadtkirche St. Dionysius am Marktplatz ist Wahrzeichen, gotischer Chor aus dem 15. Jh. blieb trotz Zerstörung im Zweiten Weltkrieg erhalten; Wiederaufbau 1949–50. Böblingen war Schauplatz einer entscheidenden Bauernkriegsschlacht am 12. Mai 1525. Eisenbahnanschluss 1879, danach industrieller Aufschwung; heute Museumsstadt, Kongresszentrum, zwei Seen und Naherholung Schönbuch. Hero-Bild St. Dionysius Böblingen 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Map point Altstadt/Marktplatz 48.6833,9.0117, zoom 17. Quellen: Stadt Böblingen Altstadt; Stuttgart Tourismus; Stadt Böblingen Museen; Wikimedia Commons Bilddatei."
     },
     {
+      "id": "de-boppard",
+      "name": "Boppard",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/boppard",
+      "source_file": "seo-pages/places/germany/boppard.js",
+      "coordinates": {
+        "lat": 50.23083,
+        "lon": 7.59111
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Boppard",
+        "de": "Boppard",
+        "en": "Boppard",
+        "es": "Boppard",
+        "fr": "Boppard",
+        "it": "Boppard",
+        "nl": "Boppard"
+      },
+      "aliases": [
+        "Boppard am Rhein",
+        "Boppard, Rhein-Hunsrück-Kreis",
+        "Boppard, Rhineland-Palatinate",
+        "Boppard, Germany"
+      ],
+      "sources": [
+        "https://www.boppard-tourismus.de/en/sightseeing/the-roman-fort/",
+        "https://www.boppard-tourismus.de/en/sightseeing/the-electoral-castle/",
+        "https://www.boppard-tourismus.de/en/sightseeing/churches/",
+        "https://www.boppard-tourismus.de/en/",
+        "https://www.welterbe-mittelrheintal.de/en/a-roemerkastell",
+        "https://www.welterbe-mittelrheintal.de/en/a-st-severus-kirche",
+        "https://commons.wikimedia.org/wiki/File:2018_03_Blick_%C3%BCber_Boppard.jpg"
+      ],
+      "editorial_notes": "Größte Stadt im Rhein-Hunsrück-Kreis, am Rhein im UNESCO-Welterbe Oberes Mittelrheintal. Keltische Siedlung Baudobriga; spätrömisches Kastell Bodobrica aus dem 4. Jahrhundert, ca. 308 × 154 m, dessen erhaltene Mauern Teile der Innenstadt umschließen. Die spätromanische Basilika St. Severus (12./13. Jh.) entstand auf dem Gelände römischer Militärbäder und prägt mit Doppeltürmen den Marktplatz. Weitere charakteristische Ziele: Kurfürstliche Burg am Rheinufer, Rheinallee/Altstadt, Weinberge Bopparder Hamm und Aussicht Vierseenblick. Repräsentativer Kartenpunkt 50.23083, 7.59111 im historischen Zentrum; Zoom 16 zeigt Markt, Kirche und Rhein. Hero-Foto Blick über Boppard mit St. Severus und Rheinpromenade, Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
+    },
+    {
       "id": "de-bruchmuehlbach-miesau",
       "name": "Bruchmühlbach-Miesau",
       "country_code": "DE",
@@ -47956,6 +48009,57 @@
       "created_from": "SEO_SEQUENCE.md item 1371; seven-language memorial landing page"
     },
     {
+      "id": "de-lahnstein",
+      "name": "Lahnstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lahnstein",
+      "source_file": "seo-pages/places/germany/lahnstein.js",
+      "coordinates": {
+        "lat": 50.30962,
+        "lon": 7.59285
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lahnstein",
+        "de": "Lahnstein",
+        "en": "Lahnstein",
+        "es": "Lahnstein",
+        "fr": "Lahnstein",
+        "it": "Lahnstein",
+        "nl": "Lahnstein"
+      },
+      "aliases": [
+        "Lahnstein, Germany",
+        "Lahnstein am Rhein",
+        "Oberlahnstein",
+        "Niederlahnstein"
+      ],
+      "sources": [
+        "https://www.lahnstein.de/aktuelles/pressemeldungen/2025/januar/vor-1125-jahren-wurde-lahnstein-erstmals-erwaehnt/",
+        "https://www.lahnstein.de/aktuelles/pressemeldungen/2025/april/burg-lahneck-startet-in-die-neue-saison/",
+        "https://www.lahnstein.de/aktuelles/pressemeldungen/2024/november/vor-475-jahren-wird-letztmals-der-roemische-burgus-an-der-lahnmuendung-erwaehnt/",
+        "https://commons.wikimedia.org/wiki/File:Lahnstein,_die_Burg_Lahneck.jpg"
+      ],
+      "editorial_notes": "Stadt am Zusammenfluss der Lahn in den Rhein, größte Stadt im Rhein-Lahn-Kreis. Oberlahnstein erstmals um 900 als Logenstein erwähnt, Stadtrechte am 9. Januar 1324; Niederlahnstein entwickelte sich an der Lahnmündung. Burg Lahneck um 1245 durch Mainzer Erzbischöfe zum Schutz der Lahnmündung errichtet. Weitere charakteristische Ziele: Salhofplatz, Hexenturm, Johanniskirche, Schloss Martinsburg und Lahnpromenade. Die heutigen Stadtteile Ober- und Niederlahnstein wurden 1969 vereinigt. Repräsentativer Punkt 50.30962, 7.59285 am historischen Stadtzentrum; Zoom 16. Hero-Foto Burg Lahneck, Dguendel, Wikimedia Commons, CC BY 3.0. Eigenständige Stadt-Landingpage in sieben Sprachen, global discovery scope.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "de-lahr-schwarzwald",
       "name": "Lahr/Schwarzwald",
       "country_code": "DE",
@@ -48860,6 +48964,58 @@
         "https://commons.wikimedia.org/wiki/File:Residenz_Schloss_Ludwigsburg.jpg"
       ],
       "editorial_notes": "Samostatná globální městská destinace a Kreisstadt Landkreis Ludwigsburg v Bádensko-Württembersku. Město vznikalo jako plánovaná barokní rezidenční osada vévody Eberharda Ludwiga. Základní kámen loveckého zámku na Erlachhofu byl položen 7. 5. 1704; vévoda vyzval osadníky roku 1709, roku 1715 se rozhodl přenést dvůr ze Stuttgartu a Ludwigsburg získal městská práva roku 1718. Residenzschloss vznikal do roku 1733, zahrnuje 18 stavebních částí a více než 450 místností; dochoval vrstvy baroka, rokoka a klasicismu. Architekti: Johann Friedrich Nette a Donato Giuseppe Frisoni. Barokní městský plán je čitelný v širokých pravoúhlých ulicích a arkádovém Marktplatz; zahradní celek Blühendes Barock a menší Schloss Favorite doplňují rezidenční areál. Reprezentativní mapový bod: nádvoří Residenzschloss 48.8975,9.1919, zoom 17. Hero fotografie: Residenz Schloss Ludwigsburg.jpg, autor ArminBredel, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Ludwigsburg Geschichte; Staatliche Schlösser und Gärten Baden-Württemberg – Palace/Buildings; Visit Ludwigsburg; Wikimedia Commons."
+    },
+    {
+      "id": "de-ludwigshafen-am-rhein",
+      "name": "Ludwigshafen am Rhein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ludwigshafen-am-rhein",
+      "source_file": "seo-pages/places/germany/ludwigshafen-am-rhein.js",
+      "coordinates": {
+        "lat": 49.48121,
+        "lon": 8.44519
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ludwigshafen nad Rýnem",
+        "de": "Ludwigshafen am Rhein",
+        "en": "Ludwigshafen am Rhine",
+        "es": "Ludwigshafen am Rin",
+        "fr": "Ludwigshafen-sur-le-Rhin",
+        "it": "Ludwigshafen sul Reno",
+        "nl": "Ludwigshafen aan de Rijn"
+      },
+      "aliases": [
+        "Ludwigshafen am Rhein",
+        "Ludwigshafen",
+        "Ludwigshafen, Germany",
+        "Ludwigshafen, Rheinland-Pfalz"
+      ],
+      "sources": [
+        "https://www.ludwigshafen.de/",
+        "https://www.germany.travel/en/cities-culture/ludwigshafen.html",
+        "https://www.hwg-lu.de/international/exchange-students-from-partner-institutions/before-mobility/about-ludwigshafen-am-rhein",
+        "https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/stadtmuseum-ludwigshafen",
+        "https://commons.wikimedia.org/wiki/File:Berliner_Platz_in_Ludwigshafen.jpg"
+      ],
+      "editorial_notes": "Mladé samostatné město na levém břehu Rýna naproti Mannheimu, správní sídlo Rhein-Pfalz-Kreis. Historie navazuje na předmostí Rheinschanze; území získalo název Ludwigshafen roku 1843, samostatnost 1853 a městská práva 1859. Založení BASF v roce 1865 zásadně ovlivnilo průmyslový růst. Kulturní charakter reprezentuje Wilhelm-Hack-Museum s kolekcí moderního umění a keramickou fasádou podle Joana Miróa, Max Billova Endlose Treppe, Ebertpark, Parkinsel, promenáda Rýna a stará čtvrť Hemshof. Reprezentativní bod 49.48121,8.44519; mapový výřez zoom 15 pro centrální oblast a říční nábřeží. Hero foto Berliner Platz, Immanuel Giel, Wikimedia Commons, CC0 1.0. Discovery scope global.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "de-luisenburg-felsenlabyrinth",
@@ -53312,6 +53468,49 @@
       "editorial_notes": "Saarlouis je Kreisstadt v Saarlandu, založená roku 1680 francouzským králem Ludvíkem XIV. jako pevnost na získaném území Lotrinska. Fortifikační plán připravili Thomas de Choisy a Sébastien Le Prestre de Vauban; šest bastionů utváří půdorys téměř pravidelného šestiúhelníku. Großer Markt byl Place d’Armes a přehlídkové a cvičištní náměstí. Dochované prvky: části hradeb a valů, kasematy z let 1824–1829, Kommandantur (1680–1683), Vaubaninsel / Contregarde Vauban, která chránila Schleusenbrücke, a stopa původních zdí v okružních ulicích. V 19. století ztratila pevnost vojenský význam a většina hradeb byla odstraněna. Vaubaninsel a Saaraltarm jsou dnes rekreační oblastí. Reprezentativní mapový bod: zachovaná pevnostní zeď 49.314863, 6.744986, zoom 16. Hero fotografie: VaubanSaarlouis 1.jpg, autor F. J. Reichert, Wikimedia Commons, CC BY-SA 3.0."
     },
     {
+      "id": "de-schifferstadt",
+      "name": "Schifferstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schifferstadt",
+      "source_file": "seo-pages/places/germany/schifferstadt.js",
+      "coordinates": {
+        "lat": 49.3861,
+        "lon": 8.3761
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schifferstadt",
+        "de": "Schifferstadt",
+        "en": "Schifferstadt",
+        "es": "Schifferstadt",
+        "fr": "Schifferstadt",
+        "it": "Schifferstadt",
+        "nl": "Schifferstadt"
+      },
+      "aliases": [
+        "Schifferstadt",
+        "Schifferstadt Rheinland-Pfalz",
+        "Schifferstadt Germany"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Rhein-Pfalz-Kreis ve Vorderpfalz nedaleko Rýna, součást metropolitního prostoru Rhein-Neckar. Jméno Sciffestad poprvé doloženo 868, osídlení pravděpodobně merovejské/franské. Staré hrázděné Rathaus z 1558, St. Jakobus: kostel na místě doložen 1101, současná podoba 1854–1860, spodní část věže 12. století. Roku 1835 na území nalezen bronzový Goldener Hut; originál v Historisches Museum der Pfalz Speyer, místní Heimatmuseum vystavuje repliku. Pfälzische Ludwigsbahn 1847 a železniční uzel mezi Ludwigshafen, Neustadt a Speyer; městská práva 1.10.1950. Mapový bod historického centra u Rathaus/St. Jakobus: 49.3861,8.3761, zoom 16. Hero fotografie St. Jakobus church, Immanuel Giel, Wikimedia Commons, Public domain. Zdroje: https://www.schifferstadt.de/tourismus/rund-um-schifferstadt/historisches-schifferstadt/ ; https://www.schifferstadt.de/tourismus/rund-um-schifferstadt/historisches-schifferstadt/historischer-abriss-in-kurzform/ ; https://www.schifferstadt.de/tourismus/schifferstadt-erleben/historischer-stadtrundgang/ ; https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/heimatmuseum-schifferstadt ; https://commons.wikimedia.org/wiki/File:Katholische_Kirche_Schifferstadt_01.JPG"
+    },
+    {
       "id": "de-schliersee",
       "name": "Schliersee",
       "country_code": "DE",
@@ -54314,6 +54513,63 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Sigmaringen_HH1.jpg"
       ],
       "editorial_notes": "City on the Upper Danube in Baden-Württemberg; historic castle above river developed from medieval fortress into princely residence. Official city history notes 1077 siege and liberation tied to Henry IV's return from Canossa; Hohenzollern seat from 1535. Schloss Sigmaringen includes richly furnished historic rooms and a major private arms collection. Town centre, Danube cycling route and hiking trails in the Swabian Jura / Danube valley. Map focus castle/old town, 48.0850,9.2165 zoom 17. Hero photo Schloss Sigmaringen HH1.jpg, Helmlechner, Wikimedia Commons, CC0 1.0. Sources Stadt Sigmaringen, official castle site, tourism Sigmaringen, Wikimedia Commons."
+    },
+    {
+      "id": "de-simmern-hunsrueck",
+      "name": "Simmern/Hunsrück",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/simmern-hunsrueck",
+      "source_file": "seo-pages/places/germany/simmern-hunsrueck.js",
+      "coordinates": {
+        "lat": 49.982716,
+        "lon": 7.519605
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Simmern/Hunsrück",
+        "de": "Simmern/Hunsrück",
+        "en": "Simmern/Hunsrück",
+        "es": "Simmern/Hunsrück",
+        "fr": "Simmern/Hunsrück",
+        "it": "Simmern/Hunsrück",
+        "nl": "Simmern/Hunsrück"
+      },
+      "aliases": [
+        "Simmern/Hunsrück",
+        "Simmern",
+        "Simmern im Hunsrück",
+        "Simmern, Rhein-Hunsrück-Kreis",
+        "Simmern, Rhineland-Palatinate",
+        "Simmern, Germany"
+      ],
+      "sources": [
+        "https://www.simmern.de/informationen/geschichte-der-stadt/",
+        "https://www.hunsrueck-museum.de/schloss/",
+        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/",
+        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/schloss/",
+        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/schlossplatz/",
+        "https://www.sim-rhb.de/gemeinden-verbaende/ortsgemeinden-staedte/simmern-hunsrueck/",
+        "https://www.rlp-tourismus.com/en/infosystem/infosystem/Historische-Stadtmauer-in-Simmern_Simmern/infosystem.html",
+        "https://commons.wikimedia.org/wiki/File:Simmern-schloss01.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Rhein-Hunsrück-Kreises auf der Hunsrückhochfläche. Stadtrechte 1330, Übergang an die Pfalzgrafen bei Rhein 1359, Residenz des Fürstentums Simmern ab 1410; mittelalterliche Burg und Stadtbefestigung 1689 während des Pfälzischen Erbfolgekriegs zerstört. Neues Schloss 1708–1713, heute mit Hunsrück-Museum, Stadtbücherei und Tourist-Information; Museum 1921 gegründet, seit 1930 im Schloss. Historischer Rundweg mit Stephanskirche, Stadtmauerresten und Schinderhannesturm, in dem der Räuber 1799 gefangen war. Repräsentativer Punkt 49.982716, 7.519605 am Schlossplatz; Zoom 16 zeigt Schloss und historische Innenstadt. Hero-Bild Neues Schloss, Markus Braun, Wikimedia Commons, Public Domain. Eigenständige Stadt-Landingpage in sieben Sprachen, global discovery scope.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "de-sindelfingen",
@@ -67719,219 +67975,6 @@
         "Zólyom"
       ],
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "de-simmern-hunsrueck",
-      "name": "Simmern/Hunsrück",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/simmern-hunsrueck",
-      "source_file": "seo-pages/places/germany/simmern-hunsrueck.js",
-      "coordinates": {
-        "lat": 49.982716,
-        "lon": 7.519605
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Simmern/Hunsrück",
-        "de": "Simmern/Hunsrück",
-        "en": "Simmern/Hunsrück",
-        "es": "Simmern/Hunsrück",
-        "fr": "Simmern/Hunsrück",
-        "it": "Simmern/Hunsrück",
-        "nl": "Simmern/Hunsrück"
-      },
-      "aliases": [
-        "Simmern/Hunsrück",
-        "Simmern",
-        "Simmern im Hunsrück",
-        "Simmern, Rhein-Hunsrück-Kreis",
-        "Simmern, Rhineland-Palatinate",
-        "Simmern, Germany"
-      ],
-      "sources": [
-        "https://www.simmern.de/informationen/geschichte-der-stadt/",
-        "https://www.hunsrueck-museum.de/schloss/",
-        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/",
-        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/schloss/",
-        "https://www.hunsrueck-museum.de/stadtrundgang-simmern/schlossplatz/",
-        "https://www.sim-rhb.de/gemeinden-verbaende/ortsgemeinden-staedte/simmern-hunsrueck/",
-        "https://www.rlp-tourismus.com/en/infosystem/infosystem/Historische-Stadtmauer-in-Simmern_Simmern/infosystem.html",
-        "https://commons.wikimedia.org/wiki/File:Simmern-schloss01.jpg"
-      ],
-      "editorial_notes": "Kreisstadt des Rhein-Hunsrück-Kreises auf der Hunsrückhochfläche. Stadtrechte 1330, Übergang an die Pfalzgrafen bei Rhein 1359, Residenz des Fürstentums Simmern ab 1410; mittelalterliche Burg und Stadtbefestigung 1689 während des Pfälzischen Erbfolgekriegs zerstört. Neues Schloss 1708–1713, heute mit Hunsrück-Museum, Stadtbücherei und Tourist-Information; Museum 1921 gegründet, seit 1930 im Schloss. Historischer Rundweg mit Stephanskirche, Stadtmauerresten und Schinderhannesturm, in dem der Räuber 1799 gefangen war. Repräsentativer Punkt 49.982716, 7.519605 am Schlossplatz; Zoom 16 zeigt Schloss und historische Innenstadt. Hero-Bild Neues Schloss, Markus Braun, Wikimedia Commons, Public Domain. Eigenständige Stadt-Landingpage in sieben Sprachen, global discovery scope.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "de-boppard",
-      "name": "Boppard",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/boppard",
-      "source_file": "seo-pages/places/germany/boppard.js",
-      "coordinates": {
-        "lat": 50.23083,
-        "lon": 7.59111
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Boppard",
-        "de": "Boppard",
-        "en": "Boppard",
-        "es": "Boppard",
-        "fr": "Boppard",
-        "it": "Boppard",
-        "nl": "Boppard"
-      },
-      "aliases": [
-        "Boppard am Rhein",
-        "Boppard, Rhein-Hunsrück-Kreis",
-        "Boppard, Rhineland-Palatinate",
-        "Boppard, Germany"
-      ],
-      "sources": [
-        "https://www.boppard-tourismus.de/en/sightseeing/the-roman-fort/",
-        "https://www.boppard-tourismus.de/en/sightseeing/the-electoral-castle/",
-        "https://www.boppard-tourismus.de/en/sightseeing/churches/",
-        "https://www.boppard-tourismus.de/en/",
-        "https://www.welterbe-mittelrheintal.de/en/a-roemerkastell",
-        "https://www.welterbe-mittelrheintal.de/en/a-st-severus-kirche",
-        "https://commons.wikimedia.org/wiki/File:2018_03_Blick_%C3%BCber_Boppard.jpg"
-      ],
-      "editorial_notes": "Größte Stadt im Rhein-Hunsrück-Kreis, am Rhein im UNESCO-Welterbe Oberes Mittelrheintal. Keltische Siedlung Baudobriga; spätrömisches Kastell Bodobrica aus dem 4. Jahrhundert, ca. 308 × 154 m, dessen erhaltene Mauern Teile der Innenstadt umschließen. Die spätromanische Basilika St. Severus (12./13. Jh.) entstand auf dem Gelände römischer Militärbäder und prägt mit Doppeltürmen den Marktplatz. Weitere charakteristische Ziele: Kurfürstliche Burg am Rheinufer, Rheinallee/Altstadt, Weinberge Bopparder Hamm und Aussicht Vierseenblick. Repräsentativer Kartenpunkt 50.23083, 7.59111 im historischen Zentrum; Zoom 16 zeigt Markt, Kirche und Rhein. Hero-Foto Blick über Boppard mit St. Severus und Rheinpromenade, Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
-    },
-    {
-      "id": "de-lahnstein",
-      "name": "Lahnstein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/lahnstein",
-      "source_file": "seo-pages/places/germany/lahnstein.js",
-      "coordinates": {
-        "lat": 50.30962,
-        "lon": 7.59285
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lahnstein",
-        "de": "Lahnstein",
-        "en": "Lahnstein",
-        "es": "Lahnstein",
-        "fr": "Lahnstein",
-        "it": "Lahnstein",
-        "nl": "Lahnstein"
-      },
-      "aliases": [
-        "Lahnstein, Germany",
-        "Lahnstein am Rhein",
-        "Oberlahnstein",
-        "Niederlahnstein"
-      ],
-      "sources": [
-        "https://www.lahnstein.de/aktuelles/pressemeldungen/2025/januar/vor-1125-jahren-wurde-lahnstein-erstmals-erwaehnt/",
-        "https://www.lahnstein.de/aktuelles/pressemeldungen/2025/april/burg-lahneck-startet-in-die-neue-saison/",
-        "https://www.lahnstein.de/aktuelles/pressemeldungen/2024/november/vor-475-jahren-wird-letztmals-der-roemische-burgus-an-der-lahnmuendung-erwaehnt/",
-        "https://commons.wikimedia.org/wiki/File:Lahnstein,_die_Burg_Lahneck.jpg"
-      ],
-      "editorial_notes": "Stadt am Zusammenfluss der Lahn in den Rhein, größte Stadt im Rhein-Lahn-Kreis. Oberlahnstein erstmals um 900 als Logenstein erwähnt, Stadtrechte am 9. Januar 1324; Niederlahnstein entwickelte sich an der Lahnmündung. Burg Lahneck um 1245 durch Mainzer Erzbischöfe zum Schutz der Lahnmündung errichtet. Weitere charakteristische Ziele: Salhofplatz, Hexenturm, Johanniskirche, Schloss Martinsburg und Lahnpromenade. Die heutigen Stadtteile Ober- und Niederlahnstein wurden 1969 vereinigt. Repräsentativer Punkt 50.30962, 7.59285 am historischen Stadtzentrum; Zoom 16. Hero-Foto Burg Lahneck, Dguendel, Wikimedia Commons, CC BY 3.0. Eigenständige Stadt-Landingpage in sieben Sprachen, global discovery scope.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    }
-    ,{
-      "id": "de-ludwigshafen-am-rhein",
-      "name": "Ludwigshafen am Rhein",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ludwigshafen-am-rhein",
-      "source_file": "seo-pages/places/germany/ludwigshafen-am-rhein.js",
-      "coordinates": {
-        "lat": 49.48121,
-        "lon": 8.44519
-      },
-      "parent_id": "de-rheinland-pfalz",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ludwigshafen nad Rýnem",
-        "de": "Ludwigshafen am Rhein",
-        "en": "Ludwigshafen am Rhine",
-        "es": "Ludwigshafen am Rin",
-        "fr": "Ludwigshafen-sur-le-Rhin",
-        "it": "Ludwigshafen sul Reno",
-        "nl": "Ludwigshafen aan de Rijn"
-      },
-      "aliases": [
-        "Ludwigshafen am Rhein",
-        "Ludwigshafen",
-        "Ludwigshafen, Germany",
-        "Ludwigshafen, Rheinland-Pfalz"
-      ],
-      "sources": [
-        "https://www.ludwigshafen.de/",
-        "https://www.germany.travel/en/cities-culture/ludwigshafen.html",
-        "https://www.hwg-lu.de/international/exchange-students-from-partner-institutions/before-mobility/about-ludwigshafen-am-rhein",
-        "https://kulturland.rlp.de/datenbanken/einrichtungen/einrichtung/stadtmuseum-ludwigshafen",
-        "https://commons.wikimedia.org/wiki/File:Berliner_Platz_in_Ludwigshafen.jpg"
-      ],
-      "editorial_notes": "Mladé samostatné město na levém břehu Rýna naproti Mannheimu, správní sídlo Rhein-Pfalz-Kreis. Historie navazuje na předmostí Rheinschanze; území získalo název Ludwigshafen roku 1843, samostatnost 1853 a městská práva 1859. Založení BASF v roce 1865 zásadně ovlivnilo průmyslový růst. Kulturní charakter reprezentuje Wilhelm-Hack-Museum s kolekcí moderního umění a keramickou fasádou podle Joana Miróa, Max Billova Endlose Treppe, Ebertpark, Parkinsel, promenáda Rýna a stará čtvrť Hemshof. Reprezentativní bod 49.48121,8.44519; mapový výřez zoom 15 pro centrální oblast a říční nábřeží. Hero foto Berliner Platz, Immanuel Giel, Wikimedia Commons, CC0 1.0. Discovery scope global.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
