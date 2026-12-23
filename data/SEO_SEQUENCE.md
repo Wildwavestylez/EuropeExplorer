@@ -1898,7 +1898,7 @@ První společně potvrzené destinace v pořadí výroby:
 1891. Kusel – Kreisstadt Landkreis Kusel, historické správní centrum západní Falce s tržištěm, muzeem a okolní krajinou — HOTOVO
 1892. Schönenberg-Kübelberg – největší další obec Landkreis Kusel, regionální centrum v oblasti Westrichu s historickými místními částmi — HOTOVO
 1893. Waldmohr – druhá největší další obec Landkreis Kusel, regionální sídlo poblíž hranice Sárska s okolní venkovskou krajinou — PSČ
-1894. Mainz – hlavní město Rheinland-Pfalz a samostatné město (kreisfreie Stadt), historické centrum na Rýně s katedrálou, římským dědictvím a významnou kulturní i univerzitní funkcí
+1894. Mainz – hlavní město Rheinland-Pfalz a samostatné město (kreisfreie Stadt), historické centrum na Rýně s katedrálou, římským dědictvím a významnou kulturní i univerzitní funkcí — HOTOVO
 1895. Ingelheim am Rhein – Kreisstadt Landkreis Mainz-Bingen, historické město známé císařským palácem Karla Velikého, vinařstvím a polohou na Rýně
 1896. Bingen am Rhein – největší další město Landkreis Mainz-Bingen, historické město na soutoku Rýna a Nahe s památkami UNESCO v údolí Horního středního Rýna
 1897. Nieder-Olm – druhé největší další město Landkreis Mainz-Bingen, rostoucí regionální centrum v Rheinhessenu s vinařskou tradicí — PSČ
