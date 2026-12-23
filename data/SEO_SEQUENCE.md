@@ -1851,7 +1851,7 @@ První společně potvrzené destinace v pořadí výroby:
 1844. Saarlouis – Kreisstadt Landkreis Saarlouis, historické pevnostní město na řece Saar s barokním centrem a významnou regionální funkcí — HOTOVO
 1845. Dillingen/Saar – druhé největší město Landkreis Saarlouis, průmyslové a regionální centrum na soutoku řek Saar a Prims — HOTOVO
 1846. Lebach – třetí největší město Landkreis Saarlouis, regionální centrum v srdci Sárska s historickým jádrem a okolní zelenou krajinou — PSČ
-1847. Homburg – Kreisstadt Saarpfalz-Kreis, historické centrum s tržištěm a římským dědictvím, významné zdravotnické, univerzitní a regionální centrum
+1847. Homburg – Kreisstadt Saarpfalz-Kreis, historické centrum s tržištěm a římským dědictvím, významné zdravotnické, univerzitní a regionální centrum — HOTOVO
 1848. St. Ingbert – největší další město Saarpfalz-Kreis, historické průmyslové a kulturní centrum na západě okresu
 1849. Blieskastel – třetí největší město Saarpfalz-Kreis, barokní historické centrum a brána do biosférické rezervace Bliesgau — PSČ
 1850. St. Wendel – Kreisstadt Landkreis St. Wendel, historické centrum s bazilikou, tržištěm a významnou regionální funkcí v severním Sársku
