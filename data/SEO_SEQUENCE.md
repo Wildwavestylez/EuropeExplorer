@@ -1831,7 +1831,7 @@ První společně potvrzené destinace v pořadí výroby:
 1824. Rotenburg an der Fulda – třetí největší město Landkreis Hersfeld-Rotenburg, malebné hrázděné historické centrum, zámek Landgrafenschloss a poloha na řece Fulda — PSČ
 1825. Kassel – samostatné statutární město a centrum Regierungsbezirk Kassel, kulturní město s Bergpark Wilhelmshöhe UNESCO, Herkulesem, zámkem a významnými muzei — HOTOVO
 1826. Baunatal – největší město Landkreis Kassel, průmyslové a regionální centrum s Volkswagenwerk, městskými parky a dobrou dostupností do Kasselu — HOTOVO
-1827. Vellmar – druhé největší město Landkreis Kassel, zelené příměstské centrum severně od Kasselu s rekreačními plochami podél řeky Ahne a městským parkem Ahnepark
+1827. Vellmar – druhé největší město Landkreis Kassel, zelené příměstské centrum severně od Kasselu s rekreačními plochami podél řeky Ahne a městským parkem Ahnepark — HOTOVO
 1828. Homberg (Efze) – Kreisstadt Schwalm-Eder-Kreis, historické centrum s hrázděnými domy, tržištěm, kostelem sv. Marie a polohou v údolí řeky Efze
 1829. Schwalmstadt – největší město Schwalm-Eder-Kreis, regionální centrum vzniklé spojením historických měst Treysa a Ziegenhain, s hrázděným centrem Treysa a vodním zámkem Ziegenhain
 1830. Fritzlar – druhé největší město Schwalm-Eder-Kreis, významné historické město s románskou katedrálou sv. Petra, hrázděným tržištěm a středověkými hradbami — PSČ
