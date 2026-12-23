@@ -1949,7 +1949,7 @@ První společně potvrzené destinace v pořadí výroby:
 1940. Jülich – druhé největší město Kreis Düren, renesanční pevnostní město s citadelou, historickým centrem a výzkumným kampusem Forschungszentrum Jülich — HOTOVO
 1941. Euskirchen – Kreisstadt Kreis Euskirchen, historické regionální centrum s tržištěm, městským muzeem a polohou mezi Kolínem a Eifelem — HOTOVO
 1942. Mechernich – druhé největší město Kreis Euskirchen, regionální centrum v Eifelu známé hornickým dědictvím, muzeem LVR-Freilichtmuseum Kommern a hradem Satzvey — HOTOVO
-1943. Heinsberg – Kreisstadt Kreis Heinsberg, historické město na řece Wurm s pozůstatky opevnění, kostely a významnou funkcí v západním pohraničí Německa
+1943. Heinsberg – Kreisstadt Kreis Heinsberg, historické město na řece Wurm s pozůstatky opevnění, kostely a významnou funkcí v západním pohraničí Německa — HOTOVO
 1944. Erkelenz – největší další město Kreis Heinsberg, historické centrum s bazilikou sv. Lamberta, tržištěm a regionální tradicí v oblasti Dolního Rýna
 1945. Gummersbach – Kreisstadt Oberbergischer Kreis, historické a průmyslové centrum Bergisches Land s městským jádrem, kulturními institucemi a okolními lesnatými kopci
 1946. Wiehl – druhé největší město Oberbergischer Kreis, malebné regionální centrum s historickými místními částmi, jeskyní Wiehler Tropfsteinhöhle a přírodou Oberbergisches Land
