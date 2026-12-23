@@ -1,7 +1,7 @@
 {
-  "registry_version": 979,
+  "registry_version": 980,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "supported_languages": [
     "cs",
     "de",
@@ -4077,6 +4077,62 @@
       "source_file": "seo-pages/places/germany/rheinland-pfalz.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
+    },
+    {
+      "id": "de-nordrhein-westfalen",
+      "name": "Severní Porýní-Vestfálsko",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "de-koeln",
+        "de-leverkusen",
+        "de-bonn"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Severní Porýní-Vestfálsko",
+        "de": "Nordrhein-Westfalen",
+        "en": "North Rhine-Westphalia",
+        "es": "Renania del Norte-Westfalia",
+        "fr": "Rhénanie-du-Nord-Westphalie",
+        "it": "Renania Settentrionale-Vestfalia",
+        "nl": "Noordrijn-Westfalen"
+      },
+      "aliases": [
+        "Nordrhein-Westfalen",
+        "North Rhine-Westphalia",
+        "NRW"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          5.8,
+          50.3,
+          9.5,
+          52.6
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země, nejlidnatější v Německu. Regionální landing page propojuje rýnská města, průmyslovou kulturu Porúří, šest památek UNESCO, Münsterland, Eifel a Sauerland. Ověřená reprezentativní mapa je široký pohled 51.45,7.2 zoom 7. Hero fotografie Schloss Drachenburg v Königswinteru, autor Ger4e81, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Germany Travel / NRW Tourismus: https://www.germany.travel/de/inspiring-germany/nordrhein-westfalen.html ; https://www.nrw-tourismus.de/regionen ; https://www.nrw-tourismus.de/kultur/unesco-welterbe ; https://commons.wikimedia.org/wiki/File:Schloss_Drachenburg,_Koeningswinter.jpg",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/nordrhein-westfalen",
+      "source_file": "seo-pages/places/germany/nordrhein-westfalen.js"
     }
   ]
 }
