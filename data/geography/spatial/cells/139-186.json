@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-konz",
+      "name": "Konz",
+      "route": "/places/germany/konz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7008,
+        "lon": 6.5753
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Konz",
+        "de": "Konz",
+        "en": "Konz",
+        "es": "Konz",
+        "fr": "Konz",
+        "it": "Konz",
+        "nl": "Konz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-losheim-am-see",
       "name": "Losheim am See",
       "route": "/places/germany/losheim-am-see",
@@ -251,6 +282,68 @@
         "fr": "Saarlouis",
         "it": "Saarlouis",
         "nl": "Saarlouis"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-schweich",
+      "name": "Schweich",
+      "route": "/places/germany/schweich",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.822,
+        "lon": 6.752
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schweich",
+        "de": "Schweich",
+        "en": "Schweich",
+        "es": "Schweich",
+        "fr": "Schweich",
+        "it": "Schweich",
+        "nl": "Schweich"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-trier",
+      "name": "Trier",
+      "route": "/places/germany/trier",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7567,
+        "lon": 6.6414
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trier",
+        "de": "Trier",
+        "en": "Trier",
+        "es": "Tréveris",
+        "fr": "Trèves",
+        "it": "Treviri",
+        "nl": "Trier"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

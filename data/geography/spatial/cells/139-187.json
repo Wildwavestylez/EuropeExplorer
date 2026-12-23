@@ -194,6 +194,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-contwig",
+      "name": "Contwig",
+      "route": "/places/germany/contwig",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2558,
+        "lon": 7.3745
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Contwig",
+        "de": "Contwig",
+        "en": "Contwig",
+        "es": "Contwig",
+        "fr": "Contwig",
+        "it": "Contwig",
+        "nl": "Contwig"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-dahn",
+      "name": "Dahn",
+      "route": "/places/germany/dahn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1508,
+        "lon": 7.7797
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dahn",
+        "de": "Dahn",
+        "en": "Dahn",
+        "es": "Dahn",
+        "fr": "Dahn",
+        "it": "Dahn",
+        "nl": "Dahn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-homburg",
       "name": "Homburg",
       "route": "/places/germany/homburg",

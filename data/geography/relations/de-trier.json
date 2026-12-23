@@ -3,9 +3,25 @@
   "locales": {
     "cs": [
       {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-schweich",
+        "name": "Schweich",
+        "route": "/places/germany/schweich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
         "id": "de-bitburg",
         "name": "Bitburg",
-        "route": "/cs/places/germany/bitburg",
+        "route": "/places/germany/bitburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -13,7 +29,7 @@
       {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
-        "route": "/cs/places/germany/losheim-am-see",
+        "route": "/places/germany/losheim-am-see",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -21,7 +37,7 @@
       {
         "id": "de-saarland",
         "name": "Saarland",
-        "route": "/cs/places/germany/saarland",
+        "route": "/places/germany/saarland",
         "country_code": "DE",
         "type": "region",
         "distance_km": 29
@@ -29,7 +45,7 @@
       {
         "id": "de-wadern",
         "name": "Wadern",
-        "route": "/cs/places/germany/wadern",
+        "route": "/places/germany/wadern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -37,7 +53,7 @@
       {
         "id": "de-wittlich",
         "name": "Wittlich",
-        "route": "/cs/places/germany/wittlich",
+        "route": "/places/germany/wittlich",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -45,33 +61,33 @@
       {
         "id": "de-merzig",
         "name": "Merzig",
-        "route": "/cs/places/germany/merzig",
+        "route": "/places/germany/merzig",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "de-bernkastel-kues",
-        "name": "Bernkastel-Kues",
-        "route": "/cs/places/germany/bernkastel-kues",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-birkenfeld",
-        "name": "Birkenfeld",
-        "route": "/cs/places/germany/birkenfeld",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "de": [
       {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-schweich",
+        "name": "Schweich",
+        "route": "/places/germany/schweich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
         "id": "de-bitburg",
         "name": "Bitburg",
-        "route": "/de/places/germany/bitburg",
+        "route": "/places/germany/bitburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -79,7 +95,7 @@
       {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
-        "route": "/de/places/germany/losheim-am-see",
+        "route": "/places/germany/losheim-am-see",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -87,7 +103,7 @@
       {
         "id": "de-saarland",
         "name": "Saarland",
-        "route": "/de/places/germany/saarland",
+        "route": "/places/germany/saarland",
         "country_code": "DE",
         "type": "region",
         "distance_km": 29
@@ -95,7 +111,7 @@
       {
         "id": "de-wadern",
         "name": "Wadern",
-        "route": "/de/places/germany/wadern",
+        "route": "/places/germany/wadern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -103,7 +119,7 @@
       {
         "id": "de-wittlich",
         "name": "Wittlich",
-        "route": "/de/places/germany/wittlich",
+        "route": "/places/germany/wittlich",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -111,33 +127,33 @@
       {
         "id": "de-merzig",
         "name": "Merzig",
-        "route": "/de/places/germany/merzig",
+        "route": "/places/germany/merzig",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "de-bernkastel-kues",
-        "name": "Bernkastel-Kues",
-        "route": "/de/places/germany/bernkastel-kues",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-birkenfeld",
-        "name": "Birkenfeld",
-        "route": "/de/places/germany/birkenfeld",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "en": [
       {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-schweich",
+        "name": "Schweich",
+        "route": "/places/germany/schweich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
         "id": "de-bitburg",
         "name": "Bitburg",
-        "route": "/en/places/germany/bitburg",
+        "route": "/places/germany/bitburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -145,7 +161,7 @@
       {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
-        "route": "/en/places/germany/losheim-am-see",
+        "route": "/places/germany/losheim-am-see",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -153,7 +169,7 @@
       {
         "id": "de-saarland",
         "name": "Saarland",
-        "route": "/en/places/germany/saarland",
+        "route": "/places/germany/saarland",
         "country_code": "DE",
         "type": "region",
         "distance_km": 29
@@ -161,7 +177,7 @@
       {
         "id": "de-wadern",
         "name": "Wadern",
-        "route": "/en/places/germany/wadern",
+        "route": "/places/germany/wadern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -169,7 +185,7 @@
       {
         "id": "de-wittlich",
         "name": "Wittlich",
-        "route": "/en/places/germany/wittlich",
+        "route": "/places/germany/wittlich",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -177,33 +193,33 @@
       {
         "id": "de-merzig",
         "name": "Merzig",
-        "route": "/en/places/germany/merzig",
+        "route": "/places/germany/merzig",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "de-bernkastel-kues",
-        "name": "Bernkastel-Kues",
-        "route": "/en/places/germany/bernkastel-kues",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-birkenfeld",
-        "name": "Birkenfeld",
-        "route": "/en/places/germany/birkenfeld",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "es": [
       {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-schweich",
+        "name": "Schweich",
+        "route": "/places/germany/schweich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
         "id": "de-bitburg",
         "name": "Bitburg",
-        "route": "/es/places/germany/bitburg",
+        "route": "/places/germany/bitburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -211,7 +227,7 @@
       {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
-        "route": "/es/places/germany/losheim-am-see",
+        "route": "/places/germany/losheim-am-see",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -219,7 +235,7 @@
       {
         "id": "de-saarland",
         "name": "Sarre",
-        "route": "/es/places/germany/saarland",
+        "route": "/places/germany/saarland",
         "country_code": "DE",
         "type": "region",
         "distance_km": 29
@@ -227,7 +243,7 @@
       {
         "id": "de-wadern",
         "name": "Wadern",
-        "route": "/es/places/germany/wadern",
+        "route": "/places/germany/wadern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -235,7 +251,7 @@
       {
         "id": "de-wittlich",
         "name": "Wittlich",
-        "route": "/es/places/germany/wittlich",
+        "route": "/places/germany/wittlich",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -243,33 +259,33 @@
       {
         "id": "de-merzig",
         "name": "Merzig",
-        "route": "/es/places/germany/merzig",
+        "route": "/places/germany/merzig",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "de-bernkastel-kues",
-        "name": "Bernkastel-Kues",
-        "route": "/es/places/germany/bernkastel-kues",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-birkenfeld",
-        "name": "Birkenfeld",
-        "route": "/es/places/germany/birkenfeld",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "fr": [
       {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-schweich",
+        "name": "Schweich",
+        "route": "/places/germany/schweich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
         "id": "de-bitburg",
         "name": "Bitburg",
-        "route": "/fr/places/germany/bitburg",
+        "route": "/places/germany/bitburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -277,7 +293,7 @@
       {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
-        "route": "/fr/places/germany/losheim-am-see",
+        "route": "/places/germany/losheim-am-see",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -285,7 +301,7 @@
       {
         "id": "de-saarland",
         "name": "Sarre",
-        "route": "/fr/places/germany/saarland",
+        "route": "/places/germany/saarland",
         "country_code": "DE",
         "type": "region",
         "distance_km": 29
@@ -293,7 +309,7 @@
       {
         "id": "de-wadern",
         "name": "Wadern",
-        "route": "/fr/places/germany/wadern",
+        "route": "/places/germany/wadern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -301,7 +317,7 @@
       {
         "id": "de-wittlich",
         "name": "Wittlich",
-        "route": "/fr/places/germany/wittlich",
+        "route": "/places/germany/wittlich",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -309,33 +325,33 @@
       {
         "id": "de-merzig",
         "name": "Merzig",
-        "route": "/fr/places/germany/merzig",
+        "route": "/places/germany/merzig",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "de-bernkastel-kues",
-        "name": "Bernkastel-Kues",
-        "route": "/fr/places/germany/bernkastel-kues",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-birkenfeld",
-        "name": "Birkenfeld",
-        "route": "/fr/places/germany/birkenfeld",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "it": [
       {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-schweich",
+        "name": "Schweich",
+        "route": "/places/germany/schweich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
         "id": "de-bitburg",
         "name": "Bitburg",
-        "route": "/it/places/germany/bitburg",
+        "route": "/places/germany/bitburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -343,7 +359,7 @@
       {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
-        "route": "/it/places/germany/losheim-am-see",
+        "route": "/places/germany/losheim-am-see",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -351,7 +367,7 @@
       {
         "id": "de-saarland",
         "name": "Saarland",
-        "route": "/it/places/germany/saarland",
+        "route": "/places/germany/saarland",
         "country_code": "DE",
         "type": "region",
         "distance_km": 29
@@ -359,7 +375,7 @@
       {
         "id": "de-wadern",
         "name": "Wadern",
-        "route": "/it/places/germany/wadern",
+        "route": "/places/germany/wadern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -367,7 +383,7 @@
       {
         "id": "de-wittlich",
         "name": "Wittlich",
-        "route": "/it/places/germany/wittlich",
+        "route": "/places/germany/wittlich",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -375,33 +391,33 @@
       {
         "id": "de-merzig",
         "name": "Merzig",
-        "route": "/it/places/germany/merzig",
+        "route": "/places/germany/merzig",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "de-bernkastel-kues",
-        "name": "Bernkastel-Kues",
-        "route": "/it/places/germany/bernkastel-kues",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-birkenfeld",
-        "name": "Birkenfeld",
-        "route": "/it/places/germany/birkenfeld",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "nl": [
       {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "de-schweich",
+        "name": "Schweich",
+        "route": "/places/germany/schweich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
         "id": "de-bitburg",
         "name": "Bitburg",
-        "route": "/nl/places/germany/bitburg",
+        "route": "/places/germany/bitburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -409,7 +425,7 @@
       {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
-        "route": "/nl/places/germany/losheim-am-see",
+        "route": "/places/germany/losheim-am-see",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -417,7 +433,7 @@
       {
         "id": "de-saarland",
         "name": "Saarland",
-        "route": "/nl/places/germany/saarland",
+        "route": "/places/germany/saarland",
         "country_code": "DE",
         "type": "region",
         "distance_km": 29
@@ -425,7 +441,7 @@
       {
         "id": "de-wadern",
         "name": "Wadern",
-        "route": "/nl/places/germany/wadern",
+        "route": "/places/germany/wadern",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -433,7 +449,7 @@
       {
         "id": "de-wittlich",
         "name": "Wittlich",
-        "route": "/nl/places/germany/wittlich",
+        "route": "/places/germany/wittlich",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -441,26 +457,10 @@
       {
         "id": "de-merzig",
         "name": "Merzig",
-        "route": "/nl/places/germany/merzig",
+        "route": "/places/germany/merzig",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "de-bernkastel-kues",
-        "name": "Bernkastel-Kues",
-        "route": "/nl/places/germany/bernkastel-kues",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-birkenfeld",
-        "name": "Birkenfeld",
-        "route": "/nl/places/germany/birkenfeld",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ]
   }
