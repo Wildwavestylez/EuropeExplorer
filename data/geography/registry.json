@@ -1,5 +1,5 @@
 {
-  "registry_version": 1416,
+  "registry_version": 1417,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-23",
   "supported_languages": [
@@ -68522,7 +68522,59 @@
         "https://www.visitmosel.de/stadt-kultur/poi/historisches-stadt-und-ortsbild-schweich"
       ],
       "editorial_notes": "Samostatná městská destinace na střední Mosele severně od Trevíru, sídlo Verbandsgemeinde Schweich a hlavní město Römische Weinstraße. Archeologie dokládá keltské a římské osídlení; v roce 762 přešlo Schweich do majetku kláštera Prüm. Niederprümer Hof stojí na zbytcích římské vily a dnes funguje jako kulturní centrum s expozicí Stefana Andresa. Výraznou památkou je pětiúhelníkový Fährturm, připomínka někdejšího důležitého přívozu přes Moselu. Městská práva získalo Schweich v roce 1984. Reprezentativní mapový bod historického centra a věže: 49.8220,6.7520 zoom 16. Hero fotografie Faehrturm-schweich.jpg, autor Schweich, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Schweich, Römische Weinstraße Tourist Information, Wikimedia Commons."
+    },
+    {
+      "id": "de-daun",
+      "name": "Daun",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/daun",
+      "source_file": "seo-pages/places/germany/daun.js",
+      "coordinates": {
+        "lat": 50.1975,
+        "lon": 6.8305
+      },
+      "parent_id": "de-rheinland-pfalz",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Daun",
+        "de": "Daun",
+        "en": "Daun",
+        "es": "Daun",
+        "fr": "Daun",
+        "it": "Daun",
+        "nl": "Daun"
+      },
+      "aliases": [
+        "Daun",
+        "Daun, Vulkaneifel",
+        "Daun, Rheinland-Pfalz",
+        "Daun, Germany"
+      ],
+      "sources": [
+        "https://stadt-daun.de/",
+        "https://stadt-daun.de/stadtprofil/",
+        "https://www.rlp-tourismus.com/en/infosystem/daun/poi.html",
+        "https://www.gesundland-vulkaneifel.de/pois/daun-1",
+        "https://www.kneippverband.de/heilbaeder-und-kurorte/daun/",
+        "https://commons.wikimedia.org/wiki/File:Daun_sommer.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Vulkaneifel, heilklimatischer Kur- und Kneippkurort in der Eifel. Der Name wird häufig mit keltisch Duron (Festung/Burg) verbunden; auf dem Burgberg stand eine Burg, die 1352 bei der Eroberung durch den Trierer Kurfürsten zerstört wurde. Mineralquellen, Dunaris-Heilquelle, Kurpark und Hotzendrees prägen die Kurtradition. Daun ist Ausgangspunkt für Eifelsteig, Lieserpfad und Maare-Mosel-Radweg. Nahe liegen drei berühmte Vulkanmaare: Gemündener, Weinfelder und Schalkenmehrener Maar, als „Augen der Eifel“ bekannt. Vulkanmuseum Daun erzählt Geologie und Vulkanismus der Region; historische Innenstadt, Amtshaus und St. Nikolaus prägen den Ortskern. Repräsentativer Map-Punkt am historischen Zentrum/Burgberg 50.1975, 6.8305, Zoom 16. Hero-Foto Daun sommer.jpg, Fotograf Michael Meding, ursprünglicher Upload/Commons-Nutzer Factory X, Wikimedia Commons, CC BY-SA 2.0 DE. Quellen: Stadt Daun, Rheinland-Pfalz Tourismus, GesundLand Vulkaneifel, Kneipp-Bund, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     }
   ],
-  "version": 1398
+  "version": 1399
 }
