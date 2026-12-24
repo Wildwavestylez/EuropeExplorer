@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-const SITE='https://europe-explorer.org', SLUG='/places/germany/kreuztal', ID='de-kreuztal', CENTER={lat:'50.9581',lon:'7.9977',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Kindelsbergturm_2007_2.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Kindelsbergturm_2007_2.jpg',author:'Stadt Kreuztal als Untere Denkmalbehörde',license:'Public domain',licenseUrl:'https://commons.wikimedia.org/wiki/File:Kindelsbergturm_2007_2.jpg'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const SITE='https://europe-explorer.org', SLUG='/places/germany/kreuztal', ID='de-kreuztal', CENTER={lat:'50.96083',lon:'7.99889',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Kindelsbergturm_2007_2.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Kindelsbergturm_2007_2.jpg',author:'Stadt Kreuztal als Untere Denkmalbehörde',license:'Public domain',licenseUrl:'https://commons.wikimedia.org/wiki/File:Kindelsbergturm_2007_2.jpg'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
 const T={
