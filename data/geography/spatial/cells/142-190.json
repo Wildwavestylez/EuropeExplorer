@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-schladen",
+      "name": "Schladen",
+      "route": "/places/germany/schladen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.023,
+        "lon": 10.5415
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schladen",
+        "de": "Schladen",
+        "en": "Schladen",
+        "es": "Schladen",
+        "fr": "Schladen",
+        "it": "Schladen",
+        "nl": "Schladen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-wittingen",
       "name": "Wittingen",
       "route": "/places/germany/wittingen",
