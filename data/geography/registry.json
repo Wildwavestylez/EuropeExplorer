@@ -1,5 +1,5 @@
 {
-  "registry_version": 1475,
+  "registry_version": 1476,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72691,6 +72691,58 @@
       "discovery_scope": "global",
       "created_from": "seo_sequence",
       "editorial_notes": "Kreisstadt Siegen-Wittgenstein, univerzitní a kulturní centrum Siegerlandu. Horní zámek, středověká výšinná pevnost a dnešní Siegerlandmuseum s díly Rubense a hornickou expozicí; Dolní zámek vystavěný 1695–1720 jako rezidence Nassau-Siegen, nyní součást univerzity; Nikolaikirche se zlatým Krönchen jako městským symbolem; hornická a hutnická tradice regionu. Siegen je rodiště Petera Paula Rubense (1577). Mapový bod historického centra 50.8743,8.0243 zoom 16. Hero fotografie Stadt Siegen.jpg, Rahel142, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.siegen.de/kultur-tourismus/historischer-stadtrundgang/oberes-schloss-und-siegerlandmuseum ; https://www.siegen.de/kultur-tourismus/historischer-stadtrundgang/unteres-schloss-und-fuerstengruft ; https://www.siegen.de/kultur-tourismus/historischer-stadtrundgang ; https://www.siegerlandmuseum.de/en/the-museum/about-the-museum ; https://commons.wikimedia.org/wiki/File:Stadt_Siegen.jpg"
+    },
+    {
+      "id": "de-kreuztal",
+      "name": "Kreuztal",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/kreuztal",
+      "source_file": "seo-pages/places/germany/kreuztal.js",
+      "coordinates": {
+        "lat": 50.96083,
+        "lon": 7.99889
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kreuztal",
+        "de": "Kreuztal",
+        "en": "Kreuztal",
+        "es": "Kreuztal",
+        "fr": "Kreuztal",
+        "it": "Kreuztal",
+        "nl": "Kreuztal"
+      },
+      "aliases": [
+        "Kreuztal",
+        "Kreuztal, Siegerland",
+        "Kreuztal, North Rhine-Westphalia",
+        "Kreuztal, Nordrhein-Westfalen",
+        "Kreuztal, Germany"
+      ],
+      "sources": [
+        "https://www.kreuztal.de/freizeit-und-tourismus/tourismus/stadtinfo/geografie/",
+        "https://www.kreuztal.de/freizeit-und-tourismus/tourismus/stadtinfo/geschichte/",
+        "https://www.kreuztal.de/freizeit-und-tourismus/tourismus/sehenswuerdigkeiten-und-ausflugsziele/",
+        "https://www.kreuztal.de/leben-in-kreuztal/bauen-und-wohnen/denkmalschutz/",
+        "https://commons.wikimedia.org/wiki/File:Kindelsbergturm_2007_2.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Kreis Siegen-Wittgenstein, globální scope. Kreuztal leží v severním Siegerlandu na úpatí Rothaargebirge, mezi údolími Ferndorf, Littfe a Heesbach; cca 60 % území tvoří lesy. Ferndorf je doložen od roku 1067 a kostel má románsko-středověké části ze 13. století. „Kreuzthal“ se objevuje v matrice 1826; železnice Ruhr-Sieg byla otevřena 1861 a podpořila hutní a průmyslový růst. Reprezentativní zajímavosti: 618m Kindelsberg s rozhlednou z 1907, Dreslers Park s vilami a kulturním centrem (1860–1880), renesanční Schloss Junkernhees (1523), evangelický kostel Ferndorf a místní muzeum. Mapa: oficiální souřadnice města 50.96083, 7.99889, zoom 16. Hero fotografie Kindelsbergturm 2007 2.jpg, Stadt Kreuztal als Untere Denkmalbehörde, public domain; licenční svolení ověřeno na Wikimedia Commons."
     }
   ],
   "version": 1447
