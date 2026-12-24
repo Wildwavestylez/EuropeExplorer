@@ -8,7 +8,7 @@ const CENTER = { lat: 52.75, lon: 9.5, zoom: 7 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const REGION = regionRegistry.regions.find(region => region.id === REGION_ID)
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/L%C3%BCneburger_Heide_bei_Wilsede.JPG/1280px-L%C3%BCneburger_Heide_bei_Wilsede.JPG',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%BCneburger_Heide_bei_Wilsede.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:L%C3%BCneburger_Heide_bei_Wilsede.JPG',
   author: 'Daniel Ossenkop',
   license: 'CC BY-SA 3.0',
