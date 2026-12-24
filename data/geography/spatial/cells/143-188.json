@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-delmenhorst",
+      "name": "Delmenhorst",
+      "route": "/places/germany/delmenhorst",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.0511,
+        "lon": 8.6309
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Delmenhorst",
+        "de": "Delmenhorst",
+        "en": "Delmenhorst",
+        "es": "Delmenhorst",
+        "fr": "Delmenhorst",
+        "it": "Delmenhorst",
+        "nl": "Delmenhorst"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-geestland",
       "name": "Geestland",
       "route": "/places/germany/geestland",
