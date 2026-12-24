@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-lueneburg",
+      "name": "Lüneburg",
+      "route": "/places/germany/lueneburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.2504,
+        "lon": 10.4078
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lüneburg",
+        "de": "Lüneburg",
+        "en": "Lüneburg",
+        "es": "Lüneburg",
+        "fr": "Lüneburg",
+        "it": "Lüneburg",
+        "nl": "Lüneburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-winsen-luhe",
       "name": "Winsen (Luhe)",
       "route": "/places/germany/winsen-luhe",
