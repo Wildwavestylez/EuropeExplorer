@@ -1,5 +1,5 @@
 {
-  "registry_version": 1514,
+  "registry_version": 1515,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77300,6 +77300,57 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Hoyerswerda_1.JPG"
       ],
       "editorial_notes": "Samostatná městská destinace v Horní Lužici, Sasko, okres Bautzen. Hoyerswerda (lužickosrbsky Wojerecy) poprvé písemně zmíněna 1268, městská práva 1423. Zámek má původ ve vodním hradu 13. století, renesanční podobu získal za Seyfrieda von Promnitz koncem 16. století, v 18. století doplněn barokními prvky; dnes městské muzeum, vedle zoo. Nové město stavěno od 1955 pro hnědouhelný a energetický průmysl, vrchol přibližně 72 tisíc obyvatel 1981. Strukturální změna přetváří bývalé doly v Lausitzer Seenland. Reprezentativní mapový bod historického centra a zámku: 51.4378,14.2500, zoom 16. Hero fotografie Schloss Hoyerswerda 1.JPG, SeptemberWoman, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Stadtgeschichte, městský turistický portál a Wikimedia Commons."
+    },
+    {
+      "id": "de-goerlitz",
+      "name": "Görlitz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/goerlitz",
+      "source_file": "seo-pages/places/germany/goerlitz.js",
+      "coordinates": {
+        "lat": 51.1567,
+        "lon": 14.9922
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Görlitz",
+        "de": "Görlitz",
+        "en": "Görlitz",
+        "es": "Görlitz",
+        "fr": "Görlitz",
+        "it": "Görlitz",
+        "nl": "Görlitz"
+      },
+      "aliases": [
+        "Goerlitz",
+        "Görlitz, Saxony, Germany",
+        "Europastadt Görlitz/Zgorzelec",
+        "Görliwood"
+      ],
+      "sources": [
+        "https://www.visitgoerlitz.de/",
+        "https://www.goerlitztourismus.de/home/g%C3%B6rlitz-chronik/",
+        "https://www.sachsen-tourismus.de/reiseziele/stadtschoenheiten/goerlitz",
+        "https://www.denkmalschutz.de/denkmal/altstadt-goerlitz-4261.html",
+        "https://commons.wikimedia.org/wiki/File:Altstadt_G%C3%B6rlitz.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Görlitz v Sasku, globální discovery scope. Město vyrostlo na Via Regia; více než 4 000 historických památek od pozdní gotiky přes renesanci a baroko po Jugendstil, zachovalé centrum a Untermarkt/Obermarkt. Peterskirche s dvojicí věží a Sonnenorgel. Po druhé světové válce město rozděleno hranicí; východní část Zgorzelec v Polsku, dnes propojené historickým mostem v rámci Europastadt. Známé filmové lokace Görliwood. Reprezentativní bod 51.1567,14.9922 u historického centra/Obermarkt, zoom 16. Hero fotografie Altstadt Görlitz.jpg, Frank Kuropka, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Visit Görlitz, Görlitz Tourismus Chronik, Sachsen Tourismus, Deutsche Stiftung Denkmalschutz a Wikimedia Commons."
     }
   ],
   "version": 1513
