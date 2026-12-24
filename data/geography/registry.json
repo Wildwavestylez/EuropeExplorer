@@ -1,5 +1,5 @@
 {
-  "registry_version": 1499,
+  "registry_version": 1500,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -75810,7 +75810,63 @@
         "Emden, Lower Saxony, Germany"
       ],
       "editorial_notes": "Samostatné přístavní město Východního Fríska u ústí Ems; historický Ratsdelft s muzejními loděmi, radnice a Ostfriesisches Landesmuseum, Kunsthalle Emden, Johannes a Lasco Bibliothek, Otto Huus a městské kanály. Reprezentativní bod historického přístavu a radnice: 53.3667, 7.2059, zoom 16. Hero fotografie: Ratsdelft, Rathaus und Museumskreuzer Georg Breusing (Emden, 2023).jpg, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.emden-touristik.de/ ; https://www.emden.de/kultur/sehenswertes/ ; https://www.landesmuseum-emden.de/das-olme/ueber-uns ; https://commons.wikimedia.org/wiki/File:Ratsdelft,_Rathaus_und_Museumskreuzer_%22Georg_Breusing%22_(Emden,_2023).jpg"
+    },
+    {
+      "id": "de-leer",
+      "name": "Leer",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/leer",
+      "source_file": "seo-pages/places/germany/leer.js",
+      "coordinates": {
+        "lat": 53.2312,
+        "lon": 7.4613
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leer (Ostfriesland)",
+        "de": "Leer (Ostfriesland)",
+        "en": "Leer (East Frisia)",
+        "es": "Leer (Frisia Oriental)",
+        "fr": "Leer (Frise orientale)",
+        "it": "Leer (Frisia orientale)",
+        "nl": "Leer (Oost-Friesland)"
+      },
+      "aliases": [
+        "Leer",
+        "Leer (Ostfriesland)",
+        "Leer, East Frisia",
+        "Leer, Niedersachsen"
+      ],
+      "sources": [
+        "https://www.touristik-leer.de/",
+        "https://www.touristik-leer.de/sehenswert/rathaus",
+        "https://leer.de/Politik-Verwaltung/Verwaltung/Mitarbeiter-in-der-Stadtverwaltung/Rathaus-.php?FID=1778.172.1&ModID=9",
+        "https://www.ostfriesland.de/mein-ostfriesland/ferienorte/leer",
+        "https://commons.wikimedia.org/wiki/Category:Leer_(Ostfriesland)"
+      ],
+      "official_sources": [
+        "https://www.touristik-leer.de/",
+        "https://www.touristik-leer.de/sehenswert/rathaus",
+        "https://leer.de/Politik-Verwaltung/Verwaltung/Mitarbeiter-in-der-Stadtverwaltung/Rathaus-.php?FID=1778.172.1&ModID=9"
+      ],
+      "editorial_notes": "Historische Handels- und Seehafenstadt im Landkreis Leer, Niedersachsen, am Zusammenfluss von Leda und Ems bzw. zwischen den Flüssen. Bekannt als Tor Ostfrieslands. Altstadt mit restaurierten Kaufmannshäusern, historischem Rathaus im deutsch-niederländischen Renaissancestil (Bau 1889–1894, Einweihung 29.10.1894), Innenraumdekoration und Glockenspiel. Waage am Hafen barocker Bau von 1714; früher Handelswaagenhaus, Marktrecht Leer seit 1508. Museumshafen und Heimatmuseum in historischen Bürgerhäusern, regionale Wohnkultur, Schifffahrt und Teetradition. Map center Altstadt/Rathaus-Waage/Museumshafen: 53.2312,7.4613, zoom 16. Quellen: Stadt Leer Tourismus, Stadt Leer offizielles Rathaus-/Waage-Info, Ostfriesland Tourismus, Heimatmuseum Leer. Hero photo derzeit als Wikimedia Commons category placeholder angegeben; konkrete Bilddatei/Autor/Lizenz vor Veröffentlichung noch verifizieren."
     }
   ],
-  "version": 1502
+  "version": 1503
 }
