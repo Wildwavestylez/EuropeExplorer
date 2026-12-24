@@ -2062,7 +2062,7 @@ První společně potvrzené destinace v pořadí výroby:
 2053. Wolfsburg — HOTOVO – samostatné město (kreisfreie Stadt) v Niedersachsen, moderní centrum automobilového průmyslu s Autostadt, Volkswagen muzeem, kulturními institucemi a rozsáhlými parky
 2054. Celle — HOTOVO – Kreisstadt Landkreis Celle, historické rezidenční město s hrázděným starým centrem, vévodským zámkem, muzei a branou do jižního Lüneburského vřesoviště
 2055. Bergen – významné město Landkreis Celle na severovýchodě regionu, známé památníkem Bergen-Belsen, historickým centrem a polohou v lesnaté krajině Lüneburského vřesoviště — HOTOVO
-2056. Cuxhaven – Kreisstadt Landkreis Cuxhaven a významné přístavní město u ústí Labe do Severního moře, s plážemi, přístavem, námořní historií a přístupem k Waddenskému moři UNESCO
+2056. Cuxhaven – Kreisstadt Landkreis Cuxhaven a významné přístavní město u ústí Labe do Severního moře, s plážemi, přístavem, námořní historií a přístupem k Waddenskému moři UNESCO — HOTOVO
 2057. Geestland – jedno z největších měst Landkreis Cuxhaven, rozlehlé venkovské město s historickými místními centry, kostely a polohou mezi pobřežím Severního moře a Geestlandschaft
 2058. Winsen (Luhe) – Kreisstadt Landkreis Harburg, historické město na řece Luhe se zámkem, starým centrem a významnou polohou v metropolitním zázemí Hamburku
 2059. Seevetal – jedno z největších sídel Landkreis Harburg, moderní obec s rozmanitými historickými částmi, přírodními oblastmi a výhodnou polohou jižně od Hamburku
