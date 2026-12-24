@@ -1,5 +1,5 @@
 {
-  "registry_version": 1500,
+  "registry_version": 1501,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -74613,6 +74613,56 @@
         "https://commons.wikimedia.org/wiki/File:Wolfsburg_Autostadt.jpg"
       ],
       "editorial_notes": "Samostatné město Wolfsburg v Dolním Sasku, založené roku 1938 jako plánované sídlo spojené s novou automobilkou Volkswagen. Původní název Stadt des KdF-Wagens byl po válce nahrazen názvem podle nedalekého renesančního Schloss Wolfsburg. Charakter města utváří automobilová historie, Autostadt (automobilový tematický park a muzeum mobility), Volkswagen Arena, kulturní instituce, rozsáhlé parky a Allerpark s jezerem a rekreačními aktivitami. Mapový bod reprezentuje centrální oblast Autostadt: 52.4227,10.7865, zoom 16. Hero fotografie Wolfsburg Autostadt.jpg, autor Jasper Kortmann, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální turistický portál Wolfsburg erleben, Volkswagen a Wikimedia Commons."
+    },
+    {
+      "id": "de-celle",
+      "name": "Celle",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/celle",
+      "source_file": "seo-pages/places/germany/celle.js",
+      "coordinates": {
+        "lat": 52.623,
+        "lon": 10.0805
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Celle",
+        "de": "Celle",
+        "en": "Celle",
+        "es": "Celle",
+        "fr": "Celle",
+        "it": "Celle",
+        "nl": "Celle"
+      },
+      "aliases": [
+        "Celle",
+        "Celle, Niedersachsen",
+        "Celle, Lower Saxony",
+        "Celle, Germany"
+      ],
+      "sources": [
+        "https://www.celle-tourismus.de/",
+        "https://www.celle.de/",
+        "https://www.schloss-celle.de/",
+        "https://commons.wikimedia.org/wiki/Category:Celle_Castle"
+      ],
+      "editorial_notes": "Městská landing page Celle v Dolním Sasku. Celle je známé zachovaným historickým centrem s více než 400 hrázděnými domy, vévodským renesančním zámkem Schloss Celle s barokním divadlem a muzeem, Stadtkirche St. Marien s věží a tradičním městským uspořádáním. Zámek je spojen s welfskou historií; Celle bylo rezidenčním městem vévodů z Braunschweigu-Lüneburgu. Mapový bod reprezentuje historické centrum a Schloss Celle: 52.6230,10.0805, zoom 16. Hero fotografie Schloss Celle, Wikimedia Commons; ověřit konkrétní soubor/licenci v průběhu implementace. Zdroje: Celle Tourismus, Stadt Celle, Schloss Celle."
     }
   ],
   "version": 1492
