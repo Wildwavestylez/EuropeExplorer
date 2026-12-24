@@ -2125,12 +2125,12 @@ První společně potvrzené destinace v pořadí výroby:
 2115. Hoyerswerda – jedno z největších měst Landkreis Bautzen, historické město s barokním zámkem, starým centrem a moderními částmi spojenými s těžbou a rekultivací Lužické jezerní krajiny — HOTOVO
 2116. Görlitz – Kreisstadt Landkreis Görlitz, mimořádně zachovalé historické město s gotickou, renesanční a barokní architekturou na hranici s Polskem — HOTOVO
 2117. Zittau – významné město Landkreis Görlitz, historické centrum u trojmezí Německa, Polska a Česka s kostely, muzei a přístupem do Žitavských hor — HOTOVO
-2118. Meißen – Kreisstadt Landkreis Meißen, historické město na Labi proslulé Albrechtsburgem, dómem a tradicí míšeňského porcelánu
+2118. Meißen – Kreisstadt Landkreis Meißen, historické město na Labi proslulé Albrechtsburgem, dómem a tradicí míšeňského porcelánu — HOTOVO
 2119. Radebeul – jedno z největších měst Landkreis Meißen, vinařské a kulturní město s vilovou architekturou, vinicemi a muzeem Karla Maye
-2120. Pirna – Kreisstadt Landkreis Sächsische Schweiz-Osterzgebirge, historické město na Labi s renesančním centrem a branou do skalní krajiny Saského Švýcarska
-2121. Freital – jedno z největších měst Landkreis Sächsische Schweiz-Osterzgebirge, průmyslové a obytné centrum v údolí Weißeritz s hornickou historií a blízkostí Drážďan
-2122. Borna – Kreisstadt Landkreis Leipzig, historické město s tržištěm, kostely a průmyslovým dědictvím oblasti Lipské nížiny a bývalé těžby hnědého uhlí
-2123. Grimma – významné město Landkreis Leipzig na řece Mulde, historické centrum s klášterními a městskými památkami, mosty a okolní říční krajinou
+2120. Pirna – Kreisstadt Landkreis Sächsische Schweiz-Osterzgebirge, historické město na Labi s renesančním centrem a branou do skalní krajiny Saského Švýcarska — HOTOVO
+2121. Freital – jedno z největších měst Landkreis Sächsische Schweiz-Osterzgebirge, průmyslové a obytné centrum v údolí Weißeritz s hornickou historií a blízkostí Drážďan — HOTOVO
+2122. Borna – Kreisstadt Landkreis Leipzig, historické město s tržištěm, kostely a průmyslovým dědictvím oblasti Lipské nížiny a bývalé těžby hnědého uhlí — HOTOVO
+2123. Grimma – významné město Landkreis Leipzig na řece Mulde, historické centrum s klášterními a městskými památkami, mosty a okolní říční krajinou — HOTOVO
 2124. Torgau – Kreisstadt Landkreis Nordsachsen, historické město na Labi s renesančním zámkem Hartenfels, významným reformací a dějinami 2. světové války
 2125. Delitzsch – jedno z největších měst Landkreis Nordsachsen, historické město s barokním zámkem, opevněním, tržištěm a významnou polohou severně od Lipska
 2126. Chemnitz – samostatné město (kreisfreie Stadt) v Sasku, významné průmyslové a kulturní centrum s modernistickou architekturou, muzei a tradicí strojírenství
