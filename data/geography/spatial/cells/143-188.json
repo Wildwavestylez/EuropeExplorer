@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-oldenburg",
+      "name": "Oldenburg",
+      "route": "/places/germany/oldenburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.1377,
+        "lon": 8.2166
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oldenburg",
+        "de": "Oldenburg",
+        "en": "Oldenburg",
+        "es": "Oldenburg",
+        "fr": "Oldenburg",
+        "it": "Oldenburg",
+        "nl": "Oldenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-osterholz-scharmbeck",
       "name": "Osterholz-Scharmbeck",
       "route": "/places/germany/osterholz-scharmbeck",

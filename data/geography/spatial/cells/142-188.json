@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-osnabrueck",
+      "name": "Osnabrück",
+      "route": "/places/germany/osnabrueck",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.2799,
+        "lon": 8.0472
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Osnabrück",
+        "de": "Osnabrück",
+        "en": "Osnabrück",
+        "es": "Osnabrück",
+        "fr": "Osnabrück",
+        "it": "Osnabrück",
+        "nl": "Osnabrück"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-syke",
       "name": "Syke",
       "route": "/places/germany/syke",
@@ -251,6 +282,37 @@
         "fr": "Syke",
         "it": "Syke",
         "nl": "Syke"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wildeshausen",
+      "name": "Wildeshausen",
+      "route": "/places/germany/wildeshausen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.8949,
+        "lon": 8.4339
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wildeshausen",
+        "de": "Wildeshausen",
+        "en": "Wildeshausen",
+        "es": "Wildeshausen",
+        "fr": "Wildeshausen",
+        "it": "Wildeshausen",
+        "nl": "Wildeshausen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
