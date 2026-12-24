@@ -71563,9 +71563,8 @@
       "editorial_notes": "Samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster v severním Porúří. Významné téma: proměna hornické a průmyslové krajiny v industriální kulturu, rekreaci a zelené plochy. Tetraeder na haldě Beckstraße je dominantní rozhledová skulptura, vznikla v souvislosti s IBA Emscher Park v roce 1995; konstrukce je vysoká přibližně 50 m a samotná halda asi 65 m. Bottrop je doložen kolem roku 1150 jako Borthorpe. Uhelná těžba se rozvíjela od poloviny 19. století, městská práva získal roku 1919; Kirchhellen bylo připojeno v roce 1976. Důl Prosper-Haniel se uzavřel 21. 12. 2018, čímž skončila německá černouhelná těžba. Důležitá další témata: Halde Haniel s barevnými stélami, Movie Park Germany, zelené trasy a industriální památky. Reprezentativní mapový bod Tetraeder: 51.5270,6.9600, zoom 15. Hlavní fotografie: Tetraeder in Bottrop.jpg, Cao2001, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Bottrop (ISEK, historie, Tetraeder), Bottrop Tourismus, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1987; seven-language city landing page",
       "editorial_summary": "Bottrop in the Ruhr: a city shaped by coal mining and industrial growth, now known for the Tetraeder viewpoint on Beckstraße spoil heap, the Haniel landscape art, green recreation routes and Movie Park Germany."
-    }
-    ,
-{
+    },
+    {
       "id": "de-gelsenkirchen",
       "name": "Gelsenkirchen",
       "country_code": "DE",
@@ -71617,7 +71616,58 @@
       "editorial_notes": "Samostatné město (kreisfreie Stadt) v severním Porúří, jehož identitu formovala těžba uhlí a průmysl 19. a 20. století. Zeche Nordstern byla uzavřena 1993; její areál se proměnil v Nordsternpark pro Bundesgartenschau 1997. Park zachovává původní průmyslové stavby, propojuje Emscher a Rhein-Herne-Kanal, nabízí amfiteátr a Nordsternturm s Herkulovou sochou Markuse Lüpertze. Další výrazná témata: fotbalová tradice FC Schalke 04, architektura Musiktheater im Revier (otevřeno 1959), renesanční Schloss Horst a ZOOM Erlebniswelt. Reprezentativní mapový bod: Nordsternpark/Nordsternplatz, 51.5278,7.0305, zoom 16. Hero fotografie: 2045 Nordstern park.jpg, Spyrosdrakopoulos, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Gelsenkirchen – Nordsternpark, Visit Gelsenkirchen highlights, městský turistický portál a Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1988; seven-language city landing page",
       "editorial_summary": "Gelsenkirchen in the Ruhr: a city shaped by coal mining, now reimagining its industrial heritage in Nordsternpark while keeping its football, architecture and cultural identity."
+    },
+    {
+      "id": "de-muenster",
+      "name": "Münster",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/muenster",
+      "source_file": "seo-pages/places/germany/muenster.js",
+      "coordinates": {
+        "lat": 51.9625,
+        "lon": 7.6257
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Münster",
+        "de": "Münster",
+        "en": "Münster",
+        "es": "Münster",
+        "fr": "Münster",
+        "it": "Münster",
+        "nl": "Münster"
+      },
+      "aliases": [
+        "Münster, Nordrhein-Westfalen",
+        "Muenster, North Rhine-Westphalia",
+        "Münster, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-muenster.de/tourismus/sehenswertes/altstadt/prinzipalmarkt",
+        "https://www.stadt-muenster.de/tourismus/sehenswertes/altstadt",
+        "https://www.germany.travel/en/cities-culture/muenster.html",
+        "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Prinzipalmarkt_--_2023_--_9216-8.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) a správní sídlo Regierungsbezirk Münster v Severním Porýní-Vestfálsku. Historické biskupské a hanzovní město s více než 1200 lety historie; charakteristický Prinzipalmarkt se štítovými domy a arkádami, gotická radnice s Friedenssaalem spojeným s vestfálským mírem 1648, St.-Paulus-Dom s astronomickými hodinami, barokní zámek a jezero Aasee. Univerzitní centrum a známá cyklistická kultura. Reprezentativní mapový bod historického centra/Prinzipalmarkt 51.9625,7.6257, zoom 17. Hero fotografie Prinzipalmarkt s výhledem ke kostelu St. Lamberti: Arnoldius, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Münster – Altstadt/Prinzipalmarkt, Germany Travel, Wikimedia Commons.",
+      "editorial_summary": "Münster, Westphalia: a historic Hanseatic and university city known for Prinzipalmarkt’s gabled arcades, the Peace Hall linked to the Peace of Westphalia, St Paul’s Cathedral and everyday cycling culture.",
+      "created_from": "SEO_SEQUENCE.md item 1989; seven-language city landing page"
     }
   ],
-  "version": 1444
+  "version": 1445
 }
