@@ -1989,7 +1989,7 @@ První společně potvrzené destinace v pořadí výroby:
 1980. Dülmen – největší další město Kreis Coesfeld, známé divokými koňmi Dülmener Wildpferde, historickým centrem, zámkem a přírodní krajinou Münsterlandu — HOTOVO
 1981. Recklinghausen – Kreisstadt Kreis Recklinghausen, historické staré město s gotickou radnicí, festivalem Ruhrfestspiele a významným kulturním centrem na severním okraji Porúří — HOTOVO
 1982. Marl – jedno z největších měst Kreis Recklinghausen, průmyslové a moderní regionální centrum s muzeem Glaskasten, sochařskými instalacemi a dědictvím těžby uhlí — HOTOVO
-1983. Steinfurt – Kreisstadt Kreis Steinfurt, historické město s hradem Burgsteinfurt, starým tržištěm a charakteristickou krajinou severního Münsterlandu
+1983. Steinfurt – Kreisstadt Kreis Steinfurt, historické město s hradem Burgsteinfurt, starým tržištěm a charakteristickou krajinou severního Münsterlandu — HOTOVO
 1984. Rheine – největší město Kreis Steinfurt, historické centrum na řece Ems s klášterem Bentlage, říční promenádou a významnou regionální funkcí
 1985. Warendorf – Kreisstadt Kreis Warendorf, malebné historické centrum s hrázděnými domy, muzeem koní a tradicí jezdeckého sportu
 1986. Ahlen – největší další město Kreis Warendorf, historické průmyslové centrum s muzeem umění, starým městem a dědictvím těžby i zpracování uhlí
