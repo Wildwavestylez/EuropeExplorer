@@ -1,5 +1,5 @@
 {
-  "registry_version": 1455,
+  "registry_version": 1456,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71436,6 +71436,43 @@
         "https://commons.wikimedia.org/wiki/File:Emsrheinebentlage.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace a největší město Kreis Steinfurt na řece Ems, severní Münsterland. Rheine je poprvé doloženo v darovací listině z 7. 6. 838 jako Reni; městská práva získalo 15. 8. 1327. Historické centrum s Falkenhofem, St. Dionysius a Marktplatz. Kloster Bentlage, bývalý klášter křížovníků založený 1437, dnes městské kulturní centrum a muzeum, patří k nejlépe zachovaným gotickým klášterním areálům ve Vestfálsku; leží u Ems v chráněné krajinné oblasti. Saline Gottesgabe připomíná dlouhou tradici těžby soli a lázeňství. Reprezentativní mapový bod historického centra: 52.2851, 7.4406, zoom 16. Hero fotografie Ems u kláštera Bentlage: Emsrheinebentlage.jpg, Kira Nerys, Wikimedia Commons, public domain. Zdroje: Stadt Rheine, Rheine Tourismus, Münsterland e.V., Wikimedia Commons."
+    },
+    {
+      "id": "de-warendorf",
+      "name": "Warendorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/warendorf",
+      "source_file": "seo-pages/places/germany/warendorf.js",
+      "coordinates": {
+        "lat": 51.9526,
+        "lon": 7.9878
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Warendorf",
+        "de": "Warendorf",
+        "en": "Warendorf",
+        "es": "Warendorf",
+        "fr": "Warendorf",
+        "it": "Warendorf",
+        "nl": "Warendorf"
+      }
     }
   ],
   "version": 1443
