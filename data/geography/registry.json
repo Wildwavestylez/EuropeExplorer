@@ -1,5 +1,5 @@
 {
-  "registry_version": 1478,
+  "registry_version": 1479,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72897,7 +72897,59 @@
         "https://commons.wikimedia.org/wiki/File:Unna_Alter_Markt.jpg"
       ],
       "editorial_notes": "Kreisstadt Kreis Unna, historické město na Hellwegu. První písemná zmínka 1032, městská práva kolem 1292. Hrázděné historické centrum, Alter Markt s Eselbrunnen, gotická evangelická Stadtkirche (1322–1479), historická tvrz u městské hradby a Hellweg-Museum se středověkým zlatým pokladem nalezeným 1952 (nejméně 255 mincí, poklad kolem 1378/79). Lindenbrauerei bývalý pivovar, v podzemních chladicích sklepích Zentrum für Internationale Lichtkunst, muzeum výhradně světelného umění (otevřeno 2001/2002). Unna je historické hanzovní město a průmyslová kultura na okraji Ruhrgebietu. Mapový bod Alte Markt 51.5347,7.6903, zoom 16. Hero fotografie Unna Alter Markt.jpg, Smial, CC BY-SA 2.0 DE; licence ověřena na Wikimedia Commons. Sources Stadt Unna, Hellweg-Museum, HSO NRW, Wikimedia Commons."
+    },
+    {
+      "id": "de-bochum",
+      "name": "Bochum",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bochum",
+      "source_file": "seo-pages/places/germany/bochum.js",
+      "coordinates": {
+        "lat": 51.4818,
+        "lon": 7.2162
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bochum",
+        "de": "Bochum",
+        "en": "Bochum",
+        "es": "Bochum",
+        "fr": "Bochum",
+        "it": "Bochum",
+        "nl": "Bochum"
+      },
+      "aliases": [
+        "Bochum, Germany",
+        "Bochum, Nordrhein-Westfalen",
+        "Bochum, Ruhrgebiet"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "sources": [
+        "https://www.bochum.de/Bochumer-Fakten-%2F-Infos",
+        "https://www.bergbaumuseum.de/museum/geschichte",
+        "https://www.bochum-tourismus.de/bochum-entdecken/wissens-und-industriekultur/deutsches-bergbau-museum.html",
+        "https://www.bochum-tourismus.de/bochum-entdecken/theater-und-buehnen/jahrhunderthalle-bochum.html",
+        "https://www.bochum-tourismus.de/bochum-entdecken/wissens-und-industriekultur.html",
+        "https://commons.wikimedia.org/wiki/File:Bergbaumuseum_Bochum_Förderturm.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Regierungsbezirk Arnsberg, významné centrum Porúří. Městská práva 1321; těžba uhlí a ocelářství zásadně formovaly město v 19.–20. století. Deutsches Bergbau-Museum založeno 1930; muzeum a návštěvnický důl, 71,4m těžní věž původně z dolu Germania v Dortmundu, přemístěná do Bochumi 1973. Jahrhunderthalle původně energetická hala Bochumer Verein z počátku 20. století, nyní kulturní centrum a dějiště Ruhrtriennale. Ruhr-Universität Bochum reprezentuje proměnu ve vědecké a univerzitní město. Mapa: historické centrum a Bergbaumuseum 51.4818,7.2162, zoom 16. Hero fotografie Förderturm Bergbaumuseum Bochum.jpg, Johannes Reimer, CC BY-SA 4.0, ověřeno na Wikimedia Commons. Sources Stadt Bochum, Bochum Tourismus, Deutsches Bergbau-Museum, Wikimedia Commons."
     }
   ],
-  "version": 1447
+  "version": 1448
 }
