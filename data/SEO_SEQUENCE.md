@@ -2012,7 +2012,7 @@ První společně potvrzené destinace v pořadí výroby:
 2003. Schwelm – Kreisstadt Ennepe-Ruhr-Kreis, historické správní centrum s tržištěm, starým městským jádrem a polohou mezi Porúřím a kopcovitou krajinou Bergisches Land — HOTOVO
 2004. Witten – největší město Ennepe-Ruhr-Kreis, průmyslové a univerzitní centrum s hornickým dědictvím, muzeem LWL-Industriemuseum Zeche Nachtigall a zelenou krajinou údolí Ruhr — HOTOVO
 2005. Meschede – Kreisstadt Hochsauerlandkreis, regionální centrum Sauerlandu na řece Ruhr s historickým jádrem, klášterem Königsmünster a jezerní krajinou Hennesee — HOTOVO
-2006. Arnsberg – největší město Hochsauerlandkreis a sídlo Bezirksregierung Arnsberg, historické rezidenční město s malebným starým městem, zámkem a lesnatou krajinou Sauerlandu
+2006. Arnsberg – největší město Hochsauerlandkreis a sídlo Bezirksregierung Arnsberg, historické rezidenční město s malebným starým městem, zámkem a lesnatou krajinou Sauerlandu — HOTOVO
 2007. Lüdenscheid – Kreisstadt Märkischer Kreis, historické průmyslové centrum známé výrobou světelné techniky a kovových výrobků, s muzeem Phänomenta a okolními kopci Sauerlandu
 2008. Iserlohn – největší město Märkischer Kreis, průmyslové a kulturní centrum s historickým starým městem, jeskyní Dechenhöhle a tradicí výroby kovových předmětů
 2009. Olpe – Kreisstadt Kreis Olpe, historické město u Biggesee s tržištěm, kostelem sv. Martina, přístavními místy a rekreační krajinou jižního Sauerlandu
