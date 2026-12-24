@@ -2015,7 +2015,7 @@ První společně potvrzené destinace v pořadí výroby:
 2006. Arnsberg – největší město Hochsauerlandkreis a sídlo Bezirksregierung Arnsberg, historické rezidenční město s malebným starým městem, zámkem a lesnatou krajinou Sauerlandu — HOTOVO
 2007. Lüdenscheid – Kreisstadt Märkischer Kreis, historické průmyslové centrum známé výrobou světelné techniky a kovových výrobků, s muzeem Phänomenta a okolními kopci Sauerlandu — HOTOVO
 2008. Iserlohn – největší město Märkischer Kreis, průmyslové a kulturní centrum s historickým starým městem, jeskyní Dechenhöhle a tradicí výroby kovových předmětů — HOTOVO
-2009. Olpe – Kreisstadt Kreis Olpe, historické město u Biggesee s tržištěm, kostelem sv. Martina, přístavními místy a rekreační krajinou jižního Sauerlandu
+2009. Olpe – Kreisstadt Kreis Olpe, historické město u Biggesee s tržištěm, kostelem sv. Martina, přístavními místy a rekreační krajinou jižního Sauerlandu — HOTOVO
 2010. Attendorn – významné další město Kreis Olpe, historické centrum s hrázděnými domy, jeskyní Atta-Höhle a blízkostí přehrady Biggesee
 2011. Siegen – Kreisstadt Kreis Siegen-Wittgenstein, univerzitní a kulturní centrum s horním a dolním zámkem, historickým jádrem a průmyslovým dědictvím Siegerlandu
 2012. Kreuztal – významné další město Kreis Siegen-Wittgenstein, průmyslové a regionální centrum v údolí Ferndorf s hutnickou tradicí, zelenými kopci a dobrou dostupností do Siegerlandu
