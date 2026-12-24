@@ -1,5 +1,5 @@
 {
-  "registry_version": 1493,
+  "registry_version": 1494,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73920,7 +73920,58 @@
         "https://commons.wikimedia.org/wiki/Wittingen"
       ],
       "editorial_notes": "Samostatná městská destinace Wittingen, Landkreis Gifhorn, Dolní Sasko, globální discovery scope. Sídlo se jménem Wittingaus doložené v listinách 781 a 803; oválný historický půdorys mezi někdejšími Celler Tor a Klingentor. St.-Stephanuskirche: cihlová bazilika kolem 1250, gotické části po požáru 1474. Město ševců a kožedělného řemesla, pivovarnická tradice doložená od 1429; bronzové řemeslnické sochy a sedm Schusterstiefel tematických zastavení. Haus Kreyenberg, historické centrum a Hafen am Elbe-Seitenkanal. Mapový bod staré tržiště 52.7286, 10.7403, zoom 16. Hero fotografii jsme zatím vynechali, protože nelze ověřit přímý obrazový asset a jeho metadata. Zdroje: Stadt Wittingen, Südheide Gifhorn a Wikimedia Commons."
+    },
+    {
+      "id": "de-goslar",
+      "name": "Goslar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/goslar",
+      "source_file": "seo-pages/places/germany/goslar.js",
+      "coordinates": {
+        "lat": 51.9059,
+        "lon": 10.4272
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Goslar",
+        "de": "Goslar",
+        "en": "Goslar",
+        "es": "Goslar",
+        "fr": "Goslar",
+        "it": "Goslar",
+        "nl": "Goslar"
+      },
+      "aliases": [
+        "Goslar Harz",
+        "Goslar Niedersachsen",
+        "Kaiserstadt Goslar"
+      ],
+      "sources": [
+        "https://www.meingoslar.de/fileadmin/media-goslar/erlebnis/service/infomaterial/2025_gmg_imageflyer_-_auf_einen_blick_-_deutsch.pdf",
+        "https://www.welterbeimharz.de/en/world-heritage-harz/historic-town-of-goslar",
+        "https://www.welterbeimharz.de/en/world-heritage-harz/imperial-palace-goslar",
+        "https://www.goslar.de/wirtschafts-und-zukunftsort/stadt-und-unesco-welterbe",
+        "https://www.harzinfo.de/en/the-region/holiday-destinations-from-a-to-z/goslar",
+        "https://commons.wikimedia.org/wiki/File:Goslar,_die_Kaiserpfalz.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Goslar v Landkreis Goslar, Dolní Sasko, na severním okraji Harzu. Město založeno 922, kolem 11. století císařské sídlo a důležité centrum Svaté říše římské; rozvoj spojený s těžbou rud v Rammelsbergu a hansovním obchodem. Historické centrum s více než 1500 hrázděnými domy, dlážděnými ulicemi, Marktplatz, radnicí, kašnou s říšským orlem a figurkovou zvonkohrou vyprávějící hornickou historii. Císařská falc postavena za Jindřicha III. v letech 1040–1050. Staré město a Rammelsberg UNESCO od 1992, Oberharzer Wasserwirtschaft přidána 2010. Reprezentativní mapový bod 51.9059, 10.4272, zoom 16. Hero fotografie Goslar, die Kaiserpfalz.jpg, autor Dguendel, Wikimedia Commons, CC BY 3.0. Zdroje: Goslar Marketing, Welterbe im Harz, Stadt Goslar, Harzer Tourismusverband a Wikimedia Commons."
     }
   ],
-  "version": 1488
+  "version": 1489
 }
