@@ -2131,11 +2131,11 @@ První společně potvrzené destinace v pořadí výroby:
 2121. Freital – jedno z největších měst Landkreis Sächsische Schweiz-Osterzgebirge, průmyslové a obytné centrum v údolí Weißeritz s hornickou historií a blízkostí Drážďan — HOTOVO
 2122. Borna – Kreisstadt Landkreis Leipzig, historické město s tržištěm, kostely a průmyslovým dědictvím oblasti Lipské nížiny a bývalé těžby hnědého uhlí — HOTOVO
 2123. Grimma – významné město Landkreis Leipzig na řece Mulde, historické centrum s klášterními a městskými památkami, mosty a okolní říční krajinou — HOTOVO
-2124. Torgau – Kreisstadt Landkreis Nordsachsen, historické město na Labi s renesančním zámkem Hartenfels, významným reformací a dějinami 2. světové války
-2125. Delitzsch – jedno z největších měst Landkreis Nordsachsen, historické město s barokním zámkem, opevněním, tržištěm a významnou polohou severně od Lipska
-2126. Chemnitz – samostatné město (kreisfreie Stadt) v Sasku, významné průmyslové a kulturní centrum s modernistickou architekturou, muzei a tradicí strojírenství
-2127. Dresden – samostatné město (kreisfreie Stadt) a hlavní město Saska, kulturní metropole na Labi s Frauenkirche, Zwingerem, Semperoper a historickým centrem
-2128. Leipzig – samostatné město (kreisfreie Stadt) v Sasku, významné kulturní, hudební, univerzitní a obchodní centrum s historickým jádrem, kostely a tradicí knižních veletrhů
+2124. Torgau – Kreisstadt Landkreis Nordsachsen, historické město na Labi s renesančním zámkem Hartenfels, významným reformací a dějinami 2. světové války — HOTOVO
+2125. Delitzsch – jedno z největších měst Landkreis Nordsachsen, historické město s barokním zámkem, opevněním, tržištěm a významnou polohou severně od Lipska — HOTOVO
+2126. Chemnitz – samostatné město (kreisfreie Stadt) v Sasku, významné průmyslové a kulturní centrum s modernistickou architekturou, muzei a tradicí strojírenství — HOTOVO
+2127. Dresden – samostatné město (kreisfreie Stadt) a hlavní město Saska, kulturní metropole na Labi s Frauenkirche, Zwingerem, Semperoper a historickým centrem — HOTOVO
+2128. Leipzig – samostatné město (kreisfreie Stadt) v Sasku, významné kulturní, hudební, univerzitní a obchodní centrum s historickým jádrem, kostely a tradicí knižních veletrhů — HOTOVO
 
 2129. Freistaat Thüringen – středoněmecká spolková země s historickými městy, kulturním dědictvím, Durynským lesem, hrady, zámky a krajinou spojenou s německou reformací
 2130. Heilbad Heiligenstadt – Kreisstadt Landkreis Eichsfeld, historické lázeňské město s kostely, barokním centrem a kulturní tradicí regionu Eichsfeld
