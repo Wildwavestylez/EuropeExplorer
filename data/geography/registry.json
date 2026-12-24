@@ -1,5 +1,5 @@
 {
-  "registry_version": 1523,
+  "registry_version": 1524,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -78038,6 +78038,50 @@
         "https://commons.wikimedia.org/wiki/File:Nordhausen_-_Rathaus_am_Markt.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Nordhausen in Thüringen am Südrand des Harzes, urkundlich 927 erwähnt, mittelalterliche freie Reichsstadt. Roland als Symbol städtischer Freiheit und Gerichtsbarkeit am Renaissance-Rathaus (1608–1610); Roland in heutiger Form 1717, Original inzwischen geschützt im Neuen Rathaus. Dom Zum Heiligen Kreuz mit Geschichte eines Frauenstifts aus dem 10. Jahrhundert. Museen Flohburg, Tabakspeicher, IFA, Kunsthaus Meyenburg; Traditionsbrennerei mit über 500-jähriger Nordhäuser Korn-Tradition. Stadtzentrum im Zweiten Weltkrieg stark zerstört und wiederaufgebaut. Südharz, Karstwege und Harzer Schmalspurbahn als Umfeld. Map center 51.5018,10.7956 zoom 16. Hero photo Rathaus am Markt mit Roland, Eckie22/Eckbert John, Wikimedia Commons, GFDL 1.2. Quellen Stadt Nordhausen, Thüringen Tourismus, Harzinfo, Commons."
+    },
+    {
+      "id": "de-bleicherode",
+      "name": "Bleicherode",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bleicherode",
+      "source_file": "seo-pages/places/germany/bleicherode.js",
+      "coordinates": {
+        "lat": 51.4392,
+        "lon": 10.5688
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bleicherode",
+        "de": "Bleicherode",
+        "en": "Bleicherode",
+        "es": "Bleicherode",
+        "fr": "Bleicherode",
+        "it": "Bleicherode",
+        "nl": "Bleicherode"
+      },
+      "aliases": [
+        "Bleicherode",
+        "Bleicherode Thüringen",
+        "Bleicherode Nordhausen",
+        "Bleicherode Germany"
+      ],
+      "editorial_notes": "Samostatná městská destinace v severním Durynsku mezi Eichsfeldem a jižním Harzem. Historické centrum s radnicí původně z roku 1540 (po požáru 1632 obnovena), evangelickým kostelem St. Marien s románským jádrem věže a pozdějšími gotickými/barokními úpravami. Lokální identita spojená s potašovým hornictvím a geologickými body Geoparku Harz; dřevěná figura Schneckenhengst připomíná tradiční přezdívku a někdejší chov hlemýžďů na svazích. Reprezentativní bod historického centra: 51.4392,10.5688, zoom 16. Hero fotografie Bleicherode St. Marien 01.jpg, ErwinMeier, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.harzregion.de/de/natur-geoparkorte/details/bleicherode.html ; https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Harz-zum-Thueringer-Wald/Bleicherode.html?show=sights ; https://ev-kirche-bleicherode.de/ueberuns/ ; https://commons.wikimedia.org/wiki/File:Bleicherode_St._Marien_01.jpg"
     }
   ],
   "version": 1518
