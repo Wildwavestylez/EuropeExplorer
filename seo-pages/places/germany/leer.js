@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/leer', DESTINATION_ID='de-leer'
 const CENTER={lat:'53.2312',lon:'7.4613',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Leer%20%28Ostfriesland%29%20-%20Rathaus%20und%20Waage.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/Category:Leer_(Ostfriesland)',author:'Wikimedia Commons contributors',license:'See source file license',licenseUrl:'https://commons.wikimedia.org/wiki/Category:Leer_(Ostfriesland)'}
+const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Leer_Alte_Waage_Rathaus_Bruecke_(2008).JPG'
+const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Leer_Alte_Waage_Rathaus_Bruecke_(2008).JPG',author:'Brunswyk',license:'CC BY-SA 3.0 DE',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
