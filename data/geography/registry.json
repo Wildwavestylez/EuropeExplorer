@@ -1,5 +1,5 @@
 {
-  "registry_version": 1499,
+  "registry_version": 1500,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -74513,6 +74513,57 @@
         "https://commons.wikimedia.org/wiki/File:Dom%C3%A4ne_Schladen_01.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page pro Schladen, Ortsteil a správní sídlo Schladen-Werla v Landkreis Wolfenbüttel, Niedersachsen. Oker, neolitické nálezy, nedaleká císařská falc Werla (významná v 10.–11. století), historický zámecký/ Domäne areál, bergfried doložený výzkumem 1956, požár 1699, Heimathaus Alte Mühle ve vodním mlýně z roku 1704 a regionální archeologická sbírka; významný architekt Leo von Klenze. Reprezentativní mapový střed: 52.0230,10.5415, zoom 16. Hero fotografie Domäne Schladen 01.jpg, GeorgDerReisende, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Gemeinde Schladen-Werla, Kaiserpfalz Werla, Niedersächsische Mühlenstraße, Wikimedia Commons."
+    },
+    {
+      "id": "de-salzgitter",
+      "name": "Salzgitter",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/salzgitter",
+      "source_file": "seo-pages/places/germany/salzgitter.js",
+      "coordinates": {
+        "lat": 52.1356,
+        "lon": 10.3377
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salzgitter",
+        "de": "Salzgitter",
+        "en": "Salzgitter",
+        "es": "Salzgitter",
+        "fr": "Salzgitter",
+        "it": "Salzgitter",
+        "nl": "Salzgitter"
+      },
+      "aliases": [
+        "Salzgitter",
+        "Salzgitter, Niedersachsen",
+        "Salzgitter, Lower Saxony",
+        "Salzgitter, Germany"
+      ],
+      "sources": [
+        "https://www.salzgitter.de/tourismus/Salzgitter-Kurzvorstellung",
+        "https://www.salzgitter.de/tourismus/sehenswertes/",
+        "https://www.salzgitter.de/kultur/stadtgeschichte/index-Stadtgeschichte",
+        "https://www.salzgitter.de/kultur/museum/",
+        "https://commons.wikimedia.org/wiki/File:Salder_Schloss_2016-2.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Salzgitter v Dolním Sasku, město založené 1. 4. 1942, složené z 31 městských částí s historickými vesnickými jádry. Regionální název souvisí se solnými prameny u Salzgitter-Bad; železná ruda a hutnictví zásadně změnily oblast ve 30. letech 20. století. Text připomíná nucené práce za nacismu a pamětní místa Jammertal a Westerholz, vedle toho Schloss Salder (1608, městské muzeum), zříceninu Burg Lichtenberg a Salzgittersee vybudované v 60. letech. Muzeum vystavuje kostru ichthyosaura nalezenou při těžbě, datovanou přibližně 115 milionů let. Mapový bod reprezentuje Schloss Salder a muzeum: 52.1356,10.3377, zoom 16. Hero fotografie Salder Schloss 2016-2.jpg, autor Kirchenfan, Wikimedia Commons, CC0 1.0. Zdroje: oficiální Stadt Salzgitter, Tourismus Salzgitter, Wikimedia Commons."
     }
   ],
   "version": 1492
