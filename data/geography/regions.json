@@ -1,5 +1,5 @@
 {
-  "registry_version": 981,
+  "registry_version": 982,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -4244,6 +4244,60 @@
       "indexing_status": "unknown",
       "route": "/places/germany/sachsen",
       "source_file": "seo-pages/places/germany/sachsen.js"
+    },
+    {
+      "id": "de-thueringen",
+      "name": "Freistaat Thüringen",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Durynsko",
+        "de": "Freistaat Thüringen",
+        "en": "Thuringia",
+        "es": "Turingia",
+        "fr": "Thuringe",
+        "it": "Turingia",
+        "nl": "Thüringen"
+      },
+      "aliases": [
+        "Thüringen",
+        "Freistaat Thüringen",
+        "Thuringia",
+        "Turingia",
+        "Thuringe"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          9.87,
+          50.2,
+          12.65,
+          51.65
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země ve středním Německu, historická kulturní krajina německé reformace a klasiky. Reprezentativní mapový pohled 50.95,11.05 zoom 8. Tematické oblasti: Erfurt a středověké dědictví, Výmar a německá klasika/Bauhaus, Eisenach a Wartburg UNESCO, Durynský les a Rennsteig, Jena a Gera, vévodská města Gotha a Altenburg. Ověřené obecné zdroje: Germany Travel / DZT, Thüringer Landesamt für Statistik, Landeszentrale für politische Bildung Thüringen. Nejde o městskou destinaci; samostatná regionální landing page.",
+      "created_from": "SEO_SEQUENCE item 2129; seven-language regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/thueringen",
+      "source_file": "seo-pages/places/germany/thueringen.js"
     }
   ]
 }
