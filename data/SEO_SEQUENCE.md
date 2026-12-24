@@ -2053,7 +2053,7 @@ První společně potvrzené destinace v pořadí výroby:
 2044. Königslutter am Elm – významné město Landkreis Helmstedt s románským dómem císaře Lothara, historickým centrem a polohou u lesnatého pohoří Elm — HOTOVO
 2045. Northeim — HOTOVO
 2046. Einbeck — HOTOVO
-2047. Peine – Kreisstadt Landkreis Peine, historické město s tržištěm, kostelem sv. Jakuba, zámkem a průmyslovou tradicí v oblasti mezi Hannoverem a Braunschweigem
+2047. Peine — HOTOVO
 2048. Ilsede – jedno z největších sídel Landkreis Peine, známé průmyslovým dědictvím bývalých železáren, muzeem a polohou v historické oblasti Braunschweiger Land
 2049. Wolfenbüttel – Kreisstadt Landkreis Wolfenbüttel, barokní rezidenční město s zámkem, hrázděným centrem, knihovnou Herzog August a kulturním dědictvím vévodství Braunschweig
 2050. Schladen – významné město Landkreis Wolfenbüttel v jižní části regionu, s historickým kostelem, zemědělskou tradicí a polohou mezi Harzem a Braunschweigem
