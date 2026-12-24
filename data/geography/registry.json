@@ -1,5 +1,5 @@
 {
-  "registry_version": 1519,
+  "registry_version": 1520,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77783,6 +77783,57 @@
         "Chemnitz, Germany"
       ],
       "editorial_notes": "Chemnitz, významné saské průmyslové a kulturní město. Poprvé doloženo roku 1143; textilní a strojírenský průmysl mu vynesl přezdívku Saský Manchester. Historická dominanta Roter Turm, monument Karla Marxe, Theaterplatz s operou a uměleckými sbírkami, architektura Kaßbergu. Město neslo název Karl-Marx-Stadt v letech 1953–1990 a bylo Evropským hlavním městem kultury 2025. Souřadnice centra 50.8322,12.9252, zoom 16. Oficiální zdroje Chemnitz.de, Chemnitz.travel a Sachsen Tourismus."
+    },
+    {
+      "id": "de-dresden",
+      "name": "Dresden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dresden",
+      "source_file": "seo-pages/places/germany/dresden.js",
+      "coordinates": {
+        "lat": 51.0515,
+        "lon": 13.7408
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Drážďany",
+        "de": "Dresden",
+        "en": "Dresden",
+        "es": "Dresde",
+        "fr": "Dresde",
+        "it": "Dresda",
+        "nl": "Dresden"
+      },
+      "aliases": [
+        "Dresden",
+        "Dresde",
+        "Drážďany",
+        "Dresda",
+        "Landeshauptstadt Dresden"
+      ],
+      "sources": [
+        "https://www.frauenkirche-dresden.de/history",
+        "https://www.germany.travel/en/cities-culture/48-hours-in-dresden.html",
+        "https://commons.wikimedia.org/wiki/File:Skyline_Dresden_by_Gaurav_Chingale.jpg"
+      ],
+      "editorial_notes": "Významná samostatná městská destinace a hlavní město Saska, kulturní metropole na Labi. Reprezentativní mapový bod historického centra u Frauenkirche/Neumarkt: 51.0515,13.7408, zoom 16. Hlavní panorama zachycuje Brühlovu terasu, Kunstakademie, Frauenkirche a Ständehaus; autor Gaurav Chingale, Wikimedia Commons, CC BY-SA 4.0. Frauenkirche byla zničena na konci druhé světové války a po mezinárodní sbírce a rekonstrukci znovu otevřena roku 2005. Zdroje: oficiální Frauenkirche Dresden, Germany Travel, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE item 2127; seven-language city landing page"
     }
   ],
   "version": 1517
