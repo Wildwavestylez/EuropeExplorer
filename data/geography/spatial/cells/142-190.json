@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-ilsede",
+      "name": "Ilsede",
+      "route": "/places/germany/ilsede",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.2597,
+        "lon": 10.2158
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ilsede",
+        "de": "Ilsede",
+        "en": "Ilsede",
+        "es": "Ilsede",
+        "fr": "Ilsede",
+        "it": "Ilsede",
+        "nl": "Ilsede"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-koenigslutter-am-elm",
       "name": "Königslutter am Elm",
       "route": "/places/germany/koenigslutter-am-elm",
