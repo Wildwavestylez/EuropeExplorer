@@ -1,5 +1,5 @@
 {
-  "registry_version": 1464,
+  "registry_version": 1465,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72045,6 +72045,57 @@
         "https://commons.wikimedia.org/wiki/File:Wasserstra%C3%9Fenkreuz_Minden.jpg"
       ],
       "editorial_notes": "Kreisstadt Kreis Minden-Lübbecke a historické město na Weseru. Významný biskupský a obchodní uzel Vestfálska, historické centrum s dómem sv. Gorgonia a Petra, tržištěm a starými měšťanskými domy. Výrazná technická památka Wasserstraßenkreuz Minden: Mittellandkanal překračuje Weser po kanálovém mostě; v okolí zdymadla a zařízení vnitrozemské plavby. Mapový bod 52.28953,8.91455, centrum, zoom 16. Hero fotografie Wasserstraßenkreuz Minden: Wikimedia Commons, autor Detlef mue, CC BY-SA 3.0. Zdroje Stadt Minden, Minden erleben, Weserrenaissance, Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-oeynhausen",
+      "name": "Bad Oeynhausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-oeynhausen",
+      "source_file": "seo-pages/places/germany/bad-oeynhausen.js",
+      "coordinates": {
+        "lat": 52.19945,
+        "lon": 8.79622
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Oeynhausen",
+        "de": "Bad Oeynhausen",
+        "en": "Bad Oeynhausen",
+        "es": "Bad Oeynhausen",
+        "fr": "Bad Oeynhausen",
+        "it": "Bad Oeynhausen",
+        "nl": "Bad Oeynhausen"
+      },
+      "aliases": [
+        "Bad Oeynhausen",
+        "Bad Oeynhausen, Kreis Minden-Lübbecke",
+        "Bad Oeynhausen, North Rhine-Westphalia",
+        "Bad Oeynhausen, Germany"
+      ],
+      "sources": [
+        "https://www.staatsbad-oeynhausen.de/geschichte-ausfluege/geschichte-erleben/stadtgeschichte",
+        "https://www.staatsbad-oeynhausen.de/gesundheit-bewegung/parks-natur/parks-gruenanlagen/kurpark",
+        "https://www.staatsbad-oeynhausen.de/poi/kurpark",
+        "https://ostwestfalen.nrw/bad-oeynhausen/",
+        "https://commons.wikimedia.org/wiki/File:Kaiserpalais_Kurpark_Bad_Oeynhausen.jpg"
+      ],
+      "editorial_notes": "Mladší lázeňské město v Kreis Minden-Lübbecke, identity formed by warm thermal saline spring found by Carl von Oeynhausen in 1839; official spa season from 1845 and town naming in 1848. Kurpark is city green center, laid out 1851–1853 according to Peter Joseph Lenné, about 26 hectares. Key architectural landmarks: Kaiserpalais (former Kurhaus), Wandelhalle (1926), Badehaus I and II, Theater im Park; Jordansprudel and thermal spa heritage. Map representative point at Kaiserpalais/Kurpark 52.19945,8.79622 zoom 16. Hero photo Kaiserpalais Kurpark Bad Oeynhausen.jpg, author Aeggy, Wikimedia Commons CC BY-SA 4.0. Sources: Staatsbad Bad Oeynhausen history and Kurpark official pages, Ostwestfalen NRW regional destination overview, Commons photo file page."
     }
   ],
   "version": 1446
