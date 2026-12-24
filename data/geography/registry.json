@@ -1,5 +1,5 @@
 {
-  "registry_version": 1494,
+  "registry_version": 1495,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -74116,6 +74116,57 @@
       "discovery_scope": "global",
       "created_from": "user_requested_city_landing_page",
       "editorial_notes": "Historische Fachwerkstadt im Landkreis Göttingen in Südniedersachsen am Zusammenfluss von Werra und Fulda zur Weser. 1183 erstmals urkundlich erwähnt; 1247 erhielt sie von Herzog Otto I. von Braunschweig das Stapelrecht, wodurch Händler ihre Waren drei Tage zum Verkauf anbieten mussten. Über 700 Fachwerkhäuser prägen die Altstadt. Weserrenaissance-Rathaus entstand aus einem Bau um 1400 und wurde Anfang des 17. Jahrhunderts mit farbenreicher Fassade umgestaltet. Weserstein auf Tanzwerder markiert seit 1899 den Weserursprung. Repräsentativer Stadtpunkt 51.4154,9.6500; Map center historic core / confluence zoom 16. Hero photo: Stefan Flöper, Wikimedia Commons, CC BY-SA 4.0, file Altstadt Hann. Münden vom Hagelturm 2.jpg. Sources: https://www.hann.muenden.de/Meine-Stadt/ ; https://hann.muenden-erlebnisregion.de/en/poi/the-historic-center-of-hann-muenden ; https://hann.muenden-erlebnisregion.de/en/poi/weser-renaissance-town-hall ; https://hann.muenden-erlebnisregion.de/en/poi/weserstein ; https://commons.wikimedia.org/wiki/File:Altstadt_Hann._M%C3%BCnden_vom_Hagelturm_2.jpg"
+    },
+    {
+      "id": "de-helmstedt",
+      "name": "Helmstedt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/helmstedt",
+      "source_file": "seo-pages/places/germany/helmstedt.js",
+      "coordinates": {
+        "lat": 52.22929,
+        "lon": 11.00862
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Helmstedt",
+        "de": "Helmstedt",
+        "en": "Helmstedt",
+        "es": "Helmstedt",
+        "fr": "Helmstedt",
+        "it": "Helmstedt",
+        "nl": "Helmstedt"
+      },
+      "aliases": [
+        "Helmstedt",
+        "Helmstedt, Niedersachsen",
+        "Helmstedt, Landkreis Helmstedt",
+        "Helmstedt, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-helmstedt.de/tourismus-kultur/helmstedt-erleben/juleum.html",
+        "https://www.stadt-helmstedt.de/tourismus-kultur/helmstedt-erleben/rundgaenge-erlebnisfuehrungen/helmstedts-architektur.html",
+        "https://www.stadt-helmstedt.de/tourismus-kultur/helmstedt-erleben/helmstedter-museen.html",
+        "https://www.elm-boerde.de/stadte-gemeinden/stadt-helmstedt/",
+        "https://commons.wikimedia.org/wiki/File:Juleum.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Helmstedt v Dolním Sasku. Město poprvé písemně doloženo 952, městská práva 1247. Academia Julia otevřena 1576 z iniciativy vévody Julia, zrušena 1810; Juleum Novum, renesanční aula z let 1592–1597. Město spojené s Giordanem Brunem a Georgem Calixtem, zachovalé hrázděné a profesorské domy, kostel St. Stephani, Hausmannsturm (nejstarší dochovaná městská brána v Braunschweigsku), kláštery St. Ludgeri a St. Marienberg; dědictví někdejší vnitroněmecké hranice a Zonengrenz-Museum. Souřadnice mapového bodu Juleum 52.22929,11.00862, zoom 17. Hero photo Juleum.jpg, autor Times, CC BY-SA 2.5. Ověřené zdroje: městský oficiální web a Elm-Börde tourism."
     }
   ],
   "version": 1490
