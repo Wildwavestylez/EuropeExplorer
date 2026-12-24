@@ -5,7 +5,7 @@ const SLUG='/places/germany/minden'
 const DESTINATION_ID='de-minden'
 const CENTER={lat:'52.28953',lon:'8.91455',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Minden_Wasserstra%C3%9Fenkreuz.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Minden_Wasserstra%C3%9Fenkreuz.jpg',author:'Andreas Tille',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Wasserstra%C3%9Fenkreuz_Minden.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Wasserstra%C3%9Fenkreuz_Minden.jpg',author:'Detlef mue',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
