@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-papenburg",
+      "name": "Papenburg",
+      "route": "/places/germany/papenburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.0785,
+        "lon": 7.3943
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Papenburg",
+        "de": "Papenburg",
+        "en": "Papenburg",
+        "es": "Papenburg",
+        "fr": "Papenburg",
+        "it": "Papenburg",
+        "nl": "Papenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
