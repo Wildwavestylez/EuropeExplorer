@@ -1,5 +1,5 @@
 {
-  "registry_version": 1460,
+  "registry_version": 1461,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71743,6 +71743,45 @@
       },
       "editorial_notes": "Významná dvojměstská lokalita Kreis Gütersloh vzniklá roku 1970 spojením Rhedy, Wiedenbrücku a čtyř dalších obcí. Dvě historická jádra: Wiedenbrück s hrázděnými domy a středověkými tržními právy, Rheda s vodním zámkem Schloss Rheda, jehož počátky se datují přibližně do 12. století. Flora Westfalica, parkový areál vzniklý po Landesgartenschau 1988, spojuje obě části podél řeky Ems zhruba tříkilometrovou cestou. Reprezentativní mapový bod 51.8420,8.3210 a zoom 15 pro obě historická centra a spojovací park. Hero foto Schloss Rheda: Chris06, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:01_Schloss_Rheda.jpg. Zdroje: Stadt Rheda-Wiedenbrück Stadtgeschichte und Denkmäler; Teutoburger Wald Tourismus; Münsterland Schloss Rheda.",
       "created_from": "SEO_SEQUENCE.md item 1991; seven-language city landing page"
+    },
+    {
+      "id": "de-herford",
+      "name": "Herford",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/herford",
+      "source_file": "seo-pages/places/germany/herford.js",
+      "coordinates": {
+        "lat": 52.1211,
+        "lon": 8.6676
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herford",
+        "de": "Herford",
+        "en": "Herford",
+        "es": "Herford",
+        "fr": "Herford",
+        "it": "Herford",
+        "nl": "Herford"
+      },
+      "editorial_notes": "Kreisstadt Kreis Herford, historické město ve východním Vestfálsku na soutoku řek Werre a Aa. Významný ženský klášter založen v 9. století, středověké hansovní město; Münsterkirche a historické jádro. Současný kulturní kontrast tvoří muzeum MARTa otevřené roku 2005, jehož expresivní architekturu navrhl Frank Gehry. Mapový bod u MARTa 52.1211, 8.6676, zoom 16. Hero fotografie MARTa 88: Wittekind, Wikimedia Commons, licenční údaje a soubor ověřeny na https://commons.wikimedia.org/wiki/File:Herford_MARTa_88.jpg. Zdroje: Stadt Herford Stadtgeschichte; Teutoburger Wald Tourismus; Stadt Herford/Herford erleben Münsterkirchplatz; Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1992; seven-language city landing page"
     }
   ],
   "version": 1445
