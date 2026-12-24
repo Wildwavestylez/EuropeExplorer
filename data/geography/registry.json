@@ -1,5 +1,5 @@
 {
-  "registry_version": 1469,
+  "registry_version": 1470,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72350,6 +72350,50 @@
         "https://commons.wikimedia.org/wiki/File:Witten_Kohlenniederlage_Zeche_Nachtigall.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Witten v Ennepe-Ruhr-Kreis, jihovýchodní okraj Ruhrgebiet. Poprvé písemně doloženo 1214, tržní práva 1675, městská práva 1825 (oficiální statistická ročenka uvádí 1825). Klíčový příběh: raný Ruhrbergbau v Muttentalu, historický areál Zeche Nachtigall/LWL-Industriemuseum, hornická stezka; město má zelené údolí Ruhr, Kemnader See a Hohenstein. Reprezentativní bod Zeche Nachtigall/Muttental 51.4291,7.3143, zoom 16. Hero foto Witten Kohlenniederlage Zeche Nachtigall.jpg, Reclus, Wikimedia Commons, CC0 1.0. Zdroje: Stadtmarketing Witten; Stadt Witten Statistisches Jahrbuch 2025; RuhrtalRadweg; Wikimedia Commons."
+    },
+    {
+      "id": "de-meschede",
+      "name": "Meschede",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/meschede",
+      "source_file": "seo-pages/places/germany/meschede.js",
+      "coordinates": {
+        "lat": 51.3502,
+        "lon": 8.283
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Meschede",
+        "de": "Meschede",
+        "en": "Meschede",
+        "es": "Meschede",
+        "fr": "Meschede",
+        "it": "Meschede",
+        "nl": "Meschede"
+      },
+      "aliases": [
+        "Meschede",
+        "Meschede, Sauerland",
+        "Meschede, Hochsauerlandkreis",
+        "Meschede, Germany"
+      ],
+      "editorial_notes": "Kreisstadt Hochsauerlandkreis a městská destinace Sauerlandu na řece Ruhr. Reprezentativní bod 51.3502, 8.2830 v centru Meschede u St. Walburga, zoom 16. Historické církevní centrum, věž St. Walburga doložená 897–913, předrománské základy a starý chór pod dnešním zvýšeným chórem; chrámový poklad. Benediktinské opatství Königsmünster, Hennesee s lesními pěšími/cyklistickými trasami, historické Eversberg s hrázděným centrem, náměstím a zříceninou hradu. Hero photo: Ansicht der Stadt Meschede.jpg, Stadtarchiv Meschede, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Sauerland.com, Meschede city tourism 2026 PDF, Wikimedia Commons."
     }
   ],
   "version": 1446

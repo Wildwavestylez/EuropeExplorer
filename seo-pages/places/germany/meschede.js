@@ -1,0 +1,128 @@
+import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const SITE='https://europe-explorer.org', SLUG='/places/germany/witten', ID='de-witten', CENTER={lat:'51.4291',lon:'7.3143',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Witten_Kohlenniederlage_Zeche_Nachtigall.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Witten_Kohlenniederlage_Zeche_Nachtigall.jpg',author:'Reclus',license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
+const T={
+  "cs": {
+    "locale": "cs_CZ",
+    "country": "Německo",
+    "region": "Severní Porýní-Vestfálsko",
+    "title": "Meschede – Sauerland, opatství Königsmünster a jezero Hennesee | Europe Explorer",
+    "description": "Poznejte Meschede: kostel sv. Walburgy, opatství Königsmünster, historické Eversberg a krajinu kolem jezera Hennesee.",
+    "kicker": "Město Sauerlandu mezi historií, lesy a jezerem",
+    "lead": "Meschede spojuje historické centrum s benediktinským opatstvím Königsmünster a rozlehlou přírodou Sauerlandu. Jen kousek od města čeká Hennesee, lesní stezky i starobylé Eversberg.",
+    "support": "Prozkoumejte Meschede, jeho památky, jezero Hennesee a okolní Sauerland na mapě Europe Exploreru.",
+    "cta": "Prozkoumat Meschede na mapě",
+    "storyTitle": "Od středověkého kláštera k jezerní krajině Sauerlandu",
+    "factLabel": "Věděli jste?",
+    "fact": "Věž kostela sv. Walburgy patří k nejstarším kamenným církevním stavbám v Meschede a její počátky se kladou do let 897–913.",
+    "imageAlt": "Historický kostel svaté Walburgy v centru Meschede",
+    "story": "Meschede leží v srdci Sauerlandu na řece Ruhr a jeho příběh se po staletí pojí s církevními institucemi i okolní krajinou. Kostel sv. Walburgy stojí na základech předrománské stavby; jeho věž připomíná období kolem přelomu 9. a 10. století. Pod dnešním vyvýšeným chórem se dochovala část staršího kostela a chrámový poklad ukrývá historické liturgické předměty. Další výraznou stopu zanechalo benediktinské opatství Königsmünster, jehož moderní klášterní areál navazuje na dlouhou duchovní tradici regionu. Meschede je zároveň výchozím místem k Hennesee, přehradnímu jezeru obklopenému lesy a pěšími i cyklistickými trasami. Nedaleké Eversberg nabízí hrázděné domy, historické náměstí a zříceninu hradu s výhledem do údolí. Město tak propojuje sakrální dědictví, místní historii a klidnou přírodu, kterou stojí za to objevovat pomalu.",
+    "back": "Zpět do Německa"
+  },
+  "de": {
+    "locale": "de_DE",
+    "country": "Deutschland",
+    "region": "Nordrhein-Westfalen",
+    "title": "Meschede – Sauerland, Abtei Königsmünster und Hennesee | Europe Explorer",
+    "description": "Entdecke Meschede mit St. Walburga, der Abtei Königsmünster, dem historischen Eversberg und der Seenlandschaft am Hennesee.",
+    "kicker": "Eine Sauerlandstadt zwischen Geschichte, Wald und See",
+    "lead": "Meschede verbindet eine historische Innenstadt mit der Benediktinerabtei Königsmünster und der weiten Natur des Sauerlands. Ganz in der Nähe liegen der Hennesee, Waldwege und das alte Eversberg.",
+    "support": "Entdecke Meschede, seine Sehenswürdigkeiten, den Hennesee und das Sauerland auf der Europe-Explorer-Karte.",
+    "cta": "Meschede auf der Karte entdecken",
+    "storyTitle": "Vom mittelalterlichen Stift zur Seenlandschaft des Sauerlands",
+    "factLabel": "Schon gewusst?",
+    "fact": "Der Turm von St. Walburga geht auf die Zeit zwischen 897 und 913 zurück und gehört zu den ältesten steinernen Kirchenbauten Meschedes.",
+    "imageAlt": "Historische Pfarrkirche St. Walburga im Zentrum von Meschede",
+    "story": "Meschede liegt im Herzen des Sauerlands an der Ruhr. Seine Geschichte ist seit Jahrhunderten mit kirchlichen Einrichtungen und der umgebenden Landschaft verbunden. Die Pfarrkirche St. Walburga steht auf den Fundamenten eines vorromanischen Baus; ihr Turm erinnert an die Zeit um die Wende vom 9. zum 10. Jahrhundert. Unter dem heutigen erhöhten Chor ist ein Teil der älteren Kirche erhalten, und die Schatzkammer bewahrt historische liturgische Gegenstände. Eine weitere prägende Station ist die Benediktinerabtei Königsmünster, deren moderner Klosterkomplex an eine lange geistliche Tradition der Region anknüpft. Meschede ist zugleich Ausgangspunkt zum Hennesee, einem von Wäldern umgebenen Stausee mit Wander- und Radwegen. Im nahen Eversberg erwarten Besucher Fachwerkhäuser, ein historischer Marktplatz und die Burgruine mit Blick ins Ruhrtal. So vereint die Stadt sakrale Geschichte, regionale Kultur und eine ruhige Natur, die sich am besten in eigenem Tempo entdecken lässt.",
+    "back": "Zurück nach Deutschland"
+  },
+  "en": {
+    "locale": "en_US",
+    "country": "Germany",
+    "region": "North Rhine-Westphalia",
+    "title": "Meschede – Sauerland, Königsmünster Abbey and Lake Hennesee | Europe Explorer",
+    "description": "Explore Meschede, from St Walburga and Königsmünster Abbey to historic Eversberg and the forest-framed Hennesee lake.",
+    "kicker": "A Sauerland town between heritage, woodland and water",
+    "lead": "Meschede brings together a historic centre, the Benedictine Königsmünster Abbey and the open landscapes of the Sauerland. Nearby are Lake Hennesee, woodland trails and historic Eversberg.",
+    "support": "Explore Meschede, its landmarks, Lake Hennesee and the surrounding Sauerland on the Europe Explorer map.",
+    "cta": "Explore Meschede on the map",
+    "storyTitle": "From medieval religious foundations to the Sauerland lake country",
+    "factLabel": "Did you know?",
+    "fact": "The tower of St Walburga dates to around 897–913 and is among Meschede’s oldest stone church structures.",
+    "imageAlt": "Historic St Walburga parish church in central Meschede",
+    "story": "Meschede lies in the heart of the Sauerland on the River Ruhr, where the town’s story has long been shaped by religious institutions and the surrounding countryside. St Walburga church stands on the foundations of a pre-Romanesque building; its tower recalls the years around the turn of the ninth and tenth centuries. Beneath today’s raised choir, part of the earlier church survives, while the treasury preserves historic liturgical objects. Another defining presence is the Benedictine Königsmünster Abbey, whose modern monastic complex continues a long spiritual tradition in the region. Meschede is also a gateway to Lake Hennesee, a reservoir framed by woodland and crossed by walking and cycling routes. Nearby Eversberg offers timber-framed houses, a historic market square and castle ruins overlooking the Ruhr valley. The town therefore brings together sacred heritage, local history and peaceful landscapes best enjoyed at an unhurried pace.",
+    "back": "Back to Germany"
+  },
+  "es": {
+    "locale": "es_ES",
+    "country": "Alemania",
+    "region": "Renania del Norte-Westfalia",
+    "title": "Meschede – Sauerland, abadía de Königsmünster y lago Hennesee | Europe Explorer",
+    "description": "Descubre Meschede, la iglesia de Santa Walburga, la abadía de Königsmünster, el histórico Eversberg y el lago Hennesee.",
+    "kicker": "Una ciudad del Sauerland entre historia, bosques y agua",
+    "lead": "Meschede reúne un centro histórico, la abadía benedictina de Königsmünster y los paisajes abiertos del Sauerland. Muy cerca se encuentran el lago Hennesee, senderos forestales y el antiguo Eversberg.",
+    "support": "Explora Meschede, sus monumentos, el lago Hennesee y el Sauerland en el mapa de Europe Explorer.",
+    "cta": "Explorar Meschede en el mapa",
+    "storyTitle": "Del monasterio medieval a los paisajes lacustres del Sauerland",
+    "factLabel": "¿Sabías que…?",
+    "fact": "La torre de Santa Walburga se remonta aproximadamente a los años 897–913 y es una de las estructuras eclesiásticas de piedra más antiguas de Meschede.",
+    "imageAlt": "Histórica iglesia parroquial de Santa Walburga en el centro de Meschede",
+    "story": "Meschede se encuentra en el corazón del Sauerland, junto al río Ruhr, y su historia está ligada desde hace siglos a las instituciones religiosas y al paisaje que la rodea. La iglesia de Santa Walburga se levanta sobre los cimientos de un edificio prerrománico; su torre recuerda el cambio entre los siglos IX y X. Bajo el coro elevado actual se conserva una parte del templo anterior, mientras que el tesoro de la iglesia guarda objetos litúrgicos históricos. Otro lugar esencial es la abadía benedictina de Königsmünster, cuyo moderno conjunto monástico continúa una larga tradición espiritual de la región. Meschede también sirve de puerta de entrada al lago Hennesee, un embalse rodeado de bosques y recorridos para caminar y pedalear. En el cercano Eversberg se encuentran casas con entramado de madera, una plaza histórica y ruinas de un castillo con vistas al valle del Ruhr. La ciudad combina así patrimonio religioso, historia local y naturaleza tranquila, ideal para descubrir sin prisas.",
+    "back": "Volver a Alemania"
+  },
+  "fr": {
+    "locale": "fr_FR",
+    "country": "Allemagne",
+    "region": "Rhénanie-du-Nord-Westphalie",
+    "title": "Meschede – Sauerland, abbaye de Königsmünster et lac Hennesee | Europe Explorer",
+    "description": "Découvrez Meschede, l’église Sainte-Walburga, l’abbaye de Königsmünster, le village historique d’Eversberg et le lac Hennesee.",
+    "kicker": "Une ville du Sauerland entre patrimoine, forêts et lac",
+    "lead": "Meschede associe un centre historique, l’abbaye bénédictine de Königsmünster et les paysages ouverts du Sauerland. Tout près se trouvent le lac Hennesee, des sentiers forestiers et l’ancien bourg d’Eversberg.",
+    "support": "Explorez Meschede, ses monuments, le lac Hennesee et le Sauerland sur la carte Europe Explorer.",
+    "cta": "Explorer Meschede sur la carte",
+    "storyTitle": "Du monastère médiéval aux paysages lacustres du Sauerland",
+    "factLabel": "Le saviez-vous ?",
+    "fact": "La tour de Sainte-Walburga remonte aux années 897–913 environ et compte parmi les plus anciennes constructions d’église en pierre de Meschede.",
+    "imageAlt": "Église paroissiale historique Sainte-Walburga au centre de Meschede",
+    "story": "Meschede se situe au cœur du Sauerland, sur la Ruhr, et son histoire est depuis des siècles liée aux institutions religieuses et aux paysages environnants. L’église Sainte-Walburga repose sur les fondations d’un édifice préroman ; sa tour évoque la période charnière entre les IXe et Xe siècles. Sous le chœur surélevé actuel subsiste une partie de l’ancienne église, tandis que le trésor conserve des objets liturgiques historiques. L’abbaye bénédictine de Königsmünster constitue un autre repère majeur : son ensemble monastique moderne prolonge une longue tradition spirituelle régionale. Meschede est aussi une porte d’entrée vers le lac Hennesee, un réservoir entouré de forêts et parcouru de chemins de randonnée et de vélo. À proximité, Eversberg séduit par ses maisons à colombages, sa place historique et les ruines de son château dominant la vallée de la Ruhr. La ville réunit ainsi patrimoine religieux, mémoire locale et nature paisible, à découvrir sans se presser.",
+    "back": "Retour en Allemagne"
+  },
+  "it": {
+    "locale": "it_IT",
+    "country": "Germania",
+    "region": "Renania Settentrionale-Vestfalia",
+    "title": "Meschede – Sauerland, abbazia di Königsmünster e lago Hennesee | Europe Explorer",
+    "description": "Scopri Meschede, la chiesa di Santa Walburga, l’abbazia di Königsmünster, la storica Eversberg e il lago Hennesee.",
+    "kicker": "Una città del Sauerland tra storia, boschi e lago",
+    "lead": "Meschede unisce un centro storico, l’abbazia benedettina di Königsmünster e gli ampi paesaggi del Sauerland. Nelle vicinanze si trovano il lago Hennesee, sentieri nei boschi e la storica Eversberg.",
+    "support": "Esplora Meschede, i suoi monumenti, il lago Hennesee e il Sauerland sulla mappa di Europe Explorer.",
+    "cta": "Esplora Meschede sulla mappa",
+    "storyTitle": "Dal monastero medievale ai paesaggi lacustri del Sauerland",
+    "factLabel": "Lo sapevi?",
+    "fact": "La torre di Santa Walburga risale circa agli anni 897–913 ed è tra le più antiche strutture ecclesiastiche in pietra di Meschede.",
+    "imageAlt": "Storica chiesa parrocchiale di Santa Walburga nel centro di Meschede",
+    "story": "Meschede si trova nel cuore del Sauerland, lungo il fiume Ruhr, e la sua storia è legata da secoli alle istituzioni religiose e al paesaggio circostante. La chiesa di Santa Walburga sorge sulle fondamenta di un edificio preromanico; la sua torre ricorda il periodo tra il IX e il X secolo. Sotto il coro rialzato attuale si conserva una parte della chiesa più antica, mentre il tesoro custodisce oggetti liturgici storici. Un altro luogo caratteristico è l’abbazia benedettina di Königsmünster, il cui moderno complesso monastico prosegue una lunga tradizione spirituale della regione. Meschede è anche punto di partenza per il lago Hennesee, un bacino circondato da boschi e attraversato da percorsi a piedi e in bicicletta. Nella vicina Eversberg si ammirano case a graticcio, una piazza storica e le rovine del castello con vista sulla valle della Ruhr. La città unisce così patrimonio religioso, storia locale e natura tranquilla, da scoprire con calma.",
+    "back": "Torna in Germania"
+  },
+  "nl": {
+    "locale": "nl_NL",
+    "country": "Duitsland",
+    "region": "Noordrijn-Westfalen",
+    "title": "Meschede – Sauerland, abdij Königsmünster en het Hennesee | Europe Explorer",
+    "description": "Ontdek Meschede met de Sint-Walburgakerk, abdij Königsmünster, het historische Eversberg en het meer Hennesee.",
+    "kicker": "Een Sauerlandstad tussen erfgoed, bossen en water",
+    "lead": "Meschede combineert een historische binnenstad met de benedictijner abdij Königsmünster en het uitgestrekte landschap van het Sauerland. Vlakbij liggen het Hennesee, bospaden en het oude Eversberg.",
+    "support": "Verken Meschede, de bezienswaardigheden, het Hennesee en het Sauerland op de kaart van Europe Explorer.",
+    "cta": "Meschede op de kaart ontdekken",
+    "storyTitle": "Van middeleeuws klooster naar het merenlandschap van Sauerland",
+    "factLabel": "Wist je dat?",
+    "fact": "De toren van de Sint-Walburgakerk dateert van ongeveer 897–913 en behoort tot de oudste stenen kerkgebouwen van Meschede.",
+    "imageAlt": "Historische parochiekerk Sint-Walburga in het centrum van Meschede",
+    "story": "Meschede ligt in het hart van het Sauerland aan de Ruhr. De geschiedenis van de stad is eeuwenlang verbonden met religieuze instellingen en het omliggende landschap. De Sint-Walburgakerk staat op de fundamenten van een preromaans gebouw; de toren herinnert aan de periode rond de overgang van de negende naar de tiende eeuw. Onder het huidige verhoogde koor is een deel van de oudere kerk bewaard gebleven, terwijl de kerkschat historische liturgische voorwerpen bevat. Ook de benedictijner abdij Königsmünster is een markant onderdeel van de stad: het moderne kloostercomplex bouwt voort op een lange spirituele traditie in de regio. Meschede is bovendien een toegangspoort tot het Hennesee, een stuwmeer omringd door bossen en wandel- en fietsroutes. In het nabijgelegen Eversberg vind je vakwerkhuizen, een historisch marktplein en kasteelruïnes met uitzicht over het Ruhrdal. Zo verenigt de stad religieus erfgoed, lokale geschiedenis en rustige natuur, die je het best op je eigen tempo ontdekt.",
+    "back": "Terug naar Duitsland"
+  }
+};
+export async function onRequestGet({params}){const lang=LANGS.includes(params.lang)?params.lang:'en',t=T[lang],canonical=SITE+'/'+lang+SLUG,alts=LANGS.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+'/'+l+SLUG+'">').join(''),links=LANGS.map(l=>'<a class="'+(l===lang?'active':'')+'" href="/'+l+SLUG+'" lang="'+l+'">'+l.toUpperCase()+'</a>').join(''),jsonLd={'@context':'https://schema.org','@graph':[{'@type':'City','name':'Witten','url':canonical,'containedInPlace':{'@type':'AdministrativeArea','name':'North Rhine-Westphalia, Germany'},'geo':{'@type':'GeoCoordinates','latitude':CENTER.lat,'longitude':CENTER.lon}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':t.country,'item':SITE+'/'+lang+COUNTRY},{'@type':'ListItem','position':2,'name':t.region,'item':SITE+'/'+lang+REGION},{'@type':'ListItem','position':3,'name':'Witten','item':canonical}]}]},breadcrumb='<div class="crumb"><div class="eyebrow"><a href="/'+lang+COUNTRY+'">'+esc(t.country)+'</a> · <a href="/'+lang+REGION+'">'+esc(t.region)+'</a> · <span aria-current="page">Witten</span></div></div>',discovery=await destinationDiscoveryHtml(lang,ID),html=`<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t.title)}</title><meta name="description" content="${esc(t.description)}"><link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alts}<meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}"><script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g,'\\\\u003c')}</script><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b}*{box-sizing:border-box}body{margin:0;min-width:320px}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace}.languages a.active{color:#f2a65a;background:#263647}.hero{padding:58px clamp(24px,8vw,130px) 48px;background:radial-gradient(ellipse at 75% 35%,#20394d 0,transparent 45%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.crumb{margin-bottom:26px}.eyebrow,.kicker,.foot{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{color:#f2a65a}.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:clamp(34px,5vw,76px);align-items:center}.copy{max-width:760px}.kicker{color:#9aabb7;margin:0 0 18px}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:0 0 20px}.lead{color:#e6edf0;font-size:clamp(17px,1.8vw,20px);line-height:1.7;margin:0 0 18px}.map-support{color:#e3ad72;font-size:14px;line-height:1.65;margin:18px 0 0}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:220px;margin-top:25px}.photo-wrap{min-width:0;margin:0}.hero-photo{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #40576a;background:#142437}.photo-credit{margin:10px 0 0;color:#91a2ae;font-size:11px;line-height:1.6}.photo-credit a{color:#d8b080;text-decoration:none}.story{max-width:1180px;margin:0 auto;padding:58px 28px 50px}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d}.foot a{color:#c4d0d7;text-decoration:none}@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding-top:42px}.story{padding:42px 24px 48px}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.hero{padding:35px 22px 38px}.hero h1{letter-spacing:-1.8px}.lead{font-size:16px;line-height:1.65}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}
+</style></head><body><div class="shell"><header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${links}</nav></header><main><section class="hero">${breadcrumb}<div class="hero-grid"><div class="copy"><p class="kicker">${esc(t.kicker)}</p><h1>Witten</h1><p class="lead">${esc(t.lead)}</p><p class="map-support">${esc(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${esc(t.cta)} <span aria-hidden="true">↗</span></a></div><figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" alt="${esc(t.imageAlt)}" width="1600" height="1200" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Wikimedia Commons · Reclus · CC0 1.0 · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Original file and licence</a></figcaption></figure></div></section><section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section>${discovery}</main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}${COUNTRY}">${esc(t.back)} ↗</a></footer></div></body></html>`;return new Response(html,{headers:{'content-type':'text/html;charset=UTF-8','cache-control':'public,max-age=300,s-maxage=3600'}})}
