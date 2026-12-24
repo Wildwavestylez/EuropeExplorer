@@ -2064,7 +2064,7 @@ První společně potvrzené destinace v pořadí výroby:
 2055. Bergen – významné město Landkreis Celle na severovýchodě regionu, známé památníkem Bergen-Belsen, historickým centrem a polohou v lesnaté krajině Lüneburského vřesoviště — HOTOVO
 2056. Cuxhaven – Kreisstadt Landkreis Cuxhaven a významné přístavní město u ústí Labe do Severního moře, s plážemi, přístavem, námořní historií a přístupem k Waddenskému moři UNESCO — HOTOVO
 2057. Geestland – jedno z největších měst Landkreis Cuxhaven, rozlehlé venkovské město s historickými místními centry, kostely a polohou mezi pobřežím Severního moře a Geestlandschaft — HOTOVO
-2058. Winsen (Luhe) – Kreisstadt Landkreis Harburg, historické město na řece Luhe se zámkem, starým centrem a významnou polohou v metropolitním zázemí Hamburku
+2058. Winsen (Luhe) – Kreisstadt Landkreis Harburg, historické město na řece Luhe se zámkem, starým centrem a významnou polohou v metropolitním zázemí Hamburku — HOTOVO
 2059. Seevetal – jedno z největších sídel Landkreis Harburg, moderní obec s rozmanitými historickými částmi, přírodními oblastmi a výhodnou polohou jižně od Hamburku
 2060. Bad Fallingbostel – Kreisstadt Landkreis Heidekreis, historické město v Lüneburském vřesovišti s lázeňskou tradicí, parky a blízkostí přírodních i vojenských historických oblastí
 2061. Walsrode – významné město Landkreis Heidekreis, známé světovým ptačím parkem, historickým centrem, klášterem a polohou v krajině Lüneburského vřesoviště
