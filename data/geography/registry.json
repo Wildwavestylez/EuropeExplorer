@@ -1,5 +1,5 @@
 {
-  "registry_version": 1470,
+  "registry_version": 1471,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -38416,6 +38416,44 @@
       "editorial_notes": "Historische Stadt in Niederbayern am Rand der Hallertau, mit mittelalterlicher Geschichte der Babonen und Stadtrechten 1348; erhaltene Maderturm und weitere Spuren der Stadtbefestigung, historischer Stadtplatz mit Bürgerhäusern und gotischem Rathaus mit Renaissancegiebel; Geburtsstadt des bayerischen Chronisten Johannes Aventinus. Kuchlbauer Turm als Hundertwasser-inspiriertes Architekturprojekt, 2007–2010 in angepasster Planung von Peter Pelikan umgesetzt, goldene Kuppel und organische Formen; benachbartes KunstHaus. Map centre 48.8167,11.8494, zoom 16. Hero photo Abensberg Kuchlbauer-Turm 2010 01.jpg, Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Sources Stadt Abensberg Touristik, Kuchlbauer, Herzstück Bayern, Commons."
     },
     {
+      "id": "de-ahlen",
+      "name": "Ahlen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ahlen",
+      "source_file": "seo-pages/places/germany/ahlen.js",
+      "coordinates": {
+        "lat": 51.7627,
+        "lon": 7.8899
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ahlen",
+        "de": "Ahlen",
+        "en": "Ahlen",
+        "es": "Ahlen",
+        "fr": "Ahlen",
+        "it": "Ahlen",
+        "nl": "Ahlen"
+      },
+      "editorial_notes": "Největší město Kreis Warendorf v jižním Münsterlandu, historické centrum kolem St. Bartholomäus a Marktplatz, Heimatmuseum v Peters’scher Hof (16. století), industriální dědictví těžby uhlí, Zeche Westfalen ukončila těžbu 2000 a dnes slouží kultuře, volnému času a podnikání. Kunstmuseum Ahlen představuje moderní a současné umění; krajinu doplňuje řeka Werse a cyklotrasy. Reprezentativní mapový bod: historické centrum/Marktplatz, 51.7627,7.8899, zoom 16. Hero fotografie: Ahlen westfalen germany.jpg, Arne Müseler, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Ahlen – Kurze Historie https://www.ahlen.de/en/wohnen-und-umwelt/planen-und-bauen/denkmalpflege/kurze-historie ; Stadt Ahlen – Heimatmuseum https://www.ahlen.de/en/freizeit-und-touristik/kultur/museen/heimatmuseum-ahlen ; Münsterland – Ahlen https://www.muensterland.com/en/tourism/orte-muensterland/places-in-munsterland/ahlen/ ; Münsterland – Zeche Westfalen https://www.muensterland.com/en/tourism/orte-muensterland/places-in-munsterland/ahlen/colliery-westphalia/ ; Kunstmuseum Ahlen https://kunstmuseum-ahlen.de/en/museum/about-us/ ; Wikimedia Commons – Ahlen westfalen germany.jpg https://commons.wikimedia.org/wiki/File:Ahlen_westfalen_germany.jpg"
+    },
+    {
       "id": "de-aichach",
       "name": "Aichach",
       "country_code": "DE",
@@ -39053,6 +39091,57 @@
       "editorial_notes": "Historische Residenzstadt Mittelfrankens und ehemalige Hauptstadt des Markgraftums Brandenburg-Ansbach, Sitz der Hohenzollern-Markgrafen ab dem 14. Jahrhundert. Über 1.250 Jahre Stadtgeschichte, früher Onolzbach. Residenz aus mittelalterlichem Kern, Umbau zur Barockresidenz 1705–1730, repräsentative Innenräume überwiegend 1734–1745 unter Leopoldo Retti, 27 Prunkräume. St. Gumbertus mit Klostertradition ab 748, gotischen Teilen, barockem Saalbau Retti 1736–1738, Fürstengruft. Hofgarten mit Orangerie, durch Karl Friedrich von Zocha errichtet und französisch inspiriert. Ansbach verbunden mit Simon Marius und Kaspar Hauser; kulturelle Veranstaltungen Rokoko-Festspiele und Bachwoche. Map center 49.3009,10.5717 zoom 16. Hero photo Ansbach, Residenz-003.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Quellen: offizieller Tourismus Ansbach, Wikimedia Commons."
     },
     {
+      "id": "de-arnsberg",
+      "name": "Arnsberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/arnsberg",
+      "source_file": "seo-pages/places/germany/arnsberg.js",
+      "coordinates": {
+        "lat": 51.3967,
+        "lon": 8.0647
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Arnsberg",
+        "de": "Arnsberg",
+        "en": "Arnsberg",
+        "es": "Arnsberg",
+        "fr": "Arnsberg",
+        "it": "Arnsberg",
+        "nl": "Arnsberg"
+      },
+      "aliases": [
+        "Arnsberg",
+        "Arnsberg, Sauerland",
+        "Arnsberg, North Rhine-Westphalia",
+        "Arnsberg, Nordrhein-Westfalen",
+        "Arnsberg, Germany"
+      ],
+      "sources": [
+        "https://www.arnsberg.de/rathaus-politik/stadtinformationen",
+        "https://www.arnsberg.de/tourismus/sehenswertes-ausflugtipps",
+        "https://www.hso-nrw.de/historische-stadt-und-ortskerne/arnsberg/",
+        "https://commons.wikimedia.org/wiki/File:Arnsberg_Schloss_Arnsberg_FFSN-4151.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v Hochsauerlandkreis, globální scope. Arnsberg leží na hřebeni nad smyčkou řeky Ruhr, je historickým centrem Sauerlandu a bývalým hlavním městem Vestfálského vévodství. Od cca 1070 sídlo hrabat, městská práva nejpozději 1238; 1368 předáno Kolínsku; hrad přestavěn na renesanční rezidenci a zničen 1762. Hlavní témata: Schlossruine/Schlossberg, historická Altstadt s hrázděnými domy a Glockenturm, klasicistní pruská čtvrť Neumarkt, klášter Wedinghausen, Sauerland-Museum a přírodní park Arnsberger Wald. Reprezentativní mapový bod starého města/Schlossberg: 51.3967, 8.0647, zoom 16. Hero fotografie: Arnsberg Schloss Arnsberg FFSN-4151.jpg, Petra Klawikowski, Wikimedia Commons, CC BY-SA 3.0. Zdrojová stránka ověřuje fotografii i licenci. Městská stránka, ne child landmark."
+    },
+    {
       "id": "de-asamkirche",
       "name": "Asamkirche",
       "country_code": "DE",
@@ -39350,6 +39439,60 @@
         "https://commons.wikimedia.org/wiki/File:Bad_Camberg_(Obertorturm,_02.04.94).jpg"
       ],
       "editorial_notes": "Stadt und Kneipp-Kurort im Landkreis Limburg-Weilburg, Fachwerkaltstadt im Goldenen Grund am Taunusrand. Camberg erstmals 1000 als Königshof Cagenberg erwähnt, Stadtrechte 1281; Stadtmauer mit rund 1000 m und 13 Türmen in der zweiten Hälfte des 14. Jahrhunderts. Obertorturm 1392 erbaut, 33 m hoch, Wahrzeichen und Stadt-/Turmmuseum; Zugang mit 133 Stufen über Hohenfeldkapelle. Amthof ist ein markantes langes Fachwerkensemble aus historischen Hofanlagen, mit städtischer Nutzung und Kultur. Marktplatz mit Fachwerkhäusern aus mehreren Jahrhunderten, ältestes erhaltenes Wohnhaus Alte Apotheke 1492. Bad Camberg gilt als ältestes hessisches Kneippheilbad; Kurpark, Kräutergarten und Wassertretbecken. Map center historical core, Obertorturm/Amthof/market: 50.2980, 8.2660 zoom 16. Hero photo Obertorturm, Bayreuth2009, Wikimedia Commons, CC BY 3.0. Sources: Stadt Bad Camberg, Deutsche Fachwerkstraße, Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-driburg",
+      "name": "Bad Driburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-driburg",
+      "source_file": "seo-pages/places/germany/bad-driburg.js",
+      "coordinates": {
+        "lat": 51.7328,
+        "lon": 9.0194
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Driburg",
+        "de": "Bad Driburg",
+        "en": "Bad Driburg",
+        "es": "Bad Driburg",
+        "fr": "Bad Driburg",
+        "it": "Bad Driburg",
+        "nl": "Bad Driburg"
+      },
+      "aliases": [
+        "Bad Driburg",
+        "Bad Driburg, Kreis Höxter",
+        "Bad Driburg, North Rhine-Westphalia",
+        "Bad Driburg, Germany"
+      ],
+      "sources": [
+        "https://www.bad-driburg.com/sehen-erleben",
+        "https://www.bad-driburg.com/ausflugsziel/graeflicher-park-bad-driburg",
+        "https://www.bad-driburg.com/tour/historischer-stadtrundgang-durch-bad-driburg",
+        "https://www.teutoburgerwald.de/gesund/heilgarten/heilbaeder/bad-driburg",
+        "https://glasmuseum-bad-driburg.de/",
+        "https://commons.wikimedia.org/wiki/File:Gr%C3%A4flicher_Kurpark_Bad_Driburg.jpg"
+      ],
+      "editorial_notes": "Významné lázeňské město Kreis Höxter na okraji Teutoburského lesa a pohoří Egge, státem uznané Moor- und Mineralheilbad. Caspar Heinrich von Sierstorpff založil lázně roku 1782; Gräflicher Park se rozvinul do přibližně 64 ha anglického krajinářského parku s historickými alejemi, jezírky, zahradami a starými stromy. Minerální a termální prameny, přírodní moor, ruiny středověké Iburg na zalesněném kopci, historické centrum a Glasmuseum představují hlavní témata. Sklářství je doloženo od 2. poloviny 11. století; městská práva doložena roku 1290. Mapový bod historického centra / lázeňské oblasti 51.7328,9.0194, zoom 16. Hero fotografie Gräflicher Kurpark Bad Driburg.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Bad Driburg Tourismus, Teutoburger Wald Tourismus, Glasmuseum Bad Driburg, Wikimedia Commons.",
+      "editorial_summary": "Bad Driburg, a recognised moor and mineral spa on the edge of the Teutoburg Forest, combines the historic 64-hectare Gräflicher Park and healing springs with medieval Iburg ruins, a glassmaking heritage dating to the 11th century and a charming old town.",
+      "created_from": "SEO_SEQUENCE.md item 1995; seven-language city landing page"
     },
     {
       "id": "de-bad-duerkheim",
@@ -39984,6 +40127,57 @@
         "https://commons.wikimedia.org/wiki/File:Marktplatz_mit_Stadtpfarrkirche_in_Bad_Neustadt_an_der_Saale.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Rhön-Grabfeld, Unterfranken, am nördlichen Rand Bayerns nahe Rhön. Offizielle Stadtgeschichte nennt Gründung als würzburgisch-bischöfliche nova civitas 1232, mittelalterliche Stadtmauer fast vollständig erhalten, Hohntor 1578/80. Stadt-Tourismus nennt Hohntor 34m, Herzform und Stadtmauer 1.5 km, Marktplatz, Mariä Himmelfahrt (klassizistisch, mehr als 40 Jahre Bauzeit, 28 korinthische Säulen), Karmelitenklosterkirche, Salzburg. Offizielle Tourismus-Salzburg-Seite: mittelalterliche Anlage über 1000 Jahre, Ringmauer 450m um ca. 1 ha, sieben Burg-/Wohnsitze mehrerer Adelsfamilien (Ganerbenburg), Würzburg Besitz 1000; Gründung Neustadt 1232. Weitere Quelle FrankenTourismus. Hero image Marktplatz mit Stadtpfarrkirche, MarcelBuehner, CC BY-SA 3.0. Map focus market square and parish church at 50.3224,10.2166 zoom 16. Focus editorial on heart-shaped medieval walls, Hohntor, Salzburg castle ensemble, and spa district Neuhaus."
+    },
+    {
+      "id": "de-bad-oeynhausen",
+      "name": "Bad Oeynhausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-oeynhausen",
+      "source_file": "seo-pages/places/germany/bad-oeynhausen.js",
+      "coordinates": {
+        "lat": 52.19945,
+        "lon": 8.79622
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Oeynhausen",
+        "de": "Bad Oeynhausen",
+        "en": "Bad Oeynhausen",
+        "es": "Bad Oeynhausen",
+        "fr": "Bad Oeynhausen",
+        "it": "Bad Oeynhausen",
+        "nl": "Bad Oeynhausen"
+      },
+      "aliases": [
+        "Bad Oeynhausen",
+        "Bad Oeynhausen, Kreis Minden-Lübbecke",
+        "Bad Oeynhausen, North Rhine-Westphalia",
+        "Bad Oeynhausen, Germany"
+      ],
+      "sources": [
+        "https://www.staatsbad-oeynhausen.de/geschichte-ausfluege/geschichte-erleben/stadtgeschichte",
+        "https://www.staatsbad-oeynhausen.de/gesundheit-bewegung/parks-natur/parks-gruenanlagen/kurpark",
+        "https://www.staatsbad-oeynhausen.de/poi/kurpark",
+        "https://ostwestfalen.nrw/bad-oeynhausen/",
+        "https://commons.wikimedia.org/wiki/File:Kaiserpalais_Kurpark_Bad_Oeynhausen.jpg"
+      ],
+      "editorial_notes": "Mladší lázeňské město v Kreis Minden-Lübbecke, identity formed by warm thermal saline spring found by Carl von Oeynhausen in 1839; official spa season from 1845 and town naming in 1848. Kurpark is city green center, laid out 1851–1853 according to Peter Joseph Lenné, about 26 hectares. Key architectural landmarks: Kaiserpalais (former Kurhaus), Wandelhalle (1926), Badehaus I and II, Theater im Park; Jordansprudel and thermal spa heritage. Map representative point at Kaiserpalais/Kurpark 52.19945,8.79622 zoom 16. Hero photo Kaiserpalais Kurpark Bad Oeynhausen.jpg, author Aeggy, Wikimedia Commons CC BY-SA 4.0. Sources: Staatsbad Bad Oeynhausen history and Kurpark official pages, Ostwestfalen NRW regional destination overview, Commons photo file page."
     },
     {
       "id": "de-bad-rappenau",
@@ -41382,6 +41576,55 @@
       "editorial_notes": "Biedenkopf, Landkreis Marburg-Biedenkopf, Hesse. Map centre 50.9102, 8.5315 zoom 16, framing Landgrafenschloss and old town. Place name recorded 1196; town documented 1254. Strategic border castle, not originally primarily a trade-market town; routes converge from Lahn, Perf, Eder and Marburg. Current castle palace built mid-15th century; excavations show 12th/13th-century predecessor structures; planned as widow seat but never occupied by landgrave family. Castle used as grain store 1577–1842; Hinterlandmuseum founded there in 1908; collection features regional costume, crafts, industry, agriculture, travel and everyday culture. Town is a Luftkurort; Sackpfeife (674 m) is highest elevation in county and panoramic hiking destination. Hero photo Biedenkopf mit Schloss.jpg by Hydro, Wikimedia Commons CC BY-SA 4.0. Sources: Stadt Biedenkopf official portrait, castle/museum and historical pages; Marburg Stadt und Land Tourism; Wikimedia Commons."
     },
     {
+      "id": "de-bielefeld",
+      "name": "Bielefeld",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bielefeld",
+      "source_file": "seo-pages/places/germany/bielefeld.js",
+      "coordinates": {
+        "lat": 52.02,
+        "lon": 8.53
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bielefeld",
+        "de": "Bielefeld",
+        "en": "Bielefeld",
+        "es": "Bielefeld",
+        "fr": "Bielefeld",
+        "it": "Bielefeld",
+        "nl": "Bielefeld"
+      },
+      "aliases": [
+        "Bielefeld",
+        "Bielefeld, North Rhine-Westphalia",
+        "Bielefeld, Germany"
+      ],
+      "sources": [
+        "https://www.germany.travel/en/cities-culture/bielefeld.html",
+        "https://en.teutoburgerwald.de/region/excursion/poi/sparrenburg-bielefeld",
+        "https://commons.wikimedia.org/wiki/File:Sparrenburg_in_Bielefeld_(1).jpg"
+      ],
+      "editorial_notes": "Bielefeld, samostatné město a regionální centrum Ostwestfalen-Lippe v NRW; založeno roku 1214 hrabětem Hermannem z Ravensbergu na křižovatce dvou obchodních cest. Prosperovalo obchodem s lnem a plátnem. Historické centrum kolem Alter Markt, stará radnice, kostel sv. Mikuláše a hrázděné domy. Sparrenburg poprvé písemně doložen 1256, ravensberský hrad chránící průchod přes Teutoburský les; kasematy s chodbami cca 285 m a věž 31,5 m. Textilní průmysl, proměněné tovární objekty a kulturní instituce; univerzitní město od 1969. Mapový bod u historického centra 52.0200,8.5300 zoom 15. Hero foto Sparrenburg in Bielefeld (1).jpg, autor Tournasol7, Wikimedia Commons CC BY-SA 4.0. Zdroje: Germany Travel / DZT, Teutoburger Wald Tourismus, Wikimedia Commons.",
+      "editorial_summary": "Bielefeld’s medieval trading centre and timber-framed streets grew around old routes through Ravensberg, while Sparrenburg castle guards the Teutoburg Forest ridge; textile-industry heritage and university culture give the city a modern identity."
+    },
+    {
       "id": "de-bietigheim-bissingen",
       "name": "Bietigheim-Bissingen",
       "country_code": "DE",
@@ -41968,6 +42211,58 @@
         "https://commons.wikimedia.org/wiki/File:Borken,_Sint-Remigiustsjerke.jpg"
       ],
       "editorial_notes": "Kreisstadt im westlichen Münsterland, Nordrhein-Westfalen, nahe der niederländischen Grenze. Historische Stadt mit fünf erhaltenen von ursprünglich acht Stadttürmen, Stadtbefestigung mit Gräben und Toren, gotischer St.-Remigius-Kirche am Zentrum/Marktplatz. FARB – Forum Altes Rathaus Borken – verbindet historisches Rathaus und gotische Heilig-Geist-Kirche als Stadtmuseum, Kultur- und Tourist-Info-Ort. Weitere markante Destination: Wasserburg Gemen; Stadtpark, Borkener Aa und Radwege Münsterland. Repräsentativer Map-Punkt: Altstadt / St. Remigius, 51.8430, 6.8570, zoom 15. Hero-Foto St. Remigius, RomkeHoekstra, Wikimedia Commons, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Borken,_Sint-Remigiustsjerke.jpg. Quellen Stadt Borken Tourismus/Fünf-Türme-Tour/Stadtzentrum/FARB, Münsterland Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-bottrop",
+      "name": "Bottrop",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bottrop",
+      "source_file": "seo-pages/places/germany/bottrop.js",
+      "coordinates": {
+        "lat": 51.527,
+        "lon": 6.96
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bottrop",
+        "de": "Bottrop",
+        "en": "Bottrop",
+        "es": "Bottrop",
+        "fr": "Bottrop",
+        "it": "Bottrop",
+        "nl": "Bottrop"
+      },
+      "aliases": [
+        "Bottrop",
+        "Bottrop, Nordrhein-Westfalen",
+        "Bottrop, North Rhine-Westphalia",
+        "Bottrop, Germany"
+      ],
+      "sources": [
+        "https://www.bottrop.de/downloads/innestadtdialog-isek/2023_10_31_Rahmenisek.pdf",
+        "https://www.bottrop.de/freizeit-tourismus/sehenswert/Tetraeder.php",
+        "https://www.bottrop-tourismus.de/poi/tetraeder-bottrop/",
+        "https://www.bottrop.de/microsites/Kulturzentrum_August_Everding/kulturzentrum/stadt--und-zeitgeschichte/geschichte/stadtgeschichte.php"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster v severním Porúří. Významné téma: proměna hornické a průmyslové krajiny v industriální kulturu, rekreaci a zelené plochy. Tetraeder na haldě Beckstraße je dominantní rozhledová skulptura, vznikla v souvislosti s IBA Emscher Park v roce 1995; konstrukce je vysoká přibližně 50 m a samotná halda asi 65 m. Bottrop je doložen kolem roku 1150 jako Borthorpe. Uhelná těžba se rozvíjela od poloviny 19. století, městská práva získal roku 1919; Kirchhellen bylo připojeno v roce 1976. Důl Prosper-Haniel se uzavřel 21. 12. 2018, čímž skončila německá černouhelná těžba. Důležitá další témata: Halde Haniel s barevnými stélami, Movie Park Germany, zelené trasy a industriální památky. Reprezentativní mapový bod Tetraeder: 51.5270,6.9600, zoom 15. Hlavní fotografie: Tetraeder in Bottrop.jpg, Cao2001, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Bottrop (ISEK, historie, Tetraeder), Bottrop Tourismus, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1987; seven-language city landing page",
+      "editorial_summary": "Bottrop in the Ruhr: a city shaped by coal mining and industrial growth, now known for the Tetraeder viewpoint on Beckstraße spoil heap, the Haniel landscape art, green recreation routes and Movie Park Germany."
     },
     {
       "id": "de-bruchmuehlbach-miesau",
@@ -42895,6 +43190,111 @@
         "https://commons.wikimedia.org/wiki/File:Deggendorf_Altes_Rathaus_02.jpg"
       ],
       "editorial_notes": "Historické okresní město v Dolním Bavorsku na Dunaji, označované jako brána Bavorského lesa. První písemná zmínka 1002, městská práva ve 13. století. Tržní ulice a historický Stadtplatz; jižní část Altes Rathaus datována 1535, gotická věž a heraldické kamenické detaily. Grabkirche St. Peter und Paul vznikla kolem 1360–1390, barokní věž od Michaela Fischera dokončena 1727. Stadtmauer ze 14. století původně obepínala město, zůstal asi 30 m úsek s dřevěným Wehrgangem; na počátku 19. století se části prodávaly pro stavební využití. Stadtpfarrkirche Mariä Himmelfahrt na starším sídelním místě má pozdně gotický chór a věž, barokní loď 1655–57 a baldachýnový hlavní oltář Matthiase Seybolda z roku 1749, původně pro Eichstätt. Město mezi Dunajem a zalesněnými svahy Bavorského lesa, výškový rozdíl v rámci městského území uváděn kolem 800 m. Mapový bod Altes Rathaus/Stadtplatz 48.8329,12.9619, zoom 16. Hero foto Deggendorf Altes Rathaus 02.jpg, H.Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje Stadt Deggendorf, Deggendorf Travel, Stadtpfarrei, Ostbayern Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-delbrueck",
+      "name": "Delbrück",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/delbrueck",
+      "source_file": "seo-pages/places/germany/delbrueck.js",
+      "coordinates": {
+        "lat": 51.7644,
+        "lon": 8.5621
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Delbrück",
+        "de": "Delbrück",
+        "en": "Delbrück",
+        "es": "Delbrück",
+        "fr": "Delbrück",
+        "it": "Delbrück",
+        "nl": "Delbrück"
+      },
+      "aliases": [
+        "Delbrück",
+        "Delbrueck",
+        "Delbrück, North Rhine-Westphalia",
+        "Delbrück, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-delbrueck.de/de/unsere-stadt/stadtgeschichte.php",
+        "https://www.stadt-delbrueck.de/de/tourismus/ausflugsziele.php",
+        "https://www.stadt-delbrueck.de/de/tourismus/ausflugsziele/historischer-delbruecker-kirchplatz.php",
+        "https://www.paderborner-land.de/en/paderborner-land/discover/overview/places/delbrueck",
+        "https://www.paderborner-land.de/en/poi/historic-church-square-delbrueck",
+        "https://commons.wikimedia.org/wiki/File:St._Johannes_Baptist,_Delbr%C3%BCck.jpg"
+      ],
+      "editorial_notes": "Město Delbrück v Kreis Paderborn, NRW; první písemná zmínka 1219–1230, název souvisí s „Dielenbrücke“/prkenným mostem přes mokřadní nížiny. Historický Kirchplatz s kostelem St. Johannes Baptist, hrázděnými domy, dlážděním; dům z roku 1678 a barokní fara Johanna Conrada Schlauna z 1716. Dominantní věž kostela vysoká 65 m, nakloněná asi 2 m. Římské vojenské ležení Anreppen na Lippe; přírodní rezervace Steinhorster Becken, Boker-Heide-Kanal a rozsáhlá síť cyklotras. Souřadnice historického centra 51.7644,8.5621 zoom 17. Fotografie St. Johannes Baptist, Delbrück.jpg, autor DaBroMfld / panorama sestavil a uploadoval TUBS; Wikimedia Commons CC BY-SA 3.0. Zdroje: Stadt Delbrück, Paderborner Land, Commons.",
+      "editorial_summary": "Delbrück’s distinctive leaning church tower rises above a historic square of timber-framed houses, while the nearby Roman camp at Anreppen, canal paths and Steinhorster Basin reveal a broader Westphalian landscape rich in history and nature."
+    },
+    {
+      "id": "de-detmold",
+      "name": "Detmold",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/detmold",
+      "source_file": "seo-pages/places/germany/detmold.js",
+      "coordinates": {
+        "lat": 51.9389,
+        "lon": 8.8794
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Detmold",
+        "de": "Detmold",
+        "en": "Detmold",
+        "es": "Detmold",
+        "fr": "Detmold",
+        "it": "Detmold",
+        "nl": "Detmold"
+      },
+      "aliases": [
+        "Detmold",
+        "Detmold, Kreis Lippe",
+        "Detmold, North Rhine-Westphalia",
+        "Detmold, Germany"
+      ],
+      "sources": [
+        "https://www.detmold.de/startseite",
+        "https://www.detmold.de/info/tourist-information",
+        "https://www.teutoburgerwald.de/region/ausflugsziele/mein-ziel/stadt-detmold",
+        "https://commons.wikimedia.org/wiki/File:F%C3%BCrstliche_Residenzschloss_Detmold_befindet_sich_im_Stadtzentrum_von_Detmold.JPG"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Lippe a sídlo Bezirksregierung Detmold, historické rezidenční město rodu Lippe. Dominantou je Fürstliches Residenzschloss, původně středověká pevnost, s renesančními prvky a historickým centrem. Kulturní instituce: Hochschule für Musik Detmold a Landestheater. V blízkosti leží Hermannsdenkmal a LWL-Freilichtmuseum Detmold; město je zasazeno do krajiny Teutoburského lesa a přírodního parku Teutoburger Wald/Eggegebirge. Reprezentativní bod historického centra 51.9389,8.8794, zoom 16. Hero fotografie zámku: soubor Wikimedia Commons „Fürstliche Residenzschloss Detmold befindet sich im Stadtzentrum von Detmold.JPG“, autor Merete, CC BY-SA 3.0. Zdroje: Stadt Detmold, Teutoburger Wald Tourismus, Wikimedia Commons.",
+      "editorial_summary": "Detmold, historic residence of the House of Lippe and seat of the regional government, combines a Renaissance castle and compact old town with a strong music and theatre scene, the LWL open-air museum and the wooded Teutoburg landscape around the Hermanns Monument.",
+      "created_from": "SEO_SEQUENCE.md item 1996; seven-language city landing page"
     },
     {
       "id": "de-dieburg",
@@ -45897,6 +46297,59 @@
       "editorial_notes": "Samostatná historická městská destinace a Kreisstadt Main-Kinzig-Kreis. Gelnhausen založil císař Friedrich I. Barbarossa roku 1170 jako říšské město na Via Regia mezi Frankfurtem a Lipskem; privilegia a trh podpořily středověký rozkvět. Kaiserpfalz, románská vodní hradní rezidence, stojí na ostrově v Kinzig; Barbarossa zde roku 1180 svolal říšský sněm a vedl řízení proti Jindřichu Lvovi. Historické centrum zahrnuje Obermarkt, Untermarkt, hrázděné domy, Marienkirche (významný přechod románského a gotického slohu), Hexenturm, Peterskirche, bývalou synagogu a Romanisches Haus. Město je rodištěm Grimmelshausena. Reprezentativní mapový bod historického centra: 50.2015, 9.1872, zoom 16. Hero fotografie: Die Altstadt von Gelnhausen .jpg, Geschichtsfanatiker, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský oficiální historický a turistický portál, Staatliche Schlösser und Gärten Hessen, Wikimedia Commons."
     },
     {
+      "id": "de-gelsenkirchen",
+      "name": "Gelsenkirchen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gelsenkirchen",
+      "source_file": "seo-pages/places/germany/gelsenkirchen.js",
+      "coordinates": {
+        "lat": 51.5278,
+        "lon": 7.0305
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gelsenkirchen",
+        "de": "Gelsenkirchen",
+        "en": "Gelsenkirchen",
+        "es": "Gelsenkirchen",
+        "fr": "Gelsenkirchen",
+        "it": "Gelsenkirchen",
+        "nl": "Gelsenkirchen"
+      },
+      "aliases": [
+        "Gelsenkirchen",
+        "Gelsenkirchen, Nordrhein-Westfalen",
+        "Gelsenkirchen, North Rhine-Westphalia",
+        "Gelsenkirchen, Germany"
+      ],
+      "sources": [
+        "https://www.gelsenkirchen.de/de/Freizeit/Ausfluege_und_Sehenswuerdigkeiten/Parks_und_Halden/Nordsternpark.aspx",
+        "https://visit.gelsenkirchen.de/de/Sehensw%C3%BCrdigkeiten/Highlights.aspx",
+        "https://www.gelsenkirchen.de/de/freizeit/ausfluege_und_sehenswuerdigkeiten/",
+        "https://www.gelsenkirchen.de/de/freizeit/ausfluege_und_sehenswuerdigkeiten/nordsternpark/kunst_und_kultur/index.aspx",
+        "https://commons.wikimedia.org/wiki/File:2045_Nordstern_park.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v severním Porúří, jehož identitu formovala těžba uhlí a průmysl 19. a 20. století. Zeche Nordstern byla uzavřena 1993; její areál se proměnil v Nordsternpark pro Bundesgartenschau 1997. Park zachovává původní průmyslové stavby, propojuje Emscher a Rhein-Herne-Kanal, nabízí amfiteátr a Nordsternturm s Herkulovou sochou Markuse Lüpertze. Další výrazná témata: fotbalová tradice FC Schalke 04, architektura Musiktheater im Revier (otevřeno 1959), renesanční Schloss Horst a ZOOM Erlebniswelt. Reprezentativní mapový bod: Nordsternpark/Nordsternplatz, 51.5278,7.0305, zoom 16. Hero fotografie: 2045 Nordstern park.jpg, Spyrosdrakopoulos, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Gelsenkirchen – Nordsternpark, Visit Gelsenkirchen highlights, městský turistický portál a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1988; seven-language city landing page",
+      "editorial_summary": "Gelsenkirchen in the Ruhr: a city shaped by coal mining, now reimagining its industrial heritage in Nordsternpark while keeping its football, architecture and cultural identity."
+    },
+    {
       "id": "de-germersheim",
       "name": "Germersheim",
       "country_code": "DE",
@@ -46635,6 +47088,43 @@
       "editorial_notes": "Große Kreisstadt a správní centrum Landkreis Günzburg v Bayerisch-Schwaben. Římské kastell u dunajského přechodu a křižovatky cest nejpozději 77/78 n. l., osada Gontia, prosperující do první poloviny 5. století; archeologické nálezy a rozsáhlé pohřebiště. V pramenech znovu 1065; více než 500 let habsburské vlády v Předním Rakousku, správní a obchodní centrum a habsburská mincovna. Staré město s Marktplatz, Unteres Tor, Kuhturm, Schloss/Hofkirche, bývalým Piaristenkollegem a Frauenkirche (1736–1741), rokokovým dílem Dominika Zimmermanna, předchůdcem Wieskirche. LEGOLAND otevřen 17. 5. 2002; město rodinný turistický hub, Donauried a Dunajská cyklostezka. Map center historické tržiště/Unteres Tor 48.4558,10.2767 zoom 16. Hero Marktplatz, Helmlechner, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Günzburg, Günzburg Tourismus, city map 2022, Wikimedia Commons."
     },
     {
+      "id": "de-guetersloh",
+      "name": "Gütersloh",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/guetersloh",
+      "source_file": "seo-pages/places/germany/guetersloh.js",
+      "coordinates": {
+        "lat": 51.9032,
+        "lon": 8.3858
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gütersloh",
+        "de": "Gütersloh",
+        "en": "Gütersloh",
+        "es": "Gütersloh",
+        "fr": "Gütersloh",
+        "it": "Gütersloh",
+        "nl": "Gütersloh"
+      }
+    },
+    {
       "id": "de-gummersbach",
       "name": "Gummersbach",
       "country_code": "DE",
@@ -47136,6 +47626,45 @@
       "editorial_notes": "Kreisstadt Landkreis Bergstraße, historické město na Hessische Bergstraße mezi Odenwaldem a Rýnskou nížinou, tradiční vinařské centrum. První písemná zmínka 755 v Lorscher Codex. Altstadt s hrázděným Großer Markt; Rathaus s kamenným přízemím 1551 a barokním hrázděním 1705/06, zvonkohra; St. Peter (Dom der Bergstraße) s původem církevního místa kolem 755 a stavbou 1900–1904; zbytky středověkého opevnění. Starkenburg založena 1065 na 295m Schlossbergu jako ochranný hrad majetku kláštera Lorsch. Weinbau, Bergsträßer Weinmarkt, jarní mandloňové květy; Laternenweg přes 150 Scherenschnitt motivů s hessenskými pověstmi. Mapový bod Großer Markt/Rathaus 49.6414,8.6449 zoom 17. Hero image Heppenheim Marktplatz.JPG, Marcus Schül / Marcus Raphael Bickel, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Heppenheim Altstadt, Tourismus, Stadtgeschichte, Starkenburg a Sehenswürdigkeiten; Wikimedia Commons soubor a licence."
     },
     {
+      "id": "de-herford",
+      "name": "Herford",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/herford",
+      "source_file": "seo-pages/places/germany/herford.js",
+      "coordinates": {
+        "lat": 52.1211,
+        "lon": 8.6676
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herford",
+        "de": "Herford",
+        "en": "Herford",
+        "es": "Herford",
+        "fr": "Herford",
+        "it": "Herford",
+        "nl": "Herford"
+      },
+      "editorial_notes": "Kreisstadt Kreis Herford, historické město ve východním Vestfálsku na soutoku řek Werre a Aa. Významný ženský klášter založen v 9. století, středověké hansovní město; Münsterkirche a historické jádro. Současný kulturní kontrast tvoří muzeum MARTa otevřené roku 2005, jehož expresivní architekturu navrhl Frank Gehry. Mapový bod u MARTa 52.1211, 8.6676, zoom 16. Hero fotografie MARTa 88: Wittekind, Wikimedia Commons, licenční údaje a soubor ověřeny na https://commons.wikimedia.org/wiki/File:Herford_MARTa_88.jpg. Zdroje: Stadt Herford Stadtgeschichte; Teutoburger Wald Tourismus; Stadt Herford/Herford erleben Münsterkirchplatz; Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1992; seven-language city landing page"
+    },
+    {
       "id": "de-herxheim-bei-landau-pfalz",
       "name": "Herxheim bei Landau/Pfalz",
       "country_code": "DE",
@@ -47237,6 +47766,60 @@
         "https://commons.wikimedia.org/wiki/File:Herzogenaurach_Altes_Rathaus_Marktplatz.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace v Mittelfrankách (Erlangen-Höchstadt), globální scope. Herzogenaurach je poprvé písemně doložen 1002; roku 1021 císař Jindřich II. daroval královský dvorec Aurach bamberskému biskupství. Historické centrum tvoří původně oddělené části Schloss, Bürgerstadt a Kirchenbezirk; hrázděné domy, Altes Rathaus, kostel St. Magdalena a věže Fehnturm a Türmersturm. Soukenictví je doloženo 1348 a od 19. století dominovalo ševcovství a průmyslová výroba pantoflí. Bratři Adolf a Rudolf Dasslerovi vyráběli sportovní obuv společně od 1924, roku 1948 se rozdělili a založili adidas a PUMA; obě firmy mají globální sídla ve městě. Reprezentativní bod historického centra/Altes Rathaus: 49.5688,10.8818, map zoom 16. Hero fotografie: Herzogenaurach Altes Rathaus Marktplatz.jpg, Tilman AB, Wikimedia Commons, Public domain. Zdroje: oficiální Stadt Herzogenaurach history, economic history, town centre guide, Wikimedia Commons."
+    },
+    {
+      "id": "de-hoexter",
+      "name": "Höxter",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hoexter",
+      "source_file": "seo-pages/places/germany/hoexter.js",
+      "coordinates": {
+        "lat": 51.775,
+        "lon": 9.381
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Höxter",
+        "de": "Höxter",
+        "en": "Höxter",
+        "es": "Höxter",
+        "fr": "Höxter",
+        "it": "Höxter",
+        "nl": "Höxter"
+      },
+      "aliases": [
+        "Höxter",
+        "Hoexter",
+        "Höxter, Kreis Höxter",
+        "Höxter, North Rhine-Westphalia",
+        "Höxter, Germany"
+      ],
+      "sources": [
+        "https://www.hoexter-tourismus.de/entdecken/hoexter",
+        "https://www.hoexter-tourismus.de/entdecken/unesco-welterbe-corvey",
+        "https://www.teutoburgerwald.de/region/ueberblick/staedte-orte/hoexter",
+        "https://whc.unesco.org/en/list/1447",
+        "https://commons.wikimedia.org/wiki/File:Corvey_2.png"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Höxter ve východním Ostwestfalen-Lippe na Weseru. Historické centrum s bohatě zdobenými hrázděnými domy Weserrenaissance, historickou radnicí a Kilianikirche; Villa Huxori daroval roku 823 Ludvík Pobožný klášteru Corvey. Corvey bylo významné karolinské duchovní a kulturní centrum; Westwerk z 9. století je od roku 2014 UNESCO „Karolingisches Westwerk und Civitas Corvey“. Barokní klášterní areál, knihovna, Remtergarten, Huxarium Gartenpark a Weser-Radweg doplňují kulturní a říční krajinu. Mapový bod historického centra 51.7750,9.3810, zoom 16. Hero fotografie Corvey Abbey with Westwork: Spunky, Wikimedia Commons, public domain (Public Domain Mark), https://commons.wikimedia.org/wiki/File:Corvey_2.png. Zdroje: Höxter Tourismus, Teutoburger Wald Tourismus, UNESCO World Heritage Centre, Wikimedia Commons.",
+      "editorial_summary": "Höxter on the Weser: a historic timber-framed town shaped by medieval trade and nearby Corvey Abbey, whose preserved Carolingian westwork is UNESCO-listed. The old town, river paths, Huxarium garden park and Weser Uplands make a calm cultural base.",
+      "created_from": "SEO_SEQUENCE.md item 1994; seven-language city landing page"
     },
     {
       "id": "de-hof",
@@ -50293,6 +50876,59 @@
       "editorial_notes": "Kreisstadt Vogelsbergkreis in Hessen, situated at the transition from the Vogelsberg uplands to the Fulda basin. Place first documented 812; town rights 1266; named after the Lauter stream crossing the old town. Basalt-paved streets, Fachwerk, historic stepping stones crossing Lauter. Protestant Stadtkirche built 1763–1768 in Rococo by Georg and Georg Veit Koch; over 40 m tower, panoramic viewing platform. Hohhaus baroque town palace built 1769–1773, now regional museum. Map focus Markt/Stadtkirche/Altstadt: 50.6367, 9.3965 zoom 17. Hero photo Blick zur Stadtkirche by Dguendel, Wikimedia Commons CC BY 3.0. Sources: Stadt Lauterbach official history, church tower tour, Hohhaus museum, Vulkanregion Vogelsberg and regional tourism, Wikimedia Commons."
     },
     {
+      "id": "de-lemgo",
+      "name": "Lemgo",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lemgo",
+      "source_file": "seo-pages/places/germany/lemgo.js",
+      "coordinates": {
+        "lat": 52.02806,
+        "lon": 8.901289
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lemgo",
+        "de": "Lemgo",
+        "en": "Lemgo",
+        "es": "Lemgo",
+        "fr": "Lemgo",
+        "it": "Lemgo",
+        "nl": "Lemgo"
+      },
+      "aliases": [
+        "Lemgo",
+        "Alte Hansestadt Lemgo",
+        "Lemgo, Kreis Lippe",
+        "Lemgo, North Rhine-Westphalia",
+        "Lemgo, Germany"
+      ],
+      "sources": [
+        "https://www.lemgo.de/kultur-und-tourismus/stadtgeschichte",
+        "https://www.lemgo.de/urlaub-tourismus/sehenswuerdigkeiten",
+        "https://www.hanse.org/en/hanse/lemgo",
+        "https://www.eghn.org/en/lemgo-2/",
+        "https://museen-lemgo.de/hexenbuergermeisterhaus/das-haus/geschichte/",
+        "https://commons.wikimedia.org/wiki/File:Lemgo_Hexenbuergermeisterhaus.jpg"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace Lemgo v Kreis Lippe, historická hanzovní městská obec založená kolem 1190 Bernhardem II. zur Lippe na křižovatce dvou obchodních cest. Členství v Hanze doloženo 1295. Zachované historické centrum s Markt, Rathaus (vývoj 1325–1612), Nikolaikirche se dvěma nestejnými věžemi, renesančními štíty a hrázděnými domy. Hexenbürgermeisterhaus postavený 1565–1571 dnes muzeum, název připomíná období čarodějnických procesů a starostu Cothmanna; Junkerhaus je jedinečné umělecké dílo Karla Junkera s bohatou řezbářskou výzdobou. Město má tradiční Strohsemmelfest a Kläschenmarkt. Reprezentativní mapový bod 52.02806,8.901289, Marktzentrum, zoom 17. Hero fotografie Hexenbürgermeisterhaus: Lemgo Hexenbuergermeisterhaus.jpg, autor Beckstet, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Lemgo, Hanse.org, EGHN, Lemgo Museum, Wikimedia Commons."
+    },
+    {
       "id": "de-leverkusen",
       "name": "Leverkusen",
       "country_code": "DE",
@@ -51297,6 +51933,62 @@
       "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Ostallgäu. Reprezentativní bod historického centra u bývalého knížecího biskupského zámku a St. Martin: 47.7784,10.6176, map zoom 16. Město vzniklo ze staršího Oberdorfu; Marktrecht 1453. Zámek přestavěn barokně 1722 jako letní rezidence a lovecký zámek augsburských knížecích biskupů. Stavba St. Martin zahájena 1732. Kurfürstenallee založena posledním knížecím biskupem Clemensem Wenzeslausem kolem 1780, téměř 2 km lipová alej. Železnice 1876; Fendt první traktory 1930; městský status 1953. Hero photo: Panorama Allee 2011.jpg, BreTho, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Touristik Marktoberdorf Stadtgeschichte; Marktoberdorf Stadtportal; Schlosspark Ostallgäu; Wikimedia Commons. Global nearest-eight scope."
     },
     {
+      "id": "de-marl",
+      "name": "Marl",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/marl",
+      "source_file": "seo-pages/places/germany/marl.js",
+      "coordinates": {
+        "lat": 51.6565,
+        "lon": 7.0907
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marl",
+        "de": "Marl",
+        "en": "Marl",
+        "es": "Marl",
+        "fr": "Marl",
+        "it": "Marl",
+        "nl": "Marl"
+      },
+      "aliases": [
+        "Marl, Nordrhein-Westfalen",
+        "Marl, Ruhrgebiet",
+        "Marl, Kreis Recklinghausen",
+        "Marl, Germany"
+      ],
+      "sources": [
+        "https://marl.de/rathaus-service/verwaltung/dienstleistungen-a-z/skulpturenmuseum-glaskasten",
+        "https://marl.de/rathaus-service/verwaltung/dienstleistungen-a-z/stadt-und-heimatmuseum",
+        "https://lieblingsort.marl.de/stadtmitte.html",
+        "https://commons.wikimedia.org/wiki/File:Rathaus-Marl-08-2017b.jpg"
+      ],
+      "official_sources": [
+        "https://marl.de/rathaus-service/verwaltung/dienstleistungen-a-z/skulpturenmuseum-glaskasten",
+        "https://marl.de/rathaus-service/verwaltung/dienstleistungen-a-z/stadt-und-heimatmuseum",
+        "https://lieblingsort.marl.de/stadtmitte.html"
+      ],
+      "editorial_notes": "Marl, Stadt am nördlichen Rand des Ruhrgebiets, wuchs durch Kohlebergbau und Chemieindustrie. Nach dem Zweiten Weltkrieg entstand eine moderne Stadtmitte mit Rathaus am Creiler Platz, entworfen von Johannes Hendrik van den Broek und Jacob B. Bakema (1960–1967). Skulpturenmuseum Glaskasten 1982 gegründet, transparente Museumsarchitektur, über 100 Kunstwerke im öffentlichen Raum rund um Rathaus, Citysee und Stadtgebiet. Museum schloss 2026 nach Auslaufen der Ausstellung im Interimsquartier; künftiger Standort Marschall 66, Wiedereröffnung nach Umzug geplant. Stadt- und Heimatmuseum in ehemaliger Wassermühle aus Mitte 17. Jahrhundert im Volkspark, einst bis 1927 in Betrieb; Bergbaugeschichte und rekonstruierter Strebausbau. Map center Rathaus/Creiler Platz 51.6565,7.0907 zoom 16. Hero photo Rathaus-Marl-08-2017b.jpg, Gunnar Klack, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Marl, RuhrKunstMuseen, Lieblingsort Marl und Wikimedia Commons.",
+      "editorial_summary": "Marl, modernes Industrie- und Regionalzentrum im nördlichen Ruhrgebiet: markantes Rathaus, Skulpturen und Kunst im öffentlichen Raum, Citysee, Bergbaugeschichte und lokale Museen."
+    },
+    {
       "id": "de-mechernich",
       "name": "Mechernich",
       "country_code": "DE",
@@ -51446,6 +52138,50 @@
         "https://commons.wikimedia.org/wiki/File:Merzig,_the_church_%22St.Peter%22.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Merzig-Wadern im Saarland, am Fluss Saar in der Saar-Lor-Lux-Region nahe Frankreich und Luxemburg. Bedeutende historische Merkmale: St. Peter als romanischer Sakralbau mit barockem Interieur, historisches Rathaus, Fellenberg-Schlösschen/Museum. Wolfspark Werner Freund im Kammerforst prägte den Beinamen „Stadt der Wölfe“; Garten der Sinne auf dem Kreuzberg, Viez (saarländischer Apfelwein), Wander- und Radwege, Flusslandschaft und Weinberge. Offizielle Stadtinformationen nennen keltisch-römische Ursprünge, mittelalterliche Verwaltungsgeschichte des Merzig-Saargau und formelle Stadtrechte im 19. Jahrhundert. Map center 49.4432, 6.6420 bei St. Peter, zoom 15. Hero photo: Merzig, the church St.Peter.jpg, author Dguendel, Wikimedia Commons, CC BY 3.0, license https://creativecommons.org/licenses/by/3.0/. Sources: Stadt Merzig, Landkreis Merzig-Wadern, Saarschleifenland tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-meschede",
+      "name": "Meschede",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/meschede",
+      "source_file": "seo-pages/places/germany/meschede.js",
+      "coordinates": {
+        "lat": 51.3502,
+        "lon": 8.283
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Meschede",
+        "de": "Meschede",
+        "en": "Meschede",
+        "es": "Meschede",
+        "fr": "Meschede",
+        "it": "Meschede",
+        "nl": "Meschede"
+      },
+      "aliases": [
+        "Meschede",
+        "Meschede, Sauerland",
+        "Meschede, Hochsauerlandkreis",
+        "Meschede, Germany"
+      ],
+      "editorial_notes": "Kreisstadt Hochsauerlandkreis a městská destinace Sauerlandu na řece Ruhr. Reprezentativní bod 51.3502, 8.2830 v centru Meschede u St. Walburga, zoom 16. Historické církevní centrum, věž St. Walburga doložená 897–913, předrománské základy a starý chór pod dnešním zvýšeným chórem; chrámový poklad. Benediktinské opatství Königsmünster, Hennesee s lesními pěšími/cyklistickými trasami, historické Eversberg s hrázděným centrem, náměstím a zříceninou hradu. Hero photo: Ansicht der Stadt Meschede.jpg, Stadtarchiv Meschede, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Sauerland.com, Meschede city tourism 2026 PDF, Wikimedia Commons."
     },
     {
       "id": "de-mettmann",
@@ -51710,6 +52446,56 @@
         "https://commons.wikimedia.org/wiki/File:Mindelheim,_Marktplatz-001.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Mindelheim, Kreisstadt Landkreis Unterallgäu v bavorské Švábsku, na řece Mindel. První písemná zmínka 1046, městská práva kolem 1250. Zachovalé historické centrum s částmi městského opevnění z 15.–16. století, branami a věžemi, Marienplatz a radnicí, Stadtpfarrkirche St. Stephan a pozdně barokní Jesuitenkirche Mariä Verkündigung. Mindelburg na návrší nad Mindeltalem: počátky kolem 1160/12. století, románský palas, 27m hluboká studna, od 2021 národně významná památka; Georg von Frundsberg se zde narodil 1473 a zemřel 1528, známý jako otec landsknechtů. Frundsbergfest se koná každé tři roky. Mapový bod historického centra/Marienplatz 48.0458,10.4922 zoom 16. Hero fotografie Mindelheim, Marktplatz-001.jpg, autor Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: městský portál Mindelheim/Kreisstadt, oficiální Stadtgeschichte, Altstadt, Mindelburg; Burgenregion Allgäu; Wikimedia Commons. Sedm jazyků cs/de/en/es/fr/it/nl, global discovery scope."
+    },
+    {
+      "id": "de-minden",
+      "name": "Minden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/minden",
+      "source_file": "seo-pages/places/germany/minden.js",
+      "coordinates": {
+        "lat": 52.28953,
+        "lon": 8.91455
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Minden",
+        "de": "Minden",
+        "en": "Minden",
+        "es": "Minden",
+        "fr": "Minden",
+        "it": "Minden",
+        "nl": "Minden"
+      },
+      "aliases": [
+        "Minden",
+        "Minden, Kreis Minden-Lübbecke",
+        "Minden, North Rhine-Westphalia",
+        "Minden, Germany"
+      ],
+      "sources": [
+        "https://www.minden.de/tourismus-kultur-sport/",
+        "https://www.minden-erleben.de/",
+        "https://www.weserrenaissance.com/",
+        "https://commons.wikimedia.org/wiki/File:Wasserstra%C3%9Fenkreuz_Minden.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Minden-Lübbecke a historické město na Weseru. Významný biskupský a obchodní uzel Vestfálska, historické centrum s dómem sv. Gorgonia a Petra, tržištěm a starými měšťanskými domy. Výrazná technická památka Wasserstraßenkreuz Minden: Mittellandkanal překračuje Weser po kanálovém mostě; v okolí zdymadla a zařízení vnitrozemské plavby. Mapový bod 52.28953,8.91455, centrum, zoom 16. Hero fotografie Wasserstraßenkreuz Minden: Wikimedia Commons, autor Detlef mue, CC BY-SA 3.0. Zdroje Stadt Minden, Minden erleben, Weserrenaissance, Wikimedia Commons."
     },
     {
       "id": "de-mittenwald",
@@ -52058,6 +52844,57 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Broich_Stadt_MH.JPG"
       ],
       "editorial_notes": "Mülheim an der Ruhr, kreisfreie Stadt im Ruhrgebiet am Fluss Ruhr. Schloss Broich mit Ursprüngen im 9. Jahrhundert, eine der ältesten erhaltenen karolingischen Burganlagen im deutschsprachigen Raum; früher bedeutender Ruhrübergang, später Adelssitz, Jugendaufenthalt der späteren preußischen Königin Luise. Grüner MüGa-Park nahe Zentrum. Aquarius-Wasserturm (1893 erbaut, 1982 stillgelegt) heute interaktives Wassermuseum und Aussichtspunkt; Camera Obscura im ehemaligen Eisenbahnwasserturm mit Ausstellung zur Vorgeschichte des Films. Ruhrpromenade, Wasser- und Industriekultur, grüne Flusslandschaft. Map-Center Schloss Broich/Innenstadt 51.4267,6.8703 zoom 17. Hero image Schloss Broich mit Blick auf die Innenstadt, Ruesterstaude, Wikimedia Commons, CC BY-SA 3.0. Quellen: NRW Tourismus, Stadt Mülheim, Camera Obscura, Wikimedia Commons."
+    },
+    {
+      "id": "de-muenster",
+      "name": "Münster",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/muenster",
+      "source_file": "seo-pages/places/germany/muenster.js",
+      "coordinates": {
+        "lat": 51.9625,
+        "lon": 7.6257
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Münster",
+        "de": "Münster",
+        "en": "Münster",
+        "es": "Münster",
+        "fr": "Münster",
+        "it": "Münster",
+        "nl": "Münster"
+      },
+      "aliases": [
+        "Münster, Nordrhein-Westfalen",
+        "Muenster, North Rhine-Westphalia",
+        "Münster, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-muenster.de/tourismus/sehenswertes/altstadt/prinzipalmarkt",
+        "https://www.stadt-muenster.de/tourismus/sehenswertes/altstadt",
+        "https://www.germany.travel/en/cities-culture/muenster.html",
+        "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Prinzipalmarkt_--_2023_--_9216-8.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) a správní sídlo Regierungsbezirk Münster v Severním Porýní-Vestfálsku. Historické biskupské a hanzovní město s více než 1200 lety historie; charakteristický Prinzipalmarkt se štítovými domy a arkádami, gotická radnice s Friedenssaalem spojeným s vestfálským mírem 1648, St.-Paulus-Dom s astronomickými hodinami, barokní zámek a jezero Aasee. Univerzitní centrum a známá cyklistická kultura. Reprezentativní mapový bod historického centra/Prinzipalmarkt 51.9625,7.6257, zoom 17. Hero fotografie Prinzipalmarkt s výhledem ke kostelu St. Lamberti: Arnoldius, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Münster – Altstadt/Prinzipalmarkt, Germany Travel, Wikimedia Commons.",
+      "editorial_summary": "Münster, Westphalia: a historic Hanseatic and university city known for Prinzipalmarkt’s gabled arcades, the Peace Hall linked to the Peace of Westphalia, St Paul’s Cathedral and everyday cycling culture.",
+      "created_from": "SEO_SEQUENCE.md item 1989; seven-language city landing page"
     },
     {
       "id": "de-muhlacker",
@@ -53902,6 +54739,57 @@
       "editorial_notes": "Stadt im Landkreis Alzey-Worms und Verwaltungssitz der Verbandsgemeinde Wonnegau. Erste urkundliche Erwähnung 784 im Lorscher Codex als Ostova; fränkisch-merowingische Remigiuskapelle/bergkirchliche Ursprünge, Goldberg, historische Bergkirche mit romanischen und barocken Elementen und Katharinenkapelle. Ortskern mit Fachwerk, historischem Rathaus, Kleine Kirche, alten Mühlen am Seebach und Schill-Mälzerei. Weinbauort im Wonnegau; RheinTerrassenWeg, Weinbergstürme und Miniaturburg Leckzapfen. 1933–1934 befand sich in einer stillgelegten Papierfabrik ein frühes NS-Konzentrationslager; heutige Gedenkstätte NS-Dokumentationszentrum Rheinland-Pfalz. Repräsentativer Map-Punkt Bergkirche/Altstadt 49.70205,8.31873, zoom 17. Hero photo Blick über Osthofen.jpeg, Peter Schill, Wikimedia Commons, CC BY-SA 3.0 DE. Quellen: Stadt Osthofen, Rheinhessen Touristik, Gedenkstätte KZ Osthofen, Wikimedia Commons."
     },
     {
+      "id": "de-paderborn",
+      "name": "Paderborn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/paderborn",
+      "source_file": "seo-pages/places/germany/paderborn.js",
+      "coordinates": {
+        "lat": 51.7189,
+        "lon": 8.7575
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Paderborn",
+        "de": "Paderborn",
+        "en": "Paderborn",
+        "es": "Paderborn",
+        "fr": "Paderborn",
+        "it": "Paderborn",
+        "nl": "Paderborn"
+      },
+      "aliases": [
+        "Paderborn",
+        "Paderborn, North Rhine-Westphalia",
+        "Paderborn, Germany"
+      ],
+      "sources": [
+        "https://www.paderborn.de/microsite/welcome/tourism-culture/history.php",
+        "https://www.paderborn.de/tourismus-kultur/sehenswuerdigkeiten/Sehenswuerdigkeiten_in_PB.php",
+        "https://www.paderborner-land.de/en/paderborner-land/discover/overview/places/paderborn",
+        "https://pader-europe.eu/en/",
+        "https://commons.wikimedia.org/wiki/File:Dom_Paderborn.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Paderborn a historické univerzitní a biskupské město v Ostwestfalen-Lippe. Písemně doloženo roku 777 při říšském sněmu Karla Velikého; setkání Karla Velikého a papeže Lva III. roku 799, založení biskupství. Dóm sv. Marie, sv. Liboria a sv. Kiliana, císařská falc (Kaiserpfalz) a archeologické zbytky karolinského paláce. Historické centrum s více než 20 památkovými budovami, renesanční radnicí, Adam-und-Eva-Haus a slavným Drei-Hasen-Fenster v dómském ambitu. Pader pramení v centru z více než 200 pramenů, délka cca 4,6 km, nejkratší řeka Německa; evropské dědictví Pader a městské říční kulturní krajiny. Mapový bod 51.7189,8.7575 u dómu / historického centra, zoom 16. Hero fotografie Dom Paderborn.jpg, autor Motivsuche60, Wikimedia Commons CC BY-SA 4.0. Zdroje: Stadt Paderborn, Paderborner Land, Pader Europe, Wikimedia Commons.",
+      "editorial_summary": "Paderborn, first recorded in 777 and shaped by Charlemagne’s meeting with Pope Leo III, combines a cathedral and imperial palace with a compact historic centre and the remarkable Pader springs—more than 200 sources feeding Germany’s shortest river."
+    },
+    {
       "id": "de-partnachklamm",
       "name": "Partnachklamm",
       "country_code": "DE",
@@ -54690,62 +55578,6 @@
       "editorial_notes": "Kreisstadt Landkreis Ravensburg in Oberschwaben, Baden-Württemberg; historic Free Imperial City from 1276, town grew from 11th-century settlement below Welf castle. Major medieval trading centre in 14th–15th centuries, linen/textile and paper commerce connected throughout Europe including Spain and Netherlands. Nickname City of Towers and Gates with over a dozen medieval defensive towers/gates, notable Mehlsack (51m, tower dating 1425) and Blaserturm. Marienplatz central old town; Bachstraße with open city stream, Marktstraße; Humpis-Quartier is well-preserved late-medieval residential quarter/museum telling 1,000 years of city history across several historic buildings. Ravensburger games company connection modern popular association; avoid confusing brand with city history. Map center old town 47.7811, 9.6125 zoom 16. Hero photo Ravensburg - Aussicht auf Stadt, Blaserturm und Mehlsack.jpg, Franzfoto, Wikimedia Commons, CC BY-SA 3.0."
     },
     {
-      "id": "de-marl",
-      "name": "Marl",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/marl",
-      "source_file": "seo-pages/places/germany/marl.js",
-      "coordinates": {
-        "lat": 51.6565,
-        "lon": 7.0907
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Marl",
-        "de": "Marl",
-        "en": "Marl",
-        "es": "Marl",
-        "fr": "Marl",
-        "it": "Marl",
-        "nl": "Marl"
-      },
-      "aliases": [
-        "Marl, Nordrhein-Westfalen",
-        "Marl, Ruhrgebiet",
-        "Marl, Kreis Recklinghausen",
-        "Marl, Germany"
-      ],
-      "sources": [
-        "https://marl.de/rathaus-service/verwaltung/dienstleistungen-a-z/skulpturenmuseum-glaskasten",
-        "https://marl.de/rathaus-service/verwaltung/dienstleistungen-a-z/stadt-und-heimatmuseum",
-        "https://lieblingsort.marl.de/stadtmitte.html",
-        "https://commons.wikimedia.org/wiki/File:Rathaus-Marl-08-2017b.jpg"
-      ],
-      "official_sources": [
-        "https://marl.de/rathaus-service/verwaltung/dienstleistungen-a-z/skulpturenmuseum-glaskasten",
-        "https://marl.de/rathaus-service/verwaltung/dienstleistungen-a-z/stadt-und-heimatmuseum",
-        "https://lieblingsort.marl.de/stadtmitte.html"
-      ],
-      "editorial_notes": "Marl, Stadt am nördlichen Rand des Ruhrgebiets, wuchs durch Kohlebergbau und Chemieindustrie. Nach dem Zweiten Weltkrieg entstand eine moderne Stadtmitte mit Rathaus am Creiler Platz, entworfen von Johannes Hendrik van den Broek und Jacob B. Bakema (1960–1967). Skulpturenmuseum Glaskasten 1982 gegründet, transparente Museumsarchitektur, über 100 Kunstwerke im öffentlichen Raum rund um Rathaus, Citysee und Stadtgebiet. Museum schloss 2026 nach Auslaufen der Ausstellung im Interimsquartier; künftiger Standort Marschall 66, Wiedereröffnung nach Umzug geplant. Stadt- und Heimatmuseum in ehemaliger Wassermühle aus Mitte 17. Jahrhundert im Volkspark, einst bis 1927 in Betrieb; Bergbaugeschichte und rekonstruierter Strebausbau. Map center Rathaus/Creiler Platz 51.6565,7.0907 zoom 16. Hero photo Rathaus-Marl-08-2017b.jpg, Gunnar Klack, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Marl, RuhrKunstMuseen, Lieblingsort Marl und Wikimedia Commons.",
-      "editorial_summary": "Marl, modernes Industrie- und Regionalzentrum im nördlichen Ruhrgebiet: markantes Rathaus, Skulpturen und Kunst im öffentlichen Raum, Citysee, Bergbaugeschichte und lokale Museen."
-    },
-    {
       "id": "de-recklinghausen",
       "name": "Recklinghausen",
       "country_code": "DE",
@@ -55323,6 +56155,95 @@
         "https://commons.wikimedia.org/wiki/File:Marienkirche_Reutlingen_a.JPG"
       ],
       "editorial_notes": "Kreisstadt Landkreis Reutlingen am Fuß der Schwäbischen Alb; historische Freie Reichsstadt, Marktrecht um 1180 von Kaiser Friedrich I. Barbarossa. Marienkirche gotische Basilika gebaut 1247–1343; 71 m Westturm mit vergoldetem Engel von 1343; nationales Kulturdenkmal seit 1988. Stadtbrand 1726 zerstörte großen Teil der Altstadt; historische Reste der Befestigung: Tübinger Tor, Gartentor, Eisturm, Stadtmauerhäuser. Marktbrunnen von 1570, Spitalhof aus 13. Jh., Spreuerhofstraße als laut Guinness World Records engste Straße der Welt; Achalm und Biosphärengebiet Schwäbische Alb als Landschaftskontext. Map focus Marienkirche/Altstadt 48.4926, 9.2076 zoom 17. Hero photo Marienkirche Reutlingen a.JPG, Manuel Ehmann, Wikimedia Commons, CC BY-SA 3.0 Germany; verified on file page. Sources: Stadt Reutlingen, StaRT City Guide, bwegt Baden-Württemberg, Wikimedia Commons."
+    },
+    {
+      "id": "de-rheda-wiedenbrueck",
+      "name": "Rheda-Wiedenbrück",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rheda-wiedenbrueck",
+      "source_file": "seo-pages/places/germany/rheda-wiedenbrueck.js",
+      "coordinates": {
+        "lat": 51.842,
+        "lon": 8.321
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rheda-Wiedenbrück",
+        "de": "Rheda-Wiedenbrück",
+        "en": "Rheda-Wiedenbrück",
+        "es": "Rheda-Wiedenbrück",
+        "fr": "Rheda-Wiedenbrück",
+        "it": "Rheda-Wiedenbrück",
+        "nl": "Rheda-Wiedenbrück"
+      },
+      "editorial_notes": "Významná dvojměstská lokalita Kreis Gütersloh vzniklá roku 1970 spojením Rhedy, Wiedenbrücku a čtyř dalších obcí. Dvě historická jádra: Wiedenbrück s hrázděnými domy a středověkými tržními právy, Rheda s vodním zámkem Schloss Rheda, jehož počátky se datují přibližně do 12. století. Flora Westfalica, parkový areál vzniklý po Landesgartenschau 1988, spojuje obě části podél řeky Ems zhruba tříkilometrovou cestou. Reprezentativní mapový bod 51.8420,8.3210 a zoom 15 pro obě historická centra a spojovací park. Hero foto Schloss Rheda: Chris06, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:01_Schloss_Rheda.jpg. Zdroje: Stadt Rheda-Wiedenbrück Stadtgeschichte und Denkmäler; Teutoburger Wald Tourismus; Münsterland Schloss Rheda.",
+      "created_from": "SEO_SEQUENCE.md item 1991; seven-language city landing page"
+    },
+    {
+      "id": "de-rheine",
+      "name": "Rheine",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rheine",
+      "source_file": "seo-pages/places/germany/rheine.js",
+      "coordinates": {
+        "lat": 52.2851,
+        "lon": 7.4406
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rheine",
+        "de": "Rheine",
+        "en": "Rheine",
+        "es": "Rheine",
+        "fr": "Rheine",
+        "it": "Rheine",
+        "nl": "Rheine"
+      },
+      "aliases": [
+        "Rheine",
+        "Rheine, Münsterland",
+        "Rheine, North Rhine-Westphalia",
+        "Rheine, Germany"
+      ],
+      "sources": [
+        "https://www.rheine.de/kultur-freizeit-tourismus/rheine-entdecken/index.html",
+        "https://www.rheine-tourismus.de/sehenswert/stadt-rundgang/index.html",
+        "https://www.rheine.de/kultur-freizeit-tourismus/kunst-und-kultur/museenderstadtrheine/960.Museum-im-Kloster-Bentlage.html",
+        "https://commons.wikimedia.org/wiki/File:Emsrheinebentlage.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a největší město Kreis Steinfurt na řece Ems, severní Münsterland. Rheine je poprvé doloženo v darovací listině z 7. 6. 838 jako Reni; městská práva získalo 15. 8. 1327. Historické centrum s Falkenhofem, St. Dionysius a Marktplatz. Kloster Bentlage, bývalý klášter křížovníků založený 1437, dnes městské kulturní centrum a muzeum, patří k nejlépe zachovaným gotickým klášterním areálům ve Vestfálsku; leží u Ems v chráněné krajinné oblasti. Saline Gottesgabe připomíná dlouhou tradici těžby soli a lázeňství. Reprezentativní mapový bod historického centra: 52.2851, 7.4406, zoom 16. Hero fotografie Ems u kláštera Bentlage: Emsrheinebentlage.jpg, Kira Nerys, Wikimedia Commons, public domain. Zdroje: Stadt Rheine, Rheine Tourismus, Münsterland e.V., Wikimedia Commons."
     },
     {
       "id": "de-rheinfelden-baden",
@@ -57120,6 +58041,56 @@
       "editorial_notes": "Významná samostatná městská destinace a průmyslové, kulturní i správní centrum Dolních Frank. Schweinfurt leží na Mohanu; historické kořeny jako svobodné říšské město, městská obnova po zkáze roku 1554. Renesanční radnice Nikolaus Hofmann, dokončena 1570–1572; staré čtvrti Zürch a Fischerrain, Schrotturm spojený s výrobou broků. Friedrich Fischer od roku 1883 používal vlastní kuličkovou brusku k sériové výrobě přesných kalených ocelových kuliček, klíčová inovace pro ložiskový průmysl. Museum Georg Schäfer s významnou sbírkou německého malířství 1760–1930 a Kunsthalle se současným uměním. Mapa: historické centrum/Marktplatz, 50.0450,10.2340, zoom 16. Hero fotografie renesanční radnice na Marktplatz: Tilman2007, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Schweinfurt Tourism, FrankenTourismus, městská Standortbeschreibung, Wikimedia Commons."
     },
     {
+      "id": "de-schwelm",
+      "name": "Schwelm",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwelm",
+      "source_file": "seo-pages/places/germany/schwelm.js",
+      "coordinates": {
+        "lat": 51.2836,
+        "lon": 7.2937
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwelm",
+        "de": "Schwelm",
+        "en": "Schwelm",
+        "es": "Schwelm",
+        "fr": "Schwelm",
+        "it": "Schwelm",
+        "nl": "Schwelm"
+      },
+      "aliases": [
+        "Schwelm",
+        "Schwelm, Nordrhein-Westfalen",
+        "Schwelm, Germany"
+      ],
+      "sources": [
+        "https://www.schwelm.de/aktuelles/stadtinformationen/stadtgeschichte",
+        "https://www.schwelm.de/tourismus-wirtschaft/sehenswuerdigkeiten/altstadt-mit-christuskirche",
+        "https://www.schwelm.de/bildung-kultur/kultur/haus-martfeld/",
+        "https://www.schwelm.de/tourismus-wirtschaft/freizeit/historischer-stadtrundgang",
+        "https://commons.wikimedia.org/wiki/File:Schwelm-Haus_Martfeld_01.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Ennepe-Ruhr-Kreis v Severním Porýní-Vestfálsku, ne landmark child. Schwelm se vyvinul kolem Fronhofu a kostela; historická dálková cesta z Kolína k Hellwegu a Dortmundu podpořila obchod. Stadtrechte získal 1496, odebrány 1501, obnoveny 1590. Velký požár 1722 zničil velkou část města. Staré město uchovává hrázděné a břidlicové domy z 18.–19. století; Christuskirche má základní kámen 1842 a byla vysvěcena 1849. Haus Martfeld vzniklo jako vodní tvrz, dnešní muzejní/archivní kulturní místo. Schwelm leží na Jakobsweg. Reprezentativní mapový bod historického centra/Christuskirche 51.2836,7.2937, zoom 16. Hero fotografie Haus Martfeld: Schwelm-Haus Martfeld 01.jpg, Dat doris, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský web Schwelm (Stadtgeschichte, Altstadt mit Christuskirche, Haus Martfeld, historický okruh) a Wikimedia Commons file page."
+    },
+    {
       "id": "de-siegburg",
       "name": "Siegburg",
       "country_code": "DE",
@@ -57804,6 +58775,50 @@
       ],
       "editorial_notes": "Významná přírodní destinace v Horním Bavorsku, přibližně 25–30 km jihozápadně od Mnichova; jezero ledovcového původu (Isar-Loisach), asi 57 km², délka téměř 20 km, maximální hloubka 127,8 m. Historický Würmsee, jméno Starnberger See se ustálilo v 60. letech 20. století. Mnichovský dvůr sem jezdil již v 17.–18. století; Possenhofen spojeno s dětstvím Sisi, Roseninsel s Ludvíkem II. a zámečkem Casino, podvodní pravěké kůlové osady Roseninsel součást UNESCO World Heritage. Smrt Ludvíka II. u Bergu 1886, Votivkapelle a kříž ve vodě. Mapový bod 47.9039, 11.3072, zoom 11 pro široký výřez jezera. Hero photo: Starnberger See Panorama.jpg, SimonWaldherr, Wikimedia Commons, CC BY-SA 4.0, 1600×800. Zdroje: Bavarian Palace Administration, StarnbergAmmersee Tourism, Munich Travel, UNESCO pile dwellings portal, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1204; seven-language natural destination landing page"
+    },
+    {
+      "id": "de-steinfurt",
+      "name": "Steinfurt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/steinfurt",
+      "source_file": "seo-pages/places/germany/steinfurt.js",
+      "coordinates": {
+        "lat": 52.1508,
+        "lon": 7.3369
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Steinfurt",
+        "de": "Steinfurt",
+        "en": "Steinfurt",
+        "es": "Steinfurt",
+        "fr": "Steinfurt",
+        "it": "Steinfurt",
+        "nl": "Steinfurt"
+      },
+      "aliases": [
+        "Steinfurt, Germany",
+        "Steinfurt, Deutschland",
+        "Burgsteinfurt"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "editorial_notes": "Kreisstadt v severním Münsterlandu, dnešní město vzniklo 1. 1. 1975 sloučením Burgsteinfurtu a Borghorstu. Burgsteinfurt se rozvíjelo kolem vodního hradu poprvé doloženého roku 1129; historické tržiště má starou radnici z roku 1561. Arnoldinum navazuje na Hohe Schule 16. století. Mezi oběma částmi leží Bagno, krajinný park z 18. století s jezerem a samostatně stojící klasicistní koncertní galerií. Reprezentativní bod 52.1508,7.3369, zoom 16, hradní a historické centrum. Hero fotografie hradu Burgsteinfurt: Günter Seggebäing (Coesfeld), Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.steinfurt.de/Seiten/Stadtgeschichte.html ; https://www.steinfurt.de/Seiten/Steinfurt-doppelt-liebenswert.html ; https://www.steinfurt-erleben.com/steinfurt-themen/sehenswert/historisch/ ; https://www.muensterland.com/en/tourism/topics/adventure-region/castles-and-palaces-in-the-munsterland/steinfurt-castle/ ; https://commons.wikimedia.org/wiki/File:20140720_122247_Schloss_Burgsteinfurt,_Steinfurt_(DSC04810).jpg"
     },
     {
       "id": "de-straubing",
@@ -59521,6 +60536,43 @@
       "editorial_notes": "Independent city destination, second-largest city in Landkreis Ravensburg and middle-order regional centre in Westallgäu. First recorded 815 as Wangun in a St Gall Abbey document; 1286 Free Imperial City under Rudolf I of Habsburg. Historic old town retains coherent character with gates, towers, fountains, colourful façades and streets; landmark Marktplatz/Rathaus (market façade Baroque from 1721, town hall older Staufer-origin fabric and later Gothic/Baroque alterations), Marientor, St Martin church, Eselmühle museum area/old defensive walkway and historical bathhouse. Prosperity from linen weaving and later dairy/cheese industry; lost imperial independence in 1802, Württemberg in 1810, joined Landkreis Ravensburg in 1973. City official site says second largest in county and Westallgäu middle centre. Map focus Marktplatz/Rathaus, 47.6862,9.8340 zoom 17. Hero photo Wangen im Allgäu, the town square.jpg by Dguendel, Wikimedia Commons, CC BY 3.0; source and license verified."
     },
     {
+      "id": "de-warendorf",
+      "name": "Warendorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/warendorf",
+      "source_file": "seo-pages/places/germany/warendorf.js",
+      "coordinates": {
+        "lat": 51.9526,
+        "lon": 7.9878
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Warendorf",
+        "de": "Warendorf",
+        "en": "Warendorf",
+        "es": "Warendorf",
+        "fr": "Warendorf",
+        "it": "Warendorf",
+        "nl": "Warendorf"
+      }
+    },
+    {
       "id": "de-wasserburg-am-inn",
       "name": "Wasserburg am Inn",
       "country_code": "DE",
@@ -60348,6 +61400,57 @@
         "https://commons.wikimedia.org/wiki/File:Willich,_Neersen,_Schloss,_2025-03_CN-01.jpg"
       ],
       "editorial_notes": "Willich is a tier-2 city in Kreis Viersen, North Rhine-Westphalia, on the left Lower Rhine near Krefeld, Mönchengladbach and Düsseldorf. It formed around 1970 by joining Willich, Anrath, Schiefbahn and Neersen. Willich is first recorded as Wylike in 1137; Anrath is documented as an independent parish in 1010. Neersen Castle originated as a Romanesque moated fortress, was transformed into a representative residence in the 17th century, damaged by fire in 1859, and restored after the city acquired it in 1970; today it serves as town hall and cultural venue. Schlosspark includes sculpture displays, outdoor events, the Eva-Lorenz environmental station and nature discovery areas. Alt-Willich's centre is around Marktplatz and St. Katharina church; Anrath and Schiefbahn retain distinct historic cores. Representative map centre is Neersen Castle at 51.2487,6.4787, zoom 16. Hero photo Willich, Neersen, Schloss, 2025-03 CN-01.jpg by Steffen Schmitz (Carschten), Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Willich, Niederrhein Tourism, Eva-Lorenz Umweltstation, Archive NRW, Niederrheinroute and Wikimedia Commons."
+    },
+    {
+      "id": "de-witten",
+      "name": "Witten",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/witten",
+      "source_file": "seo-pages/places/germany/witten.js",
+      "coordinates": {
+        "lat": 51.4291,
+        "lon": 7.3143
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Witten",
+        "de": "Witten",
+        "en": "Witten",
+        "es": "Witten",
+        "fr": "Witten",
+        "it": "Witten",
+        "nl": "Witten"
+      },
+      "aliases": [
+        "Witten",
+        "Witten, Nordrhein-Westfalen",
+        "Witten, North Rhine-Westphalia",
+        "Witten, Germany"
+      ],
+      "sources": [
+        "https://stadtmarketing-witten.de/entdecken-erleben",
+        "https://stadtmarketing-witten.de/entdecken-erleben/ausflugsziele",
+        "https://www.witten.de/medien/dokumente/statistisches_jahrbuch_2025.pdf",
+        "https://www.ruhrtalradweg.de/de/der-ruhrtalradweg/etappenorte-am-ruhrtalradweg/witten",
+        "https://commons.wikimedia.org/wiki/File:Witten_Kohlenniederlage_Zeche_Nachtigall.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Witten v Ennepe-Ruhr-Kreis, jihovýchodní okraj Ruhrgebiet. Poprvé písemně doloženo 1214, tržní práva 1675, městská práva 1825 (oficiální statistická ročenka uvádí 1825). Klíčový příběh: raný Ruhrbergbau v Muttentalu, historický areál Zeche Nachtigall/LWL-Industriemuseum, hornická stezka; město má zelené údolí Ruhr, Kemnader See a Hohenstein. Reprezentativní bod Zeche Nachtigall/Muttental 51.4291,7.3143, zoom 16. Hero foto Witten Kohlenniederlage Zeche Nachtigall.jpg, Reclus, Wikimedia Commons, CC0 1.0. Zdroje: Stadtmarketing Witten; Stadt Witten Statistisches Jahrbuch 2025; RuhrtalRadweg; Wikimedia Commons."
     },
     {
       "id": "de-wittlich",
@@ -71342,1058 +72445,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-steinfurt",
-      "name": "Steinfurt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/steinfurt",
-      "source_file": "seo-pages/places/germany/steinfurt.js",
-      "coordinates": {
-        "lat": 52.1508,
-        "lon": 7.3369
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Steinfurt",
-        "de": "Steinfurt",
-        "en": "Steinfurt",
-        "es": "Steinfurt",
-        "fr": "Steinfurt",
-        "it": "Steinfurt",
-        "nl": "Steinfurt"
-      },
-      "aliases": [
-        "Steinfurt, Germany",
-        "Steinfurt, Deutschland",
-        "Burgsteinfurt"
-      ],
-      "discovery_scope": "global",
-      "created_from": "seo_sequence",
-      "editorial_notes": "Kreisstadt v severním Münsterlandu, dnešní město vzniklo 1. 1. 1975 sloučením Burgsteinfurtu a Borghorstu. Burgsteinfurt se rozvíjelo kolem vodního hradu poprvé doloženého roku 1129; historické tržiště má starou radnici z roku 1561. Arnoldinum navazuje na Hohe Schule 16. století. Mezi oběma částmi leží Bagno, krajinný park z 18. století s jezerem a samostatně stojící klasicistní koncertní galerií. Reprezentativní bod 52.1508,7.3369, zoom 16, hradní a historické centrum. Hero fotografie hradu Burgsteinfurt: Günter Seggebäing (Coesfeld), Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.steinfurt.de/Seiten/Stadtgeschichte.html ; https://www.steinfurt.de/Seiten/Steinfurt-doppelt-liebenswert.html ; https://www.steinfurt-erleben.com/steinfurt-themen/sehenswert/historisch/ ; https://www.muensterland.com/en/tourism/topics/adventure-region/castles-and-palaces-in-the-munsterland/steinfurt-castle/ ; https://commons.wikimedia.org/wiki/File:20140720_122247_Schloss_Burgsteinfurt,_Steinfurt_(DSC04810).jpg"
-    },
-    {
-      "id": "de-rheine",
-      "name": "Rheine",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/rheine",
-      "source_file": "seo-pages/places/germany/rheine.js",
-      "coordinates": {
-        "lat": 52.2851,
-        "lon": 7.4406
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rheine",
-        "de": "Rheine",
-        "en": "Rheine",
-        "es": "Rheine",
-        "fr": "Rheine",
-        "it": "Rheine",
-        "nl": "Rheine"
-      },
-      "aliases": [
-        "Rheine",
-        "Rheine, Münsterland",
-        "Rheine, North Rhine-Westphalia",
-        "Rheine, Germany"
-      ],
-      "sources": [
-        "https://www.rheine.de/kultur-freizeit-tourismus/rheine-entdecken/index.html",
-        "https://www.rheine-tourismus.de/sehenswert/stadt-rundgang/index.html",
-        "https://www.rheine.de/kultur-freizeit-tourismus/kunst-und-kultur/museenderstadtrheine/960.Museum-im-Kloster-Bentlage.html",
-        "https://commons.wikimedia.org/wiki/File:Emsrheinebentlage.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace a největší město Kreis Steinfurt na řece Ems, severní Münsterland. Rheine je poprvé doloženo v darovací listině z 7. 6. 838 jako Reni; městská práva získalo 15. 8. 1327. Historické centrum s Falkenhofem, St. Dionysius a Marktplatz. Kloster Bentlage, bývalý klášter křížovníků založený 1437, dnes městské kulturní centrum a muzeum, patří k nejlépe zachovaným gotickým klášterním areálům ve Vestfálsku; leží u Ems v chráněné krajinné oblasti. Saline Gottesgabe připomíná dlouhou tradici těžby soli a lázeňství. Reprezentativní mapový bod historického centra: 52.2851, 7.4406, zoom 16. Hero fotografie Ems u kláštera Bentlage: Emsrheinebentlage.jpg, Kira Nerys, Wikimedia Commons, public domain. Zdroje: Stadt Rheine, Rheine Tourismus, Münsterland e.V., Wikimedia Commons."
-    },
-    {
-      "id": "de-warendorf",
-      "name": "Warendorf",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/warendorf",
-      "source_file": "seo-pages/places/germany/warendorf.js",
-      "coordinates": {
-        "lat": 51.9526,
-        "lon": 7.9878
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Warendorf",
-        "de": "Warendorf",
-        "en": "Warendorf",
-        "es": "Warendorf",
-        "fr": "Warendorf",
-        "it": "Warendorf",
-        "nl": "Warendorf"
-      }
-    },
-    {
-      "id": "de-ahlen",
-      "name": "Ahlen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/ahlen",
-      "source_file": "seo-pages/places/germany/ahlen.js",
-      "coordinates": {
-        "lat": 51.7627,
-        "lon": 7.8899
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ahlen",
-        "de": "Ahlen",
-        "en": "Ahlen",
-        "es": "Ahlen",
-        "fr": "Ahlen",
-        "it": "Ahlen",
-        "nl": "Ahlen"
-      },
-      "editorial_notes": "Největší město Kreis Warendorf v jižním Münsterlandu, historické centrum kolem St. Bartholomäus a Marktplatz, Heimatmuseum v Peters’scher Hof (16. století), industriální dědictví těžby uhlí, Zeche Westfalen ukončila těžbu 2000 a dnes slouží kultuře, volnému času a podnikání. Kunstmuseum Ahlen představuje moderní a současné umění; krajinu doplňuje řeka Werse a cyklotrasy. Reprezentativní mapový bod: historické centrum/Marktplatz, 51.7627,7.8899, zoom 16. Hero fotografie: Ahlen westfalen germany.jpg, Arne Müseler, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Ahlen – Kurze Historie https://www.ahlen.de/en/wohnen-und-umwelt/planen-und-bauen/denkmalpflege/kurze-historie ; Stadt Ahlen – Heimatmuseum https://www.ahlen.de/en/freizeit-und-touristik/kultur/museen/heimatmuseum-ahlen ; Münsterland – Ahlen https://www.muensterland.com/en/tourism/orte-muensterland/places-in-munsterland/ahlen/ ; Münsterland – Zeche Westfalen https://www.muensterland.com/en/tourism/orte-muensterland/places-in-munsterland/ahlen/colliery-westphalia/ ; Kunstmuseum Ahlen https://kunstmuseum-ahlen.de/en/museum/about-us/ ; Wikimedia Commons – Ahlen westfalen germany.jpg https://commons.wikimedia.org/wiki/File:Ahlen_westfalen_germany.jpg"
-    },
-    {
-      "id": "de-bottrop",
-      "name": "Bottrop",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bottrop",
-      "source_file": "seo-pages/places/germany/bottrop.js",
-      "coordinates": {
-        "lat": 51.527,
-        "lon": 6.96
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bottrop",
-        "de": "Bottrop",
-        "en": "Bottrop",
-        "es": "Bottrop",
-        "fr": "Bottrop",
-        "it": "Bottrop",
-        "nl": "Bottrop"
-      },
-      "aliases": [
-        "Bottrop",
-        "Bottrop, Nordrhein-Westfalen",
-        "Bottrop, North Rhine-Westphalia",
-        "Bottrop, Germany"
-      ],
-      "sources": [
-        "https://www.bottrop.de/downloads/innestadtdialog-isek/2023_10_31_Rahmenisek.pdf",
-        "https://www.bottrop.de/freizeit-tourismus/sehenswert/Tetraeder.php",
-        "https://www.bottrop-tourismus.de/poi/tetraeder-bottrop/",
-        "https://www.bottrop.de/microsites/Kulturzentrum_August_Everding/kulturzentrum/stadt--und-zeitgeschichte/geschichte/stadtgeschichte.php"
-      ],
-      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster v severním Porúří. Významné téma: proměna hornické a průmyslové krajiny v industriální kulturu, rekreaci a zelené plochy. Tetraeder na haldě Beckstraße je dominantní rozhledová skulptura, vznikla v souvislosti s IBA Emscher Park v roce 1995; konstrukce je vysoká přibližně 50 m a samotná halda asi 65 m. Bottrop je doložen kolem roku 1150 jako Borthorpe. Uhelná těžba se rozvíjela od poloviny 19. století, městská práva získal roku 1919; Kirchhellen bylo připojeno v roce 1976. Důl Prosper-Haniel se uzavřel 21. 12. 2018, čímž skončila německá černouhelná těžba. Důležitá další témata: Halde Haniel s barevnými stélami, Movie Park Germany, zelené trasy a industriální památky. Reprezentativní mapový bod Tetraeder: 51.5270,6.9600, zoom 15. Hlavní fotografie: Tetraeder in Bottrop.jpg, Cao2001, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Bottrop (ISEK, historie, Tetraeder), Bottrop Tourismus, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1987; seven-language city landing page",
-      "editorial_summary": "Bottrop in the Ruhr: a city shaped by coal mining and industrial growth, now known for the Tetraeder viewpoint on Beckstraße spoil heap, the Haniel landscape art, green recreation routes and Movie Park Germany."
-    },
-    {
-      "id": "de-gelsenkirchen",
-      "name": "Gelsenkirchen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/gelsenkirchen",
-      "source_file": "seo-pages/places/germany/gelsenkirchen.js",
-      "coordinates": {
-        "lat": 51.5278,
-        "lon": 7.0305
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gelsenkirchen",
-        "de": "Gelsenkirchen",
-        "en": "Gelsenkirchen",
-        "es": "Gelsenkirchen",
-        "fr": "Gelsenkirchen",
-        "it": "Gelsenkirchen",
-        "nl": "Gelsenkirchen"
-      },
-      "aliases": [
-        "Gelsenkirchen",
-        "Gelsenkirchen, Nordrhein-Westfalen",
-        "Gelsenkirchen, North Rhine-Westphalia",
-        "Gelsenkirchen, Germany"
-      ],
-      "sources": [
-        "https://www.gelsenkirchen.de/de/Freizeit/Ausfluege_und_Sehenswuerdigkeiten/Parks_und_Halden/Nordsternpark.aspx",
-        "https://visit.gelsenkirchen.de/de/Sehensw%C3%BCrdigkeiten/Highlights.aspx",
-        "https://www.gelsenkirchen.de/de/freizeit/ausfluege_und_sehenswuerdigkeiten/",
-        "https://www.gelsenkirchen.de/de/freizeit/ausfluege_und_sehenswuerdigkeiten/nordsternpark/kunst_und_kultur/index.aspx",
-        "https://commons.wikimedia.org/wiki/File:2045_Nordstern_park.jpg"
-      ],
-      "editorial_notes": "Samostatné město (kreisfreie Stadt) v severním Porúří, jehož identitu formovala těžba uhlí a průmysl 19. a 20. století. Zeche Nordstern byla uzavřena 1993; její areál se proměnil v Nordsternpark pro Bundesgartenschau 1997. Park zachovává původní průmyslové stavby, propojuje Emscher a Rhein-Herne-Kanal, nabízí amfiteátr a Nordsternturm s Herkulovou sochou Markuse Lüpertze. Další výrazná témata: fotbalová tradice FC Schalke 04, architektura Musiktheater im Revier (otevřeno 1959), renesanční Schloss Horst a ZOOM Erlebniswelt. Reprezentativní mapový bod: Nordsternpark/Nordsternplatz, 51.5278,7.0305, zoom 16. Hero fotografie: 2045 Nordstern park.jpg, Spyrosdrakopoulos, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Gelsenkirchen – Nordsternpark, Visit Gelsenkirchen highlights, městský turistický portál a Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1988; seven-language city landing page",
-      "editorial_summary": "Gelsenkirchen in the Ruhr: a city shaped by coal mining, now reimagining its industrial heritage in Nordsternpark while keeping its football, architecture and cultural identity."
-    },
-    {
-      "id": "de-muenster",
-      "name": "Münster",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/muenster",
-      "source_file": "seo-pages/places/germany/muenster.js",
-      "coordinates": {
-        "lat": 51.9625,
-        "lon": 7.6257
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Münster",
-        "de": "Münster",
-        "en": "Münster",
-        "es": "Münster",
-        "fr": "Münster",
-        "it": "Münster",
-        "nl": "Münster"
-      },
-      "aliases": [
-        "Münster, Nordrhein-Westfalen",
-        "Muenster, North Rhine-Westphalia",
-        "Münster, Germany"
-      ],
-      "sources": [
-        "https://www.stadt-muenster.de/tourismus/sehenswertes/altstadt/prinzipalmarkt",
-        "https://www.stadt-muenster.de/tourismus/sehenswertes/altstadt",
-        "https://www.germany.travel/en/cities-culture/muenster.html",
-        "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Prinzipalmarkt_--_2023_--_9216-8.jpg"
-      ],
-      "editorial_notes": "Samostatné město (kreisfreie Stadt) a správní sídlo Regierungsbezirk Münster v Severním Porýní-Vestfálsku. Historické biskupské a hanzovní město s více než 1200 lety historie; charakteristický Prinzipalmarkt se štítovými domy a arkádami, gotická radnice s Friedenssaalem spojeným s vestfálským mírem 1648, St.-Paulus-Dom s astronomickými hodinami, barokní zámek a jezero Aasee. Univerzitní centrum a známá cyklistická kultura. Reprezentativní mapový bod historického centra/Prinzipalmarkt 51.9625,7.6257, zoom 17. Hero fotografie Prinzipalmarkt s výhledem ke kostelu St. Lamberti: Arnoldius, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Münster – Altstadt/Prinzipalmarkt, Germany Travel, Wikimedia Commons.",
-      "editorial_summary": "Münster, Westphalia: a historic Hanseatic and university city known for Prinzipalmarkt’s gabled arcades, the Peace Hall linked to the Peace of Westphalia, St Paul’s Cathedral and everyday cycling culture.",
-      "created_from": "SEO_SEQUENCE.md item 1989; seven-language city landing page"
-    },
-    {
-      "id": "de-guetersloh",
-      "name": "Gütersloh",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/guetersloh",
-      "source_file": "seo-pages/places/germany/guetersloh.js",
-      "coordinates": {
-        "lat": 51.9032,
-        "lon": 8.3858
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gütersloh",
-        "de": "Gütersloh",
-        "en": "Gütersloh",
-        "es": "Gütersloh",
-        "fr": "Gütersloh",
-        "it": "Gütersloh",
-        "nl": "Gütersloh"
-      }
-    },
-    {
-      "id": "de-rheda-wiedenbrueck",
-      "name": "Rheda-Wiedenbrück",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/rheda-wiedenbrueck",
-      "source_file": "seo-pages/places/germany/rheda-wiedenbrueck.js",
-      "coordinates": {
-        "lat": 51.842,
-        "lon": 8.321
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rheda-Wiedenbrück",
-        "de": "Rheda-Wiedenbrück",
-        "en": "Rheda-Wiedenbrück",
-        "es": "Rheda-Wiedenbrück",
-        "fr": "Rheda-Wiedenbrück",
-        "it": "Rheda-Wiedenbrück",
-        "nl": "Rheda-Wiedenbrück"
-      },
-      "editorial_notes": "Významná dvojměstská lokalita Kreis Gütersloh vzniklá roku 1970 spojením Rhedy, Wiedenbrücku a čtyř dalších obcí. Dvě historická jádra: Wiedenbrück s hrázděnými domy a středověkými tržními právy, Rheda s vodním zámkem Schloss Rheda, jehož počátky se datují přibližně do 12. století. Flora Westfalica, parkový areál vzniklý po Landesgartenschau 1988, spojuje obě části podél řeky Ems zhruba tříkilometrovou cestou. Reprezentativní mapový bod 51.8420,8.3210 a zoom 15 pro obě historická centra a spojovací park. Hero foto Schloss Rheda: Chris06, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:01_Schloss_Rheda.jpg. Zdroje: Stadt Rheda-Wiedenbrück Stadtgeschichte und Denkmäler; Teutoburger Wald Tourismus; Münsterland Schloss Rheda.",
-      "created_from": "SEO_SEQUENCE.md item 1991; seven-language city landing page"
-    },
-    {
-      "id": "de-herford",
-      "name": "Herford",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/herford",
-      "source_file": "seo-pages/places/germany/herford.js",
-      "coordinates": {
-        "lat": 52.1211,
-        "lon": 8.6676
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Herford",
-        "de": "Herford",
-        "en": "Herford",
-        "es": "Herford",
-        "fr": "Herford",
-        "it": "Herford",
-        "nl": "Herford"
-      },
-      "editorial_notes": "Kreisstadt Kreis Herford, historické město ve východním Vestfálsku na soutoku řek Werre a Aa. Významný ženský klášter založen v 9. století, středověké hansovní město; Münsterkirche a historické jádro. Současný kulturní kontrast tvoří muzeum MARTa otevřené roku 2005, jehož expresivní architekturu navrhl Frank Gehry. Mapový bod u MARTa 52.1211, 8.6676, zoom 16. Hero fotografie MARTa 88: Wittekind, Wikimedia Commons, licenční údaje a soubor ověřeny na https://commons.wikimedia.org/wiki/File:Herford_MARTa_88.jpg. Zdroje: Stadt Herford Stadtgeschichte; Teutoburger Wald Tourismus; Stadt Herford/Herford erleben Münsterkirchplatz; Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1992; seven-language city landing page"
-    },
-    {
-      "id": "de-bad-driburg",
-      "name": "Bad Driburg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-driburg",
-      "source_file": "seo-pages/places/germany/bad-driburg.js",
-      "coordinates": {
-        "lat": 51.7328,
-        "lon": 9.0194
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Driburg",
-        "de": "Bad Driburg",
-        "en": "Bad Driburg",
-        "es": "Bad Driburg",
-        "fr": "Bad Driburg",
-        "it": "Bad Driburg",
-        "nl": "Bad Driburg"
-      },
-      "aliases": [
-        "Bad Driburg",
-        "Bad Driburg, Kreis Höxter",
-        "Bad Driburg, North Rhine-Westphalia",
-        "Bad Driburg, Germany"
-      ],
-      "sources": [
-        "https://www.bad-driburg.com/sehen-erleben",
-        "https://www.bad-driburg.com/ausflugsziel/graeflicher-park-bad-driburg",
-        "https://www.bad-driburg.com/tour/historischer-stadtrundgang-durch-bad-driburg",
-        "https://www.teutoburgerwald.de/gesund/heilgarten/heilbaeder/bad-driburg",
-        "https://glasmuseum-bad-driburg.de/",
-        "https://commons.wikimedia.org/wiki/File:Gr%C3%A4flicher_Kurpark_Bad_Driburg.jpg"
-      ],
-      "editorial_notes": "Významné lázeňské město Kreis Höxter na okraji Teutoburského lesa a pohoří Egge, státem uznané Moor- und Mineralheilbad. Caspar Heinrich von Sierstorpff založil lázně roku 1782; Gräflicher Park se rozvinul do přibližně 64 ha anglického krajinářského parku s historickými alejemi, jezírky, zahradami a starými stromy. Minerální a termální prameny, přírodní moor, ruiny středověké Iburg na zalesněném kopci, historické centrum a Glasmuseum představují hlavní témata. Sklářství je doloženo od 2. poloviny 11. století; městská práva doložena roku 1290. Mapový bod historického centra / lázeňské oblasti 51.7328,9.0194, zoom 16. Hero fotografie Gräflicher Kurpark Bad Driburg.jpg, Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Bad Driburg Tourismus, Teutoburger Wald Tourismus, Glasmuseum Bad Driburg, Wikimedia Commons.",
-      "editorial_summary": "Bad Driburg, a recognised moor and mineral spa on the edge of the Teutoburg Forest, combines the historic 64-hectare Gräflicher Park and healing springs with medieval Iburg ruins, a glassmaking heritage dating to the 11th century and a charming old town.",
-      "created_from": "SEO_SEQUENCE.md item 1995; seven-language city landing page"
-    },
-    {
-      "id": "de-hoexter",
-      "name": "Höxter",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/hoexter",
-      "source_file": "seo-pages/places/germany/hoexter.js",
-      "coordinates": {
-        "lat": 51.775,
-        "lon": 9.381
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Höxter",
-        "de": "Höxter",
-        "en": "Höxter",
-        "es": "Höxter",
-        "fr": "Höxter",
-        "it": "Höxter",
-        "nl": "Höxter"
-      },
-      "aliases": [
-        "Höxter",
-        "Hoexter",
-        "Höxter, Kreis Höxter",
-        "Höxter, North Rhine-Westphalia",
-        "Höxter, Germany"
-      ],
-      "sources": [
-        "https://www.hoexter-tourismus.de/entdecken/hoexter",
-        "https://www.hoexter-tourismus.de/entdecken/unesco-welterbe-corvey",
-        "https://www.teutoburgerwald.de/region/ueberblick/staedte-orte/hoexter",
-        "https://whc.unesco.org/en/list/1447",
-        "https://commons.wikimedia.org/wiki/File:Corvey_2.png"
-      ],
-      "editorial_notes": "Kreisstadt Kreis Höxter ve východním Ostwestfalen-Lippe na Weseru. Historické centrum s bohatě zdobenými hrázděnými domy Weserrenaissance, historickou radnicí a Kilianikirche; Villa Huxori daroval roku 823 Ludvík Pobožný klášteru Corvey. Corvey bylo významné karolinské duchovní a kulturní centrum; Westwerk z 9. století je od roku 2014 UNESCO „Karolingisches Westwerk und Civitas Corvey“. Barokní klášterní areál, knihovna, Remtergarten, Huxarium Gartenpark a Weser-Radweg doplňují kulturní a říční krajinu. Mapový bod historického centra 51.7750,9.3810, zoom 16. Hero fotografie Corvey Abbey with Westwork: Spunky, Wikimedia Commons, public domain (Public Domain Mark), https://commons.wikimedia.org/wiki/File:Corvey_2.png. Zdroje: Höxter Tourismus, Teutoburger Wald Tourismus, UNESCO World Heritage Centre, Wikimedia Commons.",
-      "editorial_summary": "Höxter on the Weser: a historic timber-framed town shaped by medieval trade and nearby Corvey Abbey, whose preserved Carolingian westwork is UNESCO-listed. The old town, river paths, Huxarium garden park and Weser Uplands make a calm cultural base.",
-      "created_from": "SEO_SEQUENCE.md item 1994; seven-language city landing page"
-    },
-    {
-      "id": "de-detmold",
-      "name": "Detmold",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/detmold",
-      "source_file": "seo-pages/places/germany/detmold.js",
-      "coordinates": {
-        "lat": 51.9389,
-        "lon": 8.8794
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Detmold",
-        "de": "Detmold",
-        "en": "Detmold",
-        "es": "Detmold",
-        "fr": "Detmold",
-        "it": "Detmold",
-        "nl": "Detmold"
-      },
-      "aliases": [
-        "Detmold",
-        "Detmold, Kreis Lippe",
-        "Detmold, North Rhine-Westphalia",
-        "Detmold, Germany"
-      ],
-      "sources": [
-        "https://www.detmold.de/startseite",
-        "https://www.detmold.de/info/tourist-information",
-        "https://www.teutoburgerwald.de/region/ausflugsziele/mein-ziel/stadt-detmold",
-        "https://commons.wikimedia.org/wiki/File:F%C3%BCrstliche_Residenzschloss_Detmold_befindet_sich_im_Stadtzentrum_von_Detmold.JPG"
-      ],
-      "editorial_notes": "Kreisstadt Kreis Lippe a sídlo Bezirksregierung Detmold, historické rezidenční město rodu Lippe. Dominantou je Fürstliches Residenzschloss, původně středověká pevnost, s renesančními prvky a historickým centrem. Kulturní instituce: Hochschule für Musik Detmold a Landestheater. V blízkosti leží Hermannsdenkmal a LWL-Freilichtmuseum Detmold; město je zasazeno do krajiny Teutoburského lesa a přírodního parku Teutoburger Wald/Eggegebirge. Reprezentativní bod historického centra 51.9389,8.8794, zoom 16. Hero fotografie zámku: soubor Wikimedia Commons „Fürstliche Residenzschloss Detmold befindet sich im Stadtzentrum von Detmold.JPG“, autor Merete, CC BY-SA 3.0. Zdroje: Stadt Detmold, Teutoburger Wald Tourismus, Wikimedia Commons.",
-      "editorial_summary": "Detmold, historic residence of the House of Lippe and seat of the regional government, combines a Renaissance castle and compact old town with a strong music and theatre scene, the LWL open-air museum and the wooded Teutoburg landscape around the Hermanns Monument.",
-      "created_from": "SEO_SEQUENCE.md item 1996; seven-language city landing page"
-    },
-    {
-      "id": "de-lemgo",
-      "name": "Lemgo",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/lemgo",
-      "source_file": "seo-pages/places/germany/lemgo.js",
-      "coordinates": {
-        "lat": 52.02806,
-        "lon": 8.901289
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lemgo",
-        "de": "Lemgo",
-        "en": "Lemgo",
-        "es": "Lemgo",
-        "fr": "Lemgo",
-        "it": "Lemgo",
-        "nl": "Lemgo"
-      },
-      "aliases": [
-        "Lemgo",
-        "Alte Hansestadt Lemgo",
-        "Lemgo, Kreis Lippe",
-        "Lemgo, North Rhine-Westphalia",
-        "Lemgo, Germany"
-      ],
-      "sources": [
-        "https://www.lemgo.de/kultur-und-tourismus/stadtgeschichte",
-        "https://www.lemgo.de/urlaub-tourismus/sehenswuerdigkeiten",
-        "https://www.hanse.org/en/hanse/lemgo",
-        "https://www.eghn.org/en/lemgo-2/",
-        "https://museen-lemgo.de/hexenbuergermeisterhaus/das-haus/geschichte/",
-        "https://commons.wikimedia.org/wiki/File:Lemgo_Hexenbuergermeisterhaus.jpg"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace Lemgo v Kreis Lippe, historická hanzovní městská obec založená kolem 1190 Bernhardem II. zur Lippe na křižovatce dvou obchodních cest. Členství v Hanze doloženo 1295. Zachované historické centrum s Markt, Rathaus (vývoj 1325–1612), Nikolaikirche se dvěma nestejnými věžemi, renesančními štíty a hrázděnými domy. Hexenbürgermeisterhaus postavený 1565–1571 dnes muzeum, název připomíná období čarodějnických procesů a starostu Cothmanna; Junkerhaus je jedinečné umělecké dílo Karla Junkera s bohatou řezbářskou výzdobou. Město má tradiční Strohsemmelfest a Kläschenmarkt. Reprezentativní mapový bod 52.02806,8.901289, Marktzentrum, zoom 17. Hero fotografie Hexenbürgermeisterhaus: Lemgo Hexenbuergermeisterhaus.jpg, autor Beckstet, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Lemgo, Hanse.org, EGHN, Lemgo Museum, Wikimedia Commons."
-    },
-    {
-      "id": "de-minden",
-      "name": "Minden",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/minden",
-      "source_file": "seo-pages/places/germany/minden.js",
-      "coordinates": {
-        "lat": 52.28953,
-        "lon": 8.91455
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Minden",
-        "de": "Minden",
-        "en": "Minden",
-        "es": "Minden",
-        "fr": "Minden",
-        "it": "Minden",
-        "nl": "Minden"
-      },
-      "aliases": [
-        "Minden",
-        "Minden, Kreis Minden-Lübbecke",
-        "Minden, North Rhine-Westphalia",
-        "Minden, Germany"
-      ],
-      "sources": [
-        "https://www.minden.de/tourismus-kultur-sport/",
-        "https://www.minden-erleben.de/",
-        "https://www.weserrenaissance.com/",
-        "https://commons.wikimedia.org/wiki/File:Wasserstra%C3%9Fenkreuz_Minden.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Kreis Minden-Lübbecke a historické město na Weseru. Významný biskupský a obchodní uzel Vestfálska, historické centrum s dómem sv. Gorgonia a Petra, tržištěm a starými měšťanskými domy. Výrazná technická památka Wasserstraßenkreuz Minden: Mittellandkanal překračuje Weser po kanálovém mostě; v okolí zdymadla a zařízení vnitrozemské plavby. Mapový bod 52.28953,8.91455, centrum, zoom 16. Hero fotografie Wasserstraßenkreuz Minden: Wikimedia Commons, autor Detlef mue, CC BY-SA 3.0. Zdroje Stadt Minden, Minden erleben, Weserrenaissance, Wikimedia Commons."
-    },
-    {
-      "id": "de-bad-oeynhausen",
-      "name": "Bad Oeynhausen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-oeynhausen",
-      "source_file": "seo-pages/places/germany/bad-oeynhausen.js",
-      "coordinates": {
-        "lat": 52.19945,
-        "lon": 8.79622
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Oeynhausen",
-        "de": "Bad Oeynhausen",
-        "en": "Bad Oeynhausen",
-        "es": "Bad Oeynhausen",
-        "fr": "Bad Oeynhausen",
-        "it": "Bad Oeynhausen",
-        "nl": "Bad Oeynhausen"
-      },
-      "aliases": [
-        "Bad Oeynhausen",
-        "Bad Oeynhausen, Kreis Minden-Lübbecke",
-        "Bad Oeynhausen, North Rhine-Westphalia",
-        "Bad Oeynhausen, Germany"
-      ],
-      "sources": [
-        "https://www.staatsbad-oeynhausen.de/geschichte-ausfluege/geschichte-erleben/stadtgeschichte",
-        "https://www.staatsbad-oeynhausen.de/gesundheit-bewegung/parks-natur/parks-gruenanlagen/kurpark",
-        "https://www.staatsbad-oeynhausen.de/poi/kurpark",
-        "https://ostwestfalen.nrw/bad-oeynhausen/",
-        "https://commons.wikimedia.org/wiki/File:Kaiserpalais_Kurpark_Bad_Oeynhausen.jpg"
-      ],
-      "editorial_notes": "Mladší lázeňské město v Kreis Minden-Lübbecke, identity formed by warm thermal saline spring found by Carl von Oeynhausen in 1839; official spa season from 1845 and town naming in 1848. Kurpark is city green center, laid out 1851–1853 according to Peter Joseph Lenné, about 26 hectares. Key architectural landmarks: Kaiserpalais (former Kurhaus), Wandelhalle (1926), Badehaus I and II, Theater im Park; Jordansprudel and thermal spa heritage. Map representative point at Kaiserpalais/Kurpark 52.19945,8.79622 zoom 16. Hero photo Kaiserpalais Kurpark Bad Oeynhausen.jpg, author Aeggy, Wikimedia Commons CC BY-SA 4.0. Sources: Staatsbad Bad Oeynhausen history and Kurpark official pages, Ostwestfalen NRW regional destination overview, Commons photo file page."
-    },
-    {
-      "id": "de-paderborn",
-      "name": "Paderborn",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/paderborn",
-      "source_file": "seo-pages/places/germany/paderborn.js",
-      "coordinates": {
-        "lat": 51.7189,
-        "lon": 8.7575
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Paderborn",
-        "de": "Paderborn",
-        "en": "Paderborn",
-        "es": "Paderborn",
-        "fr": "Paderborn",
-        "it": "Paderborn",
-        "nl": "Paderborn"
-      },
-      "aliases": [
-        "Paderborn",
-        "Paderborn, North Rhine-Westphalia",
-        "Paderborn, Germany"
-      ],
-      "sources": [
-        "https://www.paderborn.de/microsite/welcome/tourism-culture/history.php",
-        "https://www.paderborn.de/tourismus-kultur/sehenswuerdigkeiten/Sehenswuerdigkeiten_in_PB.php",
-        "https://www.paderborner-land.de/en/paderborner-land/discover/overview/places/paderborn",
-        "https://pader-europe.eu/en/",
-        "https://commons.wikimedia.org/wiki/File:Dom_Paderborn.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Kreis Paderborn a historické univerzitní a biskupské město v Ostwestfalen-Lippe. Písemně doloženo roku 777 při říšském sněmu Karla Velikého; setkání Karla Velikého a papeže Lva III. roku 799, založení biskupství. Dóm sv. Marie, sv. Liboria a sv. Kiliana, císařská falc (Kaiserpfalz) a archeologické zbytky karolinského paláce. Historické centrum s více než 20 památkovými budovami, renesanční radnicí, Adam-und-Eva-Haus a slavným Drei-Hasen-Fenster v dómském ambitu. Pader pramení v centru z více než 200 pramenů, délka cca 4,6 km, nejkratší řeka Německa; evropské dědictví Pader a městské říční kulturní krajiny. Mapový bod 51.7189,8.7575 u dómu / historického centra, zoom 16. Hero fotografie Dom Paderborn.jpg, autor Motivsuche60, Wikimedia Commons CC BY-SA 4.0. Zdroje: Stadt Paderborn, Paderborner Land, Pader Europe, Wikimedia Commons.",
-      "editorial_summary": "Paderborn, first recorded in 777 and shaped by Charlemagne’s meeting with Pope Leo III, combines a cathedral and imperial palace with a compact historic centre and the remarkable Pader springs—more than 200 sources feeding Germany’s shortest river."
-    },
-    {
-      "id": "de-delbrueck",
-      "name": "Delbrück",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/delbrueck",
-      "source_file": "seo-pages/places/germany/delbrueck.js",
-      "coordinates": {
-        "lat": 51.7644,
-        "lon": 8.5621
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Delbrück",
-        "de": "Delbrück",
-        "en": "Delbrück",
-        "es": "Delbrück",
-        "fr": "Delbrück",
-        "it": "Delbrück",
-        "nl": "Delbrück"
-      },
-      "aliases": [
-        "Delbrück",
-        "Delbrueck",
-        "Delbrück, North Rhine-Westphalia",
-        "Delbrück, Germany"
-      ],
-      "sources": [
-        "https://www.stadt-delbrueck.de/de/unsere-stadt/stadtgeschichte.php",
-        "https://www.stadt-delbrueck.de/de/tourismus/ausflugsziele.php",
-        "https://www.stadt-delbrueck.de/de/tourismus/ausflugsziele/historischer-delbruecker-kirchplatz.php",
-        "https://www.paderborner-land.de/en/paderborner-land/discover/overview/places/delbrueck",
-        "https://www.paderborner-land.de/en/poi/historic-church-square-delbrueck",
-        "https://commons.wikimedia.org/wiki/File:St._Johannes_Baptist,_Delbr%C3%BCck.jpg"
-      ],
-      "editorial_notes": "Město Delbrück v Kreis Paderborn, NRW; první písemná zmínka 1219–1230, název souvisí s „Dielenbrücke“/prkenným mostem přes mokřadní nížiny. Historický Kirchplatz s kostelem St. Johannes Baptist, hrázděnými domy, dlážděním; dům z roku 1678 a barokní fara Johanna Conrada Schlauna z 1716. Dominantní věž kostela vysoká 65 m, nakloněná asi 2 m. Římské vojenské ležení Anreppen na Lippe; přírodní rezervace Steinhorster Becken, Boker-Heide-Kanal a rozsáhlá síť cyklotras. Souřadnice historického centra 51.7644,8.5621 zoom 17. Fotografie St. Johannes Baptist, Delbrück.jpg, autor DaBroMfld / panorama sestavil a uploadoval TUBS; Wikimedia Commons CC BY-SA 3.0. Zdroje: Stadt Delbrück, Paderborner Land, Commons.",
-      "editorial_summary": "Delbrück’s distinctive leaning church tower rises above a historic square of timber-framed houses, while the nearby Roman camp at Anreppen, canal paths and Steinhorster Basin reveal a broader Westphalian landscape rich in history and nature."
-    },
-    {
-      "id": "de-bielefeld",
-      "name": "Bielefeld",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bielefeld",
-      "source_file": "seo-pages/places/germany/bielefeld.js",
-      "coordinates": {
-        "lat": 52.02,
-        "lon": 8.53
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bielefeld",
-        "de": "Bielefeld",
-        "en": "Bielefeld",
-        "es": "Bielefeld",
-        "fr": "Bielefeld",
-        "it": "Bielefeld",
-        "nl": "Bielefeld"
-      },
-      "aliases": [
-        "Bielefeld",
-        "Bielefeld, North Rhine-Westphalia",
-        "Bielefeld, Germany"
-      ],
-      "sources": [
-        "https://www.germany.travel/en/cities-culture/bielefeld.html",
-        "https://en.teutoburgerwald.de/region/excursion/poi/sparrenburg-bielefeld",
-        "https://commons.wikimedia.org/wiki/File:Sparrenburg_in_Bielefeld_(1).jpg"
-      ],
-      "editorial_notes": "Bielefeld, samostatné město a regionální centrum Ostwestfalen-Lippe v NRW; založeno roku 1214 hrabětem Hermannem z Ravensbergu na křižovatce dvou obchodních cest. Prosperovalo obchodem s lnem a plátnem. Historické centrum kolem Alter Markt, stará radnice, kostel sv. Mikuláše a hrázděné domy. Sparrenburg poprvé písemně doložen 1256, ravensberský hrad chránící průchod přes Teutoburský les; kasematy s chodbami cca 285 m a věž 31,5 m. Textilní průmysl, proměněné tovární objekty a kulturní instituce; univerzitní město od 1969. Mapový bod u historického centra 52.0200,8.5300 zoom 15. Hero foto Sparrenburg in Bielefeld (1).jpg, autor Tournasol7, Wikimedia Commons CC BY-SA 4.0. Zdroje: Germany Travel / DZT, Teutoburger Wald Tourismus, Wikimedia Commons.",
-      "editorial_summary": "Bielefeld’s medieval trading centre and timber-framed streets grew around old routes through Ravensberg, while Sparrenburg castle guards the Teutoburg Forest ridge; textile-industry heritage and university culture give the city a modern identity."
-    },
-    {
-      "id": "de-schwelm",
-      "name": "Schwelm",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schwelm",
-      "source_file": "seo-pages/places/germany/schwelm.js",
-      "coordinates": {
-        "lat": 51.2836,
-        "lon": 7.2937
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schwelm",
-        "de": "Schwelm",
-        "en": "Schwelm",
-        "es": "Schwelm",
-        "fr": "Schwelm",
-        "it": "Schwelm",
-        "nl": "Schwelm"
-      },
-      "aliases": [
-        "Schwelm",
-        "Schwelm, Nordrhein-Westfalen",
-        "Schwelm, Germany"
-      ],
-      "sources": [
-        "https://www.schwelm.de/aktuelles/stadtinformationen/stadtgeschichte",
-        "https://www.schwelm.de/tourismus-wirtschaft/sehenswuerdigkeiten/altstadt-mit-christuskirche",
-        "https://www.schwelm.de/bildung-kultur/kultur/haus-martfeld/",
-        "https://www.schwelm.de/tourismus-wirtschaft/freizeit/historischer-stadtrundgang",
-        "https://commons.wikimedia.org/wiki/File:Schwelm-Haus_Martfeld_01.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Ennepe-Ruhr-Kreis v Severním Porýní-Vestfálsku, ne landmark child. Schwelm se vyvinul kolem Fronhofu a kostela; historická dálková cesta z Kolína k Hellwegu a Dortmundu podpořila obchod. Stadtrechte získal 1496, odebrány 1501, obnoveny 1590. Velký požár 1722 zničil velkou část města. Staré město uchovává hrázděné a břidlicové domy z 18.–19. století; Christuskirche má základní kámen 1842 a byla vysvěcena 1849. Haus Martfeld vzniklo jako vodní tvrz, dnešní muzejní/archivní kulturní místo. Schwelm leží na Jakobsweg. Reprezentativní mapový bod historického centra/Christuskirche 51.2836,7.2937, zoom 16. Hero fotografie Haus Martfeld: Schwelm-Haus Martfeld 01.jpg, Dat doris, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský web Schwelm (Stadtgeschichte, Altstadt mit Christuskirche, Haus Martfeld, historický okruh) a Wikimedia Commons file page."
-    },
-    {
-      "id": "de-witten",
-      "name": "Witten",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/witten",
-      "source_file": "seo-pages/places/germany/witten.js",
-      "coordinates": {
-        "lat": 51.4291,
-        "lon": 7.3143
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Witten",
-        "de": "Witten",
-        "en": "Witten",
-        "es": "Witten",
-        "fr": "Witten",
-        "it": "Witten",
-        "nl": "Witten"
-      },
-      "aliases": [
-        "Witten",
-        "Witten, Nordrhein-Westfalen",
-        "Witten, North Rhine-Westphalia",
-        "Witten, Germany"
-      ],
-      "sources": [
-        "https://stadtmarketing-witten.de/entdecken-erleben",
-        "https://stadtmarketing-witten.de/entdecken-erleben/ausflugsziele",
-        "https://www.witten.de/medien/dokumente/statistisches_jahrbuch_2025.pdf",
-        "https://www.ruhrtalradweg.de/de/der-ruhrtalradweg/etappenorte-am-ruhrtalradweg/witten",
-        "https://commons.wikimedia.org/wiki/File:Witten_Kohlenniederlage_Zeche_Nachtigall.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace Witten v Ennepe-Ruhr-Kreis, jihovýchodní okraj Ruhrgebiet. Poprvé písemně doloženo 1214, tržní práva 1675, městská práva 1825 (oficiální statistická ročenka uvádí 1825). Klíčový příběh: raný Ruhrbergbau v Muttentalu, historický areál Zeche Nachtigall/LWL-Industriemuseum, hornická stezka; město má zelené údolí Ruhr, Kemnader See a Hohenstein. Reprezentativní bod Zeche Nachtigall/Muttental 51.4291,7.3143, zoom 16. Hero foto Witten Kohlenniederlage Zeche Nachtigall.jpg, Reclus, Wikimedia Commons, CC0 1.0. Zdroje: Stadtmarketing Witten; Stadt Witten Statistisches Jahrbuch 2025; RuhrtalRadweg; Wikimedia Commons."
-    },
-    {
-      "id": "de-meschede",
-      "name": "Meschede",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/meschede",
-      "source_file": "seo-pages/places/germany/meschede.js",
-      "coordinates": {
-        "lat": 51.3502,
-        "lon": 8.283
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Meschede",
-        "de": "Meschede",
-        "en": "Meschede",
-        "es": "Meschede",
-        "fr": "Meschede",
-        "it": "Meschede",
-        "nl": "Meschede"
-      },
-      "aliases": [
-        "Meschede",
-        "Meschede, Sauerland",
-        "Meschede, Hochsauerlandkreis",
-        "Meschede, Germany"
-      ],
-      "editorial_notes": "Kreisstadt Hochsauerlandkreis a městská destinace Sauerlandu na řece Ruhr. Reprezentativní bod 51.3502, 8.2830 v centru Meschede u St. Walburga, zoom 16. Historické církevní centrum, věž St. Walburga doložená 897–913, předrománské základy a starý chór pod dnešním zvýšeným chórem; chrámový poklad. Benediktinské opatství Königsmünster, Hennesee s lesními pěšími/cyklistickými trasami, historické Eversberg s hrázděným centrem, náměstím a zříceninou hradu. Hero photo: Ansicht der Stadt Meschede.jpg, Stadtarchiv Meschede, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Sauerland.com, Meschede city tourism 2026 PDF, Wikimedia Commons."
     }
   ],
   "version": 1446
