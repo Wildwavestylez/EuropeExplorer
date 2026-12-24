@@ -1,5 +1,5 @@
 {
-  "registry_version": 1490,
+  "registry_version": 1491,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73670,6 +73670,55 @@
         "it": "Stadtoldendorf",
         "nl": "Stadtoldendorf"
       }
+    },
+    {
+      "id": "de-rehburg-loccum",
+      "name": "Rehburg-Loccum",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rehburg-loccum",
+      "source_file": "seo-pages/places/germany/rehburg-loccum.js",
+      "coordinates": {
+        "lat": 52.475762,
+        "lon": 9.229546
+      },
+      "parent_id": "de-niedersachsen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rehburg-Loccum",
+        "de": "Rehburg-Loccum",
+        "en": "Rehburg-Loccum",
+        "es": "Rehburg-Loccum",
+        "fr": "Rehburg-Loccum",
+        "it": "Rehburg-Loccum",
+        "nl": "Rehburg-Loccum"
+      },
+      "aliases": [
+        "Rehburg-Loccum",
+        "Rehburg",
+        "Loccum",
+        "Stadt Rehburg-Loccum"
+      ],
+      "sources": [
+        "https://www.steinhuder-meer.de/places/muenchehagen",
+        "https://www.deutsche-maerchenstrasse.com/fileadmin/Mediendatenbank/Bilder/Prospekte/Webversion_Jubel-Broschuere_2025_DMS_final.pdf",
+        "https://commons.wikimedia.org/wiki/File:Kloster_Loccum_in_Loccum-Rehburg_IMG_6110.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Landkreis Nienburg/Weser u Steinhuder Meer. Hlavní historickou dominantou je cisterciácký klášter Loccum, založený 1163 jako filiální fundace Volkenroda; jeho areál patří k nejlépe zachovaným v severním Německu. Další témata: historická lázeňská oblast Bad Rehburg, přírodní krajina Steinhuder Meer a mokřady Meerbruchswiesen, dinosauří stopy a Dinosaurier-Park Münchehagen. Reprezentativní mapový bod: historická radnice Rehburg, 52.475762,9.229546, zoom 13. Hero fotografie: Kloster Loccum in Loccum-Rehburg IMG 6110.jpg, Losch, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.steinhuder-meer.de/places/muenchehagen ; https://www.deutsche-maerchenstrasse.com/fileadmin/Mediendatenbank/Bilder/Prospekte/Webversion_Jubel-Broschuere_2025_DMS_final.pdf ; https://commons.wikimedia.org/wiki/File:Kloster_Loccum_in_Loccum-Rehburg_IMG_6110.jpg"
     }
   ],
   "version": 1485
