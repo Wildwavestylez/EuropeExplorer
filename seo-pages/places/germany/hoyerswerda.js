@@ -5,7 +5,7 @@ const SLUG='/places/germany/hoyerswerda'
 const DESTINATION_ID='de-hoyerswerda'
 const CENTER={lat:'51.4378',lon:'14.2500',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Hoyerswerda_2013.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Schloss_Hoyerswerda_2013.jpg',author:'Wikimedia Commons contributor',license:'CC BY-SA (verify file page)',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Hoyerswerda_1.JPG?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Schloss_Hoyerswerda_1.JPG',author:'SeptemberWoman',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
 const REGION_PATH='/places/germany/sachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
