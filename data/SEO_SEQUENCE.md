@@ -2018,7 +2018,7 @@ První společně potvrzené destinace v pořadí výroby:
 2009. Olpe – Kreisstadt Kreis Olpe, historické město u Biggesee s tržištěm, kostelem sv. Martina, přístavními místy a rekreační krajinou jižního Sauerlandu — HOTOVO
 2010. Attendorn – významné další město Kreis Olpe, historické centrum s hrázděnými domy, jeskyní Atta-Höhle a blízkostí přehrady Biggesee — HOTOVO
 2011. Siegen – Kreisstadt Kreis Siegen-Wittgenstein, univerzitní a kulturní centrum s horním a dolním zámkem, historickým jádrem a průmyslovým dědictvím Siegerlandu — HOTOVO
-2012. Kreuztal – významné další město Kreis Siegen-Wittgenstein, průmyslové a regionální centrum v údolí Ferndorf s hutnickou tradicí, zelenými kopci a dobrou dostupností do Siegerlandu
+2012. Kreuztal – významné další město Kreis Siegen-Wittgenstein, průmyslové a regionální centrum v údolí Ferndorf s hutnickou tradicí, zelenými kopci a dobrou dostupností do Siegerlandu — HOTOVO
 2013. Soest – Kreisstadt Kreis Soest, významné hanzovní město s románskými kostely, zachovalými městskými hradbami, historickým tržištěm a typickou zelenou pískovcovou architekturou
 2014. Lippstadt – největší město Kreis Soest, historické město na řece Lippe s vodními kanály, starým centrem, městskými parky a regionální kulturní tradicí
 2015. Unna – Kreisstadt Kreis Unna, historické město s hrázděným centrem, středověkou věží, muzeem světla Zentrum für Internationale Lichtkunst a významnou polohou východně od Porúří
