@@ -1,7 +1,7 @@
 {
-  "registry_version": 980,
+  "registry_version": 981,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "supported_languages": [
     "cs",
     "de",
@@ -4133,6 +4133,69 @@
       "indexing_status": "unknown",
       "route": "/places/germany/nordrhein-westfalen",
       "source_file": "seo-pages/places/germany/nordrhein-westfalen.js"
+    },
+    {
+      "id": "de-niedersachsen",
+      "name": "Dolní Sasko",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "de-hannover",
+        "de-goslar",
+        "de-hildesheim",
+        "de-celle",
+        "de-lueneburg",
+        "de-braunschweig",
+        "de-wolfsburg",
+        "de-hameln"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolní Sasko",
+        "de": "Niedersachsen",
+        "en": "Lower Saxony",
+        "es": "Baja Sajonia",
+        "fr": "Basse-Saxe",
+        "it": "Bassa Sassonia",
+        "nl": "Nedersaksen"
+      },
+      "aliases": [
+        "Niedersachsen",
+        "Lower Saxony",
+        "Baja Sajonia",
+        "Basse-Saxe",
+        "Nedersaksen"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          6.5,
+          51.3,
+          11.6,
+          54.1
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země na severu Německa mezi řekami Ems a Elbe, Severním mořem a Harzem. Krajinné celky zahrnují Severní moře a Východofríské ostrovy, Waddenské moře UNESCO, Lüneburské vřesoviště, Weserbergland a Harz. Významné kulturní cíle: historické Goslar, románské památky Hildesheimu a Fagus-Werk v Alfeldu. Reprezentativní mapový pohled 52.75,9.5 zoom 7. Hero fotografie Lüneburské vřesoviště u Wilsede, Daniel Ossenkop, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Germany Travel https://www.germany.travel/en/inspiring-germany/lower-saxony.html ; Niedersachsen Tourism https://www.niedersachsen-tourism.com/ ; UNESCO Wadden Sea https://whc.unesco.org/en/list/1314/ ; fotografie https://commons.wikimedia.org/wiki/File:L%C3%BCneburger_Heide_bei_Wilsede.JPG",
+      "created_from": "regional_hub_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/niedersachsen",
+      "source_file": "seo-pages/places/germany/niedersachsen.js"
     }
   ]
 }
