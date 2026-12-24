@@ -1,5 +1,5 @@
 {
-  "registry_version": 1501,
+  "registry_version": 1502,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76055,6 +76055,58 @@
         "https://commons.wikimedia.org/wiki/File:Schloss_Jever.JPG"
       ],
       "editorial_notes": "Jever, město ve Frísku v Dolním Sasku, reprezentativní bod historického centra u zámku 53.5742,7.9003 zoom 16. Zámek má původ v opevněné rezidenci pozdního 14. století, významně jej rozšířila Maria von Jever; regionální muzeum, audienční sál s vyřezávaným kazetovým stropem a park upravovaný od 1828 jako anglická krajinářská zahrada. Město má tradiční Blaudruck v Kattrepelu a pivovarskou tradici. Hero foto Schloss Jever.JPG z Wikimedia Commons, autor/konkrétní licence ověřit na souborové stránce. Zdroje: Schlossmuseum Jever, Friesland Touristik, Ostfriesland Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-varel",
+      "name": "Varel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/varel",
+      "source_file": "seo-pages/places/germany/varel.js",
+      "coordinates": {
+        "lat": 53.3969,
+        "lon": 8.1362
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Varel",
+        "de": "Varel",
+        "en": "Varel",
+        "es": "Varel",
+        "fr": "Varel",
+        "it": "Varel",
+        "nl": "Varel"
+      },
+      "aliases": [
+        "Varel",
+        "Varel, Friesland",
+        "Varel, Niedersachsen",
+        "Varel, Germany",
+        "Varel-Dangast"
+      ],
+      "sources": [
+        "https://www.varel.de/",
+        "https://www.friesland-touristik.de/urlaubsorte/varel",
+        "https://www.ostfriesland.travel/orte/landkreis-friesland/varel/dangast",
+        "https://www.ostfriesland.travel/touren-1",
+        "https://commons.wikimedia.org/wiki/File:Varel_Schlosskirche.jpg"
+      ],
+      "editorial_notes": "Varel ve Frísku v Dolním Sasku, reprezentativní bod historického centra u Schlosskirche 53.3969,8.1362 zoom 16. První písemná zmínka 1124; středověká Schlosskirche, větrný mlýn z 1848 (muzeum), aleje a les u centra, přístav a muzeum Spijöök. Dangast je součást města, přímořské letovisko na geestovém hřebeni s pláží, wattovým pobřežím UNESCO a uměleckou tradicí; inspirovalo expresionisty a Franze Radziwilla. Zdroje: Stadt Varel, Friesland Touristik, Ostfriesland Tourismus, Wikimedia Commons."
     }
   ],
   "version": 1503
