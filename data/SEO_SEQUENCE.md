@@ -2040,7 +2040,7 @@ První společně potvrzené destinace v pořadí výroby:
 2031. Holzminden – Kreisstadt Landkreis Holzminden, historické město na Weseru s hrázděným centrem, vůní a parfémářskou tradicí, muzeem a říční promenádou — HOTOVO
 2032. Stadtoldendorf – jedno z největších dalších měst Landkreis Holzminden, historické městečko na okraji Sollingu s tradičním centrem, železniční historií a blízkými přírodními stezkami — HOTOVO
 2033. Nienburg/Weser — HOTOVO
-2034. Rehburg-Loccum – významné město Landkreis Nienburg/Weser u Steinhuder Meer, známé klášterem Loccum, přírodní krajinou, muzei a dinosauřími stopami v Münchehagenu
+2034. Rehburg-Loccum — HOTOVO
 2035. Stadthagen – Kreisstadt Landkreis Schaumburg, historické rezidenční město s renesančním zámkem, hrázděným starým centrem, tržištěm a tradicí Schaumburg-Lippe
 2036. Rinteln – největší město Landkreis Schaumburg, malebné historické město na Weseru s hrázděným centrem, městskými hradbami a přístupem do Weserberglandu
 2037. Gifhorn – Kreisstadt Landkreis Gifhorn, historické správní centrum na soutoku řek Ise a Aller s hrázděným starým městem, vodním zámkem a muzeem větrných mlýnů
