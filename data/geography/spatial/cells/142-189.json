@@ -1,0 +1,42 @@
+{
+  "cell_id": "142-189",
+  "bounds": {
+    "minLat": 52,
+    "maxLat": 53,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "de-hannover",
+      "name": "Hannover",
+      "route": "/places/germany/hannover",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.3676,
+        "lon": 9.7373
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hannover",
+        "de": "Hannover",
+        "en": "Hannover",
+        "es": "Hanóver",
+        "fr": "Hanovre",
+        "it": "Hannover",
+        "nl": "Hannover"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
