@@ -1,0 +1,42 @@
+{
+  "cell_id": "141-193",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 13,
+    "maxLon": 14
+  },
+  "destinations": [
+    {
+      "id": "de-doebeln",
+      "name": "Döbeln",
+      "route": "/places/germany/doebeln",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.1218,
+        "lon": 13.123
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Döbeln",
+        "de": "Döbeln",
+        "en": "Döbeln",
+        "es": "Döbeln",
+        "fr": "Döbeln",
+        "it": "Döbeln",
+        "nl": "Döbeln"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
