@@ -1,5 +1,5 @@
 {
-  "registry_version": 1515,
+  "registry_version": 1516,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77452,7 +77452,55 @@
         "https://commons.wikimedia.org/wiki/File:Meissen_-_Albrechtsburg_und_Dom_-_2017.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Meißen, historické město na Labi; počátky saského markrabství od roku 929, Albrechtsburg (pozdně gotický hrad/zámek, zahájen 1471), sousední katedrála, evropský porcelán vyvinutý roku 1709 a pozdější výroba v Triebischtal, Frauenkirche s porcelánovou zvonkohrou, historické tržiště a vinařství v údolí Labe. Reprezentativní mapový bod historického centra a Burgberg 51.1632,13.4737 zoom 16. Hero fotografie Albrechtsburg und Dom, Avda, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Sachsen Tourismus, Visit Dresden Elbland, Stadt Meißen, Wikimedia Commons."
+    },
+    {
+      "id": "de-pirna",
+      "name": "Pirna",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/pirna",
+      "source_file": "seo-pages/places/germany/pirna.js",
+      "coordinates": {
+        "lat": 50.9625,
+        "lon": 13.9408
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pirna",
+        "de": "Pirna",
+        "en": "Pirna",
+        "es": "Pirna",
+        "fr": "Pirna",
+        "it": "Pirna",
+        "nl": "Pirna"
+      },
+      "aliases": [
+        "Pirna, Saxony, Germany",
+        "Pirna an der Elbe",
+        "Pirna gateway to Saxon Switzerland"
+      ],
+      "sources": [
+        "https://www.pirna.de/",
+        "https://www.saechsische-schweiz.de/",
+        "https://commons.wikimedia.org/wiki/Category:Pirna"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Sächsische Schweiz-Osterzgebirge, historické obchodní město na Labi mezi Drážďany a Saským Švýcarskem. Renesanční tržiště s radnicí a měšťanskými domy, kostel sv. Marie; město zachytil Canaletto v 18. století. Pirna je tradiční vstupní branou do skalní krajiny Saského Švýcarska. Mapový bod historického centra: 50.9625,13.9408, zoom 16. Hero fotografie: Wikimedia Commons Pirna category; před publikací ověřit konkrétní obrazový soubor, autora a licenci."
     }
   ],
-  "version": 1513
+  "version": 1514
 }
