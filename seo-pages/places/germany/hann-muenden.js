@@ -231,7 +231,7 @@ function mapUrl(lang) {
 
 */
 function mapUrl(lang) { const params = new URLSearchParams({ view: 'map', country: 'DE', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang }); return '/?' + params.toString() }
-function escapeHtml(value) { return String(value).replace(/[&<>"']/g, char => ({ '&':'&amp;',' <':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[char] || char)) }
+function escapeHtml(value) { return String(value).replace(/[&<>"']/g, char => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[char] || char)) }
 export async function onRequestGet({ params }) {
   const lang = SUPPORTED.includes(String(params.lang || '').toLowerCase()) ? String(params.lang).toLowerCase() : null
   if (!lang) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } })
