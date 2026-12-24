@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/stade', DESTINATION_ID='de-stade'
 const CENTER={lat:'53.59979',lon:'9.475438',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Stade_Hansehafen.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Stade_Hansehafen.jpg',author:'Wikimedia Commons contributor',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Hansehafen_in_Stade.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Hansehafen_in_Stade.jpg',author:'Optimi4',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
