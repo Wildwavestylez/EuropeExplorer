@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-meissen",
+      "name": "Meißen",
+      "route": "/places/germany/meissen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.1632,
+        "lon": 13.4737
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Meißen",
+        "de": "Meißen",
+        "en": "Meissen",
+        "es": "Meissen",
+        "fr": "Meissen",
+        "it": "Meissen",
+        "nl": "Meissen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
