@@ -2055,7 +2055,7 @@ První společně potvrzené destinace v pořadí výroby:
 2046. Einbeck — HOTOVO
 2047. Peine — HOTOVO
 2048. Ilsede — HOTOVO
-2049. Wolfenbüttel – Kreisstadt Landkreis Wolfenbüttel, barokní rezidenční město s zámkem, hrázděným centrem, knihovnou Herzog August a kulturním dědictvím vévodství Braunschweig
+2049. Wolfenbüttel — HOTOVO
 2050. Schladen – významné město Landkreis Wolfenbüttel v jižní části regionu, s historickým kostelem, zemědělskou tradicí a polohou mezi Harzem a Braunschweigem
 2051. Braunschweig – samostatné město (kreisfreie Stadt) v Niedersachsen, významné historické a kulturní centrum s Burg Dankwarderode, katedrálou sv. Blažeje, hrázděným dědictvím a moderní vědou
 2052. Salzgitter – samostatné město (kreisfreie Stadt) v Niedersachsen, průmyslové a regionální centrum s historickým zámkem Salder, jezerem Salzgittersee a přírodními oblastmi předhůří Harzu
