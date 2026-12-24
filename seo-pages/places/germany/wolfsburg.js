@@ -5,7 +5,7 @@ const SLUG='/places/germany/wolfsburg'
 const DESTINATION_ID='de-wolfsburg'
 const CENTER={lat:'52.4227',lon:'10.7865',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Autostadt%20Wolfsburg%20-%20KonzernForum.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Autostadt_Wolfsburg_-_KonzernForum.jpg","author":"Wolfsburg","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Wolfsburg%20Autostadt.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Wolfsburg_Autostadt.jpg","author":"Jasper Kortmann","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION_PATH='/places/germany/niedersachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
