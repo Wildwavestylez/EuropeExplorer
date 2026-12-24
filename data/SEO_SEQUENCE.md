@@ -2068,7 +2068,7 @@ První společně potvrzené destinace v pořadí výroby:
 2059. Seevetal – jedno z největších sídel Landkreis Harburg, moderní obec s rozmanitými historickými částmi, přírodními oblastmi a výhodnou polohou jižně od Hamburku — HOTOVO
 2060. Bad Fallingbostel – Kreisstadt Landkreis Heidekreis, historické město v Lüneburském vřesovišti s lázeňskou tradicí, parky a blízkostí přírodních i vojenských historických oblastí — HOTOVO
 2061. Walsrode – významné město Landkreis Heidekreis, známé světovým ptačím parkem, historickým centrem, klášterem a polohou v krajině Lüneburského vřesoviště — HOTOVO
-2062. Lüchow – Kreisstadt Landkreis Lüchow-Dannenberg, historické město s hrázděným centrem, věží Amtsturm a charakteristickou krajinou Wendlandu
+2062. Lüchow – Kreisstadt Landkreis Lüchow-Dannenberg, historické město s hrázděným centrem, věží Amtsturm a charakteristickou krajinou Wendlandu — HOTOVO
 2063. Dannenberg (Elbe) – významné město Landkreis Lüchow-Dannenberg, historické centrum s hrázděnými domy, věží Waldemarturm a polohou u Labe a biosférické rezervace
 2064. Lüneburg – Kreisstadt Landkreis Lüneburg, zachovalé hanzovní město s cihlovou gotikou, historickými náměstími, solnou historií a univerzitní atmosférou
 2065. Bleckede – významné město Landkreis Lüneburg na Labi, známé historickým centrem, přístavem, přírodní krajinou říční nivy a návštěvnickým centrem biosférické rezervace
