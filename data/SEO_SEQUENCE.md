@@ -2112,7 +2112,7 @@ První společně potvrzené destinace v pořadí výroby:
 2103. Osnabrück – samostatné město (kreisfreie Stadt), historické centrum Vestfálského míru s radnicí, dómem, starým městem, univerzitou a významnými kulturními institucemi — HOTOVO
 2104. Wilhelmshaven – samostatné město (kreisfreie Stadt) na pobřeží Severního moře, námořní přístav s muzei, promenádou Südstrand, Jadebusen a přístupem k Waddenskému moři UNESCO — HOTOVO
 
-2105. Freistaat Sachsen – východoněmecká spolková země s Drážďany a Lipskem, historickými městy, kulturním dědictvím, Krušnými horami, Saským Švýcarskem a krajinou Horní Lužice
+2105. Freistaat Sachsen – východoněmecká spolková země s Drážďany a Lipskem, historickými městy, kulturním dědictvím, Krušnými horami, Saským Švýcarskem a krajinou Horní Lužice — HOTOVO
 2106. Annaberg-Buchholz – Kreisstadt Erzgebirgskreis, historické hornické město UNESCO s pozdně gotickým kostelem sv. Anny, tradiční krušnohorskou architekturou a dědictvím těžby stříbra
 2107. Aue-Bad Schlema – významné město Erzgebirgskreis, průmyslové a lázeňské centrum s hornickou historií, radonovými lázněmi a polohou v údolí řeky Zwickauer Mulde
 2108. Freiberg – Kreisstadt Landkreis Mittelsachsen, historické hornické a univerzitní město s dómem, stříbrnou tradicí a významným dědictvím Krušných hor
