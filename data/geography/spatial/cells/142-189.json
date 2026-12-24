@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-garbsen",
+      "name": "Garbsen",
+      "route": "/places/germany/garbsen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.425,
+        "lon": 9.598
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Garbsen",
+        "de": "Garbsen",
+        "en": "Garbsen",
+        "es": "Garbsen",
+        "fr": "Garbsen",
+        "it": "Garbsen",
+        "nl": "Garbsen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-hannover",
       "name": "Hannover",
       "route": "/places/germany/hannover",
