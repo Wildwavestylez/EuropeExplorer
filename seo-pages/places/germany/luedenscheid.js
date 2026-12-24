@@ -1,0 +1,128 @@
+import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const SITE='https://europe-explorer.org', SLUG='/places/germany/luedenscheid', ID='de-luedenscheid', CENTER={lat:'51.2197',lon:'7.6278',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ph%C3%A4nomenta%20L%C3%BCdenscheid%20Turm.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Ph%C3%A4nomenta_L%C3%BCdenscheid_Turm.jpg',author:'pro2',license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
+const T={
+  "cs": {
+    "locale": "cs_CZ",
+    "country": "Německo",
+    "region": "Severní Porýní-Vestfálsko",
+    "title": "Lüdenscheid – město světla, Phänomenta a průmyslová historie Sauerlandu | Europe Explorer",
+    "description": "Objevte Lüdenscheid: věž Phänomenta, staré město, historii kovovýroby, vodní zámek Neuenhof a zelené kopce Sauerlandu.",
+    "kicker": "Město světla v kopcovitém Sauerlandu",
+    "lead": "Lüdenscheid spojuje středověké jádro s příběhem kovoprůmyslu a moderní techniky. Jeho výraznou dominantou je věž science centra Phänomenta, zatímco okolní lesy a přehrady připomínají přírodní tvář Sauerlandu.",
+    "support": "Prozkoumejte historické centrum, Phänomenta, vodní zámek Neuenhof i okolní krajinu na mapě Europe Exploreru.",
+    "cta": "Prozkoumat Lüdenscheid na mapě",
+    "storyTitle": "Od středověkého městečka k městu kovu a světla",
+    "factLabel": "Věděli jste?",
+    "fact": "Lüdenscheid získal městská práva roku 1268 a jeho přezdívka Stadt des Lichts odkazuje na dlouhou tradici výroby svítidel.",
+    "imageAlt": "Věž vědeckého centra Phänomenta, moderní dominanta města Lüdenscheid",
+    "story": "Lüdenscheid se v kopcovité krajině východního Sauerlandu připomíná už v listině z roku 1067. Městská práva získal roku 1268 a jeho další vývoj výrazně ovlivnilo zpracování železa a kovů. Od středověkých řemesel přes výrobu drátu, knoflíků a medailí se město postupně proměnilo v průmyslové centrum, které si později vybudovalo pověst díky výrobě svítidel a světelné techniky. Historické centrum si zachovalo půdorys starého města, přestože opakované požáry zničily mnoho původních staveb. Dnešní Lüdenscheid představuje svou technickou zvídavost v Phänomenta, interaktivním science centru, jehož 75 metrů vysoká věž s Foucaultovým kyvadlem se stala novým symbolem města. O průmyslové minulosti vyprávějí městská muzea a modelářská expozice SIKU//WIKING. Za městem se otevírají lesy, kopce a přehrady Märkisches Sauerland; mezi architektonické poklady patří vodní zámek Neuenhof s rokokovou bránou a příkopem.",
+    "back": "Zpět do Německa"
+  },
+  "de": {
+    "locale": "de_DE",
+    "country": "Deutschland",
+    "region": "Nordrhein-Westfalen",
+    "title": "Lüdenscheid – Stadt des Lichts, Phänomenta und Industriegeschichte im Sauerland | Europe Explorer",
+    "description": "Entdecken Sie Lüdenscheid: Phänomenta-Turm, Altstadt, Metallgeschichte, Wasserschloss Neuenhof und die grünen Hügel des Sauerlands.",
+    "kicker": "Stadt des Lichts im hügeligen Sauerland",
+    "lead": "Lüdenscheid verbindet einen mittelalterlichen Stadtkern mit einer Geschichte der Metallindustrie und moderner Technik. Der markante Phänomenta-Turm prägt das Stadtbild, während Wälder und Talsperren das naturnahe Sauerland zeigen.",
+    "support": "Entdecken Sie Altstadt, Phänomenta, Wasserschloss Neuenhof und die Landschaft rund um Lüdenscheid auf der Europe-Explorer-Karte.",
+    "cta": "Lüdenscheid auf der Karte entdecken",
+    "storyTitle": "Vom mittelalterlichen Ort zur Stadt aus Metall und Licht",
+    "factLabel": "Schon gewusst?",
+    "fact": "Lüdenscheid erhielt 1268 Stadtrechte; der Beiname „Stadt des Lichts“ verweist auf die lange Tradition der Leuchtenindustrie.",
+    "imageAlt": "Turm des Science-Centers Phänomenta als moderne Landmarke von Lüdenscheid",
+    "story": "Lüdenscheid wird im hügeligen östlichen Sauerland bereits in einer Urkunde von 1067 erwähnt. 1268 erhielt der Ort Stadtrechte, und seine weitere Entwicklung wurde stark von der Eisen- und Metallverarbeitung geprägt. Aus mittelalterlichem Handwerk und Drahtproduktion entwickelten sich später die Herstellung von Knöpfen, Medaillen und schließlich Leuchten und Lichttechnik. So entstand der Ruf als Industriestandort und die Bezeichnung „Stadt des Lichts“. Die Altstadt bewahrt bis heute den ringförmigen Grundriss des historischen Zentrums, auch wenn mehrere große Brände viele frühe Gebäude zerstörten. Heute zeigt Lüdenscheid seine technische Neugier in der Phänomenta, einem interaktiven Science-Center. Ihr 75 Meter hoher Turm mit Foucault-Pendel ist zu einem modernen Wahrzeichen geworden. Stadt- und Geschichtsmuseum sowie die SIKU//WIKING Modellwelt erzählen von Industrie, Alltagsgeschichte und Miniaturtechnik. Außerhalb der Stadt warten Wälder, Höhenzüge und Talsperren des Märkischen Sauerlands. Ein architektonischer Höhepunkt ist das Wasserschloss Neuenhof mit Wassergraben, steinerner Brücke und kunstvollem Rokokogitter.",
+    "back": "Zurück nach Deutschland"
+  },
+  "en": {
+    "locale": "en_GB",
+    "country": "Germany",
+    "region": "North Rhine-Westphalia",
+    "title": "Lüdenscheid – City of Light, Phänomenta and Sauerland industrial heritage | Europe Explorer",
+    "description": "Explore Lüdenscheid: the Phänomenta tower, old town, metalworking heritage, moated Schloss Neuenhof and the green Sauerland hills.",
+    "kicker": "The City of Light in the rolling Sauerland",
+    "lead": "Lüdenscheid brings a medieval town centre together with a story of metalworking and modern technology. The striking Phänomenta tower marks its skyline, while surrounding forests and reservoirs reveal the greener Sauerland.",
+    "support": "Explore the historic centre, Phänomenta, Schloss Neuenhof and the landscape around Lüdenscheid on the Europe Explorer map.",
+    "cta": "Explore Lüdenscheid on the map",
+    "storyTitle": "From medieval settlement to a city of metal and light",
+    "factLabel": "Did you know?",
+    "fact": "Lüdenscheid received town rights in 1268; its nickname City of Light reflects a long tradition of lighting manufacture.",
+    "imageAlt": "The tower of the Phänomenta science centre, a modern landmark in Lüdenscheid",
+    "story": "Lüdenscheid appears in a document from 1067, set among the hills of the eastern Sauerland. It received town rights in 1268, and its later growth was shaped by iron and metalworking. Medieval crafts and wire production developed into the manufacture of buttons, medals and, eventually, lamps and lighting technology. This industrial tradition gave the town its reputation as a manufacturing centre and its nickname, the City of Light. The old town still follows the ring-shaped layout of its historic core, although repeated fires destroyed many early buildings. Today, Lüdenscheid expresses its curiosity about technology at Phänomenta, an interactive science centre whose 75-metre tower and Foucault pendulum have become a contemporary landmark. The town and history museum and the SIKU//WIKING model world explore industrial life, local history and miniature engineering. Beyond the centre, forests, ridges and reservoirs spread across the Märkisches Sauerland. One architectural treasure is Schloss Neuenhof, a moated manor reached by a stone bridge and framed by an ornate Rococo iron gate.",
+    "back": "Back to Germany"
+  },
+  "es": {
+    "locale": "es_ES",
+    "country": "Alemania",
+    "region": "Renania del Norte-Westfalia",
+    "title": "Lüdenscheid – ciudad de la luz, Phänomenta e historia industrial del Sauerland | Europe Explorer",
+    "description": "Descubre Lüdenscheid: la torre Phänomenta, el casco antiguo, la tradición metalúrgica, el castillo con foso de Neuenhof y las colinas del Sauerland.",
+    "kicker": "La ciudad de la luz en el Sauerland montañoso",
+    "lead": "Lüdenscheid combina un núcleo medieval con una historia de metalurgia y tecnología moderna. La torre de Phänomenta destaca en el horizonte, mientras los bosques y embalses cercanos muestran el lado natural del Sauerland.",
+    "support": "Explora el centro histórico, Phänomenta, el castillo de Neuenhof y el paisaje que rodea Lüdenscheid en el mapa de Europe Explorer.",
+    "cta": "Explorar Lüdenscheid en el mapa",
+    "storyTitle": "De localidad medieval a ciudad del metal y la luz",
+    "factLabel": "¿Sabías que…?",
+    "fact": "Lüdenscheid obtuvo derechos de ciudad en 1268; su apodo «Ciudad de la Luz» alude a su larga tradición de fabricación de luminarias.",
+    "imageAlt": "La torre del centro científico Phänomenta, un moderno símbolo de Lüdenscheid",
+    "story": "Lüdenscheid aparece en un documento de 1067, entre las colinas del Sauerland oriental. Recibió derechos de ciudad en 1268 y su desarrollo posterior estuvo muy ligado al trabajo del hierro y los metales. Los oficios medievales y la producción de alambre evolucionaron hacia la fabricación de botones, medallas y, finalmente, lámparas y tecnología de iluminación. Esta tradición industrial le dio fama de centro manufacturero y el sobrenombre de Ciudad de la Luz. El casco antiguo conserva la estructura casi circular del núcleo histórico, aunque varios incendios destruyeron buena parte de sus edificios más antiguos. Hoy, Lüdenscheid muestra su curiosidad tecnológica en Phänomenta, un centro interactivo de ciencia cuya torre de 75 metros y péndulo de Foucault se han convertido en un emblema contemporáneo. El museo municipal de historia y el mundo de maquetas SIKU//WIKING cuentan la historia de la industria, la vida local y la ingeniería en miniatura. Fuera del centro se extienden bosques, crestas y embalses del Märkisches Sauerland. Entre sus joyas arquitectónicas destaca el castillo con foso de Neuenhof, al que se accede por un puente de piedra y cuya entrada luce una reja rococó.",
+    "back": "Volver a Alemania"
+  },
+  "fr": {
+    "locale": "fr_FR",
+    "country": "Allemagne",
+    "region": "Rhénanie-du-Nord-Westphalie",
+    "title": "Lüdenscheid – ville de la lumière, Phänomenta et patrimoine industriel du Sauerland | Europe Explorer",
+    "description": "Découvrez Lüdenscheid : la tour Phänomenta, la vieille ville, l’histoire métallurgique, le château à douves de Neuenhof et les collines du Sauerland.",
+    "kicker": "La ville de la lumière dans le Sauerland vallonné",
+    "lead": "Lüdenscheid associe un centre médiéval à une histoire de métallurgie et de technologies modernes. La tour de Phänomenta marque son horizon, tandis que les forêts et les retenues d’eau voisines révèlent le visage naturel du Sauerland.",
+    "support": "Explorez le centre historique, Phänomenta, le château de Neuenhof et les paysages autour de Lüdenscheid sur la carte Europe Explorer.",
+    "cta": "Explorer Lüdenscheid sur la carte",
+    "storyTitle": "Du bourg médiéval à la ville du métal et de la lumière",
+    "factLabel": "Le saviez-vous ?",
+    "fact": "Lüdenscheid obtint ses droits de ville en 1268 ; son surnom de « ville de la lumière » rappelle sa longue tradition de fabrication de luminaires.",
+    "imageAlt": "La tour du centre scientifique Phänomenta, repère moderne de Lüdenscheid",
+    "story": "Lüdenscheid est mentionnée dans un document de 1067, au cœur des collines du Sauerland oriental. La localité obtint ses droits de ville en 1268 et son développement fut ensuite profondément marqué par le travail du fer et des métaux. Les métiers médiévaux et la fabrication du fil évoluèrent vers la production de boutons, de médailles puis de lampes et de technologies d’éclairage. Cette tradition industrielle fit de la ville un centre manufacturier réputé, surnommé la ville de la lumière. La vieille ville conserve le plan presque circulaire de son noyau historique, même si plusieurs incendies ont détruit de nombreux bâtiments anciens. Aujourd’hui, Lüdenscheid exprime son goût de la technologie à Phänomenta, un centre scientifique interactif dont la tour de 75 mètres et le pendule de Foucault sont devenus un symbole contemporain. Le musée municipal d’histoire et le monde miniature SIKU//WIKING racontent l’industrie, la vie locale et l’ingénierie à petite échelle. À l’extérieur, forêts, crêtes et barrages composent le paysage du Märkisches Sauerland. Le château à douves de Neuenhof, accessible par un pont de pierre et doté d’une élégante grille rococo, en est un joyau architectural.",
+    "back": "Retour en Allemagne"
+  },
+  "it": {
+    "locale": "it_IT",
+    "country": "Germania",
+    "region": "Renania Settentrionale-Vestfalia",
+    "title": "Lüdenscheid – città della luce, Phänomenta e storia industriale del Sauerland | Europe Explorer",
+    "description": "Scopri Lüdenscheid: la torre Phänomenta, il centro storico, la tradizione metallurgica, il castello con fossato di Neuenhof e le colline del Sauerland.",
+    "kicker": "La città della luce nel Sauerland collinare",
+    "lead": "Lüdenscheid unisce un centro medievale a una storia di lavorazione dei metalli e tecnologia moderna. La torre di Phänomenta spicca nello skyline, mentre boschi e bacini circostanti raccontano il volto verde del Sauerland.",
+    "support": "Esplora il centro storico, Phänomenta, il castello di Neuenhof e il paesaggio intorno a Lüdenscheid sulla mappa Europe Explorer.",
+    "cta": "Esplora Lüdenscheid sulla mappa",
+    "storyTitle": "Da borgo medievale a città del metallo e della luce",
+    "factLabel": "Lo sapevi?",
+    "fact": "Lüdenscheid ottenne i diritti di città nel 1268; il soprannome «Città della luce» richiama la lunga tradizione nella produzione di lampade.",
+    "imageAlt": "La torre del centro scientifico Phänomenta, moderno simbolo di Lüdenscheid",
+    "story": "Lüdenscheid compare in un documento del 1067, tra le colline del Sauerland orientale. Ottenne i diritti di città nel 1268 e il suo sviluppo fu poi segnato dalla lavorazione del ferro e dei metalli. Gli antichi mestieri e la produzione di filo si trasformarono nella fabbricazione di bottoni, medaglie e infine lampade e tecnologie per l’illuminazione. Questa tradizione industriale rese la città un importante centro manifatturiero, noto come Città della luce. Il centro storico conserva la struttura quasi circolare del nucleo antico, anche se ripetuti incendi distrussero molti edifici originari. Oggi Lüdenscheid mostra la propria curiosità tecnologica a Phänomenta, un centro scientifico interattivo la cui torre di 75 metri con pendolo di Foucault è diventata un simbolo moderno. Il museo cittadino e il mondo di modellini SIKU//WIKING raccontano industria, storia locale e ingegneria in miniatura. Fuori dal centro si estendono boschi, rilievi e bacini del Märkisches Sauerland. Tra i tesori architettonici spicca il castello con fossato di Neuenhof, raggiungibile da un ponte in pietra e ornato da una raffinata cancellata rococò.",
+    "back": "Torna in Germania"
+  },
+  "nl": {
+    "locale": "nl_NL",
+    "country": "Duitsland",
+    "region": "Noordrijn-Westfalen",
+    "title": "Lüdenscheid – Stad van het Licht, Phänomenta en industrieel erfgoed van het Sauerland | Europe Explorer",
+    "description": "Ontdek Lüdenscheid: de Phänomenta-toren, de oude stad, metaalnijverheid, waterslot Neuenhof en de groene heuvels van het Sauerland.",
+    "kicker": "De Stad van het Licht in het heuvelachtige Sauerland",
+    "lead": "Lüdenscheid verbindt een middeleeuwse stadskern met een geschiedenis van metaalbewerking en moderne techniek. De opvallende Phänomenta-toren tekent de skyline; bossen en stuwmeren laten het groene Sauerland zien.",
+    "support": "Verken de historische binnenstad, Phänomenta, waterslot Neuenhof en het landschap rond Lüdenscheid op de Europe Explorer-kaart.",
+    "cta": "Lüdenscheid op de kaart ontdekken",
+    "storyTitle": "Van middeleeuwse nederzetting tot stad van metaal en licht",
+    "factLabel": "Wist je dat?",
+    "fact": "Lüdenscheid kreeg in 1268 stadsrechten; de bijnaam Stad van het Licht verwijst naar de lange traditie van lampenproductie.",
+    "imageAlt": "De toren van sciencecentrum Phänomenta, een modern herkenningspunt van Lüdenscheid",
+    "story": "Lüdenscheid wordt al genoemd in een oorkonde uit 1067, tussen de heuvels van het oostelijke Sauerland. In 1268 kreeg de plaats stadsrechten en de verdere ontwikkeling werd sterk bepaald door ijzer- en metaalbewerking. Middeleeuwse ambachten en draadproductie groeiden uit tot de vervaardiging van knopen, medailles en later lampen en verlichtingstechniek. Die industriële traditie maakte de stad tot een bekend productiecentrum en leverde de bijnaam Stad van het Licht op. De oude stad heeft nog altijd de bijna ronde structuur van de historische kern, hoewel herhaalde branden veel vroege gebouwen verwoestten. Tegenwoordig toont Lüdenscheid zijn technologische nieuwsgierigheid in Phänomenta, een interactief sciencecentrum. De 75 meter hoge toren met Foucault-slinger is een modern herkenningsteken geworden. Het stads- en geschiedenismuseum en de SIKU//WIKING-modelwereld vertellen over industrie, lokale geschiedenis en miniatuurtechniek. Buiten de stad liggen bossen, heuvelruggen en stuwmeren van het Märkisches Sauerland. Een architectonische parel is waterslot Neuenhof, met een gracht, stenen brug en sierlijk rococo-ijzeren hek.",
+    "back": "Terug naar Duitsland"
+  }
+}
+export async function onRequestGet({params}){const lang=LANGS.includes(params.lang)?params.lang:'en',t=T[lang],canonical=SITE+'/'+lang+SLUG,alts=LANGS.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+'/'+l+SLUG+'">').join(''),links=LANGS.map(l=>'<a class="'+(l===lang?'active':'')+'" href="/'+l+SLUG+'" lang="'+l+'">'+l.toUpperCase()+'</a>').join(''),jsonLd={'@context':'https://schema.org','@graph':[{'@type':'City','name':'Lüdenscheid','url':canonical,'containedInPlace':{'@type':'AdministrativeArea','name':'North Rhine-Westphalia, Germany'},'geo':{'@type':'GeoCoordinates','latitude':CENTER.lat,'longitude':CENTER.lon}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':t.country,'item':SITE+'/'+lang+COUNTRY},{'@type':'ListItem','position':2,'name':t.region,'item':SITE+'/'+lang+REGION},{'@type':'ListItem','position':3,'name':'Lüdenscheid','item':canonical}]}]},breadcrumb='<div class="crumb"><div class="eyebrow"><a href="/'+lang+COUNTRY+'">'+esc(t.country)+'</a> · <a href="/'+lang+REGION+'">'+esc(t.region)+'</a> · <span aria-current="page">Lüdenscheid</span></div></div>',discovery=await destinationDiscoveryHtml(lang,ID),html=`<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t.title)}</title><meta name="description" content="${esc(t.description)}"><link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alts}<meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}"><script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g,'\\\\u003c')}</script><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b}*{box-sizing:border-box}body{margin:0;min-width:320px}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace}.languages a.active{color:#f2a65a;background:#263647}.hero{padding:58px clamp(24px,8vw,130px) 48px;background:radial-gradient(ellipse at 75% 35%,#20394d 0,transparent 45%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.crumb{margin-bottom:26px}.eyebrow,.kicker,.foot{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{color:#f2a65a}.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:clamp(34px,5vw,76px);align-items:center}.copy{max-width:760px}.kicker{color:#9aabb7;margin:0 0 18px}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:0 0 20px}.lead{color:#e6edf0;font-size:clamp(17px,1.8vw,20px);line-height:1.7;margin:0 0 18px}.map-support{color:#e3ad72;font-size:14px;line-height:1.65;margin:18px 0 0}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:220px;margin-top:25px}.photo-wrap{min-width:0;margin:0}.hero-photo{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #40576a;background:#142437}.photo-credit{margin:10px 0 0;color:#91a2ae;font-size:11px;line-height:1.6}.photo-credit a{color:#d8b080;text-decoration:none}.story{max-width:1180px;margin:0 auto;padding:58px 28px 50px}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d}.foot a{color:#c4d0d7;text-decoration:none}@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding-top:42px}.story{padding:42px 24px 48px}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.hero{padding:35px 22px 38px}.hero h1{letter-spacing:-1.8px}.lead{font-size:16px;line-height:1.65}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}
+</style></head><body><div class="shell"><header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${links}</nav></header><main><section class="hero">${breadcrumb}<div class="hero-grid"><div class="copy"><p class="kicker">${esc(t.kicker)}</p><h1>Lüdenscheid</h1><p class="lead">${esc(t.lead)}</p><p class="map-support">${esc(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${esc(t.cta)} <span aria-hidden="true">↗</span></a></div><figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" alt="${esc(t.imageAlt)}" width="1600" height="1200" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Wikimedia Commons · Reclus · CC0 1.0 · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Original file and licence</a></figcaption></figure></div></section><section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section>${discovery}</main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}${COUNTRY}">${esc(t.back)} ↗</a></footer></div></body></html>`;return new Response(html,{headers:{'content-type':'text/html;charset=UTF-8','cache-control':'public,max-age=300,s-maxage=3600'}})}
