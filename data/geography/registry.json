@@ -1,5 +1,5 @@
 {
-  "registry_version": 1461,
+  "registry_version": 1462,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71782,6 +71782,60 @@
       },
       "editorial_notes": "Kreisstadt Kreis Herford, historické město ve východním Vestfálsku na soutoku řek Werre a Aa. Významný ženský klášter založen v 9. století, středověké hansovní město; Münsterkirche a historické jádro. Současný kulturní kontrast tvoří muzeum MARTa otevřené roku 2005, jehož expresivní architekturu navrhl Frank Gehry. Mapový bod u MARTa 52.1211, 8.6676, zoom 16. Hero fotografie MARTa 88: Wittekind, Wikimedia Commons, licenční údaje a soubor ověřeny na https://commons.wikimedia.org/wiki/File:Herford_MARTa_88.jpg. Zdroje: Stadt Herford Stadtgeschichte; Teutoburger Wald Tourismus; Stadt Herford/Herford erleben Münsterkirchplatz; Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE.md item 1992; seven-language city landing page"
+    },
+    {
+      "id": "de-hoexter",
+      "name": "Höxter",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hoexter",
+      "source_file": "seo-pages/places/germany/hoexter.js",
+      "coordinates": {
+        "lat": 51.775,
+        "lon": 9.381
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Höxter",
+        "de": "Höxter",
+        "en": "Höxter",
+        "es": "Höxter",
+        "fr": "Höxter",
+        "it": "Höxter",
+        "nl": "Höxter"
+      },
+      "aliases": [
+        "Höxter",
+        "Hoexter",
+        "Höxter, Kreis Höxter",
+        "Höxter, North Rhine-Westphalia",
+        "Höxter, Germany"
+      ],
+      "sources": [
+        "https://www.hoexter-tourismus.de/entdecken/hoexter",
+        "https://www.hoexter-tourismus.de/entdecken/unesco-welterbe-corvey",
+        "https://www.teutoburgerwald.de/region/ueberblick/staedte-orte/hoexter",
+        "https://whc.unesco.org/en/list/1447",
+        "https://commons.wikimedia.org/wiki/File:Corvey_2.png"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Höxter ve východním Ostwestfalen-Lippe na Weseru. Historické centrum s bohatě zdobenými hrázděnými domy Weserrenaissance, historickou radnicí a Kilianikirche; Villa Huxori daroval roku 823 Ludvík Pobožný klášteru Corvey. Corvey bylo významné karolinské duchovní a kulturní centrum; Westwerk z 9. století je od roku 2014 UNESCO „Karolingisches Westwerk und Civitas Corvey“. Barokní klášterní areál, knihovna, Remtergarten, Huxarium Gartenpark a Weser-Radweg doplňují kulturní a říční krajinu. Mapový bod historického centra 51.7750,9.3810, zoom 16. Hero fotografie Corvey Abbey with Westwork: Spunky, Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Corvey_2.png. Zdroje: Höxter Tourismus, Teutoburger Wald Tourismus, UNESCO World Heritage Centre, Wikimedia Commons.",
+      "editorial_summary": "Höxter on the Weser: a historic timber-framed town shaped by medieval trade and nearby Corvey Abbey, whose preserved Carolingian westwork is UNESCO-listed. The old town, river paths, Huxarium garden park and Weser Uplands make a calm cultural base.",
+      "created_from": "SEO_SEQUENCE.md item 1994; seven-language city landing page"
     }
   ],
   "version": 1445
