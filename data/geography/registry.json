@@ -1,5 +1,5 @@
 {
-  "registry_version": 1498,
+  "registry_version": 1499,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -75725,6 +75725,48 @@
         "Norden, Lower Saxony, Germany"
       ],
       "editorial_notes": "Historické město Východního Fríska s tržištěm a kostelem Ludgeri, Arp-Schnitgerovými varhanami, Východofríským muzeem čaje a pobřežním Norddeich s trajekty na Norderney a Juist."
+    },
+    {
+      "id": "de-cloppenburg",
+      "name": "Cloppenburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/cloppenburg",
+      "source_file": "seo-pages/places/germany/cloppenburg.js",
+      "coordinates": {
+        "lat": 52.847,
+        "lon": 8.045
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cloppenburg",
+        "de": "Cloppenburg",
+        "en": "Cloppenburg",
+        "es": "Cloppenburg",
+        "fr": "Cloppenburg",
+        "it": "Cloppenburg",
+        "nl": "Cloppenburg"
+      },
+      "aliases": [
+        "Cloppenburg",
+        "Cloppenburg, Lower Saxony, Germany"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Cloppenburg, regionales Zentrum mit historischem Kern, Museumsdorf Cloppenburg und kulturellem Erbe des Oldenburger Münsterlandes."
     }
   ],
   "version": 1502
