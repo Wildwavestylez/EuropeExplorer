@@ -5,7 +5,7 @@ const SLUG='/places/germany/bad-fallingbostel'
 const DESTINATION_ID='de-bad-fallingbostel'
 const CENTER={lat:'52.8667',lon:'9.7000',zoom:'15'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Hof_der_Heidmark_Bad_Fallingbostel.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Hof_der_Heidmark_Bad_Fallingbostel.jpg',author:'',license:'',licenseUrl:'https://commons.wikimedia.org/wiki/File:Hof_der_Heidmark_Bad_Fallingbostel.jpg'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Hof_der_Heidmark.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Hof_der_Heidmark.jpg',author:'Olifant',license:'Public domain',licenseUrl:'https://commons.wikimedia.org/wiki/File:Hof_der_Heidmark_Bad_Fallingbostel.jpg'}
 const REGION_PATH='/places/germany/niedersachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
