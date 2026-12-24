@@ -23,6 +23,8 @@ const langLinks=SUPPORTED.map(l=>'<a href="'+SLUG+'" hreflang="'+l+'" lang="'+l+
  const related=destinationDiscoveryHtml(lang,DESTINATION_ID)
  const jsonLd={'@context':'https://schema.org','@type':'TouristDestination','name':'Winsen (Luhe)','description':t.description,'url':SITE+'/'+lang+SLUG,'geo':{'@type':'GeoCoordinates','latitude':CENTER.lat,'longitude':CENTER.lon},'containedInPlace':{'@type':'AdministrativeArea','name':'Lower Saxony, Germany'}}
  function html(lang){
+ const t=T[lang]
+
  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t.title)}</title><meta name="description" content="${esc(t.description)}"><link rel="canonical" href="${SITE}/${lang}${SLUG}"><link rel="alternate" hreflang="x-default" href="${SITE}/de${SLUG}">${SUPPORTED.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+'/'+l+SLUG+'">').join('')}<meta property="og:type" content="website"><meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.description)}"><meta property="og:url" content="${SITE}/${lang}${SLUG}"><meta property="og:image" content="${PHOTO.src}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}"><script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g,'\\u003c')}</script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
