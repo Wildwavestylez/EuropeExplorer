@@ -1,5 +1,5 @@
 {
-  "registry_version": 1486,
+  "registry_version": 1487,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73484,6 +73484,54 @@
         "https://commons.wikimedia.org/wiki/File:Bad_Pyrmont.jpg"
       ],
       "editorial_notes": "Samostatná městská lázeňská destinace v Landkreis Hameln-Pyrmont, Dolní Sasko, globální scope. Význam: historický lázeňský park, Palmengarten s více než 500 palmovými a subtropickými nádobovými rostlinami, Hylliger Born a Wandelhalle, Schloss Pyrmont s renesanční pevností a barokní letní rezidencí. Minerální prameny jsou základem lázeňské historie; slavný Fürstensommer 1681 přivedl současně čtyřicet evropských korunovaných hlav. Kurpark uváděn jako nejstarší německý lázeňský park, 60 ha celkem, hlavní areál 15 ha. Souřadnice mapového bodu 51.9853,9.2520, centrum Kurpark/Palmengarten, zoom 16. Hero fotografie Bad Pyrmont.jpg: Andreas1959, Wikimedia Commons, CC BY-SA 4.0. Zdroje oficiální Staatsbad Pyrmont, Kurpark a Stadt Bad Pyrmont."
+    },
+    {
+      "id": "de-hildesheim",
+      "name": "Hildesheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hildesheim",
+      "source_file": "seo-pages/places/germany/hildesheim.js",
+      "coordinates": {
+        "lat": 52.1529,
+        "lon": 9.9431
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hildesheim",
+        "de": "Hildesheim",
+        "en": "Hildesheim",
+        "es": "Hildesheim",
+        "fr": "Hildesheim",
+        "it": "Hildesheim",
+        "nl": "Hildesheim"
+      },
+      "aliases": [
+        "Hildesheim, Lower Saxony",
+        "Hildesheim, Germany"
+      ],
+      "sources": [
+        "https://www.hildesheim-tourismus.de/en/sehenswuerdigkeiten/unesco-welterbe-st-michaelis",
+        "https://www.hildesheim-tourismus.de/en/Tourist-Attractions/UNESCO-World-Heritage-Site-Mariendom",
+        "https://whc.unesco.org/en/list/00187",
+        "https://www.niedersachsen-tourism.com/experience-discover/cultural-experiences/unesco-world-heritage-site-in-niedersachsen"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Hildesheim, historické město UNESCO s katedrálou sv. Marie a kostelem sv. Michala, ottonskou a románskou architekturou, Bernwardovými bronzovými dveřmi, tisíciletou růží, hrázděným historickým náměstím a významnými muzei. Reprezentativní mapový bod 52.1529,9.9431 zoom 16. Hero fotografie St Michaels Church Hildesheim.jpg, Heinz-Josef Lücking, Wikimedia Commons, CC BY-SA 3.0 Germany. Městská stránka, global discovery scope."
     }
   ],
   "version": 1484
