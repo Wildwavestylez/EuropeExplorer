@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-iserlohn",
+      "name": "Iserlohn",
+      "route": "/places/germany/iserlohn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3743,
+        "lon": 7.6973
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Iserlohn",
+        "de": "Iserlohn",
+        "en": "Iserlohn",
+        "es": "Iserlohn",
+        "fr": "Iserlohn",
+        "it": "Iserlohn",
+        "nl": "Iserlohn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-luedenscheid",
       "name": "Lüdenscheid",
       "route": "/places/germany/luedenscheid",
@@ -282,6 +313,37 @@
         "fr": "Münster",
         "it": "Münster",
         "nl": "Münster"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-olpe",
+      "name": "Olpe",
+      "route": "/places/germany/olpe",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0292,
+        "lon": 7.8449
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olpe",
+        "de": "Olpe",
+        "en": "Olpe",
+        "es": "Olpe",
+        "fr": "Olpe",
+        "it": "Olpe",
+        "nl": "Olpe"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
