@@ -1,5 +1,5 @@
 {
-  "registry_version": 1484,
+  "registry_version": 1485,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73298,6 +73298,54 @@
         "https://commons.wikimedia.org/wiki/File:Schwarzer_See,_2,_Berenbostel,_Garbsen,_Region_Hannover.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace v Region Hannover západně od Hannoveru; 13 Stadtteile, dnešní územní celek vznikl 1974, městská práva 1968. Berenbostel má dlouhou historii cihelen a jílových lomů; jejich bývalé těžební jámy Schwarzer See a Berenbosteler See jsou dnes rekreační zelené plochy. Další charakteristická místa: Stadtpark Garbsen, Mittellandkanal, moderní Garbsen-Mitte a historické vesnické části. Reprezentativní mapový bod: Schwarzer See/Stadtpark, 52.425,9.598 zoom 15. Hero fotografie: Schwarzer See, 2, Berenbostel, Garbsen, Region Hannover.jpg, GeorgDerReisende, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Garbsen, Visit Hannover, Hannover.de, Wikimedia Commons. Samostatná globální městská destinace, nikoli child page Hannoveru."
+    },
+    {
+      "id": "de-diepholz",
+      "name": "Diepholz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/diepholz",
+      "source_file": "seo-pages/places/germany/diepholz.js",
+      "coordinates": {
+        "lat": 52.604,
+        "lon": 8.372
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Diepholz",
+        "de": "Diepholz",
+        "en": "Diepholz",
+        "es": "Diepholz",
+        "fr": "Diepholz",
+        "it": "Diepholz",
+        "nl": "Diepholz"
+      },
+      "aliases": [
+        "Diepholz, Lower Saxony",
+        "Diepholz, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-diepholz.de/",
+        "https://duemmer.de/region-entdecken/entdeckerorte/",
+        "https://www.mvnb.de/museumssuche/detail/schlossturm-museum-diepholz",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Diepholz_WNW_(2024).jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Diepholz, historische Stadt mit Wasserschloss aus dem 12. Jahrhundert, Schlossturm, Schlossinsel, Rosengarten, Schlossmuseum und Stelenpfad. Stadtzentrum bei 52.6040, 8.3720; Karte zoom 15. Die Umgebung ist geprägt von Hunte und Lohne, Moorlandschaften, Diepholzer Moorniederung und DümmerWeserLand. Hero-Foto: Schloss Diepholz WNW (2024).jpg, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Diepholz, DümmerWeserLand, Museumsverband Niedersachsen-Bremen, Wikimedia Commons."
     }
   ],
   "version": 1483
