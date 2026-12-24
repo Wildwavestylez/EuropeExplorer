@@ -11,12 +11,14 @@ const pages = !requested || requested.includes('*')
   ? CURRENT_DESTINATION_PAGES
   : CURRENT_DESTINATION_PAGES.filter(page => requested.includes(page.slug))
 
-if (requested && !requested.includes('*') && pages.length !== requested.length) {
-  const found = new Set(pages.map(page => page.slug))
+if (requested && !requested.includes('*')) {
+  const found = new Set(CURRENT_DESTINATION_PAGES.map(page => page.slug))
   const missing = requested.filter(slug => !found.has(slug))
-  test('requested destination contract slugs exist in the shared registry', () => {
-    assert.deepEqual(missing, [], 'No shared destination contract entry for: ' + missing.join(', '))
-  })
+  if (missing.length) {
+    test('requested destination contract slugs exist in the shared registry', () => {
+      assert.deepEqual(missing, [], 'No shared destination contract entry for: ' + missing.join(', '))
+    })
+  }
 }
 
 function shouldRunCitySpecific(slug) {
