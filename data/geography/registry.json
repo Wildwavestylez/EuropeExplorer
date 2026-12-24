@@ -1,5 +1,5 @@
 {
-  "registry_version": 1487,
+  "registry_version": 1488,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73532,6 +73532,59 @@
         "https://www.niedersachsen-tourism.com/experience-discover/cultural-experiences/unesco-world-heritage-site-in-niedersachsen"
       ],
       "editorial_notes": "Kreisstadt Landkreis Hildesheim, historické město UNESCO s katedrálou sv. Marie a kostelem sv. Michala, ottonskou a románskou architekturou, Bernwardovými bronzovými dveřmi, tisíciletou růží, hrázděným historickým náměstím a významnými muzei. Reprezentativní mapový bod 52.1529,9.9431 zoom 16. Hero fotografie St Michaels Church Hildesheim.jpg, Heinz-Josef Lücking, Wikimedia Commons, CC BY-SA 3.0 Germany. Městská stránka, global discovery scope."
+    },
+    {
+      "id": "de-alfeld-leine",
+      "name": "Alfeld (Leine)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/alfeld-leine",
+      "source_file": "seo-pages/places/germany/alfeld-leine.js",
+      "coordinates": {
+        "lat": 51.9857,
+        "lon": 9.8194
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alfeld (Leine)",
+        "de": "Alfeld (Leine)",
+        "en": "Alfeld (Leine)",
+        "es": "Alfeld (Leine)",
+        "fr": "Alfeld (Leine)",
+        "it": "Alfeld (Leine)",
+        "nl": "Alfeld (Leine)"
+      },
+      "aliases": [
+        "Alfeld",
+        "Alfeld an der Leine",
+        "Stadt Alfeld (Leine)",
+        "Alfeld Niedersachsen"
+      ],
+      "sources": [
+        "https://www.alfeld.de/kultur-tourismus/alfeld-entdecken/gebaeude-spannende-orte/stadtmodell",
+        "https://www.alfeld.de/kultur-tourismus/sehenswuerdigkeiten/altstadt-historisch",
+        "https://www.alfeld.de/kultur-tourismus/alfeld-entdecken/gebaeude-spannende-orte/rathaus",
+        "https://www.alfeld.de/kultur-tourismus/alfeld-entdecken/gebaeude-spannende-orte/st-nicolai",
+        "https://www.unesco.de/staette/fagus-werk-in-alfeld/",
+        "https://whc.unesco.org/en/list/1368/",
+        "https://commons.wikimedia.org/wiki/File:Fagus-Werke-03.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Alfeld (Leine), město v Landkreis Hildesheim v Dolním Sasku, na řece Leine. První písemná zmínka 1205, městská práva kolem 1258; historické tržiště a půdorys středověkého města, radnice přestavěná 1584–1586 ve stylu Weserrenaissance, gotický kostel St. Nicolai (zmínka 1205; původně románská bazilika, veřejné vyhlášení reformace 1542). Fagus-Werk navržené Walterem Gropiem a Adolfem Meyerem od 1911, významná moderní průmyslová architektura, UNESCO od 2011; stále v provozu. Souřadnice reprezentativního centra 51.9857, 9.8194, map zoom 16. Hero fotografie Fagus-Werke-03.jpg, autor Traveler100, GFDL 1.2 nebo novější. Zdroje: město Alfeld, Deutsche UNESCO-Kommission, UNESCO World Heritage Centre a Wikimedia Commons."
     }
   ],
   "version": 1484
