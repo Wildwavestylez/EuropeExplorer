@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-arnsberg",
+      "name": "Arnsberg",
+      "route": "/places/germany/arnsberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3967,
+        "lon": 8.0647
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Arnsberg",
+        "de": "Arnsberg",
+        "en": "Arnsberg",
+        "es": "Arnsberg",
+        "fr": "Arnsberg",
+        "it": "Arnsberg",
+        "nl": "Arnsberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-delbrueck",
       "name": "Delbrück",
       "route": "/places/germany/delbrueck",
@@ -158,6 +189,37 @@
         "fr": "Korbach",
         "it": "Korbach",
         "nl": "Korbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-meschede",
+      "name": "Meschede",
+      "route": "/places/germany/meschede",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3502,
+        "lon": 8.283
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Meschede",
+        "de": "Meschede",
+        "en": "Meschede",
+        "es": "Meschede",
+        "fr": "Meschede",
+        "it": "Meschede",
+        "nl": "Meschede"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
