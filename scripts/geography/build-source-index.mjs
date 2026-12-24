@@ -28,7 +28,7 @@ export function buildSourceIndex(registry) {
         .filter(candidate => candidate.id !== source.id && candidate.supported_languages.includes(locale))
         .map(candidate => ({
           id: candidate.id,
-          distance: haversineKm(source.coordinates, candidate.coordinates)
+          distance: Number(haversineKm(source.coordinates, candidate.coordinates).toFixed(12))
         }))
         .sort((a, b) => a.distance - b.distance || a.id.localeCompare(b.id));
       thresholds[locale] = distances.length >= 8 ? distances[7].distance : null;
