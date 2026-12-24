@@ -70,6 +70,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-friesoythe",
+      "name": "Friesoythe",
+      "route": "/places/germany/friesoythe",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.02,
+        "lon": 7.855
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Friesoythe",
+        "de": "Friesoythe",
+        "en": "Friesoythe",
+        "es": "Friesoythe",
+        "fr": "Friesoythe",
+        "it": "Friesoythe",
+        "nl": "Friesoythe"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-leer",
+      "name": "Leer",
+      "route": "/places/germany/leer",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.2312,
+        "lon": 7.4613
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leer (Ostfriesland)",
+        "de": "Leer (Ostfriesland)",
+        "en": "Leer (East Frisia)",
+        "es": "Leer (Frisia Oriental)",
+        "fr": "Leer (Frise orientale)",
+        "it": "Leer (Frisia orientale)",
+        "nl": "Leer (Oost-Friesland)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-norden",
       "name": "Norden",
       "route": "/places/germany/norden",
