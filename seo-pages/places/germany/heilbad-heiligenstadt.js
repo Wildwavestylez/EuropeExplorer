@@ -6,7 +6,7 @@ const DESTINATION_ID='de-heilbad-heiligenstadt'
 const CENTER={lat:'51.3789',lon:'10.1378',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Heilbad_Heiligenstadt_Denkmalensemble_Marktplatz_8.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Heilbad_Heiligenstadt_Denkmalensemble_Marktplatz_8.jpg',author:'NoRud',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
-const REGION_PATH='/places/germany/thuringia'
+const REGION_PATH='/places/germany/thueringen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
