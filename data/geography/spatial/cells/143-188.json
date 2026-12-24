@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-varel",
+      "name": "Varel",
+      "route": "/places/germany/varel",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.3969,
+        "lon": 8.1362
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Varel",
+        "de": "Varel",
+        "en": "Varel",
+        "es": "Varel",
+        "fr": "Varel",
+        "it": "Varel",
+        "nl": "Varel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

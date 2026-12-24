@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-bentheim",
+      "name": "Bad Bentheim",
+      "route": "/places/germany/bad-bentheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.3025,
+        "lon": 7.157
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Bentheim",
+        "de": "Bad Bentheim",
+        "en": "Bad Bentheim",
+        "es": "Bad Bentheim",
+        "fr": "Bad Bentheim",
+        "it": "Bad Bentheim",
+        "nl": "Bad Bentheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-meppen",
       "name": "Meppen",
       "route": "/places/germany/meppen",
@@ -34,6 +65,37 @@
         "fr": "Meppen",
         "it": "Meppen",
         "nl": "Meppen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-nordhorn",
+      "name": "Nordhorn",
+      "route": "/places/germany/nordhorn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.4319,
+        "lon": 7.0678
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nordhorn",
+        "de": "Nordhorn",
+        "en": "Nordhorn",
+        "es": "Nordhorn",
+        "fr": "Nordhorn",
+        "it": "Nordhorn",
+        "nl": "Nordhorn"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

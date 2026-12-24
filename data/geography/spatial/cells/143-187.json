@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-jever",
+      "name": "Jever",
+      "route": "/places/germany/jever",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.5742,
+        "lon": 7.9003
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jever",
+        "de": "Jever",
+        "en": "Jever",
+        "es": "Jever",
+        "fr": "Jever",
+        "it": "Jever",
+        "nl": "Jever"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-leer",
       "name": "Leer",
       "route": "/places/germany/leer",
