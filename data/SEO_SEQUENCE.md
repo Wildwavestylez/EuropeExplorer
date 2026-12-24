@@ -2003,7 +2003,7 @@ První společně potvrzené destinace v pořadí výroby:
 1994. Höxter – Kreisstadt Kreis Höxter, historické město na Weseru s hrázděným centrem, klášterem Corvey UNESCO a říční krajinou — HOTOVO
 1995. Bad Driburg – významné další město Kreis Höxter, lázeňské centrum s termálními prameny, historickým parkem a sklářskou tradicí — HOTOVO
 1996. Detmold – Kreisstadt Kreis Lippe a sídlo Bezirksregierung Detmold, historické rezidenční město s renesančním zámkem, skanzenem a blízkostí Hermannsdenkmalu — HOTOVO
-1997. Lemgo – největší další město Kreis Lippe, zachovalé hanzovní město s hrázděnými domy, renesančními stavbami a historickou radnicí
+1997. Lemgo – největší další město Kreis Lippe, zachovalé hanzovní město s hrázděnými domy, renesančními stavbami a historickou radnicí — HOTOVO
 1998. Minden – Kreisstadt Kreis Minden-Lübbecke, historické město na Weseru s monumentálním vodním křižovatkovým dílem, dómem a starým centrem
 1999. Bad Oeynhausen – největší další město Kreis Minden-Lübbecke, známé lázeňstvím, termálními prameny, Kurparkem a architekturou lázeňské čtvrti
 2000. Paderborn – Kreisstadt Kreis Paderborn, historické univerzitní město s dómem, prameny řeky Pader, císařským palácem a významným kulturním dědictvím
