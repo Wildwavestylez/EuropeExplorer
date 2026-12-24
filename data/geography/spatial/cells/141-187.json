@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-marl",
+      "name": "Marl",
+      "route": "/places/germany/marl",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.6565,
+        "lon": 7.0907
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marl",
+        "de": "Marl",
+        "en": "Marl",
+        "es": "Marl",
+        "fr": "Marl",
+        "it": "Marl",
+        "nl": "Marl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-recklinghausen",
       "name": "Recklinghausen",
       "route": "/places/germany/recklinghausen",

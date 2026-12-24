@@ -1,0 +1,42 @@
+{
+  "cell_id": "142-187",
+  "bounds": {
+    "minLat": 52,
+    "maxLat": 53,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "de-steinfurt",
+      "name": "Steinfurt",
+      "route": "/places/germany/steinfurt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.1508,
+        "lon": 7.3369
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Steinfurt",
+        "de": "Steinfurt",
+        "en": "Steinfurt",
+        "es": "Steinfurt",
+        "fr": "Steinfurt",
+        "it": "Steinfurt",
+        "nl": "Steinfurt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
