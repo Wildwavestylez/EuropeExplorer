@@ -1,5 +1,5 @@
 {
-  "registry_version": 1479,
+  "registry_version": 1480,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72949,7 +72949,57 @@
         "https://commons.wikimedia.org/wiki/File:Bergbaumuseum_Bochum_Förderturm.jpg"
       ],
       "editorial_notes": "Samostatné město (kreisfreie Stadt) v Regierungsbezirk Arnsberg, významné centrum Porúří. Městská práva 1321; těžba uhlí a ocelářství zásadně formovaly město v 19.–20. století. Deutsches Bergbau-Museum založeno 1930; muzeum a návštěvnický důl, 71,4m těžní věž původně z dolu Germania v Dortmundu, přemístěná do Bochumi 1973. Jahrhunderthalle původně energetická hala Bochumer Verein z počátku 20. století, nyní kulturní centrum a dějiště Ruhrtriennale. Ruhr-Universität Bochum reprezentuje proměnu ve vědecké a univerzitní město. Mapa: historické centrum a Bergbaumuseum 51.4818,7.2162, zoom 16. Hero fotografie Förderturm Bergbaumuseum Bochum.jpg, Johannes Reimer, CC BY-SA 4.0, ověřeno na Wikimedia Commons. Sources Stadt Bochum, Bochum Tourismus, Deutsches Bergbau-Museum, Wikimedia Commons."
+    },
+    {
+      "id": "de-dortmund",
+      "name": "Dortmund",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dortmund",
+      "source_file": "seo-pages/places/germany/dortmund.js",
+      "coordinates": {
+        "lat": 51.5136,
+        "lon": 7.4653
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dortmund",
+        "de": "Dortmund",
+        "en": "Dortmund",
+        "es": "Dortmund",
+        "fr": "Dortmund",
+        "it": "Dortmund",
+        "nl": "Dortmund"
+      },
+      "aliases": [
+        "Dortmund, Germany",
+        "Dortmund, Nordrhein-Westfalen",
+        "Dortmund, Ruhrgebiet"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "sources": [
+        "https://www.dortmund.de/dortmund-erleben/",
+        "https://www.dortmund.de/dortmund-erleben/fussball-und-fankultur/",
+        "https://www.germany.travel/en/cities-culture/dortmund.html",
+        "https://commons.wikimedia.org/wiki/File:Dortmund_-_Dortmunder_U.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt), největší město Regierungsbezirk Arnsberg a významné centrum Porúří. Průmyslovou identitu formovaly těžba uhlí, ocelářství a pivovarnictví. Dortmunder U, dokončené 1927 jako kvasný a skladovací objekt Union-Brauerei, je od 2010 kulturním centrem; Zeche Zollern a Kokerei Hansa uchovávají industriální dědictví. Dortmund je domovem Borussie Dortmund, klub vznikl u Borsigplatz; Signal Iduna Park je proslulý jižní tribunou „Gelbe Wand“. Zelená místa zahrnují Westfalenpark s 208m Florianturm, Rombergpark a PHOENIX See na bývalém ocelářském areálu. Mapa: centrum Dortmunder U 51.5136,7.4653 zoom 16. Hero fotografie Dortmund - Dortmunder U.jpg, Fred Romero, CC BY 2.0, licenční stránka Wikimedia Commons ověřena. Zdroje: Stadt Dortmund, Germany Travel, Wikimedia Commons."
     }
   ],
-  "version": 1448
+  "version": 1449
 }
