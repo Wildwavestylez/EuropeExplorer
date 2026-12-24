@@ -1,5 +1,5 @@
 {
-  "registry_version": 1496,
+  "registry_version": 1497,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -39434,6 +39434,58 @@
         "https://commons.wikimedia.org/wiki/File:Augsburger_Rathausplatz.jpg"
       ],
       "editorial_notes": "Významné samostatné statutární město a historické centrum bavorského Švábska. Římská Augusta Vindelicorum vznikla kolem roku 15 př. n. l. na strategickém místě mezi Lechem a Wertachem. Augsburg byl středověkým obchodním městem a v 15.–16. století finančním centrem Fuggerů. Fuggerei založena Jakobem Fuggerem roku 1521; dodnes fungující sociální sídliště. Renesanční radnice Eliase Holla postavena 1615–1620, Zlatý sál dokončen 1624. Vodohospodářský systém s kanály, věžemi, kašnami a vodními elektrárnami vznikal po staletí; UNESCO 2019. Reprezentativní mapový bod Rathausplatz 48.3686,10.8970, zoom 16. Hero fotografie Augsburger Rathausplatz.jpg, Vitold Muratov, Wikimedia Commons, CC BY-SA 3.0. Zdroje Stadt Augsburg, Regio Augsburg Tourismus, UNESCO a Wikimedia Commons."
+    },
+    {
+      "id": "de-aurich",
+      "name": "Aurich",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/aurich",
+      "source_file": "seo-pages/places/germany/aurich.js",
+      "coordinates": {
+        "lat": 53.4698,
+        "lon": 7.482
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aurich",
+        "de": "Aurich",
+        "en": "Aurich",
+        "es": "Aurich",
+        "fr": "Aurich",
+        "it": "Aurich",
+        "nl": "Aurich"
+      },
+      "aliases": [
+        "Aurich",
+        "Stadt Aurich",
+        "Aurich, Ostfriesland",
+        "Aurich, Niedersachsen",
+        "Aurich, Germany"
+      ],
+      "sources": [
+        "https://www.aurich.de/stadtinformationen/stadtgeschichte",
+        "https://www.aurich.de/kultur-freizeit/kulturmeile/1-lambertikirche.html",
+        "https://www.aurich-tourismus.de/heimliche-hauptstadt-ostfrieslands/auricher-geschichte",
+        "https://www.aurich-tourismus.de/veranstaltungen-und-kultur/sehenswertes/lambertshof-und-lambertikirche",
+        "https://commons.wikimedia.org/wiki/File:Auricherschloss.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, okresní město Aurich a tradiční správní/politické centrum Ostfrieslandu v Dolním Sasku. Archeologické nálezy v centru dokládají osídlení už v 9. století; kostel sv. Lamberta založen kolem 1200, první zmínka o Aurechove v Brokmerbriefu (1276–1345). Cirksenové vytvořili rezidenční sídlo a roku 1561 přesunuli dvůr z Emdenu do Aurichu, čímž se stalo hlavním městem Východního Fríska. Lambertiturm – výrazná samostatná zvonice, jádro pozdní 13. století, dnešní tvar 17. století; Lambertikirche klasicistní stavba 1833–35 s pozdně gotickým antverpským oltářem (1505–15) a kazatelnou z 1692. Zámek a Marstall, historické náměstí a pěší centrum; renovace pěší zóny 2024. Mapový bod historického centra/Schlossplatz 53.4698,7.4820, zoom 16. Hero foto Auricherschloss.jpg, Pixelfehler, Wikimedia Commons, GFDL 1.2+. Zdroje: https://www.aurich.de/stadtinformationen/stadtgeschichte ; https://www.aurich.de/kultur-freizeit/kulturmeile/1-lambertikirche.html ; https://www.aurich-tourismus.de/heimliche-hauptstadt-ostfrieslands/auricher-geschichte ; https://www.aurich-tourismus.de/veranstaltungen-und-kultur/sehenswertes/lambertshof-und-lambertikirche ; https://commons.wikimedia.org/wiki/File:Auricherschloss.jpg"
     },
     {
       "id": "de-bad-bergzabern",
