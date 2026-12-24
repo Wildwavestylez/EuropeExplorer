@@ -1,5 +1,5 @@
 {
-  "registry_version": 1481,
+  "registry_version": 1482,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73100,7 +73100,57 @@
         "https://commons.wikimedia.org/wiki/File:Mauerstrasse_L%C3%BCnen.jpeg"
       ],
       "editorial_notes": "Stadt im Kreis Unna, Nordrhein-Westfalen, an der Lippe zwischen Ruhrgebiet und Münsterland. Mittelalterliche Handelswege und Hansebezug prägten die Stadt. Altes Quartier mit Fachwerk und engen Gassen; St.-Georg-Kirche von 1366 gilt als ältestes steinernes Bauwerk und besitzt spätgotischen Flügelaltar. Neogotische St.-Marien-Kirche mit altem Mariengnadenbild. Bronze-Ochsenzug erinnert an historischen Dänischen Ochsenweg; Persiluhr ist lokales Wahrzeichen und Treffpunkt. Bergbau und Industrie prägten Region. Seepark mit Horstmarer See, Strand und Naturschutzbereich; Preußenhafen und Lippe als Wasser-/Industriekontext. Map center historisches Zentrum 51.6167,7.5167 zoom 16. Hero image Mauerstrasse Lünen.jpeg, Riessdo from Dortmund-Husen, CC BY 2.0; Wikimedia license reviewed and confirmed. Sources Stadt Lünen official tourism, city sights and activity pages, Wikimedia Commons."
+    },
+    {
+      "id": "de-hamm",
+      "name": "Hamm",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hamm",
+      "source_file": "seo-pages/places/germany/hamm.js",
+      "coordinates": {
+        "lat": 51.6803,
+        "lon": 7.8209
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hamm",
+        "de": "Hamm",
+        "en": "Hamm",
+        "es": "Hamm",
+        "fr": "Hamm",
+        "it": "Hamm",
+        "nl": "Hamm"
+      },
+      "aliases": [
+        "Hamm, Germany",
+        "Hamm, North Rhine-Westphalia"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "sources": [
+        "https://www.hamm.de/sehenswuerdigkeiten",
+        "https://www.hamm.de/sehenswuerdigkeiten/kirchen/pauluskirche",
+        "https://www.hamm.de/freizeit-in-hamm/freizeit-sport/maximilianpark",
+        "https://www.hamm.de/sehenswuerdigkeiten/industriedenkmäler/hauptbahnhof",
+        "https://commons.wikimedia.org/wiki/File:Glaselefant_Hamm.jpg"
+      ],
+      "editorial_notes": "Hamm in Nordrhein-Westfalen, gegründet 1226 durch Graf Adolf von der Mark und Hansemitglied ab 1469. Marktplatz und Pauluskirche prägen die Altstadt. Erster Bahnhof 1847, später bedeutender Eisenbahnknoten. Maximilianpark auf ehemaliger Zeche mit Glaselefant, 35 m hohe begehbare Skulptur aus Kohlenwäsche zur Landesgartenschau 1984. Weitere Sehenswürdigkeiten: Wasserschloss Oberwerries, Sri Kamadchi Ampal Tempel in Uentrop, Kurpark mit Gradierwerk und Lippeauen. Zentrum 51.6803,7.8209 zoom 16. Foto Glaselefant_Hamm.jpg, Flo2608, Wikimedia Commons CC0. Quellen: Stadt Hamm official attractions, Pauluskirche, Maximilianpark, Hauptbahnhof, Oberwerries; Wikimedia Commons."
     }
   ],
-  "version": 1449
+  "version": 1482
 }
