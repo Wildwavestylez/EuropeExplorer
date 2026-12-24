@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-delbrueck",
+      "name": "Delbrück",
+      "route": "/places/germany/delbrueck",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7644,
+        "lon": 8.5621
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Delbrück",
+        "de": "Delbrück",
+        "en": "Delbrück",
+        "es": "Delbrück",
+        "fr": "Delbrück",
+        "it": "Delbrück",
+        "nl": "Delbrück"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-detmold",
       "name": "Detmold",
       "route": "/places/germany/detmold",
