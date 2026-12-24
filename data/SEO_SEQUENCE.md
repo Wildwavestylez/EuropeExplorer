@@ -2049,8 +2049,8 @@ První společně potvrzené destinace v pořadí výroby:
 2040. Bad Harzburg — HOTOVO
 2041. Göttingen – Kreisstadt Landkreis Göttingen a významné univerzitní město se středověkým starým centrem, historickou univerzitou, vědeckými institucemi a kulturní tradicí — HOTOVO
 2042. Hann. Münden – jedno z největších měst Landkreis Göttingen, malebné historické město na soutoku Werra a Fulda, kde vzniká Weser, s hrázděným centrem a říční krajinou — HOTOVO
-2043. Helmstedt – Kreisstadt Landkreis Helmstedt, historické univerzitní město s renesančními stavbami, klášterem Marienberg, starým centrem a dědictvím někdejší vnitroněmecké hranice — stránka vytvořena, čeká na CI
-2044. Königslutter am Elm – významné město Landkreis Helmstedt s románským dómem císaře Lothara, historickým centrem a polohou u lesnatého pohoří Elm — stránka vytvořena, čeká na CI
+2043. Helmstedt – Kreisstadt Landkreis Helmstedt, historické univerzitní město s renesančními stavbami, klášterem Marienberg, starým centrem a dědictvím někdejší vnitroněmecké hranice — HOTOVO
+2044. Königslutter am Elm – významné město Landkreis Helmstedt s románským dómem císaře Lothara, historickým centrem a polohou u lesnatého pohoří Elm — HOTOVO
 2045. Northeim – Kreisstadt Landkreis Northeim, historické město s hrázděným starým centrem, městskými hradbami, kostely a polohou v jižním Dolním Sasku
 2046. Einbeck – významné město Landkreis Northeim, zachovalé hrázděné historické centrum známé pivovarnickou tradicí, muzeem PS Speicher a kulturním dědictvím
 2047. Peine – Kreisstadt Landkreis Peine, historické město s tržištěm, kostelem sv. Jakuba, zámkem a průmyslovou tradicí v oblasti mezi Hannoverem a Braunschweigem
