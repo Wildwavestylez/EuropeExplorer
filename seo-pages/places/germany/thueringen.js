@@ -1,6 +1,8 @@
 import regionRegistry from '../../../data/geography/regions.json' with { type: 'json' }
 import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
 
+const SUPPORTED=['cs','de','en','es','fr','it','nl']
+const REGION=regionRegistry.regions?.find(r=>r.id==='de-thueringen')||regionRegistry.find?.(r=>r.id==='de-thueringen')||null
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/thueringen'
 const REGION_ID='de-thueringen'
