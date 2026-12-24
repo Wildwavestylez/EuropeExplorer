@@ -2120,10 +2120,10 @@ První společně potvrzené destinace v pořadí výroby:
 2110. Plauen – Kreisstadt Vogtlandkreis, historické město známé textilní a krajkářskou tradicí, starým centrem, radnicí a kulturním dědictvím Vogtlandu — HOTOVO
 2111. Auerbach/Vogtl. – významné město Vogtlandkreis s historickým centrem, věžemi, tradiční vogtlandskou architekturou a polohou v kopcovité krajině — HOTOVO
 2112. Zwickau – Kreisstadt Landkreis Zwickau, historické město s dómem sv. Marie, automobilovou tradicí, Robertem Schumannem a významným průmyslovým dědictvím — HOTOVO
-2113. Glauchau – jedno z největších měst Landkreis Zwickau, historické město s rozsáhlým renesančním zámkem, starým centrem a průmyslovou tradicí
-2114. Bautzen – Kreisstadt Landkreis Bautzen, historické město Horní Lužice s věžemi, středověkým centrem, lužickosrbským kulturním dědictvím a opevněním
-2115. Hoyerswerda – jedno z největších měst Landkreis Bautzen, historické město s barokním zámkem, starým centrem a moderními částmi spojenými s těžbou a rekultivací Lužické jezerní krajiny
-2116. Görlitz – Kreisstadt Landkreis Görlitz, mimořádně zachovalé historické město s gotickou, renesanční a barokní architekturou na hranici s Polskem
+2113. Glauchau – jedno z největších měst Landkreis Zwickau, historické město s rozsáhlým renesančním zámkem, starým centrem a průmyslovou tradicí — HOTOVO
+2114. Bautzen – Kreisstadt Landkreis Bautzen, historické město Horní Lužice s věžemi, středověkým centrem, lužickosrbským kulturním dědictvím a opevněním — HOTOVO
+2115. Hoyerswerda – jedno z největších měst Landkreis Bautzen, historické město s barokním zámkem, starým centrem a moderními částmi spojenými s těžbou a rekultivací Lužické jezerní krajiny — HOTOVO
+2116. Görlitz – Kreisstadt Landkreis Görlitz, mimořádně zachovalé historické město s gotickou, renesanční a barokní architekturou na hranici s Polskem — HOTOVO
 2117. Zittau – významné město Landkreis Görlitz, historické centrum u trojmezí Německa, Polska a Česka s kostely, muzei a přístupem do Žitavských hor
 2118. Meißen – Kreisstadt Landkreis Meißen, historické město na Labi proslulé Albrechtsburgem, dómem a tradicí míšeňského porcelánu
 2119. Radebeul – jedno z největších měst Landkreis Meißen, vinařské a kulturní město s vilovou architekturou, vinicemi a muzeem Karla Maye
