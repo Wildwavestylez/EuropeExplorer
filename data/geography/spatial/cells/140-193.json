@@ -409,6 +409,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-annaberg-buchholz",
+      "name": "Annaberg-Buchholz",
+      "route": "/places/germany/annaberg-buchholz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.57865,
+        "lon": 13.00525
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Annaberg-Buchholz",
+        "de": "Annaberg-Buchholz",
+        "en": "Annaberg-Buchholz",
+        "es": "Annaberg-Buchholz",
+        "fr": "Annaberg-Buchholz",
+        "it": "Annaberg-Buchholz",
+        "nl": "Annaberg-Buchholz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
