@@ -2045,7 +2045,7 @@ První společně potvrzené destinace v pořadí výroby:
 2036. Rinteln — HOTOVO
 2037. Gifhorn – Kreisstadt Landkreis Gifhorn, historické správní centrum na soutoku řek Ise a Aller s hrázděným starým městem, vodním zámkem a muzeem větrných mlýnů — HOTOVO
 2038. Wittingen – jedno z největších měst Landkreis Gifhorn, historické městečko v jižní Heide s kostelem sv. Štěpána, tradičním centrem a venkovskou krajinou — HOTOVO
-2039. Goslar – Kreisstadt Landkreis Goslar, historické císařské město UNESCO na úpatí Harzu s císařským palácem, hrázděným centrem, doly Rammelsberg a středověkým dědictvím
+2039. Goslar – Kreisstadt Landkreis Goslar, historické císařské město UNESCO na úpatí Harzu s císařským palácem, hrázděným centrem, doly Rammelsberg a středověkým dědictvím — HOTOVO
 2040. Bad Harzburg – významné lázeňské město Landkreis Goslar na severním okraji Harzu, známé termálními lázněmi, lanovkou na Burgberg, přírodními stezkami a horskou krajinou
 2041. Göttingen – Kreisstadt Landkreis Göttingen a významné univerzitní město se středověkým starým centrem, historickou univerzitou, vědeckými institucemi a kulturní tradicí
 2042. Hann. Münden – jedno z největších měst Landkreis Göttingen, malebné historické město na soutoku Werra a Fulda, kde vzniká Weser, s hrázděným centrem a říční krajinou
