@@ -1,5 +1,5 @@
 {
-  "registry_version": 1458,
+  "registry_version": 1459,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71564,6 +71564,60 @@
       "created_from": "SEO_SEQUENCE.md item 1987; seven-language city landing page",
       "editorial_summary": "Bottrop in the Ruhr: a city shaped by coal mining and industrial growth, now known for the Tetraeder viewpoint on Beckstraße spoil heap, the Haniel landscape art, green recreation routes and Movie Park Germany."
     }
+    ,
+{
+      "id": "de-gelsenkirchen",
+      "name": "Gelsenkirchen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gelsenkirchen",
+      "source_file": "seo-pages/places/germany/gelsenkirchen.js",
+      "coordinates": {
+        "lat": 51.5278,
+        "lon": 7.0305
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gelsenkirchen",
+        "de": "Gelsenkirchen",
+        "en": "Gelsenkirchen",
+        "es": "Gelsenkirchen",
+        "fr": "Gelsenkirchen",
+        "it": "Gelsenkirchen",
+        "nl": "Gelsenkirchen"
+      },
+      "aliases": [
+        "Gelsenkirchen",
+        "Gelsenkirchen, Nordrhein-Westfalen",
+        "Gelsenkirchen, North Rhine-Westphalia",
+        "Gelsenkirchen, Germany"
+      ],
+      "sources": [
+        "https://www.gelsenkirchen.de/de/Freizeit/Ausfluege_und_Sehenswuerdigkeiten/Parks_und_Halden/Nordsternpark.aspx",
+        "https://visit.gelsenkirchen.de/de/Sehensw%C3%BCrdigkeiten/Highlights.aspx",
+        "https://www.gelsenkirchen.de/de/freizeit/ausfluege_und_sehenswuerdigkeiten/",
+        "https://www.gelsenkirchen.de/de/freizeit/ausfluege_und_sehenswuerdigkeiten/nordsternpark/kunst_und_kultur/index.aspx",
+        "https://commons.wikimedia.org/wiki/File:2045_Nordstern_park.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v severním Porúří, jehož identitu formovala těžba uhlí a průmysl 19. a 20. století. Zeche Nordstern byla uzavřena 1993; její areál se proměnil v Nordsternpark pro Bundesgartenschau 1997. Park zachovává původní průmyslové stavby, propojuje Emscher a Rhein-Herne-Kanal, nabízí amfiteátr a Nordsternturm s Herkulovou sochou Markuse Lüpertze. Další výrazná témata: fotbalová tradice FC Schalke 04, architektura Musiktheater im Revier (otevřeno 1959), renesanční Schloss Horst a ZOOM Erlebniswelt. Reprezentativní mapový bod: Nordsternpark/Nordsternplatz, 51.5278,7.0305, zoom 16. Hero fotografie: 2045 Nordstern park.jpg, Spyrosdrakopoulos, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Gelsenkirchen – Nordsternpark, Visit Gelsenkirchen highlights, městský turistický portál a Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1988; seven-language city landing page",
+      "editorial_summary": "Gelsenkirchen in the Ruhr: a city shaped by coal mining, now reimagining its industrial heritage in Nordsternpark while keeping its football, architecture and cultural identity."
+    }
   ],
-  "version": 1443
+  "version": 1444
 }
