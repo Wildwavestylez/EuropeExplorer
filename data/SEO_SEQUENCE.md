@@ -2102,13 +2102,13 @@ První společně potvrzené destinace v pořadí výroby:
 2093. Melle – jedno z největších měst Landkreis Osnabrück, regionální centrum s historickými místními částmi, kostely, muzei a krajinou Osnabrücker Land — HOTOVO
 2094. Vechta – Kreisstadt Landkreis Vechta, univerzitní a regionální centrum Oldenburger Münsterland s historickým jádrem, muzei a tradicí chovu koní — HOTOVO
 2095. Lohne (Oldenburg) – významné město Landkreis Vechta, průmyslové a regionální centrum s historickými čtvrtěmi, muzei a kulturní tradicí jižního Oldenburger Münsterland — HOTOVO
-2096. Brake (Unterweser) – Kreisstadt Landkreis Wesermarsch, historické přístavní město na Weseru s námořním muzeem, promenádou a tradicí námořní dopravy
+2096. Brake (Unterweser) – Kreisstadt Landkreis Wesermarsch, historické přístavní město na Weseru s námořním muzeem, promenádou a tradicí námořní dopravy — HOTOVO
 2097. Nordenham – jedno z největších měst Landkreis Wesermarsch, průmyslové a přístavní centrum u ústí Weseru s námořní historií, pobřežní krajinou a blízkostí Waddenského moře — HOTOVO
-2098. Wittmund – Kreisstadt Landkreis Wittmund, historické město ve východním Frísku s tradičním centrem, muzei a polohou mezi pobřežím a frískou venkovskou krajinou
-2099. Esens – významné město Landkreis Wittmund, historické fríské centrum s tržištěm, kostelem sv. Magnuse a přístupem k pobřeží Severního moře a ostrovu Langeoog
-2100. Delmenhorst – samostatné město (kreisfreie Stadt) v Niedersachsen, průmyslové a kulturní centrum s městským parkem, muzei a historickým dědictvím textilní výroby
+2098. Wittmund – Kreisstadt Landkreis Wittmund, historické město ve východním Frísku s tradičním centrem, muzei a polohou mezi pobřežím a frískou venkovskou krajinou — HOTOVO
+2099. Esens – významné město Landkreis Wittmund, historické fríské centrum s tržištěm, kostelem sv. Magnuse a přístupem k pobřeží Severního moře a ostrovu Langeoog — HOTOVO
+2100. Delmenhorst – samostatné město (kreisfreie Stadt) v Niedersachsen, průmyslové a kulturní centrum s městským parkem, muzei a historickým dědictvím textilní výroby — HOTOVO
 2101. Emden – samostatné město (kreisfreie Stadt) ve východním Frísku, významný přístav s uměleckou galerií, námořním muzeem, historickým centrem a kanály — HOTOVO
-2102. Oldenburg – samostatné město (kreisfreie Stadt) a významné kulturní i univerzitní centrum s bývalým vévodským zámkem, historickým centrem, muzei a rozsáhlými parky
+2102. Oldenburg – samostatné město (kreisfreie Stadt) a významné kulturní i univerzitní centrum s bývalým vévodským zámkem, historickým centrem, muzei a rozsáhlými parky — HOTOVO
 2103. Osnabrück – samostatné město (kreisfreie Stadt), historické centrum Vestfálského míru s radnicí, dómem, starým městem, univerzitou a významnými kulturními institucemi
 2104. Wilhelmshaven – samostatné město (kreisfreie Stadt) na pobřeží Severního moře, námořní přístav s muzei, promenádou Südstrand, Jadebusen a přístupem k Waddenskému moři UNESCO
 
