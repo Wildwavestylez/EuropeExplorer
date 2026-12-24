@@ -1,5 +1,5 @@
 {
-  "registry_version": 1507,
+  "registry_version": 1508,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76755,7 +76755,55 @@
         "https://www.nordwolle.de/"
       ],
       "editorial_notes": "Samostatné město (kreisfreie Stadt) v Dolním Sasku mezi Brémami a Oldenburgem. Moderní vývoj formovala textilní výroba; bývalý tovární areál Nordwolle dnes slouží jako muzeum a kulturní místo. Centrum s městskými stavbami a kostelem doplňuje městský park. Reprezentativní mapový bod 53.0511,8.6309, zoom 15. Zdroje: Stadt Delmenhorst, Nordwolle Museum."
+    },
+    {
+      "id": "de-wilhelmshaven",
+      "name": "Wilhelmshaven",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wilhelmshaven",
+      "source_file": "seo-pages/places/germany/wilhelmshaven.js",
+      "coordinates": {
+        "lat": 53.5167,
+        "lon": 8.1367
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wilhelmshaven",
+        "de": "Wilhelmshaven",
+        "en": "Wilhelmshaven",
+        "es": "Wilhelmshaven",
+        "fr": "Wilhelmshaven",
+        "it": "Wilhelmshaven",
+        "nl": "Wilhelmshaven"
+      },
+      "aliases": [
+        "Wilhelmshaven Niedersachsen",
+        "Wilhelmshaven Germany",
+        "Wilhelmshaven North Sea Jade Bay"
+      ],
+      "sources": [
+        "https://www.wilhelmshaven.de/Tourismus/Stadtportrait/Historie.php",
+        "https://www.wilhelmshaven.de/Tourismus/Sehenswuerdigkeiten/",
+        "https://www.wilhelmshaven-touristik.de/stadtgeschichte/historisches-wilhelmshaven"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Dolním Sasku na Jadebusenu, založené jako pruský námořní přístav na území získaném roku 1853 od Oldenburska; pojmenováno 1869 po Vilémovi I. Kaiser-Wilhelm-Brücke zprovozněna 1907, propojuje přístav a Südstrand; Maritimer Meile s Deutsches Marinemuseum, Küstenmuseum a Wadden Sea UNESCO Besucherzentrum. Reprezentativní mapový bod 53.5167,8.1367, zoom 16. Hero fotografie Kaiser-Wilhelm-Brücke, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Wilhelmshaven, Wilhelmshaven Touristik, Wikimedia Commons."
     }
   ],
-  "version": 1503
+  "version": 1508
 }
