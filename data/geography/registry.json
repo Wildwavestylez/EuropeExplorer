@@ -1,5 +1,5 @@
 {
-  "registry_version": 1504,
+  "registry_version": 1505,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76519,6 +76519,43 @@
         "https://www.nordkreis-vechta.de/"
       ],
       "editorial_notes": "Kreisstadt Landkreis Vechta in Niedersachsen, Oldenburger Münsterland. Mittelalterliche Ursprünge; Große Straße und alter Marktplatz als historisches Zentrum. Propsteikirche St. Georg, Klosterkirche, Museum im Zeughaus, Zitadellenpark. Pferdestadt und regionales Zentrum der Pferdezucht; Warwick-Rex-Bronzestatue auf Europaplatz erinnert an Alwin Schockemöhle und Olympiasieg 1976. Mariä-Himmelfahrtsmarkt erstmals 1298 belegt, daraus entwickelte sich Stoppelmarkt; 1577 wegen Pest aus Innenstadt auf Westerheide verlegt. Universität Vechta. Rathaus/St.-Georg map focal center 52.7294,8.2853 zoom 16. Hero photo Propsteikirche St. Georg, Hans A. Rosbach / Rabanus Flavus, CC BY-SA 3.0. Quellen Stadt Vechta, Nordkreis Vechta tourism, Discover Germany, Wikimedia Commons."
+    },
+    {
+      "id": "de-lohne-oldenburg",
+      "name": "Lohne (Oldenburg)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/lohne-oldenburg",
+      "source_file": "seo-pages/places/germany/lohne-oldenburg.js",
+      "coordinates": {
+        "lat": 52.6655,
+        "lon": 8.2378
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lohne (Oldenburg)",
+        "de": "Lohne (Oldenburg)",
+        "en": "Lohne (Oldenburg)",
+        "es": "Lohne (Oldenburg)",
+        "fr": "Lohne (Oldenburg)",
+        "it": "Lohne (Oldenburg)",
+        "nl": "Lohne (Oldenburg)"
+      }
     }
   ],
   "version": 1503
