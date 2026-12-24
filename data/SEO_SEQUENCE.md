@@ -2006,7 +2006,7 @@ První společně potvrzené destinace v pořadí výroby:
 1997. Lemgo – největší další město Kreis Lippe, zachovalé hanzovní město s hrázděnými domy, renesančními stavbami a historickou radnicí — HOTOVO
 1998. Minden – Kreisstadt Kreis Minden-Lübbecke, historické město na Weseru s monumentálním vodním křižovatkovým dílem, dómem a starým centrem — HOTOVO
 1999. Bad Oeynhausen – největší další město Kreis Minden-Lübbecke, známé lázeňstvím, termálními prameny, Kurparkem a architekturou lázeňské čtvrti — HOTOVO
-2000. Paderborn – Kreisstadt Kreis Paderborn, historické univerzitní město s dómem, prameny řeky Pader, císařským palácem a významným kulturním dědictvím
+2000. Paderborn – Kreisstadt Kreis Paderborn, historické univerzitní město s dómem, prameny řeky Pader, císařským palácem a významným kulturním dědictvím — HOTOVO
 2001. Delbrück – největší další město Kreis Paderborn, regionální centrum v zemědělské krajině s historickým kostelem, místními tradicemi a venkovským charakterem
 2002. Bielefeld – samostatné město (kreisfreie Stadt) v Regierungsbezirk Detmold, významné centrum Ostwestfalen-Lippe s hradem Sparrenburg, historickým starým městem, muzei a Teutoburským lesem
 2003. Schwelm – Kreisstadt Ennepe-Ruhr-Kreis, historické správní centrum s tržištěm, starým městským jádrem a polohou mezi Porúřím a kopcovitou krajinou Bergisches Land
