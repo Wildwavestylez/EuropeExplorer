@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-guetersloh",
+      "name": "Gütersloh",
+      "route": "/places/germany/guetersloh",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9032,
+        "lon": 8.3858
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gütersloh",
+        "de": "Gütersloh",
+        "en": "Gütersloh",
+        "es": "Gütersloh",
+        "fr": "Gütersloh",
+        "it": "Gütersloh",
+        "nl": "Gütersloh"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-korbach",
       "name": "Korbach",
       "route": "/places/germany/korbach",
