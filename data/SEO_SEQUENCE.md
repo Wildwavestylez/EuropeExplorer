@@ -2030,7 +2030,7 @@ První společně potvrzené destinace v pořadí výroby:
 2021. Herne — HOTOVO
 2022. Niedersachsen — HOTOVO
 2023. Hannover – hlavní město Niedersachsen a centrum zvláštní správní oblasti Region Hannover, známé historickým Altstadtem, Herrenhäuser Gärten, Maschsee, veletržním areálem a významnou kulturní i dopravní funkcí — HOTOVO
-2024. Garbsen – jedno z největších měst Region Hannover mimo hlavní město, moderní regionální centrum u jezera Berenbostel a přírodních oblastí, s dobrou dostupností do Hannoveru
+2024. Garbsen – jedno z největších měst Region Hannover mimo hlavní město, moderní regionální centrum u jezera Berenbostel a přírodních oblastí, s dobrou dostupností do Hannoveru — HOTOVO
 2025. Diepholz – Kreisstadt Landkreis Diepholz, historické správní centrum s tržištěm, zámkem a muzeem, ležící v krajině mezi Dümmer See a Lüneburským vřesovištěm
 2026. Syke – významné město Landkreis Diepholz a jedno z jeho největších sídel, zelené regionální centrum s historickým jádrem, Friedeholz a polohou jižně od Brém
 2027. Hameln – Kreisstadt Landkreis Hameln-Pyrmont, proslulé město krysařské legendy s hrázděným starým městem, Weserpromenade a branami do Weserberglandu
