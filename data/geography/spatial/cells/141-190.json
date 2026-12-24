@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-harzburg",
+      "name": "Bad Harzburg",
+      "route": "/places/germany/bad-harzburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.8827,
+        "lon": 10.5595
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Harzburg",
+        "de": "Bad Harzburg",
+        "en": "Bad Harzburg",
+        "es": "Bad Harzburg",
+        "fr": "Bad Harzburg",
+        "it": "Bad Harzburg",
+        "nl": "Bad Harzburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-eschwege",
       "name": "Eschwege",
       "route": "/places/germany/eschwege",
@@ -34,6 +65,37 @@
         "fr": "Eschwege",
         "it": "Eschwege",
         "nl": "Eschwege"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-goslar",
+      "name": "Goslar",
+      "route": "/places/germany/goslar",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9059,
+        "lon": 10.4272
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Goslar",
+        "de": "Goslar",
+        "en": "Goslar",
+        "es": "Goslar",
+        "fr": "Goslar",
+        "it": "Goslar",
+        "nl": "Goslar"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

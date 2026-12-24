@@ -161,6 +161,68 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-rinteln",
+      "name": "Rinteln",
+      "route": "/places/germany/rinteln",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.1873,
+        "lon": 9.0809
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rinteln",
+        "de": "Rinteln",
+        "en": "Rinteln",
+        "es": "Rinteln",
+        "fr": "Rinteln",
+        "it": "Rinteln",
+        "nl": "Rinteln"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-stadthagen",
+      "name": "Stadthagen",
+      "route": "/places/germany/stadthagen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.3215,
+        "lon": 9.2065
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stadthagen",
+        "de": "Stadthagen",
+        "en": "Stadthagen",
+        "es": "Stadthagen",
+        "fr": "Stadthagen",
+        "it": "Stadthagen",
+        "nl": "Stadthagen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

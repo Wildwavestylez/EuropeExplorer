@@ -1,0 +1,73 @@
+{
+  "cell_id": "142-190",
+  "bounds": {
+    "minLat": 52,
+    "maxLat": 53,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "de-gifhorn",
+      "name": "Gifhorn",
+      "route": "/places/germany/gifhorn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.4893,
+        "lon": 10.5474
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gifhorn",
+        "de": "Gifhorn",
+        "en": "Gifhorn",
+        "es": "Gifhorn",
+        "fr": "Gifhorn",
+        "it": "Gifhorn",
+        "nl": "Gifhorn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wittingen",
+      "name": "Wittingen",
+      "route": "/places/germany/wittingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.7286,
+        "lon": 10.7403
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittingen",
+        "de": "Wittingen",
+        "en": "Wittingen",
+        "es": "Wittingen",
+        "fr": "Wittingen",
+        "it": "Wittingen",
+        "nl": "Wittingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
