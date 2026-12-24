@@ -1,5 +1,5 @@
 {
-  "registry_version": 1476,
+  "registry_version": 1477,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72743,6 +72743,58 @@
         "https://commons.wikimedia.org/wiki/File:Kindelsbergturm_2007_2.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace v Kreis Siegen-Wittgenstein, globální scope. Kreuztal leží v severním Siegerlandu na úpatí Rothaargebirge, mezi údolími Ferndorf, Littfe a Heesbach; cca 60 % území tvoří lesy. Ferndorf je doložen od roku 1067 a kostel má románsko-středověké části ze 13. století. „Kreuzthal“ se objevuje v matrice 1826; železnice Ruhr-Sieg byla otevřena 1861 a podpořila hutní a průmyslový růst. Reprezentativní zajímavosti: 618m Kindelsberg s rozhlednou z 1907, Dreslers Park s vilami a kulturním centrem (1860–1880), renesanční Schloss Junkernhees (1523), evangelický kostel Ferndorf a místní muzeum. Mapa: oficiální souřadnice města 50.96083, 7.99889, zoom 16. Hero fotografie Kindelsbergturm 2007 2.jpg, Stadt Kreuztal als Untere Denkmalbehörde, public domain; licenční svolení ověřeno na Wikimedia Commons."
+    },
+    {
+      "id": "de-soest",
+      "name": "Soest",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/soest",
+      "source_file": "seo-pages/places/germany/soest.js",
+      "coordinates": {
+        "lat": 51.5717,
+        "lon": 8.107
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Soest",
+        "de": "Soest",
+        "en": "Soest",
+        "es": "Soest",
+        "fr": "Soest",
+        "it": "Soest",
+        "nl": "Soest"
+      },
+      "aliases": [
+        "Soest",
+        "Soest, Westphalia",
+        "Soest, Kreis Soest",
+        "Soest, North Rhine-Westphalia",
+        "Soest, Germany"
+      ],
+      "sources": [
+        "https://www.soest.de/tourismus-wirtschaft/stadtportrait-und-stadtgeschichte",
+        "https://www.tourismus-kreis-soest.de/en/unsere-orte/soest",
+        "https://www.so-ist-soest.de/de/tourismus/sehenswertes/sehenswuerdigkeiten.php",
+        "https://www.radroute-historische-stadtkerne.de/de/stadtkerne/soest.html",
+        "https://commons.wikimedia.org/wiki/File:Kirche_St._Patrokli_Soest_20220612_0224.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Kreis Soest v NRW, globální scope. Soest leží na Hellwegu, historické obchodní cestě Westfálií; villa sosat doložena 836, významné hanzovní město ve středověku. Charakteristické Grünsandstein-Ensemble Altstadt, cca 600 památkově chráněných objektů, hrázděné domy, románský St.-Patrokli-Dom (založení collegiate church po 965), St. Petri, spätgotische Wiesenkirche, Maria zur Höhe a Osthofentor (poslední z původních deseti městských bran). Městská fortifikace původně asi 3,8 km, dochovány zhruba dvě třetiny wall/mote; historické tržiště Rathaus 1713–1716. Mapový bod v historickém centru u St. Patrokli/Rathaus: 51.5717, 8.1070, zoom 16. Hero fotografie St. Patrokli church, 12.6.2022, vlastní práce Tilman2007, Wikimedia Commons CC BY-SA 4.0; source and license verified. Sources: Stadt Soest, Kreis Tourism, So-ist-Soest attraction portal, historical city core route, Commons file."
     }
   ],
   "version": 1447
