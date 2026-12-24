@@ -1,5 +1,5 @@
 {
-  "registry_version": 1485,
+  "registry_version": 1486,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73433,6 +73433,57 @@
         "it": "Hameln",
         "nl": "Hameln"
       }
+    },
+    {
+      "id": "de-bad-pyrmont",
+      "name": "Bad Pyrmont",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-pyrmont",
+      "source_file": "seo-pages/places/germany/bad-pyrmont.js",
+      "coordinates": {
+        "lat": 51.9853,
+        "lon": 9.252
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Pyrmont",
+        "de": "Bad Pyrmont",
+        "en": "Bad Pyrmont",
+        "es": "Bad Pyrmont",
+        "fr": "Bad Pyrmont",
+        "it": "Bad Pyrmont",
+        "nl": "Bad Pyrmont"
+      },
+      "aliases": [
+        "Bad Pyrmont",
+        "Staatsbad Pyrmont",
+        "Bad Pyrmont, Niedersachsen",
+        "Bad Pyrmont, Lower Saxony, Germany"
+      ],
+      "sources": [
+        "https://www.staatsbad-pyrmont.de/das-unternehmen/ueber-uns/geschichte-des-staatsbades",
+        "https://www.staatsbad-pyrmont.de/bad-pyrmont-erleben/bad-pyrmont-tourismus",
+        "https://kurpark-pyrmont.staatsbad-pyrmont.de/die-themengaerten",
+        "https://www.staatsbad-pyrmont.de/bad-pyrmont-erleben/die-wandelhalle",
+        "https://commons.wikimedia.org/wiki/File:Bad_Pyrmont.jpg"
+      ],
+      "editorial_notes": "Samostatná městská lázeňská destinace v Landkreis Hameln-Pyrmont, Dolní Sasko, globální scope. Význam: historický lázeňský park, Palmengarten s více než 500 palmovými a subtropickými nádobovými rostlinami, Hylliger Born a Wandelhalle, Schloss Pyrmont s renesanční pevností a barokní letní rezidencí. Minerální prameny jsou základem lázeňské historie; slavný Fürstensommer 1681 přivedl současně čtyřicet evropských korunovaných hlav. Kurpark uváděn jako nejstarší německý lázeňský park, 60 ha celkem, hlavní areál 15 ha. Souřadnice mapového bodu 51.9853,9.2520, centrum Kurpark/Palmengarten, zoom 16. Hero fotografie Bad Pyrmont.jpg: Andreas1959, Wikimedia Commons, CC BY-SA 4.0. Zdroje oficiální Staatsbad Pyrmont, Kurpark a Stadt Bad Pyrmont."
     }
   ],
   "version": 1484
