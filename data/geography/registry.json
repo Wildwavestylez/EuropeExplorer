@@ -1,5 +1,5 @@
 {
-  "registry_version": 1500,
+  "registry_version": 1501,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76004,6 +76004,57 @@
       "editorial_notes": "Městská destinace v Landkreis Emsland, Dolní Sasko. Rok 1631 je tradičně uváděn jako založení fehnkolonie Dietrichem von Velen; osídlení odvodňovalo rašeliniště kanály, které se staly dopravními cestami a dodnes tvoří charakter města (cca 40–42 km). Od 18. století se rozvíjela plavba a stavba lodí pro přepravu rašeliny; Meyer Werft byla založena 1795 a pokračuje v místní tradici stavby lodí, dnes i velkých výletních lodí. Historické lodní repliky jsou umístěny v kanálech jako venkovní muzeum; důležitá místa: Hauptkanal, radnice a Brigg Friederike, Von-Velen-Anlage, Maritime Erlebniswelt a návštěvnické centrum Meyer Werft. Reprezentativní bod: radnice a Brigg Friederike, 53.0785, 7.3943, zoom 16. Hero fotografie: Brigg Friederike und Rathaus Papenburg.jpg, Kalleson, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.papenburg.de/unsere-stadt/ueber-uns/daten-geschichte/geschichte ; https://www.papenburg-tourismus.de/ausflugsziele/ ; https://www.emsland.com/en/orte/staedte-gemeinden/papenburg ; https://commons.wikimedia.org/wiki/File:Brigg_Friederike_und_Rathaus_Papenburg.jpg",
       "created_from": "SEO_SEQUENCE.md item 2083; seven-language city landing page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-jever",
+      "name": "Jever",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/jever",
+      "source_file": "seo-pages/places/germany/jever.js",
+      "coordinates": {
+        "lat": 53.5742,
+        "lon": 7.9003
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jever",
+        "de": "Jever",
+        "en": "Jever",
+        "es": "Jever",
+        "fr": "Jever",
+        "it": "Jever",
+        "nl": "Jever"
+      },
+      "aliases": [
+        "Jever",
+        "Jever, Friesland",
+        "Jever, Niedersachsen",
+        "Jever, Germany"
+      ],
+      "sources": [
+        "https://www.schlossmuseum.de/schloss-und-museum/schloss/",
+        "https://www.schlossmuseum.de/schlosspark/geschichte/",
+        "https://www.friesland-touristik.de/urlaubsorte/jever",
+        "https://www.ostfriesland.travel/orte/landkreis-friesland/jever",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Jever.JPG"
+      ],
+      "editorial_notes": "Jever, město ve Frísku v Dolním Sasku, reprezentativní bod historického centra u zámku 53.5742,7.9003 zoom 16. Zámek má původ v opevněné rezidenci pozdního 14. století, významně jej rozšířila Maria von Jever; regionální muzeum, audienční sál s vyřezávaným kazetovým stropem a park upravovaný od 1828 jako anglická krajinářská zahrada. Město má tradiční Blaudruck v Kattrepelu a pivovarskou tradici. Hero foto Schloss Jever.JPG z Wikimedia Commons, autor/konkrétní licence ověřit na souborové stránce. Zdroje: Schlossmuseum Jever, Friesland Touristik, Ostfriesland Tourism, Wikimedia Commons."
     }
   ],
   "version": 1503
