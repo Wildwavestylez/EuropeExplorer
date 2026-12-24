@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-syke",
+      "name": "Syke",
+      "route": "/places/germany/syke",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.915,
+        "lon": 8.833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Syke",
+        "de": "Syke",
+        "en": "Syke",
+        "es": "Syke",
+        "fr": "Syke",
+        "it": "Syke",
+        "nl": "Syke"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
