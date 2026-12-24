@@ -1,5 +1,5 @@
 {
-  "registry_version": 1462,
+  "registry_version": 1463,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71890,6 +71890,58 @@
       "editorial_notes": "Kreisstadt Kreis Höxter ve východním Ostwestfalen-Lippe na Weseru. Historické centrum s bohatě zdobenými hrázděnými domy Weserrenaissance, historickou radnicí a Kilianikirche; Villa Huxori daroval roku 823 Ludvík Pobožný klášteru Corvey. Corvey bylo významné karolinské duchovní a kulturní centrum; Westwerk z 9. století je od roku 2014 UNESCO „Karolingisches Westwerk und Civitas Corvey“. Barokní klášterní areál, knihovna, Remtergarten, Huxarium Gartenpark a Weser-Radweg doplňují kulturní a říční krajinu. Mapový bod historického centra 51.7750,9.3810, zoom 16. Hero fotografie Corvey Abbey with Westwork: Spunky, Wikimedia Commons, public domain (Public Domain Mark), https://commons.wikimedia.org/wiki/File:Corvey_2.png. Zdroje: Höxter Tourismus, Teutoburger Wald Tourismus, UNESCO World Heritage Centre, Wikimedia Commons.",
       "editorial_summary": "Höxter on the Weser: a historic timber-framed town shaped by medieval trade and nearby Corvey Abbey, whose preserved Carolingian westwork is UNESCO-listed. The old town, river paths, Huxarium garden park and Weser Uplands make a calm cultural base.",
       "created_from": "SEO_SEQUENCE.md item 1994; seven-language city landing page"
+    },
+    {
+      "id": "de-detmold",
+      "name": "Detmold",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/detmold",
+      "source_file": "seo-pages/places/germany/detmold.js",
+      "coordinates": {
+        "lat": 51.9389,
+        "lon": 8.8794
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Detmold",
+        "de": "Detmold",
+        "en": "Detmold",
+        "es": "Detmold",
+        "fr": "Detmold",
+        "it": "Detmold",
+        "nl": "Detmold"
+      },
+      "aliases": [
+        "Detmold",
+        "Detmold, Kreis Lippe",
+        "Detmold, North Rhine-Westphalia",
+        "Detmold, Germany"
+      ],
+      "sources": [
+        "https://www.detmold.de/startseite",
+        "https://www.detmold.de/info/tourist-information",
+        "https://www.teutoburgerwald.de/region/ausflugsziele/mein-ziel/stadt-detmold",
+        "https://commons.wikimedia.org/wiki/File:F%C3%BCrstliche_Residenzschloss_Detmold_befindet_sich_im_Stadtzentrum_von_Detmold.JPG"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Lippe a sídlo Bezirksregierung Detmold, historické rezidenční město rodu Lippe. Dominantou je Fürstliches Residenzschloss, původně středověká pevnost, s renesančními prvky a historickým centrem. Kulturní instituce: Hochschule für Musik Detmold a Landestheater. V blízkosti leží Hermannsdenkmal a LWL-Freilichtmuseum Detmold; město je zasazeno do krajiny Teutoburského lesa a přírodního parku Teutoburger Wald/Eggegebirge. Reprezentativní bod historického centra 51.9389,8.8794, zoom 16. Hero fotografie zámku: soubor Wikimedia Commons „Fürstliche Residenzschloss Detmold befindet sich im Stadtzentrum von Detmold.JPG“, autor Merete, CC BY-SA 3.0. Zdroje: Stadt Detmold, Teutoburger Wald Tourismus, Wikimedia Commons.",
+      "editorial_summary": "Detmold, historic residence of the House of Lippe and seat of the regional government, combines a Renaissance castle and compact old town with a strong music and theatre scene, the LWL open-air museum and the wooded Teutoburg landscape around the Hermanns Monument.",
+      "created_from": "SEO_SEQUENCE.md item 1996; seven-language city landing page"
     }
   ],
   "version": 1445
