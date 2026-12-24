@@ -1,5 +1,5 @@
 {
-  "registry_version": 1489,
+  "registry_version": 1490,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73633,6 +73633,43 @@
         "https://commons.wikimedia.org/wiki/File:Holzminden_Weser_mit_Speicher.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page pro Holzminden, Kreisstadt Landkreis Holzminden v Dolním Sasku na Weserě. Město vzniklo kolem roku 1200; historické centrum s Marktplatz, hrázděnými domy a stavbami Tillyhaus, Severinsches Haus a Reichspräsidentenhaus. Roku 1874 chemici Wilhelm Haarmann a Ferdinand Tiemann poprvé úspěšně vyrobili syntetický vanilin; město je tradičně spojeno s průmyslem vůní a aromat. Souřadnice centra 51.8277, 9.4450, zoom 16. Hero fotografie Holzminden Weser mit Speicher, autor Stefan Oemisch, CC BY-SA 4.0. Zdroje: Stadtmarketing Holzminden, Deutsche Märchenstraße a Wikimedia Commons."
+    },
+    {
+      "id": "de-stadtoldendorf",
+      "name": "Stadtoldendorf",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/stadtoldendorf",
+      "source_file": "seo-pages/places/germany/stadtoldendorf.js",
+      "coordinates": {
+        "lat": 51.88535,
+        "lon": 9.62753
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stadtoldendorf",
+        "de": "Stadtoldendorf",
+        "en": "Stadtoldendorf",
+        "es": "Stadtoldendorf",
+        "fr": "Stadtoldendorf",
+        "it": "Stadtoldendorf",
+        "nl": "Stadtoldendorf"
+      }
     }
   ],
   "version": 1485
