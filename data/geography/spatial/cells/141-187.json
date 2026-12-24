@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-luedenscheid",
+      "name": "Lüdenscheid",
+      "route": "/places/germany/luedenscheid",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2197,
+        "lon": 7.6278
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lüdenscheid",
+        "de": "Lüdenscheid",
+        "en": "Lüdenscheid",
+        "es": "Lüdenscheid",
+        "fr": "Lüdenscheid",
+        "it": "Lüdenscheid",
+        "nl": "Lüdenscheid"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-marl",
       "name": "Marl",
       "route": "/places/germany/marl",
