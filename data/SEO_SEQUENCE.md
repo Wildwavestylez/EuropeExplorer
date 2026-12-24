@@ -1997,7 +1997,7 @@ První společně potvrzené destinace v pořadí výroby:
 1988. Gelsenkirchen – samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster, průmyslové město s areálem Nordsternpark, fotbalovou tradicí Schalke 04 a kulturními institucemi — HOTOVO
 1989. Münster – samostatné město (kreisfreie Stadt) a správní sídlo Regierungsbezirk Münster, historické univerzitní město s Prinzipalmarkt, dómem sv. Pavla, zámkem a cyklistickou kulturou — HOTOVO
 1990. Gütersloh – Kreisstadt Kreis Gütersloh, moderní regionální centrum s městským parkem, botanickou zahradou, kulturními institucemi a průmyslovou tradicí Ostwestfalen-Lippe — HOTOVO
-1991. Rheda-Wiedenbrück – významné další město Kreis Gütersloh, dvě historická jádra spojená řekou Ems, zámkem Rheda a rozsáhlým parkovým areálem
+1991. Rheda-Wiedenbrück – významné další město Kreis Gütersloh, dvě historická jádra spojená řekou Ems, zámkem Rheda a rozsáhlým parkovým areálem — HOTOVO
 1992. Herford – Kreisstadt Kreis Herford, historické město s Münsterkirche, muzeem MARTa Herford od Franka Gehryho a živým kulturním centrem
 1993. Löhne – největší další město Kreis Herford, průmyslové a regionální centrum známé nábytkářstvím, muzeem průmyslu a polohou u řeky Werre
 1994. Höxter – Kreisstadt Kreis Höxter, historické město na Weseru s hrázděným centrem, klášterem Corvey UNESCO a říční krajinou
