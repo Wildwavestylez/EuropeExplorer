@@ -2081,11 +2081,11 @@ První společně potvrzené destinace v pořadí výroby:
 2072. Uelzen – Kreisstadt Landkreis Uelzen, historické město známé expresionistickým nádražím Hundertwasser, starým centrem a polohou v Lüneburském vřesovišti — HOTOVO
 2073. Bad Bevensen – významné lázeňské město Landkreis Uelzen, známé termálními lázněmi, Kurparkem, říční krajinou Ilmenau a klidnou rekreační atmosférou — HOTOVO
 2074. Verden (Aller) – Kreisstadt Landkreis Verden, historické město na řece Aller s dómem, jezdeckou tradicí, starým centrem a významnou regionální funkcí — HOTOVO
-2075. Achim – jedno z největších měst Landkreis Verden, historické a moderní regionální centrum na Weseru s místními památkami, zelenými čtvrtěmi a polohou u Brém
-2076. Westerstede – Kreisstadt Landkreis Ammerland, historické město s kostelem sv. Petra, starým centrem a typickou parkovou krajinou Ammerlandu
-2077. Bad Zwischenahn – významné město Landkreis Ammerland u Zwischenahner Meer, známé jezerní promenádou, lázeňskou tradicí, parky a rekreačními aktivitami
-2078. Aurich – Kreisstadt Landkreis Aurich, historické centrum východního Fríska s bývalým knížecím sídlem, tržištěm, muzei a frískou kulturní tradicí
-2079. Norden – jedno z největších měst Landkreis Aurich, historické pobřežní město s tržištěm, kostelem Ludgeri, muzeem čaje a přístupem k ostrovu Norderney
+2075. Achim – jedno z největších měst Landkreis Verden, historické a moderní regionální centrum na Weseru s místními památkami, zelenými čtvrtěmi a polohou u Brém — HOTOVO
+2076. Westerstede – Kreisstadt Landkreis Ammerland, historické město s kostelem sv. Petra, starým centrem a typickou parkovou krajinou Ammerlandu — HOTOVO
+2077. Bad Zwischenahn – významné město Landkreis Ammerland u Zwischenahner Meer, známé jezerní promenádou, lázeňskou tradicí, parky a rekreačními aktivitami — HOTOVO
+2078. Aurich – Kreisstadt Landkreis Aurich, historické centrum východního Fríska s bývalým knížecím sídlem, tržištěm, muzei a frískou kulturní tradicí — HOTOVO
+2079. Norden – jedno z největších měst Landkreis Aurich, historické pobřežní město s tržištěm, kostelem Ludgeri, muzeem čaje a přístupem k ostrovu Norderney — HOTOVO
 2080. Cloppenburg – Kreisstadt Landkreis Cloppenburg, regionální centrum s historickým jádrem, muzeem Museumsdorf Cloppenburg a kulturním dědictvím Oldenburger Münsterland
 2081. Friesoythe – významné město Landkreis Cloppenburg, historické centrum s městskými hradbami, věžemi, kostelem sv. Marien a krajinou řeky Soeste
 2082. Meppen – Kreisstadt Landkreis Emsland, historické město na soutoku řek s hrázděným centrem, radnicí, kostely a významnou polohou v Emslandu
@@ -2103,7 +2103,7 @@ První společně potvrzené destinace v pořadí výroby:
 2094. Vechta – Kreisstadt Landkreis Vechta, univerzitní a regionální centrum Oldenburger Münsterland s historickým jádrem, muzei a tradicí chovu koní
 2095. Lohne (Oldenburg) – významné město Landkreis Vechta, průmyslové a regionální centrum s historickými čtvrtěmi, muzei a kulturní tradicí jižního Oldenburger Münsterland
 2096. Brake (Unterweser) – Kreisstadt Landkreis Wesermarsch, historické přístavní město na Weseru s námořním muzeem, promenádou a tradicí námořní dopravy
-2097. Nordenham – jedno z největších měst Landkreis Wesermarsch, průmyslové a přístavní centrum u ústí Weseru s námořní historií, pobřežní krajinou a blízkostí Waddenského moře
+2097. Nordenham – jedno z největších měst Landkreis Wesermarsch, průmyslové a přístavní centrum u ústí Weseru s námořní historií, pobřežní krajinou a blízkostí Waddenského moře — HOTOVO
 2098. Wittmund – Kreisstadt Landkreis Wittmund, historické město ve východním Frísku s tradičním centrem, muzei a polohou mezi pobřežím a frískou venkovskou krajinou
 2099. Esens – významné město Landkreis Wittmund, historické fríské centrum s tržištěm, kostelem sv. Magnuse a přístupem k pobřeží Severního moře a ostrovu Langeoog
 2100. Delmenhorst – samostatné město (kreisfreie Stadt) v Niedersachsen, průmyslové a kulturní centrum s městským parkem, muzei a historickým dědictvím textilní výroby
