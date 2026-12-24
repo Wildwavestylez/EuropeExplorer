@@ -26,7 +26,8 @@
     "indexnow:submit": "node scripts/indexnow-submit.mjs",
     "sitemap:generate": "node scripts/generate-sitemap.mjs",
     "sitemap:check": "node scripts/generate-sitemap.mjs --check",
-    "static-seo:check": "node scripts/geography/check-static-seo.mjs"
+    "static-seo:check": "node scripts/geography/check-static-seo.mjs",
+    "ci:source-index:rebuild": "node scripts/geography/generate-source-index.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
