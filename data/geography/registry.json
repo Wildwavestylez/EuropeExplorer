@@ -1,5 +1,5 @@
 {
-  "registry_version": 1482,
+  "registry_version": 1483,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73150,6 +73150,56 @@
         "https://commons.wikimedia.org/wiki/File:Glaselefant_Hamm.jpg"
       ],
       "editorial_notes": "Hamm in Nordrhein-Westfalen, gegründet 1226 durch Graf Adolf von der Mark und Hansemitglied ab 1469. Marktplatz und Pauluskirche prägen die Altstadt. Erster Bahnhof 1847, später bedeutender Eisenbahnknoten. Maximilianpark auf ehemaliger Zeche mit Glaselefant, 35 m hohe begehbare Skulptur aus Kohlenwäsche zur Landesgartenschau 1984. Weitere Sehenswürdigkeiten: Wasserschloss Oberwerries, Sri Kamadchi Ampal Tempel in Uentrop, Kurpark mit Gradierwerk und Lippeauen. Zentrum 51.6803,7.8209 zoom 16. Foto Glaselefant_Hamm.jpg, Flo2608, Wikimedia Commons CC0. Quellen: Stadt Hamm official attractions, Pauluskirche, Maximilianpark, Hauptbahnhof, Oberwerries; Wikimedia Commons."
+    },
+    {
+      "id": "de-herne",
+      "name": "Herne",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/herne",
+      "source_file": "seo-pages/places/germany/herne.js",
+      "coordinates": {
+        "lat": 51.5383,
+        "lon": 7.219
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herne",
+        "de": "Herne",
+        "en": "Herne",
+        "es": "Herne",
+        "fr": "Herne",
+        "it": "Herne",
+        "nl": "Herne"
+      },
+      "aliases": [
+        "Herne, Ruhr",
+        "Herne, Nordrhein-Westfalen",
+        "Herne, Germany"
+      ],
+      "sources": [
+        "https://www.herne.de/Stadt-und-Leben/Stadtgeschichte/",
+        "https://www.herne.de/Kultur-und-Freizeit/Tourismus/Sehensw%C3%BCrdigkeiten/Emschertal-Museum/Schloss-Str%C3%BCnkede/",
+        "https://www.lwl-landesmuseum-herne.de/de/",
+        "https://www.stadtmarketing-herne.de/entdecken/sehenswuerdigkeiten/",
+        "https://commons.wikimedia.org/wiki/File:Herne,_Schloss_Str%C3%BCnkede_im_Sommer.jpg"
+      ],
+      "editorial_notes": "Independent city destination in central Ruhr. Herne name Haranni first documented around 880 in Werden Abbey records; city rights on 1 April 1897. Schloss Strünkede water castle first documented 1243; transition to manor residence from 1591 and early Baroque castle form in 17th c.; today Emschertal-Museum. LWL Museum for Archaeology and Culture presents 250,000 years of Westphalian human history. Cranger Kirmes is a major regional fair. Hero image Schloss Strünkede im Sommer.jpg by LeO Tiresias, Wikimedia Commons, CC BY-SA 4.0. Map focus historical central Herne, 51.5383,7.2190 zoom 16. Sources: city of Herne history and Schloss Strünkede; LWL Museum; Stadtmarketing Herne; Wikimedia file page."
     }
   ],
   "version": 1482
