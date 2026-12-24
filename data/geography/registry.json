@@ -1,5 +1,5 @@
 {
-  "registry_version": 1522,
+  "registry_version": 1523,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77936,6 +77936,59 @@
       ],
       "editorial_notes": "Kreisstadt des Landkreises Eichsfeld in Thüringen im Leinetal. Urkundlich 973 erwähnt, Stadtrecht um 1227 durch den Mainzer Erzbischof. Historisches Eichsfeldzentrum mit katholischer Tradition, Altstadt, Wilhelmstraße und drei gotischen Kirchen. St. Marien mit zwei Türmen, Ursprünge im 12. Jahrhundert, Wiederaufbau nach Stadtbrand 1333 bis etwa 1420; Wandmalereien von 1506, heutige Gestalt mit barocken Umbauten. Ehemaliges Jesuitenkolleg beherbergt Eichsfeldmuseum. Mainzer Haus ist Literaturmuseum Theodor Storm, der acht Jahre als Kreisrichter in Heiligenstadt arbeitete. Erstes Kneippbad 1929, Heilbad-Titel 1950. Kurpark, Vitalpark und Wanderlandschaft im Naturpark Eichsfeld-Hainich-Werratal. Karte Zentrum 51.3789,10.1378 zoom 16. Hero photo Marktplatz ensemble, Commons file NoRud, presumed CC BY-SA 4.0; verify file license before deployment. Sources Thüringen tourism, Eichsfeld tourism, local museum and Commons.",
       "created_from": "SEO_SEQUENCE item 2130; seven-language city landing page"
+    },
+    {
+      "id": "de-leinefelde-worbis",
+      "name": "Leinefelde-Worbis",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/leinefelde-worbis",
+      "source_file": "seo-pages/places/germany/leinefelde-worbis.js",
+      "coordinates": {
+        "lat": 51.3908,
+        "lon": 10.3269
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Leinefelde-Worbis",
+        "de": "Leinefelde-Worbis",
+        "en": "Leinefelde-Worbis",
+        "es": "Leinefelde-Worbis",
+        "fr": "Leinefelde-Worbis",
+        "it": "Leinefelde-Worbis",
+        "nl": "Leinefelde-Worbis"
+      },
+      "aliases": [
+        "Leinefelde-Worbis",
+        "Leinefelde",
+        "Worbis",
+        "Stadt Leinefelde-Worbis",
+        "Leinefelde-Worbis, Eichsfeld",
+        "Leinefelde-Worbis, Thüringen"
+      ],
+      "sources": [
+        "https://www.leinefelde-worbis.de/de/unsere-stadt/allgemeines/",
+        "https://www.leinefelde-worbis.de/de/ortsteile/leinefelde/wissenswertes/",
+        "https://www.leinefelde-worbis.de/de/ortsteile/worbis/wissenswertes/",
+        "https://www.urlaubsland-thueringen.de/staedte/leinefelde-worbis/",
+        "https://commons.wikimedia.org/wiki/File:Burg_Scharfenstein_(Eichsfeld)_03.jpg"
+      ],
+      "editorial_notes": "Dvojměstí a obec v Landkreis Eichsfeld v severozápadním Durynsku, vzniklá v roce 2004 spojením Leinefelde, Worbisu a okolních obcí; od 2018/2019 připojeny Hundeshagen a Kallmerode. Leinefelde: první písemná zmínka 1227, stanice 1867, městská práva 1969, rozmach bavlnářskou továrnou v době NDR, výrazný oceněný Stadtumbau po zániku průmyslu. Worbis: doložen jako Wurbeke 1162, městská práva 1255; historické hrázděné centrum, bývalé Amtshaus na základech vodního hradu, klášterní kostel St. Antonius (1670–1677), člen Deutsche Fachwerkstraße. Burg Scharfenstein na hřebeni Dün, městský majetek od 2002, nový vyhlídkový věž 20 m dokončená 2016, Whiskywelt a hotel; Burg Bodenstein poprvé doložena 1098, u Ohmgebirge. Pramení zde Leine, Wipper, Ohne a Hahle; geograficky oddělují povodí Wesery a Labe. Mapový bod 51.3908,10.3269, přibližně centrum města, zoom 14. Hero foto nádvoří Burg Scharfenstein (Eichsfeld) 03.jpg, ErwinMeier, Wikimedia Commons, CC BY-SA 4.0. Zdroje viz sources."
     }
   ],
   "version": 1517
