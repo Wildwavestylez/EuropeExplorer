@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-const SITE='https://europe-explorer.org', SLUG='/places/germany/dortmund', ID='de-dortmund', CENTER={lat:'51.5136',lon:'7.4653',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Dortmunder_U.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Dortmunder_U.jpg',author:'Wikimedia Commons contributor',license:'CC BY-SA (verify file metadata)',licenseUrl:'https://commons.wikimedia.org/wiki/File:Dortmunder_U.jpg'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const SITE='https://europe-explorer.org', SLUG='/places/germany/dortmund', ID='de-dortmund', CENTER={lat:'51.5136',lon:'7.4653',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Dortmund_-_Dortmunder_U.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Dortmund_-_Dortmunder_U.jpg',author:'Fred Romero',license:'CC BY 2.0',licenseUrl:'https://commons.wikimedia.org/wiki/File:Dortmunder_U.jpg'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
 const T={
