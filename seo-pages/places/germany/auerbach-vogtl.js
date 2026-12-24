@@ -3,9 +3,9 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/auerbach-vogtl'
 const DESTINATION_ID='de-auerbach-vogtl'
-const CENTER={lat:'50.4942',lon:'12.1354',zoom:'17'}
+const CENTER={lat:'50.5093',lon:'12.3997',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Auerbach/Vogtl._02.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Auerbach/Vogtl._02.jpg',author:'ErwinMeier',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Auerbach_%28Vogtl.%29%2C_weihnachtlich_geschm%C3%BCckter_Altmarktbrunnen.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Auerbach_(Vogtl.),_weihnachtlich_geschm%C3%BCckter_Altmarktbrunnen.jpg',author:'Aagnverglaser',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0'}
 const REGION_PATH='/places/germany/sachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
