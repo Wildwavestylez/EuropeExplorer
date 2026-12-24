@@ -2048,7 +2048,7 @@ První společně potvrzené destinace v pořadí výroby:
 2039. Goslar – Kreisstadt Landkreis Goslar, historické císařské město UNESCO na úpatí Harzu s císařským palácem, hrázděným centrem, doly Rammelsberg a středověkým dědictvím — HOTOVO
 2040. Bad Harzburg – významné lázeňské město Landkreis Goslar na severním okraji Harzu, známé termálními lázněmi, lanovkou na Burgberg, přírodními stezkami a horskou krajinou
 2041. Göttingen – Kreisstadt Landkreis Göttingen a významné univerzitní město se středověkým starým centrem, historickou univerzitou, vědeckými institucemi a kulturní tradicí — HOTOVO
-2042. Hann. Münden – jedno z největších měst Landkreis Göttingen, malebné historické město na soutoku Werra a Fulda, kde vzniká Weser, s hrázděným centrem a říční krajinou
+2042. Hann. Münden – jedno z největších měst Landkreis Göttingen, malebné historické město na soutoku Werra a Fulda, kde vzniká Weser, s hrázděným centrem a říční krajinou — stránka vytvořena, čeká na CI
 2043. Helmstedt – Kreisstadt Landkreis Helmstedt, historické univerzitní město s renesančními stavbami, klášterem Marienberg, starým centrem a dědictvím někdejší vnitroněmecké hranice
 2044. Königslutter am Elm – významné město Landkreis Helmstedt s románským dómem císaře Lothara, historickým centrem a polohou u lesnatého pohoří Elm
 2045. Northeim – Kreisstadt Landkreis Northeim, historické město s hrázděným starým centrem, městskými hradbami, kostely a polohou v jižním Dolním Sasku
