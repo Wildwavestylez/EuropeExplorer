@@ -1,0 +1,42 @@
+{
+  "cell_id": "141-194",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "de-bautzen",
+      "name": "Bautzen",
+      "route": "/places/germany/bautzen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.1826,
+        "lon": 14.4234
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bautzen",
+        "de": "Bautzen",
+        "en": "Bautzen",
+        "es": "Bautzen",
+        "fr": "Bautzen",
+        "it": "Bautzen",
+        "nl": "Bautzen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
