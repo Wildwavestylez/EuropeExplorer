@@ -1,5 +1,5 @@
 {
-  "registry_version": 1506,
+  "registry_version": 1507,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76608,6 +76608,55 @@
         "https://commons.wikimedia.org/wiki/File:Brake_Telegraph_von_Kaje.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Wesermarsch, historische Hafenstadt an der Unterweser. Ortsname erstmals 1384 urkundlich als Brake to Harghen/Harrien, Hafen ab 1756 belegt, Stadtrechte 1.5.1856. 1846 optischer Telegraph als Bestandteil Linie Bremen–Bremerhaven, heute Wahrzeichen und Standort Schifffahrtsmuseum der Oldenburgischen Unterweser; weiteres Museum im Kaufmanns-/Reederhaus Borgstede & Becker von 1808. Stadtkaje mit Blick auf Hafen und Insel Harriersand (etwa 11 km lang), saisonale Personenfähre MS Guntsiet. Stadtgeschichte und Tourismusquellen: brake.de. Repräsentativer Map-Center: Stadtkaje/historischer Stadtkern 53.3250,8.4819 zoom 16. Hero photo: Brake Telegraph von Kaje.jpg, --Xocolatl, Wikimedia Commons, CC0 1.0. Fakten und Foto-Lizenz verifiziert auf Wikimedia und offizieller Stadtseite."
+    },
+    {
+      "id": "de-wittmund",
+      "name": "Wittmund",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wittmund",
+      "source_file": "seo-pages/places/germany/wittmund.js",
+      "coordinates": {
+        "lat": 53.5753,
+        "lon": 7.7786
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittmund",
+        "de": "Wittmund",
+        "en": "Wittmund",
+        "es": "Wittmund",
+        "fr": "Wittmund",
+        "it": "Wittmund",
+        "nl": "Wittmund"
+      },
+      "aliases": [
+        "Wittmund",
+        "Wittmund Ostfriesland",
+        "Wittmund Niedersachsen",
+        "Wittmund Germany"
+      ],
+      "sources": [
+        "https://www.wittmund-tourismus.de/wittmund/kultur-und-geschichte",
+        "https://www.wittmund-tourismus.de/wittmund/jan-schuepps-digitale-stadtfuehrung-in-wittmund",
+        "https://www.ostfriesland.travel/orte/landkreis-wittmund/wittmund"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Wittmund in Ostfriesland und historisches Zentrum des Harlingerlands. Entstand um 900 am erhöhten Geestrand. Stadtrechte 1567 verliehen, später verloren, 1929 erneut verliehen. St.-Nicolai-Kirche mit Vorgängerbau urkundlich 884 erwähnt; heutiger Bau 1775/76. Peldemühle von 1741 gilt als älteste vollständig erhaltene Galerieholländermühle Deutschlands und beherbergt Kunst- und Kulturangebote. Historisches Kreishaus 1899–1901 nach Plänen Ludwig Klingenbergs. Innenstadt mit Backsteinarchitektur und Hands of Fame. Repräsentativer Map-Punkt 53.5753,7.7786, Zoom 16. Quellen: Stadt Wittmund Tourismus, Ostfriesland.travel."
     }
   ],
   "version": 1503
