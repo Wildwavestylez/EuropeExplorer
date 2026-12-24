@@ -1,5 +1,5 @@
 {
-  "registry_version": 1503,
+  "registry_version": 1504,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76202,6 +76202,57 @@
         "Bad Bentheim, Germany"
       ],
       "editorial_notes": "Historické lázeňské město v Dolním Sasku pod hradem Bentheim, doloženým kolem roku 1050; významná středověká výšinná pevnost na pískovcovém návrší a tradice solných pramenů."
+    },
+    {
+      "id": "de-moormerland",
+      "name": "Moormerland",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/moormerland",
+      "source_file": "seo-pages/places/germany/moormerland.js",
+      "coordinates": {
+        "lat": 53.31972,
+        "lon": 7.42278
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moormerland",
+        "de": "Moormerland",
+        "en": "Moormerland",
+        "es": "Moormerland",
+        "fr": "Moormerland",
+        "it": "Moormerland",
+        "nl": "Moormerland"
+      },
+      "aliases": [
+        "Moormerland",
+        "Gemeinde Moormerland",
+        "Moormerland, Ostfriesland",
+        "Moormerland, Niedersachsen",
+        "Moormerland, Germany"
+      ],
+      "sources": [
+        "https://www.moormerland.de/freizeit/kultur/sehenswertes",
+        "https://www.moormerland-tourismus.de/urlaubserlebnisse/sehenswertes",
+        "https://www.ostfriesland.travel/orte/landkreis-leer/moormerland",
+        "https://commons.wikimedia.org/wiki/File:Einm%C3%BCndung_des_Ems-Seitenkanals_in_die_Ems_(2025).jpg"
+      ],
+      "editorial_notes": "Samostatná městská/obecní destinace v Landkreis Leer, jižní Ostfriesland; obec vznikla 1. 1. 1973 sloučením jedenácti dříve samostatných vesnic. Charakteristická krajina Fehn s dlouhými kanály (Wieken), klapkovými mosty, cihlovými domy, historickými kostely a mlýny. Mühle Neermoor byla postavena 1884; Warsingsfehnská galerie-holandská větrná mlýna byla po požáru 1885 znovu postavena 1887. Oldersum: historický přístav, Alte Waage, muzeum Alte Seilerei a Oldersumer Park. Emssperrwerk je moderní pobřežní a vodohospodářská stavba u Gandersumu. Reprezentativní mapový bod: obecní střed/Waringsfehn 53.31972,7.42278, zoom 14. Hero foto: Einmündung des Ems-Seitenkanals in die Ems (2025).jpg, Joachim Kohler, Wikimedia Commons, CC BY-SA 4.0; snímek zachycuje vodní krajinu Moormerland-Oldersum. Zdroje: https://www.moormerland.de/freizeit/kultur/sehenswertes ; https://www.moormerland-tourismus.de/urlaubserlebnisse/sehenswertes ; https://www.ostfriesland.travel/orte/landkreis-leer/moormerland ; https://commons.wikimedia.org/wiki/File:Einmündung_des_Ems-Seitenkanals_in_die_Ems_(2025).jpg"
     }
   ],
   "version": 1503
