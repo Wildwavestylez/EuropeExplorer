@@ -1,5 +1,5 @@
 {
-  "registry_version": 1517,
+  "registry_version": 1518,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77596,7 +77596,54 @@
         "https://commons.wikimedia.org/wiki/File:Borna,_das_Rathaus_und_Markt.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Leipzig südlich von Leipzig an der Wyhra. Erstmalige urkundliche Erwähnung 1251. Historischer Markt und Rathaus, Stadtkirche St. Marien: spätgotischer Bau ab 1411, geweiht 1456, Marienaltar von 1511/12 (Meister H. W.). Romanische Kunigundenkirche aus dem 12. Jahrhundert. Reichstor als letzter Rest der Stadtbefestigung, 1723 barock erneuert und heute Museum zur Stadt- und Bergbaugeschichte. Braunkohleabbau und Eisenbahn prägten die Stadt seit dem 19. Jahrhundert. Emmauskirche, romanische Kirche aus Heuersdorf, wurde 2007 vollständig nach Borna versetzt, um sie vor dem Tagebau zu retten. Kartenmittelpunkt 51.1250,12.4975, Zoom 16. Foto Rathaus und Markt: Dguendel, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Borna, Leipzig Region Tourism, Museum Borna, Wikimedia Commons."
+    },
+    {
+      "id": "de-grimma",
+      "name": "Grimma",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/grimma",
+      "source_file": "seo-pages/places/germany/grimma.js",
+      "coordinates": {
+        "lat": 51.2365,
+        "lon": 12.729
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grimma",
+        "de": "Grimma",
+        "en": "Grimma",
+        "es": "Grimma",
+        "fr": "Grimma",
+        "it": "Grimma",
+        "nl": "Grimma"
+      },
+      "aliases": [
+        "Grimma, Saxony, Germany",
+        "Grimma im Muldental"
+      ],
+      "sources": [
+        "https://www.sachsen-tourismus.de/reiseziele/stadtschoenheiten/grimma",
+        "https://www.leipzig.travel/poi/grimma/",
+        "https://commons.wikimedia.org/wiki/File:Grimma_Rathaus_2022CF_01.jpg"
+      ],
+      "editorial_notes": "Historische Kreisstadt im Landkreis Leipzig an der Mulde; gut erhaltene Altstadt mit Renaissance-Rathaus, Frauenkirche, über 400 m Stadtmauer und Pöppelmannbrücke; Kloster Nimbschen mit Katharina von Bora; Muldenlandschaft. Kartenmittelpunkt 51.2365,12.7290, Zoom 16. Foto Rathaus und Marktplatz: Clemensfranz, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
-  "version": 1515
+  "version": 1516
 }
