@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/varel', DESTINATION_ID='de-varel'
 const CENTER={lat:'53.3969',lon:'8.1362',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://upload.wikimedia.org/wikipedia/commons/3/3b/Varel_Schlosskirche.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Varel_Schlosskirche.jpg',author:'Wikimedia Commons contributors',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/40909_Varel_Kirche_v_SSW.JPG'
+const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:40909_Varel_Kirche_v_SSW.JPG',author:'Ulamm',license:'GFDL 1.2',licenseUrl:'https://www.gnu.org/licenses/old-licenses/fdl-1.2.html'}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
