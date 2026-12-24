@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-duelmen",
+      "name": "Dülmen",
+      "route": "/places/germany/duelmen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.8312,
+        "lon": 7.28
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dülmen",
+        "de": "Dülmen",
+        "en": "Dülmen",
+        "es": "Dülmen",
+        "fr": "Dülmen",
+        "it": "Dülmen",
+        "nl": "Dülmen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-essen",
       "name": "Essen",
       "route": "/places/germany/essen",
@@ -96,6 +127,37 @@
         "fr": "Gummersbach",
         "it": "Gummersbach",
         "nl": "Gummersbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-recklinghausen",
+      "name": "Recklinghausen",
+      "route": "/places/germany/recklinghausen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.6121,
+        "lon": 7.1999
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Recklinghausen",
+        "de": "Recklinghausen",
+        "en": "Recklinghausen",
+        "es": "Recklinghausen",
+        "fr": "Recklinghausen",
+        "it": "Recklinghausen",
+        "nl": "Recklinghausen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
