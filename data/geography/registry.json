@@ -1,7 +1,7 @@
 {
-  "registry_version": 1524,
+  "registry_version": 1525,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "supported_languages": [
     "cs",
     "de",
@@ -78236,13 +78236,41 @@
       "indexing_status": "unknown",
       "route": "/places/germany/gotha",
       "source_file": "seo-pages/places/germany/gotha.js",
-      "coordinates": {"lat": 50.9481, "lon": 10.7017},
+      "coordinates": {
+        "lat": 50.9481,
+        "lon": 10.7017
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": {"cs": "Gotha", "de": "Gotha", "en": "Gotha", "es": "Gotha", "fr": "Gotha", "it": "Gotha", "nl": "Gotha"},
-      "aliases": ["Gotha", "Gotha, Thüringen", "Gotha, Germany"],
-      "sources": ["https://www.friedenstein.de/schloss-friedenstein","https://www.thueringerschloesser.de/en/object/friedenstein-castle-and-the-ducal-park/","https://www.germany.travel/en/royal-palaces-castles/friedenstein-palace-gotha.html","https://commons.wikimedia.org/wiki/File:Schloss_Friedenstein,_Au%C3%9Fenansicht_-_Blick_auf_das_Schloss_mit_Rosengarten,_Inventarnummer_26504.jpg"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gotha",
+        "de": "Gotha",
+        "en": "Gotha",
+        "es": "Gotha",
+        "fr": "Gotha",
+        "it": "Gotha",
+        "nl": "Gotha"
+      },
+      "aliases": [
+        "Gotha",
+        "Gotha, Thüringen",
+        "Gotha, Germany"
+      ],
+      "sources": [
+        "https://www.friedenstein.de/schloss-friedenstein",
+        "https://www.thueringerschloesser.de/en/object/friedenstein-castle-and-the-ducal-park/",
+        "https://www.germany.travel/en/royal-palaces-castles/friedenstein-palace-gotha.html",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Friedenstein,_Au%C3%9Fenansicht_-_Blick_auf_das_Schloss_mit_Rosengarten,_Inventarnummer_26504.jpg"
+      ],
       "editorial_notes": "Gotha je historická vévodská rezidenční destinace v Durynsku. Schloss Friedenstein nechal vévoda Ernst I. budovat od 1643 na ruinách Grimmensteinu; dokončeno v polovině 17. století. Rezidence spojovala dvorský život, správu, knihovnu, archiv a sbírky. Ekhofovo divadlo uchovává mimořádně zachovalou historickou dřevěnou jevištní techniku; v areálu také oranžerie, anglický park, muzea a Forschungsbibliothek Gotha. Mapový bod 50.9481,10.7017, zoom 16. Hero fotografie Friedenstein Stiftung Gotha, Wikimedia Commons, CC BY 4.0."
     },
     {
@@ -78295,7 +78323,58 @@
         "https://commons.wikimedia.org/wiki/File:Wartburg.jpg"
       ],
       "editorial_notes": "Významná historická městská destinace na severozápadním okraji Durynského lesa, známá hradem Wartburg (UNESCO od 1999), Lutherovým pobytem a překladem Nového zákona 1521–1522, rodištěm Johanna Sebastiana Bacha (1685) a tradicí automobilového průmyslu od 19. století. Historické centrum kolem Marktplatz a Georgenkirche; Lutherhaus, Bachhaus, Drachenschlucht a Rennsteig v okolní krajině. Reprezentativní mapový bod historického centra/Marktplatz 50.9747,10.3161, zoom 16. Hero fotografie Wartburg.jpg, Transalbi, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský turistický portál Eisenach, Thüringer Städte, Wartburgkreis, Thüringen entdecken, Wikimedia Commons."
+    },
+    {
+      "id": "de-waltershausen",
+      "name": "Waltershausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/waltershausen",
+      "source_file": "seo-pages/places/germany/waltershausen.js",
+      "coordinates": {
+        "lat": 50.896,
+        "lon": 10.5502
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waltershausen",
+        "de": "Waltershausen",
+        "en": "Waltershausen",
+        "es": "Waltershausen",
+        "fr": "Waltershausen",
+        "it": "Waltershausen",
+        "nl": "Waltershausen"
+      },
+      "aliases": [
+        "Waltershausen",
+        "Waltershausen, Thüringen",
+        "Waltershausen, Germany"
+      ],
+      "sources": [
+        "https://www.waltershausen.de/leben/unsere-stadt-und-ortsteile/waltershausen/",
+        "https://www.waltershausen.de/tourismus/sehenswertes/stadtkirche-zur-gotteshilfe/",
+        "https://www.waltershausen.de/tourismus/sehenswertes/schloss-tenneberg/",
+        "https://www.tourismus-thueringer-wald.de/ort/waltershausen",
+        "https://www.tourismus-thueringer-wald.de/bach-und-mehr/stadtkirche-zur-gotteshilfe-waltershausen",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Tenneberg,_1,_Waltershausen,_Landkreis_Gotha.jpg"
+      ],
+      "editorial_notes": "Historické město Landkreis Gotha na severním okraji Thüringer Wald; poprvé písemně doloženo 1209, městská práva doložena 1326. Schloss Tenneberg, nejstarší zmínka 1176, nad městem; dnes muzeum regionální historie a panenek. Hrázděná radnice z 1441. Stadtkirche Zur Gotteshilfe vystavěna 1719–1723 jako významný barokní centrální kostel, její varhany Tobias Trost 1724–1726. Waltershausenská panenkářská výroba začala 1816. Blízký Thüringer Wald, Inselsberg a Rennsteig. Mapový bod 50.8960,10.5502, zoom 16. Hero fotografie Schloss Tenneberg: GeorgDerReisende, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Waltershausen, Tourismus Thüringer Wald, Wikimedia Commons."
     }
   ],
-  "version": 1520
+  "version": 1521
 }
