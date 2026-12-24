@@ -1,5 +1,5 @@
 {
-  "registry_version": 1483,
+  "registry_version": 1484,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73249,7 +73249,56 @@
         "https://commons.wikimedia.org/wiki/File:New_Town_Hall,_Hanover.jpg"
       ],
       "editorial_notes": "Hannover je hlavní město Dolního Saska a významné kulturní, správní a dopravní centrum. Altstadt s Marktkirche a Starou radnicí, Nová radnice (dokončena 1913; založena na 6 026 bukových pilotách, kopule cca 97,7 m), Herrenhäuser Gärten (Velká zahrada cca 50,2 ha; významný barokní soubor), Maschsee a městský les Eilenriede. Reprezentativní mapový bod: Neues Rathaus/Maschpark 52.3676,9.7373 zoom 16. Hero fotografie: New Town Hall, Hanover.jpg, LuayAS, Wikimedia Commons, CC BY-SA 4.0. Zdroje Visit Hannover/Hannover.de a Wikimedia. Městská stránka, global discovery scope."
+    },
+    {
+      "id": "de-garbsen",
+      "name": "Garbsen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/garbsen",
+      "source_file": "seo-pages/places/germany/garbsen.js",
+      "coordinates": {
+        "lat": 52.425,
+        "lon": 9.598
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Garbsen",
+        "de": "Garbsen",
+        "en": "Garbsen",
+        "es": "Garbsen",
+        "fr": "Garbsen",
+        "it": "Garbsen",
+        "nl": "Garbsen"
+      },
+      "aliases": [
+        "Garbsen, Lower Saxony",
+        "Garbsen, Germany"
+      ],
+      "sources": [
+        "https://www.garbsen.de/",
+        "https://www.garbsen.de/downloads/datei/MWIwZmQ1NTE1NmRkNTliMUJlZGJaYnlNK2dibWFWOU5jM2N0ZDVGRXUvVFUwT1kyK2dVbEw1ZFZMQ1pmVHJHQmc1VENmTkhhcTRIQWZvUjRFQ1MxQnJ2Tnc0Tzg2T21WbmdYSHlQbURjSEw4N0ZNdmd4dGlDMnJaSVNyakNibFJ3cGVMejJieThPdS9HaWo0N0toYlFRUnczYmRiZ0JsNTVtMGs4U0lQYzVhMFhSZzV5M2cxODBxLzdCMD0",
+        "https://www.visit-hannover.com/en/Kultur-Sehensw%C3%BCrdigkeiten/Hannover-Urlaubsregion/Kommunen-in-der-Region-Hannover/Garbsen",
+        "https://www.hannover.de/Kultur-Freizeit/Naherholung/Raus-in-die-Natur/Radfahren/Gr%C3%BCner-Ring/Marienwerder-Garbsen-Seelze",
+        "https://commons.wikimedia.org/wiki/File:Schwarzer_See,_2,_Berenbostel,_Garbsen,_Region_Hannover.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Region Hannover západně od Hannoveru; 13 Stadtteile, dnešní územní celek vznikl 1974, městská práva 1968. Berenbostel má dlouhou historii cihelen a jílových lomů; jejich bývalé těžební jámy Schwarzer See a Berenbosteler See jsou dnes rekreační zelené plochy. Další charakteristická místa: Stadtpark Garbsen, Mittellandkanal, moderní Garbsen-Mitte a historické vesnické části. Reprezentativní mapový bod: Schwarzer See/Stadtpark, 52.425,9.598 zoom 15. Hero fotografie: Schwarzer See, 2, Berenbostel, Garbsen, Region Hannover.jpg, GeorgDerReisende, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Garbsen, Visit Hannover, Hannover.de, Wikimedia Commons. Samostatná globální městská destinace, nikoli child page Hannoveru."
     }
   ],
-  "version": 1482
+  "version": 1483
 }
