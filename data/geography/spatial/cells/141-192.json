@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-grimma",
+      "name": "Grimma",
+      "route": "/places/germany/grimma",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2365,
+        "lon": 12.729
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grimma",
+        "de": "Grimma",
+        "en": "Grimma",
+        "es": "Grimma",
+        "fr": "Grimma",
+        "it": "Grimma",
+        "nl": "Grimma"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

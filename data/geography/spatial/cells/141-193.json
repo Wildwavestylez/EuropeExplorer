@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-torgau",
+      "name": "Torgau",
+      "route": "/places/germany/torgau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.559,
+        "lon": 13.004
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Torgau",
+        "de": "Torgau",
+        "en": "Torgau",
+        "es": "Torgau",
+        "fr": "Torgau",
+        "it": "Torgau",
+        "nl": "Torgau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
