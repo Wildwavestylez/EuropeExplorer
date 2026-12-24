@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-driburg",
+      "name": "Bad Driburg",
+      "route": "/places/germany/bad-driburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7328,
+        "lon": 9.0194
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Driburg",
+        "de": "Bad Driburg",
+        "en": "Bad Driburg",
+        "es": "Bad Driburg",
+        "fr": "Bad Driburg",
+        "it": "Bad Driburg",
+        "nl": "Bad Driburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-baunatal",
       "name": "Baunatal",
       "route": "/places/germany/baunatal",
