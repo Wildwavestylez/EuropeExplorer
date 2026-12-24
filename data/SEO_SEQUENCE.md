@@ -2140,7 +2140,7 @@ První společně potvrzené destinace v pořadí výroby:
 2129. Freistaat Thüringen – středoněmecká spolková země s historickými městy, kulturním dědictvím, Durynským lesem, hrady, zámky a krajinou spojenou s německou reformací — HOTOVO
 2130. Heilbad Heiligenstadt – Kreisstadt Landkreis Eichsfeld, historické lázeňské město s kostely, barokním centrem a kulturní tradicí regionu Eichsfeld — HOTOVO
 2131. Leinefelde-Worbis – významné město Landkreis Eichsfeld, dvojměstí s historickými částmi Worbis a Leinefelde, regionálními službami a krajinou severozápadního Durynska — HOTOVO
-2132. Nordhausen – Kreisstadt Landkreis Nordhausen, historické město na jižním okraji Harzu s dómem, muzei, starým centrem a tradicí výroby alkoholu
+2132. Nordhausen – Kreisstadt Landkreis Nordhausen, historické město na jižním okraji Harzu s dómem, muzei, starým centrem a tradicí výroby alkoholu — HOTOVO
 2133. Bleicherode – významné město Landkreis Nordhausen s historickým centrem, hornickou tradicí a polohou v krajině jižního Harzu
 2134. Bad Salzungen – Kreisstadt Wartburgkreis, historické lázeňské město u Werra s solnými prameny, promenádou a kulturními památkami
 2135. Eisenach – významné město Wartburgkreis s hradem Wartburg UNESCO, dědictvím Martina Luthera, Johannem Sebastianem Bachem a historickým centrem
