@@ -1,5 +1,5 @@
 {
-  "registry_version": 1527,
+  "registry_version": 1528,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -78509,6 +78509,55 @@
         "it": "Hildburghausen",
         "nl": "Hildburghausen"
       }
+    },
+    {
+      "id": "de-schleusingen",
+      "name": "Schleusingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schleusingen",
+      "source_file": "seo-pages/places/germany/schleusingen.js",
+      "coordinates": {
+        "lat": 50.5104,
+        "lon": 10.7568
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schleusingen",
+        "de": "Schleusingen",
+        "en": "Schleusingen",
+        "es": "Schleusingen",
+        "fr": "Schleusingen",
+        "it": "Schleusingen",
+        "nl": "Schleusingen"
+      },
+      "aliases": [
+        "Schleusingen, Thüringen",
+        "Schleusingen, Germany",
+        "Schleusingen im Landkreis Hildburghausen"
+      ],
+      "sources": [
+        "https://schleusingen.de/leben-in-schleusingen/stadtportrait/",
+        "https://tourismus.schleusingen.de/seite/529789/allgemein",
+        "https://tourismus.schleusingen.de/seite/529795/naturhistorisches-museum.html",
+        "https://commons.wikimedia.org/wiki/File:Schleusingen,_Betholdsburg-20160421-002.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Landkreis Hildburghausen, jižní Durynsko, na jižním okraji Thüringer Wald v údolí řek Erle, Nahe a Schleuse. Poprvé doložena jako villa Slusungen 1232, městská práva 1412. Bertholdsburg založena počátkem 13. století; od 1274 sídlo henneberské linie Henneberg-Schleusingen, do 1583 rezidence; v 15.–16. století přestavěna na renesanční zámek. Dnes NaturHistorisches Museum s regionální historií, minerály, geologií a fosiliemi. Historické tržiště s kašnou z 1710. Reprezentativní mapový bod 50.5104,10.7568, zoom 17. Hero photo: Schleusingen, Betholdsburg-20160421-002.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Stadt Schleusingen, Tourismusschleusingen, Museum Schleusingen a Wikimedia Commons."
     }
   ],
   "version": 1521
