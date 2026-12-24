@@ -1987,7 +1987,7 @@ První společně potvrzené destinace v pořadí výroby:
 1978. Bocholt – největší město Kreis Borken, historické centrum s radnicí, textilním dědictvím, muzeem LWL-Industriemuseum a cykloturistickými trasami u nizozemské hranice — HOTOVO
 1979. Coesfeld – Kreisstadt Kreis Coesfeld, historické město s tržištěm, barokními branami, kostelem sv. Lamberta a významnou regionální funkcí — HOTOVO
 1980. Dülmen – největší další město Kreis Coesfeld, známé divokými koňmi Dülmener Wildpferde, historickým centrem, zámkem a přírodní krajinou Münsterlandu — HOTOVO
-1981. Recklinghausen – Kreisstadt Kreis Recklinghausen, historické staré město s gotickou radnicí, festivalem Ruhrfestspiele a významným kulturním centrem na severním okraji Porúří
+1981. Recklinghausen – Kreisstadt Kreis Recklinghausen, historické staré město s gotickou radnicí, festivalem Ruhrfestspiele a významným kulturním centrem na severním okraji Porúří — HOTOVO
 1982. Marl – jedno z největších měst Kreis Recklinghausen, průmyslové a moderní regionální centrum s muzeem Glaskasten, sochařskými instalacemi a dědictvím těžby uhlí
 1983. Steinfurt – Kreisstadt Kreis Steinfurt, historické město s hradem Burgsteinfurt, starým tržištěm a charakteristickou krajinou severního Münsterlandu
 1984. Rheine – největší město Kreis Steinfurt, historické centrum na řece Ems s klášterem Bentlage, říční promenádou a významnou regionální funkcí
