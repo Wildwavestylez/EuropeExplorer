@@ -1,5 +1,5 @@
 {
-  "registry_version": 1501,
+  "registry_version": 1502,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -18,7 +18,8 @@
     "IT",
     "SK",
     "VA",
-    "DE"
+    "DE",
+    "NO"
   ],
   "destination_types": [
     "archaeological_site",
@@ -74663,6 +74664,56 @@
         "https://commons.wikimedia.org/wiki/Category:Celle_Castle"
       ],
       "editorial_notes": "Městská landing page Celle v Dolním Sasku. Celle je známé zachovaným historickým centrem s více než 400 hrázděnými domy, vévodským renesančním zámkem Schloss Celle s barokním divadlem a muzeem, Stadtkirche St. Marien s věží a tradičním městským uspořádáním. Zámek je spojen s welfskou historií; Celle bylo rezidenčním městem vévodů z Braunschweigu-Lüneburgu. Mapový bod reprezentuje historické centrum a Schloss Celle: 52.6230,10.0805, zoom 16. Hero fotografie Schloss Celle, Wikimedia Commons; ověřit konkrétní soubor/licenci v průběhu implementace. Zdroje: Celle Tourismus, Stadt Celle, Schloss Celle."
+    },
+    {
+      "id": "no-bergen",
+      "name": "Bergen",
+      "country_code": "NO",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/norway/bergen",
+      "source_file": "seo-pages/places/norway/bergen.js",
+      "coordinates": {
+        "lat": 60.397,
+        "lon": 5.324
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bergen",
+        "de": "Bergen",
+        "en": "Bergen",
+        "es": "Bergen",
+        "fr": "Bergen",
+        "it": "Bergen",
+        "nl": "Bergen"
+      },
+      "aliases": [
+        "Bergen",
+        "Bergen, Vestland",
+        "Bergen, Norway",
+        "Bergen, Norwegen"
+      ],
+      "sources": [
+        "https://en.visitbergen.com/plan-your-trip/about-bergen/history-of-bergen-r859386",
+        "https://whc.unesco.org/en/list/59",
+        "https://www.visitnorway.com/places-to-go/fjord-norway/bergen/",
+        "https://commons.wikimedia.org/wiki/File:Bryggen_waterfront_reflections_at_night_Bergen_Norway.jpg"
+      ],
+      "editorial_notes": "Bergen, historické přístavní město na západním pobřeží Norska, tradičně datované k založení roku 1070 králem Olavem Kyrrem. Bryggen je dochované hanzovní nábřeží s dřevěnou městskou strukturou, po požárech obnovované podle tradičního půdorysu; zapsáno na UNESCO 1979. Bergenhus, kostel sv. Marie, přístav Vågen, horské vyhlídky a fjordové zázemí. Reprezentativní mapový bod: 60.3970,5.3240, zoom 16. Hero fotografie Bryggen waterfront reflections at night Bergen Norway.jpg, autor Smtunli, CC BY-SA 4.0, metadata ověřena na Wikimedia Commons."
     }
   ],
   "version": 1492
