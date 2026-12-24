@@ -2029,7 +2029,7 @@ První společně potvrzené destinace v pořadí výroby:
 2020. Hamm – samostatné město (kreisfreie Stadt) na východě Porúří, regionální centrum s historickým jádrem, hinduistickým chrámem Sri Kamadchi Ampal a rozsáhlým parkem Maximilianpark — HOTOVO
 2021. Herne — HOTOVO
 2022. Niedersachsen — HOTOVO
-2023. Hannover – hlavní město Niedersachsen a centrum zvláštní správní oblasti Region Hannover, známé historickým Altstadtem, Herrenhäuser Gärten, Maschsee, veletržním areálem a významnou kulturní i dopravní funkcí
+2023. Hannover – hlavní město Niedersachsen a centrum zvláštní správní oblasti Region Hannover, známé historickým Altstadtem, Herrenhäuser Gärten, Maschsee, veletržním areálem a významnou kulturní i dopravní funkcí — HOTOVO
 2024. Garbsen – jedno z největších měst Region Hannover mimo hlavní město, moderní regionální centrum u jezera Berenbostel a přírodních oblastí, s dobrou dostupností do Hannoveru
 2025. Diepholz – Kreisstadt Landkreis Diepholz, historické správní centrum s tržištěm, zámkem a muzeem, ležící v krajině mezi Dümmer See a Lüneburským vřesovištěm
 2026. Syke – významné město Landkreis Diepholz a jedno z jeho největších sídel, zelené regionální centrum s historickým jádrem, Friedeholz a polohou jižně od Brém
