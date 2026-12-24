@@ -1,5 +1,5 @@
 {
-  "registry_version": 1513,
+  "registry_version": 1514,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77250,6 +77250,56 @@
         "https://commons.wikimedia.org/wiki/File:20071016300MDR_Glauchau_Schlo%C3%9F_Forder-_und_Hinterglauchau.jpg"
       ],
       "editorial_notes": "Samostatná globální městská destinace Glauchau v Sasku, Landkreis Zwickau, v údolí Zwickauer Mulde, známá jako město na sedmi pahorcích. Hradní počátky v 12. století; Glauchau poprvé písemně uvedeno 1240. Zámecký komplex Forder- a Hinterglauchau spojený s rodem Schönburgů: středověká hradní rezidence byla přestavěna do pozdně gotické podoby a rozšířena v první polovině 16. století. St. Georgenkirche po městském požáru znovu vystavěna a vysvěcena 1728; zachovává Silbermannovy varhany z 1730, 27 rejstříků. Historický Marktplatz, tkalcovská tradice, městské pahorky a Schlosspark. Reprezentativní mapový bod 50.8167,12.5388, zoom 17, u zámeckého komplexu/Starého města. Hero foto: 20071016300MDR Glauchau Schloß Forder- und Hinterglauchau.jpg, Jörg Blobelt, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Glauchau – Schlösserkomplex, Stadtkirche St. Georgen, Marktplatz; Schlösserland Sachsen – Schloss Glauchau; Erzgebirge tourist portal; Wikimedia Commons."
+    },
+    {
+      "id": "de-hoyerswerda",
+      "name": "Hoyerswerda",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/hoyerswerda",
+      "source_file": "seo-pages/places/germany/hoyerswerda.js",
+      "coordinates": {
+        "lat": 51.4378,
+        "lon": 14.25
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hoyerswerda",
+        "de": "Hoyerswerda",
+        "en": "Hoyerswerda",
+        "es": "Hoyerswerda",
+        "fr": "Hoyerswerda",
+        "it": "Hoyerswerda",
+        "nl": "Hoyerswerda"
+      },
+      "aliases": [
+        "Hoyerswerda",
+        "Wojerecy",
+        "Hoyerswerda, Saxony",
+        "Hoyerswerda, Germany"
+      ],
+      "sources": [
+        "https://www.hoyerswerda.de/stadtinfo/stadtportrait/stadtgeschichte/",
+        "https://www.hoyerswerda.de/kultur-und-tourismus/wissenswertes/",
+        "https://www.hoyerswerda.de/kultur-und-tourismus/sehenswertes/",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Hoyerswerda_1.JPG"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Horní Lužici, Sasko, okres Bautzen. Hoyerswerda (lužickosrbsky Wojerecy) poprvé písemně zmíněna 1268, městská práva 1423. Zámek má původ ve vodním hradu 13. století, renesanční podobu získal za Seyfrieda von Promnitz koncem 16. století, v 18. století doplněn barokními prvky; dnes městské muzeum, vedle zoo. Nové město stavěno od 1955 pro hnědouhelný a energetický průmysl, vrchol přibližně 72 tisíc obyvatel 1981. Strukturální změna přetváří bývalé doly v Lausitzer Seenland. Reprezentativní mapový bod historického centra a zámku: 51.4378,14.2500, zoom 16. Hero fotografie Schloss Hoyerswerda 1.JPG, SeptemberWoman, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Stadtgeschichte, městský turistický portál a Wikimedia Commons."
     }
   ],
   "version": 1513
