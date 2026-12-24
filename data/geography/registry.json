@@ -1,5 +1,5 @@
 {
-  "registry_version": 1518,
+  "registry_version": 1519,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77643,6 +77643,54 @@
         "https://commons.wikimedia.org/wiki/File:Grimma_Rathaus_2022CF_01.jpg"
       ],
       "editorial_notes": "Historische Kreisstadt im Landkreis Leipzig an der Mulde; gut erhaltene Altstadt mit Renaissance-Rathaus, Frauenkirche, über 400 m Stadtmauer und Pöppelmannbrücke; Kloster Nimbschen mit Katharina von Bora; Muldenlandschaft. Kartenmittelpunkt 51.2365,12.7290, Zoom 16. Foto Rathaus und Marktplatz: Clemensfranz, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-torgau",
+      "name": "Torgau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/torgau",
+      "source_file": "seo-pages/places/germany/torgau.js",
+      "coordinates": {
+        "lat": 51.559,
+        "lon": 13.004
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Torgau",
+        "de": "Torgau",
+        "en": "Torgau",
+        "es": "Torgau",
+        "fr": "Torgau",
+        "it": "Torgau",
+        "nl": "Torgau"
+      },
+      "aliases": [
+        "Torgau, Saxony, Germany",
+        "Torgau Landkreis Nordsachsen"
+      ],
+      "sources": [
+        "https://www.torgau.eu/stadt-geschichte/willkommen/unser-torgau",
+        "https://www.visit-dresden-elbland.de/en/torgau/",
+        "https://www.torgau-tourismus.de/en/experience-torgau/cultural",
+        "https://commons.wikimedia.org/wiki/File:L03_160_Torgau,_Schloss_Hartenfels.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Nordsachsen an der Elbe, erstmals 973 erwähnt. Schloss Hartenfels ist eine bedeutende und gut erhaltene Residenz der frühen deutschen Renaissance. Martin Luther weihte die Schlosskapelle 1544 persönlich ein, sie gilt als erster neu errichteter protestantischer Kirchenbau dieser Art. Katharina von Bora starb in Torgau; ihr Grab liegt in St. Marien. Mehr als 500 Einzeldenkmale in der Altstadt. Im April 1945 trafen amerikanische und sowjetische Truppen an der Elbe aufeinander. Kartenmittelpunkt 51.5590,13.0040, Zoom 16. Foto Schloss Hartenfels: Falk2, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 1516
