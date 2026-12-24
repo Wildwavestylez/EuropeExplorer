@@ -1,0 +1,128 @@
+import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const SITE='https://europe-explorer.org', SLUG='/places/germany/arnsberg', ID='de-arnsberg', CENTER={lat:'51.3967',lon:'8.0647',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Arnsberg_Schloss_Arnsberg_FFSN-4151.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Arnsberg_Schloss_Arnsberg_FFSN-4151.jpg',author:'Petra Klawikowski',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
+const T={
+  "cs": {
+    "locale": "cs_CZ",
+    "country": "Německo",
+    "region": "Severní Porýní-Vestfálsko",
+    "title": "Arnsberg – historické Sauerland, hradní zřícenina a údolí Ruhr | Europe Explorer",
+    "description": "Objevte Arnsberg: středověké uličky, zříceninu kurfiřtského hradu, zvonovou věž, klášter Wedinghausen i přírodu Sauerlandu.",
+    "kicker": "Historické město na hřebeni nad řekou Ruhr",
+    "lead": "Arnsberg spojuje malebné středověké centrum, ruiny někdejšího kurfiřtského hradu a klasicistní pruskou čtvrť. Z okolních lesů a údolí řeky Ruhr se otevírá další tvář Sauerlandu.",
+    "support": "Prozkoumejte staré město, Schlossberg, klášter Wedinghausen a zelené okolí Arnsbergu na mapě Europe Exploreru.",
+    "cta": "Prozkoumat Arnsberg na mapě",
+    "storyTitle": "Od hradu arnsberských hrabat k pruskému správnímu městu",
+    "factLabel": "Věděli jste?",
+    "fact": "Arnsberg získal městská práva nejpozději roku 1238 a až do roku 1803 byl hlavním městem Vestfálského vévodství.",
+    "imageAlt": "Středověká zřícenina hradu Arnsberg na zalesněném Schlossbergu nad historickým městem",
+    "story": "Arnsberg se od 11. století rozvíjel jako sídlo hrabat a jeho hrad na kopci nad smyčkou řeky Ruhr se stal symbolem středověké moci. Město získalo práva nejpozději roku 1238 a po předání hrabství Kolínsku roku 1368 zůstalo po staletí centrem Vestfálského vévodství. Hrad byl později přestavěn na reprezentativní renesanční rezidenci, kterou v roce 1762 zničila válka; dnes její ruiny tvoří výraznou dominantu Schlossbergu. Pod kopcem se vine historické jádro s hrázděnými domy, úzkými uličkami a zvonovou věží, zatímco Neumarkt připomíná klasicistní čtvrť vybudovanou za Pruska. Klášter Wedinghausen a Sauerlandské muzeum doplňují příběh církevní i správní minulosti. Arnsberg leží v rozsáhlé lesnaté krajině přírodního parku Arnsberger Wald a řeka Ruhr jej propojuje s cyklotrasou RuhrtalRadweg.",
+    "back": "Zpět do Německa"
+  },
+  "de": {
+    "locale": "de_DE",
+    "country": "Deutschland",
+    "region": "Nordrhein-Westfalen",
+    "title": "Arnsberg – historische Stadt im Sauerland, Schlossruine und Ruhrtal | Europe Explorer",
+    "description": "Entdecken Sie Arnsberg mit mittelalterlichen Gassen, der Ruine des kurfürstlichen Schlosses, Glockenturm, Kloster Wedinghausen und Natur im Sauerland.",
+    "kicker": "Eine historische Stadt auf dem Bergrücken über der Ruhr",
+    "lead": "Arnsberg verbindet eine verwinkelte mittelalterliche Altstadt mit der Ruine des ehemaligen kurfürstlichen Schlosses und dem klassizistischen preußischen Viertel. Wälder und das Ruhrtal zeigen die naturnahe Seite des Sauerlands.",
+    "support": "Entdecken Sie Altstadt, Schlossberg, Kloster Wedinghausen und Arnsbergs grüne Umgebung auf der Europe-Explorer-Karte.",
+    "cta": "Arnsberg auf der Karte entdecken",
+    "storyTitle": "Vom Stammsitz der Grafen zur preußischen Verwaltungsstadt",
+    "factLabel": "Schon gewusst?",
+    "fact": "Arnsberg erhielt spätestens 1238 Stadtrechte und war bis 1803 Hauptstadt des Herzogtums Westfalen.",
+    "imageAlt": "Mittelalterliche Ruine des Schlosses Arnsberg auf dem bewaldeten Schlossberg über der Altstadt",
+    "story": "Seit dem 11. Jahrhundert entwickelte sich Arnsberg zum Sitz der Grafen; ihre Burg auf dem Höhenrücken über einer Ruhrschleife wurde zum Symbol mittelalterlicher Macht. Spätestens 1238 erhielt der Ort Stadtrechte. Nach der Übergabe der Grafschaft an Kurköln im Jahr 1368 blieb Arnsberg über Jahrhunderte Hauptstadt des Herzogtums Westfalen. Die Burg wurde später zu einer repräsentativen Renaissance-Residenz umgestaltet, die 1762 im Krieg zerstört wurde. Ihre Ruine prägt bis heute den Schlossberg. Darunter zieht sich die historische Altstadt mit Fachwerkhäusern, engen Gassen und dem Glockenturm entlang; am Neumarkt erinnert das klassizistische Viertel an die preußische Zeit. Kloster Wedinghausen und das Sauerland-Museum ergänzen die Geschichte von Kirche und Verwaltung. Arnsberg liegt in der ausgedehnten Waldlandschaft des Naturparks Arnsberger Wald, und die Ruhr verbindet die Stadt mit dem RuhrtalRadweg.",
+    "back": "Zurück nach Deutschland"
+  },
+  "en": {
+    "locale": "en_GB",
+    "country": "Germany",
+    "region": "North Rhine-Westphalia",
+    "title": "Arnsberg – historic Sauerland, castle ruins and the Ruhr Valley | Europe Explorer",
+    "description": "Explore Arnsberg’s medieval lanes, electoral castle ruins, bell tower, Wedinghausen Monastery and the wooded Sauerland landscape.",
+    "kicker": "A historic town on a ridge above the River Ruhr",
+    "lead": "Arnsberg brings together a winding medieval old town, the remains of a former electoral castle and a classical Prussian quarter. Woodlands and the Ruhr valley reveal the greener side of the Sauerland.",
+    "support": "Explore the old town, Schlossberg, Wedinghausen Monastery and Arnsberg’s green surroundings on the Europe Explorer map.",
+    "cta": "Explore Arnsberg on the map",
+    "storyTitle": "From the counts’ castle to a Prussian administrative town",
+    "factLabel": "Did you know?",
+    "fact": "Arnsberg had town rights by 1238 at the latest and served as capital of the Duchy of Westphalia until 1803.",
+    "imageAlt": "Medieval ruins of Arnsberg Castle on the wooded Schlossberg above the historic town",
+    "story": "From the eleventh century, Arnsberg grew as the seat of local counts, whose castle on a ridge above a bend in the River Ruhr became a symbol of medieval power. The town had rights by 1238 at the latest, and after the county passed to Cologne in 1368 it remained the capital of the Duchy of Westphalia for centuries. The castle was later transformed into a grand Renaissance residence, destroyed during war in 1762; its ruins still crown Schlossberg. Below, the old town winds through half-timbered houses, narrow lanes and the bell tower, while Neumarkt’s classical quarter recalls the Prussian era. Wedinghausen Monastery and the Sauerland Museum add layers of religious and regional history. Arnsberg sits amid the extensive forests of the Arnsberg Forest Nature Park, and the Ruhr links it to the Ruhr Valley Cycle Route.",
+    "back": "Back to Germany"
+  },
+  "es": {
+    "locale": "es_ES",
+    "country": "Alemania",
+    "region": "Renania del Norte-Westfalia",
+    "title": "Arnsberg – historia del Sauerland, ruinas del castillo y valle del Ruhr | Europe Explorer",
+    "description": "Descubre Arnsberg: callejuelas medievales, ruinas del castillo electoral, torre campanario, monasterio de Wedinghausen y bosques del Sauerland.",
+    "kicker": "Una ciudad histórica sobre una cresta junto al río Ruhr",
+    "lead": "Arnsberg reúne un casco antiguo medieval de callejuelas, las ruinas del antiguo castillo de los príncipes electores y un barrio neoclásico prusiano. Los bosques y el valle del Ruhr muestran su lado más natural.",
+    "support": "Explora el casco antiguo, Schlossberg, el monasterio de Wedinghausen y los alrededores verdes de Arnsberg en el mapa de Europe Explorer.",
+    "cta": "Explorar Arnsberg en el mapa",
+    "storyTitle": "Del castillo de los condes a la ciudad administrativa prusiana",
+    "factLabel": "¿Sabías que…?",
+    "fact": "Arnsberg obtuvo derechos urbanos como muy tarde en 1238 y fue capital del ducado de Westfalia hasta 1803.",
+    "imageAlt": "Ruinas medievales del castillo de Arnsberg en la colina boscosa de Schlossberg, sobre el casco histórico",
+    "story": "Desde el siglo XI, Arnsberg creció como residencia de los condes locales. Su castillo, situado en una cresta sobre un meandro del Ruhr, se convirtió en símbolo del poder medieval. La ciudad tenía derechos urbanos como muy tarde en 1238 y, tras pasar el condado a Colonia en 1368, siguió siendo durante siglos capital del ducado de Westfalia. Más tarde, el castillo se transformó en una residencia renacentista que fue destruida durante la guerra en 1762; sus ruinas aún dominan Schlossberg. Debajo se extiende el casco antiguo con casas entramadas, callejuelas y la torre campanario; Neumarkt conserva el barrio clásico de la época prusiana. El monasterio de Wedinghausen y el Museo del Sauerland completan la historia religiosa y regional. Arnsberg está rodeada por los extensos bosques del parque natural Arnsberger Wald, y el Ruhr la conecta con la ruta ciclista RuhrtalRadweg.",
+    "back": "Volver a Alemania"
+  },
+  "fr": {
+    "locale": "fr_FR",
+    "country": "Allemagne",
+    "region": "Rhénanie-du-Nord-Westphalie",
+    "title": "Arnsberg – patrimoine du Sauerland, ruines du château et vallée de la Ruhr | Europe Explorer",
+    "description": "Découvrez Arnsberg, ses ruelles médiévales, les ruines du château électoral, le clocher, le monastère de Wedinghausen et les forêts du Sauerland.",
+    "kicker": "Une ville historique sur une crête au-dessus de la Ruhr",
+    "lead": "Arnsberg associe une vieille ville médiévale aux ruelles sinueuses, les vestiges de l’ancien château des princes-électeurs et un quartier classique prussien. Les forêts et la vallée de la Ruhr révèlent le visage naturel du Sauerland.",
+    "support": "Explorez la vieille ville, le Schlossberg, le monastère de Wedinghausen et les environs verdoyants d’Arnsberg sur la carte Europe Explorer.",
+    "cta": "Explorer Arnsberg sur la carte",
+    "storyTitle": "Du château des comtes à la ville administrative prussienne",
+    "factLabel": "Le saviez-vous ?",
+    "fact": "Arnsberg possédait des droits urbains au plus tard en 1238 et fut capitale du duché de Westphalie jusqu’en 1803.",
+    "imageAlt": "Ruines médiévales du château d’Arnsberg sur le Schlossberg boisé dominant la vieille ville",
+    "story": "À partir du XIe siècle, Arnsberg se développa comme résidence des comtes locaux. Leur château, installé sur une crête au-dessus d’un méandre de la Ruhr, devint un symbole du pouvoir médiéval. La ville possédait des droits urbains au plus tard en 1238 et, après le transfert du comté à Cologne en 1368, resta pendant des siècles capitale du duché de Westphalie. Le château fut ensuite transformé en résidence Renaissance, détruite pendant la guerre en 1762 ; ses ruines dominent toujours le Schlossberg. En contrebas, la vieille ville serpente entre maisons à colombages, ruelles et clocher, tandis que le quartier classique de Neumarkt rappelle l’époque prussienne. Le monastère de Wedinghausen et le musée du Sauerland racontent l’histoire religieuse et régionale. Arnsberg se trouve au milieu des vastes forêts du parc naturel Arnsberger Wald, et la Ruhr la relie à la piste cyclable RuhrtalRadweg.",
+    "back": "Retour en Allemagne"
+  },
+  "it": {
+    "locale": "it_IT",
+    "country": "Germania",
+    "region": "Renania Settentrionale-Vestfalia",
+    "title": "Arnsberg – storia del Sauerland, rovine del castello e valle della Ruhr | Europe Explorer",
+    "description": "Scopri Arnsberg: vicoli medievali, rovine del castello principesco, torre campanaria, monastero di Wedinghausen e boschi del Sauerland.",
+    "kicker": "Una città storica sul crinale sopra il fiume Ruhr",
+    "lead": "Arnsberg unisce un centro storico medievale ricco di vicoli, i resti dell’antico castello dei principi elettori e un quartiere neoclassico prussiano. Boschi e valle della Ruhr raccontano il lato più naturale del Sauerland.",
+    "support": "Esplora il centro storico, Schlossberg, il monastero di Wedinghausen e i dintorni verdi di Arnsberg sulla mappa Europe Explorer.",
+    "cta": "Esplora Arnsberg sulla mappa",
+    "storyTitle": "Dal castello dei conti alla città amministrativa prussiana",
+    "factLabel": "Lo sapevi?",
+    "fact": "Arnsberg ottenne i diritti cittadini al più tardi nel 1238 e fu capitale del ducato di Westfalia fino al 1803.",
+    "imageAlt": "Rovine medievali del castello di Arnsberg sul boscoso Schlossberg sopra il centro storico",
+    "story": "Dall’XI secolo Arnsberg si sviluppò come sede dei conti locali. Il loro castello, su un crinale sopra un’ansa della Ruhr, divenne un simbolo del potere medievale. La città possedeva diritti civici al più tardi nel 1238 e, dopo il passaggio della contea a Colonia nel 1368, rimase per secoli capitale del ducato di Westfalia. In seguito il castello fu trasformato in una residenza rinascimentale, distrutta durante la guerra nel 1762; le rovine dominano ancora lo Schlossberg. Sotto si snoda il centro storico con case a graticcio, vicoli e torre campanaria, mentre il quartiere classico di Neumarkt ricorda l’epoca prussiana. Il monastero di Wedinghausen e il Museo del Sauerland raccontano la storia religiosa e regionale. Arnsberg è immersa nelle vaste foreste del parco naturale Arnsberger Wald, e la Ruhr la collega alla pista ciclabile RuhrtalRadweg.",
+    "back": "Torna in Germania"
+  },
+  "nl": {
+    "locale": "nl_NL",
+    "country": "Duitsland",
+    "region": "Noordrijn-Westfalen",
+    "title": "Arnsberg – historisch Sauerland, kasteelruïne en het Ruhrdal | Europe Explorer",
+    "description": "Ontdek Arnsberg met middeleeuwse straatjes, de ruïne van het keurvorstelijke kasteel, de klokkentoren, klooster Wedinghausen en de bossen van het Sauerland.",
+    "kicker": "Een historische stad op een heuvelrug boven de Ruhr",
+    "lead": "Arnsberg combineert een middeleeuwse binnenstad met kronkelende straatjes, de resten van het voormalige keurvorstelijke kasteel en een classicistische Pruisische wijk. Bossen en het Ruhrdal laten de groene kant van het Sauerland zien.",
+    "support": "Verken de oude binnenstad, Schlossberg, klooster Wedinghausen en het groene landschap rond Arnsberg op de Europe Explorer-kaart.",
+    "cta": "Arnsberg op de kaart ontdekken",
+    "storyTitle": "Van het kasteel van de graven tot een Pruisische bestuursstad",
+    "factLabel": "Wist je dat?",
+    "fact": "Arnsberg had uiterlijk in 1238 stadsrechten en was tot 1803 de hoofdstad van het hertogdom Westfalen.",
+    "imageAlt": "Middeleeuwse ruïnes van kasteel Arnsberg op de beboste Schlossberg boven de historische stad",
+    "story": "Vanaf de elfde eeuw groeide Arnsberg uit tot residentie van de plaatselijke graven. Hun kasteel op een heuvelrug boven een bocht van de Ruhr werd een symbool van middeleeuwse macht. Uiterlijk in 1238 kreeg de stad stadsrechten en nadat het graafschap in 1368 aan Keulen werd overgedragen, bleef Arnsberg eeuwenlang hoofdstad van het hertogdom Westfalen. Later werd het kasteel verbouwd tot een indrukwekkende renaissancewoning, die in 1762 tijdens de oorlog werd verwoest; de ruïnes domineren nog altijd de Schlossberg. Daaronder slingert de oude stad langs vakwerkhuizen, smalle stegen en de klokkentoren; de klassieke wijk rond Neumarkt herinnert aan de Pruisische tijd. Klooster Wedinghausen en het Sauerlandmuseum vertellen over de religieuze en regionale geschiedenis. Arnsberg ligt midden in de uitgestrekte bossen van het natuurpark Arnsberger Wald en de Ruhr verbindt de stad met de RuhrtalRadweg.",
+    "back": "Terug naar Duitsland"
+  }
+}
+export async function onRequestGet({params}){const lang=LANGS.includes(params.lang)?params.lang:'en',t=T[lang],canonical=SITE+'/'+lang+SLUG,alts=LANGS.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+'/'+l+SLUG+'">').join(''),links=LANGS.map(l=>'<a class="'+(l===lang?'active':'')+'" href="/'+l+SLUG+'" lang="'+l+'">'+l.toUpperCase()+'</a>').join(''),jsonLd={'@context':'https://schema.org','@graph':[{'@type':'City','name':'Arnsberg','url':canonical,'containedInPlace':{'@type':'AdministrativeArea','name':'North Rhine-Westphalia, Germany'},'geo':{'@type':'GeoCoordinates','latitude':CENTER.lat,'longitude':CENTER.lon}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':t.country,'item':SITE+'/'+lang+COUNTRY},{'@type':'ListItem','position':2,'name':t.region,'item':SITE+'/'+lang+REGION},{'@type':'ListItem','position':3,'name':'Arnsberg','item':canonical}]}]},breadcrumb='<div class="crumb"><div class="eyebrow"><a href="/'+lang+COUNTRY+'">'+esc(t.country)+'</a> · <a href="/'+lang+REGION+'">'+esc(t.region)+'</a> · <span aria-current="page">Arnsberg</span></div></div>',discovery=await destinationDiscoveryHtml(lang,ID),html=`<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t.title)}</title><meta name="description" content="${esc(t.description)}"><link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alts}<meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}"><script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g,'\\\\u003c')}</script><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b}*{box-sizing:border-box}body{margin:0;min-width:320px}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace}.languages a.active{color:#f2a65a;background:#263647}.hero{padding:58px clamp(24px,8vw,130px) 48px;background:radial-gradient(ellipse at 75% 35%,#20394d 0,transparent 45%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.crumb{margin-bottom:26px}.eyebrow,.kicker,.foot{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{color:#f2a65a}.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:clamp(34px,5vw,76px);align-items:center}.copy{max-width:760px}.kicker{color:#9aabb7;margin:0 0 18px}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:0 0 20px}.lead{color:#e6edf0;font-size:clamp(17px,1.8vw,20px);line-height:1.7;margin:0 0 18px}.map-support{color:#e3ad72;font-size:14px;line-height:1.65;margin:18px 0 0}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:220px;margin-top:25px}.photo-wrap{min-width:0;margin:0}.hero-photo{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #40576a;background:#142437}.photo-credit{margin:10px 0 0;color:#91a2ae;font-size:11px;line-height:1.6}.photo-credit a{color:#d8b080;text-decoration:none}.story{max-width:1180px;margin:0 auto;padding:58px 28px 50px}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d}.foot a{color:#c4d0d7;text-decoration:none}@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding-top:42px}.story{padding:42px 24px 48px}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.hero{padding:35px 22px 38px}.hero h1{letter-spacing:-1.8px}.lead{font-size:16px;line-height:1.65}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}
+</style></head><body><div class="shell"><header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${links}</nav></header><main><section class="hero">${breadcrumb}<div class="hero-grid"><div class="copy"><p class="kicker">${esc(t.kicker)}</p><h1>Arnsberg</h1><p class="lead">${esc(t.lead)}</p><p class="map-support">${esc(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${esc(t.cta)} <span aria-hidden="true">↗</span></a></div><figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" alt="${esc(t.imageAlt)}" width="1600" height="1200" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Wikimedia Commons · Reclus · CC0 1.0 · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Original file and licence</a></figcaption></figure></div></section><section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section>${discovery}</main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}${COUNTRY}">${esc(t.back)} ↗</a></footer></div></body></html>`;return new Response(html,{headers:{'content-type':'text/html;charset=UTF-8','cache-control':'public,max-age=300,s-maxage=3600'}})}
