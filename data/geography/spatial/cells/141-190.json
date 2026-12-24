@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-northeim",
+      "name": "Northeim",
+      "route": "/places/germany/northeim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.706,
+        "lon": 10
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Northeim",
+        "de": "Northeim",
+        "en": "Northeim",
+        "es": "Northeim",
+        "fr": "Northeim",
+        "it": "Northeim",
+        "nl": "Northeim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

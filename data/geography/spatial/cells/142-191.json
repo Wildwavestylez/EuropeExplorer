@@ -1,0 +1,42 @@
+{
+  "cell_id": "142-191",
+  "bounds": {
+    "minLat": 52,
+    "maxLat": 53,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "de-helmstedt",
+      "name": "Helmstedt",
+      "route": "/places/germany/helmstedt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.22929,
+        "lon": 11.00862
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Helmstedt",
+        "de": "Helmstedt",
+        "en": "Helmstedt",
+        "es": "Helmstedt",
+        "fr": "Helmstedt",
+        "it": "Helmstedt",
+        "nl": "Helmstedt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

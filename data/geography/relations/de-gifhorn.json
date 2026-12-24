@@ -3,12 +3,36 @@
   "locales": {
     "cs": [
       {
+        "id": "de-peine",
+        "name": "Peine",
+        "route": "/places/germany/peine",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "de-wittingen",
         "name": "Wittingen",
         "route": "/places/germany/wittingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
+      },
+      {
+        "id": "de-koenigslutter-am-elm",
+        "name": "Königslutter am Elm",
+        "route": "/places/germany/koenigslutter-am-elm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-helmstedt",
+        "name": "Helmstedt",
+        "route": "/places/germany/helmstedt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       },
       {
         "id": "de-hildesheim",
@@ -41,40 +65,40 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 65
-      },
-      {
-        "id": "de-bad-harzburg",
-        "name": "Bad Harzburg",
-        "route": "/places/germany/bad-harzburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-alfeld-leine",
-        "name": "Alfeld (Leine)",
-        "route": "/places/germany/alfeld-leine",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 89
       }
     ],
     "de": [
       {
+        "id": "de-peine",
+        "name": "Peine",
+        "route": "/places/germany/peine",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "de-wittingen",
         "name": "Wittingen",
         "route": "/places/germany/wittingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
+      },
+      {
+        "id": "de-koenigslutter-am-elm",
+        "name": "Königslutter am Elm",
+        "route": "/places/germany/koenigslutter-am-elm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-helmstedt",
+        "name": "Helmstedt",
+        "route": "/places/germany/helmstedt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       },
       {
         "id": "de-hildesheim",
@@ -107,40 +131,40 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 65
-      },
-      {
-        "id": "de-bad-harzburg",
-        "name": "Bad Harzburg",
-        "route": "/places/germany/bad-harzburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-alfeld-leine",
-        "name": "Alfeld (Leine)",
-        "route": "/places/germany/alfeld-leine",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 89
       }
     ],
     "en": [
       {
+        "id": "de-peine",
+        "name": "Peine",
+        "route": "/places/germany/peine",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "de-wittingen",
         "name": "Wittingen",
         "route": "/places/germany/wittingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
+      },
+      {
+        "id": "de-koenigslutter-am-elm",
+        "name": "Königslutter am Elm",
+        "route": "/places/germany/koenigslutter-am-elm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-helmstedt",
+        "name": "Helmstedt",
+        "route": "/places/germany/helmstedt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       },
       {
         "id": "de-hildesheim",
@@ -173,33 +197,17 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 65
-      },
-      {
-        "id": "de-bad-harzburg",
-        "name": "Bad Harzburg",
-        "route": "/places/germany/bad-harzburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-alfeld-leine",
-        "name": "Alfeld (Leine)",
-        "route": "/places/germany/alfeld-leine",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 89
       }
     ],
     "es": [
+      {
+        "id": "de-peine",
+        "name": "Peine",
+        "route": "/places/germany/peine",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
       {
         "id": "de-wittingen",
         "name": "Wittingen",
@@ -207,6 +215,22 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
+      },
+      {
+        "id": "de-koenigslutter-am-elm",
+        "name": "Königslutter am Elm",
+        "route": "/places/germany/koenigslutter-am-elm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-helmstedt",
+        "name": "Helmstedt",
+        "route": "/places/germany/helmstedt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       },
       {
         "id": "de-hildesheim",
@@ -239,33 +263,17 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 65
-      },
-      {
-        "id": "de-bad-harzburg",
-        "name": "Bad Harzburg",
-        "route": "/places/germany/bad-harzburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-alfeld-leine",
-        "name": "Alfeld (Leine)",
-        "route": "/places/germany/alfeld-leine",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 89
       }
     ],
     "fr": [
+      {
+        "id": "de-peine",
+        "name": "Peine",
+        "route": "/places/germany/peine",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
       {
         "id": "de-wittingen",
         "name": "Wittingen",
@@ -273,6 +281,22 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
+      },
+      {
+        "id": "de-koenigslutter-am-elm",
+        "name": "Königslutter am Elm",
+        "route": "/places/germany/koenigslutter-am-elm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-helmstedt",
+        "name": "Helmstedt",
+        "route": "/places/germany/helmstedt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       },
       {
         "id": "de-hildesheim",
@@ -305,40 +329,40 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 65
-      },
-      {
-        "id": "de-bad-harzburg",
-        "name": "Bad Harzburg",
-        "route": "/places/germany/bad-harzburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-alfeld-leine",
-        "name": "Alfeld (Leine)",
-        "route": "/places/germany/alfeld-leine",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 89
       }
     ],
     "it": [
       {
+        "id": "de-peine",
+        "name": "Peine",
+        "route": "/places/germany/peine",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "de-wittingen",
         "name": "Wittingen",
         "route": "/places/germany/wittingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
+      },
+      {
+        "id": "de-koenigslutter-am-elm",
+        "name": "Königslutter am Elm",
+        "route": "/places/germany/koenigslutter-am-elm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-helmstedt",
+        "name": "Helmstedt",
+        "route": "/places/germany/helmstedt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       },
       {
         "id": "de-hildesheim",
@@ -371,40 +395,40 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 65
-      },
-      {
-        "id": "de-bad-harzburg",
-        "name": "Bad Harzburg",
-        "route": "/places/germany/bad-harzburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-alfeld-leine",
-        "name": "Alfeld (Leine)",
-        "route": "/places/germany/alfeld-leine",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 89
       }
     ],
     "nl": [
       {
+        "id": "de-peine",
+        "name": "Peine",
+        "route": "/places/germany/peine",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
         "id": "de-wittingen",
         "name": "Wittingen",
         "route": "/places/germany/wittingen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
+      },
+      {
+        "id": "de-koenigslutter-am-elm",
+        "name": "Königslutter am Elm",
+        "route": "/places/germany/koenigslutter-am-elm",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "de-helmstedt",
+        "name": "Helmstedt",
+        "route": "/places/germany/helmstedt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       },
       {
         "id": "de-hildesheim",
@@ -437,30 +461,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 65
-      },
-      {
-        "id": "de-bad-harzburg",
-        "name": "Bad Harzburg",
-        "route": "/places/germany/bad-harzburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 67
-      },
-      {
-        "id": "de-alfeld-leine",
-        "name": "Alfeld (Leine)",
-        "route": "/places/germany/alfeld-leine",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 89
       }
     ]
   }
