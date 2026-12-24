@@ -2110,7 +2110,7 @@ První společně potvrzené destinace v pořadí výroby:
 2101. Emden – samostatné město (kreisfreie Stadt) ve východním Frísku, významný přístav s uměleckou galerií, námořním muzeem, historickým centrem a kanály — HOTOVO
 2102. Oldenburg – samostatné město (kreisfreie Stadt) a významné kulturní i univerzitní centrum s bývalým vévodským zámkem, historickým centrem, muzei a rozsáhlými parky — HOTOVO
 2103. Osnabrück – samostatné město (kreisfreie Stadt), historické centrum Vestfálského míru s radnicí, dómem, starým městem, univerzitou a významnými kulturními institucemi — HOTOVO
-2104. Wilhelmshaven – samostatné město (kreisfreie Stadt) na pobřeží Severního moře, námořní přístav s muzei, promenádou Südstrand, Jadebusen a přístupem k Waddenskému moři UNESCO
+2104. Wilhelmshaven – samostatné město (kreisfreie Stadt) na pobřeží Severního moře, námořní přístav s muzei, promenádou Südstrand, Jadebusen a přístupem k Waddenskému moři UNESCO — HOTOVO
 
 2105. Freistaat Sachsen – východoněmecká spolková země s Drážďany a Lipskem, historickými městy, kulturním dědictvím, Krušnými horami, Saským Švýcarskem a krajinou Horní Lužice
 2106. Annaberg-Buchholz – Kreisstadt Erzgebirgskreis, historické hornické město UNESCO s pozdně gotickým kostelem sv. Anny, tradiční krušnohorskou architekturou a dědictvím těžby stříbra
