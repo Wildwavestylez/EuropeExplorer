@@ -1,5 +1,5 @@
 {
-  "registry_version": 1457,
+  "registry_version": 1458,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71511,6 +71511,57 @@
         "nl": "Ahlen"
       },
       "editorial_notes": "Největší město Kreis Warendorf v jižním Münsterlandu, historické centrum kolem St. Bartholomäus a Marktplatz, Heimatmuseum v Peters’scher Hof (16. století), industriální dědictví těžby uhlí, Zeche Westfalen ukončila těžbu 2000 a dnes slouží kultuře, volnému času a podnikání. Kunstmuseum Ahlen představuje moderní a současné umění; krajinu doplňuje řeka Werse a cyklotrasy. Reprezentativní mapový bod: historické centrum/Marktplatz, 51.7627,7.8899, zoom 16. Hero fotografie: Ahlen westfalen germany.jpg, Arne Müseler, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Ahlen – Kurze Historie https://www.ahlen.de/en/wohnen-und-umwelt/planen-und-bauen/denkmalpflege/kurze-historie ; Stadt Ahlen – Heimatmuseum https://www.ahlen.de/en/freizeit-und-touristik/kultur/museen/heimatmuseum-ahlen ; Münsterland – Ahlen https://www.muensterland.com/en/tourism/orte-muensterland/places-in-munsterland/ahlen/ ; Münsterland – Zeche Westfalen https://www.muensterland.com/en/tourism/orte-muensterland/places-in-munsterland/ahlen/colliery-westphalia/ ; Kunstmuseum Ahlen https://kunstmuseum-ahlen.de/en/museum/about-us/ ; Wikimedia Commons – Ahlen westfalen germany.jpg https://commons.wikimedia.org/wiki/File:Ahlen_westfalen_germany.jpg"
+    },
+    {
+      "id": "de-bottrop",
+      "name": "Bottrop",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bottrop",
+      "source_file": "seo-pages/places/germany/bottrop.js",
+      "coordinates": {
+        "lat": 51.527,
+        "lon": 6.96
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bottrop",
+        "de": "Bottrop",
+        "en": "Bottrop",
+        "es": "Bottrop",
+        "fr": "Bottrop",
+        "it": "Bottrop",
+        "nl": "Bottrop"
+      },
+      "aliases": [
+        "Bottrop",
+        "Bottrop, Nordrhein-Westfalen",
+        "Bottrop, North Rhine-Westphalia",
+        "Bottrop, Germany"
+      ],
+      "sources": [
+        "https://www.bottrop.de/downloads/innestadtdialog-isek/2023_10_31_Rahmenisek.pdf",
+        "https://www.bottrop.de/freizeit-tourismus/sehenswert/Tetraeder.php",
+        "https://www.bottrop-tourismus.de/poi/tetraeder-bottrop/",
+        "https://www.bottrop.de/microsites/Kulturzentrum_August_Everding/kulturzentrum/stadt--und-zeitgeschichte/geschichte/stadtgeschichte.php"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster v severním Porúří. Významné téma: proměna hornické a průmyslové krajiny v industriální kulturu, rekreaci a zelené plochy. Tetraeder na haldě Beckstraße je dominantní rozhledová skulptura, vznikla v souvislosti s IBA Emscher Park v roce 1995; konstrukce je vysoká přibližně 50 m a samotná halda asi 65 m. Bottrop je doložen kolem roku 1150 jako Borthorpe. Uhelná těžba se rozvíjela od poloviny 19. století, městská práva získal roku 1919; Kirchhellen bylo připojeno v roce 1976. Důl Prosper-Haniel se uzavřel 21. 12. 2018, čímž skončila německá černouhelná těžba. Důležitá další témata: Halde Haniel s barevnými stélami, Movie Park Germany, zelené trasy a industriální památky. Reprezentativní mapový bod Tetraeder: 51.5270,6.9600, zoom 15. Hlavní fotografie: Tetraeder in Bottrop.jpg, Cao2001, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Bottrop (ISEK, historie, Tetraeder), Bottrop Tourismus, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1987; seven-language city landing page"
     }
   ],
   "version": 1443
