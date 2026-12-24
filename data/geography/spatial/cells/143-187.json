@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-esens",
+      "name": "Esens",
+      "route": "/places/germany/esens",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.648,
+        "lon": 7.6127
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Esens",
+        "de": "Esens",
+        "en": "Esens",
+        "es": "Esens",
+        "fr": "Esens",
+        "it": "Esens",
+        "nl": "Esens"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-friesoythe",
       "name": "Friesoythe",
       "route": "/places/germany/friesoythe",
@@ -251,6 +282,37 @@
         "fr": "Papenburg",
         "it": "Papenburg",
         "nl": "Papenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wittmund",
+      "name": "Wittmund",
+      "route": "/places/germany/wittmund",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.5753,
+        "lon": 7.7786
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittmund",
+        "de": "Wittmund",
+        "en": "Wittmund",
+        "es": "Wittmund",
+        "fr": "Wittmund",
+        "it": "Wittmund",
+        "nl": "Wittmund"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
