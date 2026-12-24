@@ -2023,7 +2023,7 @@ První společně potvrzené destinace v pořadí výroby:
 2014. Lippstadt – největší město Kreis Soest, historické město na řece Lippe s vodními kanály, starým centrem, městskými parky a regionální kulturní tradicí — HOTOVO
 2015. Unna – Kreisstadt Kreis Unna, historické město s hrázděným centrem, středověkou věží, muzeem světla Zentrum für Internationale Lichtkunst a významnou polohou východně od Porúří — HOTOVO
 2016. Lünen – největší další město Kreis Unna, historické a průmyslové centrum na řece Lippe s městským parkem, kulturními institucemi a dědictvím těžby uhlí
-2017. Bochum – samostatné město (kreisfreie Stadt) v Regierungsbezirk Arnsberg, významné centrum Porúří s Deutsches Bergbau-Museum, divadlem, univerzitou a industriálním dědictvím
+2017. Bochum – samostatné město (kreisfreie Stadt) v Regierungsbezirk Arnsberg, významné centrum Porúří s Deutsches Bergbau-Museum, divadlem, univerzitou a industriálním dědictvím — HOTOVO
 2018. Dortmund – samostatné město (kreisfreie Stadt), největší město Regierungsbezirk Arnsberg a významné centrum Porúří s průmyslovou historií, fotbalovou tradicí, Westfalenparkem a kulturními institucemi — HOTOVO
 2019. Hagen – samostatné město (kreisfreie Stadt) na jižním okraji Porúří, známé muzeem pod širým nebem LWL-Freilichtmuseum, historickou průmyslovou krajinou a polohou u řek Ruhr a Volme
 2020. Hamm – samostatné město (kreisfreie Stadt) na východě Porúří, regionální centrum s historickým jádrem, hinduistickým chrámem Sri Kamadchi Ampal a rozsáhlým parkem Maximilianpark
