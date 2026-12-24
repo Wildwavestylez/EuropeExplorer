@@ -2094,7 +2094,7 @@ První společně potvrzené destinace v pořadí výroby:
 2085. Varel – významné město Landkreis Friesland, historické centrum u Jadebusen s kostelem sv. Jana, zámkem a přímořskou krajinou Dangast
 2086. Nordhorn – Kreisstadt Landkreis Grafschaft Bentheim, historické textilní město u Vechte s vodními cestami, muzei a blízkostí nizozemských hranic
 2087. Bad Bentheim – významné město Landkreis Grafschaft Bentheim, lázeňské a historické centrum proslulé mohutným hradem Bentheim, termálními prameny a pohraniční polohou
-2088. Leer – Kreisstadt Landkreis Leer, historické přístavní město ve východním Frísku s hrázděným starým centrem, přístavem, muzei a námořní tradicí
+2088. Leer – Kreisstadt Landkreis Leer, historické přístavní město ve východním Frísku s hrázděným starým centrem, přístavem, muzei a námořní tradicí — HOTOVO
 2089. Moormerland – jedno z větších sídel Landkreis Leer, obec s historickými frískými vesnicemi, vodními kanály, zelenou krajinou a blízkostí města Leer
 2090. Oldenburg – Kreisstadt Landkreis Oldenburg, historické město s hrázděným a klasicistním dědictvím, muzei, zámkem a významnou regionální funkcí jihozápadně od Brém
 2091. Wildeshausen – významné město Landkreis Oldenburg, historické centrum na řece Hunte s kostelem sv. Petra, archeologickými památkami a okolními megalitickými hroby
@@ -2107,7 +2107,7 @@ První společně potvrzené destinace v pořadí výroby:
 2098. Wittmund – Kreisstadt Landkreis Wittmund, historické město ve východním Frísku s tradičním centrem, muzei a polohou mezi pobřežím a frískou venkovskou krajinou
 2099. Esens – významné město Landkreis Wittmund, historické fríské centrum s tržištěm, kostelem sv. Magnuse a přístupem k pobřeží Severního moře a ostrovu Langeoog
 2100. Delmenhorst – samostatné město (kreisfreie Stadt) v Niedersachsen, průmyslové a kulturní centrum s městským parkem, muzei a historickým dědictvím textilní výroby
-2101. Emden – samostatné město (kreisfreie Stadt) ve východním Frísku, významný přístav s uměleckou galerií, námořním muzeem, historickým centrem a kanály
+2101. Emden – samostatné město (kreisfreie Stadt) ve východním Frísku, významný přístav s uměleckou galerií, námořním muzeem, historickým centrem a kanály — HOTOVO
 2102. Oldenburg – samostatné město (kreisfreie Stadt) a významné kulturní i univerzitní centrum s bývalým vévodským zámkem, historickým centrem, muzei a rozsáhlými parky
 2103. Osnabrück – samostatné město (kreisfreie Stadt), historické centrum Vestfálského míru s radnicí, dómem, starým městem, univerzitou a významnými kulturními institucemi
 2104. Wilhelmshaven – samostatné město (kreisfreie Stadt) na pobřeží Severního moře, námořní přístav s muzei, promenádou Südstrand, Jadebusen a přístupem k Waddenskému moři UNESCO
