@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-dortmund",
+      "name": "Dortmund",
+      "route": "/places/germany/dortmund",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.5136,
+        "lon": 7.4653
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dortmund",
+        "de": "Dortmund",
+        "en": "Dortmund",
+        "es": "Dortmund",
+        "fr": "Dortmund",
+        "it": "Dortmund",
+        "nl": "Dortmund"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-duelmen",
       "name": "Dülmen",
       "route": "/places/germany/duelmen",
@@ -251,6 +282,37 @@
         "fr": "Gummersbach",
         "it": "Gummersbach",
         "nl": "Gummersbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-hagen",
+      "name": "Hagen",
+      "route": "/places/germany/hagen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3584,
+        "lon": 7.4738
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hagen",
+        "de": "Hagen",
+        "en": "Hagen",
+        "es": "Hagen",
+        "fr": "Hagen",
+        "it": "Hagen",
+        "nl": "Hagen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
