@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lemgo",
+      "name": "Lemgo",
+      "route": "/places/germany/lemgo",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.02806,
+        "lon": 8.901289
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lemgo",
+        "de": "Lemgo",
+        "en": "Lemgo",
+        "es": "Lemgo",
+        "fr": "Lemgo",
+        "it": "Lemgo",
+        "nl": "Lemgo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
