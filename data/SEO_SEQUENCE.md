@@ -2150,7 +2150,7 @@ První společně potvrzené destinace v pořadí výroby:
 2139. Artern – významné město Kyffhäuserkreis v údolí Unstrut s historickým centrem, solnou tradicí a okolní zemědělskou krajinou
 2140. Meiningen – Kreisstadt Landkreis Schmalkalden-Meiningen, kulturní město s vévodským zámkem, divadlem, historickým centrem a parky
 2141. Schmalkalden – významné město Landkreis Schmalkalden-Meiningen s hrázděným centrem, renesančním zámkem Wilhelmsburg a reformátorskou historií
-2142. Gotha – Kreisstadt Landkreis Gotha, historické rezidenční město s barokním zámkem Friedenstein, oranžerií, muzei a kulturním dědictvím
+2142. Gotha – Kreisstadt Landkreis Gotha, historické rezidenční město s barokním zámkem Friedenstein, oranžerií, muzei a kulturním dědictvím — HOTOVO
 2143. Waltershausen – významné město Landkreis Gotha s historickým centrem, kostelem městské tradice a polohou na úpatí Durynského lesa
 2144. Sömmerda – Kreisstadt Landkreis Sömmerda, historické město na řece Unstrut s městskými památkami, parky a průmyslovou tradicí
 2145. Kölleda – významné město Landkreis Sömmerda s historickým tržištěm, kostely a tradicí regionálního zemědělského a průmyslového centra
