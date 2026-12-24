@@ -1,0 +1,42 @@
+{
+  "cell_id": "142-188",
+  "bounds": {
+    "minLat": 52,
+    "maxLat": 53,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "de-herford",
+      "name": "Herford",
+      "route": "/places/germany/herford",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.1211,
+        "lon": 8.6676
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herford",
+        "de": "Herford",
+        "en": "Herford",
+        "es": "Herford",
+        "fr": "Herford",
+        "it": "Herford",
+        "nl": "Herford"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
