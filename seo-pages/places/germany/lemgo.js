@@ -1,11 +1,11 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org'
-const SLUG='/places/germany/detmold'
-const DESTINATION_ID='de-detmold'
-const CENTER={lat:'51.9389',lon:'8.8794',zoom:'16'}
+const SLUG='/places/germany/lemgo'
+const DESTINATION_ID='de-lemgo'
+const CENTER={lat:'52.02806',lon:'8.901289',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%BCrstliche_Residenzschloss_Detmold_befindet_sich_im_Stadtzentrum_von_Detmold.JPG',filePage:'https://commons.wikimedia.org/wiki/File:F%C3%BCrstliche_Residenzschloss_Detmold_befindet_sich_im_Stadtzentrum_von_Detmold.JPG',author:'Merete',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Lemgo_Hexenbuergermeisterhaus.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Lemgo_Hexenbuergermeisterhaus.jpg',author:'Beckstet',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
