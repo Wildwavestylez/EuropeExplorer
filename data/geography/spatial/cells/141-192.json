@@ -1,0 +1,42 @@
+{
+  "cell_id": "141-192",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "de-borna",
+      "name": "Borna",
+      "route": "/places/germany/borna",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.125,
+        "lon": 12.4975
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Borna",
+        "de": "Borna",
+        "en": "Borna",
+        "es": "Borna",
+        "fr": "Borna",
+        "it": "Borna",
+        "nl": "Borna"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
