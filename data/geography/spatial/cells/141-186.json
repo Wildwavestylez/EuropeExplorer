@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bottrop",
+      "name": "Bottrop",
+      "route": "/places/germany/bottrop",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.527,
+        "lon": 6.96
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bottrop",
+        "de": "Bottrop",
+        "en": "Bottrop",
+        "es": "Bottrop",
+        "fr": "Bottrop",
+        "it": "Bottrop",
+        "nl": "Bottrop"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-dormagen",
       "name": "Dormagen",
       "route": "/places/germany/dormagen",

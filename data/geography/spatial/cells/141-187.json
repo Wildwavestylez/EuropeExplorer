@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-ahlen",
+      "name": "Ahlen",
+      "route": "/places/germany/ahlen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7627,
+        "lon": 7.8899
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ahlen",
+        "de": "Ahlen",
+        "en": "Ahlen",
+        "es": "Ahlen",
+        "fr": "Ahlen",
+        "it": "Ahlen",
+        "nl": "Ahlen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-coesfeld",
       "name": "Coesfeld",
       "route": "/places/germany/coesfeld",
@@ -282,6 +313,37 @@
         "fr": "Velbert",
         "it": "Velbert",
         "nl": "Velbert"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-warendorf",
+      "name": "Warendorf",
+      "route": "/places/germany/warendorf",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9526,
+        "lon": 7.9878
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Warendorf",
+        "de": "Warendorf",
+        "en": "Warendorf",
+        "es": "Warendorf",
+        "fr": "Warendorf",
+        "it": "Warendorf",
+        "nl": "Warendorf"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
