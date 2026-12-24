@@ -791,6 +791,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/frankenthal-pfalz.js', slug: '/places/germany/frankenthal-pfalz', name: 'Frankenthal (Pfalz)', lat: '49.5344', lon: '8.3536', mapLat: '49.5344', mapLon: '8.3536', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/neustadt-an-der-weinstrasse.js', slug: '/places/germany/neustadt-an-der-weinstrasse', name: 'Neustadt an der Weinstraße', lat: '49.353756', lon: '8.136163', mapLat: '49.353756', mapLon: '8.136163', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/alzey.js', slug: '/places/germany/alzey', name: 'Alzey', lat: '49.7461', lon: '8.1152', mapLat: '49.7461', mapLon: '8.1152', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/bottrop.js', slug: '/places/germany/bottrop', name: 'Bottrop', lat: '51.5270', lon: '6.9600', mapLat: '51.5270', mapLon: '6.9600', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
