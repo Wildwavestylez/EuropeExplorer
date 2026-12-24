@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-worms.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-worms.json' with { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/worms'
 const CENTER={lat:'49.6329',lon:'8.3595',zoom:'17'}

@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-julich.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-julich.json' with { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/julich'
 const CENTER={lat:'50.9225',lon:'6.3594',zoom:'16'}

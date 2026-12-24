@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-dueren.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-dueren.json' with { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/dueren'
 const CENTER={lat:'50.8035',lon:'6.4825',zoom:'16'}

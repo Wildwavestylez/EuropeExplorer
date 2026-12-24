@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-gerolstein.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-gerolstein.json' with { type: 'json' }
 
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/gerolstein'

@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-euskirchen.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-euskirchen.json' with { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/euskirchen'
 const CENTER={lat:'50.6606',lon:'6.7872',zoom:'16'}

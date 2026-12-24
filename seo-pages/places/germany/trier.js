@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-trier.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-trier.json' with { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/trier'
 const CENTER={lat:'49.7567',lon:'6.6414',zoom:'17'}

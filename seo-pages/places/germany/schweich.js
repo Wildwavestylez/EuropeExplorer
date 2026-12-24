@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-schweich.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-schweich.json' with { type: 'json' }
 
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/schweich'

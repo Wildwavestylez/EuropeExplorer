@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-konz.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-konz.json' with { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/konz'
 const CENTER={lat:'49.7008',lon:'6.5753',zoom:'16'}

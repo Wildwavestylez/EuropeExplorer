@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-speyer.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-speyer.json' with { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/speyer'
 const CENTER={lat:'49.3172',lon:'8.4412',zoom:'17'}

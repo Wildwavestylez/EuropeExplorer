@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-hohr-grenzhausen.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-hohr-grenzhausen.json' with { type: 'json' }
 const SITE='https://europe-explorer.org', SLUG='/places/germany/hohr-grenzhausen', CENTER={lat:'50.4350',lon:'7.6711',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg/960px-Schloss_Höhr-Grenzhausen_010.jpg',filePage:'https://commons.wikimedia.org/wiki/File:HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg',author:'LigaDue',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'}, REGION={cs:'Porýní-Falc',de:'Rheinland-Pfalz',en:'Rhineland-Palatinate',es:'Renania-Palatinado',fr:'Rhénanie-Palatinat',it:'Renania-Palatinato',nl:'Rijnland-Palts'}

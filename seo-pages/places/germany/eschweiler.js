@@ -1,4 +1,4 @@
-import relations from '../../../data/geography/relations/de-eschweiler.json' assert { type: 'json' }
+import relations from '../../../data/geography/relations/de-eschweiler.json' with { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/eschweiler'
 const CENTER={lat:'50.8185',lon:'6.2711',zoom:'16'}
