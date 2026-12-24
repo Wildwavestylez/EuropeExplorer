@@ -1,5 +1,5 @@
 {
-  "registry_version": 1498,
+  "registry_version": 1499,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -74461,6 +74461,58 @@
         "https://commons.wikimedia.org/wiki/File:2026-07-03_Schloss_Wolfenb%C3%BCttel_1430292.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page pro Wolfenbüttel v Dolním Sasku, Landkreis Wolfenbüttel. Město poprvé písemně zmíněno 1118; welfská rezidence 1432–1753/54, zámek je hlavní dominanta. Více než 600 historických hrázděných domů; Stadtmarkt a hrázděná radnice. Herzog August Bibliothek založena 1572; roku 1666 sbírka cca 35 000 svazků. Leibniz působil jako knihovník od 1691, Lessing byl knihovníkem 1770–1781; Lessinghaus dnes muzeum. Reprezentativní mapový střed historického jádra/zámku: 52.1633,10.5320, zoom 16. Hero fotografie Schloss Wolfenbüttel, Bärbel Miemietz, Wikimedia Commons, CC BY 4.0 (file 2026-07-03 Schloss Wolfenbüttel 1430292.jpg). Zdroje: Stadt Wolfenbüttel, Lessingstadt Wolfenbüttel, Deutsche Stiftung Denkmalschutz, Wikimedia Commons."
+    },
+    {
+      "id": "de-schladen",
+      "name": "Schladen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schladen",
+      "source_file": "seo-pages/places/germany/schladen.js",
+      "coordinates": {
+        "lat": 52.023,
+        "lon": 10.5415
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schladen",
+        "de": "Schladen",
+        "en": "Schladen",
+        "es": "Schladen",
+        "fr": "Schladen",
+        "it": "Schladen",
+        "nl": "Schladen"
+      },
+      "aliases": [
+        "Schladen",
+        "Schladen-Werla",
+        "Schladen, Niedersachsen",
+        "Schladen, Lower Saxony",
+        "Schladen, Germany"
+      ],
+      "sources": [
+        "https://www.schladen-werla.de/B%C3%BCrger/Ortschaften/Schladen/",
+        "https://www.schladen-werla.de/Freizeit-Kultur/Freizeit/Heimatmuseen/",
+        "https://www.schladen-werla.de/Freizeit-Kultur/Freizeit/Sehensw%C3%BCrdigkeiten",
+        "https://www.kaiserpfalz.schladen-werla.de/Arch%C3%A4ologie/Die-Werla/",
+        "https://commons.wikimedia.org/wiki/File:Dom%C3%A4ne_Schladen_01.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Schladen, Ortsteil a správní sídlo Schladen-Werla v Landkreis Wolfenbüttel, Niedersachsen. Oker, neolitické nálezy, nedaleká císařská falc Werla (významná v 10.–11. století), historický zámecký/ Domäne areál, bergfried doložený výzkumem 1956, požár 1699, Heimathaus Alte Mühle ve vodním mlýně z roku 1704 a regionální archeologická sbírka; významný architekt Leo von Klenze. Reprezentativní mapový střed: 52.0230,10.5415, zoom 16. Hero fotografie Domäne Schladen 01.jpg, GeorgDerReisende, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Gemeinde Schladen-Werla, Kaiserpfalz Werla, Niedersächsische Mühlenstraße, Wikimedia Commons."
     }
   ],
   "version": 1492
