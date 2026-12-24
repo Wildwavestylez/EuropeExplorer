@@ -3,12 +3,36 @@
   "locales": {
     "cs": [
       {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "de-annaberg-buchholz",
         "name": "Annaberg-Buchholz",
         "route": "/places/germany/annaberg-buchholz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
       },
       {
         "id": "cz-kraslice",
@@ -41,33 +65,17 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-karlovy-vary",
-        "name": "Karlovy Vary",
-        "route": "/places/czechia/karlovy-vary",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "cz-sokolov",
-        "name": "Sokolov",
-        "route": "/places/czechia/sokolov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "cz-kadan",
-        "name": "Kadaň",
-        "route": "/places/czechia/kadan",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "de": [
+      {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
       {
         "id": "de-annaberg-buchholz",
         "name": "Annaberg-Buchholz",
@@ -75,6 +83,22 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
       },
       {
         "id": "cz-kraslice",
@@ -107,40 +131,40 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-karlovy-vary",
-        "name": "Karlovy Vary",
-        "route": "/places/czechia/karlovy-vary",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "cz-sokolov",
-        "name": "Sokolov",
-        "route": "/places/czechia/sokolov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "cz-kadan",
-        "name": "Kaaden",
-        "route": "/places/czechia/kadan",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "en": [
       {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "de-annaberg-buchholz",
         "name": "Annaberg-Buchholz",
         "route": "/places/germany/annaberg-buchholz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
       },
       {
         "id": "cz-kraslice",
@@ -173,40 +197,40 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-karlovy-vary",
-        "name": "Karlovy Vary",
-        "route": "/places/czechia/karlovy-vary",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "cz-sokolov",
-        "name": "Sokolov",
-        "route": "/places/czechia/sokolov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "cz-kadan",
-        "name": "Kadaň",
-        "route": "/places/czechia/kadan",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "es": [
       {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "de-annaberg-buchholz",
         "name": "Annaberg-Buchholz",
         "route": "/places/germany/annaberg-buchholz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
       },
       {
         "id": "cz-kraslice",
@@ -239,40 +263,40 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-karlovy-vary",
-        "name": "Karlovy Vary",
-        "route": "/places/czechia/karlovy-vary",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "cz-sokolov",
-        "name": "Sokolov",
-        "route": "/places/czechia/sokolov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "cz-kadan",
-        "name": "Kadaň",
-        "route": "/places/czechia/kadan",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "fr": [
       {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "de-annaberg-buchholz",
         "name": "Annaberg-Buchholz",
         "route": "/places/germany/annaberg-buchholz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
       },
       {
         "id": "cz-kraslice",
@@ -305,40 +329,40 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-karlovy-vary",
-        "name": "Karlovy Vary",
-        "route": "/places/czechia/karlovy-vary",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "cz-sokolov",
-        "name": "Sokolov",
-        "route": "/places/czechia/sokolov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "cz-kadan",
-        "name": "Kadaň",
-        "route": "/places/czechia/kadan",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "it": [
       {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "de-annaberg-buchholz",
         "name": "Annaberg-Buchholz",
         "route": "/places/germany/annaberg-buchholz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
       },
       {
         "id": "cz-kraslice",
@@ -371,40 +395,40 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-karlovy-vary",
-        "name": "Karlovy Vary",
-        "route": "/places/czechia/karlovy-vary",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "cz-sokolov",
-        "name": "Sokolov",
-        "route": "/places/czechia/sokolov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "cz-kadan",
-        "name": "Kadaň",
-        "route": "/places/czechia/kadan",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
       }
     ],
     "nl": [
       {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
         "id": "de-annaberg-buchholz",
         "name": "Annaberg-Buchholz",
         "route": "/places/germany/annaberg-buchholz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
       },
       {
         "id": "cz-kraslice",
@@ -437,30 +461,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 41
-      },
-      {
-        "id": "cz-karlovy-vary",
-        "name": "Karlovy Vary",
-        "route": "/places/czechia/karlovy-vary",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 43
-      },
-      {
-        "id": "cz-sokolov",
-        "name": "Sokolov",
-        "route": "/places/czechia/sokolov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 46
-      },
-      {
-        "id": "cz-kadan",
-        "name": "Kadaň",
-        "route": "/places/czechia/kadan",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 47
       }
     ]
   }

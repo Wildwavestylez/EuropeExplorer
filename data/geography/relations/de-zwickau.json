@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-zwickau",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      }
+    ],
+    "de": [
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Graslitz",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Schlackenwerth",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-as",
+        "name": "Asch",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      }
+    ],
+    "en": [
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      }
+    ],
+    "es": [
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      }
+    ],
+    "it": [
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-glauchau",
+        "name": "Glauchau",
+        "route": "/places/germany/glauchau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-ostrov",
+        "name": "Ostrov",
+        "route": "/places/czechia/ostrov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      }
+    ]
+  }
+}

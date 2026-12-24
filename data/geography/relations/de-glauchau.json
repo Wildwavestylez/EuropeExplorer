@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-glauchau",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "de-doebeln",
+        "name": "Döbeln",
+        "route": "/places/germany/doebeln",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "de-freiberg",
+        "name": "Freiberg",
+        "route": "/places/germany/freiberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "de": [
+      {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "de-doebeln",
+        "name": "Döbeln",
+        "route": "/places/germany/doebeln",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Graslitz",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "de-freiberg",
+        "name": "Freiberg",
+        "route": "/places/germany/freiberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "en": [
+      {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "de-doebeln",
+        "name": "Döbeln",
+        "route": "/places/germany/doebeln",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "de-freiberg",
+        "name": "Freiberg",
+        "route": "/places/germany/freiberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "es": [
+      {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "de-doebeln",
+        "name": "Döbeln",
+        "route": "/places/germany/doebeln",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "de-freiberg",
+        "name": "Freiberg",
+        "route": "/places/germany/freiberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "de-doebeln",
+        "name": "Döbeln",
+        "route": "/places/germany/doebeln",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "de-freiberg",
+        "name": "Freiberg",
+        "route": "/places/germany/freiberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "it": [
+      {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "de-doebeln",
+        "name": "Döbeln",
+        "route": "/places/germany/doebeln",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "de-freiberg",
+        "name": "Freiberg",
+        "route": "/places/germany/freiberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-zwickau",
+        "name": "Zwickau",
+        "route": "/places/germany/zwickau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-auerbach-vogtl",
+        "name": "Auerbach/Vogtl.",
+        "route": "/places/germany/auerbach-vogtl",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-annaberg-buchholz",
+        "name": "Annaberg-Buchholz",
+        "route": "/places/germany/annaberg-buchholz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-plauen",
+        "name": "Plauen",
+        "route": "/places/germany/plauen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "de-doebeln",
+        "name": "Döbeln",
+        "route": "/places/germany/doebeln",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "de-freiberg",
+        "name": "Freiberg",
+        "route": "/places/germany/freiberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 57
+      }
+    ]
+  }
+}
