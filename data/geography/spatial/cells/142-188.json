@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-minden",
+      "name": "Minden",
+      "route": "/places/germany/minden",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.28953,
+        "lon": 8.91455
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Minden",
+        "de": "Minden",
+        "en": "Minden",
+        "es": "Minden",
+        "fr": "Minden",
+        "it": "Minden",
+        "nl": "Minden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
