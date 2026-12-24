@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-emden",
+      "name": "Emden",
+      "route": "/places/germany/emden",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.3667,
+        "lon": 7.2059
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Emden",
+        "de": "Emden",
+        "en": "Emden",
+        "es": "Emden",
+        "fr": "Emden",
+        "it": "Emden",
+        "nl": "Emden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-norden",
       "name": "Norden",
       "route": "/places/germany/norden",
