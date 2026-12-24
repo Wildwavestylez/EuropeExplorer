@@ -74255,6 +74255,58 @@
         "nl": "Northeim"
       }
     }
+    ,{
+      "id": "de-einbeck",
+      "name": "Einbeck",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/einbeck",
+      "source_file": "seo-pages/places/germany/einbeck.js",
+      "coordinates": {
+        "lat": 51.8200,
+        "lon": 9.8700
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Einbeck",
+        "de": "Einbeck",
+        "en": "Einbeck",
+        "es": "Einbeck",
+        "fr": "Einbeck",
+        "it": "Einbeck",
+        "nl": "Einbeck"
+      },
+      "aliases": [
+        "Einbeck",
+        "Einbeck, Niedersachsen",
+        "Einbeck, Landkreis Northeim",
+        "Einbeck, Germany",
+        "Einbeck, Lower Saxony"
+      ],
+      "sources": [
+        "https://www.einbeck-tourismus.de/poi/einbeck",
+        "https://www.einbeck-tourismus.de/poi/marktplatz",
+        "https://www.einbeck-tourismus.de/poi/marktkirche-st-jacobi/",
+        "https://www.hanse.org/en/tourist/einbeck",
+        "https://commons.wikimedia.org/wiki/File:Einbeck,_Marktplatz_13,_15,_17_20171106_-001.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Einbeck v Landkreis Northeim, Dolní Sasko. Historické centrum s více než 400 dochovanými hrázděnými domy, tržiště jako střed města, stará radnice se třemi věžičkami a Marktkirche St. Jacobi s 65m věží nakloněnou asi 1,5 m mimo osu. Město má bockbier tradici sahající nejméně do 14. století, pivovarské dědictví a historický Brodhaus (nově postaven po požáru 1552). PS.SPEICHER je muzeum mobility v bývalé sýpce a představuje historická vozidla. Reprezentativní mapový bod: Marktplatz, 51.8200,9.8700, zoom 16. Hero fotografie: Einbeck, Marktplatz 13, 15, 17 20171106 -001.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Einbeck Tourismus; Hanse.org; Wikimedia Commons."
+    }
   ],
-  "version": 1490
+  "version": 1491
 }
