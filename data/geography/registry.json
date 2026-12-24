@@ -1,5 +1,5 @@
 {
-  "registry_version": 1456,
+  "registry_version": 1457,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71473,6 +71473,44 @@
         "it": "Warendorf",
         "nl": "Warendorf"
       }
+    },
+    {
+      "id": "de-ahlen",
+      "name": "Ahlen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ahlen",
+      "source_file": "seo-pages/places/germany/ahlen.js",
+      "coordinates": {
+        "lat": 51.7627,
+        "lon": 7.8899
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ahlen",
+        "de": "Ahlen",
+        "en": "Ahlen",
+        "es": "Ahlen",
+        "fr": "Ahlen",
+        "it": "Ahlen",
+        "nl": "Ahlen"
+      },
+      "editorial_notes": "Největší město Kreis Warendorf v jižním Münsterlandu, historické centrum kolem St. Bartholomäus a Marktplatz, Heimatmuseum v Peters’scher Hof (16. století), industriální dědictví těžby uhlí, Zeche Westfalen ukončila těžbu 2000 a dnes slouží kultuře, volnému času a podnikání. Kunstmuseum Ahlen představuje moderní a současné umění; krajinu doplňuje řeka Werse a cyklotrasy. Reprezentativní mapový bod: historické centrum/Marktplatz, 51.7627,7.8899, zoom 16. Hero fotografie: Ahlen westfalen germany.jpg, Arne Müseler, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Ahlen – Kurze Historie https://www.ahlen.de/en/wohnen-und-umwelt/planen-und-bauen/denkmalpflege/kurze-historie ; Stadt Ahlen – Heimatmuseum https://www.ahlen.de/en/freizeit-und-touristik/kultur/museen/heimatmuseum-ahlen ; Münsterland – Ahlen https://www.muensterland.com/en/tourism/orte-muensterland/places-in-munsterland/ahlen/ ; Münsterland – Zeche Westfalen https://www.muensterland.com/en/tourism/orte-muensterland/places-in-munsterland/ahlen/colliery-westphalia/ ; Kunstmuseum Ahlen https://kunstmuseum-ahlen.de/en/museum/about-us/ ; Wikimedia Commons – Ahlen westfalen germany.jpg https://commons.wikimedia.org/wiki/File:Ahlen_westfalen_germany.jpg"
     }
   ],
   "version": 1443
