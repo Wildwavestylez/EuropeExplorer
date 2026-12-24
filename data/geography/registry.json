@@ -1,5 +1,5 @@
 {
-  "registry_version": 1511,
+  "registry_version": 1512,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77001,6 +77001,58 @@
         "https://commons.wikimedia.org/wiki/File:D%C3%B6beln,_das_Rathaus.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page pro Döbeln v Landkreis Mittelsachsen, globální discovery scope. První doložení hradu a sídla Doblin v roce 981; město označeno jako civitas 1286. Historické centrum leží na cca 24ha ostrově mezi dvěma rameny Freiberger Mulde. Dominanty: Rathaus v neorenesančním stylu, dokončený 1912; St.-Nicolai-Kirche se zachovaným pozdně gotickým křídlovým oltářem a dřevěnou figurou Mirakelmann; Stadtmuseum/Kleine Galerie v radniční věži. Reprezentativní mapový bod 51.1218,13.1230, zoom 17, Obermarkt a Rathaus. Hero fotografie: Döbeln, das Rathaus.jpg, Dguendel, Wikimedia Commons, CC BY 3.0. Zdroje: Stadt Döbeln – Stadtgeschichte, Tourismus/Kultur/Freizeit, Stadtmuseum, Rathaus; Leipzig Region tourism; Wikimedia Commons."
+    },
+    {
+      "id": "de-plauen",
+      "name": "Plauen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/plauen",
+      "source_file": "seo-pages/places/germany/plauen.js",
+      "coordinates": {
+        "lat": 50.4942,
+        "lon": 12.1354
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Plauen",
+        "de": "Plauen",
+        "en": "Plauen",
+        "es": "Plauen",
+        "fr": "Plauen",
+        "it": "Plauen",
+        "nl": "Plauen"
+      },
+      "aliases": [
+        "Plauen",
+        "Plauen im Vogtland",
+        "Plauen, Saxony, Germany"
+      ],
+      "sources": [
+        "https://www.plauen.de/Stadtchronik",
+        "https://www.plauen.de/de/tourismus/sehenswuerdigkeiten/altes-rathaus/",
+        "https://www.plauen.de/Tourismus-Kultur-und-Freizeit/Plauen-entdecken/Stadtflair/Sehenswertes/Altstadtrundgang/",
+        "https://www.plauen.de/Tourismus-Kultur-und-Freizeit/Plauen-entdecken/Stadtflair/Sehenswertes/Altstadtrundgang/St-Johanniskirche/",
+        "https://www.plauen.de/Tourismus-Kultur-und-Freizeit/Plauen-entdecken/Stadtflair/Sehenswertes/Altstadtrundgang/Alte-Elsterbruecke/",
+        "https://www.sachsen-tourismus.de/reiseziele/stadtschoenheiten/plauen",
+        "https://commons.wikimedia.org/wiki/File:Plauen_02.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Plauen, Kreisstadt Vogtlandkreis v Sasku; global discovery scope. Plauen doložen/Ersterwähnung 1122 při vysvěcení St. Johanniskirche; městská práva kolem 1200. Vogtové utvářeli oblast, po níž je pojmenován Vogtland. Historické centrum: Altes Rathaus, poprvé uvedeno 1382, renesanční štít a Kunstuhr z roku 1548 zobrazující měsíční fáze; St. Johanniskirche vysvěcena 1122, 52m dvojvěží; Alte Elsterbrücke doložena 1244. Textilní tradice od soukenictví po strojově vyráběnou Plauener Spitze, mezinárodní věhlas koncem 19. století. Reprezentativní mapový bod Altmarkt/Rathaus 50.4942,12.1354, zoom 17. Hero fotografie: Plauen 02.jpg, ErwinMeier, Wikimedia Commons, CC BY-SA 4.0, zobrazuje starou a novou radnici. Zdroje: Stadt Plauen – Stadtchronik, Altes Rathaus, Altstadtrundgang, St. Johanniskirche, Alte Elsterbrücke; Sachsen Tourismus; Wikimedia Commons."
     }
   ],
   "version": 1512
