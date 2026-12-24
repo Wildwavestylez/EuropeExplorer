@@ -1,5 +1,5 @@
 {
-  "registry_version": 1493,
+  "registry_version": 1494,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -74975,15 +74975,97 @@
       "indexing_status": "unknown",
       "route": "/places/germany/luechow",
       "source_file": "seo-pages/places/germany/luechow.js",
-      "coordinates": {"lat": 52.9675, "lon": 11.1556},
+      "coordinates": {
+        "lat": 52.9675,
+        "lon": 11.1556
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": {"cs": "Lüchow", "de": "Lüchow", "en": "Lüchow", "es": "Lüchow", "fr": "Lüchow", "it": "Lüchow", "nl": "Lüchow"},
-      "aliases": ["Lüchow", "Luechow", "Lüchow (Wendland)", "Lüchow, Niedersachsen", "Lüchow-Dannenberg"],
-      "sources": ["https://region-wendland.de/sehensw%C3%BCrdigkeit/luechow/", "https://www.amtsturm-museum-luechow.de/", "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/beauftragte/partnerstaedte/artikel.1086491.php", "https://commons.wikimedia.org/wiki/File:L%C3%BCchow_%28Wendland%29_-_Amtsturm.jpg"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lüchow",
+        "de": "Lüchow",
+        "en": "Lüchow",
+        "es": "Lüchow",
+        "fr": "Lüchow",
+        "it": "Lüchow",
+        "nl": "Lüchow"
+      },
+      "aliases": [
+        "Lüchow",
+        "Luechow",
+        "Lüchow (Wendland)",
+        "Lüchow, Niedersachsen",
+        "Lüchow-Dannenberg"
+      ],
+      "sources": [
+        "https://region-wendland.de/sehensw%C3%BCrdigkeit/luechow/",
+        "https://www.amtsturm-museum-luechow.de/",
+        "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/beauftragte/partnerstaedte/artikel.1086491.php",
+        "https://commons.wikimedia.org/wiki/File:L%C3%BCchow_%28Wendland%29_-_Amtsturm.jpg"
+      ],
       "editorial_notes": "Kreisstadt Landkreis Lüchow-Dannenberg, Fachwerkstadt im Wendland, durch Jeetzel geprägt. Erste urkundliche Erwähnung 1158, Stadtrechte 1293. Großbrand 1811 zerstörte nahezu die gesamte Stadt und das Schloss, Amtsturm als markanter Rest blieb. Amtsturm beherbergt Teile des Museums; nach Museumssite seit 1937 museal genutzt, neue Ausstellung 2025. Wendland bekannt für Rundlingsdörfer mit ringförmig um Dorfplatz angeordneten Höfen. Map center: 52.9675,11.1556, zoom 16. Hero photo: Lüchow (Wendland) - Amtsturm.jpg, Oxfordian Kissuth, Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-dannenberg-elbe",
+      "name": "Dannenberg (Elbe)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dannenberg-elbe",
+      "source_file": "seo-pages/places/germany/dannenberg-elbe.js",
+      "coordinates": {
+        "lat": 53.0978,
+        "lon": 11.0928
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dannenberg (Elbe)",
+        "de": "Dannenberg (Elbe)",
+        "en": "Dannenberg (Elbe)",
+        "es": "Dannenberg (Elbe)",
+        "fr": "Dannenberg (Elbe)",
+        "it": "Dannenberg (Elbe)",
+        "nl": "Dannenberg (Elbe)"
+      },
+      "aliases": [
+        "Dannenberg",
+        "Dannenberg (Elbe)",
+        "Dannenberg an der Elbe",
+        "Dannenberg, Wendland",
+        "Dannenberg, Niedersachsen"
+      ],
+      "sources": [
+        "https://region-wendland.de/sehensw%C3%BCrdigkeit/dannenberg-elbe/",
+        "https://region-wendland.de/sehensw%C3%BCrdigkeit/waldemarturm-dannenberg/",
+        "https://region-wendland.de/sehensw%C3%BCrdigkeit/stadtfuehrung-dannenberg/",
+        "https://www.mvnb.de/museumssuche/detail/waldemarturm-dannenberg",
+        "https://commons.wikimedia.org/wiki/File:Old_TownHall_Dannenberg.jpg"
+      ],
+      "editorial_notes": "Významné město Landkreis Lüchow-Dannenberg v severovýchodním Dolním Sasku, nedaleko soutoku Jeetzelu a Labe. Jméno doloženo 1157, město písemně 1293. Historické centrum kolem Marktplatz má obnovené hrázděné domy, starou radnici a St. Johannis-Kirche (14. století). Waldemarturm, asi 33 m vysoký středověký bergfried z doby kolem 1200, je jediným zbytkem hradu; pojmenován po dánském Valdemarovi II., který zde byl vězněn 1223–1225, dnes městské muzeum se sbírkami o dějinách a povodních. Krajina Dannenberger Marsch a Elbtalaue s rameny řeky a chráněnými stanovišti. Reprezentativní mapový bod historické centrum/Marktplatz: 53.0978,11.0928, zoom 16. Hero fotografie: Old TownHall Dannenberg.jpg, Christian Fischer, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Region Wendland tourism, Museumsverband Niedersachsen-Bremen, Wikimedia Commons."
     }
   ],
-  "version": 1495
+  "version": 1496
 }
