@@ -1,5 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
-const SITE='https://europe-explorer.org', SLUG='/places/germany/hamm', ID='de-hamm', CENTER={lat:'51.6803',lon:'7.8209',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Glaselefant_Hamm.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Glaselefant_Hamm.jpg',author:'Flo2608',license:'CC0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const SITE='https://europe-explorer.org', SLUG='/places/germany/hannover', ID='de-hannover', CENTER={lat:'52.3676',lon:'9.7373',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/New%20Town%20Hall%2C%20Hanover.jpg',filePage:'https://commons.wikimedia.org/wiki/File:New_Town_Hall,_Hanover.jpg',author:'LuayAS',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}, REGION='/places/germany/niedersachsen', COUNTRY='/places/germany';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
 const T={
