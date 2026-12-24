@@ -1,5 +1,5 @@
 {
-  "registry_version": 1504,
+  "registry_version": 1493,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -74715,7 +74715,59 @@
         "https://www.celle-tourismus.de/sehenswuerdigkeiten/gedenkstaette-bergen-belsen"
       ],
       "editorial_notes": "Bergen je město a obec v severní části Landkreis Celle v Dolním Sasku, Lüneburské vřesoviště; první písemná zmínka 1197. Centrum: evangelický kostel St. Lambert a Heimatmuseum Römstedthaus. Zahrnuje vesnici Belsen; nedaleká Gedenkstätte Bergen-Belsen leží mimo centrum, cca 25 km od Celle, historické místo nacistického zajateckého a koncentračního tábora, památník a dokumentační centrum. Mapové centrum 52.81028,9.96111 zoom 16. Hero fotografie Rathaus Bergen od turistického portálu Lüneburger Heide, zdrojový URL v poli sources."
+    },
+    {
+      "id": "de-geestland",
+      "name": "Geestland",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/geestland",
+      "source_file": "seo-pages/places/germany/geestland.js",
+      "coordinates": {
+        "lat": 53.6285,
+        "lon": 8.8455
+      },
+      "parent_id": "de-niedersachsen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Geestland",
+        "de": "Geestland",
+        "en": "Geestland",
+        "es": "Geestland",
+        "fr": "Geestland",
+        "it": "Geestland",
+        "nl": "Geestland"
+      },
+      "aliases": [
+        "Geestland",
+        "Geestland, Niedersachsen",
+        "Geestland, Landkreis Cuxhaven",
+        "Geestland, Germany",
+        "Geestland, Lower Saxony"
+      ],
+      "sources": [
+        "https://www.geestland.eu/Seiten/Ortschaft-Bad-Bederkesa.html",
+        "https://www.geestlanderleben.de/",
+        "https://www.geestlanderleben.de/sehenswert",
+        "https://www.burg-bederkesa.de/info",
+        "https://commons.wikimedia.org/wiki/File:Geestland_Bad_Bederkesa_Burg_Bederkesa.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Geestland v Landkreis Cuxhaven, Dolní Sasko, vzniklá 1. 1. 2015 sloučením Langen a Bederkesa. Rozlehlé území 16 místních částí a 24 sídelních částí v krajině Geest, marší, mokřadů a rašelinišť. Historickým a turistickým středem Bad Bederkesa s Burg Bederkesa, archeologickým a kulturněhistorickým muzeem, Bederkesaer See, větrným mlýnem na Mühlenberg a Amtshaus z roku 1740. Ahlenmoor s naučnými trasami a mokřadní biodiverzitou; také historické vesnické kostely, mlýny a archeologické lokality. Reprezentativní mapový bod Burg Bederkesa: 53.6285,8.8455, zoom 15. Hero fotografie Burg Bederkesa, Christian der Vierte, Wikimedia Commons, CC BY-SA (licence a atribuce na file page). Zdroje: Stadt Geestland, Geestland erleben, Museum Burg Bederkesa, Wikimedia Commons."
     }
   ],
-  "version": 1492
+  "version": 1493
 }
