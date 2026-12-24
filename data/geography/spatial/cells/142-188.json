@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-cloppenburg",
+      "name": "Cloppenburg",
+      "route": "/places/germany/cloppenburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.847,
+        "lon": 8.045
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cloppenburg",
+        "de": "Cloppenburg",
+        "en": "Cloppenburg",
+        "es": "Cloppenburg",
+        "fr": "Cloppenburg",
+        "it": "Cloppenburg",
+        "nl": "Cloppenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-diepholz",
       "name": "Diepholz",
       "route": "/places/germany/diepholz",
