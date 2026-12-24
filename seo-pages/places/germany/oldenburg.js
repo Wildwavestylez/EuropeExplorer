@@ -6,7 +6,7 @@ const DESTINATION_ID='de-oldenburg'
 const CENTER={lat:'53.1377',lon:'8.2166',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Oldenburg_Schlossplatz_Lambertikirche_704.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Oldenburg_Schlossplatz_Lambertikirche_704.jpg',author:'GFreihalter',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
-const REGION_PATH='/places/germany/lower-saxony'
+const REGION_PATH='/places/germany/niedersachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
