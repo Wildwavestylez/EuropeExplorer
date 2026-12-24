@@ -6,3 +6,5 @@ export default defineConfig({
   // Cloudflare Pages serves from the domain root. Override only for legacy GitHub Pages builds.
   base: process.env.VITE_BASE_PATH || '/',
 })
+
+// Temporary CI trigger for canonical geography regeneration.
