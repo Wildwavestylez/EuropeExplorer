@@ -1,5 +1,5 @@
 {
-  "registry_version": 1467,
+  "registry_version": 1468,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72200,6 +72200,55 @@
       ],
       "editorial_notes": "Město Delbrück v Kreis Paderborn, NRW; první písemná zmínka 1219–1230, název souvisí s „Dielenbrücke“/prkenným mostem přes mokřadní nížiny. Historický Kirchplatz s kostelem St. Johannes Baptist, hrázděnými domy, dlážděním; dům z roku 1678 a barokní fara Johanna Conrada Schlauna z 1716. Dominantní věž kostela vysoká 65 m, nakloněná asi 2 m. Římské vojenské ležení Anreppen na Lippe; přírodní rezervace Steinhorster Becken, Boker-Heide-Kanal a rozsáhlá síť cyklotras. Souřadnice historického centra 51.7644,8.5621 zoom 17. Fotografie St. Johannes Baptist, Delbrück.jpg, autor DaBroMfld / panorama sestavil a uploadoval TUBS; Wikimedia Commons CC BY-SA 3.0. Zdroje: Stadt Delbrück, Paderborner Land, Commons.",
       "editorial_summary": "Delbrück’s distinctive leaning church tower rises above a historic square of timber-framed houses, while the nearby Roman camp at Anreppen, canal paths and Steinhorster Basin reveal a broader Westphalian landscape rich in history and nature."
+    },
+    {
+      "id": "de-bielefeld",
+      "name": "Bielefeld",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bielefeld",
+      "source_file": "seo-pages/places/germany/bielefeld.js",
+      "coordinates": {
+        "lat": 52.02,
+        "lon": 8.53
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bielefeld",
+        "de": "Bielefeld",
+        "en": "Bielefeld",
+        "es": "Bielefeld",
+        "fr": "Bielefeld",
+        "it": "Bielefeld",
+        "nl": "Bielefeld"
+      },
+      "aliases": [
+        "Bielefeld",
+        "Bielefeld, North Rhine-Westphalia",
+        "Bielefeld, Germany"
+      ],
+      "sources": [
+        "https://www.germany.travel/en/cities-culture/bielefeld.html",
+        "https://en.teutoburgerwald.de/region/excursion/poi/sparrenburg-bielefeld",
+        "https://commons.wikimedia.org/wiki/File:Sparrenburg_in_Bielefeld_(1).jpg"
+      ],
+      "editorial_notes": "Bielefeld, samostatné město a regionální centrum Ostwestfalen-Lippe v NRW; založeno roku 1214 hrabětem Hermannem z Ravensbergu na křižovatce dvou obchodních cest. Prosperovalo obchodem s lnem a plátnem. Historické centrum kolem Alter Markt, stará radnice, kostel sv. Mikuláše a hrázděné domy. Sparrenburg poprvé písemně doložen 1256, ravensberský hrad chránící průchod přes Teutoburský les; kasematy s chodbami cca 285 m a věž 31,5 m. Textilní průmysl, proměněné tovární objekty a kulturní instituce; univerzitní město od 1969. Mapový bod u historického centra 52.0200,8.5300 zoom 15. Hero foto Sparrenburg in Bielefeld (1).jpg, autor Tournasol7, Wikimedia Commons CC BY-SA 4.0. Zdroje: Germany Travel / DZT, Teutoburger Wald Tourismus, Wikimedia Commons.",
+      "editorial_summary": "Bielefeld’s medieval trading centre and timber-framed streets grew around old routes through Ravensberg, while Sparrenburg castle guards the Teutoburg Forest ridge; textile-industry heritage and university culture give the city a modern identity."
     }
   ],
   "version": 1446
