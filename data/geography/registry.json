@@ -1,5 +1,5 @@
 {
-  "registry_version": 1463,
+  "registry_version": 1464,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71995,6 +71995,56 @@
         "https://commons.wikimedia.org/wiki/File:Lemgo_Hexenbuergermeisterhaus.jpg"
       ],
       "editorial_notes": "Samostatná globální městská destinace Lemgo v Kreis Lippe, historická hanzovní městská obec založená kolem 1190 Bernhardem II. zur Lippe na křižovatce dvou obchodních cest. Členství v Hanze doloženo 1295. Zachované historické centrum s Markt, Rathaus (vývoj 1325–1612), Nikolaikirche se dvěma nestejnými věžemi, renesančními štíty a hrázděnými domy. Hexenbürgermeisterhaus postavený 1565–1571 dnes muzeum, název připomíná období čarodějnických procesů a starostu Cothmanna; Junkerhaus je jedinečné umělecké dílo Karla Junkera s bohatou řezbářskou výzdobou. Město má tradiční Strohsemmelfest a Kläschenmarkt. Reprezentativní mapový bod 52.02806,8.901289, Marktzentrum, zoom 17. Hero fotografie Hexenbürgermeisterhaus: Lemgo Hexenbuergermeisterhaus.jpg, autor Beckstet, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Lemgo, Hanse.org, EGHN, Lemgo Museum, Wikimedia Commons."
+    },
+    {
+      "id": "de-minden",
+      "name": "Minden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/minden",
+      "source_file": "seo-pages/places/germany/minden.js",
+      "coordinates": {
+        "lat": 52.28953,
+        "lon": 8.91455
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Minden",
+        "de": "Minden",
+        "en": "Minden",
+        "es": "Minden",
+        "fr": "Minden",
+        "it": "Minden",
+        "nl": "Minden"
+      },
+      "aliases": [
+        "Minden",
+        "Minden, Kreis Minden-Lübbecke",
+        "Minden, North Rhine-Westphalia",
+        "Minden, Germany"
+      ],
+      "sources": [
+        "https://www.minden.de/tourismus-kultur-sport/",
+        "https://www.minden-erleben.de/",
+        "https://www.weserrenaissance.com/",
+        "https://commons.wikimedia.org/wiki/File:Minden_Wasserstra%C3%9Fenkreuz.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Minden-Lübbecke a historické město na Weseru. Významný biskupský a obchodní uzel Vestfálska, historické centrum s dómem sv. Gorgonia a Petra, tržištěm a starými měšťanskými domy. Výrazná technická památka Wasserstraßenkreuz Minden: Mittellandkanal překračuje Weser po kanálovém mostě; v okolí zdymadla a zařízení vnitrozemské plavby. Mapový bod 52.28953,8.91455, centrum, zoom 16. Hero fotografie Wasserstraßenkreuz Minden: Wikimedia Commons, autor/CC BY-SA attribution to verify in file source. Zdroje Stadt Minden, Minden erleben, Weserrenaissance, Wikimedia Commons."
     }
   ],
   "version": 1446
