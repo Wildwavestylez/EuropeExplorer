@@ -1,5 +1,5 @@
 {
-  "registry_version": 1466,
+  "registry_version": 1467,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72147,6 +72147,59 @@
       ],
       "editorial_notes": "Kreisstadt Kreis Paderborn a historické univerzitní a biskupské město v Ostwestfalen-Lippe. Písemně doloženo roku 777 při říšském sněmu Karla Velikého; setkání Karla Velikého a papeže Lva III. roku 799, založení biskupství. Dóm sv. Marie, sv. Liboria a sv. Kiliana, císařská falc (Kaiserpfalz) a archeologické zbytky karolinského paláce. Historické centrum s více než 20 památkovými budovami, renesanční radnicí, Adam-und-Eva-Haus a slavným Drei-Hasen-Fenster v dómském ambitu. Pader pramení v centru z více než 200 pramenů, délka cca 4,6 km, nejkratší řeka Německa; evropské dědictví Pader a městské říční kulturní krajiny. Mapový bod 51.7189,8.7575 u dómu / historického centra, zoom 16. Hero fotografie Dom Paderborn.jpg, autor Motivsuche60, Wikimedia Commons CC BY-SA 4.0. Zdroje: Stadt Paderborn, Paderborner Land, Pader Europe, Wikimedia Commons.",
       "editorial_summary": "Paderborn, first recorded in 777 and shaped by Charlemagne’s meeting with Pope Leo III, combines a cathedral and imperial palace with a compact historic centre and the remarkable Pader springs—more than 200 sources feeding Germany’s shortest river."
+    },
+    {
+      "id": "de-delbrueck",
+      "name": "Delbrück",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/delbrueck",
+      "source_file": "seo-pages/places/germany/delbrueck.js",
+      "coordinates": {
+        "lat": 51.7644,
+        "lon": 8.5621
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Delbrück",
+        "de": "Delbrück",
+        "en": "Delbrück",
+        "es": "Delbrück",
+        "fr": "Delbrück",
+        "it": "Delbrück",
+        "nl": "Delbrück"
+      },
+      "aliases": [
+        "Delbrück",
+        "Delbrueck",
+        "Delbrück, North Rhine-Westphalia",
+        "Delbrück, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-delbrueck.de/de/unsere-stadt/stadtgeschichte.php",
+        "https://www.stadt-delbrueck.de/de/tourismus/ausflugsziele.php",
+        "https://www.stadt-delbrueck.de/de/tourismus/ausflugsziele/historischer-delbruecker-kirchplatz.php",
+        "https://www.paderborner-land.de/en/paderborner-land/discover/overview/places/delbrueck",
+        "https://www.paderborner-land.de/en/poi/historic-church-square-delbrueck",
+        "https://commons.wikimedia.org/wiki/File:St._Johannes_Baptist,_Delbr%C3%BCck.jpg"
+      ],
+      "editorial_notes": "Město Delbrück v Kreis Paderborn, NRW; první písemná zmínka 1219–1230, název souvisí s „Dielenbrücke“/prkenným mostem přes mokřadní nížiny. Historický Kirchplatz s kostelem St. Johannes Baptist, hrázděnými domy, dlážděním; dům z roku 1678 a barokní fara Johanna Conrada Schlauna z 1716. Dominantní věž kostela vysoká 65 m, nakloněná asi 2 m. Římské vojenské ležení Anreppen na Lippe; přírodní rezervace Steinhorster Becken, Boker-Heide-Kanal a rozsáhlá síť cyklotras. Souřadnice historického centra 51.7644,8.5621 zoom 17. Fotografie St. Johannes Baptist, Delbrück.jpg, autor DaBroMfld / panorama sestavil a uploadoval TUBS; Wikimedia Commons CC BY-SA 3.0. Zdroje: Stadt Delbrück, Paderborner Land, Commons.",
+      "editorial_summary": "Delbrück’s distinctive leaning church tower rises above a historic square of timber-framed houses, while the nearby Roman camp at Anreppen, canal paths and Steinhorster Basin reveal a broader Westphalian landscape rich in history and nature."
     }
   ],
   "version": 1446
