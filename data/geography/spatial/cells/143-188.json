@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-zwischenahn",
+      "name": "Bad Zwischenahn",
+      "route": "/places/germany/bad-zwischenahn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.1833,
+        "lon": 8.0167
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Zwischenahn",
+        "de": "Bad Zwischenahn",
+        "en": "Bad Zwischenahn",
+        "es": "Bad Zwischenahn",
+        "fr": "Bad Zwischenahn",
+        "it": "Bad Zwischenahn",
+        "nl": "Bad Zwischenahn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-geestland",
       "name": "Geestland",
       "route": "/places/germany/geestland",
@@ -34,6 +65,68 @@
         "fr": "Geestland",
         "it": "Geestland",
         "nl": "Geestland"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-osterholz-scharmbeck",
+      "name": "Osterholz-Scharmbeck",
+      "route": "/places/germany/osterholz-scharmbeck",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.229,
+        "lon": 8.795
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Osterholz-Scharmbeck",
+        "de": "Osterholz-Scharmbeck",
+        "en": "Osterholz-Scharmbeck",
+        "es": "Osterholz-Scharmbeck",
+        "fr": "Osterholz-Scharmbeck",
+        "it": "Osterholz-Scharmbeck",
+        "nl": "Osterholz-Scharmbeck"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-schwanewede",
+      "name": "Schwanewede",
+      "route": "/places/germany/schwanewede",
+      "country_code": "DE",
+      "type": "municipality",
+      "coordinates": {
+        "lat": 53.23543,
+        "lon": 8.59587
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwanewede",
+        "de": "Schwanewede",
+        "en": "Schwanewede",
+        "es": "Schwanewede",
+        "fr": "Schwanewede",
+        "it": "Schwanewede",
+        "nl": "Schwanewede"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

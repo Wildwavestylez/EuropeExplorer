@@ -3,6 +3,46 @@
   "locales": {
     "cs": [
       {
+        "id": "de-achim",
+        "name": "Achim",
+        "route": "/places/germany/achim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-verden-aller",
+        "name": "Verden (Aller)",
+        "route": "/places/germany/verden-aller",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-osterholz-scharmbeck",
+        "name": "Osterholz-Scharmbeck",
+        "route": "/places/germany/osterholz-scharmbeck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-schwanewede",
+        "name": "Schwanewede",
+        "route": "/places/germany/schwanewede",
+        "country_code": "DE",
+        "type": "municipality",
+        "distance_km": 39
+      },
+      {
+        "id": "de-rotenburg-wuemme",
+        "name": "Rotenburg (Wümme)",
+        "route": "/places/germany/rotenburg-wuemme",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-diepholz",
         "name": "Diepholz",
         "route": "/places/germany/diepholz",
@@ -19,56 +59,56 @@
         "distance_km": 52
       },
       {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
+        "id": "de-zeven",
+        "name": "Zeven",
+        "route": "/places/germany/zeven",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 56
-      },
-      {
-        "id": "de-bad-fallingbostel",
-        "name": "Bad Fallingbostel",
-        "route": "/places/germany/bad-fallingbostel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-minden",
-        "name": "Minden",
-        "route": "/places/germany/minden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "de-stadthagen",
-        "name": "Stadthagen",
-        "route": "/places/germany/stadthagen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "de-garbsen",
-        "name": "Garbsen",
-        "route": "/places/germany/garbsen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-bergen",
-        "name": "Bergen",
-        "route": "/places/germany/bergen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 77
+        "distance_km": 52
       }
     ],
     "de": [
       {
+        "id": "de-achim",
+        "name": "Achim",
+        "route": "/places/germany/achim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-verden-aller",
+        "name": "Verden (Aller)",
+        "route": "/places/germany/verden-aller",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-osterholz-scharmbeck",
+        "name": "Osterholz-Scharmbeck",
+        "route": "/places/germany/osterholz-scharmbeck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-schwanewede",
+        "name": "Schwanewede",
+        "route": "/places/germany/schwanewede",
+        "country_code": "DE",
+        "type": "municipality",
+        "distance_km": 39
+      },
+      {
+        "id": "de-rotenburg-wuemme",
+        "name": "Rotenburg (Wümme)",
+        "route": "/places/germany/rotenburg-wuemme",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-diepholz",
         "name": "Diepholz",
         "route": "/places/germany/diepholz",
@@ -85,56 +125,56 @@
         "distance_km": 52
       },
       {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
+        "id": "de-zeven",
+        "name": "Zeven",
+        "route": "/places/germany/zeven",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 56
-      },
-      {
-        "id": "de-bad-fallingbostel",
-        "name": "Bad Fallingbostel",
-        "route": "/places/germany/bad-fallingbostel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-minden",
-        "name": "Minden",
-        "route": "/places/germany/minden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "de-stadthagen",
-        "name": "Stadthagen",
-        "route": "/places/germany/stadthagen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "de-garbsen",
-        "name": "Garbsen",
-        "route": "/places/germany/garbsen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-bergen",
-        "name": "Bergen",
-        "route": "/places/germany/bergen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 77
+        "distance_km": 52
       }
     ],
     "en": [
       {
+        "id": "de-achim",
+        "name": "Achim",
+        "route": "/places/germany/achim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-verden-aller",
+        "name": "Verden (Aller)",
+        "route": "/places/germany/verden-aller",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-osterholz-scharmbeck",
+        "name": "Osterholz-Scharmbeck",
+        "route": "/places/germany/osterholz-scharmbeck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-schwanewede",
+        "name": "Schwanewede",
+        "route": "/places/germany/schwanewede",
+        "country_code": "DE",
+        "type": "municipality",
+        "distance_km": 39
+      },
+      {
+        "id": "de-rotenburg-wuemme",
+        "name": "Rotenburg (Wümme)",
+        "route": "/places/germany/rotenburg-wuemme",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-diepholz",
         "name": "Diepholz",
         "route": "/places/germany/diepholz",
@@ -151,56 +191,56 @@
         "distance_km": 52
       },
       {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
+        "id": "de-zeven",
+        "name": "Zeven",
+        "route": "/places/germany/zeven",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 56
-      },
-      {
-        "id": "de-bad-fallingbostel",
-        "name": "Bad Fallingbostel",
-        "route": "/places/germany/bad-fallingbostel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-minden",
-        "name": "Minden",
-        "route": "/places/germany/minden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "de-stadthagen",
-        "name": "Stadthagen",
-        "route": "/places/germany/stadthagen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "de-garbsen",
-        "name": "Garbsen",
-        "route": "/places/germany/garbsen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-bergen",
-        "name": "Bergen",
-        "route": "/places/germany/bergen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 77
+        "distance_km": 52
       }
     ],
     "es": [
       {
+        "id": "de-achim",
+        "name": "Achim",
+        "route": "/places/germany/achim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-verden-aller",
+        "name": "Verden (Aller)",
+        "route": "/places/germany/verden-aller",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-osterholz-scharmbeck",
+        "name": "Osterholz-Scharmbeck",
+        "route": "/places/germany/osterholz-scharmbeck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-schwanewede",
+        "name": "Schwanewede",
+        "route": "/places/germany/schwanewede",
+        "country_code": "DE",
+        "type": "municipality",
+        "distance_km": 39
+      },
+      {
+        "id": "de-rotenburg-wuemme",
+        "name": "Rotenburg (Wümme)",
+        "route": "/places/germany/rotenburg-wuemme",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-diepholz",
         "name": "Diepholz",
         "route": "/places/germany/diepholz",
@@ -217,56 +257,56 @@
         "distance_km": 52
       },
       {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
+        "id": "de-zeven",
+        "name": "Zeven",
+        "route": "/places/germany/zeven",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 56
-      },
-      {
-        "id": "de-bad-fallingbostel",
-        "name": "Bad Fallingbostel",
-        "route": "/places/germany/bad-fallingbostel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-minden",
-        "name": "Minden",
-        "route": "/places/germany/minden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "de-stadthagen",
-        "name": "Stadthagen",
-        "route": "/places/germany/stadthagen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "de-garbsen",
-        "name": "Garbsen",
-        "route": "/places/germany/garbsen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-bergen",
-        "name": "Bergen",
-        "route": "/places/germany/bergen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 77
+        "distance_km": 52
       }
     ],
     "fr": [
       {
+        "id": "de-achim",
+        "name": "Achim",
+        "route": "/places/germany/achim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-verden-aller",
+        "name": "Verden (Aller)",
+        "route": "/places/germany/verden-aller",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-osterholz-scharmbeck",
+        "name": "Osterholz-Scharmbeck",
+        "route": "/places/germany/osterholz-scharmbeck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-schwanewede",
+        "name": "Schwanewede",
+        "route": "/places/germany/schwanewede",
+        "country_code": "DE",
+        "type": "municipality",
+        "distance_km": 39
+      },
+      {
+        "id": "de-rotenburg-wuemme",
+        "name": "Rotenburg (Wümme)",
+        "route": "/places/germany/rotenburg-wuemme",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-diepholz",
         "name": "Diepholz",
         "route": "/places/germany/diepholz",
@@ -283,56 +323,56 @@
         "distance_km": 52
       },
       {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
+        "id": "de-zeven",
+        "name": "Zeven",
+        "route": "/places/germany/zeven",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 56
-      },
-      {
-        "id": "de-bad-fallingbostel",
-        "name": "Bad Fallingbostel",
-        "route": "/places/germany/bad-fallingbostel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-minden",
-        "name": "Minden",
-        "route": "/places/germany/minden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "de-stadthagen",
-        "name": "Stadthagen",
-        "route": "/places/germany/stadthagen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "de-garbsen",
-        "name": "Garbsen",
-        "route": "/places/germany/garbsen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-bergen",
-        "name": "Bergen",
-        "route": "/places/germany/bergen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 77
+        "distance_km": 52
       }
     ],
     "it": [
       {
+        "id": "de-achim",
+        "name": "Achim",
+        "route": "/places/germany/achim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-verden-aller",
+        "name": "Verden (Aller)",
+        "route": "/places/germany/verden-aller",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-osterholz-scharmbeck",
+        "name": "Osterholz-Scharmbeck",
+        "route": "/places/germany/osterholz-scharmbeck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-schwanewede",
+        "name": "Schwanewede",
+        "route": "/places/germany/schwanewede",
+        "country_code": "DE",
+        "type": "municipality",
+        "distance_km": 39
+      },
+      {
+        "id": "de-rotenburg-wuemme",
+        "name": "Rotenburg (Wümme)",
+        "route": "/places/germany/rotenburg-wuemme",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-diepholz",
         "name": "Diepholz",
         "route": "/places/germany/diepholz",
@@ -349,56 +389,56 @@
         "distance_km": 52
       },
       {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
+        "id": "de-zeven",
+        "name": "Zeven",
+        "route": "/places/germany/zeven",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 56
-      },
-      {
-        "id": "de-bad-fallingbostel",
-        "name": "Bad Fallingbostel",
-        "route": "/places/germany/bad-fallingbostel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-minden",
-        "name": "Minden",
-        "route": "/places/germany/minden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "de-stadthagen",
-        "name": "Stadthagen",
-        "route": "/places/germany/stadthagen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "de-garbsen",
-        "name": "Garbsen",
-        "route": "/places/germany/garbsen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-bergen",
-        "name": "Bergen",
-        "route": "/places/germany/bergen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 77
+        "distance_km": 52
       }
     ],
     "nl": [
       {
+        "id": "de-achim",
+        "name": "Achim",
+        "route": "/places/germany/achim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-verden-aller",
+        "name": "Verden (Aller)",
+        "route": "/places/germany/verden-aller",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-osterholz-scharmbeck",
+        "name": "Osterholz-Scharmbeck",
+        "route": "/places/germany/osterholz-scharmbeck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-schwanewede",
+        "name": "Schwanewede",
+        "route": "/places/germany/schwanewede",
+        "country_code": "DE",
+        "type": "municipality",
+        "distance_km": 39
+      },
+      {
+        "id": "de-rotenburg-wuemme",
+        "name": "Rotenburg (Wümme)",
+        "route": "/places/germany/rotenburg-wuemme",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
         "id": "de-diepholz",
         "name": "Diepholz",
         "route": "/places/germany/diepholz",
@@ -415,52 +455,12 @@
         "distance_km": 52
       },
       {
-        "id": "de-rehburg-loccum",
-        "name": "Rehburg-Loccum",
-        "route": "/places/germany/rehburg-loccum",
+        "id": "de-zeven",
+        "name": "Zeven",
+        "route": "/places/germany/zeven",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 56
-      },
-      {
-        "id": "de-bad-fallingbostel",
-        "name": "Bad Fallingbostel",
-        "route": "/places/germany/bad-fallingbostel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-minden",
-        "name": "Minden",
-        "route": "/places/germany/minden",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "de-stadthagen",
-        "name": "Stadthagen",
-        "route": "/places/germany/stadthagen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 71
-      },
-      {
-        "id": "de-garbsen",
-        "name": "Garbsen",
-        "route": "/places/germany/garbsen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "de-bergen",
-        "name": "Bergen",
-        "route": "/places/germany/bergen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 77
+        "distance_km": 52
       }
     ]
   }

@@ -8,6 +8,99 @@
   },
   "destinations": [
     {
+      "id": "de-achim",
+      "name": "Achim",
+      "route": "/places/germany/achim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.0136,
+        "lon": 9.0397
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Achim",
+        "de": "Achim",
+        "en": "Achim",
+        "es": "Achim",
+        "fr": "Achim",
+        "it": "Achim",
+        "nl": "Achim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-buxtehude",
+      "name": "Buxtehude",
+      "route": "/places/germany/buxtehude",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.47673,
+        "lon": 9.700394
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Buxtehude",
+        "de": "Buxtehude",
+        "en": "Buxtehude",
+        "es": "Buxtehude",
+        "fr": "Buxtehude",
+        "it": "Buxtehude",
+        "nl": "Buxtehude"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-rotenburg-wuemme",
+      "name": "Rotenburg (Wümme)",
+      "route": "/places/germany/rotenburg-wuemme",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.10914,
+        "lon": 9.40529
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rotenburg (Wümme)",
+        "de": "Rotenburg (Wümme)",
+        "en": "Rotenburg (Wümme)",
+        "es": "Rotenburg (Wümme)",
+        "fr": "Rotenburg (Wümme)",
+        "it": "Rotenburg (Wümme)",
+        "nl": "Rotenburg (Wümme)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-seevetal",
       "name": "Seevetal",
       "route": "/places/germany/seevetal",
@@ -34,6 +127,68 @@
         "fr": "Seevetal",
         "it": "Seevetal",
         "nl": "Seevetal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-stade",
+      "name": "Stade",
+      "route": "/places/germany/stade",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.59979,
+        "lon": 9.475438
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stade",
+        "de": "Stade",
+        "en": "Stade",
+        "es": "Stade",
+        "fr": "Stade",
+        "it": "Stade",
+        "nl": "Stade"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-zeven",
+      "name": "Zeven",
+      "route": "/places/germany/zeven",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.29683,
+        "lon": 9.28114
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zeven",
+        "de": "Zeven",
+        "en": "Zeven",
+        "es": "Zeven",
+        "fr": "Zeven",
+        "it": "Zeven",
+        "nl": "Zeven"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

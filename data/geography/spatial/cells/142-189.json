@@ -287,6 +287,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-verden-aller",
+      "name": "Verden (Aller)",
+      "route": "/places/germany/verden-aller",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.9227,
+        "lon": 9.234
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Verden (Aller)",
+        "de": "Verden (Aller)",
+        "en": "Verden (Aller)",
+        "es": "Verden (Aller)",
+        "fr": "Verden (Aller)",
+        "it": "Verden (Aller)",
+        "nl": "Verden (Aller)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-walsrode",
       "name": "Walsrode",
       "route": "/places/germany/walsrode",
