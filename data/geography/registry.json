@@ -1,5 +1,5 @@
 {
-  "registry_version": 1492,
+  "registry_version": 1493,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -73769,6 +73769,56 @@
         "https://commons.wikimedia.org/wiki/File:Stadthagen_Schloss_v_S.JPG"
       ],
       "editorial_notes": "Samostatná městská landing page pro Stadthagen, Kreisstadt Landkreis Schaumburg v Dolním Sasku. Město založeno kolem 1220 hrabětem Adolfem III. ze Schaumburgu při obchodní cestě Helweg; rezidenční město Schaumburgů v 16.–17. století. Weserrenaissance, hrázděné historické centrum, zámek vystavěný 1534–1544 na místě vodní tvrze, historické tržiště a Amtspforte (muzeum, 1553). Sedmiúhelníkové mauzoleum knížete Ernsta u St. Martini, bronzové sousoší Adriaena de Vriese 1617–1622 zachované na původním místě. Reprezentativní mapový bod 52.3215, 9.2065, zoom 16. Hero fotografie Schloss Stadthagen v jižním pohledu, autor Beckstet, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Stadthagen, oficiální turistické informace, mauzoleum a Wikimedia Commons."
+    },
+    {
+      "id": "de-rinteln",
+      "name": "Rinteln",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rinteln",
+      "source_file": "seo-pages/places/germany/rinteln.js",
+      "coordinates": {
+        "lat": 52.1873,
+        "lon": 9.0809
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rinteln",
+        "de": "Rinteln",
+        "en": "Rinteln",
+        "es": "Rinteln",
+        "fr": "Rinteln",
+        "it": "Rinteln",
+        "nl": "Rinteln"
+      },
+      "aliases": [
+        "Rinteln Niedersachsen",
+        "Rinteln an der Weser",
+        "Rinteln Schaumburg"
+      ],
+      "sources": [
+        "https://www.rinteln.de/leben-in-rinteln/stadtportrait/historische-altstadt-rinteln/historie/",
+        "https://www.rinteln.de/leben-in-rinteln/stadtportrait/historische-altstadt-rinteln/weserrenaissance/",
+        "https://www.westliches-weserbergland.de/reiseziele/unsere-orte/rinteln",
+        "https://www.westliches-weserbergland.de/tour/historischer-stadtrundgang-rinteln-altstadt",
+        "https://commons.wikimedia.org/wiki/File:Marktplatz_in_Rinteln_(2021).jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Rinteln v Landkreis Schaumburg, Dolní Sasko, nikoli parent nebo lokální cluster; discovery_scope global, parent_id null. Město bylo plánovitě založeno kolem 1235 hrabětem Adolfem IV. ze Schaumburgu na jižním břehu Weseru a získalo městská práva roku 1239. Historické tržiště s hrázděnými domy a stavbami Weserské renesance, bývalá radnice s renesančními štíty, věž kostela St. Nikolai (zmíněn již 1238); univerzita Academia Ernestina fungovala 1619–1810. Reprezentativní bod historického Marktplatz 52.1873, 9.0809, zoom 16. Hero fotografie Marktplatz in Rinteln (2021).jpg, autor JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Rinteln – Historie a Weserrenaissance; Touristikzentrum Westliches Weserbergland – Rinteln a historická procházka; Wikimedia Commons."
     }
   ],
   "version": 1486
