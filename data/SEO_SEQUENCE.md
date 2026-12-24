@@ -2071,16 +2071,16 @@ První společně potvrzené destinace v pořadí výroby:
 2062. Lüchow – Kreisstadt Landkreis Lüchow-Dannenberg, historické město s hrázděným centrem, věží Amtsturm a charakteristickou krajinou Wendlandu — HOTOVO
 2063. Dannenberg (Elbe) – významné město Landkreis Lüchow-Dannenberg, historické centrum s hrázděnými domy, věží Waldemarturm a polohou u Labe a biosférické rezervace — HOTOVO
 2064. Lüneburg – Kreisstadt Landkreis Lüneburg, zachovalé hanzovní město s cihlovou gotikou, historickými náměstími, solnou historií a univerzitní atmosférou — HOTOVO
-2065. Bleckede – významné město Landkreis Lüneburg na Labi, známé historickým centrem, přístavem, přírodní krajinou říční nivy a návštěvnickým centrem biosférické rezervace
-2066. Osterholz-Scharmbeck – Kreisstadt Landkreis Osterholz, historické regionální centrum s tržištěm, muzei a polohou mezi Brémami a mokřadní krajinou Teufelsmoor
-2067. Schwanewede – jedno z největších městských sídel Landkreis Osterholz, rozlehlá obec s vesnickými centry, lesy a přírodními oblastmi severně od Brém
-2068. Rotenburg (Wümme) – Kreisstadt Landkreis Rotenburg (Wümme), historické město s kostelem sv. Vavřince, zelenými parky a polohou mezi Brémami a Hamburkem
-2069. Zeven – významné město Landkreis Rotenburg (Wümme), historické centrum s klášterní tradicí, muzeem a typickou krajinou severního Dolního Saska
-2070. Stade – Kreisstadt Landkreis Stade, historické hanzovní město s přístavem, hrázděným starým centrem, cihlovou gotikou a námořní tradicí oblasti Altes Land
-2071. Buxtehude – významné město Landkreis Stade, historické centrum s hrázděnými domy, přístavním kanálem, pověstí o zajíci a ježkovi a polohou u Hamburku
-2072. Uelzen – Kreisstadt Landkreis Uelzen, historické město známé expresionistickým nádražím Hundertwasser, starým centrem a polohou v Lüneburském vřesovišti
-2073. Bad Bevensen – významné lázeňské město Landkreis Uelzen, známé termálními lázněmi, Kurparkem, říční krajinou Ilmenau a klidnou rekreační atmosférou
-2074. Verden (Aller) – Kreisstadt Landkreis Verden, historické město na řece Aller s dómem, jezdeckou tradicí, starým centrem a významnou regionální funkcí
+2065. Bleckede – významné město Landkreis Lüneburg na Labi, známé historickým centrem, přístavem, přírodní krajinou říční nivy a návštěvnickým centrem biosférické rezervace — HOTOVO
+2066. Osterholz-Scharmbeck – Kreisstadt Landkreis Osterholz, historické regionální centrum s tržištěm, muzei a polohou mezi Brémami a mokřadní krajinou Teufelsmoor — HOTOVO
+2067. Schwanewede – jedno z největších městských sídel Landkreis Osterholz, rozlehlá obec s vesnickými centry, lesy a přírodními oblastmi severně od Brém — HOTOVO
+2068. Rotenburg (Wümme) – Kreisstadt Landkreis Rotenburg (Wümme), historické město s kostelem sv. Vavřince, zelenými parky a polohou mezi Brémami a Hamburkem — HOTOVO
+2069. Zeven – významné město Landkreis Rotenburg (Wümme), historické centrum s klášterní tradicí, muzeem a typickou krajinou severního Dolního Saska — HOTOVO
+2070. Stade – Kreisstadt Landkreis Stade, historické hanzovní město s přístavem, hrázděným starým centrem, cihlovou gotikou a námořní tradicí oblasti Altes Land — HOTOVO
+2071. Buxtehude – významné město Landkreis Stade, historické centrum s hrázděnými domy, přístavním kanálem, pověstí o zajíci a ježkovi a polohou u Hamburku — HOTOVO
+2072. Uelzen – Kreisstadt Landkreis Uelzen, historické město známé expresionistickým nádražím Hundertwasser, starým centrem a polohou v Lüneburském vřesovišti — HOTOVO
+2073. Bad Bevensen – významné lázeňské město Landkreis Uelzen, známé termálními lázněmi, Kurparkem, říční krajinou Ilmenau a klidnou rekreační atmosférou — HOTOVO
+2074. Verden (Aller) – Kreisstadt Landkreis Verden, historické město na řece Aller s dómem, jezdeckou tradicí, starým centrem a významnou regionální funkcí — HOTOVO
 2075. Achim – jedno z největších měst Landkreis Verden, historické a moderní regionální centrum na Weseru s místními památkami, zelenými čtvrtěmi a polohou u Brém
 2076. Westerstede – Kreisstadt Landkreis Ammerland, historické město s kostelem sv. Petra, starým centrem a typickou parkovou krajinou Ammerlandu
 2077. Bad Zwischenahn – významné město Landkreis Ammerland u Zwischenahner Meer, známé jezerní promenádou, lázeňskou tradicí, parky a rekreačními aktivitami
