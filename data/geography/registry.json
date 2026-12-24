@@ -75812,6 +75812,56 @@
       "editorial_notes": "Samostatné přístavní město Východního Fríska u ústí Ems; historický Ratsdelft s muzejními loděmi, radnice a Ostfriesisches Landesmuseum, Kunsthalle Emden, Johannes a Lasco Bibliothek, Otto Huus a městské kanály. Reprezentativní bod historického přístavu a radnice: 53.3667, 7.2059, zoom 16. Hero fotografie: Ratsdelft, Rathaus und Museumskreuzer Georg Breusing (Emden, 2023).jpg, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.emden-touristik.de/ ; https://www.emden.de/kultur/sehenswertes/ ; https://www.landesmuseum-emden.de/das-olme/ueber-uns ; https://commons.wikimedia.org/wiki/File:Ratsdelft,_Rathaus_und_Museumskreuzer_%22Georg_Breusing%22_(Emden,_2023).jpg"
     },
     {
+      "id": "de-oldenburg",
+      "name": "Oldenburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oldenburg",
+      "source_file": "seo-pages/places/germany/oldenburg.js",
+      "coordinates": {
+        "lat": 53.1377,
+        "lon": 8.2166
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oldenburg",
+        "de": "Oldenburg",
+        "en": "Oldenburg",
+        "es": "Oldenburg",
+        "fr": "Oldenburg",
+        "it": "Oldenburg",
+        "nl": "Oldenburg"
+      },
+      "aliases": [
+        "Oldenburg",
+        "Oldenburg (Oldb)",
+        "Oldenburg, Lower Saxony",
+        "Oldenburg, Niedersachsen"
+      ],
+      "sources": [
+        "https://www.oldenburg-tourismus.de/a-oldenburger-schloss",
+        "https://www.oldenburg-tourismus.de/a-st-lambertikirche-oldenburg",
+        "https://www.oldenburg.de/startseite/kultur/stadtportrait/touristische-informationen/sehenswuerdigkeiten/historischer-stadtkern.html",
+        "https://www.niedersachsen-tourism.com/destinations/tour-the-towns/oldenburg",
+        "https://commons.wikimedia.org/wiki/File:Oldenburg_Schlossplatz_Lambertikirche_704.jpg"
+      ]
+    },
+    {
       "id": "de-leer",
       "name": "Leer",
       "country_code": "DE",
