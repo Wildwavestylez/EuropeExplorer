@@ -1,5 +1,5 @@
 {
-  "registry_version": 1453,
+  "registry_version": 1454,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -71342,6 +71342,50 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-steinfurt",
+      "name": "Steinfurt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/steinfurt",
+      "source_file": "seo-pages/places/germany/steinfurt.js",
+      "coordinates": {
+        "lat": 52.1508,
+        "lon": 7.3369
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Steinfurt",
+        "de": "Steinfurt",
+        "en": "Steinfurt",
+        "es": "Steinfurt",
+        "fr": "Steinfurt",
+        "it": "Steinfurt",
+        "nl": "Steinfurt"
+      },
+      "aliases": [
+        "Steinfurt, Germany",
+        "Steinfurt, Deutschland",
+        "Burgsteinfurt"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "editorial_notes": "Kreisstadt v severním Münsterlandu, dnešní město vzniklo 1. 1. 1975 sloučením Burgsteinfurtu a Borghorstu. Burgsteinfurt se rozvíjelo kolem vodního hradu poprvé doloženého roku 1129; historické tržiště má starou radnici z roku 1561. Arnoldinum navazuje na Hohe Schule 16. století. Mezi oběma částmi leží Bagno, krajinný park z 18. století s jezerem a samostatně stojící klasicistní koncertní galerií. Reprezentativní bod 52.1508,7.3369, zoom 16, hradní a historické centrum. Hero fotografie hradu Burgsteinfurt: Günter Seggebäing (Coesfeld), Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.steinfurt.de/Seiten/Stadtgeschichte.html ; https://www.steinfurt.de/Seiten/Steinfurt-doppelt-liebenswert.html ; https://www.steinfurt-erleben.com/steinfurt-themen/sehenswert/historisch/ ; https://www.muensterland.com/en/tourism/topics/adventure-region/castles-and-palaces-in-the-munsterland/steinfurt-castle/ ; https://commons.wikimedia.org/wiki/File:20140720_122247_Schloss_Burgsteinfurt,_Steinfurt_(DSC04810).jpg"
     }
   ],
   "version": 1443
