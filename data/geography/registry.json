@@ -1,5 +1,5 @@
 {
-  "registry_version": 1508,
+  "registry_version": 1509,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76803,7 +76803,59 @@
         "https://www.wilhelmshaven-touristik.de/stadtgeschichte/historisches-wilhelmshaven"
       ],
       "editorial_notes": "Samostatné město (kreisfreie Stadt) v Dolním Sasku na Jadebusenu, založené jako pruský námořní přístav na území získaném roku 1853 od Oldenburska; pojmenováno 1869 po Vilémovi I. Kaiser-Wilhelm-Brücke zprovozněna 1907, propojuje přístav a Südstrand; Maritimer Meile s Deutsches Marinemuseum, Küstenmuseum a Wadden Sea UNESCO Besucherzentrum. Reprezentativní mapový bod 53.5167,8.1367, zoom 16. Hero fotografie Kaiser-Wilhelm-Brücke, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Sources: Stadt Wilhelmshaven, Wilhelmshaven Touristik, Wikimedia Commons."
+    },
+    {
+      "id": "de-annaberg-buchholz",
+      "name": "Annaberg-Buchholz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/annaberg-buchholz",
+      "source_file": "seo-pages/places/germany/annaberg-buchholz.js",
+      "coordinates": {
+        "lat": 50.57865,
+        "lon": 13.00525
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Annaberg-Buchholz",
+        "de": "Annaberg-Buchholz",
+        "en": "Annaberg-Buchholz",
+        "es": "Annaberg-Buchholz",
+        "fr": "Annaberg-Buchholz",
+        "it": "Annaberg-Buchholz",
+        "nl": "Annaberg-Buchholz"
+      },
+      "aliases": [
+        "Annaberg-Buchholz Sachsen",
+        "Annaberg-Buchholz Germany",
+        "Annaberg silver mining town",
+        "Annaberg-Buchholz Erzgebirge"
+      ],
+      "sources": [
+        "https://www.annaberg-buchholz.de/stadtleben/stadtportraet/geschichte.php",
+        "https://www.annaberg-buchholz.de/tourismus/sehenswuerdigkeiten/st_annenkirche.php",
+        "https://www.annenkirche.de/en/st-anne-church/history",
+        "https://www.annaberg-buchholz.de/kultur/montanregion-erzgebirge.php",
+        "https://www.sachsen-tourismus.de/reiseziele/stadtschoenheiten/annaberg-buchholz",
+        "https://commons.wikimedia.org/wiki/File:St._Annenkirche.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Erzgebirgskreises und historische Silberbergbaustadt, gegründet 1496 nach Silberfund 1491. Spätgotische St.-Annen-Kirche 1499–1525, mit Annaberger Bergaltar von Hans Hesse (1521); Stadtgeschichte mit Adam Ries und Barbara Uthmann, Bergbau- und Klöppeltradition. Teil der UNESCO-Welterbestätte Montanregion Erzgebirge/Krušnohoří seit 2019. Repräsentativer Map-Punkt 50.57865,13.00525, Zoom 17, nahe St.-Annen-Kirche/Altstadt. Hero-Foto St. Annenkirche Luftbild: G.Wansorra, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Annaberg-Buchholz, Sankt Annenkirche, Sachsen Tourismus, UNESCO-Montanregion."
     }
   ],
-  "version": 1508
+  "version": 1509
 }
