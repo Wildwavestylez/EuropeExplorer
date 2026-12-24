@@ -9,7 +9,7 @@ const DESTINATION_ID = 'de-waltershausen'
 const CENTER = { lat: '50.8960', lon: '10.5502', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Tenneberg%2C_1%2C_Waltershausen%2C_Landkreis_Gotha.jpg?width=1280', filePage: 'https://commons.wikimedia.org/wiki/File:Schloss_Tenneberg,_1,_Waltershausen,_Landkreis_Gotha.jpg', author: 'GeorgDerReisende', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }
-const REGION_PATH = '/places/germany/thuringia'
+const REGION_PATH = '/places/germany'
 const COUNTRY_PATH = '/places/germany'
 const LANGS = {
   "cs": {
