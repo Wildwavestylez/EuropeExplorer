@@ -1,5 +1,5 @@
 {
-  "registry_version": 1520,
+  "registry_version": 1521,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77834,6 +77834,56 @@
       ],
       "editorial_notes": "Významná samostatná městská destinace a hlavní město Saska, kulturní metropole na Labi. Reprezentativní mapový bod historického centra u Frauenkirche/Neumarkt: 51.0515,13.7408, zoom 16. Hlavní panorama zachycuje Brühlovu terasu, Kunstakademie, Frauenkirche a Ständehaus; autor Gaurav Chingale, Wikimedia Commons, CC BY-SA 4.0. Frauenkirche byla zničena na konci druhé světové války a po mezinárodní sbírce a rekonstrukci znovu otevřena roku 2005. Zdroje: oficiální Frauenkirche Dresden, Germany Travel, Wikimedia Commons.",
       "created_from": "SEO_SEQUENCE item 2127; seven-language city landing page"
+    },
+    {
+      "id": "de-leipzig",
+      "name": "Leipzig",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/leipzig",
+      "source_file": "seo-pages/places/germany/leipzig.js",
+      "coordinates": {
+        "lat": 51.3397,
+        "lon": 12.3731
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lipsko",
+        "de": "Leipzig",
+        "en": "Leipzig",
+        "es": "Leipzig",
+        "fr": "Leipzig",
+        "it": "Lipsia",
+        "nl": "Leipzig"
+      },
+      "aliases": [
+        "Leipzig",
+        "Lipsko",
+        "Lipsia",
+        "Leipzig, Saxony, Germany"
+      ],
+      "sources": [
+        "https://www.leipzig.travel/en/discover/culture/historical-sites",
+        "https://www.leipzig.travel/en/poi/st-thomas-church",
+        "https://www.leipzig.travel/en/discover/culture/architecture-in-leipzig",
+        "https://commons.wikimedia.org/wiki/File:Monument_of_the_battle_of_nations_Leipzig.jpg"
+      ],
+      "editorial_notes": "Významné saské město na soutoku obchodních tradic, hudby a evropských dějin. Lipsko je historické veletržní centrum se středověkými kořeny; centrum má obchodní pasáže a dvory. Thomaskirche (založena 1212) je spjata s Johannem Sebastianem Bachem, který zde působil 1723–1750, a s Thomanerchor. Nikolaikirche byla klíčovým místem pokojné revoluce roku 1989. Völkerschlachtdenkmal na jihovýchodě města, 91 m vysoký, připomíná bitvu roku 1813 a byl otevřen 1913. Mapový bod historického centra: 51.3397,12.3731, zoom 16. Hero foto monumentu: LeipzigFreeTours, Wikimedia Commons, CC BY-SA 4.0, původní soubor ověřen. Zdroje Leipzig Region Tourism, Thomaskirche/Leipzig Tourism, Wikimedia Commons."
     }
   ],
   "version": 1517
