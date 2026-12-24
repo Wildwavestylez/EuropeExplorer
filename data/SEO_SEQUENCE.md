@@ -2089,7 +2089,7 @@ První společně potvrzené destinace v pořadí výroby:
 2080. Cloppenburg – Kreisstadt Landkreis Cloppenburg, regionální centrum s historickým jádrem, muzeem Museumsdorf Cloppenburg a kulturním dědictvím Oldenburger Münsterland
 2081. Friesoythe – významné město Landkreis Cloppenburg, historické centrum s městskými hradbami, věžemi, kostelem sv. Marien a krajinou řeky Soeste
 2082. Meppen – Kreisstadt Landkreis Emsland, historické město na soutoku řek s historickou radnicí, pevnostními valy a vodní krajinou — HOTOVO
-2083. Papenburg – jedno z největších měst Landkreis Emsland, známé loděnicí Meyer Werft, kanály, historickými dřevěnými plachetnicemi a námořní tradicí
+2083. Papenburg – jedno z největších měst Landkreis Emsland, známé loděnicí Meyer Werft, kanály, historickými dřevěnými plachetnicemi a námořní tradicí — HOTOVO
 2084. Jever – Kreisstadt Landkreis Friesland, historické fríské město se zámkem, pivovarnickou tradicí, starým centrem a blízkostí pobřeží Severního moře
 2085. Varel – významné město Landkreis Friesland, historické centrum u Jadebusen s kostelem sv. Jana, zámkem a přímořskou krajinou Dangast
 2086. Nordhorn – Kreisstadt Landkreis Grafschaft Bentheim, historické textilní město u Vechte s vodními cestami, muzei a blízkostí nizozemských hranic
