@@ -1,5 +1,5 @@
 {
-  "registry_version": 1510,
+  "registry_version": 1511,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76949,6 +76949,58 @@
         "https://commons.wikimedia.org/wiki/File:20110723260DR_Freiberg_Dom_St_Marien.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page pro Freiberg v Sasku, globální discovery scope. Stříbrná ruda objevena na Christiansdorfu 1168/69, městský rozvoj v 12. století; Obermarkt a historické centrum, Dom St. Marien se Zlatou branou a Silbermannovými varhanami. Bergakademie založena 21. 11. 1765, nejstarší báňská univerzita na světě. Historické centrum Freibergu je součástí UNESCO Montanregion Erzgebirge/Krušnohoří (zápis 2019). Reprezentativní mapový bod 50.9167,13.3421, zoom 17, oblast Obermarkt a Dom. Hero fotografie: 20110723260DR Freiberg Dom St Marien.jpg, Jörg Blobelt, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Freiberg – Geschichte & Chronik; TU Bergakademie Freiberg – History; Montanregion Erzgebirge/Krušnohoří – Historic Centre of Freiberg; Sachsen Tourismus; Wikimedia Commons."
+    },
+    {
+      "id": "de-doebeln",
+      "name": "Döbeln",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/doebeln",
+      "source_file": "seo-pages/places/germany/doebeln.js",
+      "coordinates": {
+        "lat": 51.1218,
+        "lon": 13.123
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Döbeln",
+        "de": "Döbeln",
+        "en": "Döbeln",
+        "es": "Döbeln",
+        "fr": "Döbeln",
+        "it": "Döbeln",
+        "nl": "Döbeln"
+      },
+      "aliases": [
+        "Döbeln",
+        "Doebeln",
+        "Doblin",
+        "Döbeln, Saxony, Germany"
+      ],
+      "sources": [
+        "https://doebeln.de/leben-in-doebeln/stadtgeschichte",
+        "https://www.doebeln.de/tourismus-kultur-freizeit",
+        "https://www.doebeln.de/tourismus-kultur-freizeit/kunst-und-kultur/stadtmuseum-kleine-galerie",
+        "https://www.doebeln.de/tourismus-kultur-freizeit/sehenswertes?catid=116%3Atourismus-kultur-freizeit&id=1020%3Arathaus&view=article",
+        "https://www.leipzig.travel/en/poi/doebeln",
+        "https://commons.wikimedia.org/wiki/File:D%C3%B6beln,_das_Rathaus.jpg"
+      ],
+      "editorial_notes": "Samostatná městská landing page pro Döbeln v Landkreis Mittelsachsen, globální discovery scope. První doložení hradu a sídla Doblin v roce 981; město označeno jako civitas 1286. Historické centrum leží na cca 24ha ostrově mezi dvěma rameny Freiberger Mulde. Dominanty: Rathaus v neorenesančním stylu, dokončený 1912; St.-Nicolai-Kirche se zachovaným pozdně gotickým křídlovým oltářem a dřevěnou figurou Mirakelmann; Stadtmuseum/Kleine Galerie v radniční věži. Reprezentativní mapový bod 51.1218,13.1230, zoom 17, Obermarkt a Rathaus. Hero fotografie: Döbeln, das Rathaus.jpg, Dguendel, Wikimedia Commons, CC BY 3.0. Zdroje: Stadt Döbeln – Stadtgeschichte, Tourismus/Kultur/Freizeit, Stadtmuseum, Rathaus; Leipzig Region tourism; Wikimedia Commons."
     }
   ],
   "version": 1512
