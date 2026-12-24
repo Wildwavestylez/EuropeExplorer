@@ -473,6 +473,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-witten",
+      "name": "Witten",
+      "route": "/places/germany/witten",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4291,
+        "lon": 7.3143
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Witten",
+        "de": "Witten",
+        "en": "Witten",
+        "es": "Witten",
+        "fr": "Witten",
+        "it": "Witten",
+        "nl": "Witten"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-wuppertal",
       "name": "Wuppertal",
       "route": "/places/germany/wuppertal",
