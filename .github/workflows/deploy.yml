@@ -302,10 +302,30 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
-            echo "::notice::Cloudflare direct deployment skipped: add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID as GitHub Actions secrets."
-            exit 0
+            echo "::error::Cloudflare production deployment is BLOCKED: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID must be configured as GitHub Actions secrets. Do not report a successful deploy when credentials are absent."
+            exit 1
           fi
           npx --yes wrangler@4 pages deploy dist --project-name=europe-explorer --branch=main
+
+      - name: Verify live SEO HTML and sitemap after production deployment
+        run: |
+          set -euo pipefail
+          for slug in koeln hannover; do
+            url="https://europe-explorer.org/en/places/germany/$slug/"
+            html="$(curl --fail --silent --show-error --location --retry 5 --retry-delay 10 "$url")"
+            if ! printf '%s' "$html" | grep -Eiq '<title>[^<]*(Cologne|Köln|Koeln|Hannover)[^<]*</title>'; then
+              echo "::error::Live URL $url does not contain its city-specific SEO title (SPA fallback or stale deployment)."
+              exit 1
+            fi
+          done
+          sitemap="$(curl --fail --silent --show-error --location --retry 5 --retry-delay 10 https://europe-explorer.org/sitemap.xml)"
+          for slug in koeln hannover; do
+            if ! printf '%s' "$sitemap" | grep -Fq "/en/places/germany/$slug/"; then
+              echo "::error::Production sitemap.xml is missing /en/places/germany/$slug/."
+              exit 1
+            fi
+          done
+          echo "Live production SEO titles and sitemap entries verified."
 
       - name: Notify IndexNow about newly published destination URLs
         env:
