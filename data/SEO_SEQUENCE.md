@@ -2119,7 +2119,7 @@ První společně potvrzené destinace v pořadí výroby:
 2109. Döbeln – jedno z největších měst Landkreis Mittelsachsen, historické město na soutoku řek Freiberger Mulde a Zschopau s centrem, mosty a regionální tradicí — HOTOVO
 2110. Plauen – Kreisstadt Vogtlandkreis, historické město známé textilní a krajkářskou tradicí, starým centrem, radnicí a kulturním dědictvím Vogtlandu — HOTOVO
 2111. Auerbach/Vogtl. – významné město Vogtlandkreis s historickým centrem, věžemi, tradiční vogtlandskou architekturou a polohou v kopcovité krajině — HOTOVO
-2112. Zwickau – Kreisstadt Landkreis Zwickau, historické město s dómem sv. Marie, automobilovou tradicí, Robertem Schumannem a významným průmyslovým dědictvím
+2112. Zwickau – Kreisstadt Landkreis Zwickau, historické město s dómem sv. Marie, automobilovou tradicí, Robertem Schumannem a významným průmyslovým dědictvím — HOTOVO
 2113. Glauchau – jedno z největších měst Landkreis Zwickau, historické město s rozsáhlým renesančním zámkem, starým centrem a průmyslovou tradicí
 2114. Bautzen – Kreisstadt Landkreis Bautzen, historické město Horní Lužice s věžemi, středověkým centrem, lužickosrbským kulturním dědictvím a opevněním
 2115. Hoyerswerda – jedno z největších měst Landkreis Bautzen, historické město s barokním zámkem, starým centrem a moderními částmi spojenými s těžbou a rekultivací Lužické jezerní krajiny
