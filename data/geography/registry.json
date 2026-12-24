@@ -1,5 +1,5 @@
 {
-  "registry_version": 1471,
+  "registry_version": 1472,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72498,6 +72498,59 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-iserlohn",
+      "name": "Iserlohn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/iserlohn",
+      "source_file": "seo-pages/places/germany/iserlohn.js",
+      "coordinates": {
+        "lat": 51.3743,
+        "lon": 7.6973
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Iserlohn",
+        "de": "Iserlohn",
+        "en": "Iserlohn",
+        "es": "Iserlohn",
+        "fr": "Iserlohn",
+        "it": "Iserlohn",
+        "nl": "Iserlohn"
+      },
+      "aliases": [
+        "Iserlohn",
+        "Iserlohn, Märkischer Kreis",
+        "Iserlohn, Nordrhein-Westfalen",
+        "Iserlohn, North Rhine-Westphalia",
+        "Iserlohn, Germany"
+      ],
+      "sources": [
+        "https://www.iserlohn.de/kultur/stadtarchiv/stadtgeschichte/historisches/stadtgeschichte-nach-985-bis-1700",
+        "https://www.iserlohn.de/kultur/stadtarchiv/stadtgeschichte/historisches/stadtgeschichte-1800-bis-1900",
+        "https://www.iserlohn.de/freizeit-tourismus/erleben-entdecken",
+        "https://www.danzturm-iserlohn.de/geschichte",
+        "https://www.dechenhoehle.info/",
+        "https://commons.wikimedia.org/wiki/File:Iserlohn-Danzturm_Aussicht.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, významné město Märkischer Kreis v Sauerlandu, Severní Porýní-Vestfálsko; globální scope. Iserlohn je doložen jako „Lon“ kolem roku 1150, městská práva potvrdil hrabě Eberhard von der Mark roku 1278. Zdejší železná ruda a lesní dřevo podporovaly kovoprůmysl; středověká výroba drátu a kroužkových zbrojí pokračovala později jehlami, mosazí, bronzem a dalšími výrobky. Dechenhöhle byla objevena železničními dělníky roku 1868 v Letmathe. Danzturm, 28 m vysoká rozhledna, otevřena 22. května 1909 a je symbolem města; stojí na Fröndenbergu v Stadtwaldu. Další průmyslová destinace Maste-Barendorf. Reprezentativní mapový bod centra: 51.3743, 7.6973, zoom 16. Hero fotografie: Iserlohn-Danzturm Aussicht.jpg, Dat doris, Wikimedia Commons, CC BY-SA 4.0; licenci ověřit na souborové stránce."
     }
   ],
   "version": 1446
