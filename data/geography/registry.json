@@ -1,5 +1,5 @@
 {
-  "registry_version": 1473,
+  "registry_version": 1474,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72604,7 +72604,50 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-attendorn",
+      "name": "Attendorn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/attendorn",
+      "source_file": "seo-pages/places/germany/attendorn.js",
+      "coordinates": {
+        "lat": 51.1275,
+        "lon": 7.9034
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Attendorn",
+        "de": "Attendorn",
+        "en": "Attendorn",
+        "es": "Attendorn",
+        "fr": "Attendorn",
+        "it": "Attendorn",
+        "nl": "Attendorn"
+      },
+      "aliases": [
+        "Hansestadt Attendorn",
+        "Attendorn, Germany"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "editorial_notes": "Historické hanzovní město v údolí Bigge, městská práva od roku 1222. Hrázděné centrum, kostel sv. Jana Křtitele zvaný Sauerlandský dóm, hrad Schnellenberg, Atta-Höhle objevená při lomových pracích roku 1907 a vzniklá v devonském korálovém útesu, přehrada Biggesee dokončená roku 1965. Souřadnice 51.1275,7.9034, zoom 16. Hero fotografie Freak1987, Wikimedia Commons, Public domain. Zdroje: attendorn.de/Tourismus-Stadtinfo/Tourismus; attendorn.de/Atta-Höhle; biggesee-listersee.com; gd.nrw.de geotope GK-4813-013; Wikimedia Commons Attendorn vom Dach der Atta-Höhle."
     }
   ],
-  "version": 1446
+  "version": 1447
 }
