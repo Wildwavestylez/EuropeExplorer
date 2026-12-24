@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-luechow",
+      "name": "Lüchow",
+      "route": "/places/germany/luechow",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.9675,
+        "lon": 11.1556
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lüchow",
+        "de": "Lüchow",
+        "en": "Lüchow",
+        "es": "Lüchow",
+        "fr": "Lüchow",
+        "it": "Lüchow",
+        "nl": "Lüchow"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

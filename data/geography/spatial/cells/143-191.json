@@ -1,0 +1,42 @@
+{
+  "cell_id": "143-191",
+  "bounds": {
+    "minLat": 53,
+    "maxLat": 54,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "de-dannenberg-elbe",
+      "name": "Dannenberg (Elbe)",
+      "route": "/places/germany/dannenberg-elbe",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.0978,
+        "lon": 11.0928
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dannenberg (Elbe)",
+        "de": "Dannenberg (Elbe)",
+        "en": "Dannenberg (Elbe)",
+        "es": "Dannenberg (Elbe)",
+        "fr": "Dannenberg (Elbe)",
+        "it": "Dannenberg (Elbe)",
+        "nl": "Dannenberg (Elbe)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
