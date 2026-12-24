@@ -8,7 +8,7 @@ const SLUG = '/places/germany/schleusingen'
 const DESTINATION_ID = 'de-schleusingen'
 const CENTER = { lat: '50.5104', lon: '10.7568', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Schleusingen%2C_Betholdsburg-20160421-002.jpg?width=1280', filePage: 'https://commons.wikimedia.org/wiki/Category:Schloss_Bertholdsburg_(Schleusingen)', author: 'Tilman2007', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }
+const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Schleusingen%2C_Betholdsburg-20160421-002.jpg?width=1280', filePage: 'https://commons.wikimedia.org/wiki/File:Schleusingen,_Betholdsburg-20160421-002.jpg', author: 'Tilman2007', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }
 const REGION_PATH = '/places/germany/thuringia'
 const COUNTRY_PATH = '/places/germany'
 const LANGS = {
