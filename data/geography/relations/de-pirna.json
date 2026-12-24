@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-pirna",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "České Švýcarsko",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-teplice",
+        "name": "Teplice",
+        "route": "/places/czechia/teplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-meissen",
+        "name": "Meißen",
+        "route": "/places/germany/meissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-hrensko",
+        "name": "Herrnskretschen",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Prebischtor",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-decin",
+        "name": "Tetschen",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Böhmische Schweiz",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-teplice",
+        "name": "Teplitz",
+        "route": "/places/czechia/teplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-meissen",
+        "name": "Meißen",
+        "route": "/places/germany/meissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Bohemian Switzerland",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-teplice",
+        "name": "Teplice",
+        "route": "/places/czechia/teplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-meissen",
+        "name": "Meissen",
+        "route": "/places/germany/meissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Suiza de Bohemia",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-teplice",
+        "name": "Teplice",
+        "route": "/places/czechia/teplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-meissen",
+        "name": "Meissen",
+        "route": "/places/germany/meissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Suisse bohémienne",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-teplice",
+        "name": "Teplice",
+        "route": "/places/czechia/teplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-meissen",
+        "name": "Meissen",
+        "route": "/places/germany/meissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Svizzera Boema",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-teplice",
+        "name": "Teplice",
+        "route": "/places/czechia/teplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-meissen",
+        "name": "Meissen",
+        "route": "/places/germany/meissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Boheems Zwitserland",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-teplice",
+        "name": "Teplice",
+        "route": "/places/czechia/teplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-meissen",
+        "name": "Meissen",
+        "route": "/places/germany/meissen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 42
+      }
+    ]
+  }
+}

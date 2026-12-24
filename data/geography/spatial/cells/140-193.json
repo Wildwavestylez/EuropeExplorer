@@ -471,6 +471,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-pirna",
+      "name": "Pirna",
+      "route": "/places/germany/pirna",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9625,
+        "lon": 13.9408
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pirna",
+        "de": "Pirna",
+        "en": "Pirna",
+        "es": "Pirna",
+        "fr": "Pirna",
+        "it": "Pirna",
+        "nl": "Pirna"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
