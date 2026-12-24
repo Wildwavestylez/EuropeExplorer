@@ -77364,12 +77364,36 @@
       "indexing_status": "unknown",
       "route": "/places/germany/zittau",
       "source_file": "seo-pages/places/germany/zittau.js",
-      "coordinates": { "lat": 50.8955, "lon": 14.8071 },
+      "coordinates": {
+        "lat": 50.8955,
+        "lon": 14.8071
+      },
       "parent_id": null,
       "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": { "cs": "Zittau", "de": "Zittau", "en": "Zittau", "es": "Zittau", "fr": "Zittau", "it": "Zittau", "nl": "Zittau" },
-      "aliases": ["Zittau", "Žitava", "Zittau, Saxony", "Zittau, Germany"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zittau",
+        "de": "Zittau",
+        "en": "Zittau",
+        "es": "Zittau",
+        "fr": "Zittau",
+        "it": "Zittau",
+        "nl": "Zittau"
+      },
+      "aliases": [
+        "Zittau",
+        "Žitava",
+        "Zittau, Saxony",
+        "Zittau, Germany"
+      ],
       "sources": [
         "https://zittau.de/unsere-stadt/stadtgeschichte-mit-zunftwesen-stadtwappen-und-stadtbraenden",
         "https://zittau.de/tourismus-kultur-freizeit/sehenswertes/historische-innenstadt/kultur-und-denkmalpfad",
@@ -77378,6 +77402,56 @@
         "https://commons.wikimedia.org/wiki/File:Zittau-rathaus.jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace v Horní Lužici, blízko trojmezí Německa, Polska a Česka, globální scope. Zittau je poprvé písemně doloženo 1238, městská práva získalo kolem 1255; roku 1346 vstoupilo do Šestiměstí. Významný obchod s látkami a damaskem. Velké postní plátno z roku 1472 vypráví biblický příběh v 90 obrazech a je vystaveno v Museum Kirche zum Heiligen Kreuz; malé plátno z 1573 je Arma Christi typ a unikátní dílo protestantské obce. Salzhaus pochází z 1511, radnice byla postavena 1840–1845 podle návrhů inspirovaných Schinkelem v italském palácovém stylu. Zittau je vstupní branou do Žitavských hor. Reprezentativní mapový bod historického centra/radnice: 50.8955,14.8071, zoom 16. Hero fotografie Zittau-rathaus.jpg, Michael Kreibohm, Wikimedia Commons, multi-licence GFDL a CC BY-SA 2.5. Zdroje: město Zittau, Sachsen Tourismus a Wikimedia Commons."
+    },
+    {
+      "id": "de-meissen",
+      "name": "Meißen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/meissen",
+      "source_file": "seo-pages/places/germany/meissen.js",
+      "coordinates": {
+        "lat": 51.1632,
+        "lon": 13.4737
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Meißen",
+        "de": "Meißen",
+        "en": "Meissen",
+        "es": "Meissen",
+        "fr": "Meissen",
+        "it": "Meissen",
+        "nl": "Meissen"
+      },
+      "aliases": [
+        "Meißen",
+        "Meissen",
+        "Meißen, Saxony",
+        "Meissen, Saxony, Germany"
+      ],
+      "sources": [
+        "https://www.visitsaxony.com/destinations/cities-and-towns/meissen",
+        "https://www.visit-dresden-elbland.de/en/meissen/",
+        "https://www.stadt-meissen.de/en/top-sights-meissen.html",
+        "https://commons.wikimedia.org/wiki/File:Meissen_-_Albrechtsburg_und_Dom_-_2017.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Meißen, historické město na Labi; počátky saského markrabství od roku 929, Albrechtsburg (pozdně gotický hrad/zámek, zahájen 1471), sousední katedrála, evropský porcelán vyvinutý roku 1709 a pozdější výroba v Triebischtal, Frauenkirche s porcelánovou zvonkohrou, historické tržiště a vinařství v údolí Labe. Reprezentativní mapový bod historického centra a Burgberg 51.1632,13.4737 zoom 16. Hero fotografie Albrechtsburg und Dom, Avda, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Sachsen Tourismus, Visit Dresden Elbland, Stadt Meißen, Wikimedia Commons."
     }
   ],
   "version": 1513
