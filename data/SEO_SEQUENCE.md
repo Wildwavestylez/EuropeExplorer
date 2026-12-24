@@ -2059,7 +2059,7 @@ První společně potvrzené destinace v pořadí výroby:
 2050. Schladen – významné město Landkreis Wolfenbüttel v jižní části regionu, s historickým kostelem, zemědělskou tradicí a polohou mezi Harzem a Braunschweigem — HOTOVO
 2051. Braunschweig – samostatné město (kreisfreie Stadt) v Niedersachsen, významné historické a kulturní centrum s Burg Dankwarderode, katedrálou sv. Blažeje, hrázděným dědictvím a moderní vědou — HOTOVO
 2052. Salzgitter — HOTOVO – samostatné město (kreisfreie Stadt) v Niedersachsen, průmyslové a regionální centrum s historickým zámkem Salder, jezerem Salzgittersee a přírodními oblastmi předhůří Harzu
-2053. Wolfsburg – samostatné město (kreisfreie Stadt) v Niedersachsen, moderní centrum automobilového průmyslu s Autostadt, Volkswagen muzeem, kulturními institucemi a rozsáhlými parky
+2053. Wolfsburg — HOTOVO – samostatné město (kreisfreie Stadt) v Niedersachsen, moderní centrum automobilového průmyslu s Autostadt, Volkswagen muzeem, kulturními institucemi a rozsáhlými parky
 2054. Celle – Kreisstadt Landkreis Celle, historické rezidenční město s hrázděným starým centrem, vévodským zámkem, muzei a branou do jižního Lüneburského vřesoviště
 2055. Bergen – významné město Landkreis Celle na severovýchodě regionu, známé památníkem Bergen-Belsen, historickým centrem a polohou v lesnaté krajině Lüneburského vřesoviště
 2056. Cuxhaven – Kreisstadt Landkreis Cuxhaven a významné přístavní město u ústí Labe do Severního moře, s plážemi, přístavem, námořní historií a přístupem k Waddenskému moři UNESCO
