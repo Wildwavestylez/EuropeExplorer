@@ -1990,7 +1990,7 @@ První společně potvrzené destinace v pořadí výroby:
 1981. Recklinghausen – Kreisstadt Kreis Recklinghausen, historické staré město s gotickou radnicí, festivalem Ruhrfestspiele a významným kulturním centrem na severním okraji Porúří — HOTOVO
 1982. Marl – jedno z největších měst Kreis Recklinghausen, průmyslové a moderní regionální centrum s muzeem Glaskasten, sochařskými instalacemi a dědictvím těžby uhlí — HOTOVO
 1983. Steinfurt – Kreisstadt Kreis Steinfurt, historické město s hradem Burgsteinfurt, starým tržištěm a charakteristickou krajinou severního Münsterlandu — HOTOVO
-1984. Rheine – největší město Kreis Steinfurt, historické centrum na řece Ems s klášterem Bentlage, říční promenádou a významnou regionální funkcí
+1984. Rheine – největší město Kreis Steinfurt, historické centrum na řece Ems s klášterem Bentlage, říční promenádou a významnou regionální funkcí — HOTOVO
 1985. Warendorf – Kreisstadt Kreis Warendorf, malebné historické centrum s hrázděnými domy, muzeem koní a tradicí jezdeckého sportu
 1986. Ahlen – největší další město Kreis Warendorf, historické průmyslové centrum s muzeem umění, starým městem a dědictvím těžby i zpracování uhlí
 1987. Bottrop – samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster, známé zábavním parkem Movie Park Germany, vyhlídkou Tetraeder a industriálními památkami Porúří
