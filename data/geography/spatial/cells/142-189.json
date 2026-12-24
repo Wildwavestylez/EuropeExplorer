@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-hildesheim",
+      "name": "Hildesheim",
+      "route": "/places/germany/hildesheim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.1529,
+        "lon": 9.9431
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hildesheim",
+        "de": "Hildesheim",
+        "en": "Hildesheim",
+        "es": "Hildesheim",
+        "fr": "Hildesheim",
+        "it": "Hildesheim",
+        "nl": "Hildesheim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
