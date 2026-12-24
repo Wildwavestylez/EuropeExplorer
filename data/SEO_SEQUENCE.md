@@ -2033,7 +2033,7 @@ První společně potvrzené destinace v pořadí výroby:
 2024. Garbsen – jedno z největších měst Region Hannover mimo hlavní město, moderní regionální centrum u jezera Berenbostel a přírodních oblastí, s dobrou dostupností do Hannoveru — HOTOVO
 2025. Diepholz — HOTOVO
 2026. Syke – významné město Landkreis Diepholz a jedno z jeho největších sídel, zelené regionální centrum s historickým jádrem, Friedeholz a polohou jižně od Brém — HOTOVO
-2027. Hameln – Kreisstadt Landkreis Hameln-Pyrmont, proslulé město krysařské legendy s hrázděným starým městem, Weserpromenade a branami do Weserberglandu
+2027. Hameln – Kreisstadt Landkreis Hameln-Pyrmont, proslulé město krysařské legendy s hrázděným starým městem, Weserpromenade a branami do Weserberglandu — HOTOVO
 2028. Bad Pyrmont – významné lázeňské město Landkreis Hameln-Pyrmont, známé historickým Kurparkem, palmengartenem, termálními prameny a lázeňskou architekturou
 2029. Hildesheim – Kreisstadt Landkreis Hildesheim, historické město UNESCO s katedrálou a kostelem sv. Michala, románskými památkami, hrázděným centrem a muzei
 2030. Alfeld (Leine) – významné město Landkreis Hildesheim na řece Leine, známé historickým centrem, radnicí, kostelem sv. Mikuláše a památkou UNESCO Fagus-Werk
