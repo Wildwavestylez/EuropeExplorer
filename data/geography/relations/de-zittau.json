@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-zittau",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Warnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburg",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Friedland",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Reichenberg",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Haida",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Böhmisch Leipa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Gablonz an der Neiße",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-novy-bor",
+        "name": "Nový Bor",
+        "route": "/places/czechia/novy-bor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ]
+  }
+}
