@@ -4187,6 +4187,63 @@
       "indexing_status": "unknown",
       "route": "/places/germany/niedersachsen",
       "source_file": "seo-pages/places/germany/niedersachsen.js"
+    },
+    {
+      "id": "de-sachsen",
+      "name": "Freistaat Sachsen",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sasko",
+        "de": "Sachsen",
+        "en": "Saxony",
+        "es": "Sajonia",
+        "fr": "Saxe",
+        "it": "Sassonia",
+        "nl": "Saksen"
+      },
+      "aliases": [
+        "Sachsen",
+        "Saxony",
+        "Sajonia",
+        "Saxe",
+        "Sassonia",
+        "Saksen",
+        "Freistaat Sachsen",
+        "Free State of Saxony"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          11.87,
+          50.17,
+          15.04,
+          51.68
+        ]
+      },
+      "editorial_notes": "Německá spolková země na východě Německa, sousedí s Českem a Polskem. Hlavním městem jsou Drážďany; další významná centra Leipzig a Chemnitz. Kulturní a přírodní oblasti: Dresden/Elbland, Saské Švýcarsko, Krušné hory, Lipsko a okolí, Chemnitz/Zwickau, Horní Lužice a Vogtland. Zdroje: https://www.freistaat.sachsen.de/ ; https://www.freistaat.sachsen.de/sachsen-im-ueberblick-5212.html ; https://www.regio​nen.sachsen.de/en/holiday-destinations-in-saxony-3950.html ; https://www.visitsaxony.com/destinations/holiday-regions ; https://commons.wikimedia.org/wiki/File:Dresden,_Frauenkirche,_Panorama.jpg",
+      "created_from": "SEO_SEQUENCE item 2105; seven-language Saxony regional hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sachsen",
+      "source_file": "seo-pages/places/germany/sachsen.js"
     }
   ]
 }
