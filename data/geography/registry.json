@@ -1,5 +1,5 @@
 {
-  "registry_version": 1474,
+  "registry_version": 1475,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72647,6 +72647,50 @@
       "discovery_scope": "global",
       "created_from": "seo_sequence",
       "editorial_notes": "Historické hanzovní město v údolí Bigge, městská práva od roku 1222. Hrázděné centrum, kostel sv. Jana Křtitele zvaný Sauerlandský dóm, hrad Schnellenberg, Atta-Höhle objevená při lomových pracích roku 1907 a vzniklá v devonském korálovém útesu, přehrada Biggesee dokončená roku 1965. Souřadnice 51.1275,7.9034, zoom 16. Hero fotografie Freak1987, Wikimedia Commons, Public domain. Zdroje: attendorn.de/Tourismus-Stadtinfo/Tourismus; attendorn.de/Atta-Höhle; biggesee-listersee.com; gd.nrw.de geotope GK-4813-013; Wikimedia Commons Attendorn vom Dach der Atta-Höhle."
+    },
+    {
+      "id": "de-siegen",
+      "name": "Siegen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/siegen",
+      "source_file": "seo-pages/places/germany/siegen.js",
+      "coordinates": {
+        "lat": 50.8743,
+        "lon": 8.0243
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Siegen",
+        "de": "Siegen",
+        "en": "Siegen",
+        "es": "Siegen",
+        "fr": "Siegen",
+        "it": "Siegen",
+        "nl": "Siegen"
+      },
+      "aliases": [
+        "Universitätsstadt Siegen",
+        "Siegen, Germany",
+        "Siegen, Nordrhein-Westfalen"
+      ],
+      "discovery_scope": "global",
+      "created_from": "seo_sequence",
+      "editorial_notes": "Kreisstadt Siegen-Wittgenstein, univerzitní a kulturní centrum Siegerlandu. Horní zámek, středověká výšinná pevnost a dnešní Siegerlandmuseum s díly Rubense a hornickou expozicí; Dolní zámek vystavěný 1695–1720 jako rezidence Nassau-Siegen, nyní součást univerzity; Nikolaikirche se zlatým Krönchen jako městským symbolem; hornická a hutnická tradice regionu. Siegen je rodiště Petera Paula Rubense (1577). Mapový bod historického centra 50.8743,8.0243 zoom 16. Hero fotografie Stadt Siegen.jpg, Rahel142, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.siegen.de/kultur-tourismus/historischer-stadtrundgang/oberes-schloss-und-siegerlandmuseum ; https://www.siegen.de/kultur-tourismus/historischer-stadtrundgang/unteres-schloss-und-fuerstengruft ; https://www.siegen.de/kultur-tourismus/historischer-stadtrundgang ; https://www.siegerlandmuseum.de/en/the-museum/about-the-museum ; https://commons.wikimedia.org/wiki/File:Stadt_Siegen.jpg"
     }
   ],
   "version": 1447
