@@ -659,6 +659,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-siegen",
+      "name": "Siegen",
+      "route": "/places/germany/siegen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8743,
+        "lon": 8.0243
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Siegen",
+        "de": "Siegen",
+        "en": "Siegen",
+        "es": "Siegen",
+        "fr": "Siegen",
+        "it": "Siegen",
+        "nl": "Siegen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-taunusstein",
       "name": "Taunusstein",
       "route": "/places/germany/taunusstein",

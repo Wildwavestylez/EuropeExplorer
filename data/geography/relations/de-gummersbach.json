@@ -5,7 +5,7 @@
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/cs/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 7
@@ -13,7 +13,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/cs/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -21,15 +21,23 @@
       {
         "id": "de-luedenscheid",
         "name": "Lüdenscheid",
-        "route": "/cs/places/germany/luedenscheid",
+        "route": "/places/germany/luedenscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
       },
       {
+        "id": "de-attendorn",
+        "name": "Attendorn",
+        "route": "/places/germany/attendorn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "de-wermelskirchen",
         "name": "Wermelskirchen",
-        "route": "/cs/places/germany/wermelskirchen",
+        "route": "/places/germany/wermelskirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -37,7 +45,15 @@
       {
         "id": "de-bergisch-gladbach",
         "name": "Bergisch Gladbach",
-        "route": "/cs/places/germany/bergisch-gladbach",
+        "route": "/places/germany/bergisch-gladbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -45,33 +61,17 @@
       {
         "id": "de-remscheid",
         "name": "Remscheid",
-        "route": "/cs/places/germany/remscheid",
+        "route": "/places/germany/remscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
-      },
-      {
-        "id": "de-schwelm",
-        "name": "Schwelm",
-        "route": "/cs/places/germany/schwelm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "de-betzdorf",
-        "name": "Betzdorf",
-        "route": "/cs/places/germany/betzdorf",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "de": [
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/de/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 7
@@ -79,7 +79,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/de/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -87,15 +87,23 @@
       {
         "id": "de-luedenscheid",
         "name": "Lüdenscheid",
-        "route": "/de/places/germany/luedenscheid",
+        "route": "/places/germany/luedenscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
       },
       {
+        "id": "de-attendorn",
+        "name": "Attendorn",
+        "route": "/places/germany/attendorn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "de-wermelskirchen",
         "name": "Wermelskirchen",
-        "route": "/de/places/germany/wermelskirchen",
+        "route": "/places/germany/wermelskirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -103,7 +111,15 @@
       {
         "id": "de-bergisch-gladbach",
         "name": "Bergisch Gladbach",
-        "route": "/de/places/germany/bergisch-gladbach",
+        "route": "/places/germany/bergisch-gladbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -111,33 +127,17 @@
       {
         "id": "de-remscheid",
         "name": "Remscheid",
-        "route": "/de/places/germany/remscheid",
+        "route": "/places/germany/remscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
-      },
-      {
-        "id": "de-schwelm",
-        "name": "Schwelm",
-        "route": "/de/places/germany/schwelm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "de-betzdorf",
-        "name": "Betzdorf",
-        "route": "/de/places/germany/betzdorf",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "en": [
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/en/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 7
@@ -145,7 +145,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/en/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -153,15 +153,23 @@
       {
         "id": "de-luedenscheid",
         "name": "Lüdenscheid",
-        "route": "/en/places/germany/luedenscheid",
+        "route": "/places/germany/luedenscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
       },
       {
+        "id": "de-attendorn",
+        "name": "Attendorn",
+        "route": "/places/germany/attendorn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "de-wermelskirchen",
         "name": "Wermelskirchen",
-        "route": "/en/places/germany/wermelskirchen",
+        "route": "/places/germany/wermelskirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -169,7 +177,15 @@
       {
         "id": "de-bergisch-gladbach",
         "name": "Bergisch Gladbach",
-        "route": "/en/places/germany/bergisch-gladbach",
+        "route": "/places/germany/bergisch-gladbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -177,33 +193,17 @@
       {
         "id": "de-remscheid",
         "name": "Remscheid",
-        "route": "/en/places/germany/remscheid",
+        "route": "/places/germany/remscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
-      },
-      {
-        "id": "de-schwelm",
-        "name": "Schwelm",
-        "route": "/en/places/germany/schwelm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "de-betzdorf",
-        "name": "Betzdorf",
-        "route": "/en/places/germany/betzdorf",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "es": [
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/es/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 7
@@ -211,7 +211,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/es/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -219,15 +219,23 @@
       {
         "id": "de-luedenscheid",
         "name": "Lüdenscheid",
-        "route": "/es/places/germany/luedenscheid",
+        "route": "/places/germany/luedenscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
       },
       {
+        "id": "de-attendorn",
+        "name": "Attendorn",
+        "route": "/places/germany/attendorn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "de-wermelskirchen",
         "name": "Wermelskirchen",
-        "route": "/es/places/germany/wermelskirchen",
+        "route": "/places/germany/wermelskirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -235,7 +243,15 @@
       {
         "id": "de-bergisch-gladbach",
         "name": "Bergisch Gladbach",
-        "route": "/es/places/germany/bergisch-gladbach",
+        "route": "/places/germany/bergisch-gladbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -243,33 +259,17 @@
       {
         "id": "de-remscheid",
         "name": "Remscheid",
-        "route": "/es/places/germany/remscheid",
+        "route": "/places/germany/remscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
-      },
-      {
-        "id": "de-schwelm",
-        "name": "Schwelm",
-        "route": "/es/places/germany/schwelm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "de-betzdorf",
-        "name": "Betzdorf",
-        "route": "/es/places/germany/betzdorf",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "fr": [
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/fr/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 7
@@ -277,7 +277,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/fr/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -285,15 +285,23 @@
       {
         "id": "de-luedenscheid",
         "name": "Lüdenscheid",
-        "route": "/fr/places/germany/luedenscheid",
+        "route": "/places/germany/luedenscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
       },
       {
+        "id": "de-attendorn",
+        "name": "Attendorn",
+        "route": "/places/germany/attendorn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "de-wermelskirchen",
         "name": "Wermelskirchen",
-        "route": "/fr/places/germany/wermelskirchen",
+        "route": "/places/germany/wermelskirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -301,7 +309,15 @@
       {
         "id": "de-bergisch-gladbach",
         "name": "Bergisch Gladbach",
-        "route": "/fr/places/germany/bergisch-gladbach",
+        "route": "/places/germany/bergisch-gladbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -309,33 +325,17 @@
       {
         "id": "de-remscheid",
         "name": "Remscheid",
-        "route": "/fr/places/germany/remscheid",
+        "route": "/places/germany/remscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
-      },
-      {
-        "id": "de-schwelm",
-        "name": "Schwelm",
-        "route": "/fr/places/germany/schwelm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "de-betzdorf",
-        "name": "Betzdorf",
-        "route": "/fr/places/germany/betzdorf",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "it": [
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/it/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 7
@@ -343,7 +343,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/it/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -351,15 +351,23 @@
       {
         "id": "de-luedenscheid",
         "name": "Lüdenscheid",
-        "route": "/it/places/germany/luedenscheid",
+        "route": "/places/germany/luedenscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
       },
       {
+        "id": "de-attendorn",
+        "name": "Attendorn",
+        "route": "/places/germany/attendorn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "de-wermelskirchen",
         "name": "Wermelskirchen",
-        "route": "/it/places/germany/wermelskirchen",
+        "route": "/places/germany/wermelskirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -367,7 +375,15 @@
       {
         "id": "de-bergisch-gladbach",
         "name": "Bergisch Gladbach",
-        "route": "/it/places/germany/bergisch-gladbach",
+        "route": "/places/germany/bergisch-gladbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -375,33 +391,17 @@
       {
         "id": "de-remscheid",
         "name": "Remscheid",
-        "route": "/it/places/germany/remscheid",
+        "route": "/places/germany/remscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
-      },
-      {
-        "id": "de-schwelm",
-        "name": "Schwelm",
-        "route": "/it/places/germany/schwelm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "de-betzdorf",
-        "name": "Betzdorf",
-        "route": "/it/places/germany/betzdorf",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "nl": [
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/nl/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 7
@@ -409,7 +409,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/nl/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 20
@@ -417,15 +417,23 @@
       {
         "id": "de-luedenscheid",
         "name": "Lüdenscheid",
-        "route": "/nl/places/germany/luedenscheid",
+        "route": "/places/germany/luedenscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
       },
       {
+        "id": "de-attendorn",
+        "name": "Attendorn",
+        "route": "/places/germany/attendorn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
         "id": "de-wermelskirchen",
         "name": "Wermelskirchen",
-        "route": "/nl/places/germany/wermelskirchen",
+        "route": "/places/germany/wermelskirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -433,7 +441,15 @@
       {
         "id": "de-bergisch-gladbach",
         "name": "Bergisch Gladbach",
-        "route": "/nl/places/germany/bergisch-gladbach",
+        "route": "/places/germany/bergisch-gladbach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -441,26 +457,10 @@
       {
         "id": "de-remscheid",
         "name": "Remscheid",
-        "route": "/nl/places/germany/remscheid",
+        "route": "/places/germany/remscheid",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
-      },
-      {
-        "id": "de-schwelm",
-        "name": "Schwelm",
-        "route": "/nl/places/germany/schwelm",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "de-betzdorf",
-        "name": "Betzdorf",
-        "route": "/nl/places/germany/betzdorf",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 34
       }
     ]
   }

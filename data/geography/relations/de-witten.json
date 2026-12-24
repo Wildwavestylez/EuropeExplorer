@@ -3,9 +3,17 @@
   "locales": {
     "cs": [
       {
+        "id": "de-bochum",
+        "name": "Bochum",
+        "route": "/places/germany/bochum",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-schwelm",
         "name": "Schwelm",
-        "route": "/cs/places/germany/schwelm",
+        "route": "/places/germany/schwelm",
         "country_code": "DE",
         "type": "city",
         "distance_km": 16
@@ -13,7 +21,7 @@
       {
         "id": "de-essen",
         "name": "Essen",
-        "route": "/cs/places/germany/essen",
+        "route": "/places/germany/essen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -21,7 +29,7 @@
       {
         "id": "de-velbert",
         "name": "Velbert",
-        "route": "/cs/places/germany/velbert",
+        "route": "/places/germany/velbert",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -29,7 +37,7 @@
       {
         "id": "de-recklinghausen",
         "name": "Recklinghausen",
-        "route": "/cs/places/germany/recklinghausen",
+        "route": "/places/germany/recklinghausen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -37,7 +45,7 @@
       {
         "id": "de-wuppertal",
         "name": "Wuppertal",
-        "route": "/cs/places/germany/wuppertal",
+        "route": "/places/germany/wuppertal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -45,7 +53,7 @@
       {
         "id": "de-gelsenkirchen",
         "name": "Gelsenkirchen",
-        "route": "/cs/places/germany/gelsenkirchen",
+        "route": "/places/germany/gelsenkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -53,15 +61,7 @@
       {
         "id": "de-bottrop",
         "name": "Bottrop",
-        "route": "/cs/places/germany/bottrop",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "de-iserlohn",
-        "name": "Iserlohn",
-        "route": "/cs/places/germany/iserlohn",
+        "route": "/places/germany/bottrop",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -69,9 +69,17 @@
     ],
     "de": [
       {
+        "id": "de-bochum",
+        "name": "Bochum",
+        "route": "/places/germany/bochum",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-schwelm",
         "name": "Schwelm",
-        "route": "/de/places/germany/schwelm",
+        "route": "/places/germany/schwelm",
         "country_code": "DE",
         "type": "city",
         "distance_km": 16
@@ -79,7 +87,7 @@
       {
         "id": "de-essen",
         "name": "Essen",
-        "route": "/de/places/germany/essen",
+        "route": "/places/germany/essen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -87,7 +95,7 @@
       {
         "id": "de-velbert",
         "name": "Velbert",
-        "route": "/de/places/germany/velbert",
+        "route": "/places/germany/velbert",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -95,7 +103,7 @@
       {
         "id": "de-recklinghausen",
         "name": "Recklinghausen",
-        "route": "/de/places/germany/recklinghausen",
+        "route": "/places/germany/recklinghausen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -103,7 +111,7 @@
       {
         "id": "de-wuppertal",
         "name": "Wuppertal",
-        "route": "/de/places/germany/wuppertal",
+        "route": "/places/germany/wuppertal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -111,7 +119,7 @@
       {
         "id": "de-gelsenkirchen",
         "name": "Gelsenkirchen",
-        "route": "/de/places/germany/gelsenkirchen",
+        "route": "/places/germany/gelsenkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -119,15 +127,7 @@
       {
         "id": "de-bottrop",
         "name": "Bottrop",
-        "route": "/de/places/germany/bottrop",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "de-iserlohn",
-        "name": "Iserlohn",
-        "route": "/de/places/germany/iserlohn",
+        "route": "/places/germany/bottrop",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -135,9 +135,17 @@
     ],
     "en": [
       {
+        "id": "de-bochum",
+        "name": "Bochum",
+        "route": "/places/germany/bochum",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-schwelm",
         "name": "Schwelm",
-        "route": "/en/places/germany/schwelm",
+        "route": "/places/germany/schwelm",
         "country_code": "DE",
         "type": "city",
         "distance_km": 16
@@ -145,7 +153,7 @@
       {
         "id": "de-essen",
         "name": "Essen",
-        "route": "/en/places/germany/essen",
+        "route": "/places/germany/essen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -153,7 +161,7 @@
       {
         "id": "de-velbert",
         "name": "Velbert",
-        "route": "/en/places/germany/velbert",
+        "route": "/places/germany/velbert",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -161,7 +169,7 @@
       {
         "id": "de-recklinghausen",
         "name": "Recklinghausen",
-        "route": "/en/places/germany/recklinghausen",
+        "route": "/places/germany/recklinghausen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -169,7 +177,7 @@
       {
         "id": "de-wuppertal",
         "name": "Wuppertal",
-        "route": "/en/places/germany/wuppertal",
+        "route": "/places/germany/wuppertal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -177,7 +185,7 @@
       {
         "id": "de-gelsenkirchen",
         "name": "Gelsenkirchen",
-        "route": "/en/places/germany/gelsenkirchen",
+        "route": "/places/germany/gelsenkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -185,15 +193,7 @@
       {
         "id": "de-bottrop",
         "name": "Bottrop",
-        "route": "/en/places/germany/bottrop",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "de-iserlohn",
-        "name": "Iserlohn",
-        "route": "/en/places/germany/iserlohn",
+        "route": "/places/germany/bottrop",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -201,9 +201,17 @@
     ],
     "es": [
       {
+        "id": "de-bochum",
+        "name": "Bochum",
+        "route": "/places/germany/bochum",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-schwelm",
         "name": "Schwelm",
-        "route": "/es/places/germany/schwelm",
+        "route": "/places/germany/schwelm",
         "country_code": "DE",
         "type": "city",
         "distance_km": 16
@@ -211,7 +219,7 @@
       {
         "id": "de-essen",
         "name": "Essen",
-        "route": "/es/places/germany/essen",
+        "route": "/places/germany/essen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -219,7 +227,7 @@
       {
         "id": "de-velbert",
         "name": "Velbert",
-        "route": "/es/places/germany/velbert",
+        "route": "/places/germany/velbert",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -227,7 +235,7 @@
       {
         "id": "de-recklinghausen",
         "name": "Recklinghausen",
-        "route": "/es/places/germany/recklinghausen",
+        "route": "/places/germany/recklinghausen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -235,7 +243,7 @@
       {
         "id": "de-wuppertal",
         "name": "Wuppertal",
-        "route": "/es/places/germany/wuppertal",
+        "route": "/places/germany/wuppertal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -243,7 +251,7 @@
       {
         "id": "de-gelsenkirchen",
         "name": "Gelsenkirchen",
-        "route": "/es/places/germany/gelsenkirchen",
+        "route": "/places/germany/gelsenkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -251,15 +259,7 @@
       {
         "id": "de-bottrop",
         "name": "Bottrop",
-        "route": "/es/places/germany/bottrop",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "de-iserlohn",
-        "name": "Iserlohn",
-        "route": "/es/places/germany/iserlohn",
+        "route": "/places/germany/bottrop",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -267,9 +267,17 @@
     ],
     "fr": [
       {
+        "id": "de-bochum",
+        "name": "Bochum",
+        "route": "/places/germany/bochum",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-schwelm",
         "name": "Schwelm",
-        "route": "/fr/places/germany/schwelm",
+        "route": "/places/germany/schwelm",
         "country_code": "DE",
         "type": "city",
         "distance_km": 16
@@ -277,7 +285,7 @@
       {
         "id": "de-essen",
         "name": "Essen",
-        "route": "/fr/places/germany/essen",
+        "route": "/places/germany/essen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -285,7 +293,7 @@
       {
         "id": "de-velbert",
         "name": "Velbert",
-        "route": "/fr/places/germany/velbert",
+        "route": "/places/germany/velbert",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -293,7 +301,7 @@
       {
         "id": "de-recklinghausen",
         "name": "Recklinghausen",
-        "route": "/fr/places/germany/recklinghausen",
+        "route": "/places/germany/recklinghausen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -301,7 +309,7 @@
       {
         "id": "de-wuppertal",
         "name": "Wuppertal",
-        "route": "/fr/places/germany/wuppertal",
+        "route": "/places/germany/wuppertal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -309,7 +317,7 @@
       {
         "id": "de-gelsenkirchen",
         "name": "Gelsenkirchen",
-        "route": "/fr/places/germany/gelsenkirchen",
+        "route": "/places/germany/gelsenkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -317,15 +325,7 @@
       {
         "id": "de-bottrop",
         "name": "Bottrop",
-        "route": "/fr/places/germany/bottrop",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "de-iserlohn",
-        "name": "Iserlohn",
-        "route": "/fr/places/germany/iserlohn",
+        "route": "/places/germany/bottrop",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -333,9 +333,17 @@
     ],
     "it": [
       {
+        "id": "de-bochum",
+        "name": "Bochum",
+        "route": "/places/germany/bochum",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-schwelm",
         "name": "Schwelm",
-        "route": "/it/places/germany/schwelm",
+        "route": "/places/germany/schwelm",
         "country_code": "DE",
         "type": "city",
         "distance_km": 16
@@ -343,7 +351,7 @@
       {
         "id": "de-essen",
         "name": "Essen",
-        "route": "/it/places/germany/essen",
+        "route": "/places/germany/essen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -351,7 +359,7 @@
       {
         "id": "de-velbert",
         "name": "Velbert",
-        "route": "/it/places/germany/velbert",
+        "route": "/places/germany/velbert",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -359,7 +367,7 @@
       {
         "id": "de-recklinghausen",
         "name": "Recklinghausen",
-        "route": "/it/places/germany/recklinghausen",
+        "route": "/places/germany/recklinghausen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -367,7 +375,7 @@
       {
         "id": "de-wuppertal",
         "name": "Wuppertal",
-        "route": "/it/places/germany/wuppertal",
+        "route": "/places/germany/wuppertal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -375,7 +383,7 @@
       {
         "id": "de-gelsenkirchen",
         "name": "Gelsenkirchen",
-        "route": "/it/places/germany/gelsenkirchen",
+        "route": "/places/germany/gelsenkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -383,15 +391,7 @@
       {
         "id": "de-bottrop",
         "name": "Bottrop",
-        "route": "/it/places/germany/bottrop",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "de-iserlohn",
-        "name": "Iserlohn",
-        "route": "/it/places/germany/iserlohn",
+        "route": "/places/germany/bottrop",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -399,9 +399,17 @@
     ],
     "nl": [
       {
+        "id": "de-bochum",
+        "name": "Bochum",
+        "route": "/places/germany/bochum",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "de-schwelm",
         "name": "Schwelm",
-        "route": "/nl/places/germany/schwelm",
+        "route": "/places/germany/schwelm",
         "country_code": "DE",
         "type": "city",
         "distance_km": 16
@@ -409,7 +417,7 @@
       {
         "id": "de-essen",
         "name": "Essen",
-        "route": "/nl/places/germany/essen",
+        "route": "/places/germany/essen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -417,7 +425,7 @@
       {
         "id": "de-velbert",
         "name": "Velbert",
-        "route": "/nl/places/germany/velbert",
+        "route": "/places/germany/velbert",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -425,7 +433,7 @@
       {
         "id": "de-recklinghausen",
         "name": "Recklinghausen",
-        "route": "/nl/places/germany/recklinghausen",
+        "route": "/places/germany/recklinghausen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -433,7 +441,7 @@
       {
         "id": "de-wuppertal",
         "name": "Wuppertal",
-        "route": "/nl/places/germany/wuppertal",
+        "route": "/places/germany/wuppertal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 22
@@ -441,7 +449,7 @@
       {
         "id": "de-gelsenkirchen",
         "name": "Gelsenkirchen",
-        "route": "/nl/places/germany/gelsenkirchen",
+        "route": "/places/germany/gelsenkirchen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 23
@@ -449,15 +457,7 @@
       {
         "id": "de-bottrop",
         "name": "Bottrop",
-        "route": "/nl/places/germany/bottrop",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "de-iserlohn",
-        "name": "Iserlohn",
-        "route": "/nl/places/germany/iserlohn",
+        "route": "/places/germany/bottrop",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27

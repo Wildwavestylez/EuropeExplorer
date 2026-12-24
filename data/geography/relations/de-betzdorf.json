@@ -3,9 +3,25 @@
   "locales": {
     "cs": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-altenkirchen-westerwald",
         "name": "Altenkirchen (Westerwald)",
-        "route": "/cs/places/germany/altenkirchen-westerwald",
+        "route": "/places/germany/altenkirchen-westerwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -13,7 +29,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/cs/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -21,7 +37,7 @@
       {
         "id": "de-dillenburg",
         "name": "Dillenburg",
-        "route": "/cs/places/germany/dillenburg",
+        "route": "/places/germany/dillenburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -29,7 +45,7 @@
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/cs/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -37,7 +53,7 @@
       {
         "id": "de-asbach",
         "name": "Asbach",
-        "route": "/cs/places/germany/asbach",
+        "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -45,33 +61,33 @@
       {
         "id": "de-gummersbach",
         "name": "Gummersbach",
-        "route": "/cs/places/germany/gummersbach",
+        "route": "/places/germany/gummersbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "de-neustadt-wied",
-        "name": "Neustadt (Wied)",
-        "route": "/cs/places/germany/neustadt-wied",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-montabaur",
-        "name": "Montabaur",
-        "route": "/cs/places/germany/montabaur",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "de": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-altenkirchen-westerwald",
         "name": "Altenkirchen (Westerwald)",
-        "route": "/de/places/germany/altenkirchen-westerwald",
+        "route": "/places/germany/altenkirchen-westerwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -79,7 +95,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/de/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -87,7 +103,7 @@
       {
         "id": "de-dillenburg",
         "name": "Dillenburg",
-        "route": "/de/places/germany/dillenburg",
+        "route": "/places/germany/dillenburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -95,7 +111,7 @@
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/de/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -103,7 +119,7 @@
       {
         "id": "de-asbach",
         "name": "Asbach",
-        "route": "/de/places/germany/asbach",
+        "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -111,33 +127,33 @@
       {
         "id": "de-gummersbach",
         "name": "Gummersbach",
-        "route": "/de/places/germany/gummersbach",
+        "route": "/places/germany/gummersbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "de-neustadt-wied",
-        "name": "Neustadt (Wied)",
-        "route": "/de/places/germany/neustadt-wied",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-montabaur",
-        "name": "Montabaur",
-        "route": "/de/places/germany/montabaur",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "en": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-altenkirchen-westerwald",
         "name": "Altenkirchen (Westerwald)",
-        "route": "/en/places/germany/altenkirchen-westerwald",
+        "route": "/places/germany/altenkirchen-westerwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -145,7 +161,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/en/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -153,7 +169,7 @@
       {
         "id": "de-dillenburg",
         "name": "Dillenburg",
-        "route": "/en/places/germany/dillenburg",
+        "route": "/places/germany/dillenburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -161,7 +177,7 @@
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/en/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -169,7 +185,7 @@
       {
         "id": "de-asbach",
         "name": "Asbach",
-        "route": "/en/places/germany/asbach",
+        "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -177,33 +193,33 @@
       {
         "id": "de-gummersbach",
         "name": "Gummersbach",
-        "route": "/en/places/germany/gummersbach",
+        "route": "/places/germany/gummersbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "de-neustadt-wied",
-        "name": "Neustadt (Wied)",
-        "route": "/en/places/germany/neustadt-wied",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-montabaur",
-        "name": "Montabaur",
-        "route": "/en/places/germany/montabaur",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "es": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-altenkirchen-westerwald",
         "name": "Altenkirchen (Westerwald)",
-        "route": "/es/places/germany/altenkirchen-westerwald",
+        "route": "/places/germany/altenkirchen-westerwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -211,7 +227,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/es/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -219,7 +235,7 @@
       {
         "id": "de-dillenburg",
         "name": "Dillenburg",
-        "route": "/es/places/germany/dillenburg",
+        "route": "/places/germany/dillenburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -227,7 +243,7 @@
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/es/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -235,7 +251,7 @@
       {
         "id": "de-asbach",
         "name": "Asbach",
-        "route": "/es/places/germany/asbach",
+        "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -243,33 +259,33 @@
       {
         "id": "de-gummersbach",
         "name": "Gummersbach",
-        "route": "/es/places/germany/gummersbach",
+        "route": "/places/germany/gummersbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "de-neustadt-wied",
-        "name": "Neustadt (Wied)",
-        "route": "/es/places/germany/neustadt-wied",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-montabaur",
-        "name": "Montabaur",
-        "route": "/es/places/germany/montabaur",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "fr": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-altenkirchen-westerwald",
         "name": "Altenkirchen (Westerwald)",
-        "route": "/fr/places/germany/altenkirchen-westerwald",
+        "route": "/places/germany/altenkirchen-westerwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -277,7 +293,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/fr/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -285,7 +301,7 @@
       {
         "id": "de-dillenburg",
         "name": "Dillenburg",
-        "route": "/fr/places/germany/dillenburg",
+        "route": "/places/germany/dillenburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -293,7 +309,7 @@
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/fr/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -301,7 +317,7 @@
       {
         "id": "de-asbach",
         "name": "Asbach",
-        "route": "/fr/places/germany/asbach",
+        "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -309,33 +325,33 @@
       {
         "id": "de-gummersbach",
         "name": "Gummersbach",
-        "route": "/fr/places/germany/gummersbach",
+        "route": "/places/germany/gummersbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "de-neustadt-wied",
-        "name": "Neustadt (Wied)",
-        "route": "/fr/places/germany/neustadt-wied",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-montabaur",
-        "name": "Montabaur",
-        "route": "/fr/places/germany/montabaur",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "it": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-altenkirchen-westerwald",
         "name": "Altenkirchen (Westerwald)",
-        "route": "/it/places/germany/altenkirchen-westerwald",
+        "route": "/places/germany/altenkirchen-westerwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -343,7 +359,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/it/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -351,7 +367,7 @@
       {
         "id": "de-dillenburg",
         "name": "Dillenburg",
-        "route": "/it/places/germany/dillenburg",
+        "route": "/places/germany/dillenburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -359,7 +375,7 @@
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/it/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -367,7 +383,7 @@
       {
         "id": "de-asbach",
         "name": "Asbach",
-        "route": "/it/places/germany/asbach",
+        "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -375,33 +391,33 @@
       {
         "id": "de-gummersbach",
         "name": "Gummersbach",
-        "route": "/it/places/germany/gummersbach",
+        "route": "/places/germany/gummersbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "de-neustadt-wied",
-        "name": "Neustadt (Wied)",
-        "route": "/it/places/germany/neustadt-wied",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-montabaur",
-        "name": "Montabaur",
-        "route": "/it/places/germany/montabaur",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ],
     "nl": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "de-altenkirchen-westerwald",
         "name": "Altenkirchen (Westerwald)",
-        "route": "/nl/places/germany/altenkirchen-westerwald",
+        "route": "/places/germany/altenkirchen-westerwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
@@ -409,7 +425,7 @@
       {
         "id": "de-olpe",
         "name": "Olpe",
-        "route": "/nl/places/germany/olpe",
+        "route": "/places/germany/olpe",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
@@ -417,7 +433,7 @@
       {
         "id": "de-dillenburg",
         "name": "Dillenburg",
-        "route": "/nl/places/germany/dillenburg",
+        "route": "/places/germany/dillenburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
@@ -425,7 +441,7 @@
       {
         "id": "de-wiehl",
         "name": "Wiehl",
-        "route": "/nl/places/germany/wiehl",
+        "route": "/places/germany/wiehl",
         "country_code": "DE",
         "type": "city",
         "distance_km": 31
@@ -433,7 +449,7 @@
       {
         "id": "de-asbach",
         "name": "Asbach",
-        "route": "/nl/places/germany/asbach",
+        "route": "/places/germany/asbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
@@ -441,26 +457,10 @@
       {
         "id": "de-gummersbach",
         "name": "Gummersbach",
-        "route": "/nl/places/germany/gummersbach",
+        "route": "/places/germany/gummersbach",
         "country_code": "DE",
         "type": "city",
         "distance_km": 34
-      },
-      {
-        "id": "de-neustadt-wied",
-        "name": "Neustadt (Wied)",
-        "route": "/nl/places/germany/neustadt-wied",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "de-montabaur",
-        "name": "Montabaur",
-        "route": "/nl/places/germany/montabaur",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
       }
     ]
   }

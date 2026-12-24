@@ -39,6 +39,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-attendorn",
+      "name": "Attendorn",
+      "route": "/places/germany/attendorn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.1275,
+        "lon": 7.9034
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Attendorn",
+        "de": "Attendorn",
+        "en": "Attendorn",
+        "es": "Attendorn",
+        "fr": "Attendorn",
+        "it": "Attendorn",
+        "nl": "Attendorn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-bochum",
+      "name": "Bochum",
+      "route": "/places/germany/bochum",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4818,
+        "lon": 7.2162
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bochum",
+        "de": "Bochum",
+        "en": "Bochum",
+        "es": "Bochum",
+        "fr": "Bochum",
+        "it": "Bochum",
+        "nl": "Bochum"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-coesfeld",
       "name": "Coesfeld",
       "route": "/places/germany/coesfeld",
@@ -468,6 +530,37 @@
         "fr": "Solingen",
         "it": "Solingen",
         "nl": "Solingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-unna",
+      "name": "Unna",
+      "route": "/places/germany/unna",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.5347,
+        "lon": 7.6903
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Unna",
+        "de": "Unna",
+        "en": "Unna",
+        "es": "Unna",
+        "fr": "Unna",
+        "it": "Unna",
+        "nl": "Unna"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

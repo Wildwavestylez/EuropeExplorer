@@ -3,9 +3,17 @@
   "locales": {
     "cs": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "de-biedenkopf",
         "name": "Biedenkopf",
-        "route": "/cs/places/germany/biedenkopf",
+        "route": "/places/germany/biedenkopf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 25
@@ -13,7 +21,7 @@
       {
         "id": "de-wetzlar",
         "name": "Wetzlar",
-        "route": "/cs/places/germany/wetzlar",
+        "route": "/places/germany/wetzlar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -21,15 +29,23 @@
       {
         "id": "de-betzdorf",
         "name": "Betzdorf",
-        "route": "/cs/places/germany/betzdorf",
+        "route": "/places/germany/betzdorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
       },
       {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/cs/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -37,7 +53,7 @@
       {
         "id": "de-marburg",
         "name": "Marburg",
-        "route": "/cs/places/germany/marburg",
+        "route": "/places/germany/marburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
@@ -45,33 +61,25 @@
       {
         "id": "de-pohlheim",
         "name": "Pohlheim",
-        "route": "/cs/places/germany/pohlheim",
+        "route": "/places/germany/pohlheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "de-limburg-an-der-lahn",
-        "name": "Limburg an der Lahn",
-        "route": "/cs/places/germany/limburg-an-der-lahn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "de-olpe",
-        "name": "Olpe",
-        "route": "/cs/places/germany/olpe",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "de": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "de-biedenkopf",
         "name": "Biedenkopf",
-        "route": "/de/places/germany/biedenkopf",
+        "route": "/places/germany/biedenkopf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 25
@@ -79,7 +87,7 @@
       {
         "id": "de-wetzlar",
         "name": "Wetzlar",
-        "route": "/de/places/germany/wetzlar",
+        "route": "/places/germany/wetzlar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -87,15 +95,23 @@
       {
         "id": "de-betzdorf",
         "name": "Betzdorf",
-        "route": "/de/places/germany/betzdorf",
+        "route": "/places/germany/betzdorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
       },
       {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/de/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -103,7 +119,7 @@
       {
         "id": "de-marburg",
         "name": "Marburg",
-        "route": "/de/places/germany/marburg",
+        "route": "/places/germany/marburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
@@ -111,33 +127,25 @@
       {
         "id": "de-pohlheim",
         "name": "Pohlheim",
-        "route": "/de/places/germany/pohlheim",
+        "route": "/places/germany/pohlheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "de-limburg-an-der-lahn",
-        "name": "Limburg an der Lahn",
-        "route": "/de/places/germany/limburg-an-der-lahn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "de-olpe",
-        "name": "Olpe",
-        "route": "/de/places/germany/olpe",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "en": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "de-biedenkopf",
         "name": "Biedenkopf",
-        "route": "/en/places/germany/biedenkopf",
+        "route": "/places/germany/biedenkopf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 25
@@ -145,7 +153,7 @@
       {
         "id": "de-wetzlar",
         "name": "Wetzlar",
-        "route": "/en/places/germany/wetzlar",
+        "route": "/places/germany/wetzlar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -153,15 +161,23 @@
       {
         "id": "de-betzdorf",
         "name": "Betzdorf",
-        "route": "/en/places/germany/betzdorf",
+        "route": "/places/germany/betzdorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
       },
       {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-giessen",
         "name": "Giessen",
-        "route": "/en/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -169,7 +185,7 @@
       {
         "id": "de-marburg",
         "name": "Marburg",
-        "route": "/en/places/germany/marburg",
+        "route": "/places/germany/marburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
@@ -177,33 +193,25 @@
       {
         "id": "de-pohlheim",
         "name": "Pohlheim",
-        "route": "/en/places/germany/pohlheim",
+        "route": "/places/germany/pohlheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "de-limburg-an-der-lahn",
-        "name": "Limburg an der Lahn",
-        "route": "/en/places/germany/limburg-an-der-lahn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "de-olpe",
-        "name": "Olpe",
-        "route": "/en/places/germany/olpe",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "es": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "de-biedenkopf",
         "name": "Biedenkopf",
-        "route": "/es/places/germany/biedenkopf",
+        "route": "/places/germany/biedenkopf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 25
@@ -211,7 +219,7 @@
       {
         "id": "de-wetzlar",
         "name": "Wetzlar",
-        "route": "/es/places/germany/wetzlar",
+        "route": "/places/germany/wetzlar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -219,15 +227,23 @@
       {
         "id": "de-betzdorf",
         "name": "Betzdorf",
-        "route": "/es/places/germany/betzdorf",
+        "route": "/places/germany/betzdorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
       },
       {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/es/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -235,7 +251,7 @@
       {
         "id": "de-marburg",
         "name": "Marburgo",
-        "route": "/es/places/germany/marburg",
+        "route": "/places/germany/marburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
@@ -243,33 +259,25 @@
       {
         "id": "de-pohlheim",
         "name": "Pohlheim",
-        "route": "/es/places/germany/pohlheim",
+        "route": "/places/germany/pohlheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "de-limburg-an-der-lahn",
-        "name": "Limburg an der Lahn",
-        "route": "/es/places/germany/limburg-an-der-lahn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "de-olpe",
-        "name": "Olpe",
-        "route": "/es/places/germany/olpe",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "fr": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "de-biedenkopf",
         "name": "Biedenkopf",
-        "route": "/fr/places/germany/biedenkopf",
+        "route": "/places/germany/biedenkopf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 25
@@ -277,7 +285,7 @@
       {
         "id": "de-wetzlar",
         "name": "Wetzlar",
-        "route": "/fr/places/germany/wetzlar",
+        "route": "/places/germany/wetzlar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -285,15 +293,23 @@
       {
         "id": "de-betzdorf",
         "name": "Betzdorf",
-        "route": "/fr/places/germany/betzdorf",
+        "route": "/places/germany/betzdorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
       },
       {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/fr/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -301,7 +317,7 @@
       {
         "id": "de-marburg",
         "name": "Marbourg",
-        "route": "/fr/places/germany/marburg",
+        "route": "/places/germany/marburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
@@ -309,33 +325,25 @@
       {
         "id": "de-pohlheim",
         "name": "Pohlheim",
-        "route": "/fr/places/germany/pohlheim",
+        "route": "/places/germany/pohlheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "de-limburg-an-der-lahn",
-        "name": "Limburg an der Lahn",
-        "route": "/fr/places/germany/limburg-an-der-lahn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "de-olpe",
-        "name": "Olpe",
-        "route": "/fr/places/germany/olpe",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "it": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "de-biedenkopf",
         "name": "Biedenkopf",
-        "route": "/it/places/germany/biedenkopf",
+        "route": "/places/germany/biedenkopf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 25
@@ -343,7 +351,7 @@
       {
         "id": "de-wetzlar",
         "name": "Wetzlar",
-        "route": "/it/places/germany/wetzlar",
+        "route": "/places/germany/wetzlar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -351,15 +359,23 @@
       {
         "id": "de-betzdorf",
         "name": "Betzdorf",
-        "route": "/it/places/germany/betzdorf",
+        "route": "/places/germany/betzdorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
       },
       {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/it/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -367,7 +383,7 @@
       {
         "id": "de-marburg",
         "name": "Marburgo",
-        "route": "/it/places/germany/marburg",
+        "route": "/places/germany/marburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
@@ -375,33 +391,25 @@
       {
         "id": "de-pohlheim",
         "name": "Pohlheim",
-        "route": "/it/places/germany/pohlheim",
+        "route": "/places/germany/pohlheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "de-limburg-an-der-lahn",
-        "name": "Limburg an der Lahn",
-        "route": "/it/places/germany/limburg-an-der-lahn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "de-olpe",
-        "name": "Olpe",
-        "route": "/it/places/germany/olpe",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "nl": [
       {
+        "id": "de-siegen",
+        "name": "Siegen",
+        "route": "/places/germany/siegen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
         "id": "de-biedenkopf",
         "name": "Biedenkopf",
-        "route": "/nl/places/germany/biedenkopf",
+        "route": "/places/germany/biedenkopf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 25
@@ -409,7 +417,7 @@
       {
         "id": "de-wetzlar",
         "name": "Wetzlar",
-        "route": "/nl/places/germany/wetzlar",
+        "route": "/places/germany/wetzlar",
         "country_code": "DE",
         "type": "city",
         "distance_km": 26
@@ -417,15 +425,23 @@
       {
         "id": "de-betzdorf",
         "name": "Betzdorf",
-        "route": "/nl/places/germany/betzdorf",
+        "route": "/places/germany/betzdorf",
         "country_code": "DE",
         "type": "city",
         "distance_km": 30
       },
       {
+        "id": "de-kreuztal",
+        "name": "Kreuztal",
+        "route": "/places/germany/kreuztal",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
         "id": "de-giessen",
         "name": "Gießen",
-        "route": "/nl/places/germany/giessen",
+        "route": "/places/germany/giessen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
@@ -433,7 +449,7 @@
       {
         "id": "de-marburg",
         "name": "Marburg",
-        "route": "/nl/places/germany/marburg",
+        "route": "/places/germany/marburg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 35
@@ -441,26 +457,10 @@
       {
         "id": "de-pohlheim",
         "name": "Pohlheim",
-        "route": "/nl/places/germany/pohlheim",
+        "route": "/places/germany/pohlheim",
         "country_code": "DE",
         "type": "city",
         "distance_km": 39
-      },
-      {
-        "id": "de-limburg-an-der-lahn",
-        "name": "Limburg an der Lahn",
-        "route": "/nl/places/germany/limburg-an-der-lahn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "de-olpe",
-        "name": "Olpe",
-        "route": "/nl/places/germany/olpe",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 45
       }
     ]
   }
