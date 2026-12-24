@@ -2090,12 +2090,12 @@ První společně potvrzené destinace v pořadí výroby:
 2081. Friesoythe – významné město Landkreis Cloppenburg, historické centrum s městskými hradbami, věžemi, kostelem sv. Marien a krajinou řeky Soeste — HOTOVO
 2082. Meppen – Kreisstadt Landkreis Emsland, historické město na soutoku řek s historickou radnicí, pevnostními valy a vodní krajinou — HOTOVO
 2083. Papenburg – jedno z největších měst Landkreis Emsland, známé loděnicí Meyer Werft, kanály, historickými dřevěnými plachetnicemi a námořní tradicí — HOTOVO
-2084. Jever – Kreisstadt Landkreis Friesland, historické fríské město se zámkem, pivovarnickou tradicí, starým centrem a blízkostí pobřeží Severního moře
-2085. Varel – významné město Landkreis Friesland, historické centrum u Jadebusen s kostelem sv. Jana, zámkem a přímořskou krajinou Dangast
-2086. Nordhorn – Kreisstadt Landkreis Grafschaft Bentheim, historické textilní město u Vechte s vodními cestami, muzei a blízkostí nizozemských hranic
-2087. Bad Bentheim – významné město Landkreis Grafschaft Bentheim, lázeňské a historické centrum proslulé mohutným hradem Bentheim, termálními prameny a pohraniční polohou
+2084. Jever – Kreisstadt Landkreis Friesland, historické fríské město se zámkem, pivovarnickou tradicí, starým centrem a blízkostí pobřeží Severního moře — HOTOVO
+2085. Varel – významné město Landkreis Friesland, historické centrum u Jadebusen s kostelem sv. Jana, zámkem a přímořskou krajinou Dangast — HOTOVO
+2086. Nordhorn – Kreisstadt Landkreis Grafschaft Bentheim, historické textilní město u Vechte s vodními cestami, muzei a blízkostí nizozemských hranic — HOTOVO
+2087. Bad Bentheim – významné město Landkreis Grafschaft Bentheim, lázeňské a historické centrum proslulé mohutným hradem Bentheim, termálními prameny a pohraniční polohou — HOTOVO
 2088. Leer – Kreisstadt Landkreis Leer, historické přístavní město ve východním Frísku s hrázděným starým centrem, přístavem, muzei a námořní tradicí — HOTOVO
-2089. Moormerland – jedno z větších sídel Landkreis Leer, obec s historickými frískými vesnicemi, vodními kanály, zelenou krajinou a blízkostí města Leer
+2089. Moormerland – jedno z větších sídel Landkreis Leer, obec s historickými frískými vesnicemi, vodními kanály, zelenou krajinou a blízkostí města Leer — HOTOVO
 2090. Oldenburg – Kreisstadt Landkreis Oldenburg, historické město s hrázděným a klasicistním dědictvím, muzei, zámkem a významnou regionální funkcí jihozápadně od Brém
 2091. Wildeshausen – významné město Landkreis Oldenburg, historické centrum na řece Hunte s kostelem sv. Petra, archeologickými památkami a okolními megalitickými hroby
 2092. Osnabrück – Kreisstadt Landkreis Osnabrück, historické město Vestfálského míru s radnicí, dómem, starým centrem, univerzitou a významným kulturním dědictvím
