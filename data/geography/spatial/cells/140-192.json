@@ -240,6 +240,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-plauen",
+      "name": "Plauen",
+      "route": "/places/germany/plauen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.4942,
+        "lon": 12.1354
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Plauen",
+        "de": "Plauen",
+        "en": "Plauen",
+        "es": "Plauen",
+        "fr": "Plauen",
+        "it": "Plauen",
+        "nl": "Plauen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-wunsiedel",
       "name": "Wunsiedel",
       "route": "/places/germany/wunsiedel",

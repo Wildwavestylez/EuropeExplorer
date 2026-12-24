@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-plauen",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "de": [
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Asch",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Graslitz",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Franzensbad",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "en": [
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "es": [
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "it": [
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-hof",
+        "name": "Hof",
+        "route": "/places/germany/hof",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "de-aue-bad-schlema",
+        "name": "Aue-Bad Schlema",
+        "route": "/places/germany/aue-bad-schlema",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 52
+      }
+    ]
+  }
+}
