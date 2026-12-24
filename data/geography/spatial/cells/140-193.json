@@ -440,6 +440,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-freiberg",
+      "name": "Freiberg",
+      "route": "/places/germany/freiberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9167,
+        "lon": 13.3421
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freiberg",
+        "de": "Freiberg",
+        "en": "Freiberg",
+        "es": "Freiberg",
+        "fr": "Freiberg",
+        "it": "Freiberg",
+        "nl": "Freiberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
