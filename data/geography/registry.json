@@ -1,5 +1,5 @@
 {
-  "registry_version": 1505,
+  "registry_version": 1506,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76556,6 +76556,58 @@
         "it": "Lohne (Oldenburg)",
         "nl": "Lohne (Oldenburg)"
       }
+    },
+    {
+      "id": "de-brake-unterweser",
+      "name": "Brake (Unterweser)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/brake-unterweser",
+      "source_file": "seo-pages/places/germany/brake-unterweser.js",
+      "coordinates": {
+        "lat": 53.325,
+        "lon": 8.4819
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brake (Unterweser)",
+        "de": "Brake (Unterweser)",
+        "en": "Brake (Unterweser)",
+        "es": "Brake (Unterweser)",
+        "fr": "Brake (Unterweser)",
+        "it": "Brake (Unterweser)",
+        "nl": "Brake (Unterweser)"
+      },
+      "aliases": [
+        "Brake",
+        "Brake/Unterweser",
+        "Brake an der Unterweser",
+        "Brake, Wesermarsch",
+        "Brake, Lower Saxony, Germany"
+      ],
+      "sources": [
+        "https://brake.de/leben-wohnen/brake-stellt-sich-vor/geschichte/",
+        "https://brake.de/kultur-freizeit/urlaub-in-brake/",
+        "https://brake.de/kultur-freizeit/sehenswertes-in-brake/schifffahrtsmuseum-und-telegraph/",
+        "https://brake.de/kultur-freizeit/aktivitaeten-in-brake/stadtkaje/",
+        "https://commons.wikimedia.org/wiki/File:Brake_Telegraph_von_Kaje.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Wesermarsch, historische Hafenstadt an der Unterweser. Ortsname erstmals 1384 urkundlich als Brake to Harghen/Harrien, Hafen ab 1756 belegt, Stadtrechte 1.5.1856. 1846 optischer Telegraph als Bestandteil Linie Bremen–Bremerhaven, heute Wahrzeichen und Standort Schifffahrtsmuseum der Oldenburgischen Unterweser; weiteres Museum im Kaufmanns-/Reederhaus Borgstede & Becker von 1808. Stadtkaje mit Blick auf Hafen und Insel Harriersand (etwa 11 km lang), saisonale Personenfähre MS Guntsiet. Stadtgeschichte und Tourismusquellen: brake.de. Repräsentativer Map-Center: Stadtkaje/historischer Stadtkern 53.3250,8.4819 zoom 16. Hero photo: Brake Telegraph von Kaje.jpg, --Xocolatl, Wikimedia Commons, CC0 1.0. Fakten und Foto-Lizenz verifiziert auf Wikimedia und offizieller Stadtseite."
     }
   ],
   "version": 1503
