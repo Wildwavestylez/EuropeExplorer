@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-norden",
+      "name": "Norden",
+      "route": "/places/germany/norden",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.595,
+        "lon": 7.205
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Norden",
+        "de": "Norden",
+        "en": "Norden",
+        "es": "Norden",
+        "fr": "Norden",
+        "it": "Norden",
+        "nl": "Norden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
