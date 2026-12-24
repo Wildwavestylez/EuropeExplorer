@@ -271,6 +271,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-chemnitz",
+      "name": "Chemnitz",
+      "route": "/places/germany/chemnitz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8322,
+        "lon": 12.9252
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chemnitz",
+        "de": "Chemnitz",
+        "en": "Chemnitz",
+        "es": "Chemnitz",
+        "fr": "Chemnitz",
+        "it": "Chemnitz",
+        "nl": "Chemnitz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-glauchau",
       "name": "Glauchau",
       "route": "/places/germany/glauchau",

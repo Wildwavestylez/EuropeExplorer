@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "de-dresden",
+        "name": "Drážďany",
+        "route": "/places/germany/dresden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
         "id": "de-pirna",
         "name": "Pirna",
         "route": "/places/germany/pirna",
@@ -57,17 +65,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "cz-pravcicka-brana",
-        "name": "Pravčická brána",
-        "route": "/places/czechia/pravcicka-brana",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 45
       }
     ],
     "de": [
+      {
+        "id": "de-dresden",
+        "name": "Dresden",
+        "route": "/places/germany/dresden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 7
+      },
       {
         "id": "de-pirna",
         "name": "Pirna",
@@ -123,17 +131,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 45
-      },
-      {
-        "id": "cz-pravcicka-brana",
-        "name": "Prebischtor",
-        "route": "/places/czechia/pravcicka-brana",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 45
       }
     ],
     "en": [
+      {
+        "id": "de-dresden",
+        "name": "Dresden",
+        "route": "/places/germany/dresden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 7
+      },
       {
         "id": "de-pirna",
         "name": "Pirna",
@@ -188,19 +196,19 @@
         "route": "/places/czechia/duchcov",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-pravcicka-brana",
-        "name": "Pravčická brána",
-        "route": "/places/czechia/pravcicka-brana",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 45
       }
     ],
     "es": [
       {
+        "id": "de-dresden",
+        "name": "Dresde",
+        "route": "/places/germany/dresden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
         "id": "de-pirna",
         "name": "Pirna",
         "route": "/places/germany/pirna",
@@ -254,19 +262,19 @@
         "route": "/places/czechia/duchcov",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-pravcicka-brana",
-        "name": "Pravčická brána",
-        "route": "/places/czechia/pravcicka-brana",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 45
       }
     ],
     "fr": [
       {
+        "id": "de-dresden",
+        "name": "Dresde",
+        "route": "/places/germany/dresden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
         "id": "de-pirna",
         "name": "Pirna",
         "route": "/places/germany/pirna",
@@ -320,19 +328,19 @@
         "route": "/places/czechia/duchcov",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-pravcicka-brana",
-        "name": "Pravčická brána",
-        "route": "/places/czechia/pravcicka-brana",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 45
       }
     ],
     "it": [
       {
+        "id": "de-dresden",
+        "name": "Dresda",
+        "route": "/places/germany/dresden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
         "id": "de-pirna",
         "name": "Pirna",
         "route": "/places/germany/pirna",
@@ -386,19 +394,19 @@
         "route": "/places/czechia/duchcov",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-pravcicka-brana",
-        "name": "Pravčická brána",
-        "route": "/places/czechia/pravcicka-brana",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 45
       }
     ],
     "nl": [
       {
+        "id": "de-dresden",
+        "name": "Dresden",
+        "route": "/places/germany/dresden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
         "id": "de-pirna",
         "name": "Pirna",
         "route": "/places/germany/pirna",
@@ -452,14 +460,6 @@
         "route": "/places/czechia/duchcov",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "cz-pravcicka-brana",
-        "name": "Pravčická brána",
-        "route": "/places/czechia/pravcicka-brana",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 45
       }
     ]

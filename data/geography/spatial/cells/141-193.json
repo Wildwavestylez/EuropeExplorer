@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-dresden",
+      "name": "Dresden",
+      "route": "/places/germany/dresden",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0515,
+        "lon": 13.7408
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Drážďany",
+        "de": "Dresden",
+        "en": "Dresden",
+        "es": "Dresde",
+        "fr": "Dresde",
+        "it": "Dresda",
+        "nl": "Dresden"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-freital",
       "name": "Freital",
       "route": "/places/germany/freital",
