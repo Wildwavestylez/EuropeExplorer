@@ -11,6 +11,8 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/moers.js', slug: '/places/germany/moers', name: 'Moers', lat: '51.4499', lon: '6.6247', mapLat: '51.4499', mapLon: '6.6247', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
+  { file: 'germany/siegen.js', slug: '/places/germany/siegen', name: 'Siegen', lat: '50.8743', lon: '8.0243', mapLat: '50.8743', mapLon: '8.0243', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+
   { file: 'germany/wesel.js', slug: '/places/germany/wesel', name: 'Wesel', lat: '51.65769', lon: '6.617087', mapLat: '51.65769', mapLon: '6.617087', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'germany/gummersbach.js', slug: '/places/germany/gummersbach', name: 'Gummersbach', lat: '51.0261', lon: '7.5647', mapLat: '51.0261', mapLon: '7.5647', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
@@ -807,7 +809,6 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'germany/wieskirche.js', slug: '/places/germany/wieskirche', name: 'Wieskirche', lat: '47.6817', lon: '10.8985', mapLat: '47.6817', mapLon: '10.8985', entityType: 'TouristAttraction', storyMinLength: 700, storyMaxLength: 1200 },
 
   { file: 'germany/taunusstein.js', slug: '/places/germany/taunusstein', name: 'Taunusstein', lat: '50.14993', lon: '8.15206', mapLat: '50.14993', mapLon: '8.15206', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
-  { file: 'germany/siegen.js', slug: '/places/germany/siegen', name: 'Siegen', lat: '50.8743', lon: '8.0243', mapLat: '50.8743', mapLon: '8.0243', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
