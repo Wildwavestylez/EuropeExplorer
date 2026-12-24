@@ -2097,7 +2097,7 @@ První společně potvrzené destinace v pořadí výroby:
 2088. Leer – Kreisstadt Landkreis Leer, historické přístavní město ve východním Frísku s hrázděným starým centrem, přístavem, muzei a námořní tradicí — HOTOVO
 2089. Moormerland – jedno z větších sídel Landkreis Leer, obec s historickými frískými vesnicemi, vodními kanály, zelenou krajinou a blízkostí města Leer — HOTOVO
 2090. Oldenburg – Kreisstadt Landkreis Oldenburg, historické město s hrázděným a klasicistním dědictvím, muzei, zámkem a významnou regionální funkcí jihozápadně od Brém — HOTOVO
-2091. Wildeshausen – významné město Landkreis Oldenburg, historické centrum na řece Hunte s kostelem sv. Petra, archeologickými památkami a okolními megalitickými hroby — HOTOVO
+2091. Wildeshausen – významné město Landkreis Oldenburg, historické centrum na řece Hunte s kostelem sv. Petra, archeologickými památkami a okolními megalitickými hroby
 2092. Osnabrück – Kreisstadt Landkreis Osnabrück, historické město Vestfálského míru s radnicí, dómem, starým centrem, univerzitou a významným kulturním dědictvím
 2093. Melle – jedno z největších měst Landkreis Osnabrück, regionální centrum s historickými místními částmi, kostely, muzei a krajinou Osnabrücker Land
 2094. Vechta – Kreisstadt Landkreis Vechta, univerzitní a regionální centrum Oldenburger Münsterland s historickým jádrem, muzei a tradicí chovu koní
