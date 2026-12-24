@@ -2010,7 +2010,7 @@ První společně potvrzené destinace v pořadí výroby:
 2001. Delbrück – největší další město Kreis Paderborn, regionální centrum v zemědělské krajině s historickým kostelem, místními tradicemi a venkovským charakterem — HOTOVO
 2002. Bielefeld – samostatné město (kreisfreie Stadt) v Regierungsbezirk Detmold, významné centrum Ostwestfalen-Lippe s hradem Sparrenburg, historickým starým městem, muzei a Teutoburským lesem — HOTOVO
 2003. Schwelm – Kreisstadt Ennepe-Ruhr-Kreis, historické správní centrum s tržištěm, starým městským jádrem a polohou mezi Porúřím a kopcovitou krajinou Bergisches Land — HOTOVO
-2004. Witten – největší město Ennepe-Ruhr-Kreis, průmyslové a univerzitní centrum s hornickým dědictvím, muzeem LWL-Industriemuseum Zeche Nachtigall a zelenou krajinou údolí Ruhr
+2004. Witten – největší město Ennepe-Ruhr-Kreis, průmyslové a univerzitní centrum s hornickým dědictvím, muzeem LWL-Industriemuseum Zeche Nachtigall a zelenou krajinou údolí Ruhr — HOTOVO
 2005. Meschede – Kreisstadt Hochsauerlandkreis, regionální centrum Sauerlandu na řece Ruhr s historickým jádrem, klášterem Königsmünster a jezerní krajinou Hennesee
 2006. Arnsberg – největší město Hochsauerlandkreis a sídlo Bezirksregierung Arnsberg, historické rezidenční město s malebným starým městem, zámkem a lesnatou krajinou Sauerlandu
 2007. Lüdenscheid – Kreisstadt Märkischer Kreis, historické průmyslové centrum známé výrobou světelné techniky a kovových výrobků, s muzeem Phänomenta a okolními kopci Sauerlandu
