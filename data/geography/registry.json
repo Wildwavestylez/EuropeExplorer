@@ -1,5 +1,5 @@
 {
-  "registry_version": 1497,
+  "registry_version": 1498,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -75682,6 +75682,49 @@
         "https://commons.wikimedia.org/wiki/File:St._Johannes_Kirche_Bad_Zwischenahn.JPG"
       ],
       "editorial_notes": "Samostatná městská destinace Bad Zwischenahn v Ammerlandu, Dolní Sasko. Výrazné téma Zwischenahner Meer (cca 5,5 km²), lázeňský park a historický kostel St. Johannes, tradičně založený roku 1124; románský původ, gotické rozšíření, gotický křídlový oltář a barokní kazatelna. Reprezentativní bod historického centra a kostela: 53.1833, 8.0167, zoom 15. Zdroje: oficiální obecní portrét, turistický portál a turistický POI St.-Johannes-Kirche. Hero photo attribution needs confirmation before use; no image included in initial page."
+    },
+    {
+      "id": "de-norden",
+      "name": "Norden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/norden",
+      "source_file": "seo-pages/places/germany/norden.js",
+      "coordinates": {
+        "lat": 53.595,
+        "lon": 7.205
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Norden",
+        "de": "Norden",
+        "en": "Norden",
+        "es": "Norden",
+        "fr": "Norden",
+        "it": "Norden",
+        "nl": "Norden"
+      },
+      "aliases": [
+        "Norden",
+        "Norden, Ostfriesland",
+        "Norden, Lower Saxony, Germany"
+      ],
+      "editorial_notes": "Historické město Východního Fríska s tržištěm a kostelem Ludgeri, Arp-Schnitgerovými varhanami, Východofríským muzeem čaje a pobřežním Norddeich s trajekty na Norderney a Juist."
     }
   ],
   "version": 1502
