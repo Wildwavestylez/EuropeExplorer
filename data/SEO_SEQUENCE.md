@@ -2114,7 +2114,7 @@ První společně potvrzené destinace v pořadí výroby:
 
 2105. Freistaat Sachsen – východoněmecká spolková země s Drážďany a Lipskem, historickými městy, kulturním dědictvím, Krušnými horami, Saským Švýcarskem a krajinou Horní Lužice — HOTOVO
 2106. Annaberg-Buchholz – Kreisstadt Erzgebirgskreis, historické hornické město UNESCO s pozdně gotickým kostelem sv. Anny, tradiční krušnohorskou architekturou a dědictvím těžby stříbra — HOTOVO
-2107. Aue-Bad Schlema – významné město Erzgebirgskreis, průmyslové a lázeňské centrum s hornickou historií, radonovými lázněmi a polohou v údolí řeky Zwickauer Mulde
+2107. Aue-Bad Schlema – významné město Erzgebirgskreis, průmyslové a lázeňské centrum s hornickou historií, radonovými lázněmi a polohou v údolí řeky Zwickauer Mulde — HOTOVO
 2108. Freiberg – Kreisstadt Landkreis Mittelsachsen, historické hornické a univerzitní město s dómem, stříbrnou tradicí a významným dědictvím Krušných hor
 2109. Döbeln – jedno z největších měst Landkreis Mittelsachsen, historické město na soutoku řek Freiberger Mulde a Zschopau s centrem, mosty a regionální tradicí
 2110. Plauen – Kreisstadt Vogtlandkreis, historické město známé textilní a krajkářskou tradicí, starým centrem, radnicí a kulturním dědictvím Vogtlandu
