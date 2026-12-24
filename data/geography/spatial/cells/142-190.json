@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-celle",
+      "name": "Celle",
+      "route": "/places/germany/celle",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.623,
+        "lon": 10.0805
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Celle",
+        "de": "Celle",
+        "en": "Celle",
+        "es": "Celle",
+        "fr": "Celle",
+        "it": "Celle",
+        "nl": "Celle"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-gifhorn",
       "name": "Gifhorn",
       "route": "/places/germany/gifhorn",
@@ -132,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-salzgitter",
+      "name": "Salzgitter",
+      "route": "/places/germany/salzgitter",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.1356,
+        "lon": 10.3377
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salzgitter",
+        "de": "Salzgitter",
+        "en": "Salzgitter",
+        "es": "Salzgitter",
+        "fr": "Salzgitter",
+        "it": "Salzgitter",
+        "nl": "Salzgitter"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-schladen",
       "name": "Schladen",
       "route": "/places/germany/schladen",
@@ -220,6 +282,37 @@
         "fr": "Wolfenbüttel",
         "it": "Wolfenbüttel",
         "nl": "Wolfenbüttel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wolfsburg",
+      "name": "Wolfsburg",
+      "route": "/places/germany/wolfsburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.4227,
+        "lon": 10.7865
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wolfsburg",
+        "de": "Wolfsburg",
+        "en": "Wolfsburg",
+        "es": "Wolfsburg",
+        "fr": "Wolfsburg",
+        "it": "Wolfsburg",
+        "nl": "Wolfsburg"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

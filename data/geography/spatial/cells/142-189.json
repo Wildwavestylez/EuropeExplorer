@@ -8,6 +8,68 @@
   },
   "destinations": [
     {
+      "id": "de-bad-fallingbostel",
+      "name": "Bad Fallingbostel",
+      "route": "/places/germany/bad-fallingbostel",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.8667,
+        "lon": 9.7
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Fallingbostel",
+        "de": "Bad Fallingbostel",
+        "en": "Bad Fallingbostel",
+        "es": "Bad Fallingbostel",
+        "fr": "Bad Fallingbostel",
+        "it": "Bad Fallingbostel",
+        "nl": "Bad Fallingbostel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-bergen",
+      "name": "Bergen",
+      "route": "/places/germany/bergen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.81028,
+        "lon": 9.96111
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bergen",
+        "de": "Bergen",
+        "en": "Bergen",
+        "es": "Bergen",
+        "fr": "Bergen",
+        "it": "Bergen",
+        "nl": "Bergen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-garbsen",
       "name": "Garbsen",
       "route": "/places/germany/garbsen",
@@ -220,6 +282,37 @@
         "fr": "Stadthagen",
         "it": "Stadthagen",
         "nl": "Stadthagen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-walsrode",
+      "name": "Walsrode",
+      "route": "/places/germany/walsrode",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.8604,
+        "lon": 9.5962
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Walsrode",
+        "de": "Walsrode",
+        "en": "Walsrode",
+        "es": "Walsrode",
+        "fr": "Walsrode",
+        "it": "Walsrode",
+        "nl": "Walsrode"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
