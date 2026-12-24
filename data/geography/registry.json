@@ -1,5 +1,5 @@
 {
-  "registry_version": 1494,
+  "registry_version": 1495,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -75114,7 +75114,55 @@
         "https://commons.wikimedia.org/wiki/File:Rathaus_L%C3%BCneburg_2019_01.jpg"
       ],
       "editorial_notes": "Historische Hansestadt in Niedersachsen, geprägt durch Salzgewinnung und Handel. Rathaus älteste Teile um 1230, stetig erweitert; Altstadt mit Backsteingotik, Stintmarkt/Ilmenau, Kirchen St. Johannis, St. Michaelis, St. Nicolai. Map center historisches Zentrum/Marktplatz 53.2504,10.4078 zoom 16. Hero photo Rathaus Lüneburg 2019 01.jpg, Clemensfranz, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "de-bleckede",
+      "name": "Bleckede",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bleckede",
+      "source_file": "seo-pages/places/germany/bleckede.js",
+      "coordinates": {
+        "lat": 53.29613,
+        "lon": 10.72943
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bleckede",
+        "de": "Bleckede",
+        "en": "Bleckede",
+        "es": "Bleckede",
+        "fr": "Bleckede",
+        "it": "Bleckede",
+        "nl": "Bleckede"
+      },
+      "aliases": [
+        "Stadt Bleckede",
+        "Bleckede an der Elbe"
+      ],
+      "sources": [
+        "https://www.bleckede.de/home/rathaus/stadtportraet/stadtgeschichte.aspx",
+        "https://www.bleckede-tourismus.de/bleckede-u-umgebung/geschichtlicher-stadtrundgang.html",
+        "https://www.bleckede-tourismus.de/bleckede-u-umgebung/ausflugsziele-in-und-um-bleckede.html",
+        "https://commons.wikimedia.org/wiki/File:ElbSchloss_Bleckede_mit_Wasser.jpg"
+      ],
+      "editorial_notes": "Historische Fachwerkstadt im Landkreis Lüneburg an der Elbe, Stadtrechte 28.08.1209 durch Wilhelm von Lüneburg, Sohn Heinrichs des Löwen. Schloss Bleckede geht auf mittelalterliche Wasserburg zurück; Rundturmrest 13. Jh., Fachwerk-Nordflügel um 1600, Barock-Westflügel 18. Jh. Heute Biosphaerium Elbtalaue (Besucherzentrum des Biosphärenreservats Niedersächsische Elbtalaue). Altstadt, St.-Jacobi-Kirche, Elbhafen und Elberadweg; 13 Ortsteile in Auen- und Geestlandschaft. Kartenmittelpunkt Schloss/Altstadt 53.29613,10.72943, Zoom 16. Hero-Foto ElbSchloss Bleckede mit Wasser.jpg, Ronald Preuß, Wikimedia Commons, CC BY-SA 2.0. Faktenquellen: Stadt Bleckede, Touristinfo Bleckede und Commons."
     }
   ],
-  "version": 1496
+  "version": 1497
 }
