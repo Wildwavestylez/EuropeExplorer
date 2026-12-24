@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-hoyerswerda",
+      "name": "Hoyerswerda",
+      "route": "/places/germany/hoyerswerda",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4378,
+        "lon": 14.25
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hoyerswerda",
+        "de": "Hoyerswerda",
+        "en": "Hoyerswerda",
+        "es": "Hoyerswerda",
+        "fr": "Hoyerswerda",
+        "it": "Hoyerswerda",
+        "nl": "Hoyerswerda"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
