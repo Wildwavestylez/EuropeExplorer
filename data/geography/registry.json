@@ -1,5 +1,5 @@
 {
-  "registry_version": 1525,
+  "registry_version": 1526,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -78418,6 +78418,60 @@
         "Sömmerda, Germany"
       ],
       "editorial_notes": "Kreisstadt Landkreis Sömmerda, historické město na Unstrutě s tržištěm, radnicí, kostelem sv. Bonifáce, částmi středověké městské hradby a industriální historií Nicolaus von Dreyse, zbrojní výrobou a kancelářskými stroji. Mapový bod historického centra a radnice: 51.1621,11.1173, zoom 16. Hero fotografie: Rathaus Sömmerda2.JPG, Michael Sander, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.soemmerda.de/stadt/stadtinformationen/geschichte ; https://www.soemmerda.de/tourismus-kultur/tourist-informationen/sehenswuerdigkeiten ; https://erfurter-bahn.de/fuer-fahrgaeste/reiseplanung/ausflugsziele/soemmerda ; https://commons.wikimedia.org/wiki/File:Rathaus_S%C3%B6mmerda2.JPG"
+    },
+    {
+      "id": "de-koelleda",
+      "name": "Kölleda",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/koelleda",
+      "source_file": "seo-pages/places/germany/koelleda.js",
+      "coordinates": {
+        "lat": 51.1895,
+        "lon": 11.2485
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kölleda",
+        "de": "Kölleda",
+        "en": "Kölleda",
+        "es": "Kölleda",
+        "fr": "Kölleda",
+        "it": "Kölleda",
+        "nl": "Kölleda"
+      },
+      "aliases": [
+        "Kölleda",
+        "Koelleda",
+        "Cölleda",
+        "Peppermint Town",
+        "Pfefferminzstadt",
+        "Kölleda, Thüringen",
+        "Kölleda, Germany"
+      ],
+      "sources": [
+        "https://www.koelleda.de/stadt/daten-und-fakten.html",
+        "https://www.koelleda.de/freizeit/museen/heimatmuseum.html",
+        "https://www.urlaubsland-thueringen.de/staedte/koelleda/",
+        "https://erfurter-bahn.de/fuer-fahrgaeste/reiseplanung/ausflugsziele/koelleda",
+        "https://commons.wikimedia.org/wiki/File:Koelleda_town_hall.jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace na okraji Thüringer Becken v Landkreis Sömmerda. Městská práva 1392; dřívější zápis Cölleda, úřední změna na Kölleda 1927. Město je známé jako Pfefferminzstadt díky pěstování máty peprné a léčivých/kořeninových bylin od 19. století. Centrum: Markt, Rathaus, Marktbrunnen se sv. Wippertusem a kostel St. Wipperti. St. Johannes je bývalý klášterní kostel cisterciáckého ženského kláštera založeného 1264. Backleber Tor je zachovaná brána; Heimatmuseum v bývalém knihtiskařském domě s historickou bylinkovou zahradou, Funkwerkmuseum. Reprezentativní bod 51.1895,11.2485, zoom 17. Hero foto Koelleda town hall.jpg; Doris Antony, Wikimedia Commons, GFDL a CC BY-SA 3.0. Zdroje: Stadt Kölleda, Thüringen.info, Urlaubsland Thüringen, Erfurter Bahn, Wikimedia Commons."
     }
   ],
   "version": 1521
