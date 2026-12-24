@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-rheine",
+      "name": "Rheine",
+      "route": "/places/germany/rheine",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.2851,
+        "lon": 7.4406
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rheine",
+        "de": "Rheine",
+        "en": "Rheine",
+        "es": "Rheine",
+        "fr": "Rheine",
+        "it": "Rheine",
+        "nl": "Rheine"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-steinfurt",
       "name": "Steinfurt",
       "route": "/places/germany/steinfurt",
