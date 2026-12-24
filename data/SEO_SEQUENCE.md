@@ -1994,7 +1994,7 @@ První společně potvrzené destinace v pořadí výroby:
 1985. Warendorf – Kreisstadt Kreis Warendorf, malebné historické centrum s hrázděnými domy, muzeem koní a tradicí jezdeckého sportu — HOTOVO
 1986. Ahlen – největší další město Kreis Warendorf, historické průmyslové centrum s muzeem umění, starým městem a dědictvím těžby i zpracování uhlí — HOTOVO
 1987. Bottrop – samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster, známé zábavním parkem Movie Park Germany, vyhlídkou Tetraeder a industriálními památkami Porúří — HOTOVO
-1988. Gelsenkirchen – samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster, průmyslové město s areálem Nordsternpark, fotbalovou tradicí Schalke 04 a kulturními institucemi
+1988. Gelsenkirchen – samostatné město (kreisfreie Stadt) v Regierungsbezirk Münster, průmyslové město s areálem Nordsternpark, fotbalovou tradicí Schalke 04 a kulturními institucemi — HOTOVO
 1989. Münster – samostatné město (kreisfreie Stadt) a správní sídlo Regierungsbezirk Münster, historické univerzitní město s Prinzipalmarkt, dómem sv. Pavla, zámkem a cyklistickou kulturou
 1990. Gütersloh – Kreisstadt Kreis Gütersloh, moderní regionální centrum s městským parkem, botanickou zahradou, kulturními institucemi a průmyslovou tradicí Ostwestfalen-Lippe
 1991. Rheda-Wiedenbrück – významné další město Kreis Gütersloh, dvě historická jádra spojená řekou Ems, zámkem Rheda a rozsáhlým parkovým areálem
