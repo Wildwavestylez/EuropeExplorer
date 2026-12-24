@@ -2036,7 +2036,7 @@ První společně potvrzené destinace v pořadí výroby:
 2027. Hameln – Kreisstadt Landkreis Hameln-Pyrmont, proslulé město krysařské legendy s hrázděným starým městem, Weserpromenade a branami do Weserberglandu — HOTOVO
 2028. Bad Pyrmont – významné lázeňské město Landkreis Hameln-Pyrmont, známé historickým Kurparkem, palmengartenem, termálními prameny a lázeňskou architekturou — HOTOVO
 2029. Hildesheim – Kreisstadt Landkreis Hildesheim, historické město UNESCO s katedrálou a kostelem sv. Michala, románskými památkami, hrázděným centrem a muzei — HOTOVO
-2030. Alfeld (Leine) – významné město Landkreis Hildesheim na řece Leine, známé historickým centrem, radnicí, kostelem sv. Mikuláše a památkou UNESCO Fagus-Werk
+2030. Alfeld (Leine) — HOTOVO
 2031. Holzminden – Kreisstadt Landkreis Holzminden, historické město na Weseru s hrázděným centrem, vůní a parfémářskou tradicí, muzeem a říční promenádou
 2032. Stadtoldendorf – jedno z největších dalších měst Landkreis Holzminden, historické městečko na okraji Sollingu s tradičním centrem, železniční historií a blízkými přírodními stezkami
 2033. Nienburg/Weser – Kreisstadt Landkreis Nienburg, historické město na Weseru s hrázděným starým centrem, kostelem sv. Martina, říční promenádou a regionální správní funkcí
