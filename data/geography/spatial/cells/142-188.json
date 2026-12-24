@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-oeynhausen",
+      "name": "Bad Oeynhausen",
+      "route": "/places/germany/bad-oeynhausen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.19945,
+        "lon": 8.79622
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Oeynhausen",
+        "de": "Bad Oeynhausen",
+        "en": "Bad Oeynhausen",
+        "es": "Bad Oeynhausen",
+        "fr": "Bad Oeynhausen",
+        "it": "Bad Oeynhausen",
+        "nl": "Bad Oeynhausen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-herford",
       "name": "Herford",
       "route": "/places/germany/herford",
