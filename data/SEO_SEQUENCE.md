@@ -2026,7 +2026,7 @@ První společně potvrzené destinace v pořadí výroby:
 2017. Bochum – samostatné město (kreisfreie Stadt) v Regierungsbezirk Arnsberg, významné centrum Porúří s Deutsches Bergbau-Museum, divadlem, univerzitou a industriálním dědictvím — HOTOVO
 2018. Dortmund – samostatné město (kreisfreie Stadt), největší město Regierungsbezirk Arnsberg a významné centrum Porúří s průmyslovou historií, fotbalovou tradicí, Westfalenparkem a kulturními institucemi — HOTOVO
 2019. Hagen – samostatné město (kreisfreie Stadt) na jižním okraji Porúří, známé muzeem pod širým nebem LWL-Freilichtmuseum, historickou průmyslovou krajinou a polohou u řek Ruhr a Volme — HOTOVO
-2020. Hamm – samostatné město (kreisfreie Stadt) na východě Porúří, regionální centrum s historickým jádrem, hinduistickým chrámem Sri Kamadchi Ampal a rozsáhlým parkem Maximilianpark
+2020. Hamm – samostatné město (kreisfreie Stadt) na východě Porúří, regionální centrum s historickým jádrem, hinduistickým chrámem Sri Kamadchi Ampal a rozsáhlým parkem Maximilianpark — HOTOVO
 2021. Herne — HOTOVO
 2022. Niedersachsen – rozlehlá severoněmecká spolková země mezi Severním mořem, Lüneburským vřesovištěm, Harzem a Weserberglandem, s historickými městy, pobřežím Waddenského moře UNESCO, ostrovy, přírodními parky a výraznou tradicí Dolního Saska
 2023. Hannover – hlavní město Niedersachsen a centrum zvláštní správní oblasti Region Hannover, známé historickým Altstadtem, Herrenhäuser Gärten, Maschsee, veletržním areálem a významnou kulturní i dopravní funkcí
