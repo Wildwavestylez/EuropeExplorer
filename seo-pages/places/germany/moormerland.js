@@ -4,7 +4,7 @@ const SITE='https://europe-explorer.org', SLUG='/places/germany/moormerland', DE
 const CENTER={lat:'53.31972',lon:'7.42278',zoom:'14'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
 const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Einm%C3%BCndung_des_Ems-Seitenkanals_in_die_Ems_%282025%29.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Einm%C3%BCndung_des_Ems-Seitenkanals_in_die_Ems_%282025%29.jpg',author:'Wikimedia Commons contributor (see file page)',license:'license as listed on Wikimedia Commons file page',licenseUrl:'https://commons.wikimedia.org/wiki/File:Einm%C3%BCndung_des_Ems-Seitenkanals_in_die_Ems_%282025%29.jpg'}
+const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Einm%C3%BCndung_des_Ems-Seitenkanals_in_die_Ems_%282025%29.jpg',author:'Joachim Kohler',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
