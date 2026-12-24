@@ -13,6 +13,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'germany/siegen.js', slug: '/places/germany/siegen', name: 'Siegen', lat: '50.8743', lon: '8.0243', mapLat: '50.8743', mapLon: '8.0243', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/kreuztal.js', slug: '/places/germany/kreuztal', name: 'Kreuztal', lat: '50.96083', lon: '7.99889', mapLat: '50.96083', mapLon: '7.99889', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/soest.js', slug: '/places/germany/soest', name: 'Soest', lat: '51.5717', lon: '8.1070', mapLat: '51.5717', mapLon: '8.1070', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'germany/wesel.js', slug: '/places/germany/wesel', name: 'Wesel', lat: '51.65769', lon: '6.617087', mapLat: '51.65769', mapLon: '6.617087', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
