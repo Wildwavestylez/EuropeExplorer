@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bielefeld",
+      "name": "Bielefeld",
+      "route": "/places/germany/bielefeld",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.02,
+        "lon": 8.53
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bielefeld",
+        "de": "Bielefeld",
+        "en": "Bielefeld",
+        "es": "Bielefeld",
+        "fr": "Bielefeld",
+        "it": "Bielefeld",
+        "nl": "Bielefeld"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-herford",
       "name": "Herford",
       "route": "/places/germany/herford",

@@ -318,6 +318,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-schwelm",
+      "name": "Schwelm",
+      "route": "/places/germany/schwelm",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2836,
+        "lon": 7.2937
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwelm",
+        "de": "Schwelm",
+        "en": "Schwelm",
+        "es": "Schwelm",
+        "fr": "Schwelm",
+        "it": "Schwelm",
+        "nl": "Schwelm"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-solingen",
       "name": "Solingen",
       "route": "/places/germany/solingen",
