@@ -1,5 +1,5 @@
 {
-  "registry_version": 1496,
+  "registry_version": 1497,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -74254,8 +74254,8 @@
         "it": "Northeim",
         "nl": "Northeim"
       }
-    }
-    ,{
+    },
+    {
       "id": "de-einbeck",
       "name": "Einbeck",
       "country_code": "DE",
@@ -74268,8 +74268,8 @@
       "route": "/places/germany/einbeck",
       "source_file": "seo-pages/places/germany/einbeck.js",
       "coordinates": {
-        "lat": 51.8200,
-        "lon": 9.8700
+        "lat": 51.82,
+        "lon": 9.87
       },
       "parent_id": null,
       "discovery_scope": "global",
@@ -74306,8 +74306,8 @@
         "https://commons.wikimedia.org/wiki/File:Einbeck,_Marktplatz_13,_15,_17_20171106_-001.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page pro Einbeck v Landkreis Northeim, Dolní Sasko. Historické centrum s více než 400 dochovanými hrázděnými domy, tržiště jako střed města, stará radnice se třemi věžičkami a Marktkirche St. Jacobi s 65m věží nakloněnou asi 1,5 m mimo osu. Město má bockbier tradici sahající nejméně do 14. století, pivovarské dědictví a historický Brodhaus (nově postaven po požáru 1552). PS.SPEICHER je muzeum mobility v bývalé sýpce a představuje historická vozidla. Reprezentativní mapový bod: Marktplatz, 51.8200,9.8700, zoom 16. Hero fotografie: Einbeck, Marktplatz 13, 15, 17 20171106 -001.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Einbeck Tourismus; Hanse.org; Wikimedia Commons."
-    }
-    ,{
+    },
+    {
       "id": "de-peine",
       "name": "Peine",
       "country_code": "DE",
@@ -74357,6 +74357,58 @@
         "https://commons.wikimedia.org/wiki/File:Peine_Altes_Rathaus_2010.jpg"
       ],
       "editorial_notes": "Městská landing page pro Peine v Dolním Sasku, Landkreis Peine. První zmínka o ministeriálu Bertholdovi von Pagin (Peine) z roku 1130; městská práva a jubileum města navazují na 13. století (Peine slavilo 775 let městských práv roku 1998). Historické tržiště vzniklo kolem založení města přibližně 1220, místní přezdívka „Peines Wohnzimmer“; hrázděné a omítané domy 17.–18. století, stará radnice z 1827. Po požáru 1557 přestavba, při obnově tržiště 1985 odkryty kostelní základy z 12. století. Peiner Burg poprvé doložen 1193; Burgpark vystavuje restaurované části opevnění: kasematu, oblouk mostu a příkop. Ocelářská průmyslová tradice, Kreismuseum zachycuje proměnu zemědělského města v industriální centrum. Mapový bod historického tržiště/Altes Rathaus: 52.32355,10.22581, zoom 16. Hero fotografie Altes Rathaus am Markt, autor Clemensfranz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: Stadt Peine, Peiner Land Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-ilsede",
+      "name": "Ilsede",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ilsede",
+      "source_file": "seo-pages/places/germany/ilsede.js",
+      "coordinates": {
+        "lat": 52.2597,
+        "lon": 10.2158
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ilsede",
+        "de": "Ilsede",
+        "en": "Ilsede",
+        "es": "Ilsede",
+        "fr": "Ilsede",
+        "it": "Ilsede",
+        "nl": "Ilsede"
+      },
+      "aliases": [
+        "Ilsede",
+        "Ilsede, Niedersachsen",
+        "Ilsede, Landkreis Peine",
+        "Ilsede, Germany",
+        "Ilsede, Lower Saxony"
+      ],
+      "sources": [
+        "https://peiner-land.de/gemeinde-ilsede/",
+        "https://www.tourismus-peine.de/das-peiner-land/ilsede/",
+        "https://ilseder-huette.com/der-kugelwasserturm/",
+        "https://www.denkmalschutz.de/denkmal/kugelwasserturm.html",
+        "https://commons.wikimedia.org/wiki/File:Ilsede_Kugelwasserturm-03.jpg"
+      ],
+      "editorial_notes": "Samostatná městská/obecní landing page pro Ilsede v Landkreis Peine, Dolní Sasko. Dnešní obec vznikla 1. 1. 2015 sloučením Ilsede a Lahstedt a sdružuje 11 místních částí. Výroba surového železa v Ilseder Hütte začala 1860; vysoké pece odstaveny v období 1978–1983, celý areál uzavřen 1995. Z areálu zůstává průmyslový park, Kugelwasserturm z 1920/21 (téměř 30 m, nádrž 1200 m³), Gebläsehalle a Umformerstation. Okolí nabízí bývalé těžební krajiny, rybníky, lesy, Fuhse a zemědělské oblasti. Mapový bod u průmyslové dominanty: 52.2597,10.2158, zoom 16. Hero fotografie Kugelwasserturm-03.jpg, Radler59, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Peiner Land, Tourismus Peine, Ilseder Hütte, Deutsche Stiftung Denkmalschutz, Wikimedia Commons."
     }
   ],
   "version": 1492
