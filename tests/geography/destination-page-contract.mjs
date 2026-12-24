@@ -819,6 +819,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'germany/walsrode.js', slug: '/places/germany/walsrode', name: 'Walsrode', lat: '52.8604', lon: '9.5962', mapLat: '52.8604', mapLon: '9.5962', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
   { file: 'germany/taunusstein.js', slug: '/places/germany/taunusstein', name: 'Taunusstein', lat: '50.14993', lon: '8.15206', mapLat: '50.14993', mapLon: '8.15206', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/waltershausen.js', slug: '/places/germany/waltershausen', name: 'Waltershausen', lat: '50.8960', lon: '10.5502', mapLat: '50.8960', mapLon: '10.5502', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
