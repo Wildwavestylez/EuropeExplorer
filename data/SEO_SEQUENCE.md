@@ -2038,7 +2038,7 @@ První společně potvrzené destinace v pořadí výroby:
 2029. Hildesheim – Kreisstadt Landkreis Hildesheim, historické město UNESCO s katedrálou a kostelem sv. Michala, románskými památkami, hrázděným centrem a muzei — HOTOVO
 2030. Alfeld (Leine) — HOTOVO
 2031. Holzminden – Kreisstadt Landkreis Holzminden, historické město na Weseru s hrázděným centrem, vůní a parfémářskou tradicí, muzeem a říční promenádou — HOTOVO
-2032. Stadtoldendorf – jedno z největších dalších měst Landkreis Holzminden, historické městečko na okraji Sollingu s tradičním centrem, železniční historií a blízkými přírodními stezkami
+2032. Stadtoldendorf – jedno z největších dalších měst Landkreis Holzminden, historické městečko na okraji Sollingu s tradičním centrem, železniční historií a blízkými přírodními stezkami — HOTOVO
 2033. Nienburg/Weser – Kreisstadt Landkreis Nienburg, historické město na Weseru s hrázděným starým centrem, kostelem sv. Martina, říční promenádou a regionální správní funkcí
 2034. Rehburg-Loccum – významné město Landkreis Nienburg/Weser u Steinhuder Meer, známé klášterem Loccum, přírodní krajinou, muzei a dinosauřími stopami v Münchehagenu
 2035. Stadthagen – Kreisstadt Landkreis Schaumburg, historické rezidenční město s renesančním zámkem, hrázděným starým centrem, tržištěm a tradicí Schaumburg-Lippe
