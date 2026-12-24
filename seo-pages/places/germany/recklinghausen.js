@@ -5,7 +5,7 @@ const SLUG='/places/germany/recklinghausen'
 const DESTINATION_ID='de-recklinghausen'
 const CENTER={lat:'51.6140',lon:'7.1970',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Recklinghausen_Rathaus.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Recklinghausen_Rathaus.jpg',author:'Wikimedia Commons contributor',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Rathaus%20Recklinghausen.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Rathaus_Recklinghausen.jpg',author:'Modusone',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

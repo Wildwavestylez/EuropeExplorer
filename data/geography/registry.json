@@ -1,5 +1,5 @@
 {
-  "registry_version": 1452,
+  "registry_version": 1453,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -41659,6 +41659,58 @@
       "editorial_notes": "Samostatná městská destinace Blaustein v Alb-Donau-Kreis, bez parent stránky; město vzniklo sloučením Ehrenstein a Klingenstein 1. 9. 1968, později se připojily další obce; city status od 1. 10. 2014. Území u Ulmu v údolí Blau a Lauter, na rozhraní Urdonautal a Švábské Alby. Pravěká osada Ehrenstein z doby před cca 6000 lety, severní lokalita UNESCO seriálního dědictví Prehistoric Pile Dwellings around the Alps; nálezy keramika, nástroje, přes 200 unikátních Ehrensteiner Scheiben. Klingenstein hrad středověkého původu (první zmínka 1215, podle lokální tradice vznik kolem počátku 12. století), historicky vazba na Ulmskou Königspfalz. Přírodní zajímavosti: Kleines Lautertal, řeky Blau a Lauter; Villa Lindenhof, Bad Blau. Mapové centrum Schloss Klingenstein / Blautal: 48.4166,9.8982, zoom 16. Hlavní foto Schloss Klingenstein, Blaustein (Alb-Donau-Kreis).jpg, Olga Ernst, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Blaustein, Stadt Blaubeuren, Wikimedia Commons."
     },
     {
+      "id": "de-bocholt",
+      "name": "Bocholt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bocholt",
+      "source_file": "seo-pages/places/germany/bocholt.js",
+      "coordinates": {
+        "lat": 51.838,
+        "lon": 6.613
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bocholt",
+        "de": "Bocholt",
+        "en": "Bocholt",
+        "es": "Bocholt",
+        "fr": "Bocholt",
+        "it": "Bocholt",
+        "nl": "Bocholt"
+      },
+      "aliases": [
+        "Bocholt, Nordrhein-Westfalen",
+        "Bocholt, Münsterland",
+        "Bocholt, Kreis Borken",
+        "Bocholt, Germany"
+      ],
+      "sources": [
+        "https://www.bocholt.de/en/stadtportait",
+        "https://www.bocholt.de/freizeit-und-tourismus/erleben-und-entdecken/sehenswuerdigkeiten",
+        "https://textilwerk.lwl.org/en/",
+        "https://textilwerk.lwl.org/en/history/",
+        "https://commons.wikimedia.org/wiki/File:Bocholt_Historisches_Rathaus_Markt_1.jpg"
+      ],
+      "editorial_notes": "Stadt im westlichen Münsterland nahe der niederländischen Grenze, größte Stadt im Kreis Borken. Erste urkundliche Erwähnung 779, Stadtrechte 1222. Historisches Rathaus am Markt in niederländischer Renaissance (1618–1624), St.-Georg-Kirche spätgotisch (Grundstein 1415, Bau vollendet 1486). Baumwollspinnerei und Weberei prägten Bocholt; um 1900 zahlreiche Textilfabriken mit tausenden Beschäftigten. LWL-Museum Textilwerk mit Weberei und Spinnerei an beiden Ufern der Aa; kubaai Kulturquartier verbindet Innenstadt und AaSee. Map center: historische Innenstadt/Rathaus 51.8380,6.6130 zoom 16. Hero: Bocholt Historisches Rathaus Markt 1.jpg, Ingo G. Krasenbrink, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Bocholt, LWL-Museum Textilwerk, Münsterland Tourism, Wikimedia Commons.",
+      "created_from": "SEO_SEQUENCE.md item 1978; seven-language city landing page"
+    },
+    {
       "id": "de-bodenmais",
       "name": "Bodenmais",
       "country_code": "DE",
@@ -42435,6 +42487,57 @@
       ],
       "editorial_notes": "Kreisstadt Landkreis Cochem-Zell an der Mosel; erstmals urkundlich 866 erwähnt. Reichsburg mit mittelalterlichen Wurzeln, 1689 durch französische Truppen zerstört, von Louis Ravené 1869–1877 romantisch-neugotisch wiederaufgebaut. Historische Altstadt mit Fachwerkhäusern, Stadttorresten und Rathaus am Markt von 1739; steile Schieferweinberge der Mosel. Hero photo Reichsburg in Cochem.jpg, Phantom3Pix, CC BY-SA 4.0.",
       "editorial_summary": "Cochem verbindet die Reichsburg auf einem Moselfelsen, die Fachwerkaltstadt und die steilen Weinberge des Moseltals. Die Burg wurde nach der Zerstörung von 1689 im 19. Jahrhundert romantisch-neugotisch wiederaufgebaut."
+    },
+    {
+      "id": "de-coesfeld",
+      "name": "Coesfeld",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/coesfeld",
+      "source_file": "seo-pages/places/germany/coesfeld.js",
+      "coordinates": {
+        "lat": 51.9459,
+        "lon": 7.1684
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Coesfeld",
+        "de": "Coesfeld",
+        "en": "Coesfeld",
+        "es": "Coesfeld",
+        "fr": "Coesfeld",
+        "it": "Coesfeld",
+        "nl": "Coesfeld"
+      },
+      "aliases": [
+        "Coesfeld, Nordrhein-Westfalen",
+        "Coesfeld, Münsterland",
+        "Kreisstadt Coesfeld",
+        "Coesfeld, Germany"
+      ],
+      "sources": [
+        "https://www.coesfeld.de/stadt/stadtinfo/stadtportrait",
+        "https://www.coesfeld.de/stadt/stadtinfo/stadtgeschichte",
+        "https://www.coesfeld.de/freizeit/stadtfuehrungen/touren-auf-eigene-faust/historischer-stadtrundgang",
+        "https://www.muensterland.com/tourismus/orte-muensterland/orte-staedte-im-muensterland/coesfeld-tourismus/",
+        "https://commons.wikimedia.org/wiki/File:Coesfeld,_Lambertikirche_--_2014_--_7662.jpg"
+      ],
+      "editorial_notes": "Kreisstadt im Münsterland, Stadtrechte 1197. Kaufleute handelten über hansische Netzwerke bis London und Nowgorod; Waren u.a. Textilien, landwirtschaftliche Produkte und Baumberger Sandstein. Historisches Zentrum mit St.-Lamberti-Kirche, barockem Turm (1686–1703), Coesfelder Kreuz aus dem 14. Jahrhundert, gotischem Walkenbrückentor als Rest der Stadtbefestigung und grüner Promenade. Kurz vor Kriegsende wurden etwa 80 Prozent der Innenstadtbebauung zerstört. Berkel, Promenadenring, Schlosspark und kompakte Altstadt prägen das heutige Stadtbild. Map center: historische Innenstadt/St.-Lamberti, 51.9459,7.1684 zoom 16. Hero photo: Coesfeld, Lambertikirche -- 2014 -- 7662.jpg, Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Coesfeld Stadtportrait/Stadtgeschichte/historischer Rundgang, Münsterland Tourism, Wikimedia Commons."
     },
     {
       "id": "de-contwig",
@@ -43346,6 +43449,56 @@
       "created_from": "seo_sequence_1796",
       "editorial_summary": "Dreieich was formed in 1977 from five formerly independent communities: Buchschlag, Sprendlingen, Dreieichenhain, Götzenhain and Offenthal. The historic centre is Dreieichenhain, with Burg Hayn, half-timbered Fahrgasse, remnants of medieval town walls and the Ludwig-Erk-Haus. Burg Hayn originated as a royal forest administration and hunting seat; Eberhard von Hagen built a five-storey residential tower around 1080, and Hayn's town rights are documented from 1256. Buchschlag is known for its protected Art Nouveau villa colony.",
       "editorial_notes": "Dreieich city page, Landkreis Offenbach, Hesse. Map centre 50.00255,8.71751 zoom 17, focused on Burg Hayn and historic Dreieichenhain. Hero photo shows Burg Hayn from the pond, Manumerik, Wikimedia Commons CC BY-SA 3.0. City merger and five districts, castle origins/tower ca. 1080, town rights from 1256, half-timbered old town and Ludwig-Erk-Haus sourced from official city and Dreieich-Museum pages. Global destination discovery; not a local landmark page."
+    },
+    {
+      "id": "de-duelmen",
+      "name": "Dülmen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/duelmen",
+      "source_file": "seo-pages/places/germany/duelmen.js",
+      "coordinates": {
+        "lat": 51.8312,
+        "lon": 7.28
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dülmen",
+        "de": "Dülmen",
+        "en": "Dülmen",
+        "es": "Dülmen",
+        "fr": "Dülmen",
+        "it": "Dülmen",
+        "nl": "Dülmen"
+      },
+      "aliases": [
+        "Dülmen, Nordrhein-Westfalen",
+        "Dülmen, Münsterland",
+        "Dülmen, Germany",
+        "Stadt der Wildpferde"
+      ],
+      "sources": [
+        "https://www.duelmen.de/stadtportraet",
+        "https://www.duelmen.de/tourismus/wildpferde",
+        "https://www.muensterland.com/tourismus/orte-muensterland/orte-staedte-im-muensterland/duelmen-tourismus/",
+        "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche_--_2014_--_8034.jpg"
+      ],
+      "editorial_notes": "Größte weitere Stadt im Kreis Coesfeld, Stadt der Dülmener Wildpferde. Stadtrechte 1311, Stadtmauer im 15. Jahrhundert, Wahrzeichen Lüdinghauser Tor mit zwei Rundtürmen; St.-Viktor-Kirche mit Ursprüngen im 8. Jahrhundert, 250 ha großer Wildpark nahe Innenstadt. Merfelder Bruch westlich der Stadt: Wildpferde 1316 erstmals schriftlich erwähnt, heute rund 400 Tiere in ca. 400 ha Naturschutzgebiet; traditioneller Wildpferdefang am letzten Samstag im Mai. Hero photo: Lüdinghauser Tor; Wikimedia Commons, Dietmar Rabich, CC BY-SA 4.0 (verify filename/license). Map center historical core, 51.8312,7.2800 zoom 16. Quellen Stadt Dülmen Stadtporträt/Wildpferde, Münsterland Tourism, Wikimedia Commons."
     },
     {
       "id": "de-dueren",
@@ -54535,6 +54688,61 @@
         "https://commons.wikimedia.org/wiki/File:Ravensburg_-_Aussicht_auf_Stadt,_Blaserturm_und_Mehlsack.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Ravensburg in Oberschwaben, Baden-Württemberg; historic Free Imperial City from 1276, town grew from 11th-century settlement below Welf castle. Major medieval trading centre in 14th–15th centuries, linen/textile and paper commerce connected throughout Europe including Spain and Netherlands. Nickname City of Towers and Gates with over a dozen medieval defensive towers/gates, notable Mehlsack (51m, tower dating 1425) and Blaserturm. Marienplatz central old town; Bachstraße with open city stream, Marktstraße; Humpis-Quartier is well-preserved late-medieval residential quarter/museum telling 1,000 years of city history across several historic buildings. Ravensburger games company connection modern popular association; avoid confusing brand with city history. Map center old town 47.7811, 9.6125 zoom 16. Hero photo Ravensburg - Aussicht auf Stadt, Blaserturm und Mehlsack.jpg, Franzfoto, Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "de-recklinghausen",
+      "name": "Recklinghausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/recklinghausen",
+      "source_file": "seo-pages/places/germany/recklinghausen.js",
+      "coordinates": {
+        "lat": 51.6121,
+        "lon": 7.1999
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Recklinghausen",
+        "de": "Recklinghausen",
+        "en": "Recklinghausen",
+        "es": "Recklinghausen",
+        "fr": "Recklinghausen",
+        "it": "Recklinghausen",
+        "nl": "Recklinghausen"
+      },
+      "aliases": [
+        "Recklinghausen, Nordrhein-Westfalen",
+        "Recklinghausen, Ruhrgebiet",
+        "Recklinghausen, Münsterland",
+        "Recklinghausen, Germany"
+      ],
+      "sources": [
+        "https://recklinghausen.de/Inhalte/Startseite/Freizeit_Tourismus/Recklinghausen_stellt_sich_vor/Stadtportrait/",
+        "https://www.recklinghausen.de/Inhalte/Startseite/Freizeit_Tourismus/Dokumente/_Stadttore.pdf",
+        "https://commons.wikimedia.org/wiki/File:Recklinghausen_Rathaus.jpg"
+      ],
+      "official_sources": [
+        "https://recklinghausen.de/Inhalte/Startseite/Freizeit_Tourismus/Recklinghausen_stellt_sich_vor/Stadtportrait/",
+        "https://www.recklinghausen.de/Inhalte/Startseite/Freizeit_Tourismus/Dokumente/_Stadttore.pdf"
+      ],
+      "editorial_notes": "Kreisstadt am nördlichen Rand des Ruhrgebiets zwischen Ruhrmetropole und Münsterland. Stadtportrait der Stadt Recklinghausen: 1017 erstmals urkundlich erwähnt, Stadtrechte 1236; Altstadt und Wallring folgen mittelalterlichen Siedlungs- und Befestigungsstrukturen. Stadtmauer 1347 vollendet, etwa 1,8 km Wallring, einst 17 Türme und 5 Stadttore. Kultur geprägt von international bekannten Ruhrfestspielen, Museen und grüner Umgebung; wichtiger Wandel von Kohle und Stahl zu Kultur und Dienstleistungen. Hero photo Rathaus Recklinghausen.jpg, Modusone, Wikimedia Commons, CC BY-SA 3.0. Map center Rathaus/Altstadt 51.6121,7.1999, zoom 16. Quellen Stadt Recklinghausen Stadtportrait/Stadttore und Wikimedia Commons.",
+      "editorial_summary": "Recklinghausen, historische Kreisstadt zwischen Münsterland und Ruhrgebiet: mittelalterliche Altstadt und Wallring, Rathaus, bedeutende Ruhrfestspiele und Museen, die den Wandel der Region von Kohle und Stahl zu Kultur zeigen.",
+      "created_from": "SEO_SEQUENCE.md item 1981; seven-language city landing page"
     },
     {
       "id": "de-regen",
@@ -71078,159 +71286,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-bocholt",
-      "name": "Bocholt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bocholt",
-      "source_file": "seo-pages/places/germany/bocholt.js",
-      "coordinates": {
-        "lat": 51.838,
-        "lon": 6.613
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bocholt",
-        "de": "Bocholt",
-        "en": "Bocholt",
-        "es": "Bocholt",
-        "fr": "Bocholt",
-        "it": "Bocholt",
-        "nl": "Bocholt"
-      },
-      "aliases": [
-        "Bocholt, Nordrhein-Westfalen",
-        "Bocholt, Münsterland",
-        "Bocholt, Kreis Borken",
-        "Bocholt, Germany"
-      ],
-      "sources": [
-        "https://www.bocholt.de/en/stadtportait",
-        "https://www.bocholt.de/freizeit-und-tourismus/erleben-und-entdecken/sehenswuerdigkeiten",
-        "https://textilwerk.lwl.org/en/",
-        "https://textilwerk.lwl.org/en/history/",
-        "https://commons.wikimedia.org/wiki/File:Bocholt_Historisches_Rathaus_Markt_1.jpg"
-      ],
-      "editorial_notes": "Stadt im westlichen Münsterland nahe der niederländischen Grenze, größte Stadt im Kreis Borken. Erste urkundliche Erwähnung 779, Stadtrechte 1222. Historisches Rathaus am Markt in niederländischer Renaissance (1618–1624), St.-Georg-Kirche spätgotisch (Grundstein 1415, Bau vollendet 1486). Baumwollspinnerei und Weberei prägten Bocholt; um 1900 zahlreiche Textilfabriken mit tausenden Beschäftigten. LWL-Museum Textilwerk mit Weberei und Spinnerei an beiden Ufern der Aa; kubaai Kulturquartier verbindet Innenstadt und AaSee. Map center: historische Innenstadt/Rathaus 51.8380,6.6130 zoom 16. Hero: Bocholt Historisches Rathaus Markt 1.jpg, Ingo G. Krasenbrink, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Bocholt, LWL-Museum Textilwerk, Münsterland Tourism, Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1978; seven-language city landing page"
-    },
-    {
-      "id": "de-coesfeld",
-      "name": "Coesfeld",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/coesfeld",
-      "source_file": "seo-pages/places/germany/coesfeld.js",
-      "coordinates": {
-        "lat": 51.9459,
-        "lon": 7.1684
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Coesfeld",
-        "de": "Coesfeld",
-        "en": "Coesfeld",
-        "es": "Coesfeld",
-        "fr": "Coesfeld",
-        "it": "Coesfeld",
-        "nl": "Coesfeld"
-      },
-      "aliases": [
-        "Coesfeld, Nordrhein-Westfalen",
-        "Coesfeld, Münsterland",
-        "Kreisstadt Coesfeld",
-        "Coesfeld, Germany"
-      ],
-      "sources": [
-        "https://www.coesfeld.de/stadt/stadtinfo/stadtportrait",
-        "https://www.coesfeld.de/stadt/stadtinfo/stadtgeschichte",
-        "https://www.coesfeld.de/freizeit/stadtfuehrungen/touren-auf-eigene-faust/historischer-stadtrundgang",
-        "https://www.muensterland.com/tourismus/orte-muensterland/orte-staedte-im-muensterland/coesfeld-tourismus/",
-        "https://commons.wikimedia.org/wiki/File:Coesfeld,_Lambertikirche_--_2014_--_7662.jpg"
-      ],
-      "editorial_notes": "Kreisstadt im Münsterland, Stadtrechte 1197. Kaufleute handelten über hansische Netzwerke bis London und Nowgorod; Waren u.a. Textilien, landwirtschaftliche Produkte und Baumberger Sandstein. Historisches Zentrum mit St.-Lamberti-Kirche, barockem Turm (1686–1703), Coesfelder Kreuz aus dem 14. Jahrhundert, gotischem Walkenbrückentor als Rest der Stadtbefestigung und grüner Promenade. Kurz vor Kriegsende wurden etwa 80 Prozent der Innenstadtbebauung zerstört. Berkel, Promenadenring, Schlosspark und kompakte Altstadt prägen das heutige Stadtbild. Map center: historische Innenstadt/St.-Lamberti, 51.9459,7.1684 zoom 16. Hero photo: Coesfeld, Lambertikirche -- 2014 -- 7662.jpg, Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0. Quellen Stadt Coesfeld Stadtportrait/Stadtgeschichte/historischer Rundgang, Münsterland Tourism, Wikimedia Commons."
-    },
-    {
-      "id": "de-duelmen",
-      "name": "Dülmen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/duelmen",
-      "source_file": "seo-pages/places/germany/duelmen.js",
-      "coordinates": {
-        "lat": 51.8312,
-        "lon": 7.28
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dülmen",
-        "de": "Dülmen",
-        "en": "Dülmen",
-        "es": "Dülmen",
-        "fr": "Dülmen",
-        "it": "Dülmen",
-        "nl": "Dülmen"
-      },
-      "aliases": [
-        "Dülmen, Nordrhein-Westfalen",
-        "Dülmen, Münsterland",
-        "Dülmen, Germany",
-        "Stadt der Wildpferde"
-      ],
-      "sources": [
-        "https://www.duelmen.de/stadtportraet",
-        "https://www.duelmen.de/tourismus/wildpferde",
-        "https://www.muensterland.com/tourismus/orte-muensterland/orte-staedte-im-muensterland/duelmen-tourismus/",
-        "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche_--_2014_--_8034.jpg"
-      ],
-      "editorial_notes": "Größte weitere Stadt im Kreis Coesfeld, Stadt der Dülmener Wildpferde. Stadtrechte 1311, Stadtmauer im 15. Jahrhundert, Wahrzeichen Lüdinghauser Tor mit zwei Rundtürmen; St.-Viktor-Kirche mit Ursprüngen im 8. Jahrhundert, 250 ha großer Wildpark nahe Innenstadt. Merfelder Bruch westlich der Stadt: Wildpferde 1316 erstmals schriftlich erwähnt, heute rund 400 Tiere in ca. 400 ha Naturschutzgebiet; traditioneller Wildpferdefang am letzten Samstag im Mai. Hero photo: Lüdinghauser Tor; Wikimedia Commons, Dietmar Rabich, CC BY-SA 4.0 (verify filename/license). Map center historical core, 51.8312,7.2800 zoom 16. Quellen Stadt Dülmen Stadtporträt/Wildpferde, Münsterland Tourism, Wikimedia Commons."
     }
   ],
   "version": 1443
