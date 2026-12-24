@@ -27,6 +27,14 @@
         "distance_km": 43
       },
       {
+        "id": "de-paderborn",
+        "name": "Paderborn",
+        "route": "/places/germany/paderborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
         "id": "de-vellmar",
         "name": "Vellmar",
         "route": "/places/germany/vellmar",
@@ -57,14 +65,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 58
-      },
-      {
-        "id": "de-bad-oeynhausen",
-        "name": "Bad Oeynhausen",
-        "route": "/places/germany/bad-oeynhausen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 62
       }
     ],
     "de": [
@@ -93,6 +93,14 @@
         "distance_km": 43
       },
       {
+        "id": "de-paderborn",
+        "name": "Paderborn",
+        "route": "/places/germany/paderborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
         "id": "de-vellmar",
         "name": "Vellmar",
         "route": "/places/germany/vellmar",
@@ -123,14 +131,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 58
-      },
-      {
-        "id": "de-bad-oeynhausen",
-        "name": "Bad Oeynhausen",
-        "route": "/places/germany/bad-oeynhausen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 62
       }
     ],
     "en": [
@@ -159,67 +159,9 @@
         "distance_km": 43
       },
       {
-        "id": "de-vellmar",
-        "name": "Vellmar",
-        "route": "/places/germany/vellmar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-kassel",
-        "name": "Kassel",
-        "route": "/places/germany/kassel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 51
-      },
-      {
-        "id": "de-baunatal",
-        "name": "Baunatal",
-        "route": "/places/germany/baunatal",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-witzenhausen",
-        "name": "Witzenhausen",
-        "route": "/places/germany/witzenhausen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-bad-oeynhausen",
-        "name": "Bad Oeynhausen",
-        "route": "/places/germany/bad-oeynhausen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 62
-      }
-    ],
-    "es": [
-      {
-        "id": "de-bad-driburg",
-        "name": "Bad Driburg",
-        "route": "/places/germany/bad-driburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "de-detmold",
-        "name": "Detmold",
-        "route": "/places/germany/detmold",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "de-lemgo",
-        "name": "Lemgo",
-        "route": "/places/germany/lemgo",
+        "id": "de-paderborn",
+        "name": "Paderborn",
+        "route": "/places/germany/paderborn",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -255,14 +197,72 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 58
-      },
+      }
+    ],
+    "es": [
       {
-        "id": "de-bad-oeynhausen",
-        "name": "Bad Oeynhausen",
-        "route": "/places/germany/bad-oeynhausen",
+        "id": "de-bad-driburg",
+        "name": "Bad Driburg",
+        "route": "/places/germany/bad-driburg",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 62
+        "distance_km": 25
+      },
+      {
+        "id": "de-detmold",
+        "name": "Detmold",
+        "route": "/places/germany/detmold",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-lemgo",
+        "name": "Lemgo",
+        "route": "/places/germany/lemgo",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-paderborn",
+        "name": "Paderborn",
+        "route": "/places/germany/paderborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-vellmar",
+        "name": "Vellmar",
+        "route": "/places/germany/vellmar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "de-kassel",
+        "name": "Kassel",
+        "route": "/places/germany/kassel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "de-baunatal",
+        "name": "Baunatal",
+        "route": "/places/germany/baunatal",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-witzenhausen",
+        "name": "Witzenhausen",
+        "route": "/places/germany/witzenhausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 58
       }
     ],
     "fr": [
@@ -286,6 +286,14 @@
         "id": "de-lemgo",
         "name": "Lemgo",
         "route": "/places/germany/lemgo",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-paderborn",
+        "name": "Paderborn",
+        "route": "/places/germany/paderborn",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -321,14 +329,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 58
-      },
-      {
-        "id": "de-bad-oeynhausen",
-        "name": "Bad Oeynhausen",
-        "route": "/places/germany/bad-oeynhausen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 62
       }
     ],
     "it": [
@@ -357,67 +357,9 @@
         "distance_km": 43
       },
       {
-        "id": "de-vellmar",
-        "name": "Vellmar",
-        "route": "/places/germany/vellmar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "de-kassel",
-        "name": "Kassel",
-        "route": "/places/germany/kassel",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 51
-      },
-      {
-        "id": "de-baunatal",
-        "name": "Baunatal",
-        "route": "/places/germany/baunatal",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-witzenhausen",
-        "name": "Witzenhausen",
-        "route": "/places/germany/witzenhausen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "de-bad-oeynhausen",
-        "name": "Bad Oeynhausen",
-        "route": "/places/germany/bad-oeynhausen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 62
-      }
-    ],
-    "nl": [
-      {
-        "id": "de-bad-driburg",
-        "name": "Bad Driburg",
-        "route": "/places/germany/bad-driburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "de-detmold",
-        "name": "Detmold",
-        "route": "/places/germany/detmold",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "de-lemgo",
-        "name": "Lemgo",
-        "route": "/places/germany/lemgo",
+        "id": "de-paderborn",
+        "name": "Paderborn",
+        "route": "/places/germany/paderborn",
         "country_code": "DE",
         "type": "city",
         "distance_km": 43
@@ -453,14 +395,72 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 58
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "de-bad-oeynhausen",
-        "name": "Bad Oeynhausen",
-        "route": "/places/germany/bad-oeynhausen",
+        "id": "de-bad-driburg",
+        "name": "Bad Driburg",
+        "route": "/places/germany/bad-driburg",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 62
+        "distance_km": 25
+      },
+      {
+        "id": "de-detmold",
+        "name": "Detmold",
+        "route": "/places/germany/detmold",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-lemgo",
+        "name": "Lemgo",
+        "route": "/places/germany/lemgo",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-paderborn",
+        "name": "Paderborn",
+        "route": "/places/germany/paderborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-vellmar",
+        "name": "Vellmar",
+        "route": "/places/germany/vellmar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "de-kassel",
+        "name": "Kassel",
+        "route": "/places/germany/kassel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "de-baunatal",
+        "name": "Baunatal",
+        "route": "/places/germany/baunatal",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-witzenhausen",
+        "name": "Witzenhausen",
+        "route": "/places/germany/witzenhausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 58
       }
     ]
   }

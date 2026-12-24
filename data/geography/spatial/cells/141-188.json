@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-paderborn",
+      "name": "Paderborn",
+      "route": "/places/germany/paderborn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7189,
+        "lon": 8.7575
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Paderborn",
+        "de": "Paderborn",
+        "en": "Paderborn",
+        "es": "Paderborn",
+        "fr": "Paderborn",
+        "it": "Paderborn",
+        "nl": "Paderborn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-rheda-wiedenbrueck",
       "name": "Rheda-Wiedenbrück",
       "route": "/places/germany/rheda-wiedenbrueck",
