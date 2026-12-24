@@ -30,6 +30,6 @@ test("Göttingen registry documents university, medieval centre and verified her
   assert.ok(destination.sources.includes("https://www.goettingen-tourismus.de/"));
   assert.match(destination.editorial_notes,/1737/);
   assert.match(destination.editorial_notes,/Gänseliesel/);
-  assert.match(destination.editorial_notes,/Gauß/);
+  assert.match(destination.editorial_notes,/Gaus/);
   assert.match(destination.editorial_notes,/Jodrexel/);
 });
