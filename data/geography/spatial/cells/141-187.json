@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-muenster",
+      "name": "Münster",
+      "route": "/places/germany/muenster",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9625,
+        "lon": 7.6257
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Münster",
+        "de": "Münster",
+        "en": "Münster",
+        "es": "Münster",
+        "fr": "Münster",
+        "it": "Münster",
+        "nl": "Münster"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-recklinghausen",
       "name": "Recklinghausen",
       "route": "/places/germany/recklinghausen",
