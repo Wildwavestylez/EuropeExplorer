@@ -1,5 +1,5 @@
 {
-  "registry_version": 1521,
+  "registry_version": 1522,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77884,6 +77884,58 @@
         "https://commons.wikimedia.org/wiki/File:Monument_of_the_battle_of_nations_Leipzig.jpg"
       ],
       "editorial_notes": "Významné saské město na soutoku obchodních tradic, hudby a evropských dějin. Lipsko je historické veletržní centrum se středověkými kořeny; centrum má obchodní pasáže a dvory. Thomaskirche (založena 1212) je spjata s Johannem Sebastianem Bachem, který zde působil 1723–1750, a s Thomanerchor. Nikolaikirche byla klíčovým místem pokojné revoluce roku 1989. Völkerschlachtdenkmal na jihovýchodě města, 91 m vysoký, připomíná bitvu roku 1813 a byl otevřen 1913. Mapový bod historického centra: 51.3397,12.3731, zoom 16. Hero foto monumentu: LeipzigFreeTours, Wikimedia Commons, CC BY-SA 4.0, původní soubor ověřen. Zdroje Leipzig Region Tourism, Thomaskirche/Leipzig Tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-heilbad-heiligenstadt",
+      "name": "Heilbad Heiligenstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/heilbad-heiligenstadt",
+      "source_file": "seo-pages/places/germany/heilbad-heiligenstadt.js",
+      "coordinates": {
+        "lat": 51.3789,
+        "lon": 10.1378
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heilbad Heiligenstadt",
+        "de": "Heilbad Heiligenstadt",
+        "en": "Heilbad Heiligenstadt",
+        "es": "Heilbad Heiligenstadt",
+        "fr": "Heilbad Heiligenstadt",
+        "it": "Heilbad Heiligenstadt",
+        "nl": "Heilbad Heiligenstadt"
+      },
+      "aliases": [
+        "Heilbad Heiligenstadt",
+        "Heiligenstadt",
+        "Heilbad Heiligenstadt, Eichsfeld",
+        "Heilbad Heiligenstadt, Thuringia, Germany"
+      ],
+      "sources": [
+        "https://www.urlaubsland-thueringen.de/staedte/heiligenstadt/",
+        "https://www.eichsfeld.de/w/opendata/destination/heilbad-heiligenstadt",
+        "https://www.eichsfeld-touren.de/entdecke-das-eichsfeld/staedte-im-eichsfeld/stadt/propsteikirche-st-marien",
+        "https://heiligenstaedter-gmv.de/museum/",
+        "https://commons.wikimedia.org/wiki/File:Heilbad_Heiligenstadt_Denkmalensemble_Marktplatz_8.jpg"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Eichsfeld in Thüringen im Leinetal. Urkundlich 973 erwähnt, Stadtrecht um 1227 durch den Mainzer Erzbischof. Historisches Eichsfeldzentrum mit katholischer Tradition, Altstadt, Wilhelmstraße und drei gotischen Kirchen. St. Marien mit zwei Türmen, Ursprünge im 12. Jahrhundert, Wiederaufbau nach Stadtbrand 1333 bis etwa 1420; Wandmalereien von 1506, heutige Gestalt mit barocken Umbauten. Ehemaliges Jesuitenkolleg beherbergt Eichsfeldmuseum. Mainzer Haus ist Literaturmuseum Theodor Storm, der acht Jahre als Kreisrichter in Heiligenstadt arbeitete. Erstes Kneippbad 1929, Heilbad-Titel 1950. Kurpark, Vitalpark und Wanderlandschaft im Naturpark Eichsfeld-Hainich-Werratal. Karte Zentrum 51.3789,10.1378 zoom 16. Hero photo Marktplatz ensemble, Commons file NoRud, presumed CC BY-SA 4.0; verify file license before deployment. Sources Thüringen tourism, Eichsfeld tourism, local museum and Commons.",
+      "created_from": "SEO_SEQUENCE item 2130; seven-language city landing page"
     }
   ],
   "version": 1517
