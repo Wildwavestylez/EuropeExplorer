@@ -1,5 +1,5 @@
 {
-  "registry_version": 1502,
+  "registry_version": 1503,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -76158,6 +76158,49 @@
         "https://commons.wikimedia.org/wiki/File:Gracht_in_the_centre_of_watertown_Nordhorn.jpg"
       ],
       "editorial_notes": "Kreisstadt der Grafschaft Bentheim nahe niederländischer Grenze. Wasserstadt an der Vechte mit Innenstadtinsel, Kanälen und Vechtesee. Stadtgründungsrechte 1379; Vechteschifffahrt als historischer Erwerbszweig, Textilindustrie ab 1839, Aufstieg zum deutschen Textilzentrum im 20. Jahrhundert (NINO, Povel, Rawe; um 1960 ca. 12.000 Beschäftigte). Heute Textilmuseen im Povelturm/NINO-Hochbau, Bootstouren, Tierpark und kunstwegen-Skulpturenroute. Hero-Foto Gracht im Zentrum der Wasserstadt; Commons-Dateiseite und CC BY-SA 3.0 prüfen. Quellen: Stadtmuseum Nordhorn, Grafschaft Bentheim Tourismus, VVV Nordhorn, Wikimedia Commons."
+    },
+    {
+      "id": "de-bad-bentheim",
+      "name": "Bad Bentheim",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-bentheim",
+      "source_file": "seo-pages/places/germany/bad-bentheim.js",
+      "coordinates": {
+        "lat": 52.3025,
+        "lon": 7.157
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Bentheim",
+        "de": "Bad Bentheim",
+        "en": "Bad Bentheim",
+        "es": "Bad Bentheim",
+        "fr": "Bad Bentheim",
+        "it": "Bad Bentheim",
+        "nl": "Bad Bentheim"
+      },
+      "aliases": [
+        "Bad Bentheim",
+        "Bentheim",
+        "Bad Bentheim, Niedersachsen, Deutschland"
+      ],
+      "editorial_notes": "Historické lázeňské město v Dolním Sasku pod hradem Bentheim, doloženým kolem roku 1050; významná středověká výšinná pevnost na pískovcovém návrší a tradice solných pramenů."
     }
   ],
   "version": 1503
