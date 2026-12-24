@@ -1,5 +1,5 @@
 {
-  "registry_version": 1465,
+  "registry_version": 1466,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -72096,6 +72096,57 @@
         "https://commons.wikimedia.org/wiki/File:Kaiserpalais_Kurpark_Bad_Oeynhausen.jpg"
       ],
       "editorial_notes": "Mladší lázeňské město v Kreis Minden-Lübbecke, identity formed by warm thermal saline spring found by Carl von Oeynhausen in 1839; official spa season from 1845 and town naming in 1848. Kurpark is city green center, laid out 1851–1853 according to Peter Joseph Lenné, about 26 hectares. Key architectural landmarks: Kaiserpalais (former Kurhaus), Wandelhalle (1926), Badehaus I and II, Theater im Park; Jordansprudel and thermal spa heritage. Map representative point at Kaiserpalais/Kurpark 52.19945,8.79622 zoom 16. Hero photo Kaiserpalais Kurpark Bad Oeynhausen.jpg, author Aeggy, Wikimedia Commons CC BY-SA 4.0. Sources: Staatsbad Bad Oeynhausen history and Kurpark official pages, Ostwestfalen NRW regional destination overview, Commons photo file page."
+    },
+    {
+      "id": "de-paderborn",
+      "name": "Paderborn",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/paderborn",
+      "source_file": "seo-pages/places/germany/paderborn.js",
+      "coordinates": {
+        "lat": 51.7189,
+        "lon": 8.7575
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Paderborn",
+        "de": "Paderborn",
+        "en": "Paderborn",
+        "es": "Paderborn",
+        "fr": "Paderborn",
+        "it": "Paderborn",
+        "nl": "Paderborn"
+      },
+      "aliases": [
+        "Paderborn",
+        "Paderborn, North Rhine-Westphalia",
+        "Paderborn, Germany"
+      ],
+      "sources": [
+        "https://www.paderborn.de/microsite/welcome/tourism-culture/history.php",
+        "https://www.paderborn.de/tourismus-kultur/sehenswuerdigkeiten/Sehenswuerdigkeiten_in_PB.php",
+        "https://www.paderborner-land.de/en/paderborner-land/discover/overview/places/paderborn",
+        "https://pader-europe.eu/en/",
+        "https://commons.wikimedia.org/wiki/File:Dom_Paderborn.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Kreis Paderborn a historické univerzitní a biskupské město v Ostwestfalen-Lippe. Písemně doloženo roku 777 při říšském sněmu Karla Velikého; setkání Karla Velikého a papeže Lva III. roku 799, založení biskupství. Dóm sv. Marie, sv. Liboria a sv. Kiliana, císařská falc (Kaiserpfalz) a archeologické zbytky karolinského paláce. Historické centrum s více než 20 památkovými budovami, renesanční radnicí, Adam-und-Eva-Haus a slavným Drei-Hasen-Fenster v dómském ambitu. Pader pramení v centru z více než 200 pramenů, délka cca 4,6 km, nejkratší řeka Německa; evropské dědictví Pader a městské říční kulturní krajiny. Mapový bod 51.7189,8.7575 u dómu / historického centra, zoom 16. Hero fotografie Dom Paderborn.jpg, autor Motivsuche60, Wikimedia Commons CC BY-SA 4.0. Zdroje: Stadt Paderborn, Paderborner Land, Pader Europe, Wikimedia Commons.",
+      "editorial_summary": "Paderborn, first recorded in 777 and shaped by Charlemagne’s meeting with Pope Leo III, combines a cathedral and imperial palace with a compact historic centre and the remarkable Pader springs—more than 200 sources feeding Germany’s shortest river."
     }
   ],
   "version": 1446
