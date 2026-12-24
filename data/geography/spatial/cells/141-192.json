@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-delitzsch",
+      "name": "Delitzsch",
+      "route": "/places/germany/delitzsch",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.525,
+        "lon": 12.339
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Delitzsch",
+        "de": "Delitzsch",
+        "en": "Delitzsch",
+        "es": "Delitzsch",
+        "fr": "Delitzsch",
+        "it": "Delitzsch",
+        "nl": "Delitzsch"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-grimma",
       "name": "Grimma",
       "route": "/places/germany/grimma",
