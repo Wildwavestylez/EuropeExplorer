@@ -1,26 +1,5 @@
 {
-  "r
-    {
-      "id": "de-freital",
-      "name": "Freital",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/freital",
-      "source_file": "seo-pages/places/germany/freital.js",
-      "coordinates": { "lat": 51.0029, "lon": 13.6690 },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
-      "localized_names": { "cs": "Freital", "de": "Freital", "en": "Freital", "es": "Freital", "fr": "Freital", "it": "Freital", "nl": "Freital" },
-      "aliases": ["Freital, Saxony, Germany", "Freital im Weißeritztal"],
-      "sources": ["https://www.freital.de/", "https://commons.wikimedia.org/wiki/File:Freital-Burgk.jpg", "https://www.freital.de/media/custom/3303_6474_1.PDF"],
-      "editorial_notes": "Große Kreisstadt im Landkreis Sächsische Schweiz-Osterzgebirge; Industrie- und Bergbaugeschichte im Weißeritztal, Schloss Burgk, Windberg und Nähe zu Dresden."
-    },egistry_version": 1516,
+  "registry_version": 1517,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-24",
   "supported_languages": [
@@ -77521,6 +77500,53 @@
         "https://commons.wikimedia.org/wiki/Category:Pirna"
       ],
       "editorial_notes": "Kreisstadt Landkreis Sächsische Schweiz-Osterzgebirge, historické obchodní město na Labi mezi Drážďany a Saským Švýcarskem. Renesanční tržiště s radnicí a měšťanskými domy, kostel sv. Marie; město zachytil Canaletto v 18. století. Pirna je tradiční vstupní branou do skalní krajiny Saského Švýcarska. Mapový bod historického centra: 50.9625,13.9408, zoom 16. Hero fotografie: Wikimedia Commons Pirna category; před publikací ověřit konkrétní obrazový soubor, autora a licenci."
+    },
+    {
+      "id": "de-freital",
+      "name": "Freital",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/freital",
+      "source_file": "seo-pages/places/germany/freital.js",
+      "coordinates": {
+        "lat": 51.0029,
+        "lon": 13.669
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Freital",
+        "de": "Freital",
+        "en": "Freital",
+        "es": "Freital",
+        "fr": "Freital",
+        "it": "Freital",
+        "nl": "Freital"
+      },
+      "aliases": [
+        "Freital, Saxony, Germany",
+        "Freital im Weißeritztal"
+      ],
+      "sources": [
+        "https://www.freital.de/",
+        "https://commons.wikimedia.org/wiki/File:Freital-Burgk.jpg",
+        "https://www.freital.de/media/custom/3303_6474_1.PDF"
+      ],
+      "editorial_notes": "Große Kreisstadt im Landkreis Sächsische Schweiz-Osterzgebirge; Industrie- und Bergbaugeschichte im Weißeritztal, Schloss Burgk, Windberg und Nähe zu Dresden."
     }
   ],
   "version": 1514
