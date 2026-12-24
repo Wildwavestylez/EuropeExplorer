@@ -798,7 +798,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/neustadt-an-der-weinstrasse.js', slug: '/places/germany/neustadt-an-der-weinstrasse', name: 'Neustadt an der Weinstraße', lat: '49.353756', lon: '8.136163', mapLat: '49.353756', mapLon: '8.136163', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/alzey.js', slug: '/places/germany/alzey', name: 'Alzey', lat: '49.7461', lon: '8.1152', mapLat: '49.7461', mapLon: '8.1152', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/bottrop.js', slug: '/places/germany/bottrop', name: 'Bottrop', lat: '51.5270', lon: '6.9600', mapLat: '51.5270', mapLon: '6.9600', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
-  { file: 'germany/helmstedt.js', slug: '/places/germany/helmstedt', name: 'Helmstedt', lat: '52.22929', lon: '11.00862', mapLat: '52.22929', mapLon: '11.00862', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },\n  { file: 'germany/koenigslutter-am-elm.js', slug: '/places/germany/koenigslutter-am-elm', name: 'Königslutter am Elm', lat: '52.2517', lon: '10.8168', mapLat: '52.2517', mapLon: '10.8168', entityType: 'City', storyMinLength: 700, storyMaxLength: 1200 },
+  { file: 'germany/helmstedt.js', slug: '/places/germany/helmstedt', name: 'Helmstedt', lat: '52.22929', lon: '11.00862', mapLat: '52.22929', mapLon: '11.00862', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/koenigslutter-am-elm.js', slug: '/places/germany/koenigslutter-am-elm', name: 'Königslutter am Elm', lat: '52.2517', lon: '10.8168', mapLat: '52.2517', mapLon: '10.8168', entityType: 'City', storyMinLength: 700, storyMaxLength: 1200 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
