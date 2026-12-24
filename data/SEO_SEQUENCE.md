@@ -2042,7 +2042,7 @@ První společně potvrzené destinace v pořadí výroby:
 2033. Nienburg/Weser — HOTOVO
 2034. Rehburg-Loccum — HOTOVO
 2035. Stadthagen – Kreisstadt Landkreis Schaumburg, historické rezidenční město s renesančním zámkem, hrázděným starým centrem, tržištěm a tradicí Schaumburg-Lippe — HOTOVO
-2036. Rinteln – největší město Landkreis Schaumburg, malebné historické město na Weseru s hrázděným centrem, městskými hradbami a přístupem do Weserberglandu
+2036. Rinteln — HOTOVO
 2037. Gifhorn – Kreisstadt Landkreis Gifhorn, historické správní centrum na soutoku řek Ise a Aller s hrázděným starým městem, vodním zámkem a muzeem větrných mlýnů
 2038. Wittingen – jedno z největších měst Landkreis Gifhorn, historické městečko v jižní Heide s kostelem sv. Štěpána, tradičním centrem a venkovskou krajinou
 2039. Goslar – Kreisstadt Landkreis Goslar, historické císařské město UNESCO na úpatí Harzu s císařským palácem, hrázděným centrem, doly Rammelsberg a středověkým dědictvím
