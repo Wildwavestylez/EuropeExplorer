@@ -45,3 +45,25 @@ export function resolveStaticSeoTargets(registry, regionRegistry, root = process
 
   return targets
 }
+
+/**
+ * Canonicalize legacy regional guide links using the routes in regions.json.
+ * Regional guides are mounted under their country route; historical aliases
+ * such as /places/thuringia or /places/bavaria must never ship as dead links.
+ */
+export function normalizeRegionalGuideLinks(html, regionRegistry, lang) {
+  let output = html
+  for (const region of regionRegistry?.regions || []) {
+    if (!region.route || !Array.isArray(region.route_aliases)) continue
+    for (const alias of region.route_aliases) {
+      const legacyRoutes = ['/places/' + alias, '/places/germany/' + alias]
+      for (const legacyRoute of legacyRoutes) {
+        if (legacyRoute === region.route) continue
+        const legacyHref = '/' + lang + legacyRoute
+        output = output.split('href="' + legacyHref + '"').join('href="/' + lang + region.route + '"')
+        output = output.split("href='" + legacyHref + "'").join("href='/" + lang + region.route + "'")
+      }
+    }
+  }
+  return output
+}
