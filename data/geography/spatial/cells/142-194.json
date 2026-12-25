@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-seelow",
+      "name": "Seelow",
+      "route": "/places/germany/seelow",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.5332,
+        "lon": 14.383
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seelow",
+        "de": "Seelow",
+        "en": "Seelow",
+        "es": "Seelow",
+        "fr": "Seelow",
+        "it": "Seelow",
+        "nl": "Seelow"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
