@@ -9,7 +9,7 @@ const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url
 const PAGE = { file:'austria/innsbruck.js', slug:'/places/austria/innsbruck', name:'Innsbruck', lat:'47.2692', lon:'11.4041', mapLat:'47.2692', mapLon:'11.4041' }
 
 function storyText(html) {
- const m=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/)
+ const m=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
  assert.ok(m,'Innsbruck story rendered')
  return m[1].replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')
 }
