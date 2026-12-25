@@ -2234,7 +2234,7 @@ První společně potvrzené destinace v pořadí výroby:
 2221. Jüterbog – významné město Landkreis Teltow-Fläming s mimořádně zachovalým středověkým centrem, městskými branami a cihlovou gotikou — HOTOVO
 2222. Prenzlau – Kreisstadt Landkreis Uckermark, historické město u jezera Unteruckersee s gotickými kostely, hradbami a kulturním dědictvím severovýchodního Braniborska — HOTOVO
 2223. Schwedt/Oder – významné město Landkreis Uckermark na Odře s průmyslovou historií, zámkem, divadlem a blízkostí národního parku Dolní Odra — HOTOVO
-2224. Brandenburg an der Havel – samostatné město (kreisfreie Stadt) s historickými ostrovními centry, dómem, kostely a vodní krajinou Havoly
+2224. Brandenburg an der Havel – samostatné město (kreisfreie Stadt) s historickými ostrovními centry, dómem, kostely a vodní krajinou Havoly — HOTOVO
 2225. Cottbus – samostatné město (kreisfreie Stadt) v Dolní Lužici, kulturní centrum s Branitzským parkem, divadlem a lužickosrbským dědictvím
 2226. Frankfurt (Oder) – samostatné město (kreisfreie Stadt) na Odře s historickým centrem, univerzitní tradicí a přeshraničním spojením s polským Słubice
 2227. Potsdam – samostatné město (kreisfreie Stadt) a hlavní město Braniborska, kulturní metropole s paláci a parky UNESCO, Sanssouci, historickými čtvrtěmi a jezery
