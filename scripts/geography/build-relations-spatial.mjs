@@ -82,16 +82,24 @@ export async function buildRelationsFromSpatialShards({
     });
 
     const locales = {};
-    for (const [locale, destinations] of Object.entries(result.locales)) {
-      if (destinations.length) locales[locale] = destinations;
+    for (const locale of source.supported_languages) {
+      const destinations = result.locales[locale] || [];
+      if (destinations.length !== 8) {
+        throw new Error('Global Nearest Eight must have exactly 8 destinations for every active source and locale: ' + source.id + ' [' + locale + '] got ' + destinations.length);
+      }
+      locales[locale] = destinations;
     }
-    if (Object.keys(locales).length) relations[source.id] = locales;
+    relations[source.id] = locales;
 
     diagnostics.loaded_cell_count += result.diagnostics.loaded_cell_count;
     diagnostics.loaded_destination_count += result.diagnostics.loaded_destination_count;
   }
 
   diagnostics.unique_cell_file_count = cellCache.size;
+  if (Object.keys(relations).length !== active.length) {
+    throw new Error('Global Nearest Eight generation must cover every active global destination: expected ' + active.length + ', got ' + Object.keys(relations).length);
+  }
+
 
   return {
     output: {
