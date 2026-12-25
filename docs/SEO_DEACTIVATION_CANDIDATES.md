@@ -178,3 +178,296 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Lutzmannsburg
 - Lockenhaus
 - Kirchschlag in der Buckligen Welt
+
+
+## Rakousko – doplnění podle SEO_SEQUENCE (mimo okresní města)
+
+Položky jsou převzaté z `data/SEO_SEQUENCE.md`; číslo v hranaté závorce odkazuje na původní pořadník. Okresní města a regionální rozcestníky jsou vynechány. Již existující kandidáti nejsou znovu opakováni. Městské podstránky Vídně a Salzburgu jsou zahrnuté.
+
+- [SEO 242] Vídeňská státní opera
+- [SEO 243] Uměleckohistorické muzeum (Kunsthistorisches Museum)
+- [SEO 244] Albertina
+- [SEO 245] Vídeňský Prater a obří ruské kolo
+- [SEO 246] Španělská dvorní jezdecká škola
+- [SEO 247] MuseumsQuartier
+- [SEO 248] Karlskirche (Kostel sv. Karla Boromejského)
+- [SEO 249] Hundertwasserhaus
+- [SEO 250] Musikverein
+- [SEO 251] Vídeňská radnice (Rathaus)
+- [SEO 273] Waidhofen an der Ybbs
+- [SEO 274] Haag
+- [SEO 275] St. Valentin
+- [SEO 276] Bazilika Sonntagberg
+- [SEO 277] Bad Vöslau
+- [SEO 283] Schwechat
+- [SEO 293] Zámek Eckartsau
+- [SEO 294] Heidenreichstein
+- [SEO 295] Litschau
+- [SEO 296] Schrems
+- [SEO 297] Weitra
+- [SEO 298] Retz
+- [SEO 299] Hardegg
+- [SEO 300] Pulkau
+- [SEO 301] Eggenburg
+- [SEO 302] Drosendorf-Zissersdorf
+- [SEO 304] Gars am Kamp
+- [SEO 305] Stockerau
+- [SEO 307] Leobendorf – Burg Kreuzenstein
+- [SEO 308] Dürnstein
+- [SEO 309] Weißenkirchen in der Wachau
+- [SEO 312] Wachau – kulturní krajina UNESCO
+- [SEO 313] Stift Göttweig
+- [SEO 314] Schloss Grafenegg
+- [SEO 315] Hainfeld
+- [SEO 317] Annaberg
+- [SEO 318] Mitterbach am Erlaufsee
+- [SEO 319] Zisterzienserstift Lilienfeld
+- [SEO 320] Ötschergräben
+- [SEO 321] Falkenschlucht
+- [SEO 322] Erlaufsee
+- [SEO 324] Ybbs an der Donau
+- [SEO 327] Laa an der Thaya
+- [SEO 338] Gaming
+- [SEO 339] Lunz am See
+- [SEO 342] Klosterneuburg
+- [SEO 343] Raabs an der Thaya
+- [SEO 344] Groß-Siegharts
+- [SEO 349] Bad Schönau
+- [SEO 352] Groß Gerungs
+- [SEO 353] Burg Rappottenstein
+- [SEO 362] Rust
+- [SEO 369] Stegersbach
+- [SEO 376] Bad Tatzmannsdorf
+- [SEO 377] Pinkafeld
+- [SEO 378] Stadtschlaining
+- [SEO 391] Aflenz
+- [SEO 392] Kapfenberg
+- [SEO 394] Mürzzuschlag
+- [SEO 395] Frohnleiten
+- [SEO 396] Bad Blumau
+- [SEO 397] Bad Loipersdorf
+- [SEO 398] Bad Waltersdorf
+- [SEO 399] Friedberg
+- [SEO 400] Fürstenfeld
+- [SEO 401] Pöllau
+- [SEO 402] Stubenberg am See
+- [SEO 404] Stainz
+- [SEO 405] Eibiswald
+- [SEO 406] Bad Schwanberg
+- [SEO 407] Groß Sankt Florian
+- [SEO 408] Knittelfeld
+- [SEO 409] Spielberg
+- [SEO 410] Zeltweg
+- [SEO 411] Seckau
+- [SEO 412] Red Bull Ring
+- [SEO 413] Bad Radkersburg
+- [SEO 414] Fehring
+- [SEO 415] Mureck
+- [SEO 416] Bad Gleichenberg
+- [SEO 417] Straden
+- [SEO 418] Burg Riegersburg
+- [SEO 419] Köflach
+- [SEO 420] Bärnbach
+- [SEO 421] Ligist
+- [SEO 422] Maria Lankowitz
+- [SEO 423] Gleisdorf
+- [SEO 425] Sankt Ruprecht an der Raab
+- [SEO 426] Katerloch a Grasslhöhle – společná destinace
+- [SEO 436] Ossiacher See a Stift Ossiach – společná destinace
+- [SEO 437] Turracher Höhe
+- [SEO 438] Hochrindl
+- [SEO 439] Nassfeld
+- [SEO 440] Lesachtal
+- [SEO 441] Garnitzenklamm
+- [SEO 442] Mauthner Klamm
+- [SEO 443] Kötschach-Mauthen
+- [SEO 444] Geopark Karnische Alpen
+- [SEO 445] Pyramidenkogel
+- [SEO 446] Tscheppaschlucht
+- [SEO 447] Maria Wörth
+- [SEO 448] Bodental a Meerauge – společná destinace
+- [SEO 449] Maria Saal – poutní areál a katedrála
+- [SEO 450] Ferlach
+- [SEO 451] Wörthersee – korutanské jezero a jeho letoviska
+- [SEO 452] Friesach
+- [SEO 453] Althofen
+- [SEO 454] Burg Hochosterwitz
+- [SEO 455] Dom zu Gurk
+- [SEO 456] Millstätter See a Stift Millstatt – společná destinace
+- [SEO 457] Weißensee
+- [SEO 458] Bad Kleinkirchheim
+- [SEO 459] Gmünd in Kärnten
+- [SEO 460] Malta Hochalmstraße a Kölnbreinsperre – společná destinace
+- [SEO 461] Raggaschlucht
+- [SEO 462] Groppensteinschlucht
+- [SEO 463] Heiligenblut am Großglockner
+- [SEO 464] Faaker See
+- [SEO 465] Gerlitzen Alpe
+- [SEO 466] Naturpark Dobratsch a Villacher Alpenstraße – společná destinace
+- [SEO 467] Dreiländereck – trojmezí Rakousko–Slovinsko–Itálie
+- [SEO 468] Terra Mystica a Terra Montana – společná destinace
+- [SEO 469] Bunkermuseum Wurzenpass
+- [SEO 470] Rosegg – zámek, Tierpark a labyrint
+- [SEO 471] Bleiburg
+- [SEO 472] Eberndorf
+- [SEO 473] Bad Eisenkappel (Eisenkappel-Vellach)
+- [SEO 474] Feistritz ob Bleiburg
+- [SEO 475] Griffen – městečko, hrad a krápníková jeskyně
+- [SEO 476] Bad St. Leonhard im Lavanttal
+- [SEO 477] St. Andrä im Lavanttal
+- [SEO 478] St. Paul im Lavanttal – včetně kláštera Stift St. Paul
+- [SEO 479] Lavamünd
+- [SEO 480] Koralpe
+- [SEO 481] Klippitztörl
+- [SEO 482] Saualpe
+- [SEO 498] Altheim
+- [SEO 499] Mattighofen
+- [SEO 500] Doppelkirche Haigermoos
+- [SEO 501] Aschach an der Donau
+- [SEO 502] Schlögener Schlinge
+- [SEO 503] Schloss Hartheim
+- [SEO 504] Pregarten
+- [SEO 505] Bad Zell
+- [SEO 506] Bad Ischl
+- [SEO 507] Laakirchen
+- [SEO 508] Hallstatt
+- [SEO 509] Bad Goisern am Hallstättersee
+- [SEO 510] Ebensee am Traunsee
+- [SEO 511] St. Wolfgang im Salzkammergut
+- [SEO 512] Traunkirchen
+- [SEO 513] Dachstein Krippenstein
+- [SEO 514] Gosauseen a Gosaukamm – společná destinace
+- [SEO 515] Almtal – Almsee a Cumberland Wildpark
+- [SEO 516] Peuerbach
+- [SEO 517] Bad Schallerbach
+- [SEO 518] Haag am Hausruck – včetně Luisenhöhe a Schloss Starhemberg
+- [SEO 519] Schloss Aistersheim
+- [SEO 520] Kremsmünster – včetně Stift Kremsmünster
+- [SEO 521] Windischgarsten
+- [SEO 522] Stift Schlierbach
+- [SEO 523] Nationalpark Kalkalpen
+- [SEO 524] Spital am Pyhrn
+- [SEO 525] Enns
+- [SEO 526] Ansfelden – včetně odkazu na Antona Brucknera
+- [SEO 527] Leonding
+- [SEO 528] Traun
+- [SEO 529] St. Florian – včetně Stift St. Florian, Schloss Hohenbrunn a Sumerauerhof
+- [SEO 530] Wilhering – včetně Stift Wilhering
+- [SEO 531] Grein – historické město, Greinburg a Stadttheater
+- [SEO 532] Mauthausen – město a jeho historické centrum
+- [SEO 533] Mauthausen Memorial – samostatná pamětní a vzdělávací destinace
+- [SEO 534] Burg Clam – včetně Klamschlucht
+- [SEO 535] Bad Kreuzen – městečko, Burg Kreuzen a Wolfsschlucht
+- [SEO 536] Obernberg am Inn
+- [SEO 537] Aurolzmünster – včetně Schloss Aurolzmünster
+- [SEO 538] Stift Reichersberg
+- [SEO 539] Haslach an der Mühl – včetně textilní tradice a muzeí
+- [SEO 540] Aigen-Schlägl – včetně Stift Schlägl
+- [SEO 541] Ulrichsberg
+- [SEO 542] Schwarzenberský plavební kanál
+- [SEO 543] Engelhartszell – včetně Stift Engelszell a Mini-Donau
+- [SEO 544] Andorf – včetně Innviertler Freilichtmuseum Brunnbauerhof
+- [SEO 545] Römerburgus Oberranna – UNESCO Donaulimes
+- [SEO 546] Bad Hall – lázeňské město
+- [SEO 547] Weyer – historické městečko
+- [SEO 548] Losenstein – městečko a hrad
+- [SEO 549] Garsten – bývalý klášter a barokní kostel
+- [SEO 550] Bad Leonfelden – historické lázeňské město
+- [SEO 551] Gallneukirchen
+- [SEO 552] Steyregg – historické město včetně Schloss Steyregg
+- [SEO 553] Ottensheim – historické dunajské městečko
+- [SEO 554] Pesenbachtal a Kerzenstein – společná přírodní destinace
+- [SEO 555] Schwanenstadt
+- [SEO 556] Attnang-Puchheim
+- [SEO 557] Mondsee – historické městečko včetně baziliky sv. Michaela, bývalého kláštera a muzeí
+- [SEO 558] St. Georgen im Attergau
+- [SEO 559] Frankenmarkt
+- [SEO 560] Vöcklamarkt
+- [SEO 561] Attersee – jezero a kulturní krajina Attergau
+- [SEO 562] Mondsee – jezero a jeho přírodní krajina
+- [SEO 563] Marchtrenk
+- [SEO 564] Stadl-Paura – včetně Dreifaltigkeitskirche a tradice solné plavby
+- [SEO 565] Lambach – včetně Stift Lambach a románských fresek
+- [SEO 566] Wildon – historické městečko a hradní zřícenina
+- [SEO 567] Ehrenhausen an der Weinstraße – historické centrum a mauzoleum Eggenbergů
+- [SEO 568] Gamlitz – historické vinařské městečko
+- [SEO 569] Leutschach an der Weinstraße – historické centrum jižního Štýrska
+- [SEO 570] Flavia Solva – římské město u Wagna
+- [SEO 571] Frauenberg bei Leibnitz – keltské a římské archeologické dědictví
+- [SEO 572] Eisenerz – historické hornické město pod Erzbergem
+- [SEO 573] Trofaiach – historické město na Štýrské železné cestě
+- [SEO 574] Vordernberg – historické hornické městečko včetně Radwerk IV
+- [SEO 575] Radmer – horské údolí a poutní kostel sv. Antonína
+- [SEO 576] Schladming – historické horské město
+- [SEO 577] Bad Aussee – historické centrum Ausseerlandu
+- [SEO 578] Rottenmann – historické město se středověkým centrem
+- [SEO 579] Trieben – město v Paltentalu
+- [SEO 580] Admont – včetně benediktinského kláštera a knihovny
+- [SEO 581] Gröbming – historické tržní městečko
+- [SEO 582] Nationalpark Gesäuse
+- [SEO 583] Grundlsee – jezero a okolní přírodní krajina
+- [SEO 584] Ramsau am Dachstein – horská kulturní krajina a jižní stěna Dachsteinu
+- [SEO 587] Festung Hohensalzburg – samostatná podstránka Salzburgu
+- [SEO 588] Schloss Hellbrunn – samostatná podstránka Salzburgu
+- [SEO 589] Schloss Mirabell a Mirabellgarten – samostatná podstránka Salzburgu
+- [SEO 590] Salzburger Dom – samostatná podstránka Salzburgu
+- [SEO 596] Golling an der Salzach – historické městečko včetně Burg Golling a muzea
+- [SEO 597] Abtenau – historické městečko a kostel sv. Blažeje
+- [SEO 598] St. Gilgen am Wolfgangsee – historické centrum, Mozartova rodina a poutní kostel
+- [SEO 599] Oberndorf bei Salzburg – místo vzniku koledy Tichá noc
+- [SEO 600] Benediktinerabtei Michaelbeuern – benediktinský klášter
+- [SEO 601] Salzburger Freilichtmuseum – Großgmain
+- [SEO 602] Untersberg – horský masiv a krasová krajina
+- [SEO 603] Fuschlsee – jezero a okolní přírodní krajina
+- [SEO 604] Mattsee a Obertrumer See – společná jezerní krajina
+- [SEO 605] Schloss Anif – historický vodní zámek
+- [SEO 606] Radstadt – historické město se středověkým opevněním
+- [SEO 607] Bischofshofen – historické město, kostel sv. Maxmiliána a archeologické dědictví
+- [SEO 608] Werfen – historické městečko včetně pevnosti Hohenwerfen
+- [SEO 609] Eisriesenwelt Werfen – rozsáhlá ledová jeskyně
+- [SEO 610] Mauterndorf – historické městečko včetně Burg Mauterndorf
+- [SEO 611] Mariapfarr – poutní bazilika a kulturní dědictví Josepha Mohra
+- [SEO 612] Ramingstein – historické hornické městečko včetně Burg Finstergrün
+- [SEO 613] Schloss Moosham – historický hradní komplex u Unternbergu
+- [SEO 614] Saalfelden am Steinernen Meer – historické město včetně Schloss Ritzen a regionálního muzea
+- [SEO 615] Mittersill – historické městečko včetně Felberturm a Nationalparkzentrum Hohe Tauern
+- [SEO 616] Krimmler Wasserfälle a Krimmler Achental – společná přírodní destinace
+- [SEO 617] Hochgebirgsstauseen Kaprun – vysokohorské přehrady Mooserboden a Wasserfallboden
+- [SEO 618] Maria Alm am Steinernen Meer – horská obec a poutní kostel
+- [SEO 619] Kaprun – horské a lyžařské středisko včetně Burg Kaprun, Kitzsteinhorn a Maiskogel
+- [SEO 629] Stift Stams – cisterciácký klášter s barokním kostelem a císařskou kryptou
+- [SEO 630] Sölden – alpské a lyžařské středisko v Ötztalu
+- [SEO 631] Stuibenfall a Umhausen – vodopád a okolní přírodní krajina
+- [SEO 632] Pitztal a Pitztaler Gletscher – společná vysokohorská destinace
+- [SEO 633] Oetz a Piburger See – historická obec a horské jezero
+- [SEO 634] Nassereith – historická obec, poutní kostel Dormitz a tradice Schellerlaufen
+- [SEO 635] Hall in Tirol – historické město včetně Burg Hasegg, Münzerturm a kostela sv. Mikuláše
+- [SEO 636] Seefeld in Tirol – historické horské a poutní středisko včetně Seekirchl a kostela sv. Oswalda
+- [SEO 637] Stubaital – společná horská kulturní krajina včetně Neustiftu a Stubaiského ledovce
+- [SEO 638] Wallfahrtskloster Maria Waldrast – historický poutní klášter pod Serles
+- [SEO 639] Schloss Friedberg – historický hrad u Volders
+- [SEO 640] St. Johann in Tirol – historické tržní město s děkanským kostelem Maria Himmelfahrt
+- [SEO 641] Hopfgarten im Brixental – historické tržní městečko s barokním kostelem sv. Jakuba a sv. Leonarda
+- [SEO 642] Brixen im Thale – historické tržní městečko v údolí Brixental
+- [SEO 643] Rattenberg – historické nejmenší město Rakouska, hradní zřícenina, augustiniánský klášter a sklářská tradice
+- [SEO 644] Alpbach – historická horská obec s tradiční tyrolskou architekturou a kulturní krajinou
+- [SEO 645] Brixlegg – historické hornické městečko s dědictvím těžby mědi a stříbra
+- [SEO 646] Mariastein – poutní areál s opevněnou věží a historickými kaplemi
+- [SEO 647] Kaisertal a Kaisergebirge – alpská horská krajina s vápencovými masivy, vysokohorskými loukami, horskými chatami a údolím Kaisertal
+- [SEO 648] Altfinstermünz – středověká hraniční pevnost a historický přechod přes řeku Inn
+- [SEO 649] Nauders – horská obec u Reschenpassu včetně hradu Schloss Naudersberg
+- [SEO 650] St. Anton am Arlberg – alpské horské středisko s historií lyžování a muzeem Arlberg
+- [SEO 651] Kaunertal a Gepatschferner – vysokohorské údolí, ledovec, přehrada Gepatsch a okolní alpské štíty
+- [SEO 652] Paznauntal a Ischgl – společná alpská destinace údolí Paznaun, horských obcí a vysokohorské krajiny
+- [SEO 653] Matrei in Osttirol – historické městečko pod Vysokými Taurami včetně farního kostela sv. Albana a Schloss Weißenstein
+- [SEO 660] Kalser Tal a Großglockner – vysokohorská alpská krajina pod nejvyšší horou Rakouska
+- [SEO 664] Burgenwelt Ehrenberg – středověký hradní komplex s pevnostmi, opevněním a historickou celní stanicí
+- [SEO 671] Mayrhofen – horské město v srdci Zillertalu
+- [SEO 674] Schloss Tratzberg – renesanční zámek mezi Jenbachem a Stans
+- [SEO 676] Achensee – alpské jezero a okolní horská sídla
+- [SEO 677] Zillertal a Zillertalské Alpy – vysokohorské údolí, ledovce, třítisícové vrcholy a horská jezera
+- [SEO 686] Lech am Arlberg – historická horská obec a kulturní krajina Arlbergu
+- [SEO 687] Großes Walsertal – biosférická rezervace UNESCO a horská kulturní krajina
+- [SEO 688] Lünersee a pohoří Rätikon – vysokohorské jezero a okolní horský masiv
+- [SEO 691] Montafon – historická horská kulturní krajina a sídla v údolí
+- [SEO 693] Silvretta a Silvretta-Stausee – vysokohorská krajina a přehradní jezero
