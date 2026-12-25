@@ -81743,7 +81743,70 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
       }
+    },
+    {
+      "id": "de-beeskow",
+      "name": "Beeskow",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/beeskow",
+      "source_file": "seo-pages/places/germany/beeskow.js",
+      "coordinates": {
+        "lat": 52.1706,
+        "lon": 14.252
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Beeskow",
+        "de": "Beeskow",
+        "en": "Beeskow",
+        "es": "Beeskow",
+        "fr": "Beeskow",
+        "it": "Beeskow",
+        "nl": "Beeskow"
+      },
+      "aliases": [
+        "Beeskow",
+        "Beeskow an der Spree",
+        "Beeskow Brandenburg",
+        "Beeskow Germany"
+      ],
+      "sources": [
+        "https://www.beeskow.de/beeskow-erleben/sehenswertes/historischer-stadtkern/",
+        "https://www.seenland-oderspree.de/en/orte/beeskow",
+        "https://www.seenland-oderspree.de/en/poi/burg-beeskow",
+        "https://commons.wikimedia.org/wiki/File:Burg_Beeskow_2020_12.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Oder-Spree ve východním Braniborsku na Sprévě, poprvé písemně zmíněná ve 13. století. Historické centrum obklopují na třech stranách z velké části obnovené městské hradby s věžemi; čtvrtou stranu tvoří řeka. Dominantou je cihlový kostel St. Marien, jehož současná stavba začala kolem 1370–1380. Burg Beeskow, středověký vodní hrad doložený 1316, je dnes kulturním a vzdělávacím centrem s koncerty, výstavami a festivaly; z 30m bergfriedu je výhled na město a Sprévu. Další zajímavosti: Ältestes Haus v Kirchgasse a historická rybářská čtvrť Fischerkietz. Mapový bod hrad/centrum 52.1706,14.2520, zoom 16. Hero fotografie Burg Beeskow 2020 12.jpg, Sebastian Wallroth, Wikimedia Commons, CC BY 4.0. Zdroje: Stadt Beeskow, Seenland Oder-Spree a Wikimedia Commons.",
+      "official_sources": [
+        "https://www.beeskow.de/beeskow-erleben/sehenswertes/historischer-stadtkern/",
+        "https://www.seenland-oderspree.de/en/orte/beeskow",
+        "https://www.seenland-oderspree.de/en/poi/burg-beeskow",
+        "https://commons.wikimedia.org/wiki/File:Burg_Beeskow_2020_12.jpg"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Burg_Beeskow_2020_12.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Burg_Beeskow_2020_12.jpg",
+        "author": "Sebastian Wallroth",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
     }
   ],
-  "version": 1530
+  "version": 1531
 }
