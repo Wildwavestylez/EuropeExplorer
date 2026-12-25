@@ -7,8 +7,6 @@ const read = file => JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))
 const registry = read('data/geography/registry.json')
 const eligible = registry.destinations.filter(d => d.record_status === 'active' && ['source_implemented','published'].includes(d.publication_status))
 const ids = new Set(eligible.map(d => d.id))
-const globalDestinations = eligible.filter(d => d.discovery_scope !== 'local_cluster')
-const localDestinations = eligible.filter(d => d.discovery_scope === 'local_cluster')
 const routes = new Set(eligible.map(d => d.route))
 const errors = []
 const sitemap = fs.readFileSync(path.join(root,'public/sitemap.xml'),'utf8')
@@ -29,15 +27,21 @@ for (const d of eligible) {
     const url = 'https://europe-explorer.org/'+locale+d.route
     if (!sitemapUrls.has(url)) errors.push('Missing sitemap locale URL: '+d.id+' '+locale)
   }
-  const file = path.join(root,'data/geography/relations',d.id+'.json')
-  if (!fs.existsSync(file)) { errors.push('Missing global Nearest 8 shard: '+d.id); continue }
+  const local = d.discovery_scope === 'local_cluster'
+  const file = path.join(root,local?'data/geography/local-relations':'data/geography/relations',d.id+'.json')
+  if (!fs.existsSync(file)) { errors.push('Missing '+(local?'local landmark':'global nearest-eight')+' relation shard: '+d.id); continue }
   const shard = JSON.parse(fs.readFileSync(file,'utf8'))
+  if (local && fs.existsSync(path.join(root,'data/geography/relations',d.id+'.json'))) errors.push('Local landmark has a global relation shard: '+d.id)
+  if (!local && fs.existsSync(path.join(root,'data/geography/local-relations',d.id+'.json'))) errors.push('Global destination has a local-only relation shard: '+d.id)
   for (const locale of locales) {
     const list = shard.locales?.[locale]
-    if (!Array.isArray(list) || list.length !== 8) { errors.push('Nearest 8 must have exactly eight entries: '+d.id+' '+locale); continue }
+    if (local ? (!Array.isArray(list) || list.length < 1 || list.length > 8) : (!Array.isArray(list) || list.length !== 8)) {
+      errors.push((local?'Local graph must have 1–8 peers':'Nearest 8 must have exactly eight entries')+': '+d.id+' '+locale)
+      continue
+    }
     const seen = new Set()
     for (const relation of list) {
-      if (!ids.has(relation.id) || relation.id === d.id || !relation.route || !routes.has(relation.route) || seen.has(relation.id)) errors.push('Invalid/duplicate nearest relation: '+d.id+' '+locale+' -> '+relation.id)
+      if (!ids.has(relation.id) || relation.id === d.id || !relation.route || !routes.has(relation.route) || seen.has(relation.id)) errors.push('Invalid/duplicate '+(local?'local':'nearest-eight')+' relation: '+d.id+' '+locale+' -> '+relation.id)
       seen.add(relation.id)
     }
   }
@@ -50,4 +54,4 @@ if (errors.length) {
   console.error(errors.join('\\n'))
   process.exit(1)
 }
-console.log('Required geography audit PASS: '+eligible.length+' active completed destinations, seven-locale sitemap, map export, registry-derived country list, 8 valid global nearest relations per locale and isolated local landmark peers.')
+console.log('Required geography audit PASS: '+eligible.length+' active completed destinations, seven-locale sitemap, map export, registry-derived country list, eight valid global nearest relations per locale and isolated local landmark peers.')
