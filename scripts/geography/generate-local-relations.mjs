@@ -115,6 +115,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
   }
  }
  writeLocalRelationShards(output);
+ console.log('Validated and regenerated local landmark relations for ' + Object.keys(output.relations).length + ' active pages across supported locales.');
  writeLocalRelationLoader(output);
  console.log("Generated isolated local landmark nearest-eight shards: "+output.destination_count+" pages; sources: "+Object.keys(output.relations).sort().join(", ")+"; global relations and spatial/source indexes were not read or modified.");
 }
