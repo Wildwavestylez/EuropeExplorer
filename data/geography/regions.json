@@ -1,5 +1,5 @@
 {
-  "registry_version": 983,
+  "registry_version": 984,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -4353,6 +4353,100 @@
       "indexing_status": "unknown",
       "route": "/places/germany/sachsen-anhalt",
       "source_file": "seo-pages/places/germany/sachsen-anhalt.js"
+    },
+    {
+      "id": "de-brandenburg",
+      "name": "Brandenburg",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "route": "/places/germany/brandenburg",
+      "source_file": "seo-pages/places/germany/brandenburg.js",
+      "localized_names": {
+        "cs": "Braniborsko",
+        "de": "Brandenburg",
+        "en": "Brandenburg",
+        "es": "Brandeburgo",
+        "fr": "Brandebourg",
+        "it": "Brandeburgo",
+        "nl": "Brandenburg"
+      },
+      "aliases": [
+        "Brandenburg",
+        "Brandenburg, Germany"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ]
+      },
+      "editorial_notes": "Seven-language administrative-region guide for Brandenburg, with Potsdam, palaces, lakes and historic towns surrounding Berlin.",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "parent_region_id": null,
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "created_from": "Existing completed seven-language regional page source"
+    },
+    {
+      "id": "ch-graubunden",
+      "name": "Graubünden",
+      "country_codes": [
+        "CH"
+      ],
+      "type": "administrative",
+      "route": "/places/switzerland/kanton-graubunden",
+      "source_file": "seo-pages/places/switzerland/kanton-graubunden.js",
+      "localized_names": {
+        "cs": "Graubünden",
+        "de": "Graubünden",
+        "en": "Graubünden",
+        "es": "Grisones",
+        "fr": "Grisons",
+        "it": "Grigioni",
+        "nl": "Graubünden"
+      },
+      "aliases": [
+        "Graubünden",
+        "Kanton Graubünden",
+        "Grisons",
+        "Grigioni"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CH"
+        ]
+      },
+      "editorial_notes": "Seven-language regional guide to the Swiss canton of Graubünden, its alpine valleys, towns and mountain landscapes.",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "parent_region_id": null,
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "created_from": "Existing completed seven-language regional page source"
     }
   ]
 }
