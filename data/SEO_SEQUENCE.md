@@ -2151,16 +2151,16 @@ První společně potvrzené destinace v pořadí výroby:
 2140. Meiningen – Kreisstadt Landkreis Schmalkalden-Meiningen, kulturní město s vévodským zámkem, divadlem, historickým centrem a parky
 2141. Schmalkalden – významné město Landkreis Schmalkalden-Meiningen s hrázděným centrem, renesančním zámkem Wilhelmsburg a reformátorskou historií
 2142. Gotha – Kreisstadt Landkreis Gotha, historické rezidenční město s barokním zámkem Friedenstein, oranžerií, muzei a kulturním dědictvím — HOTOVO
-2143. Waltershausen – významné město Landkreis Gotha s historickým centrem, kostelem městské tradice a polohou na úpatí Durynského lesa
-2144. Sömmerda – Kreisstadt Landkreis Sömmerda, historické město na řece Unstrut s městskými památkami, parky a průmyslovou tradicí
-2145. Kölleda – významné město Landkreis Sömmerda s historickým tržištěm, kostely a tradicí regionálního zemědělského a průmyslového centra
-2146. Hildburghausen – Kreisstadt Landkreis Hildburghausen, historické rezidenční město s bývalým vévodským zámkem, muzei a centrem jižního Durynska
-2147. Schleusingen – významné město Landkreis Hildburghausen s historickým zámkem Bertholdsburg, starým centrem a blízkostí Durynského lesa
-2148. Arnstadt – Kreisstadt Ilm-Kreis, historické město spojené s Johannem Sebastianem Bachem, kostely, starým centrem a kulturními památkami
-2149. Ilmenau – významné město Ilm-Kreis, univerzitní a technologické centrum na okraji Durynského lesa s historickým centrem a turistickým zázemím
-2150. Apolda – Kreisstadt Weimarer Land, historické město známé zvonařstvím a textilní tradicí s muzei, parky a kulturním centrem
-2151. Bad Berka – významné lázeňské město Weimarer Land s historickým centrem, léčebnými zařízeními a zelenou krajinou údolí Ilm
-2152. Sonneberg – Kreisstadt Landkreis Sonneberg, historické město proslulé výrobou hraček, muzei, starým centrem a polohou u hranic s Bavorskem
+2143. Waltershausen – významné město Landkreis Gotha s historickým centrem, kostelem městské tradice a polohou na úpatí Durynského lesa — HOTOVO
+2144. Sömmerda – Kreisstadt Landkreis Sömmerda, historické město na řece Unstrut s městskými památkami, parky a průmyslovou tradicí — HOTOVO
+2145. Kölleda – významné město Landkreis Sömmerda s historickým tržištěm, kostely a tradicí regionálního zemědělského a průmyslového centra — HOTOVO
+2146. Hildburghausen – Kreisstadt Landkreis Hildburghausen, historické rezidenční město s bývalým vévodským zámkem, muzei a centrem jižního Durynska — HOTOVO
+2147. Schleusingen – významné město Landkreis Hildburghausen s historickým zámkem Bertholdsburg, starým centrem a blízkostí Durynského lesa — HOTOVO
+2148. Arnstadt – Kreisstadt Ilm-Kreis, historické město spojené s Johannem Sebastianem Bachem, kostely, starým centrem a kulturními památkami — HOTOVO
+2149. Ilmenau – významné město Ilm-Kreis, univerzitní a technologické centrum na okraji Durynského lesa s historickým centrem a turistickým zázemím — HOTOVO
+2150. Apolda – Kreisstadt Weimarer Land, historické město známé zvonařstvím a textilní tradicí s muzei, parky a kulturním centrem — HOTOVO
+2151. Bad Berka – významné lázeňské město Weimarer Land s historickým centrem, léčebnými zařízeními a zelenou krajinou údolí Ilm — HOTOVO
+2152. Sonneberg – Kreisstadt Landkreis Sonneberg, historické město proslulé výrobou hraček, muzei, starým centrem a polohou u hranic s Bavorskem — HOTOVO
 2153. Neuhaus am Rennweg – významné město Landkreis Sonneberg v horské krajině Durynského lesa s tradiční sklářskou a lesnickou historií
 2154. Saalfeld/Saale – Kreisstadt Landkreis Saalfeld-Rudolstadt, historické město na Saale s městskými branami, kostely, starým centrem a barevnými jeskyněmi Feengrotten
 2155. Rudolstadt – významné město Landkreis Saalfeld-Rudolstadt s barokním zámkem Heidecksburg, historickým centrem a kulturními festivaly
