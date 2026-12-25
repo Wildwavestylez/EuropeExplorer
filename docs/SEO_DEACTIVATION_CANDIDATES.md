@@ -166,3 +166,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Vorau
 - Birkfeld
 - Mariazell
+- Gutenstein
+- Mickenkogel a Hinteralm
