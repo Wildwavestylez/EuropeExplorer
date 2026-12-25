@@ -387,68 +387,83 @@ jobs:
               echo "::error::Fallback check failed: expected non-empty dist/sitemap.xml in the downloaded production artifact."
               exit 1
             fi
-            # Sitemap generator emits canonical locale URLs without a trailing slash.
-            # Audit the registry and all four requested locales in the exact build artifact.
+            # Audit generated static SEO output against the real generator and registry:
+            # routes are emitted without a trailing slash, canonical/og:url match the exact
+            # locale route, all seven hreflangs are present, global Nearest 8 has eight cards,
+            # and the map CTA deep-links to the registry coordinates.
             node --input-type=module <<'NODE'
           import fs from 'node:fs'
           const registry = JSON.parse(fs.readFileSync('data/geography/registry.json', 'utf8'))
           const sitemap = fs.readFileSync('dist/sitemap.xml', 'utf8')
-          const locales = ['cs', 'en', 'de', 'pl']
+          const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
           const slugs = ['neuhaus-am-rennweg', 'doberlug-kirchhain', 'eisenhuettenstadt', 'eberswalde']
+          const fail = message => {
+            console.error('::error::Fallback static SEO audit failed: ' + message)
+            process.exitCode = 1
+          }
           for (const slug of slugs) {
-            const destination = registry.destinations.find(item => item.route === '/places/germany/' + slug)
+            const route = '/places/germany/' + slug
+            const destination = registry.destinations.find(item => item.route === route)
             if (!destination || destination.record_status !== 'active' || !['source_implemented', 'published'].includes(destination.publication_status)) {
               if (slug === 'doberlug-kirchhain') {
-                console.log('::notice::Fallback audit: doberlug-kirchhain is not yet an active completed registry page; no page was fabricated or required.')
+                console.log('::notice::Fallback audit: doberlug-kirchhain is not an active completed registry page; no page was fabricated or required.')
                 continue
               }
-              console.error('::error::Fallback registry check failed: expected active completed Germany destination ' + slug)
-              process.exit(1)
+              fail('registry expects active completed Germany destination ' + slug)
+              continue
             }
-            if (!fs.existsSync(destination.source_file)) {
-              console.error('::error::Fallback source check failed: registry entry ' + destination.id + ' points to missing ' + destination.source_file)
-              process.exit(1)
+            if (!destination.source_file || !fs.existsSync(destination.source_file)) {
+              fail('registry entry ' + destination.id + ' points to missing source ' + destination.source_file)
+              continue
+            }
+            if (destination.discovery_scope === 'local_cluster') {
+              fail('locale audit target ' + slug + ' unexpectedly uses local_cluster; adapt local Nearest 8 audit explicitly')
+              continue
             }
             for (const locale of locales) {
-              const route = '/' + locale + destination.route
-              const sitemapUrl = 'https://europe-explorer.org' + route
+              const localizedRoute = '/' + locale + destination.route
+              const sitemapUrl = 'https://europe-explorer.org' + localizedRoute
               if (!sitemap.includes('<loc>' + sitemapUrl + '</loc>')) {
-                console.error('::error::Fallback sitemap check failed: missing exact canonical URL ' + sitemapUrl + ' (generator uses no trailing slash)')
-                process.exit(1)
+                fail('sitemap missing exact generator URL ' + sitemapUrl + ' (no trailing slash)')
+                continue
               }
-              const htmlPath = 'dist' + route + '/index.html'
+              const htmlPath = 'dist' + localizedRoute + '/index.html'
               if (!fs.existsSync(htmlPath) || !fs.statSync(htmlPath).size) {
-                console.error('::error::Fallback page artifact check failed: expected non-empty ' + htmlPath)
-                process.exit(1)
+                fail('page artifact missing or empty: ' + htmlPath)
+                continue
               }
               const html = fs.readFileSync(htmlPath, 'utf8')
-              if (!(html.includes('<title>') && html.includes('</title>'))) {
-                console.error('::error::Fallback SEO title check failed: no complete title in ' + htmlPath)
-                process.exit(1)
+              if (!(html.includes('<title>') && html.includes('</title>'))) fail('complete SEO title missing: ' + htmlPath)
+              if (!html.includes('name="description"') || !html.includes('content="')) fail('SEO description missing: ' + htmlPath)
+              const canonical = 'https://europe-explorer.org' + localizedRoute
+              if (!html.includes('rel="canonical" href="' + canonical + '"')) fail('canonical does not exactly match generator route ' + canonical + ' in ' + htmlPath)
+              if (!html.includes('property="og:url" content="' + canonical + '"')) fail('og:url does not exactly match generator route ' + canonical + ' in ' + htmlPath)
+              for (const alternate of locales) {
+                if (!html.includes('hreflang="' + alternate + '"')) fail('hreflang ' + alternate + ' missing in ' + htmlPath)
               }
-              if (!(html.includes('rel="canonical"') && html.includes('href="'))) {
-                console.error('::error::Fallback canonical check failed: missing canonical link in ' + htmlPath)
-                process.exit(1)
-              }
-              if (!(html.includes('property="og:url"') && html.includes('content="'))) {
-                console.error('::error::Fallback og:url check failed: missing Open Graph URL in ' + htmlPath)
-                process.exit(1)
-              }
-              if (!html.includes('hreflang=')) {
-                console.error('::error::Fallback hreflang check failed: missing hreflang in ' + htmlPath)
-                process.exit(1)
-              }
-              if (!(html.includes('class="related-card"') || html.includes('class="destination-discovery-card"'))) {
-                console.error('::error::Fallback related-card check failed: no related/discovery card markup in ' + htmlPath)
-                process.exit(1)
-              }
-              if (!(html.includes('data-map-cta') || html.includes('href="/?view=map') || html.includes('href="/?view=map&amp;'))) {
-                console.error('::error::Fallback map CTA check failed: no map deep-link CTA in ' + htmlPath)
-                process.exit(1)
-              }
+              if (!html.includes('data-website-id="a2b9d8bc-8432-479e-9c6c-e7537194aa51"') || !html.includes('src="/umami-control.js"')) fail('Umami tracker/preference helper missing: ' + htmlPath)
+              if (!html.includes('</main>')) fail('main content missing: ' + htmlPath)
+              const cardToken = 'class="destination-discovery-card"'
+              const cards = html.split(cardToken).length - 1
+              if (!html.includes('id="destination-discovery"') || cards !== 8) fail('global Nearest 8/related cards must render exactly 8 in ' + htmlPath + '; found ' + cards)
+              const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map(match => match[1].replace(/&amp;/g, '&'))
+              const validCta = hrefs.map(href => {
+                if (!href.startsWith('/?')) return null
+                const query = new URLSearchParams(href.slice(2))
+                return query.get('view') === 'map'
+                  && query.get('country') === destination.country_code
+                  && query.get('lang') === locale
+                  && Number.isFinite(Number(query.get('lat')))
+                  && Number.isFinite(Number(query.get('lon')))
+                  && Math.abs(Number(query.get('lat')) - destination.coordinates.lat) < 0.000001
+                  && Math.abs(Number(query.get('lon')) - destination.coordinates.lon) < 0.000001
+                  ? query : null
+              }).find(Boolean)
+              if (!validCta) fail('map CTA missing/incorrect for ' + destination.id + ' [' + locale + ']; expected view=map, country=' + destination.country_code + ', lang=' + locale + ', registry coordinates in ' + htmlPath)
             }
-            console.log('Fallback locale audit PASS: ' + slug + ' (registry/source, cs/en/de/pl sitemap, page artifact, title, canonical, og:url, hreflang, related cards, map CTA)')
+            console.log('Fallback full-locale static SEO audit PASS: ' + slug + ' registry/source, seven exact sitemap URLs, artifact, title/description, canonical, og:url, all hreflangs, Umami, related/Nearest 8 exactly 8 cards and registry-coordinate map CTA.')
           }
+          if (process.exitCode) process.exit(1)
           NODE
             # Audit Nearest 8 and AT/DE/CZ map links in Node so missing matches
             # produce explicit workflow annotations instead of silent pipefail exits.
