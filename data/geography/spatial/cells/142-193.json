@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-luckenwalde",
+      "name": "Luckenwalde",
+      "route": "/places/germany/luckenwalde",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.0892,
+        "lon": 13.173
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Luckenwalde",
+        "de": "Luckenwalde",
+        "en": "Luckenwalde",
+        "es": "Luckenwalde",
+        "fr": "Luckenwalde",
+        "it": "Luckenwalde",
+        "nl": "Luckenwalde"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-oranienburg",
       "name": "Oranienburg",
       "route": "/places/germany/oranienburg",
