@@ -1,5 +1,5 @@
 {
-  "registry_version": 1550,
+  "registry_version": 1551,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81632,6 +81632,56 @@
         "https://commons.wikimedia.org/wiki/File:Senftenberg_Marktplatz_2025.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace v jižním Braniborsku, v srdci Lausitzer Seenland. Historické centrum s pozdně gotickým kostelem sv. Petra a Pavla a renesanční zámek s pevností, přestavěnou v 16. století na základech středověkého hradu, obklopuje mohutný zachovaný zemní val. Muzeum představuje městské, průmyslové a regionální dějiny; Senftenberg je zároveň vstupem do krajiny jezer, pláží, cyklostezek a přístavů po rekultivaci bývalých hnědouhelných dolů. Reprezentativní bod: historické náměstí 51.5192,14.0052, zoom 16. Hero fotografie: Senftenberg Marktplatz 2025.jpg, Rheinlausitzer, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský turistický web Senftenberg; Wikimedia Commons fotografický záznam."
+    },
+    {
+      "id": "de-luebbenau-spreewald",
+      "name": "Lübbenau/Spreewald",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/luebbenau-spreewald",
+      "source_file": "seo-pages/places/germany/luebbenau-spreewald.js",
+      "coordinates": {
+        "lat": 51.8667,
+        "lon": 13.9667
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lübbenau/Spreewald",
+        "de": "Lübbenau/Spreewald",
+        "en": "Lübbenau/Spreewald",
+        "es": "Lübbenau/Spreewald",
+        "fr": "Lübbenau/Spreewald",
+        "it": "Lübbenau/Spreewald",
+        "nl": "Lübbenau/Spreewald"
+      },
+      "aliases": [
+        "Lübbenau/Spreewald",
+        "Lübbenau",
+        "Lubnjow/Blota",
+        "Lübbenau, Brandenburg",
+        "Lübbenau/Spreewald, Germany"
+      ],
+      "sources": [
+        "https://www.luebbenau-spreewald.com/media/PDF/Image_Flyer_Lubbenau_2023_ENG.pdf",
+        "https://www.spreewald.de/fileadmin/Redakteure/downloads/Spreewald_GGV_EN_2024_web.pdf",
+        "https://commons.wikimedia.org/wiki/File:Spreewald_04-2016_img08_Lehde.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace na jižním okraji Oberspreewaldu v Braniborsku, vstupní místo pro plavby tradičními spreewaldskými čluny. Historické centrum s tržištěm, kostelem sv. Mikuláše a zámeckým parkem; nedaleká Lehde je tradiční vodní vesnice a městská část, její domy představuje skanzen Freilandmuseum Lehde. Spreewald je známý rameny Sprévy, mokřady, lužními lesy a tradicí nakládání okurek; biosférická rezervace UNESCO chrání přírodní i kulturní krajinu. Reprezentativní mapový bod v historickém centru: 51.8667,13.9667, zoom 16. Hero fotografie: Spreewald 04-2016 img08 Lehde.jpg, A.Savin, Wikimedia Commons, Free Art License. Zdroje: oficiální turistický portál Lübbenau/Spreewald a turistický portál Spreewald."
     }
   ],
   "version": 1530
