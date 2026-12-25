@@ -1,7 +1,7 @@
 {
-  "registry_version": 1565,
+  "registry_version": 1566,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T22:25:00+01:00",
+  "updated_at": "2026-12-25T22:42:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82790,6 +82790,56 @@
         "height": 4423
       },
       "created_from": "SEO_SEQUENCE.md item 2173; seven-language city landing page"
+    },
+    {
+      "id": "de-haldensleben",
+      "name": "Haldensleben",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/haldensleben",
+      "source_file": "seo-pages/places/germany/haldensleben.js",
+      "coordinates": {
+        "lat": 52.2896,
+        "lon": 11.4098
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Haldensleben",
+        "de": "Haldensleben",
+        "en": "Haldensleben",
+        "es": "Haldensleben",
+        "fr": "Haldensleben",
+        "it": "Haldensleben",
+        "nl": "Haldensleben"
+      },
+      "aliases": [
+        "Haldensleben",
+        "Haldensleben, Sachsen-Anhalt",
+        "Haldensleben, Saxony-Anhalt",
+        "Kreisstadt Haldensleben"
+      ],
+      "sources": [
+        "https://www.haldensleben.de/Kultur-Tourismus/Tourismus/Sehensw%C3%BCrdigkeiten/Schloss-Hundisburg/",
+        "https://www.elm-boerde.de/stadte-gemeinden/stadt-haldensleben/",
+        "https://www.schloss-hundisburg.de/seite/740494/geschichte.html",
+        "https://commons.wikimedia.org/wiki/File:100717_Hundisburg,_Haldensleben.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Börde v Sasku-Anhaltsku. První písemná zmínka 966. Dochované části středověkého opevnění: Bülstringer Torturm z 13. století, Stendaler Tor; historické centrum, Kühnesches Haus. Okolí s významnou koncentrací neolitických Großsteingräber a archeologickou stezkou Zeitspuren. Hundisburg: středověká hraniční pevnost (Hunoldesburg doložena 1140), přestavba na renesanční zámek od 1544, barokní přestavba od 1693 pod Johann Friedrich II. von Alvensleben; požár 1945 poškodil hlavní budovu, obnova pokračovala po 1990 a významná fáze dokončena 2022. Mapový bod historického centra Haldensleben 52.2896,11.4098, zoom 16. Hero fotografie Schloss Hundisburg mit Garten, Otto Reinhold, Wikimedia Commons, CC BY-SA 4.0. Zdroje v poli sources."
     }
   ],
   "version": 1533
