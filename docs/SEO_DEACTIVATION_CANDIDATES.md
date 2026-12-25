@@ -149,3 +149,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Přírodní park Hohe Wand
 - Lipensko
 - Hrad Roštejn
+- Schlosspark Laxenburg
