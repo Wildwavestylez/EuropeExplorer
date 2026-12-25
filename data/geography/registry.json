@@ -1,5 +1,5 @@
 {
-  "registry_version": 1549,
+  "registry_version": 1550,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81584,6 +81584,54 @@
         "https://www.hennigsdorf.de/Verwaltung/Politik/Ortsgeschichte/"
       ],
       "editorial_notes": "Samostatná městská destinace severozápadně od Berlína v okrese Oberhavel. První písemná zmínka o Heynekendorp pochází z roku 1375; průmyslový rozvoj města ve 20. století souvisel zejména s ocelářstvím a výrobou kolejových vozidel. Důležité současné návštěvnické body zahrnují Havelauenpark a přístavní oblast Nieder Neuendorf. Reprezentativní bod: centrum Hennigsdorfu 52.6365,13.2078, zoom 16. Landing page v sedmi jazycích. Zdroj: oficiální městský web Hennigsdorf."
+    },
+    {
+      "id": "de-senftenberg",
+      "name": "Senftenberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/senftenberg",
+      "source_file": "seo-pages/places/germany/senftenberg.js",
+      "coordinates": {
+        "lat": 51.5192,
+        "lon": 14.0052
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senftenberg",
+        "de": "Senftenberg",
+        "en": "Senftenberg",
+        "es": "Senftenberg",
+        "fr": "Senftenberg",
+        "it": "Senftenberg",
+        "nl": "Senftenberg"
+      },
+      "aliases": [
+        "Senftenberg",
+        "Senftenberg, Brandenburg",
+        "Senftenberg, Germany"
+      ],
+      "sources": [
+        "https://www.senftenberg.de/Tourismus/Erlebnisziele/Kultur-Geschichte.php",
+        "https://www.senftenberg.de/Tourismus/Erlebnisziele/Museum-Schloss-und-Festung.php",
+        "https://commons.wikimedia.org/wiki/File:Senftenberg_Marktplatz_2025.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v jižním Braniborsku, v srdci Lausitzer Seenland. Historické centrum s pozdně gotickým kostelem sv. Petra a Pavla a renesanční zámek s pevností, přestavěnou v 16. století na základech středověkého hradu, obklopuje mohutný zachovaný zemní val. Muzeum představuje městské, průmyslové a regionální dějiny; Senftenberg je zároveň vstupem do krajiny jezer, pláží, cyklostezek a přístavů po rekultivaci bývalých hnědouhelných dolů. Reprezentativní bod: historické náměstí 51.5192,14.0052, zoom 16. Hero fotografie: Senftenberg Marktplatz 2025.jpg, Rheinlausitzer, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální městský turistický web Senftenberg; Wikimedia Commons fotografický záznam."
     }
   ],
   "version": 1530
