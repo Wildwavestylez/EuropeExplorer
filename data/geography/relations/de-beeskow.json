@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-beeskow",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eisenhuettenstadt",
+        "name": "Eisenhüttenstadt",
+        "route": "/places/germany/eisenhuettenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-luebbenau-spreewald",
+        "name": "Lübbenau/Spreewald",
+        "route": "/places/germany/luebbenau-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-seelow",
+        "name": "Seelow",
+        "route": "/places/germany/seelow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-koenigs-wusterhausen",
+        "name": "Königs Wusterhausen",
+        "route": "/places/germany/koenigs-wusterhausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-calau",
+        "name": "Calau",
+        "route": "/places/germany/calau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "de": [
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eisenhuettenstadt",
+        "name": "Eisenhüttenstadt",
+        "route": "/places/germany/eisenhuettenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-luebbenau-spreewald",
+        "name": "Lübbenau/Spreewald",
+        "route": "/places/germany/luebbenau-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-seelow",
+        "name": "Seelow",
+        "route": "/places/germany/seelow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-koenigs-wusterhausen",
+        "name": "Königs Wusterhausen",
+        "route": "/places/germany/koenigs-wusterhausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-calau",
+        "name": "Calau",
+        "route": "/places/germany/calau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "en": [
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eisenhuettenstadt",
+        "name": "Eisenhüttenstadt",
+        "route": "/places/germany/eisenhuettenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-luebbenau-spreewald",
+        "name": "Lübbenau/Spreewald",
+        "route": "/places/germany/luebbenau-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-seelow",
+        "name": "Seelow",
+        "route": "/places/germany/seelow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-koenigs-wusterhausen",
+        "name": "Königs Wusterhausen",
+        "route": "/places/germany/koenigs-wusterhausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-calau",
+        "name": "Calau",
+        "route": "/places/germany/calau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "es": [
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eisenhuettenstadt",
+        "name": "Eisenhüttenstadt",
+        "route": "/places/germany/eisenhuettenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-luebbenau-spreewald",
+        "name": "Lübbenau/Spreewald",
+        "route": "/places/germany/luebbenau-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-seelow",
+        "name": "Seelow",
+        "route": "/places/germany/seelow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-koenigs-wusterhausen",
+        "name": "Königs Wusterhausen",
+        "route": "/places/germany/koenigs-wusterhausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-calau",
+        "name": "Calau",
+        "route": "/places/germany/calau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eisenhuettenstadt",
+        "name": "Eisenhüttenstadt",
+        "route": "/places/germany/eisenhuettenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-luebbenau-spreewald",
+        "name": "Lübbenau/Spreewald",
+        "route": "/places/germany/luebbenau-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-seelow",
+        "name": "Seelow",
+        "route": "/places/germany/seelow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-koenigs-wusterhausen",
+        "name": "Königs Wusterhausen",
+        "route": "/places/germany/koenigs-wusterhausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-calau",
+        "name": "Calau",
+        "route": "/places/germany/calau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "it": [
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eisenhuettenstadt",
+        "name": "Eisenhüttenstadt",
+        "route": "/places/germany/eisenhuettenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-luebbenau-spreewald",
+        "name": "Lübbenau/Spreewald",
+        "route": "/places/germany/luebbenau-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-seelow",
+        "name": "Seelow",
+        "route": "/places/germany/seelow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-koenigs-wusterhausen",
+        "name": "Königs Wusterhausen",
+        "route": "/places/germany/koenigs-wusterhausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-calau",
+        "name": "Calau",
+        "route": "/places/germany/calau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "de-eisenhuettenstadt",
+        "name": "Eisenhüttenstadt",
+        "route": "/places/germany/eisenhuettenstadt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-luebbenau-spreewald",
+        "name": "Lübbenau/Spreewald",
+        "route": "/places/germany/luebbenau-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-seelow",
+        "name": "Seelow",
+        "route": "/places/germany/seelow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "de-koenigs-wusterhausen",
+        "name": "Königs Wusterhausen",
+        "route": "/places/germany/koenigs-wusterhausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-calau",
+        "name": "Calau",
+        "route": "/places/germany/calau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
+      }
+    ]
+  }
+}

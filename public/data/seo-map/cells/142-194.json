@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-beeskow",
+      "name": "Beeskow",
+      "localized_names": {
+        "cs": "Beeskow",
+        "de": "Beeskow",
+        "en": "Beeskow",
+        "es": "Beeskow",
+        "fr": "Beeskow",
+        "it": "Beeskow",
+        "nl": "Beeskow"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.1706,
+        "lon": 14.252
+      },
+      "route": "/places/germany/beeskow",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-eisenhuettenstadt",
       "name": "Eisenhüttenstadt",
       "localized_names": {
