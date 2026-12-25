@@ -1,0 +1,51 @@
+import fs from 'node:fs'
+import path from 'node:path'
+
+const locales = ['cs','de','en','es','fr','it','nl']
+const root = process.cwd()
+const read = file => JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))
+const registry = read('data/geography/registry.json')
+const eligible = registry.destinations.filter(d => d.record_status === 'active' && ['source_implemented','published'].includes(d.publication_status))
+const ids = new Set(eligible.map(d => d.id))
+const routes = new Set(eligible.map(d => d.route))
+const errors = []
+const sitemap = fs.readFileSync(path.join(root,'public/sitemap.xml'),'utf8')
+const sitemapUrls = new Set([...sitemap.matchAll(/<loc>([^<]+)<\\/loc>/g)].map(m=>m[1]))
+const mapManifest = read('public/data/seo-map/manifest.json')
+const mapIds = new Set()
+for (const cell of mapManifest.cells || []) {
+  const shard = read('public/data/seo-map/cells/'+cell.id+'.json')
+  for (const destination of shard.destinations || []) mapIds.add(destination.id)
+}
+if (mapManifest.source_registry_version !== registry.registry_version) errors.push('SEO map manifest registry version is stale')
+if (mapManifest.destination_count !== eligible.length) errors.push('SEO map destination count mismatch')
+for (const d of eligible) {
+  if (!d.id || !d.route || !d.source_file || !fs.existsSync(path.join(root,d.source_file))) errors.push('Missing registry/source registration: '+d.id)
+  if (!routes.has(d.route)) errors.push('Missing route: '+d.id)
+  if (!mapIds.has(d.id)) errors.push('Missing SEO map point: '+d.id)
+  for (const locale of locales) {
+    const url = 'https://europe-explorer.org/'+locale+d.route
+    if (!sitemapUrls.has(url)) errors.push('Missing sitemap locale URL: '+d.id+' '+locale)
+  }
+  const file = path.join(root,'data/geography/relations',d.id+'.json')
+  if (!fs.existsSync(file)) { errors.push('Missing global Nearest 8 shard: '+d.id); continue }
+  const shard = JSON.parse(fs.readFileSync(file,'utf8'))
+  for (const locale of locales) {
+    const list = shard.locales?.[locale]
+    if (!Array.isArray(list) || list.length !== 8) { errors.push('Nearest 8 must have exactly eight entries: '+d.id+' '+locale); continue }
+    const seen = new Set()
+    for (const relation of list) {
+      if (!ids.has(relation.id) || relation.id === d.id || !relation.route || !routes.has(relation.route) || seen.has(relation.id)) errors.push('Invalid/duplicate nearest relation: '+d.id+' '+locale+' -> '+relation.id)
+      seen.add(relation.id)
+    }
+  }
+}
+const countryCodes = [...new Set(eligible.map(d=>d.country_code))].sort()
+const mapCountries = read('data/geography/map-country-codes.json')
+if (JSON.stringify(mapCountries) !== JSON.stringify(countryCodes)) errors.push('Map country-code list must be derived from active registry countries')
+if (errors.length) {
+  console.error('Required geography audit FAIL ('+errors.length+' findings)')
+  console.error(errors.join('\\n'))
+  process.exit(1)
+}
+console.log('Required geography audit PASS: '+eligible.length+' active completed destinations, seven-locale sitemap, map export, registry-derived country list and 8 valid nearest relations per locale.')
