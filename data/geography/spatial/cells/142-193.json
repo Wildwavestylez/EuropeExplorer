@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-oranienburg",
+      "name": "Oranienburg",
+      "route": "/places/germany/oranienburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.7548,
+        "lon": 13.2367
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oranienburg",
+        "de": "Oranienburg",
+        "en": "Oranienburg",
+        "es": "Oranienburg",
+        "fr": "Oranienburg",
+        "it": "Oranienburg",
+        "nl": "Oranienburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-storkow-mark",
       "name": "Storkow (Mark)",
       "route": "/places/germany/storkow-mark",
