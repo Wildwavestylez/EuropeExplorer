@@ -11,6 +11,7 @@ const REQUIRED_LOCALES = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const OUTPUT_DIR = path.join(ROOT, "public/data/seo-map");
 const MANIFEST_PATH = path.join(OUTPUT_DIR, "manifest.json");
+const MAP_COUNTRIES_PATH = path.join(ROOT, "data/geography/map-country-codes.json");
 const readJson = file => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
 const stableJson = value => JSON.stringify(value, null, 2) + "\n";
 
@@ -92,6 +93,7 @@ export function buildSeoMapExport(registry) {
     cells.get(cellId).push(record);
   }
 
+  const countryCodes = [...new Set(registry.destinations.filter(isPublicDestination).map(destination => destination.country_code))].sort();
   const manifestCells = [];
   const shards = {};
   for (const [cellId, destinations] of [...cells.entries()].sort(([a], [b]) => a.localeCompare(b))) {
@@ -121,6 +123,7 @@ export function buildSeoMapExport(registry) {
   }
 
   return {
+    countryCodes,
     manifest: {
       schema_version: 2,
       supported_languages: REQUIRED_LOCALES,
@@ -144,6 +147,7 @@ function writeAtomically(file, content) {
 
 function write(output) {
   fs.mkdirSync(OUTPUT_DIR, {recursive: true});
+  writeAtomically(MAP_COUNTRIES_PATH, stableJson(output.countryCodes));
   const activeFiles = new Set(["manifest.json"]);
 
   for (const [relativePath, shard] of Object.entries(output.shards)) {
@@ -167,6 +171,8 @@ function write(output) {
 
 function check(output) {
   const errors = [];
+  if (!fs.existsSync(MAP_COUNTRIES_PATH)) errors.push("Missing data/geography/map-country-codes.json");
+  else if (fs.readFileSync(MAP_COUNTRIES_PATH, "utf8") !== stableJson(output.countryCodes)) errors.push("Active map country codes are stale.");
   if (!fs.existsSync(MANIFEST_PATH)) {
     errors.push("Missing public/data/seo-map/manifest.json");
   } else if (fs.readFileSync(MANIFEST_PATH, "utf8") !== stableJson(output.manifest)) {
