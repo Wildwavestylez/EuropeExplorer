@@ -154,3 +154,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Perchtoldsdorf
 - Seegrotte Hinterbrühl
 - Klášter Heiligenkreuz
+- Ebreichsdorf
+- Berndorf
+- Traiskirchen
