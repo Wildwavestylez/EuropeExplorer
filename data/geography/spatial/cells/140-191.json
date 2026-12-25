@@ -378,6 +378,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-stadtroda",
+      "name": "Stadtroda",
+      "route": "/places/germany/stadtroda",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8572,
+        "lon": 11.7276
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stadtroda",
+        "de": "Stadtroda",
+        "en": "Stadtroda",
+        "es": "Stadtroda",
+        "fr": "Stadtroda",
+        "it": "Stadtroda",
+        "nl": "Stadtroda"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
