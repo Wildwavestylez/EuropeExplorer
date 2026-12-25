@@ -1,5 +1,5 @@
 {
-  "registry_version": 1530,
+  "registry_version": 1531,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -39879,6 +39879,57 @@
       "editorial_notes": "Historische Kurstadt in Südpfalz an der südlichen Deutschen Weinstraße, zwischen Weinbergen und Pfälzerwald/Wasgau. Stadtgeschichte geprägt von Pfalz-Zweibrücken; Wasserburg am Erlenbach im 12. Jh., heutiges Renaissance-Schloss auf deren Stelle, markant mit Rundtürmen und 1532 vollendetem Südflügel; mehrfach zerstört und 1720–1725 wiederaufgebaut. Verwinkelte Altstadt mit Stadtmauerresten, Marktplatz, Gasthaus Zum Engel. 1958 heilklimatischer Kurort, 1964 Kneippheilbad und Namenszusatz Bad; Petronella-Natriumchlorid-Thermalquelle, Südpfalz Therme und Kurpark ab 1970er. Repräsentativer Kartenpunkt 49.10355, 7.9995072 Schloss/Altstadt, Zoom 17. Hero-Foto Schloss Bergzabern, Andreas Praefcke, Wikimedia Commons, CC BY 4.0. Quellen: VG Bad Bergzabern, Pfalz.de, RLP Tourismus, Stadtportal, Südpfalz Therme, Wikimedia Commons. Eigenständige Stadtseite in sieben Sprachen, global discovery scope."
     },
     {
+      "id": "de-bad-berka",
+      "name": "Bad Berka",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-berka",
+      "source_file": "seo-pages/places/germany/bad-berka.js",
+      "coordinates": {
+        "lat": 50.8985,
+        "lon": 11.2886
+      },
+      "parent_id": "de-thueringen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Berka",
+        "de": "Bad Berka",
+        "en": "Bad Berka",
+        "es": "Bad Berka",
+        "fr": "Bad Berka",
+        "it": "Bad Berka",
+        "nl": "Bad Berka"
+      },
+      "aliases": [
+        "Bad Berka",
+        "Bad Berka, Thüringen",
+        "Bad Berka, Thuringia",
+        "Bad Berka, Germany"
+      ],
+      "sources": [
+        "https://www.bad-berka.de/leben/stadtportrait/stadtgeschichte/",
+        "https://www.bad-berka.de/tourismus/sehenswertes/kurpark/",
+        "https://www.bad-berka.de/tourismus/sehenswertes/goethebrunnen/",
+        "https://www.bad-berka.de/tourismus/sehenswertes/rathaus-und-markt/",
+        "https://commons.wikimedia.org/wiki/File:Goethe_park,_Bad_Berka_2.jpg"
+      ],
+      "editorial_notes": "Kleine Kurstadt im Weimarer Land, Thüringen. Erstmals als Bercha 1119 erwähnt; 1813 wurde mit Unterstützung des Weimarer Herzogs Carl August eine Badeanstalt an Schwefel- und Eisenquellen gegründet, Goethe wirkte an der Entwicklung des Kurparks mit. Coudray-Haus 1825 eröffnet; Bad Berka erhielt 1911 offiziell den Zusatz Bad. Kurpark rund 11 ha, Goethebrunnen, klassizistischer Markt/Rathaus, Paulinenturm und Ilmtal. Kartenmittelpunkt Kurpark/Goethebrunnen: 50.8985,11.2886, zoom 16. Hero-Foto Goethepark Bad Berka 2.jpg, Aschroet, Wikimedia Commons, CC0 1.0. Quellen: Stadt Bad Berka, Weimarer Land Tourismus, Wikimedia Commons."
+    },
+    {
       "id": "de-bad-camberg",
       "name": "Bad Camberg",
       "country_code": "DE",
@@ -42215,6 +42266,52 @@
       "editorial_summary": "Rheinische Papierstadt nahe Köln zwischen der Strunde, dem barocken Schloss Bensberg und grünen Höhen des Bergischen Landes.",
       "source_notes": "Stadt Bergisch Gladbach: Namenskunde, Zanders-Chronologie, Freizeit-/Tourismusbroschüren und Burgmauer; Foto Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "de-bernau-bei-berlin",
+      "name": "Bernau bei Berlin",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bernau-bei-berlin",
+      "source_file": "seo-pages/places/germany/bernau-bei-berlin.js",
+      "coordinates": {
+        "lat": 52.6797,
+        "lon": 13.5877
+      },
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bernau bei Berlin",
+        "de": "Bernau bei Berlin",
+        "en": "Bernau bei Berlin",
+        "es": "Bernau bei Berlin",
+        "fr": "Bernau bei Berlin",
+        "it": "Bernau bei Berlin",
+        "nl": "Bernau bei Berlin"
+      },
+      "aliases": [
+        "Bernau bei Berlin Brandenburg",
+        "Bernau bei Berlin Barnim",
+        "Bernau near Berlin"
+      ],
+      "sources": [
+        "https://www.bernau.de/",
+        "https://commons.wikimedia.org/wiki/File:Bernau_bei_Berlin,_Hungerturm_und_Steintor.jpg"
+      ],
+      "editorial_notes": "Historické město v Braniborsku severně od Berlína; dochované středověké městské opevnění, Steintor, Hungerturm, kostel sv. Marie a historické centrum. Hero fotografie Steintor a Hungerturm, Wikimedia Commons, Dguendel, CC BY 4.0."
     },
     {
       "id": "de-bernkastel-kues",
@@ -44707,6 +44804,57 @@
       "editorial_notes": "Samostatné město (kreisfreie Stadt) v Dolním Sasku mezi Brémami a Oldenburgem. Moderní vývoj formovala textilní výroba; bývalý tovární areál Nordwolle dnes slouží jako muzeum a kulturní místo. Centrum s městskými stavbami a kostelem doplňuje městský park. Reprezentativní mapový bod 53.0511,8.6309, zoom 15. Zdroje: Stadt Delmenhorst, Nordwolle Museum."
     },
     {
+      "id": "de-dessau-rosslau",
+      "name": "Dessau-Roßlau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dessau-rosslau",
+      "source_file": "seo-pages/places/germany/dessau-rosslau.js",
+      "coordinates": {
+        "lat": 51.8317,
+        "lon": 12.2426
+      },
+      "parent_id": "de-sachsen-anhalt",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dessau-Roßlau",
+        "de": "Dessau-Roßlau",
+        "en": "Dessau-Roßlau",
+        "es": "Dessau-Roßlau",
+        "fr": "Dessau-Roßlau",
+        "it": "Dessau-Roßlau",
+        "nl": "Dessau-Roßlau"
+      },
+      "aliases": [
+        "Dessau",
+        "Roßlau",
+        "Dessau-Rosslau",
+        "Dessau-Roßlau Sachsen-Anhalt",
+        "Bauhaus Dessau"
+      ],
+      "sources": [
+        "https://www.visitdessau.com/en/world-heritage/bauhaus/",
+        "https://www.visitdessau.com/en/",
+        "https://whc.unesco.org/en/list/534/",
+        "https://commons.wikimedia.org/wiki/File:Bauhausgeb%C3%A4ude,_Dessau.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Sasku-Anhaltsku, vzniklé sloučením Dessau a Roßlau v roce 2007. Významné kulturní centrum Bauhausu: škola zde působila 1925–1932, Bauhausgebäude a Meisterhäuser jsou UNESCO; město má více než 300 Bauhaus staveb. Zahradní říše Dessau-Wörlitz, historické zámky Georgium, Luisium a Mosigkau a biosférická rezervace Střední Labe doplňují moderní architekturu. Mapový bod 51.8317,12.2426 zoom 16, centrum a Bauhaus. Hero photo Bauhausgebäude, Dessau.jpg by Martavictor, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Visit Dessau, UNESCO, Wikimedia Commons."
+    },
+    {
       "id": "de-detmold",
       "name": "Detmold",
       "country_code": "DE",
@@ -45819,6 +45967,53 @@
       "editorial_notes": "Historické okresní město v Horním Bavorsku asi 30 km východně od Mnichova, v morénové krajině na okraji Ebersberger Forst. Místní tradice klade založení opevněného sídla a kaple hraběte Siegharta kolem 880; klášterní centrum se vyvinulo v 10. století, klášter datován 934. Poutní tradice sv. Šebestiána s relikvií světce přivedla poutníky z jižního Německa. Benediktini, jezuité a maltézští rytíři utvářeli dlouhou historii. St. Sebastian: původ 10. století, gotická přestavba po požáru 1305, pozdně gotická síňová stavba Ulricha Randecka 1481/84, barokní úpravy 1733/34, Sebastianikapelle 1668/69. Klosterbauhof je čtyřkřídlý klášterní hospodářský dvůr z roku 1495, dnes kulturní a vzdělávací prostor. Historická tavernová budova Rathaus byla postavena 1529 a slouží jako radnice od 1873. Ludwigshöhe a Ebersberger Forst, Egglburger See a Ebrach valley formují rekreační zázemí. Ebersberg získal statut města 12. 6. 1954 a S-Bahn spojení 1972. Souřadnice reprezentativního historického centra/Klosterbauhof 48.0770,11.9710 zoom 16. Hero fotografie Im Klosterbauhof 1 Ebersberg-1.jpg, Rufus46, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Ebersberg Stadtgeschichte, Kloster Ebersberg, Sehenswürdigkeiten, Ebersberg in Zahlen, Wikimedia Commons."
     },
     {
+      "id": "de-eberswalde",
+      "name": "Eberswalde",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eberswalde",
+      "source_file": "seo-pages/places/germany/eberswalde.js",
+      "coordinates": {
+        "lat": 52.8347,
+        "lon": 13.8195
+      },
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eberswalde",
+        "de": "Eberswalde",
+        "en": "Eberswalde",
+        "es": "Eberswalde",
+        "fr": "Eberswalde",
+        "it": "Eberswalde",
+        "nl": "Eberswalde"
+      },
+      "aliases": [
+        "Eberswalde Brandenburg",
+        "Eberswalde Germany",
+        "Eberswalde Barnim"
+      ],
+      "sources": [
+        "https://www.eberswalde.de/",
+        "https://www.hnee.de/",
+        "https://commons.wikimedia.org/wiki/File:Paul-Wunderlich-Haus_Eberswalde.jpg"
+      ],
+      "editorial_notes": "Město v Braniborsku severovýchodně od Berlína, spojené s lesnictvím a Finowským kanálem. Lesnické vzdělávání zde začalo roku 1830. Paul-Wunderlich-Haus je současná architektonická dominanta; centrum 52.8347,13.8195 zoom 17. Hero photo Paul-Wunderlich-Haus Eberswalde; Wikimedia Commons attribution/license to verify on source page."
+    },
+    {
       "id": "de-eggenfelden",
       "name": "Eggenfelden",
       "country_code": "DE",
@@ -46124,6 +46319,56 @@
         "https://commons.wikimedia.org/wiki/File:Wartburg.jpg"
       ],
       "editorial_notes": "Významná historická městská destinace na severozápadním okraji Durynského lesa, známá hradem Wartburg (UNESCO od 1999), Lutherovým pobytem a překladem Nového zákona 1521–1522, rodištěm Johanna Sebastiana Bacha (1685) a tradicí automobilového průmyslu od 19. století. Historické centrum kolem Marktplatz a Georgenkirche; Lutherhaus, Bachhaus, Drachenschlucht a Rennsteig v okolní krajině. Reprezentativní mapový bod historického centra/Marktplatz 50.9747,10.3161, zoom 16. Hero fotografie Wartburg.jpg, Transalbi, Wikimedia Commons, CC BY-SA 4.0. Zdroje: městský turistický portál Eisenach, Thüringer Städte, Wartburgkreis, Thüringen entdecken, Wikimedia Commons."
+    },
+    {
+      "id": "de-eisenberg",
+      "name": "Eisenberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eisenberg",
+      "source_file": "seo-pages/places/germany/eisenberg.js",
+      "coordinates": {
+        "lat": 50.967,
+        "lon": 11.9045
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenberg",
+        "de": "Eisenberg",
+        "en": "Eisenberg",
+        "es": "Eisenberg",
+        "fr": "Eisenberg",
+        "it": "Eisenberg",
+        "nl": "Eisenberg"
+      },
+      "aliases": [
+        "Eisenberg, Thüringen",
+        "Eisenberg, Thuringia",
+        "Eisenberg, Saale-Holzland-Kreis",
+        "Eisenberg, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-eisenberg.de/stadt/stadtgeschichte",
+        "https://www.stadt-eisenberg.de/tourismus/sehenswuerdigkeiten",
+        "https://www.saale-unstrut-tourismus.de/region/highlights/detail/schloss-christiansburg/",
+        "https://commons.wikimedia.org/wiki/File:20040507040DR_Eisenberg_Schlo%C3%9F_Christianenburg.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a Kreisstadt Saale-Holzland-Kreis v Durynsku. Plánované město a opevnění vznikaly ve 2. polovině 12. století, městská práva 1274. Herzog Christian von Sachsen-Eisenberg zvolil Eisenberg za rezidenci roku 1675 a přestavěl hrad na barokní Schloss Christiansburg; Schlosskirche St. Trinitatis byla dokončena 1692. Zámecká zahrada, historické tržiště, Stadtkirche St. Peter a Klötznersches Haus / Stadtmuseum jsou další zajímavosti. Reprezentativní mapový bod v historickém centru u Schloss Christiansburg: 50.9670, 11.9045, zoom 17. Hero photo: 20040507040DR Eisenberg Schloß Christianenburg.jpg, Jörg Blobelt, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Eisenberg, Saale-Unstrut Tourismus a Wikimedia Commons."
     },
     {
       "id": "de-eisenberg-pfalz",
@@ -46442,6 +46687,56 @@
         "https://commons.wikimedia.org/wiki/File:Schrannenplatz_Erding_02.jpg"
       ],
       "editorial_notes": "Historické okresní město v Horním Bavorsku na trase mezi Mnichovem a Landshutem. V roce 1228 udělil vévoda Ludvík Kelheimský Erdingu městská práva; město vzniklo jako opevněné tržiště kolem Schrannenplatz. Historická Schranne patřila k významným altbavorským obilným trhům. Schöner Turm (Landshuter Tor) je poslední dochovanou městskou bránou, postavenou roku 1408 v pozdně gotickém stylu. Městský kostel sv. Jana má samostatně stojící zvonici, výraznou dominantu historického centra. V roce 1632 město vyplenili Švédové; roku 1648 bylo během bojů a požáru téměř celé zničeno, zachovalo se jen několik domů a kostely. Schrannenhalle je novogotická tržní budova z roku 1866. Museum Erding bylo založeno roku 1856 a patří mezi nejstarší městská muzea v Bavorsku. Erding získal statut Große Kreisstadt roku 2013. Reprezentativní mapový bod Schrannenplatz 48.3064, 11.9069, zoom 16. Hero foto Schrannenplatz Erding 02.jpg, H. Helmlechner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Stadt Erding Stadtgeschichte, Museum Erding, Stadt(turm)führungen, Oberbayern Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-erfurt",
+      "name": "Erfurt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/erfurt",
+      "source_file": "seo-pages/places/germany/erfurt.js",
+      "coordinates": {
+        "lat": 50.9787,
+        "lon": 11.0328
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erfurt",
+        "de": "Erfurt",
+        "en": "Erfurt",
+        "es": "Erfurt",
+        "fr": "Erfurt",
+        "it": "Erfurt",
+        "nl": "Erfurt"
+      },
+      "aliases": [
+        "Erfurt",
+        "Erfurt Thüringen",
+        "Erfurt Germany",
+        "Landeshauptstadt Erfurt"
+      ],
+      "sources": [
+        "https://www.erfurt-tourismus.de/en/unesco/",
+        "https://www.erfurt-tourismus.de/en/all-about-erfurt/places-of-interest",
+        "https://whc.unesco.org/en/list/1656/",
+        "https://commons.wikimedia.org/wiki/File:Kraemerbruecke_und_Aegidienkirche_Erfurt_2017.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a hlavní město Thüringen. Historické centrum s Krämerbrücke (kamenná, přestavěna 1325, nepřetržitě zastavěná a obývaná), Domplatz s Mariánským dómem a Severinskou kostelí, Augustiniánský klášter a Petersberg. Židovské středověké dědictví Erfurtu (Stará synagoga, mikve, Kamenný dům) zapsáno na UNESCO 2023; dokládá komunitu od konce 11. do poloviny 14. století. Reprezentativní mapový bod u Krämerbrücke 50.9787,11.0328, zoom 17. Hero fotografie: Krämerbrücke und Ägidienkirche Erfurt 2017.jpg, Neptuul, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Erfurt Tourismus, UNESCO World Heritage Centre."
     },
     {
       "id": "de-erkelenz",
@@ -48458,6 +48753,48 @@
       "editorial_summary": "Gelsenkirchen in the Ruhr: a city shaped by coal mining, now reimagining its industrial heritage in Nordsternpark while keeping its football, architecture and cultural identity."
     },
     {
+      "id": "de-gera",
+      "name": "Gera",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gera",
+      "source_file": "seo-pages/places/germany/gera.js",
+      "coordinates": {
+        "lat": 50.8803,
+        "lon": 12.0819
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gera",
+        "de": "Gera",
+        "en": "Gera",
+        "es": "Gera",
+        "fr": "Gera",
+        "it": "Gera",
+        "nl": "Gera"
+      },
+      "aliases": [
+        "Gera, Thuringia",
+        "Gera, Thüringen"
+      ],
+      "created_from": "Existing seven-language landing page source"
+    },
+    {
       "id": "de-germersheim",
       "name": "Germersheim",
       "country_code": "DE",
@@ -49248,6 +49585,56 @@
       "editorial_notes": "Historische Säumerstadt im Landkreis Freyung-Grafenau, Niederbayern, am Goldenen Steig (Gulden Straß), mittelalterlicher Salzhandelsroute vom oberen Innviertel über den Bayerischen Wald nach Böhmen. Grafenau erhielt 1376 durch Kaiser Karl IV. Stadtrecht; 2026 feiert es 650 Jahre Stadtgeschichte. Rechteckiger historischer Stadtplatz mit Säumerbrunnen (Joseph Michael Neustifter, 1988), Luitpoldbrunnen/Bärenbrunnen (1911), Nepomukstatue, Altem Rathaus und Resten der Stadtmauer. Ehemaliges Spital beherbergt Stadt- und Schnupftabakmuseum; lokal historische Schnupftabakproduktion und größtes Schnupftabakglas. Barocke Stadtpfarrkirche Mariä Himmelfahrt, heutiger Bau ab ca. 1734. Grafenau als Bärenstadt mit BÄREAL KurErlebnispark und Tor zum Nationalpark Bayerischer Wald, gegründet 1970 als Deutschlands ältester Nationalpark. Repräsentativer Map-Punkt Stadtplatz 48.8557,13.3967, zoom 16. Hero photo: Grafenau - Brunnen mit Säumerpferdplastik am Stadtplatz.jpg, Franzfoto, Wikimedia Commons, CC BY-SA 3.0. Quellen: grafenau.com offizielle Tourismusseite, Stadtrundgang, Stadt- und Schnupftabakmuseum, Luitpoldbrunnen; Nationalpark-FerienLand; Bayerische Denkmalliste."
     },
     {
+      "id": "de-greiz",
+      "name": "Greiz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/greiz",
+      "source_file": "seo-pages/places/germany/greiz.js",
+      "coordinates": {
+        "lat": 50.6578,
+        "lon": 12.199
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Greiz",
+        "de": "Greiz",
+        "en": "Greiz",
+        "es": "Greiz",
+        "fr": "Greiz",
+        "it": "Greiz",
+        "nl": "Greiz"
+      },
+      "aliases": [
+        "Greiz Thüringen",
+        "Greiz Vogtland",
+        "Greiz Germany",
+        "Greiz Landkreis"
+      ],
+      "sources": [
+        "https://www.greiz.de/fileadmin/greiz/tourismus_kultur/tourismus/Sehenswuerdigkeiten/Greiz-entdecken_und_erleben.pdf",
+        "https://www.thueringerschloesser.de/themen/residenzenlandschaft/",
+        "https://www.urlaubsland-thueringen.de/staedte/greiz/",
+        "https://commons.wikimedia.org/wiki/File:Oberes_Schloss_Greiz.JPG"
+      ],
+      "editorial_notes": "Historische Kreisstadt im Thüringer Vogtland, ehemalige Residenz des Fürstentums Reuß älterer Linie im Tal der Weißen Elster. Oberes Schloss Höhenburg vor 1189 belegt; Unteres Schloss 1564 für jüngere Reuß-Linie, nach Stadtbrand 1802 klassizistisch wiederaufgebaut und ab 1809 Hauptresidenz. Stadtkirche St. Marien, Rathaus, Jugendstil-Altstadt. Fürstlich Greizer Park fast 50 ha, barocker Garten zum englischen Landschaftspark, Sommerpalais mit Kunst- und Satiricum-Sammlungen. Map centre historic palace ensemble 50.6578,12.1990 zoom 17. Hero photo Oberes Schloss Greiz.JPG by Michael Sander, Wikimedia Commons, CC BY-SA 3.0; file page/license verified. Sources city Greiz, Thuringian Castles and Gardens Foundation, Thuringia tourism, Wikimedia Commons."
+    },
+    {
       "id": "de-grimma",
       "name": "Grimma",
       "country_code": "DE",
@@ -49717,6 +50104,49 @@
         "https://commons.wikimedia.org/wiki/File:Hagen_-_Hohenhof_-_12.JPG"
       ],
       "editorial_notes": "Kreisfreie Stadt in Nordrhein-Westfalen am Übergang zwischen Ruhrgebiet und Sauerland, geprägt von Volme, Ennepe, Lenne und Ruhr. Villa Hohenhof, 1908 nach Entwurf Henry van de Veldes für Karl Ernst Osthaus fertiggestellt, ist ein bedeutendes Jugendstil-Gesamtkunstwerk und Ankerpunkt der Route Industriekultur. Schloss Hohenlimburg gilt als einzige erhaltene Höhenburg Westfalens. LWL-Freilichtmuseum im Mäckinger Bachtal bewahrt Handwerk und Technik. Map center Hohenhof 51.3584,7.4738 zoom 16. Hero image Hohenhof - 12.JPG, Bärwinkel,Klaus, CC BY 3.0, Wikimedia Commons; license verified. Sources Stadt Hagen, RuhrtalRadweg, Ruhr Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-halle-saale",
+      "name": "Halle (Saale)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/halle-saale",
+      "source_file": "seo-pages/places/germany/halle-saale.js",
+      "coordinates": {
+        "lat": 51.4828,
+        "lon": 11.969
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Halle (Saale)",
+        "de": "Halle (Saale)",
+        "en": "Halle (Saale)",
+        "es": "Halle (Saale)",
+        "fr": "Halle (Saale)",
+        "it": "Halle (Saale)",
+        "nl": "Halle (Saale)"
+      },
+      "aliases": [
+        "Halle an der Saale",
+        "Halle, Saxony-Anhalt",
+        "Halle, Sachsen-Anhalt"
+      ],
+      "created_from": "Existing seven-language landing page source"
     },
     {
       "id": "de-hameln",
@@ -51636,6 +52066,54 @@
         "https://commons.wikimedia.org/wiki/File:Iserlohn-Danzturm_Aussicht.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, významné město Märkischer Kreis v Sauerlandu, Severní Porýní-Vestfálsko; globální scope. Iserlohn je doložen jako „Lon“ kolem roku 1150, městská práva potvrdil hrabě Eberhard von der Mark roku 1278. Zdejší železná ruda a lesní dřevo podporovaly kovoprůmysl; středověká výroba drátu a kroužkových zbrojí pokračovala později jehlami, mosazí, bronzem a dalšími výrobky. Dechenhöhle byla objevena železničními dělníky roku 1868 v Letmathe. Danzturm, 28 m vysoká rozhledna, otevřena 22. května 1909 a je symbolem města; stojí na Fröndenbergu v Stadtwaldu. Další průmyslová destinace Maste-Barendorf. Reprezentativní mapový bod centra: 51.3743, 7.6973, zoom 16. Hero fotografie: Iserlohn-Danzturm Aussicht.jpg, Dat doris, Wikimedia Commons, CC BY-SA 4.0; licenci ověřit na souborové stránce."
+    },
+    {
+      "id": "de-jena",
+      "name": "Jena",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/jena",
+      "source_file": "seo-pages/places/germany/jena.js",
+      "coordinates": {
+        "lat": 50.9271,
+        "lon": 11.5875
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jena",
+        "de": "Jena",
+        "en": "Jena",
+        "es": "Jena",
+        "fr": "Iéna",
+        "it": "Jena",
+        "nl": "Jena"
+      },
+      "aliases": [
+        "Jena",
+        "Jena Thüringen",
+        "Jena Germany"
+      ],
+      "sources": [
+        "https://www.uni-jena.de/en/",
+        "https://www.jena.de/en",
+        "https://commons.wikimedia.org/wiki/File:Universit%C3%A4ts_Hauptgeb%C3%A4ude._Jena.jpg"
+      ],
+      "editorial_notes": "Jena is an independent city in Thuringia and university/science hub on the Saale. University founded 1558; associated with German classicism and Schiller/Goethe; later optical industry connected to Carl Zeiss, Ernst Abbe and Otto Schott. Old market and town hall, historic university main building, JenTower and limestone hills around the valley. Map centre 50.9271,11.5875 zoom 17, historic university/old town. Hero photo Universitäts Hauptgebäude. Jena.jpg by Vitold Muratov, Wikimedia Commons, CC BY-SA 3.0; file page and license checked."
     },
     {
       "id": "de-jever",
@@ -55323,6 +55801,48 @@
       "editorial_notes": "Samostatná landmark landing page v lokálním clusteru Wunsiedel, nikoli globální destinace. Luisenburg-Felsenlabyrinth je rozsáhlé žulové blokové moře na severovýchodním svahu Kösseine ve Fichtelgebirge; reprezentativní bod přesně u geotopu 50.010528, 11.994479, zoom 16. Granit vznikl přibližně před 300 miliony let; krajinu formovalo zvětrávání a gravitační svahové procesy. Goethe navštívil Luisenburg roku 1785 a 1820, používal označení labyrint a rozpoznal zvětrávání jako příčinu tvarů. Oblast byla zpřístupňována od konce 18. století jako krajinářská zahrada a je spojena s historickou tradicí open-air divadla. Od 1. února 2026 je podle Bayerisches Landesamt für Umwelt národním přírodním monumentem. Hero fotografie: 1997-05-15-22 Im Felsenlabyrinth Luisenburg.jpg, Stephan van Helden, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Wunsiedel, Bayerisches Landesamt für Umwelt, DGGV, Wikimedia Commons."
     },
     {
+      "id": "de-magdeburg",
+      "name": "Magdeburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/magdeburg",
+      "source_file": "seo-pages/places/germany/magdeburg.js",
+      "coordinates": {
+        "lat": 52.1205,
+        "lon": 11.6276
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Magdeburg",
+        "de": "Magdeburg",
+        "en": "Magdeburg",
+        "es": "Magdeburgo",
+        "fr": "Magdebourg",
+        "it": "Magdeburgo",
+        "nl": "Maagdenburg"
+      },
+      "aliases": [
+        "Magdeburg, Saxony-Anhalt",
+        "Magdeburg, Sachsen-Anhalt"
+      ],
+      "created_from": "Existing seven-language landing page source"
+    },
+    {
       "id": "de-maintal",
       "name": "Maintal",
       "country_code": "DE",
@@ -55867,6 +56387,55 @@
         "https://commons.wikimedia.org/wiki/File:Burg_Satzvey_(Mechernich).jpg"
       ],
       "editorial_notes": "Kreisstadt? Mechernich is a town in Kreis Euskirchen, NRW, with 44 Ortsteile; official city site describes its tourism profile and Nordeifel setting. Historic industrial identity: lead/zinc ore mining; Grube Günnersdorf mine visitor museum explains mining history, underground work and wartime shelter/hospital use; mining in region ended 1957. Kommern historic village and LVR open-air museum display rural life in Rhineland 15th–19th centuries, about 75 buildings. Burg Satzvey, moated castle in city territory, first documented as Satzvey in 1368; castle complex built 1396–1406 on island in Veybach pond, later remodelled around 1880; historic knight festivals and year-round cultural events. Representative map focus Mechernich town center/station 50.5910,6.65255 zoom 15. Hero photo Burg Satzvey (Mechernich).jpg by Dguendel, Wikimedia Commons, CC BY 4.0. Verified official city tourism, LVR, mine museum, castle history and Naturpark Eifel sources."
+    },
+    {
+      "id": "de-meiningen",
+      "name": "Meiningen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/meiningen",
+      "source_file": "seo-pages/places/germany/meiningen.js",
+      "coordinates": {
+        "lat": 50.5678,
+        "lon": 10.4155
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Meiningen",
+        "de": "Meiningen",
+        "en": "Meiningen",
+        "es": "Meiningen",
+        "fr": "Meiningen",
+        "it": "Meiningen",
+        "nl": "Meiningen"
+      },
+      "aliases": [
+        "Meiningen Thüringen",
+        "Meiningen Germany",
+        "Theaterstadt Meiningen"
+      ],
+      "sources": [
+        "https://www.meiningen.de/",
+        "https://www.meiningen.de/tourismus",
+        "https://www.meiningermuseen.de/",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Elisabethenburg_Meiningen.jpg"
+      ],
+      "editorial_notes": "Historische Kreisstadt Südthüringens im Tal der Werra und ehemalige Residenz des Herzogtums Sachsen-Meiningen. Schloss Elisabethenburg wurde ab 1682 errichtet und prägt die Stadt; die Schlosskirche, der Englische Garten mit dem Denkmal für Johannes Brahms und das klassizistische Theater gehören zu den wichtigen Sehenswürdigkeiten. Meiningen erlangte im 19. Jahrhundert überregionalen Ruf durch das Hoftheater und die reformierte Bühnenkunst der berühmten Meininger Theaterherzöge. Map centre 50.5678,10.4155 zoom 17, historic centre/Schloss Elisabethenburg. Hero photo: Schloss Elisabethenburg Meiningen.jpg, Wikimedia Commons; verify author/license file metadata before production."
     },
     {
       "id": "de-meissen",
@@ -57694,6 +58263,56 @@
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
       "editorial_notes": "Samostatná památková landing page pro Neue Residenz Bamberg, součást lokálního landmark clusteru města Bamberg, mimo globální evropskou síť měst. Barokní rezidence knížecích biskupů vznikala na přelomu 17. a 18. století; dnes zahrnuje přes 40 reprezentačních místností, Kaisersaal, knížecí apartmány, Staatsgalerie a Staatsbibliothek. Vnitřní nádvoří tvoří růžová zahrada s více než 4 000 růžemi, pavilonem a výhledem na historické město. Reprezentativní bod 49.89115,10.88335, map zoom 17. Hero photo 2018 Bamberg Neue Residenz 1.jpg, Klaus Bärwinkel, Wikimedia Commons, CC BY-SA 4.0. Zdroje Bavarian Palace Administration, Bamberg Tourismus, Bamberg.info a Wikimedia Commons."
+    },
+    {
+      "id": "de-neuhaus-am-rennweg",
+      "name": "Neuhaus am Rennweg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neuhaus-am-rennweg",
+      "source_file": "seo-pages/places/germany/neuhaus-am-rennweg.js",
+      "coordinates": {
+        "lat": 50.505,
+        "lon": 11.135
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neuhaus am Rennweg",
+        "de": "Neuhaus am Rennweg",
+        "en": "Neuhaus am Rennweg",
+        "es": "Neuhaus am Rennweg",
+        "fr": "Neuhaus am Rennweg",
+        "it": "Neuhaus am Rennweg",
+        "nl": "Neuhaus am Rennweg"
+      },
+      "aliases": [
+        "Neuhaus am Rennweg",
+        "Neuhaus am Rennweg Thüringen",
+        "Neuhaus am Rennweg Germany"
+      ],
+      "sources": [
+        "https://www.neuhaus-am-rennweg.de/seite/216357/geschichte-von-neuhaus-am-rennweg",
+        "https://www.rennsteig.de/neuhaus-am-rennweg",
+        "https://www.coburg-rennsteig.de/neuhaus-am-rennweg",
+        "https://www.werratal.de/orte/zubringer-neuhaus-am-rennweg/"
+      ],
+      "editorial_notes": "Historical city on the ridge of the southern Thuringian Forest. Rennsteig passes through town; glassworks in Schmalenbuche established 1607, Neuhaus settlement formed around hunting lodge in 1673; Neuhaus, Schmalenbuche and Igelshieb merged in 1923, town status 1933. Wooden Protestant town church consecrated 1892; Geißlerhaus presents glassmaking and technical glass instruments. Hiking and cross-country skiing destination. Map centre 50.5050,11.1350 zoom 16. Hero photo intended to show town wooden church; image/licence metadata needs verified Wikimedia Commons asset before production publication.",
+      "created_from": "SEO_SEQUENCE.md item 2153; seven-language city landing page"
     },
     {
       "id": "de-neumarkt-in-der-oberpfalz",
@@ -61480,6 +62099,58 @@
       ]
     },
     {
+      "id": "de-rudolstadt",
+      "name": "Rudolstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rudolstadt",
+      "source_file": "seo-pages/places/germany/rudolstadt.js",
+      "coordinates": {
+        "lat": 50.7209,
+        "lon": 11.34
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rudolstadt",
+        "de": "Rudolstadt",
+        "en": "Rudolstadt",
+        "es": "Rudolstadt",
+        "fr": "Rudolstadt",
+        "it": "Rudolstadt",
+        "nl": "Rudolstadt"
+      },
+      "aliases": [
+        "Rudolstadt",
+        "Rudolstadt Thüringen",
+        "Rudolstadt Germany",
+        "Schwarzburg-Rudolstadt"
+      ],
+      "sources": [
+        "https://www.rudolstadt.de/tourismus/entdecken-erleben/residenzschloss-heidecksburg",
+        "https://www.rudolstadt.de/kultur/schiller/schloss-heidecksburg",
+        "https://www.thueringer-staedte.de/en/citys/rudolstadt",
+        "https://www.thueringerschloesser.de/en/object/heidecksburg-castle-and-the-castle-gardens/",
+        "https://commons.wikimedia.org/wiki/File:Rudolstadt_Schloss_1.JPG"
+      ],
+      "editorial_notes": "Thuringian former residence town on the Saale. Name first documented 776; town rights 1326; became Schwarzburg-Rudolstadt residence around 1571. Heidecksburg Palace, originally castle, rebuilt in magnificent Baroque style after 1735 fire; palace and museum collections. Goethe and Friedrich Schiller first met in Rudolstadt in 1788; Schiller met Charlotte von Lengefeld, later his wife, here. Historic old town, Schiller House, churches, Thüringer Bauernhäuser open-air folk museum in Heinrich-Heine-Park. Map centre 50.7209,11.3400 zoom 17, historic centre with palace hill. Hero photo Rudolstadt Schloss 1.JPG by Zairon, Wikimedia Commons, CC0 1.0; license verified.",
+      "created_from": "SEO_SEQUENCE.md Rudolstadt city landing page; seven-language implementation"
+    },
+    {
       "id": "de-ruesselsheim-am-main",
       "name": "Rüsselsheim am Main",
       "country_code": "DE",
@@ -61632,6 +62303,59 @@
       ],
       "editorial_notes": "Obec a alpské turistické středisko v Chiemgauských Alpách, v širokém Miesenbachertalu. Ruhpoldingen poprvé písemně doloženo kolem 1193; Ruhpolding, Vachenau a Zell sloučeny do velké obce 1882. Farní kostel St. Georg stavěn od 1738, vysvěcen 1754, rokokový interiér a románská Madona z 12. století. St. Valentin v Zell má románské části a gotický chór s freskami; kaple a Totenbretter odrážejí místní tradice. Železnice z Traunsteinu od 1895. Biatlonová mezinárodní pověst od první světové soutěže v roce 1979, Chiemgau Arena. Mapový bod v centru Ruhpoldingu 47.7628, 12.6481, zoom 15. Hero: Pfarrkirche St. Georg, Flodur63, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Rathaus Ruhpolding, Ruhpolding Tourismus, Erzdiözese München und Freising, Commons.",
       "created_from": "SEO_SEQUENCE.md item 1209; seven-language city landing page"
+    },
+    {
+      "id": "de-saalfeld-saale",
+      "name": "Saalfeld/Saale",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/saalfeld-saale",
+      "source_file": "seo-pages/places/germany/saalfeld-saale.js",
+      "coordinates": {
+        "lat": 50.6475,
+        "lon": 11.3602
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saalfeld/Saale",
+        "de": "Saalfeld/Saale",
+        "en": "Saalfeld/Saale",
+        "es": "Saalfeld/Saale",
+        "fr": "Saalfeld/Saale",
+        "it": "Saalfeld/Saale",
+        "nl": "Saalfeld/Saale"
+      },
+      "aliases": [
+        "Saalfeld/Saale",
+        "Saalfeld Saale",
+        "Saalfeld",
+        "Saalfeld Thüringen",
+        "Saalfeld Germany"
+      ],
+      "sources": [
+        "https://www.saalfeld.de/stadt_verwaltung/stadtinfo/stadtgeschichte/",
+        "https://saalfeld-tourismus.de/erlebnisse/sehenswuerdigkeiten/",
+        "https://www.thueringer-staedte.de/staedte/saalfeld",
+        "https://www.thueringen-entdecken.de/w/opendata/destination/saalfeldsaale",
+        "https://commons.wikimedia.org/wiki/File:Saalfelder_Rathaus.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Saalfeld-Rudolstadt, Thuringia, in Saale valley at edge of Thuringian Slate Mountains. First documented 899 as salauelda; city founded by Frederick Barbarossa around 1180 and town rights in 1208. Fire 1517; Renaissance town hall built 1529–1537. Historic city wall and four surviving historic gates, St John's Church, former Franciscan monastery Stadtmuseum, Hoher Schwarm ruins, former ducal residence. Saalfelder Feengrotten, former alum-shale mine, opened as show mine in 1914; colourful mineral formations. Map centre 50.6475,11.3602 zoom 17, historic market/Renaissance town hall. Hero image Saalfelder Rathaus.jpg by Hanfried, Wikimedia Commons, CC BY-SA 4.0; file page and license checked.",
+      "created_from": "SEO_SEQUENCE.md item 2154; seven-language city landing page"
     },
     {
       "id": "de-saarbruecken",
@@ -61851,6 +62575,50 @@
       "editorial_notes": "Samostatná městská destinace Salzgitter v Dolním Sasku, město založené 1. 4. 1942, složené z 31 městských částí s historickými vesnickými jádry. Regionální název souvisí se solnými prameny u Salzgitter-Bad; železná ruda a hutnictví zásadně změnily oblast ve 30. letech 20. století. Text připomíná nucené práce za nacismu a pamětní místa Jammertal a Westerholz, vedle toho Schloss Salder (1608, městské muzeum), zříceninu Burg Lichtenberg a Salzgittersee vybudované v 60. letech. Muzeum vystavuje kostru ichthyosaura nalezenou při těžbě, datovanou přibližně 115 milionů let. Mapový bod reprezentuje Schloss Salder a muzeum: 52.1356,10.3377, zoom 16. Hero fotografie Salder Schloss 2016-2.jpg, autor Kirchenfan, Wikimedia Commons, CC0 1.0. Zdroje: oficiální Stadt Salzgitter, Tourismus Salzgitter, Wikimedia Commons."
     },
     {
+      "id": "de-salzwedel",
+      "name": "Salzwedel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/salzwedel",
+      "source_file": "seo-pages/places/germany/salzwedel.js",
+      "coordinates": {
+        "lat": 52.8517,
+        "lon": 11.1522
+      },
+      "parent_id": "de-sachsen-anhalt",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salzwedel",
+        "de": "Salzwedel",
+        "en": "Salzwedel",
+        "es": "Salzwedel",
+        "fr": "Salzwedel",
+        "it": "Salzwedel",
+        "nl": "Salzwedel"
+      },
+      "aliases": [
+        "Hansestadt Salzwedel",
+        "Salzwedel, Altmark",
+        "Salzwedel, Saxony-Anhalt",
+        "Salzwedel, Sachsen-Anhalt"
+      ],
+      "editorial_notes": "Historická hanzovní městská destinace v Altmarku na řece Jeetze, hlavní město okresu Altmarkkreis Salzwedel v Sasku-Anhaltsku. Historické jádro má hrázděné domy, cihlové kostely, zbytky středověkého opevnění a dvě městské brány; známé je šikmou věží kostela Panny Marie, Burggartenem, kulturními místy Kunsthaus/Kulturhaus a tradičním Salzwedeler Baumkuchen pečeným po vrstvách na otáčejícím se válci. Centrum 52.8517,11.1522 zoom 16. Hero fotografie Salzwedel Norden.jpg, Silesia711, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Altmark tourism https://www.altmark.de/fileadmin/redaktion/altmark_de/service/broschueren/200513_web_brosch%C3%BCre_EN.pdf ; https://www.altmark.de/fileadmin/redaktion/design_altmark_de/user_upload/SAW_In_und_um_2022_final.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Salzwedel_Norden.jpg"
+    },
+    {
       "id": "de-schifferstadt",
       "name": "Schifferstadt",
       "country_code": "DE",
@@ -61944,6 +62712,54 @@
         "https://commons.wikimedia.org/wiki/File:Dom%C3%A4ne_Schladen_01.jpg"
       ],
       "editorial_notes": "Samostatná městská landing page pro Schladen, Ortsteil a správní sídlo Schladen-Werla v Landkreis Wolfenbüttel, Niedersachsen. Oker, neolitické nálezy, nedaleká císařská falc Werla (významná v 10.–11. století), historický zámecký/ Domäne areál, bergfried doložený výzkumem 1956, požár 1699, Heimathaus Alte Mühle ve vodním mlýně z roku 1704 a regionální archeologická sbírka; významný architekt Leo von Klenze. Reprezentativní mapový střed: 52.0230,10.5415, zoom 16. Hero fotografie Domäne Schladen 01.jpg, GeorgDerReisende, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Gemeinde Schladen-Werla, Kaiserpfalz Werla, Niedersächsische Mühlenstraße, Wikimedia Commons."
+    },
+    {
+      "id": "de-schleiz",
+      "name": "Schleiz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schleiz",
+      "source_file": "seo-pages/places/germany/schleiz.js",
+      "coordinates": {
+        "lat": 50.5786,
+        "lon": 11.812
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schleiz",
+        "de": "Schleiz",
+        "en": "Schleiz",
+        "es": "Schleiz",
+        "fr": "Schleiz",
+        "it": "Schleiz",
+        "nl": "Schleiz"
+      },
+      "aliases": [
+        "Schleiz Thüringen",
+        "Schleiz Germany",
+        "Schleiz Saale-Orla-Kreis"
+      ],
+      "sources": [
+        "https://schleiz.de/tourismus-freizeit/tourismus/top-10-highlights-in-schleiz/schlossruine-und-schlosspark",
+        "https://schleiz.de/tourismus-freizeit/tourismus/top-10-highlights-in-schleiz/saaleturm-burgk",
+        "https://commons.wikimedia.org/wiki/File:Schleiz_Schloss_Turmruine_hell.JPG"
+      ],
+      "editorial_notes": "Schleiz, město a sídlo Saale-Orla-Kreis v Durynsku. Historické město spojené s mladší linií knížat Reuss; zámek doložen jako Haus zu Schleiz 1367, jako Schloss 1384. Po požárech byl přestavován, rezidenční podoba z roku 1840 zničena bombardováním 8. dubna 1945; zachovaly se dvě věžové ruiny. Historické centrum s neorenesanční radnicí (přestavba 1880), Stadtkirche St. Georg, Schlosspark a okolní krajina Saale. Saaleturm v místní části Burgk otevřen 2011, výška 43 m, vyhlídka na Saalekaskaden a Schloss Burgk. Mapa: centrum Schleiz 50.5786, 11.8120 zoom 17. Hero photo: Schleiz Schloss Turmruine hell.JPG, Wikswat, Wikimedia Commons, CC BY 3.0, ověřená stránka souboru."
     },
     {
       "id": "de-schleusingen",
@@ -62355,6 +63171,34 @@
         "https://www.denkmalschutz.de/denkmal/Schloss-Pommersfelden.html"
       ],
       "editorial_notes": "Barokní tříkřídlý zámecký komplex s čestným dvorem a protilehlým Marstallem, vybudovaný v letech 1711–1718 pro Lothara Franze von Schönborn jako soukromá letní rezidence. Architektonický návrh spojil Johanna Dientzenhofera, Johanna Lukase von Hildebrandta a Maximiliana von Welsche. Reprezentativní bod 49.76274, 10.82049, map zoom 16. Hlavní fotografie 2017SchlossWeissensteinPommersfelden.jpg, Stefan Oemisch, Wikimedia Commons, CC BY-SA 4.0. Zdroje obec Pommersfelden, rodina Schönborn a Deutsche Stiftung Denkmalschutz."
+    },
+    {
+      "id": "de-schmalkalden",
+      "name": "Schmalkalden",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schmalkalden",
+      "source_file": "seo-pages/places/germany/schmalkalden.js",
+      "coordinates": {
+        "lat": 50.7218,
+        "lon": 10.4517
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
     },
     {
       "id": "de-schoenenberg-kuebelberg",
@@ -63640,6 +64484,57 @@
       "editorial_notes": "Kreisstadt Landkreis Sömmerda, historické město na Unstrutě s tržištěm, radnicí, kostelem sv. Bonifáce, částmi středověké městské hradby a industriální historií Nicolaus von Dreyse, zbrojní výrobou a kancelářskými stroji. Mapový bod historického centra a radnice: 51.1621,11.1173, zoom 16. Hero fotografie: Rathaus Sömmerda2.JPG, Michael Sander, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.soemmerda.de/stadt/stadtinformationen/geschichte ; https://www.soemmerda.de/tourismus-kultur/tourist-informationen/sehenswuerdigkeiten ; https://erfurter-bahn.de/fuer-fahrgaeste/reiseplanung/ausflugsziele/soemmerda ; https://commons.wikimedia.org/wiki/File:Rathaus_S%C3%B6mmerda2.JPG"
     },
     {
+      "id": "de-sonneberg",
+      "name": "Sonneberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sonneberg",
+      "source_file": "seo-pages/places/germany/sonneberg.js",
+      "coordinates": {
+        "lat": 50.359,
+        "lon": 11.174
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sonneberg",
+        "de": "Sonneberg",
+        "en": "Sonneberg",
+        "es": "Sonneberg",
+        "fr": "Sonneberg",
+        "it": "Sonneberg",
+        "nl": "Sonneberg"
+      },
+      "aliases": [
+        "Sonneberg",
+        "Sonneberg Thüringen",
+        "Sonneberg Germany",
+        "Spielzeugstadt Sonneberg"
+      ],
+      "sources": [
+        "https://sonneberg.de/erleben/tourismus.html",
+        "https://sonneberg.de/erleben/interessantes-vor-ort/stadtarchiv/historische-bauten.html",
+        "https://www.spielzeugmuseum-sonneberg.de/das-haus/",
+        "https://www.thueringen-entdecken.de/en/w/opendata/destination/sonneberg",
+        "https://commons.wikimedia.org/wiki/File:Sonneberg_Spielzeugmuseum_01.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Sonneberg in Südthüringen am Südhang des Thüringer Waldes, nahe der bayerischen Grenze. Ortsname erstmals 1207 belegt; mittelalterliche Siedlung unterhalb der Burg. Spielwarenindustrie entwickelte sich aus saisonaler Heimarbeit, Sonneberg wurde im 19. und frühen 20. Jahrhundert zu einem weltweit bekannten Spielzeugzentrum. Deutsches Spielzeugmuseum 1901 gegründet, älteste Spielzeugsammlung Deutschlands laut regionalem Tourismus; offizielles Museum beschreibt Sammlung mit rund 100.000 Objekten und mehr als 6.000 ausgestellten Exponaten. Historische Meile zeigt Produktionsstätten, Villen und den Bahnhof als früheren Versandknoten. Weitere Stadtmerkmale: Neues Rathaus von 1927/28, Stadtkirche St. Peter, Sternwarte/Astronomiemuseum, Nautiland und naturnahes Umfeld. Repräsentativ map center: 50.3590,11.1740 zoom 16 (Spielzeugmuseum/PIKO-Platz zentrale Innenstadt). Hero photo: Sonneberg Spielzeugmuseum 01.jpg, author ErwinMeier, Wikimedia Commons, CC BY-SA 4.0; image depicts museum building, license and author verified on file page. Quellen: Stadt Sonneberg Tourismus; Historische Meile; Deutsches Spielzeugmuseum; Thüringen Tourismus; Wikimedia Commons."
+    },
+    {
       "id": "de-sonthofen",
       "name": "Sonthofen",
       "country_code": "DE",
@@ -64010,6 +64905,57 @@
       }
     },
     {
+      "id": "de-stadtroda",
+      "name": "Stadtroda",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/stadtroda",
+      "source_file": "seo-pages/places/germany/stadtroda.js",
+      "coordinates": {
+        "lat": 50.8572,
+        "lon": 11.7276
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stadtroda",
+        "de": "Stadtroda",
+        "en": "Stadtroda",
+        "es": "Stadtroda",
+        "fr": "Stadtroda",
+        "it": "Stadtroda",
+        "nl": "Stadtroda"
+      },
+      "aliases": [
+        "Stadtroda, Thüringen",
+        "Stadtroda, Thuringia",
+        "Stadtroda, Saale-Holzland-Kreis",
+        "Stadtroda, Germany"
+      ],
+      "sources": [
+        "https://www.stadtroda.de/seite/150675/startseite.html",
+        "https://www.stadtroda.de/seite/154099/stadtgeschichte.html",
+        "https://www.stadtroda.de/verzeichnis/objekt.php?mandat=123911",
+        "https://www.stadtroda.de/verzeichnis/objekt.php?mandat=123912",
+        "https://commons.wikimedia.org/wiki/File:Stadtroda.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a významné město Saale-Holzland-Kreis v Durynsku. Stadtroda (historicky Roda) vznikla v údolí stejnojmenné řeky; měšťané doloženi 1251, širší městská práva 1310. Velký požár 1638 zničil kostel, zámek, radnici a řadu domů. Stadtkirche St. Salvator byla vysvěcena 1655; zámek získával současnou podobu 1663–1734. Heilig-Kreuz-Kirche má románský východní věžový trakt. Charakter města tvoří údolí Rody, červené pískovcové svahy, schodiště, mosty a okolní lesy. Reprezentativní mapový bod v historickém centru: 50.8572, 11.7276, zoom 17. Hero photo: Stadtroda.jpg, ArtMechanic, Wikimedia Commons, GFDL 1.2 or later. Zdroje: město Stadtroda a Wikimedia Commons."
+    },
+    {
       "id": "de-starnberg",
       "name": "Starnberg",
       "country_code": "DE",
@@ -64261,6 +65207,48 @@
         "https://commons.wikimedia.org/wiki/File:Neues_Schloss,_Schlossplatz,_Stuttgart.jpg"
       ],
       "editorial_notes": "Landeshauptstadt Baden-Württembergs, selbständiger Stadtkreis und bedeutendes Kultur-, Wirtschafts- und Verkehrszentrum im Neckarbecken. Stuttgart geht auf ein um 950 von Liudolf, Herzog von Schwaben, gegründetes Gestüt zurück; der Name Stuotgarten erinnert an die Pferdezucht. Schlossplatz mit barocker Gartenanlage, rund 30 m hoher Jubiläumssäule und Neuem Schloss als Residenz der württembergischen Herzöge und Könige. Stuttgart liegt in einem hügeligen Talkessel mit Neckar, Wäldern und Weinbergen. Fernsehturm auf Hoher Bopser 1956 eröffnet, 216 m hoch und weltweit erster moderner Fernsehturm aus Stahlbeton. Automobilgeschichte prägt Stadt mit Mercedes-Benz und Porsche; Weissenhofsiedlung (1927, Le Corbusier) gehört zum UNESCO-Welterbe als Teil des Werkes von Le Corbusier. Repräsentativer Map-Punkt Schlossplatz/Neues Schloss: 48.7785,9.1795, zoom 17. Hero-Foto Neues Schloss, Schlossplatz, Stuttgart.jpg von Saptarshi Pal, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Stuttgart Stadtporträt, Schlossplatz, Fernsehturm und Stadtgeschichte; Wikimedia Commons Fotodatei."
+    },
+    {
+      "id": "de-suhl",
+      "name": "Suhl",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/suhl",
+      "source_file": "seo-pages/places/germany/suhl.js",
+      "coordinates": {
+        "lat": 50.6097,
+        "lon": 10.688
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Suhl",
+        "de": "Suhl",
+        "en": "Suhl",
+        "es": "Suhl",
+        "fr": "Suhl",
+        "it": "Suhl",
+        "nl": "Suhl"
+      },
+      "aliases": [
+        "Suhl, Thuringia",
+        "Suhl, Thüringen"
+      ],
+      "created_from": "Existing seven-language landing page source"
     },
     {
       "id": "de-sulzbach-rosenberg",
@@ -66619,6 +67607,55 @@
         "https://commons.wikimedia.org/wiki/File:Weilheim_in_Oberbayern,_Marienplatz_mit_Mariens%C3%A4ule.jpg"
       ],
       "editorial_notes": "Historické město Horního Bavorska a centrum Pfaffenwinkelu, první písemná zmínka jako Wilhaim 1010, poprvé označeno jako město 1238. Středověké opevnění ze 14. století, dochována část hradeb. Marienplatz s mariánským sloupem z 1698 a historickými měšťanskými domy; kostel Mariä Himmelfahrt podle Hanse Krumppera 1624–1628 s raně barokními stropními malbami a Wessobrunner štukem. Weilheimer Schule jako významné centrum sakrálního umění 16.–17. století; Stadtmuseum založené 1882 v bývalé radnici s městskou historií, uměním a archeologií. Souřadnice 47.8394, 11.1418, zoom 16. Hero fotografie Marienplatz mit Mariensäule, Dguendel, Wikimedia Commons, CC BY 4.0. Zdroje: Stadt Weilheim, Weilheim Tourismus, Stadtmuseum Weilheim, Wikimedia Commons."
+    },
+    {
+      "id": "de-weimar",
+      "name": "Weimar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/weimar",
+      "source_file": "seo-pages/places/germany/weimar.js",
+      "coordinates": {
+        "lat": 50.9795,
+        "lon": 11.329
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weimar",
+        "de": "Weimar",
+        "en": "Weimar",
+        "es": "Weimar",
+        "fr": "Weimar",
+        "it": "Weimar",
+        "nl": "Weimar"
+      },
+      "aliases": [
+        "Weimar",
+        "Weimar Thüringen",
+        "Weimar Germany",
+        "Kulturstadt Weimar"
+      ],
+      "sources": [
+        "https://www.weimar.de/en/",
+        "https://www.unesco.org/en",
+        "https://commons.wikimedia.org/wiki/File:Weimar_Marktplatz_mit_Rathaus.jpg"
+      ],
+      "editorial_notes": "Samostatná historická a kulturní městská destinace v Durynsku. Mapový bod 50.9795,11.3290 vychází z existující landing page a centra na Marktplatz. Město je spojeno s Goethe a Schillerem, německou klasikou, Bauhausem a UNESCO památkami; má vlastní sedmijazyčnou landing page."
     },
     {
       "id": "de-weinheim",
@@ -78694,874 +79731,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "de-bad-berka",
-      "name": "Bad Berka",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bad-berka",
-      "source_file": "seo-pages/places/germany/bad-berka.js",
-      "coordinates": {
-        "lat": 50.8985,
-        "lon": 11.2886
-      },
-      "parent_id": "de-thueringen",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bad Berka",
-        "de": "Bad Berka",
-        "en": "Bad Berka",
-        "es": "Bad Berka",
-        "fr": "Bad Berka",
-        "it": "Bad Berka",
-        "nl": "Bad Berka"
-      },
-      "aliases": [
-        "Bad Berka",
-        "Bad Berka, Thüringen",
-        "Bad Berka, Thuringia",
-        "Bad Berka, Germany"
-      ],
-      "sources": [
-        "https://www.bad-berka.de/leben/stadtportrait/stadtgeschichte/",
-        "https://www.bad-berka.de/tourismus/sehenswertes/kurpark/",
-        "https://www.bad-berka.de/tourismus/sehenswertes/goethebrunnen/",
-        "https://www.bad-berka.de/tourismus/sehenswertes/rathaus-und-markt/",
-        "https://commons.wikimedia.org/wiki/File:Goethe_park,_Bad_Berka_2.jpg"
-      ],
-      "editorial_notes": "Kleine Kurstadt im Weimarer Land, Thüringen. Erstmals als Bercha 1119 erwähnt; 1813 wurde mit Unterstützung des Weimarer Herzogs Carl August eine Badeanstalt an Schwefel- und Eisenquellen gegründet, Goethe wirkte an der Entwicklung des Kurparks mit. Coudray-Haus 1825 eröffnet; Bad Berka erhielt 1911 offiziell den Zusatz Bad. Kurpark rund 11 ha, Goethebrunnen, klassizistischer Markt/Rathaus, Paulinenturm und Ilmtal. Kartenmittelpunkt Kurpark/Goethebrunnen: 50.8985,11.2886, zoom 16. Hero-Foto Goethepark Bad Berka 2.jpg, Aschroet, Wikimedia Commons, CC0 1.0. Quellen: Stadt Bad Berka, Weimarer Land Tourismus, Wikimedia Commons."
-    },
-    {
-      "id": "de-sonneberg",
-      "name": "Sonneberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/sonneberg",
-      "source_file": "seo-pages/places/germany/sonneberg.js",
-      "coordinates": {
-        "lat": 50.359,
-        "lon": 11.174
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sonneberg",
-        "de": "Sonneberg",
-        "en": "Sonneberg",
-        "es": "Sonneberg",
-        "fr": "Sonneberg",
-        "it": "Sonneberg",
-        "nl": "Sonneberg"
-      },
-      "aliases": [
-        "Sonneberg",
-        "Sonneberg Thüringen",
-        "Sonneberg Germany",
-        "Spielzeugstadt Sonneberg"
-      ],
-      "sources": [
-        "https://sonneberg.de/erleben/tourismus.html",
-        "https://sonneberg.de/erleben/interessantes-vor-ort/stadtarchiv/historische-bauten.html",
-        "https://www.spielzeugmuseum-sonneberg.de/das-haus/",
-        "https://www.thueringen-entdecken.de/en/w/opendata/destination/sonneberg",
-        "https://commons.wikimedia.org/wiki/File:Sonneberg_Spielzeugmuseum_01.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Sonneberg in Südthüringen am Südhang des Thüringer Waldes, nahe der bayerischen Grenze. Ortsname erstmals 1207 belegt; mittelalterliche Siedlung unterhalb der Burg. Spielwarenindustrie entwickelte sich aus saisonaler Heimarbeit, Sonneberg wurde im 19. und frühen 20. Jahrhundert zu einem weltweit bekannten Spielzeugzentrum. Deutsches Spielzeugmuseum 1901 gegründet, älteste Spielzeugsammlung Deutschlands laut regionalem Tourismus; offizielles Museum beschreibt Sammlung mit rund 100.000 Objekten und mehr als 6.000 ausgestellten Exponaten. Historische Meile zeigt Produktionsstätten, Villen und den Bahnhof als früheren Versandknoten. Weitere Stadtmerkmale: Neues Rathaus von 1927/28, Stadtkirche St. Peter, Sternwarte/Astronomiemuseum, Nautiland und naturnahes Umfeld. Repräsentativ map center: 50.3590,11.1740 zoom 16 (Spielzeugmuseum/PIKO-Platz zentrale Innenstadt). Hero photo: Sonneberg Spielzeugmuseum 01.jpg, author ErwinMeier, Wikimedia Commons, CC BY-SA 4.0; image depicts museum building, license and author verified on file page. Quellen: Stadt Sonneberg Tourismus; Historische Meile; Deutsches Spielzeugmuseum; Thüringen Tourismus; Wikimedia Commons."
-    },
-    {
-      "id": "de-neuhaus-am-rennweg",
-      "name": "Neuhaus am Rennweg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/neuhaus-am-rennweg",
-      "source_file": "seo-pages/places/germany/neuhaus-am-rennweg.js",
-      "coordinates": {
-        "lat": 50.505,
-        "lon": 11.135
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neuhaus am Rennweg",
-        "de": "Neuhaus am Rennweg",
-        "en": "Neuhaus am Rennweg",
-        "es": "Neuhaus am Rennweg",
-        "fr": "Neuhaus am Rennweg",
-        "it": "Neuhaus am Rennweg",
-        "nl": "Neuhaus am Rennweg"
-      },
-      "aliases": [
-        "Neuhaus am Rennweg",
-        "Neuhaus am Rennweg Thüringen",
-        "Neuhaus am Rennweg Germany"
-      ],
-      "sources": [
-        "https://www.neuhaus-am-rennweg.de/seite/216357/geschichte-von-neuhaus-am-rennweg",
-        "https://www.rennsteig.de/neuhaus-am-rennweg",
-        "https://www.coburg-rennsteig.de/neuhaus-am-rennweg",
-        "https://www.werratal.de/orte/zubringer-neuhaus-am-rennweg/"
-      ],
-      "editorial_notes": "Historical city on the ridge of the southern Thuringian Forest. Rennsteig passes through town; glassworks in Schmalenbuche established 1607, Neuhaus settlement formed around hunting lodge in 1673; Neuhaus, Schmalenbuche and Igelshieb merged in 1923, town status 1933. Wooden Protestant town church consecrated 1892; Geißlerhaus presents glassmaking and technical glass instruments. Hiking and cross-country skiing destination. Map centre 50.5050,11.1350 zoom 16. Hero photo intended to show town wooden church; image/licence metadata needs verified Wikimedia Commons asset before production publication.",
-      "created_from": "SEO_SEQUENCE.md item 2153; seven-language city landing page"
-    },
-    {
-      "id": "de-rudolstadt",
-      "name": "Rudolstadt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/rudolstadt",
-      "source_file": "seo-pages/places/germany/rudolstadt.js",
-      "coordinates": {
-        "lat": 50.7209,
-        "lon": 11.34
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rudolstadt",
-        "de": "Rudolstadt",
-        "en": "Rudolstadt",
-        "es": "Rudolstadt",
-        "fr": "Rudolstadt",
-        "it": "Rudolstadt",
-        "nl": "Rudolstadt"
-      },
-      "aliases": [
-        "Rudolstadt",
-        "Rudolstadt Thüringen",
-        "Rudolstadt Germany",
-        "Schwarzburg-Rudolstadt"
-      ],
-      "sources": [
-        "https://www.rudolstadt.de/tourismus/entdecken-erleben/residenzschloss-heidecksburg",
-        "https://www.rudolstadt.de/kultur/schiller/schloss-heidecksburg",
-        "https://www.thueringer-staedte.de/en/citys/rudolstadt",
-        "https://www.thueringerschloesser.de/en/object/heidecksburg-castle-and-the-castle-gardens/",
-        "https://commons.wikimedia.org/wiki/File:Rudolstadt_Schloss_1.JPG"
-      ],
-      "editorial_notes": "Thuringian former residence town on the Saale. Name first documented 776; town rights 1326; became Schwarzburg-Rudolstadt residence around 1571. Heidecksburg Palace, originally castle, rebuilt in magnificent Baroque style after 1735 fire; palace and museum collections. Goethe and Friedrich Schiller first met in Rudolstadt in 1788; Schiller met Charlotte von Lengefeld, later his wife, here. Historic old town, Schiller House, churches, Thüringer Bauernhäuser open-air folk museum in Heinrich-Heine-Park. Map centre 50.7209,11.3400 zoom 17, historic centre with palace hill. Hero photo Rudolstadt Schloss 1.JPG by Zairon, Wikimedia Commons, CC0 1.0; license verified.",
-      "created_from": "SEO_SEQUENCE.md Rudolstadt city landing page; seven-language implementation"
-    },
-    {
-      "id": "de-saalfeld-saale",
-      "name": "Saalfeld/Saale",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/saalfeld-saale",
-      "source_file": "seo-pages/places/germany/saalfeld-saale.js",
-      "coordinates": {
-        "lat": 50.6475,
-        "lon": 11.3602
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Saalfeld/Saale",
-        "de": "Saalfeld/Saale",
-        "en": "Saalfeld/Saale",
-        "es": "Saalfeld/Saale",
-        "fr": "Saalfeld/Saale",
-        "it": "Saalfeld/Saale",
-        "nl": "Saalfeld/Saale"
-      },
-      "aliases": [
-        "Saalfeld/Saale",
-        "Saalfeld Saale",
-        "Saalfeld",
-        "Saalfeld Thüringen",
-        "Saalfeld Germany"
-      ],
-      "sources": [
-        "https://www.saalfeld.de/stadt_verwaltung/stadtinfo/stadtgeschichte/",
-        "https://saalfeld-tourismus.de/erlebnisse/sehenswuerdigkeiten/",
-        "https://www.thueringer-staedte.de/staedte/saalfeld",
-        "https://www.thueringen-entdecken.de/w/opendata/destination/saalfeldsaale",
-        "https://commons.wikimedia.org/wiki/File:Saalfelder_Rathaus.jpg"
-      ],
-      "editorial_notes": "Kreisstadt Landkreis Saalfeld-Rudolstadt, Thuringia, in Saale valley at edge of Thuringian Slate Mountains. First documented 899 as salauelda; city founded by Frederick Barbarossa around 1180 and town rights in 1208. Fire 1517; Renaissance town hall built 1529–1537. Historic city wall and four surviving historic gates, St John's Church, former Franciscan monastery Stadtmuseum, Hoher Schwarm ruins, former ducal residence. Saalfelder Feengrotten, former alum-shale mine, opened as show mine in 1914; colourful mineral formations. Map centre 50.6475,11.3602 zoom 17, historic market/Renaissance town hall. Hero image Saalfelder Rathaus.jpg by Hanfried, Wikimedia Commons, CC BY-SA 4.0; file page and license checked.",
-      "created_from": "SEO_SEQUENCE.md item 2154; seven-language city landing page"
-    },
-    {
-      "id": "de-eisenberg",
-      "name": "Eisenberg",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/eisenberg",
-      "source_file": "seo-pages/places/germany/eisenberg.js",
-      "coordinates": {
-        "lat": 50.967,
-        "lon": 11.9045
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Eisenberg",
-        "de": "Eisenberg",
-        "en": "Eisenberg",
-        "es": "Eisenberg",
-        "fr": "Eisenberg",
-        "it": "Eisenberg",
-        "nl": "Eisenberg"
-      },
-      "aliases": [
-        "Eisenberg, Thüringen",
-        "Eisenberg, Thuringia",
-        "Eisenberg, Saale-Holzland-Kreis",
-        "Eisenberg, Germany"
-      ],
-      "sources": [
-        "https://www.stadt-eisenberg.de/stadt/stadtgeschichte",
-        "https://www.stadt-eisenberg.de/tourismus/sehenswuerdigkeiten",
-        "https://www.saale-unstrut-tourismus.de/region/highlights/detail/schloss-christiansburg/",
-        "https://commons.wikimedia.org/wiki/File:20040507040DR_Eisenberg_Schlo%C3%9F_Christianenburg.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace a Kreisstadt Saale-Holzland-Kreis v Durynsku. Plánované město a opevnění vznikaly ve 2. polovině 12. století, městská práva 1274. Herzog Christian von Sachsen-Eisenberg zvolil Eisenberg za rezidenci roku 1675 a přestavěl hrad na barokní Schloss Christiansburg; Schlosskirche St. Trinitatis byla dokončena 1692. Zámecká zahrada, historické tržiště, Stadtkirche St. Peter a Klötznersches Haus / Stadtmuseum jsou další zajímavosti. Reprezentativní mapový bod v historickém centru u Schloss Christiansburg: 50.9670, 11.9045, zoom 17. Hero photo: 20040507040DR Eisenberg Schloß Christianenburg.jpg, Jörg Blobelt, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Eisenberg, Saale-Unstrut Tourismus a Wikimedia Commons."
-    },
-    {
-      "id": "de-stadtroda",
-      "name": "Stadtroda",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/stadtroda",
-      "source_file": "seo-pages/places/germany/stadtroda.js",
-      "coordinates": {
-        "lat": 50.8572,
-        "lon": 11.7276
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stadtroda",
-        "de": "Stadtroda",
-        "en": "Stadtroda",
-        "es": "Stadtroda",
-        "fr": "Stadtroda",
-        "it": "Stadtroda",
-        "nl": "Stadtroda"
-      },
-      "aliases": [
-        "Stadtroda, Thüringen",
-        "Stadtroda, Thuringia",
-        "Stadtroda, Saale-Holzland-Kreis",
-        "Stadtroda, Germany"
-      ],
-      "sources": [
-        "https://www.stadtroda.de/seite/150675/startseite.html",
-        "https://www.stadtroda.de/seite/154099/stadtgeschichte.html",
-        "https://www.stadtroda.de/verzeichnis/objekt.php?mandat=123911",
-        "https://www.stadtroda.de/verzeichnis/objekt.php?mandat=123912",
-        "https://commons.wikimedia.org/wiki/File:Stadtroda.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace a významné město Saale-Holzland-Kreis v Durynsku. Stadtroda (historicky Roda) vznikla v údolí stejnojmenné řeky; měšťané doloženi 1251, širší městská práva 1310. Velký požár 1638 zničil kostel, zámek, radnici a řadu domů. Stadtkirche St. Salvator byla vysvěcena 1655; zámek získával současnou podobu 1663–1734. Heilig-Kreuz-Kirche má románský východní věžový trakt. Charakter města tvoří údolí Rody, červené pískovcové svahy, schodiště, mosty a okolní lesy. Reprezentativní mapový bod v historickém centru: 50.8572, 11.7276, zoom 17. Hero photo: Stadtroda.jpg, ArtMechanic, Wikimedia Commons, GFDL 1.2 or later. Zdroje: město Stadtroda a Wikimedia Commons."
-    },
-    {
-      "id": "de-schleiz",
-      "name": "Schleiz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schleiz",
-      "source_file": "seo-pages/places/germany/schleiz.js",
-      "coordinates": {
-        "lat": 50.5786,
-        "lon": 11.812
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Schleiz",
-        "de": "Schleiz",
-        "en": "Schleiz",
-        "es": "Schleiz",
-        "fr": "Schleiz",
-        "it": "Schleiz",
-        "nl": "Schleiz"
-      },
-      "aliases": [
-        "Schleiz Thüringen",
-        "Schleiz Germany",
-        "Schleiz Saale-Orla-Kreis"
-      ],
-      "sources": [
-        "https://schleiz.de/tourismus-freizeit/tourismus/top-10-highlights-in-schleiz/schlossruine-und-schlosspark",
-        "https://schleiz.de/tourismus-freizeit/tourismus/top-10-highlights-in-schleiz/saaleturm-burgk",
-        "https://commons.wikimedia.org/wiki/File:Schleiz_Schloss_Turmruine_hell.JPG"
-      ],
-      "editorial_notes": "Schleiz, město a sídlo Saale-Orla-Kreis v Durynsku. Historické město spojené s mladší linií knížat Reuss; zámek doložen jako Haus zu Schleiz 1367, jako Schloss 1384. Po požárech byl přestavován, rezidenční podoba z roku 1840 zničena bombardováním 8. dubna 1945; zachovaly se dvě věžové ruiny. Historické centrum s neorenesanční radnicí (přestavba 1880), Stadtkirche St. Georg, Schlosspark a okolní krajina Saale. Saaleturm v místní části Burgk otevřen 2011, výška 43 m, vyhlídka na Saalekaskaden a Schloss Burgk. Mapa: centrum Schleiz 50.5786, 11.8120 zoom 17. Hero photo: Schleiz Schloss Turmruine hell.JPG, Wikswat, Wikimedia Commons, CC BY 3.0, ověřená stránka souboru."
-    },
-    {
-      "id": "de-greiz",
-      "name": "Greiz",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/greiz",
-      "source_file": "seo-pages/places/germany/greiz.js",
-      "coordinates": {
-        "lat": 50.6578,
-        "lon": 12.199
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Greiz",
-        "de": "Greiz",
-        "en": "Greiz",
-        "es": "Greiz",
-        "fr": "Greiz",
-        "it": "Greiz",
-        "nl": "Greiz"
-      },
-      "aliases": [
-        "Greiz Thüringen",
-        "Greiz Vogtland",
-        "Greiz Germany",
-        "Greiz Landkreis"
-      ],
-      "sources": [
-        "https://www.greiz.de/fileadmin/greiz/tourismus_kultur/tourismus/Sehenswuerdigkeiten/Greiz-entdecken_und_erleben.pdf",
-        "https://www.thueringerschloesser.de/themen/residenzenlandschaft/",
-        "https://www.urlaubsland-thueringen.de/staedte/greiz/",
-        "https://commons.wikimedia.org/wiki/File:Oberes_Schloss_Greiz.JPG"
-      ],
-      "editorial_notes": "Historische Kreisstadt im Thüringer Vogtland, ehemalige Residenz des Fürstentums Reuß älterer Linie im Tal der Weißen Elster. Oberes Schloss Höhenburg vor 1189 belegt; Unteres Schloss 1564 für jüngere Reuß-Linie, nach Stadtbrand 1802 klassizistisch wiederaufgebaut und ab 1809 Hauptresidenz. Stadtkirche St. Marien, Rathaus, Jugendstil-Altstadt. Fürstlich Greizer Park fast 50 ha, barocker Garten zum englischen Landschaftspark, Sommerpalais mit Kunst- und Satiricum-Sammlungen. Map centre historic palace ensemble 50.6578,12.1990 zoom 17. Hero photo Oberes Schloss Greiz.JPG by Michael Sander, Wikimedia Commons, CC BY-SA 3.0; file page/license verified. Sources city Greiz, Thuringian Castles and Gardens Foundation, Thuringia tourism, Wikimedia Commons."
-    },
-    {
-      "id": "de-meiningen",
-      "name": "Meiningen",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/meiningen",
-      "source_file": "seo-pages/places/germany/meiningen.js",
-      "coordinates": {
-        "lat": 50.5678,
-        "lon": 10.4155
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Meiningen",
-        "de": "Meiningen",
-        "en": "Meiningen",
-        "es": "Meiningen",
-        "fr": "Meiningen",
-        "it": "Meiningen",
-        "nl": "Meiningen"
-      },
-      "aliases": [
-        "Meiningen Thüringen",
-        "Meiningen Germany",
-        "Theaterstadt Meiningen"
-      ],
-      "sources": [
-        "https://www.meiningen.de/",
-        "https://www.meiningen.de/tourismus",
-        "https://www.meiningermuseen.de/",
-        "https://commons.wikimedia.org/wiki/File:Schloss_Elisabethenburg_Meiningen.jpg"
-      ],
-      "editorial_notes": "Historische Kreisstadt Südthüringens im Tal der Werra und ehemalige Residenz des Herzogtums Sachsen-Meiningen. Schloss Elisabethenburg wurde ab 1682 errichtet und prägt die Stadt; die Schlosskirche, der Englische Garten mit dem Denkmal für Johannes Brahms und das klassizistische Theater gehören zu den wichtigen Sehenswürdigkeiten. Meiningen erlangte im 19. Jahrhundert überregionalen Ruf durch das Hoftheater und die reformierte Bühnenkunst der berühmten Meininger Theaterherzöge. Map centre 50.5678,10.4155 zoom 17, historic centre/Schloss Elisabethenburg. Hero photo: Schloss Elisabethenburg Meiningen.jpg, Wikimedia Commons; verify author/license file metadata before production."
-    },
-    {
-      "id": "de-schmalkalden",
-      "name": "Schmalkalden",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/schmalkalden",
-      "source_file": "seo-pages/places/germany/schmalkalden.js",
-      "coordinates": {
-        "lat": 50.7218,
-        "lon": 10.4517
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "de-erfurt",
-      "name": "Erfurt",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/erfurt",
-      "source_file": "seo-pages/places/germany/erfurt.js",
-      "coordinates": {
-        "lat": 50.9787,
-        "lon": 11.0328
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Erfurt",
-        "de": "Erfurt",
-        "en": "Erfurt",
-        "es": "Erfurt",
-        "fr": "Erfurt",
-        "it": "Erfurt",
-        "nl": "Erfurt"
-      },
-      "aliases": [
-        "Erfurt",
-        "Erfurt Thüringen",
-        "Erfurt Germany",
-        "Landeshauptstadt Erfurt"
-      ],
-      "sources": [
-        "https://www.erfurt-tourismus.de/en/unesco/",
-        "https://www.erfurt-tourismus.de/en/all-about-erfurt/places-of-interest",
-        "https://whc.unesco.org/en/list/1656/",
-        "https://commons.wikimedia.org/wiki/File:Kraemerbruecke_und_Aegidienkirche_Erfurt_2017.jpg"
-      ],
-      "editorial_notes": "Samostatná městská destinace a hlavní město Thüringen. Historické centrum s Krämerbrücke (kamenná, přestavěna 1325, nepřetržitě zastavěná a obývaná), Domplatz s Mariánským dómem a Severinskou kostelí, Augustiniánský klášter a Petersberg. Židovské středověké dědictví Erfurtu (Stará synagoga, mikve, Kamenný dům) zapsáno na UNESCO 2023; dokládá komunitu od konce 11. do poloviny 14. století. Reprezentativní mapový bod u Krämerbrücke 50.9787,11.0328, zoom 17. Hero fotografie: Krämerbrücke und Ägidienkirche Erfurt 2017.jpg, Neptuul, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Erfurt Tourismus, UNESCO World Heritage Centre."
-    },
-    {
-      "id": "de-jena",
-      "name": "Jena",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/jena",
-      "source_file": "seo-pages/places/germany/jena.js",
-      "coordinates": {
-        "lat": 50.9271,
-        "lon": 11.5875
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jena",
-        "de": "Jena",
-        "en": "Jena",
-        "es": "Jena",
-        "fr": "Iéna",
-        "it": "Jena",
-        "nl": "Jena"
-      },
-      "aliases": [
-        "Jena",
-        "Jena Thüringen",
-        "Jena Germany"
-      ],
-      "sources": [
-        "https://www.uni-jena.de/en/",
-        "https://www.jena.de/en",
-        "https://commons.wikimedia.org/wiki/File:Universit%C3%A4ts_Hauptgeb%C3%A4ude._Jena.jpg"
-      ],
-      "editorial_notes": "Jena is an independent city in Thuringia and university/science hub on the Saale. University founded 1558; associated with German classicism and Schiller/Goethe; later optical industry connected to Carl Zeiss, Ernst Abbe and Otto Schott. Old market and town hall, historic university main building, JenTower and limestone hills around the valley. Map centre 50.9271,11.5875 zoom 17, historic university/old town. Hero photo Universitäts Hauptgebäude. Jena.jpg by Vitold Muratov, Wikimedia Commons, CC BY-SA 3.0; file page and license checked."
-    },
-    {
-      "id": "de-salzwedel",
-      "name": "Salzwedel",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/salzwedel",
-      "source_file": "seo-pages/places/germany/salzwedel.js",
-      "coordinates": {
-        "lat": 52.8517,
-        "lon": 11.1522
-      },
-      "parent_id": "de-sachsen-anhalt",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Salzwedel",
-        "de": "Salzwedel",
-        "en": "Salzwedel",
-        "es": "Salzwedel",
-        "fr": "Salzwedel",
-        "it": "Salzwedel",
-        "nl": "Salzwedel"
-      },
-      "aliases": [
-        "Hansestadt Salzwedel",
-        "Salzwedel, Altmark",
-        "Salzwedel, Saxony-Anhalt",
-        "Salzwedel, Sachsen-Anhalt"
-      ],
-      "editorial_notes": "Historická hanzovní městská destinace v Altmarku na řece Jeetze, hlavní město okresu Altmarkkreis Salzwedel v Sasku-Anhaltsku. Historické jádro má hrázděné domy, cihlové kostely, zbytky středověkého opevnění a dvě městské brány; známé je šikmou věží kostela Panny Marie, Burggartenem, kulturními místy Kunsthaus/Kulturhaus a tradičním Salzwedeler Baumkuchen pečeným po vrstvách na otáčejícím se válci. Centrum 52.8517,11.1522 zoom 16. Hero fotografie Salzwedel Norden.jpg, Silesia711, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Altmark tourism https://www.altmark.de/fileadmin/redaktion/altmark_de/service/broschueren/200513_web_brosch%C3%BCre_EN.pdf ; https://www.altmark.de/fileadmin/redaktion/design_altmark_de/user_upload/SAW_In_und_um_2022_final.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Salzwedel_Norden.jpg"
-    },
-    {
-      "id": "de-dessau-rosslau",
-      "name": "Dessau-Roßlau",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/dessau-rosslau",
-      "source_file": "seo-pages/places/germany/dessau-rosslau.js",
-      "coordinates": {
-        "lat": 51.8317,
-        "lon": 12.2426
-      },
-      "parent_id": "de-sachsen-anhalt",
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dessau-Roßlau",
-        "de": "Dessau-Roßlau",
-        "en": "Dessau-Roßlau",
-        "es": "Dessau-Roßlau",
-        "fr": "Dessau-Roßlau",
-        "it": "Dessau-Roßlau",
-        "nl": "Dessau-Roßlau"
-      },
-      "aliases": [
-        "Dessau",
-        "Roßlau",
-        "Dessau-Rosslau",
-        "Dessau-Roßlau Sachsen-Anhalt",
-        "Bauhaus Dessau"
-      ],
-      "sources": [
-        "https://www.visitdessau.com/en/world-heritage/bauhaus/",
-        "https://www.visitdessau.com/en/",
-        "https://whc.unesco.org/en/list/534/",
-        "https://commons.wikimedia.org/wiki/File:Bauhausgeb%C3%A4ude,_Dessau.jpg"
-      ],
-      "editorial_notes": "Samostatné město (kreisfreie Stadt) v Sasku-Anhaltsku, vzniklé sloučením Dessau a Roßlau v roce 2007. Významné kulturní centrum Bauhausu: škola zde působila 1925–1932, Bauhausgebäude a Meisterhäuser jsou UNESCO; město má více než 300 Bauhaus staveb. Zahradní říše Dessau-Wörlitz, historické zámky Georgium, Luisium a Mosigkau a biosférická rezervace Střední Labe doplňují moderní architekturu. Mapový bod 51.8317,12.2426 zoom 16, centrum a Bauhaus. Hero photo Bauhausgebäude, Dessau.jpg by Martavictor, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Visit Dessau, UNESCO, Wikimedia Commons."
-    },
-    {
-      "id": "de-weimar",
-      "name": "Weimar",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/weimar",
-      "source_file": "seo-pages/places/germany/weimar.js",
-      "coordinates": {
-        "lat": 50.9795,
-        "lon": 11.329
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Weimar",
-        "de": "Weimar",
-        "en": "Weimar",
-        "es": "Weimar",
-        "fr": "Weimar",
-        "it": "Weimar",
-        "nl": "Weimar"
-      },
-      "aliases": [
-        "Weimar",
-        "Weimar Thüringen",
-        "Weimar Germany",
-        "Kulturstadt Weimar"
-      ],
-      "sources": [
-        "https://www.weimar.de/en/",
-        "https://www.unesco.org/en",
-        "https://commons.wikimedia.org/wiki/File:Weimar_Marktplatz_mit_Rathaus.jpg"
-      ],
-      "editorial_notes": "Samostatná historická a kulturní městská destinace v Durynsku. Mapový bod 50.9795,11.3290 vychází z existující landing page a centra na Marktplatz. Město je spojeno s Goethe a Schillerem, německou klasikou, Bauhausem a UNESCO památkami; má vlastní sedmijazyčnou landing page."
-    },
-    {
-      "id": "de-eberswalde",
-      "name": "Eberswalde",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/eberswalde",
-      "source_file": "seo-pages/places/germany/eberswalde.js",
-      "coordinates": {
-        "lat": 52.8347,
-        "lon": 13.8195
-      },
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Eberswalde",
-        "de": "Eberswalde",
-        "en": "Eberswalde",
-        "es": "Eberswalde",
-        "fr": "Eberswalde",
-        "it": "Eberswalde",
-        "nl": "Eberswalde"
-      },
-      "aliases": [
-        "Eberswalde Brandenburg",
-        "Eberswalde Germany",
-        "Eberswalde Barnim"
-      ],
-      "sources": [
-        "https://www.eberswalde.de/",
-        "https://www.hnee.de/",
-        "https://commons.wikimedia.org/wiki/File:Paul-Wunderlich-Haus_Eberswalde.jpg"
-      ],
-      "editorial_notes": "Město v Braniborsku severovýchodně od Berlína, spojené s lesnictvím a Finowským kanálem. Lesnické vzdělávání zde začalo roku 1830. Paul-Wunderlich-Haus je současná architektonická dominanta; centrum 52.8347,13.8195 zoom 17. Hero photo Paul-Wunderlich-Haus Eberswalde; Wikimedia Commons attribution/license to verify on source page."
-    },
-    {
-      "id": "de-bernau-bei-berlin",
-      "name": "Bernau bei Berlin",
-      "country_code": "DE",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/germany/bernau-bei-berlin",
-      "source_file": "seo-pages/places/germany/bernau-bei-berlin.js",
-      "coordinates": {
-        "lat": 52.6797,
-        "lon": 13.5877
-      },
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bernau bei Berlin",
-        "de": "Bernau bei Berlin",
-        "en": "Bernau bei Berlin",
-        "es": "Bernau bei Berlin",
-        "fr": "Bernau bei Berlin",
-        "it": "Bernau bei Berlin",
-        "nl": "Bernau bei Berlin"
-      },
-      "aliases": [
-        "Bernau bei Berlin Brandenburg",
-        "Bernau bei Berlin Barnim",
-        "Bernau near Berlin"
-      ],
-      "sources": [
-        "https://www.bernau.de/",
-        "https://commons.wikimedia.org/wiki/File:Bernau_bei_Berlin,_Hungerturm_und_Steintor.jpg"
-      ],
-      "editorial_notes": "Historické město v Braniborsku severně od Berlína; dochované středověké městské opevnění, Steintor, Hungerturm, kostel sv. Marie a historické centrum. Hero fotografie Steintor a Hungerturm, Wikimedia Commons, Dguendel, CC BY 4.0."
     }
   ],
   "version": 1528
