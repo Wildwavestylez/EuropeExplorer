@@ -69,7 +69,7 @@ test('Žďárské vrchy sitemap membership follows registry lifecycle', () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-zdarske-vrchy')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const url = 'https://europe-explorer.org/' + locale + slug
-    if (item.record_status === 'paused' || item.publication_status !== 'published') {
+    if (item.record_status !== 'active' || !['published', 'source_implemented'].includes(item.publication_status)) {
       assert.ok(!sitemap.includes(url), locale + ': unpublished/paused destination is excluded')
     } else {
       assert.ok(sitemap.includes(url), locale + ': published active destination is indexed')
