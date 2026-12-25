@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/eisenhuettenstadt', DESTINATION_ID='de-eisenhuettenstadt'
 const CENTER={lat:'52.1458',lon:'14.6334',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Eisenh%C3%BCttenstadt%20-%20Friedrich-Wolf-Theater.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/Category:Eisenh%C3%BCttenstadt',author:'Wikimedia Commons contributors',license:'Creative Commons',licenseUrl:'https://creativecommons.org/licenses/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Eisenh%C3%BCttenstadt_Zentrum_Blick_zum_Stahlwerk_-_panoramio.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Eisenh%C3%BCttenstadt_Zentrum_Blick_zum_Stahlwerk_-_panoramio.jpg',author:'Gottfried Hoffmann',license:'CC BY 3.0',licenseUrl:'https://creativecommons.org/licenses/by/3.0/'}
 const COUNTRY_PATH='/places/germany', esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
