@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-// Map focus: Brandenburg Gate, Pariser Platz and Köthen (Anhalt)’s central historic government district.
+// Map focus: Köthen Castle, the historic town centre and St James’s Church.
 // Seven localized editorial versions, a verified landmark photo, and global nearest-eight discovery.
 
 const SITE = 'https://europe-explorer.org'
