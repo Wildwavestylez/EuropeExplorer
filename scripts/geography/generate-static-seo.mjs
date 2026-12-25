@@ -3,7 +3,7 @@ import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
 const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
-import { resolveStaticSeoTargets, LOCALES } from './static-seo-targets.mjs'
+import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, LOCALES } from './static-seo-targets.mjs'
 
 // All SEO pages are rendered through the existing page and discovery middleware
 // at build time; page sources live in seo-pages/, outside the Functions bundle.
@@ -184,7 +184,8 @@ for (const destination of TARGETS) {
       waitUntil() {}
     })
 
-    const html = await response.text()
+    const renderedHtml = await response.text()
+    const html = normalizeRegionalGuideLinks(renderedHtml, regionRegistry, lang)
     for (const error of validateHtml(html, destination, lang, destination.route)) {
       validationErrors.push(destination.id + ' [' + lang + ']: ' + error)
     }
