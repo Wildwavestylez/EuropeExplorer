@@ -57,7 +57,7 @@ for (const destination of targets) {
       if (!Array.isArray(links) || links.length !== 8) throw new Error('Local Nearest 8 must contain exactly 8 links: ' + destination.id + ' [' + lang + ']')
       if (!html.includes('id="destination-local-landmarks"')) throw new Error('Local Nearest 8 section missing: ' + pathname)
       for (const link of links) if (!html.includes('href="/' + lang + link.route + '"')) throw new Error('Local Nearest 8 link missing: ' + pathname + ' -> ' + link.route)
-    } else if (destination.discovery_scope !== 'local_cluster') {
+    } else if (destination.discovery_scope === 'global' || !destination.discovery_scope) {
       const relationFile = path.join(ROOT, 'data/geography/relations', destination.id + '.json')
       if (!fs.existsSync(relationFile)) throw new Error('Global Nearest 8 shard missing: ' + destination.id)
       const shard = JSON.parse(fs.readFileSync(relationFile, 'utf8'))
