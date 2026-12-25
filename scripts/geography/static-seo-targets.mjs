@@ -22,10 +22,10 @@ export function resolveStaticSeoTargets(registry, regionRegistry, root = process
   }
 
   for (const destination of destinations) {
-    if (destination.record_status !== 'active') continue
-    if (!['source_implemented', 'published'].includes(destination.publication_status)) continue
-    if (!Array.isArray(destination.supported_languages)) continue
-    if (!LOCALES.every(lang => destination.supported_languages.includes(lang))) continue
+    if (destination.record_status !== 'active' || !['source_implemented', 'published'].includes(destination.publication_status)) continue
+    if (!destination.route || !destination.source_file) throw new Error('Active public destination lacks route or page source: ' + destination.id)
+    if (!Array.isArray(destination.supported_languages) || !LOCALES.every(lang => destination.supported_languages.includes(lang))) throw new Error('Active public destination lacks one or more required locales: ' + destination.id)
+    if (!fs.existsSync(path.join(root, destination.source_file))) throw new Error('Active public destination page source does not exist: ' + destination.id + ': ' + destination.source_file)
     add(destination)
   }
 
