@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-neuruppin",
+      "name": "Neuruppin",
+      "localized_names": {
+        "cs": "Neuruppin",
+        "de": "Neuruppin",
+        "en": "Neuruppin",
+        "es": "Neuruppin",
+        "fr": "Neuruppin",
+        "it": "Neuruppin",
+        "nl": "Neuruppin"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.9282,
+        "lon": 12.8031
+      },
+      "route": "/places/germany/neuruppin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-rathenow",
       "name": "Rathenow",
       "localized_names": {
