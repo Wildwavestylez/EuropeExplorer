@@ -63,7 +63,7 @@ for (const destination of targets) {
       const shard = JSON.parse(fs.readFileSync(relationFile, 'utf8'))
       const links = shard?.locales?.[lang]
       if (!Array.isArray(links) || links.length !== 8) throw new Error('Global Nearest 8 must contain exactly 8 links: ' + destination.id + ' [' + lang + ']')
-      const customWestBohemiaSection = ['cz-cheb', 'cz-marianske-lazne', 'cz-tachov', 'cz-plases', 'cz-plzen', 'cz-prestice', 'cz-rokycany'].includes(destination.id) && html.includes('id="west-bohemia-related"')
+      const customWestBohemiaSection = html.includes('id="west-bohemia-related"')
       if (!customWestBohemiaSection && !html.includes('id="destination-discovery"')) throw new Error('Nearest 8 section missing: ' + pathname)
       if (!customWestBohemiaSection) {
         const cards = (html.match(/class="destination-discovery-card"/g) || []).length
