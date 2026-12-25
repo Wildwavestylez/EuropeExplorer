@@ -1,5 +1,5 @@
 {
-  "registry_version": 1547,
+  "registry_version": 1548,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81388,6 +81388,55 @@
         "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Rathenower_Havel_mit_M%C3%BChlendamm_%2C_Weinbergbr%C3%BCcke_und_Optikpark.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Havelland, historisches Stadtzentrum an der Havel; bekannt als Wiege der optischen Industrie in Deutschland. Optikpark auf der Schwedendamminsel mit optischen Installationen, Brachymedialfernrohr (Rolfsches Fernrohr) und aus Warnemünde überführtem Leuchtturm; 348 m lange Weinbergbrücke verbindet Park mit Weinberg und Bismarckturm. Koordinaten Zentrum/Optikpark 52.6069,12.3267, zoom 16. Hero photo Blick auf Rathenower Havel mit Mühlendamm, Weinbergbrücke und Optikpark, HVL123, Wikimedia Commons, CC0 1.0. Quellen: Stadt Rathenow, Optikpark, Visit Havelland und Wikimedia Commons."
+    },
+    {
+      "id": "de-seelow",
+      "name": "Seelow",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/seelow",
+      "source_file": "seo-pages/places/germany/seelow.js",
+      "coordinates": {
+        "lat": 52.5332,
+        "lon": 14.383
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Seelow",
+        "de": "Seelow",
+        "en": "Seelow",
+        "es": "Seelow",
+        "fr": "Seelow",
+        "it": "Seelow",
+        "nl": "Seelow"
+      },
+      "aliases": [
+        "Seelow",
+        "Seelow Brandenburg",
+        "Seelow Märkisch-Oderland"
+      ],
+      "sources": [
+        "https://www.seelow.de/seite/69002/geschichte-der-stadt-seelow",
+        "https://www.seenland-oderspree.de/orte/seelow",
+        "https://www.seelowerhoehen.de/",
+        "https://commons.wikimedia.org/wiki/File:Seelow_Kirche.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Märkisch-Oderland ve východním Braniborsku na plošině Oderbruch. Zelou doloženo 1252, městečko 13. století, od 1863 tradiční Kreisstadt. Evangelická Stadtkirche St. Marien na Puschkinplatz byla postavena 1830–1832 po zřícení předchozí stavby. Stadtpark má 8,7 ha, výhledy do Oderlandu a navazuje na Gedenkstätte Seelower Höhen, připomínající boje jara 1945; současný památník otevřen 1945 a muzejní expozice modernizována 2012. Reprezentativní bod historického centra 52.5332,14.3830, zoom 16. Hero fotografie Seelow Kirche.jpg, Clemensfranz, Wikimedia Commons, CC BY 2.5. Zdroje: město Seelow, Seenland Oder-Spree, Gedenkstätte Seelower Höhen, Wikimedia Commons."
     }
   ],
   "version": 1529
