@@ -27,7 +27,11 @@ for (const d of eligible) {
     const url = 'https://europe-explorer.org/'+locale+d.route
     if (!sitemapUrls.has(url)) errors.push('Missing sitemap locale URL: '+d.id+' '+locale)
   }
-  const local = d.discovery_scope === 'local_cluster' && d.local_discovery_mode === 'nearest_eight'
+  if (d.discovery_scope === 'local_cluster' && d.local_discovery_mode !== 'nearest_eight') {
+    if (fs.existsSync(path.join(root,'data/geography/relations',d.id+'.json'))) errors.push('Local-only destination has a global relation shard: '+d.id)
+    continue
+  }
+  const local = d.discovery_scope === 'local_cluster'
   const file = path.join(root,local?'data/geography/local-relations':'data/geography/relations',d.id+'.json')
   if (!fs.existsSync(file)) { errors.push('Missing '+(local?'local landmark':'global nearest-eight')+' relation shard: '+d.id); continue }
   const shard = JSON.parse(fs.readFileSync(file,'utf8'))
