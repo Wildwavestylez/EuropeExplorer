@@ -157,3 +157,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Ebreichsdorf
 - Berndorf
 - Traiskirchen
+- Myrafälle
