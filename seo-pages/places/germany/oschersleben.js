@@ -177,7 +177,7 @@ export async function onRequestGet({ params }) {
       containedInPlace: { '@type': 'AdministrativeArea', name: t.region },
       description: t.description,
       url: canonical,
-      geo: { '@type': 'GeoCoordinates', latitude: 52.4009, longitude: 13.0590 }
+      geo: { '@type': 'GeoCoordinates', latitude: 52.0278, longitude: 11.2267 }
     },
     {
       '@context': 'https://schema.org',
