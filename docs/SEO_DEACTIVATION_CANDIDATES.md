@@ -168,3 +168,7 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Mariazell
 - Gutenstein
 - Mickenkogel a Hinteralm
+- Herzogenburg
+- Traisen
+- Traismauer
+- Mautern an der Donau
