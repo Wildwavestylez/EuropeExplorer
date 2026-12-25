@@ -1,5 +1,5 @@
 {
-  "registry_version": 1544,
+  "registry_version": 1545,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81176,6 +81176,56 @@
         "https://commons.wikimedia.org/wiki/File:Mannschaftsgebaeude_und_Mast_17_auf_dem_Funkerberg.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace v Braniborsku jižně od Berlína, v oblasti Dahme-Seen. První zmínka o Wendisch Wusterhausen kolem 1320; kurfiřt Fridrich Vilém získal panství 1682 pro svého syna, Fridrich Vilém I. zde rozvinul lovecké sídlo; při otevření zámku bylo místo roku 1718 přejmenováno na Königs Wusterhausen. Funkerberg je kolébkou německého veřejného rozhlasu: 22. 12. 1920 odsud zaznělo vánoční koncertní vysílání. Museum Funkerberg na autentickém místě uchovává historické vysílače, přijímače a technické dědictví. Charakter destinace propojuje zámek, historické centrum, Nottekanal, Funkerberg a jezera Dahme-Seen. Reprezentativní mapový bod v historickém centru: 52.2968,13.6330 zoom 16. Hero fotografie: Mannschaftsgebaeude und Mast 17 auf dem Funkerberg.jpg, Wikimedia Commons; attribution/license metadata require confirmation from file page before publishing. Zdroje: město Königs Wusterhausen, Museum Funkerberg, Berlin.de tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-herzberg-elster",
+      "name": "Herzberg (Elster)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/herzberg-elster",
+      "source_file": "seo-pages/places/germany/herzberg-elster.js",
+      "coordinates": {
+        "lat": 51.6928,
+        "lon": 13.2336
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Herzberg (Elster)",
+        "de": "Herzberg (Elster)",
+        "en": "Herzberg (Elster)",
+        "es": "Herzberg (Elster)",
+        "fr": "Herzberg (Elster)",
+        "it": "Herzberg (Elster)",
+        "nl": "Herzberg (Elster)"
+      },
+      "aliases": [
+        "Herzberg",
+        "Herzberg an der Schwarzen Elster",
+        "Herzberg/Elster"
+      ],
+      "official_sources": [
+        "https://www.herzberg-elster.de/seite/305031/herzberg-eine-entdeckung-die-sich-lohnt.html",
+        "https://www.herzberg-elster.de/seite/130448/herzberg-stadtkirche-st.marien.html",
+        "https://www.herzberg-elster.de/seite/130446/herzberg-rathaus.html",
+        "https://elbe-elster-tourismus.de/de/region-weiterleitung/elbe-elster-land/alle-staedte-und-kommunen-in-elbe-elster/artikel-herzberg-elster.html",
+        "https://commons.wikimedia.org/wiki/File:Herzberg_Elster.JPG"
+      ],
+      "editorial_notes": "Historische Kreisstadt des Landkreises Elbe-Elster am Ufer der Schwarzen Elster. Siedlung um 1184 gegründet; 1254 Münzrecht. Renaissance-Rathaus am Markt 1616/17, spätgotische dreischiffige Hallenkirche St. Marien mit bedeutenden Gewölbemalereien ca. 1410–1425; frühere Wallfahrts- und Bildungsstadt mit Melanchthon-Bezug. Botanischer Garten, Parks, Altstadtgassen und Flusslandschaft. Repräsentativer Map-Punkt Rathaus/St. Marien im historischen Zentrum, 51.6928,13.2336 Zoom 16. Hero-Foto Herzberg Elster.JPG, LutzBruno, Wikimedia Commons, Public Domain. Quellen: Stadt Herzberg (Elster), Elbe-Elster Tourismus, Wikimedia Commons."
     }
   ],
   "version": 1528
