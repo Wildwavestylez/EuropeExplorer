@@ -1,7 +1,7 @@
 {
   "registry_version": 1556,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-25T17:08:09.862Z",
   "supported_languages": [
     "cs",
     "de",
@@ -82055,7 +82055,59 @@
         "https://commons.wikimedia.org/wiki/File:Rathaus_Perleberg_Ostseite_2011.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Prignitz, Brandenburg. Historisches Hansestadtzentrum am Großen Markt mit steinernem Roland (seit 1546), Rathaus in neugotischer Gestalt 1839/40 nach Friedrich August Stüler, gotischer St.-Jacobi-Kirche und Fachwerkstraßen. Perleberg wurde 1239 bereits als Stadt erwähnt; Hansemitglied und von 1359 bis 1447 Vertretung kleinerer Prignitz-Städte auf Hansetagen. Stepenitz teilt sich und umfließt die Altstadt. Repräsentativer Punkt Großer Markt: 53.0774, 11.8628, Zoom 17. Hero photo Rathaus Perleberg Ostseite 2011.jpg, Clemensfranz, Wikimedia Commons, CC BY-SA 4.0. Quellen: Brandenburg Tourism, Brandenburg Landesministerium, Arbeitsgemeinschaft Historische Stadtkerne, Wikimedia Commons."
+    },
+    {
+      "id": "de-wittenberge",
+      "name": "Wittenberge",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wittenberge",
+      "source_file": "seo-pages/places/germany/wittenberge.js",
+      "coordinates": {
+        "lat": 53,
+        "lon": 11.75
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittenberge",
+        "de": "Wittenberge",
+        "en": "Wittenberge",
+        "es": "Wittenberge",
+        "fr": "Wittenberge",
+        "it": "Wittenberge",
+        "nl": "Wittenberge"
+      },
+      "aliases": [
+        "Wittenberge",
+        "Wittenberge an der Elbe",
+        "Wittenberge, Brandenburg",
+        "Wittenberge, Prignitz",
+        "Wittenberge, Germany"
+      ],
+      "sources": [
+        "https://www.wittenberge.de/seite/159589/wittenberge-das-tor-zur-elbtalaue",
+        "https://www.wittenberge.de/verzeichnis/mandat.php?mandat=43340",
+        "https://www.wittenberge.de/verzeichnis/visitenkarte.php?mandat=50292",
+        "https://www.berlin.de/tourismus/brandenburg/1188587-1098592-wittenberge.html",
+        "https://commons.wikimedia.org/wiki/File:Wittenberge_Veritas_Uhrenturm.jpg"
+      ],
+      "editorial_notes": "Größte Stadt im Landkreis Prignitz, Brandenburg, am Elbufer im UNESCO-Biosphärenreservat Flusslandschaft Elbe. Historische Altstadt mit gotischem Steintor (13. Jh.), Torwächterhaus, Alte Burg (Fachwerkhaus von 1669 und Stadtmuseum), historistisches Rathaus von 1912–14, Elbspitze und Nedwighafen. Prägend ist der knapp 49,4 m hohe Uhrenturm/Wasserturm des früheren Singer/Veritas-Nähmaschinenwerkes, weithin sichtbares Wahrzeichen der Industriegeschichte. Im 19./20. Jh. wichtiger Eisenbahn- und Industriestandort, Singer-Nähmaschinenproduktion bis 1945. Alte Ölmühle und Elbuferpromenade zeigen den Wandel zum Kultur- und Naturtourismus. Map center: 52.9947,11.7515, zoom 16. Hero photo: Wittenberge Veritas Uhrenturm.jpg, Radler59, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Wittenberge, Berlin.de Tourismus, Wikimedia Commons."
     }
   ],
-  "version": 1531
+  "version": 1532
 }
