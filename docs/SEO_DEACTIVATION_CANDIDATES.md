@@ -471,3 +471,104 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`; číslo v hranaté závorce o
 - [SEO 688] Lünersee a pohoří Rätikon – vysokohorské jezero a okolní horský masiv
 - [SEO 691] Montafon – historická horská kulturní krajina a sídla v údolí
 - [SEO 693] Silvretta a Silvretta-Stausee – vysokohorská krajina a přehradní jezero
+
+
+## Švýcarsko – doplnění podle SEO_SEQUENCE (mimo kantony a hlavní města kantonů)
+
+Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kantonů jsou vynechány; turistické destinace, menší sídla a samostatné městské podstránky jsou zahrnuté. Již existující kandidáti nejsou opakováni.
+
+- [SEO 737] Baden (Aargau) – historické lázeňské město na řece Limmat
+- [SEO 739] Lenzburg – historické město pod hradem Lenzburg
+- [SEO 756] Seealpsee – ikonické horské jezero v oblasti Alpsteinu
+- [SEO 761] Augusta Raurica – významné římské archeologické město s amfiteátrem a muzeem
+- [SEO 763] Basler Münster – podstránka Basileje
+- [SEO 767] Fondation Beyeler – podstránka Basileje
+- [SEO 768] Kunstmuseum Basel – podstránka Basileje
+- [SEO 769] Museum Tinguely – podstránka Basileje
+- [SEO 774] Zytglogge – podstránka Bernu
+- [SEO 775] Berner Münster – podstránka Bernu
+- [SEO 776] Bundeshaus – podstránka Bernu
+- [SEO 778] Thun – historické město u Thunského jezera
+- [SEO 779] Biel/Bienne – dvojjazyčné město u Bielského jezera
+- [SEO 781] Interlaken – světoznámé turistické centrum mezi jezery Thun a Brienz
+- [SEO 782] Grindelwald – alpská destinace pod severní stěnou Eigeru
+- [SEO 783] Lauterbrunnen – horská obec v ikonickém údolí vodopádů
+- [SEO 784] Jungfraujoch – Top of Europe, vysokohorská destinace v oblasti UNESCO Jungfrau-Aletsch
+- [SEO 785] Oeschinensee – horské jezero v oblasti světového přírodního dědictví UNESCO Jungfrau-Aletsch
+- [SEO 787] Aletschgletscher – Aletschský ledovec, přírodní dědictví UNESCO Jungfrau-Aletsch
+- [SEO 795] Gruyères – středověké městečko s opevněným historickým centrem
+- [SEO 796] Murten / Morat – středověké město s dochovanými hradbami u jezera Murtensee
+- [SEO 804] Jet d’Eau – ikonická ženevská vodní fontána, podstránka Ženevy
+- [SEO 805] Cathédrale Saint-Pierre a Vieille Ville de Genève – katedrála a historické centrum, podstránka Ženevy
+- [SEO 807] Palais des Nations a Broken Chair – sídlo OSN a ikonická socha, podstránka Ženevy
+- [SEO 811] Porrentruy
+- [SEO 812] Saint-Ursanne – středověké městečko s kamenným mostem přes řeku Doubs
+- [SEO 825] Tektonikarena Sardona – přírodní dědictví UNESCO a jedinečná geologická krajina Alp
+- [SEO 827] Klöntalersee – ikonické horské jezero v kantonu Glarus
+- [SEO 834] St. Moritz – světoznámé luxusní horské středisko u jezera
+- [SEO 835] Davos – mezinárodně známé horské a kongresové středisko
+- [SEO 836] Arosa – horské středisko s jezerem, lanovkami a alpskými panoramaty
+- [SEO 841] Rhétská železnice UNESCO – Albula/Bernina a Bernina Express, souvislé vyprávění o panoramatické trase, železničním dědictví a cestě přes Alpy
+- [SEO 842] Kloster St. Johann in Müstair – klášterní komplex UNESCO se středověkými freskami
+- [SEO 843] Landwasserviadukt – ikonický železniční viadukt Rhétské železnice
+- [SEO 848] Ruinaulta – Rheinschlucht – velkolepá soutěska Rýna, švýcarský Grand Canyon
+- [SEO 849] Schweizerischer Nationalpark – jediný švýcarský národní park
+- [SEO 851] Caumasee a Flims – tyrkysové jezero a okolní turistická oblast
+- [SEO 853] Silsersee a Silvaplanersee – dvě ikonická jezera Horního Engadinu
+- [SEO 856] Schloss Tarasp – monumentální hrad nad Dolním Engadinem
+- [SEO 857] 7132 Therme Vals – světoznámé termální lázně s architekturou Petera Zumthora
+- [SEO 866] Kapellbrücke a Wasserturm – ikonický krytý dřevěný most a vodárenská věž, podstránka Luzernu
+- [SEO 867] Löwendenkmal
+- [SEO 871] Verkehrshaus der Schweiz – Švýcarské muzeum dopravy, podstránka Luzernu
+- [SEO 872] Pilatus – ikonický horský masiv a vyhlídková oblast nad Luzernem
+- [SEO 873] Rigi – slavná panoramatická hora nad Lucernským jezerem
+- [SEO 874] Vierwaldstättersee – Lucernské jezero a jeho ikonická jezerní krajina
+- [SEO 875] UNESCO Biosphäre Entlebuch – biosférická rezervace UNESCO s rašeliništi, krasem a horskou krajinou
+- [SEO 885] La Chaux-de-Fonds – hodinářské město UNESCO a rodiště Le Corbusiera
+- [SEO 886] Le Locle – historické hodinářské město UNESCO
+- [SEO 896] Creux du Van – monumentální skalní amfiteátr a ikonická přírodní scenérie pohoří Jura
+- [SEO 897] Gorges de l’Areuse – vápencová soutěska s řekou, vodopády a historickými mosty
+- [SEO 901] Lac de Neuchâtel a vinařská krajina – jezero, vinice a historická sídla na jeho březích
+- [SEO 902] Chaumont – vyhlídková hora nad Neuchâtelem
+- [SEO 919] Stanserhorn – ikonická hora nad Stansem s otevřenou lanovkou CabriO
+- [SEO 920] Bürgenstock, Felsenweg a Hammetschwand-Lift – skalní stezka, vyhlídky a historický venkovní výtah
+- [SEO 931] Engelberg – významné alpské turistické středisko s benediktinským klášterem a horskou krajinou
+- [SEO 932] Titlis – ikonický vysokohorský cíl s ledovcem, vyhlídkami a horskými atrakcemi
+- [SEO 933] Lungernsee – výrazné tyrkysové alpské jezero a jedna z nejfotogeničtějších krajin Obwaldenu
+- [SEO 935] Stiftsbezirk St. Gallen – klášterní areál UNESCO s barokní katedrálou a slavnou klášterní knihovnou, podstránka St. Gallenu
+- [SEO 936] Rapperswil-Jona – historické město na břehu Curyšského jezera s hradem a starým centrem
+- [SEO 937] Säntis – ikonický alpský vrchol v masivu Alpstein s panoramatickými výhledy
+- [SEO 938] Walensee – výrazné alpské jezero pod skalnatým masivem Churfirsten
+- [SEO 940] Munot – kruhová renesanční pevnost a ikonická dominanta města Schaffhausen
+- [SEO 941] Stein am Rhein – mimořádně zachovalé středověké město s malovanými fasádami a hradem Hohenklingen
+- [SEO 942] Rheinfall – Rýnské vodopády, jeden z nejvýraznějších přírodních turistických cílů Švýcarska
+- [SEO 944] Einsiedeln – významné poutní město s historickým centrem a dlouhou náboženskou tradicí
+- [SEO 945] Kloster Einsiedeln – monumentální benediktinský klášter s barokním kostelem a Černou Madonou
+- [SEO 946] Stoos a Fronalpstock – horská destinace s unikátní lanovou dráhou a panoramatickou hřebenovou trasou
+- [SEO 947] Grosser Mythen – ikonický skalnatý vrchol a výrazná horská dominanta centrálního Švýcarska
+- [SEO 950] Olten – významné město na řece Aare s historickým centrem a krytým dřevěným mostem
+- [SEO 955] Lugano – největší město kantonu u jezera Ceresio s historickým centrem a horskými vyhlídkami
+- [SEO 956] Locarno – historické město na břehu Lago Maggiore se slavnou Piazza Grande a filmovým festivalem
+- [SEO 957] Ascona – známé jezerní letovisko s malebnou promenádou a středomořskou atmosférou
+- [SEO 958] Fortezza di Bellinzona – soustava tří středověkých hradů Castelgrande, Montebello a Sasso Corbaro, světové dědictví UNESCO
+- [SEO 960] Valle Verzasca – ikonické alpské údolí s tyrkysovou řekou, kamennými vesnicemi a mostem Ponte dei Salti
+- [SEO 963] Andermatt – významné celoroční horské středisko a výchozí bod k alpským průsmykům
+- [SEO 965] Schöllenenschlucht a Teufelsbrücke – dramatická soutěska řeky Reuss a slavný Ďáblův most na historické gotthardské cestě
+- [SEO 966] Gotthardpass a Tremola – historický alpský průsmyk a slavná dlážděná serpentinová silnice
+- [SEO 967] Urnersee a Weg der Schweiz – výrazná jezerní krajina a historická panoramatická pěší trasa kolem jezera
+- [SEO 971] Zermatt – světoznámé horské městečko pod Matterhornem a výchozí bod k ledovcovým oblastem
+- [SEO 972] Martigny – historické město s římským dědictvím, amfiteátrem a kulturním centrem Fondation Pierre Gianadda
+- [SEO 973] Matterhorn – ikonická horská pyramida a jedna z nejznámějších přírodních dominant Alp
+- [SEO 974] Saas-Fee – bezautomobilová alpská obec obklopená čtyřtisícovkami a ledovci
+- [SEO 975] Crans-Montana – významné horské středisko na slunné náhorní plošině s panoramaty Alp a jezery
+- [SEO 976] Grande Dixence – monumentální vysokohorská přehrada a technická památka vodního stavitelství ve Val des Dix
+- [SEO 979] Montreux – slavné město na břehu Ženevského jezera, proslulé jazzovým festivalem a jezerní promenádou
+- [SEO 980] Vevey – historické město na Ženevském jezeře spojené s Charliem Chaplinem a vinařskou krajinou
+- [SEO 983] Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO
+- [SEO 984] Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera
+- [SEO 993] Grossmünster – významný kostel s dvojvěžím, symbol Zürichu a místo spojené se švýcarskou reformací; podstránka Zürichu
+- [SEO 994] Fraumünster – historický kostel v Zürichu proslulý vitrážemi Marca Chagalla a Augusta Giacomettiho; podstránka Zürichu
+- [SEO 995] Kunsthaus Zürich – významné muzeum umění s rozsáhlými sbírkami od starého po moderní umění; podstránka Zürichu
+- [SEO 996] Schweizerisches Nationalmuseum – národní muzeum švýcarských dějin a kultury v historické budově u hlavního nádraží; podstránka Zürichu
+- [SEO 997] Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím
+- [SEO 941] Stein am Rhein – malované hrázděné domy, historické centrum a hrad Hohenklingen na horním Rýnu
