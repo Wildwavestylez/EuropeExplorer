@@ -1,5 +1,5 @@
 {
-  "registry_version": 1524,
+  "registry_version": 1525,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79150,6 +79150,55 @@
         "https://commons.wikimedia.org/wiki/File:Oberes_Schloss_Greiz.JPG"
       ],
       "editorial_notes": "Historische Kreisstadt im Thüringer Vogtland, ehemalige Residenz des Fürstentums Reuß älterer Linie im Tal der Weißen Elster. Oberes Schloss Höhenburg vor 1189 belegt; Unteres Schloss 1564 für jüngere Reuß-Linie, nach Stadtbrand 1802 klassizistisch wiederaufgebaut und ab 1809 Hauptresidenz. Stadtkirche St. Marien, Rathaus, Jugendstil-Altstadt. Fürstlich Greizer Park fast 50 ha, barocker Garten zum englischen Landschaftspark, Sommerpalais mit Kunst- und Satiricum-Sammlungen. Map centre historic palace ensemble 50.6578,12.1990 zoom 17. Hero photo Oberes Schloss Greiz.JPG by Michael Sander, Wikimedia Commons, CC BY-SA 3.0; file page/license verified. Sources city Greiz, Thuringian Castles and Gardens Foundation, Thuringia tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-meiningen",
+      "name": "Meiningen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/meiningen",
+      "source_file": "seo-pages/places/germany/meiningen.js",
+      "coordinates": {
+        "lat": 50.5678,
+        "lon": 10.4155
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Meiningen",
+        "de": "Meiningen",
+        "en": "Meiningen",
+        "es": "Meiningen",
+        "fr": "Meiningen",
+        "it": "Meiningen",
+        "nl": "Meiningen"
+      },
+      "aliases": [
+        "Meiningen Thüringen",
+        "Meiningen Germany",
+        "Theaterstadt Meiningen"
+      ],
+      "sources": [
+        "https://www.meiningen.de/",
+        "https://www.meiningen.de/tourismus",
+        "https://www.meiningermuseen.de/",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Elisabethenburg_Meiningen.jpg"
+      ],
+      "editorial_notes": "Historische Kreisstadt Südthüringens im Tal der Werra und ehemalige Residenz des Herzogtums Sachsen-Meiningen. Schloss Elisabethenburg wurde ab 1682 errichtet und prägt die Stadt; die Schlosskirche, der Englische Garten mit dem Denkmal für Johannes Brahms und das klassizistische Theater gehören zu den wichtigen Sehenswürdigkeiten. Meiningen erlangte im 19. Jahrhundert überregionalen Ruf durch das Hoftheater und die reformierte Bühnenkunst der berühmten Meininger Theaterherzöge. Map centre 50.5678,10.4155 zoom 17, historic centre/Schloss Elisabethenburg. Hero photo: Schloss Elisabethenburg Meiningen.jpg, Wikimedia Commons; verify author/license file metadata before production."
     }
   ],
   "version": 1524
