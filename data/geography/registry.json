@@ -1,7 +1,7 @@
 {
-  "registry_version": 1560,
+  "registry_version": 1561,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T19:55:00+01:00",
+  "updated_at": "2026-12-25T20:10:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82407,6 +82407,55 @@
         "https://commons.wikimedia.org/wiki/File:Schwedt.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Landkreis Uckermark na Odře. Schwedt/Oder spojuje historické kostely a pozůstatky markraběcího sídla, Evropský hugenotský park, Uckermärkische Bühnen, rafinerii a papírenský průmysl s blízkým národním parkem Dolní Odra. Zámek byl zničen 1945, ruiny odstraněny 1962; na místě stojí divadlo. Mapový bod historického centra: 53.0553,14.2817 zoom 16. Hero fotografie Schwedt.jpg, Sascha Nehls (Sane), public domain. Zdroje: město Schwedt, Tourismus Uckermark, Brandenburg tourism, Wikimedia Commons."
+    },
+    {
+      "id": "de-brandenburg-an-der-havel",
+      "name": "Brandenburg an der Havel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/brandenburg-an-der-havel",
+      "source_file": "seo-pages/places/germany/brandenburg-an-der-havel.js",
+      "coordinates": {
+        "lat": 52.4155,
+        "lon": 12.5668
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brandenburg an der Havel",
+        "de": "Brandenburg an der Havel",
+        "en": "Brandenburg an der Havel",
+        "es": "Brandenburg an der Havel",
+        "fr": "Brandenburg an der Havel",
+        "it": "Brandenburg an der Havel",
+        "nl": "Brandenburg an der Havel"
+      },
+      "aliases": [
+        "Brandenburg an der Havel",
+        "Brandenburg/Havel",
+        "Brandenburg an der Havel, Brandenburg",
+        "Brandenburg an der Havel, Germany"
+      ],
+      "sources": [
+        "https://www.stadt-brandenburg.de/international",
+        "https://erlebnis-brandenburg.de/",
+        "https://commons.wikimedia.org/wiki/File:Luftaufnahme_Brandenburger_Dom_mit_Klausur_und_Havel.jpg"
+      ],
+      "editorial_notes": "Samostatné město (kreisfreie Stadt) na Havole západně od Berlína. Historické městské celky Altstadt a Neustadt se spojily roku 1715; dómský ostrov má více než tisíciletou historii a biskupství zde bylo založeno roku 948, první východně od Labe. Město má přibližně pětinu území tvořenou vodou. Mapový bod historického centra: 52.4155,12.5668 zoom 16. Hero fotografie Luftaufnahme Brandenburger Dom mit Klausur und Havel, Tilemachos Manos, CC BY-SA 4.0. Zdroje: Stadt Brandenburg an der Havel, Erlebnis Brandenburg, Wikimedia Commons."
     }
   ],
   "version": 1532
