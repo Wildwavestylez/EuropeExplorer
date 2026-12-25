@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-cottbus",
+      "name": "Cottbus",
+      "route": "/places/germany/cottbus",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7565,
+        "lon": 14.3329
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cottbus",
+        "de": "Cottbus",
+        "en": "Cottbus",
+        "es": "Cottbus",
+        "fr": "Cottbus",
+        "it": "Cottbus",
+        "nl": "Cottbus"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-forst-lausitz",
       "name": "Forst (Lausitz)",
       "route": "/places/germany/forst-lausitz",
