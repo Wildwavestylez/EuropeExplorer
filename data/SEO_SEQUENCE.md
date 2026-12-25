@@ -3241,3 +3241,28 @@ Kréta
 3151. Chania
 3152. Rethymno
 3153. Agios Nikolaos
+
+Řecká letoviska
+3154. Vouliagmeni – pobřežní letovisko u Athén s plážemi a přímořskou promenádou
+3155. Neos Marmaras – letovisko na poloostrově Sithonia s přístavem a plážemi
+3156. Sarti – plážové letovisko na Sithonii s výhledy na Athos
+3157. Sivota – přístavní letovisko v Epiru s ostrovy a zátokami
+3158. Tsagarada – horská vesnice v Pelionu s tradiční architekturou a zeleným okolím
+3159. Koukounaries – plážová oblast na Skiathosu s borovicemi a písečným pobřežím
+3160. Paleokastritsa – známé korfské letovisko s členitými zátokami a klášterem
+3161. Sidari – severní letovisko Korfu s plážemi a skalními útvary Canal d’Amour
+3162. Nidri – letovisko na Lefkadě s přístavem a výlety na okolní ostrovy
+3163. Laganas – rušné plážové letovisko na Zakynthosu u zátoky s mořskými želvami
+3164. Tolo – pobřežní letovisko na Argolském poloostrově s písečnou pláží
+3165. Porto Heli – přístavní letovisko na východě Peloponésu s marinou a zátokami
+3166. Faliraki – oblíbené plážové letovisko na Rhodosu s dlouhým pobřežím
+3167. Lindos – historická vesnice a letovisko na Rhodosu s akropolí a plážemi
+3168. Kardamena – přímořské letovisko na Kosu s plážemi a živým centrem
+3169. Oia – ikonická vesnice Santorini s výhledy na kalderu a západy slunce
+3170. Kamari – plážové letovisko Santorini s černým sopečným pískem
+3171. Naoussa – přístavní letovisko na Parosu s tradičními uličkami a plážemi
+3172. Elounda – elegantní pobřežní letovisko na Krétě s výhledy na záliv Mirabello
+3173. Hersonissos – rušné krétské letovisko s plážemi a turistickým zázemím
+3174. Malia – krétské plážové letovisko s historickým palácovým areálem
+3175. Plakias – klidnější letovisko na jižním pobřeží Kréty s širokou pláží
+3176. Matala – pobřežní letovisko na Krétě se známými jeskyněmi a pláží
