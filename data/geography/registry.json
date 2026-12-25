@@ -1,5 +1,5 @@
 {
-  "registry_version": 1532,
+  "registry_version": 1533,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -47300,7 +47300,9 @@
         "https://commons.wikimedia.org/wiki/File:Festung_Marienberg.jpg"
       ],
       "editorial_notes": "Samostatná landmark stránka Festung Marienberg, připojená k městské destinaci Würzburg přes parent_id de-wuerzburg a lokální landmark discovery cluster. Pevnost nad Mohanem s historií přes tisíc let, rezidence würzburgských knížecích biskupů, středověké zdi a renesanční stavby, Echterbastei a renesanční studna; po švédském dobytí 1631 rozšířena na barokní pevnost. Fürstengarten s terasami, balustrádami, fontánami a pavilony kolem 1700 nabízí výhled na Würzburg, údolí Mohanu a vinice. Pevnost se v roce 2026 stále sanovala; státní oznámení z 9. 12. 2026 uvádí plánované dokončení prací kolem 2032 a omezení návštěvy Kernburgu na prohlídky, venkovní části zůstávají částečně přístupné. Souřadnice mapového bodu 49.7910,9.9353, zoom 16. Hero photo: Festung Marienberg.jpg, SteffiS, Wikimedia Commons, CC BY-SA 3.0. Zdroje: město Würzburg, Bayerische Schlösserverwaltung, Museum für Franken a Wikimedia Commons.",
-      "created_from": "SEO_SEQUENCE.md item 1627; seven-language landmark landing page"
+      "created_from": "SEO_SEQUENCE.md item 1627; seven-language landmark landing page",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "de-festung-rosenberg",
