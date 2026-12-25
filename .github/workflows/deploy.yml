@@ -419,7 +419,7 @@ jobs:
           }
           const query = new URLSearchParams(mapCta.slice(2))
           console.log(`Validated map CTA query shape: lat=${query.get('lat')}, lon=${query.get('lon')}, country=${query.get('country')}, lang=${query.get('lang')}`)
-            NODE
+          NODE
             done
             echo "Production build artifact verified for sitemap, six German pages, three Nearest 8 sections, and AT/DE/CZ map CTAs. Live HTTP was blocked with 403."
             exit 0
