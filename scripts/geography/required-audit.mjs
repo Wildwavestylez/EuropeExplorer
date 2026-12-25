@@ -10,7 +10,7 @@ const ids = new Set(eligible.map(d => d.id))
 const routes = new Set(eligible.map(d => d.route))
 const errors = []
 const sitemap = fs.readFileSync(path.join(root,'public/sitemap.xml'),'utf8')
-const sitemapUrls = new Set([...sitemap.matchAll(/<loc>([^<]+)<\\/loc>/g)].map(m=>m[1]))
+const sitemapUrls = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]))
 const mapManifest = read('public/data/seo-map/manifest.json')
 const mapIds = new Set()
 for (const cell of mapManifest.cells || []) {
