@@ -2231,7 +2231,7 @@ První společně potvrzené destinace v pořadí výroby:
 2218. Forst (Lausitz) – Kreisstadt Landkreis Spree-Neiße, historické město s textilní tradicí, růžovou zahradou a polohou u německo-polské hranice — HOTOVO
 2219. Guben – významné město Landkreis Spree-Neiße na Nise, historické průmyslové centrum rozdělené hranicí s polským Gubinem — HOTOVO
 2220. Luckenwalde – Kreisstadt Landkreis Teltow-Fläming, historické město s průmyslovou a textilní tradicí, tržištěm a architekturou moderního období — HOTOVO
-2221. Jüterbog – významné město Landkreis Teltow-Fläming s mimořádně zachovalým středověkým centrem, městskými branami a cihlovou gotikou
+2221. Jüterbog – významné město Landkreis Teltow-Fläming s mimořádně zachovalým středověkým centrem, městskými branami a cihlovou gotikou — HOTOVO
 2222. Prenzlau – Kreisstadt Landkreis Uckermark, historické město u jezera Unteruckersee s gotickými kostely, hradbami a kulturním dědictvím severovýchodního Braniborska
 2223. Schwedt/Oder – významné město Landkreis Uckermark na Odře s průmyslovou historií, zámkem, divadlem a blízkostí národního parku Dolní Odra
 2224. Brandenburg an der Havel – samostatné město (kreisfreie Stadt) s historickými ostrovními centry, dómem, kostely a vodní krajinou Havoly
