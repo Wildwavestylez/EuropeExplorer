@@ -1,7 +1,7 @@
 {
-  "registry_version": 1563,
+  "registry_version": 1564,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T21:15:00+01:00",
+  "updated_at": "2026-12-25T21:34:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82605,6 +82605,69 @@
         "https://commons.wikimedia.org/wiki/File:Sanssouci_Palace,_Potsdam.jpg"
       ],
       "editorial_notes": "Samostatné město a hlavní město Braniborska, rezidenční město pruských panovníků a UNESCO kulturní krajina paláců a parků (zápis 1990). Sanssouci, letní palác Fridricha II. postavený 1745–1747; Nový palác, Cecilienhof (Potsdamská konference), Holandská čtvrť s červenými cihlovými domy, ruská kolonie Alexandrowka, bývalá česká tkalcovská čtvrť, jezera Havoly. Potsdam je UNESCO Creative City of Film. Reprezentativní mapový bod historického centra Alter Markt / St. Nikolaikirche: 52.4009,13.0590, zoom 16. Hero foto Sanssouci Palace, Beko, Wikimedia Commons, CC BY-SA 4.0. Zdrojové odkazy výše."
+    },
+    {
+      "id": "de-berlin",
+      "name": "Berlin",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/berlin",
+      "source_file": "seo-pages/places/germany/berlin.js",
+      "coordinates": {
+        "lat": 52.5163,
+        "lon": 13.3777
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Berlin",
+        "de": "Berlin",
+        "en": "Berlin",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "it": "Berlino",
+        "nl": "Berlijn"
+      },
+      "aliases": [
+        "Berlin",
+        "Berlin, Germany",
+        "Berlin, Deutschland",
+        "Berlín",
+        "Berlino",
+        "Berlijn",
+        "German capital"
+      ],
+      "sources": [
+        "https://www.berlin.de/en/attractions-and-sights/3560266-3104052-brandenburg-gate.en.html",
+        "https://www.germany.travel/en/cities-culture/berlin.html",
+        "https://www.visitberlin.de/en/brandenburg-gate",
+        "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate,_Berlin.jpg"
+      ],
+      "editorial_notes": "Samostatné hlavní město Německa a spolková země (Stadtstaat), evropská metropole s pruskými památkami, dějinami rozdělení a znovusjednocení, vládní čtvrtí, muzei, výraznou architekturou a živými kulturními čtvrtěmi. Reprezentativní mapový bod 52.5163,13.3777 u Braniborské brány a Pariser Platz, zoom 15 zachycuje bránu, Reichstag, Unter den Linden a okolní historické centrum. Hlavní foto: Brandenburg Gate, Berlin.jpg, Mike Peel, Wikimedia Commons, CC BY-SA 4.0. Ověřené zdroje: Berlin.de, Germany Travel, visitBerlin, Wikimedia Commons.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandenburg%20Gate%2C%20Berlin.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Brandenburg_Gate,_Berlin.jpg",
+        "author": "Mike Peel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3888,
+        "height": 2592
+      },
+      "created_from": "SEO_SEQUENCE.md item 2228; seven-language city landing page"
     }
   ],
   "version": 1532
