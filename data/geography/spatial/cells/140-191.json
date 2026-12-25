@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-berka",
+      "name": "Bad Berka",
+      "route": "/places/germany/bad-berka",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8985,
+        "lon": 11.2886
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Berka",
+        "de": "Bad Berka",
+        "en": "Bad Berka",
+        "es": "Bad Berka",
+        "fr": "Bad Berka",
+        "it": "Bad Berka",
+        "nl": "Bad Berka"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bad-staffelstein",
       "name": "Bad Staffelstein",
       "route": "/places/germany/bad-staffelstein",
@@ -34,6 +65,37 @@
         "fr": "Bad Staffelstein",
         "it": "Bad Staffelstein",
         "nl": "Bad Staffelstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-eisenberg",
+      "name": "Eisenberg",
+      "route": "/places/germany/eisenberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.967,
+        "lon": 11.9045
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenberg",
+        "de": "Eisenberg",
+        "en": "Eisenberg",
+        "es": "Eisenberg",
+        "fr": "Eisenberg",
+        "it": "Eisenberg",
+        "nl": "Eisenberg"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
@@ -163,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-neuhaus-am-rennweg",
+      "name": "Neuhaus am Rennweg",
+      "route": "/places/germany/neuhaus-am-rennweg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.505,
+        "lon": 11.135
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neuhaus am Rennweg",
+        "de": "Neuhaus am Rennweg",
+        "en": "Neuhaus am Rennweg",
+        "es": "Neuhaus am Rennweg",
+        "fr": "Neuhaus am Rennweg",
+        "it": "Neuhaus am Rennweg",
+        "nl": "Neuhaus am Rennweg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-plassenburg-kulmbach",
       "name": "Plassenburg Kulmbach",
       "route": "/places/germany/plassenburg-kulmbach",
@@ -189,6 +282,99 @@
         "fr": "Château de Plassenburg, Kulmbach",
         "it": "Castello di Plassenburg, Kulmbach",
         "nl": "Plassenburg bij Kulmbach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-rudolstadt",
+      "name": "Rudolstadt",
+      "route": "/places/germany/rudolstadt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7209,
+        "lon": 11.34
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rudolstadt",
+        "de": "Rudolstadt",
+        "en": "Rudolstadt",
+        "es": "Rudolstadt",
+        "fr": "Rudolstadt",
+        "it": "Rudolstadt",
+        "nl": "Rudolstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-saalfeld-saale",
+      "name": "Saalfeld/Saale",
+      "route": "/places/germany/saalfeld-saale",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6475,
+        "lon": 11.3602
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saalfeld/Saale",
+        "de": "Saalfeld/Saale",
+        "en": "Saalfeld/Saale",
+        "es": "Saalfeld/Saale",
+        "fr": "Saalfeld/Saale",
+        "it": "Saalfeld/Saale",
+        "nl": "Saalfeld/Saale"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-sonneberg",
+      "name": "Sonneberg",
+      "route": "/places/germany/sonneberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.359,
+        "lon": 11.174
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sonneberg",
+        "de": "Sonneberg",
+        "en": "Sonneberg",
+        "es": "Sonneberg",
+        "fr": "Sonneberg",
+        "it": "Sonneberg",
+        "nl": "Sonneberg"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

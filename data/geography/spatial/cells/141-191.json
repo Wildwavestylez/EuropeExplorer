@@ -1,0 +1,104 @@
+{
+  "cell_id": "141-191",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "de-apolda",
+      "name": "Apolda",
+      "route": "/places/germany/apolda",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0225,
+        "lon": 11.516
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Apolda",
+        "de": "Apolda",
+        "en": "Apolda",
+        "es": "Apolda",
+        "fr": "Apolda",
+        "it": "Apolda",
+        "nl": "Apolda"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-koelleda",
+      "name": "Kölleda",
+      "route": "/places/germany/koelleda",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.1895,
+        "lon": 11.2485
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kölleda",
+        "de": "Kölleda",
+        "en": "Kölleda",
+        "es": "Kölleda",
+        "fr": "Kölleda",
+        "it": "Kölleda",
+        "nl": "Kölleda"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-sommerda",
+      "name": "Sömmerda",
+      "route": "/places/germany/sommerda",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.1621,
+        "lon": 11.1173
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sömmerda",
+        "de": "Sömmerda",
+        "en": "Sömmerda",
+        "es": "Sömmerda",
+        "fr": "Sömmerda",
+        "it": "Sömmerda",
+        "nl": "Sömmerda"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

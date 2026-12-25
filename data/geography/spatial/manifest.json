@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generation_mode": "full_spatial_index_bootstrap",
-  "source_registry_version": 1521,
+  "source_registry_version": 1535,
   "cell_size_degrees": 1,
-  "destination_count": 1424,
-  "cell_count": 92,
+  "destination_count": 1447,
+  "cell_count": 93,
   "cells": [
     {
       "id": "131-192",
@@ -1659,15 +1659,15 @@
     {
       "id": "140-190",
       "file": "data/geography/spatial/cells/140-190.json",
-      "destination_count": 7,
+      "destination_count": 17,
       "locale_counts": {
-        "cs": 7,
-        "de": 7,
-        "en": 7,
-        "es": 7,
-        "fr": 7,
-        "it": 7,
-        "nl": 7
+        "cs": 17,
+        "de": 17,
+        "en": 17,
+        "es": 17,
+        "fr": 17,
+        "it": 17,
+        "nl": 17
       },
       "bounds": {
         "minLat": 50,
@@ -1684,15 +1684,15 @@
     {
       "id": "140-191",
       "file": "data/geography/spatial/cells/140-191.json",
-      "destination_count": 6,
+      "destination_count": 12,
       "locale_counts": {
-        "cs": 6,
-        "de": 6,
-        "en": 6,
-        "es": 6,
-        "fr": 6,
-        "it": 6,
-        "nl": 6
+        "cs": 12,
+        "de": 12,
+        "en": 12,
+        "es": 12,
+        "fr": 12,
+        "it": 12,
+        "nl": 12
       },
       "bounds": {
         "minLat": 50,
@@ -1959,15 +1959,15 @@
     {
       "id": "141-190",
       "file": "data/geography/spatial/cells/141-190.json",
-      "destination_count": 4,
+      "destination_count": 8,
       "locale_counts": {
-        "cs": 4,
-        "de": 4,
-        "en": 4,
-        "es": 4,
-        "fr": 4,
-        "it": 4,
-        "nl": 4
+        "cs": 8,
+        "de": 8,
+        "en": 8,
+        "es": 8,
+        "fr": 8,
+        "it": 8,
+        "nl": 8
       },
       "bounds": {
         "minLat": 51,
@@ -1978,6 +1978,31 @@
       "center": {
         "lat": 51.5,
         "lon": 10.5
+      },
+      "radius_km": 65.590127
+    },
+    {
+      "id": "141-191",
+      "file": "data/geography/spatial/cells/141-191.json",
+      "destination_count": 3,
+      "locale_counts": {
+        "cs": 3,
+        "de": 3,
+        "en": 3,
+        "es": 3,
+        "fr": 3,
+        "it": 3,
+        "nl": 3
+      },
+      "bounds": {
+        "minLat": 51,
+        "maxLat": 52,
+        "minLon": 11,
+        "maxLon": 12
+      },
+      "center": {
+        "lat": 51.5,
+        "lon": 11.5
       },
       "radius_km": 65.590127
     },

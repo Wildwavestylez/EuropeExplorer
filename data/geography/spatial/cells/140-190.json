@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-arnstadt",
+      "name": "Arnstadt",
+      "route": "/places/germany/arnstadt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8342,
+        "lon": 10.946
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Arnstadt",
+        "de": "Arnstadt",
+        "en": "Arnstadt",
+        "es": "Arnstadt",
+        "fr": "Arnstadt",
+        "it": "Arnstadt",
+        "nl": "Arnstadt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bad-kissingen",
       "name": "Bad Kissingen",
       "route": "/places/germany/bad-kissingen",
@@ -70,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bad-liebenstein",
+      "name": "Bad Liebenstein",
+      "route": "/places/germany/bad-liebenstein",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8158,
+        "lon": 10.3515
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Liebenstein",
+        "de": "Bad Liebenstein",
+        "en": "Bad Liebenstein",
+        "es": "Bad Liebenstein",
+        "fr": "Bad Liebenstein",
+        "it": "Bad Liebenstein",
+        "nl": "Bad Liebenstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bad-neustadt-an-der-saale",
       "name": "Bad Neustadt an der Saale",
       "route": "/places/germany/bad-neustadt-an-der-saale",
@@ -96,6 +158,37 @@
         "fr": "Bad Neustadt an der Saale",
         "it": "Bad Neustadt an der Saale",
         "nl": "Bad Neustadt an der Saale"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-bad-salzungen",
+      "name": "Bad Salzungen",
+      "route": "/places/germany/bad-salzungen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8159,
+        "lon": 10.2331
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Salzungen",
+        "de": "Bad Salzungen",
+        "en": "Bad Salzungen",
+        "es": "Bad Salzungen",
+        "fr": "Bad Salzungen",
+        "it": "Bad Salzungen",
+        "nl": "Bad Salzungen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
@@ -163,6 +256,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-eisenach",
+      "name": "Eisenach",
+      "route": "/places/germany/eisenach",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9747,
+        "lon": 10.3161
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenach",
+        "de": "Eisenach",
+        "en": "Eisenach",
+        "es": "Eisenach",
+        "fr": "Eisenach",
+        "it": "Eisenach",
+        "nl": "Eisenach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-gotha",
+      "name": "Gotha",
+      "route": "/places/germany/gotha",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9481,
+        "lon": 10.7017
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gotha",
+        "de": "Gotha",
+        "en": "Gotha",
+        "es": "Gotha",
+        "fr": "Gotha",
+        "it": "Gotha",
+        "nl": "Gotha"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-hassfurt",
       "name": "Haßfurt",
       "route": "/places/germany/hassfurt",
@@ -194,6 +349,130 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-hildburghausen",
+      "name": "Hildburghausen",
+      "route": "/places/germany/hildburghausen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.4262,
+        "lon": 10.7298
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hildburghausen",
+        "de": "Hildburghausen",
+        "en": "Hildburghausen",
+        "es": "Hildburghausen",
+        "fr": "Hildburghausen",
+        "it": "Hildburghausen",
+        "nl": "Hildburghausen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-ilmenau",
+      "name": "Ilmenau",
+      "route": "/places/germany/ilmenau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6833,
+        "lon": 10.9167
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ilmenau",
+        "de": "Ilmenau",
+        "en": "Ilmenau",
+        "es": "Ilmenau",
+        "fr": "Ilmenau",
+        "it": "Ilmenau",
+        "nl": "Ilmenau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-ruhla",
+      "name": "Ruhla",
+      "route": "/places/germany/ruhla",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8941,
+        "lon": 10.3662
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ruhla",
+        "de": "Ruhla",
+        "en": "Ruhla",
+        "es": "Ruhla",
+        "fr": "Ruhla",
+        "it": "Ruhla",
+        "nl": "Ruhla"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-schleusingen",
+      "name": "Schleusingen",
+      "route": "/places/germany/schleusingen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5104,
+        "lon": 10.7568
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schleusingen",
+        "de": "Schleusingen",
+        "en": "Schleusingen",
+        "es": "Schleusingen",
+        "fr": "Schleusingen",
+        "it": "Schleusingen",
+        "nl": "Schleusingen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-schweinfurt",
       "name": "Schweinfurt",
       "route": "/places/germany/schweinfurt",
@@ -220,6 +499,37 @@
         "fr": "Schweinfurt",
         "it": "Schweinfurt",
         "nl": "Schweinfurt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-waltershausen",
+      "name": "Waltershausen",
+      "route": "/places/germany/waltershausen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.896,
+        "lon": 10.5502
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waltershausen",
+        "de": "Waltershausen",
+        "en": "Waltershausen",
+        "es": "Waltershausen",
+        "fr": "Waltershausen",
+        "it": "Waltershausen",
+        "nl": "Waltershausen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
