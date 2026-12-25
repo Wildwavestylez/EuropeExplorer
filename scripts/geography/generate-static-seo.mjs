@@ -39,7 +39,7 @@ const relationAssets = {
         .filter(item => item.id !== origin.id && item.record_status === 'active'
           && ['source_implemented', 'published'].includes(item.publication_status)
           && item.discovery_scope !== 'local_cluster' && item.coordinates
-          && item.country_code === origin.country_code && item.route && item.name)
+          && item.route && item.name)
         .map(item => ({ item, distance_km: Math.round(distanceKm(origin.coordinates, item.coordinates)) }))
         .sort((a, b) => a.distance_km - b.distance_km || a.item.id.localeCompare(b.item.id))
         .slice(0, 8)
