@@ -1,5 +1,5 @@
 {
-  "registry_version": 1534,
+  "registry_version": 1535,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -78846,6 +78846,59 @@
       ],
       "editorial_notes": "Historical city on the ridge of the southern Thuringian Forest. Rennsteig passes through town; glassworks in Schmalenbuche established 1607, Neuhaus settlement formed around hunting lodge in 1673; Neuhaus, Schmalenbuche and Igelshieb merged in 1923, town status 1933. Wooden Protestant town church consecrated 1892; Geißlerhaus presents glassmaking and technical glass instruments. Hiking and cross-country skiing destination. Map centre 50.5050,11.1350 zoom 16. Hero photo intended to show town wooden church; image/licence metadata needs verified Wikimedia Commons asset before production publication.",
       "created_from": "SEO_SEQUENCE.md item 2153; seven-language city landing page"
+    },
+    {
+      "id": "de-saalfeld-saale",
+      "name": "Saalfeld/Saale",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/saalfeld-saale",
+      "source_file": "seo-pages/places/germany/saalfeld-saale.js",
+      "coordinates": {
+        "lat": 50.6475,
+        "lon": 11.3602
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saalfeld/Saale",
+        "de": "Saalfeld/Saale",
+        "en": "Saalfeld/Saale",
+        "es": "Saalfeld/Saale",
+        "fr": "Saalfeld/Saale",
+        "it": "Saalfeld/Saale",
+        "nl": "Saalfeld/Saale"
+      },
+      "aliases": [
+        "Saalfeld/Saale",
+        "Saalfeld Saale",
+        "Saalfeld",
+        "Saalfeld Thüringen",
+        "Saalfeld Germany"
+      ],
+      "sources": [
+        "https://www.saalfeld.de/stadt_verwaltung/stadtinfo/stadtgeschichte/",
+        "https://saalfeld-tourismus.de/erlebnisse/sehenswuerdigkeiten/",
+        "https://www.thueringer-staedte.de/staedte/saalfeld",
+        "https://www.thueringen-entdecken.de/w/opendata/destination/saalfeldsaale",
+        "https://commons.wikimedia.org/wiki/File:Saalfelder_Rathaus.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Saalfeld-Rudolstadt, Thuringia, in Saale valley at edge of Thuringian Slate Mountains. First documented 899 as salauelda; city founded by Frederick Barbarossa around 1180 and town rights in 1208. Fire 1517; Renaissance town hall built 1529–1537. Historic city wall and four surviving historic gates, St John's Church, former Franciscan monastery Stadtmuseum, Hoher Schwarm ruins, former ducal residence. Saalfelder Feengrotten, former alum-shale mine, opened as show mine in 1914; colourful mineral formations. Map centre 50.6475,11.3602 zoom 17, historic market/Renaissance town hall. Hero image Saalfelder Rathaus.jpg by Hanfried, Wikimedia Commons, CC BY-SA 4.0; file page and license checked.",
+      "created_from": "SEO_SEQUENCE.md item 2154; seven-language city landing page"
     }
   ],
   "version": 1521
