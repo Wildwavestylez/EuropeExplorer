@@ -450,44 +450,95 @@ jobs:
             console.log('Fallback locale audit PASS: ' + slug + ' (registry/source, cs/en/de/pl sitemap, page artifact, title, canonical, og:url, hreflang, related cards, map CTA)')
           }
           NODE
-            for slug in erfurt jena weimar; do
-              html="dist/en/places/germany/$slug/index.html"
-              if [ ! -s "$html" ]; then
-                echo "::error::Fallback Nearest 8 check failed: page artifact $html is missing or empty."
-                exit 1
-              fi
-              cards="$(grep -o 'class="destination-discovery-card"' "$html" | wc -l | tr -d ' ')"
-              if [ "$cards" != "8" ]; then
-                echo "::error::Fallback Nearest 8 check failed: $html has $cards cards, expected exactly 8."
-                exit 1
-              fi
-            done
-            for entry in "austria/admont:AT" "germany/weimar:DE" "czechia/prague:CZ"; do
-              route="${entry%%:*}"
-              country="${entry##*:}"
-              html="dist/en/places/$route/index.html"
-            node - "$html" "$country" <<'NODE'
-          const fs = require('node:fs')
-          const html = fs.readFileSync(process.argv[2], 'utf8')
-          const country = process.argv[3]
-          const links = [...html.matchAll(/href="([^"]+)"/g)].map(match => match[1])
-          const mapCta = links.map(href => href.replace(/&amp;/g, '&')).find(href => {
-            if (!href.startsWith('/?')) return false
-            const query = new URLSearchParams(href.slice(2))
-            return query.get('view') === 'map'
-              && query.get('country') === country
-              && query.get('lang') === 'en'
-              && Number.isFinite(Number(query.get('lat')))
-              && Number.isFinite(Number(query.get('lon')))
-          })
-          if (!mapCta) {
-            console.error(`Map CTA missing valid map view, country=${country}, lang=en, lat/lon in ${process.argv[2]}`)
-            process.exit(1)
+            # Audit Nearest 8 and AT/DE/CZ map links in Node so missing matches
+            # produce explicit workflow annotations instead of silent pipefail exits.
+            node --input-type=module <<'NODE'
+          import fs from 'node:fs'
+          const registry = JSON.parse(fs.readFileSync('data/geography/registry.json', 'utf8'))
+          const fail = message => {
+            console.error('::error::Fallback production artifact audit failed: ' + message)
+            process.exitCode = 1
           }
-          const query = new URLSearchParams(mapCta.slice(2))
-          console.log(`Validated map CTA query shape: lat=${query.get('lat')}, lon=${query.get('lon')}, country=${query.get('country')}, lang=${query.get('lang')}`)
+          const getDestination = route => registry.destinations.find(item =>
+            item.route === route && item.record_status === 'active'
+            && ['source_implemented', 'published'].includes(item.publication_status)
+          )
+          for (const slug of ['erfurt', 'jena', 'weimar']) {
+            const route = '/places/germany/' + slug
+            const destination = getDestination(route)
+            const htmlPath = 'dist/en' + route + '/index.html'
+            if (!destination) {
+              fail('Nearest 8 target ' + slug + ' has no active completed registry entry at ' + route)
+              continue
+            }
+            if (!fs.existsSync(destination.source_file)) {
+              fail('Nearest 8 target ' + slug + ' registry source is missing: ' + destination.source_file)
+              continue
+            }
+            if (!fs.existsSync(htmlPath) || !fs.statSync(htmlPath).size) {
+              fail('Nearest 8 target ' + slug + ' dist page is missing or empty: ' + htmlPath)
+              continue
+            }
+            const source = fs.readFileSync(destination.source_file, 'utf8')
+            const html = fs.readFileSync(htmlPath, 'utf8')
+            if (!source.includes('destinationDiscoveryHtml')) {
+              fail('Nearest 8 target ' + slug + ' source does not use destinationDiscoveryHtml: ' + destination.source_file)
+              continue
+            }
+            const cardToken = 'class="destination-discovery-card"'
+            const cards = html.split(cardToken).length - 1
+            if (cards !== 8) {
+              fail('Nearest 8 target ' + slug + ' artifact ' + htmlPath + ' contains ' + cards + ' destination-discovery-card elements; expected exactly 8')
+              continue
+            }
+            console.log('Fallback Nearest 8 PASS: ' + slug + ' registry/source/artifact exists and renders exactly 8 discovery cards.')
+          }
+          for (const item of [
+            { route: '/places/austria/admont', country: 'AT', slug: 'admont' },
+            { route: '/places/germany/weimar', country: 'DE', slug: 'weimar' },
+            { route: '/places/czechia/prague', country: 'CZ', slug: 'prague' }
+          ]) {
+            const destination = getDestination(item.route)
+            const htmlPath = 'dist/en' + item.route + '/index.html'
+            if (!destination) {
+              fail('Map CTA target ' + item.slug + ' has no active completed registry entry: ' + item.route)
+              continue
+            }
+            if (!fs.existsSync(destination.source_file)) {
+              fail('Map CTA target ' + item.slug + ' registry source is missing: ' + destination.source_file)
+              continue
+            }
+            if (!fs.existsSync(htmlPath) || !fs.statSync(htmlPath).size) {
+              fail('Map CTA target ' + item.slug + ' dist page is missing or empty: ' + htmlPath)
+              continue
+            }
+            const source = fs.readFileSync(destination.source_file, 'utf8')
+            const html = fs.readFileSync(htmlPath, 'utf8')
+            if (!source.includes('view=map') || !source.includes('mapUrl')) {
+              fail('Map CTA target ' + item.slug + ' source does not define mapUrl with view=map: ' + destination.source_file)
+              continue
+            }
+            const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map(match => match[1].replace(/&amp;/g, '&'))
+            const validCta = hrefs.map(href => {
+              if (!href.startsWith('/?')) return null
+              const query = new URLSearchParams(href.slice(2))
+              return query.get('view') === 'map'
+                && query.get('country') === item.country
+                && query.get('lang') === 'en'
+                && Number.isFinite(Number(query.get('lat')))
+                && Number.isFinite(Number(query.get('lon')))
+                && Math.abs(Number(query.get('lat')) - destination.coordinates.lat) < 0.000001
+                && Math.abs(Number(query.get('lon')) - destination.coordinates.lon) < 0.000001
+                ? query : null
+            }).find(Boolean)
+            if (!validCta) {
+              fail('Map CTA target ' + item.slug + ' artifact ' + htmlPath + ' lacks href with view=map, country=' + item.country + ', lang=en, and registry lat/lon ' + destination.coordinates.lat + ',' + destination.coordinates.lon)
+              continue
+            }
+            console.log('Fallback map CTA PASS: ' + item.slug + ' artifact ' + htmlPath + ' has view=map country=' + item.country + ' lang=en and registry coordinates.')
+          }
+          if (process.exitCode) process.exit(1)
           NODE
-            done
             echo "Production build artifact verified for sitemap, six German pages, three Nearest 8 sections, and AT/DE/CZ map CTAs. Live HTTP was blocked with 403."
             exit 0
           fi
