@@ -1150,7 +1150,7 @@ První společně potvrzené destinace v pořadí výroby:
 1139. Ismaning – historická obec se zámkem, zámeckým parkem a muzeem — PSČ
 1140. Oberschleißheim – historické sídlo s mimořádným zámeckým komplexem a významnou leteckou historií — PSČ
 1141. Pullach im Isartal – obec v údolí Isaru s historickými sídelními částmi a výraznou přírodní krajinou — PSČ
-1142. Schlösser Schleißheim – rozsáhlý barokní zámecký komplex tvořený Starým a Novým zámkem a zámkem Lustheim
+1142. Schlösser Schleißheim – rozsáhlý barokní zámecký komplex tvořený Starým a Novým zámkem a zámkem Lustheim — HOTOVO
 1143. München – samostatné bavorské zemské hlavní město a významná evropská metropole s historickým centrem, mimořádným kulturním dědictvím a rozsáhlou nabídkou městských památek — HOTOVO
 1144. Marienplatz a Neues Rathaus – historické srdce Mnichova s novou radnicí, slavnou zvonkohrou a Mariensäule — HOTOVO
 1145. Frauenkirche – ikonická pozdně gotická katedrála s charakteristickými dvojvěžemi, symbolem mnichovského panoramatu — HOTOVO
