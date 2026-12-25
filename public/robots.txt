@@ -1,6 +1,32 @@
 User-agent: *
 Allow: /
 
+# Block AI training and bulk AI crawlers
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Epochal-Search
+Disallow: /
+
+User-agent: Epochal
+Disallow: /
+
+# Slow down BLEXBot
 User-agent: BLEXBot
 Crawl-delay: 10
 
