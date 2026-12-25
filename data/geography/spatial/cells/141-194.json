@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-senftenberg",
+      "name": "Senftenberg",
+      "route": "/places/germany/senftenberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.5192,
+        "lon": 14.0052
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senftenberg",
+        "de": "Senftenberg",
+        "en": "Senftenberg",
+        "es": "Senftenberg",
+        "fr": "Senftenberg",
+        "it": "Senftenberg",
+        "nl": "Senftenberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
