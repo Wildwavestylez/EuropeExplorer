@@ -150,3 +150,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Lipensko
 - Hrad Roštejn
 - Schlosspark Laxenburg
+- Hrad Liechtenstein
+- Perchtoldsdorf
