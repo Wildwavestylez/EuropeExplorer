@@ -49,21 +49,27 @@ for (const destination of targets) {
     }
     if (!html.includes('</main>')) throw new Error('HTML main section missing: ' + pathname)
 
-    const relationFile = path.join(ROOT, 'data/geography/relations', destination.id + '.json')
-    if (fs.existsSync(relationFile)) {
+    if (destination.discovery_scope === 'local_cluster' && destination.local_discovery_mode === 'nearest_eight') {
+      const relationFile = path.join(ROOT, 'data/geography/local-relations', destination.id + '.json')
+      if (!fs.existsSync(relationFile)) throw new Error('Local Nearest 8 shard missing: ' + destination.id)
       const shard = JSON.parse(fs.readFileSync(relationFile, 'utf8'))
       const links = shard?.locales?.[lang]
-      if (Array.isArray(links) && links.length === 8) {
-        const customWestBohemiaSection = ['cz-cheb', 'cz-marianske-lazne', 'cz-tachov', 'cz-plasy', 'cz-plzen', 'cz-prestice', 'cz-rokycany'].includes(destination.id) && html.includes('id="west-bohemia-related"')
-        if (!customWestBohemiaSection && !html.includes('id="destination-discovery"')) throw new Error('Nearest 8 section missing: ' + pathname)
-        if (!customWestBohemiaSection) {
-          const cards = (html.match(/class="destination-discovery-card"/g) || []).length
-          if (cards !== 8) throw new Error('Nearest 8 card count wrong (' + cards + '): ' + pathname)
-        }
-        for (const link of links) {
-          if (!html.includes('href="/' + lang + link.route + '"')) throw new Error('Nearest 8 link missing: ' + pathname + ' -> ' + link.route)
-        }
+      if (!Array.isArray(links) || links.length !== 8) throw new Error('Local Nearest 8 must contain exactly 8 links: ' + destination.id + ' [' + lang + ']')
+      if (!html.includes('id="destination-local-landmarks"')) throw new Error('Local Nearest 8 section missing: ' + pathname)
+      for (const link of links) if (!html.includes('href="/' + lang + link.route + '"')) throw new Error('Local Nearest 8 link missing: ' + pathname + ' -> ' + link.route)
+    } else if (destination.discovery_scope !== 'local_cluster') {
+      const relationFile = path.join(ROOT, 'data/geography/relations', destination.id + '.json')
+      if (!fs.existsSync(relationFile)) throw new Error('Global Nearest 8 shard missing: ' + destination.id)
+      const shard = JSON.parse(fs.readFileSync(relationFile, 'utf8'))
+      const links = shard?.locales?.[lang]
+      if (!Array.isArray(links) || links.length !== 8) throw new Error('Global Nearest 8 must contain exactly 8 links: ' + destination.id + ' [' + lang + ']')
+      const customWestBohemiaSection = ['cz-cheb', 'cz-marianske-lazne', 'cz-tachov', 'cz-plases', 'cz-plzen', 'cz-prestice', 'cz-rokycany'].includes(destination.id) && html.includes('id="west-bohemia-related"')
+      if (!customWestBohemiaSection && !html.includes('id="destination-discovery"')) throw new Error('Nearest 8 section missing: ' + pathname)
+      if (!customWestBohemiaSection) {
+        const cards = (html.match(/class="destination-discovery-card"/g) || []).length
+        if (cards !== 8) throw new Error('Nearest 8 card count wrong (' + cards + '): ' + pathname)
       }
+      for (const link of links) if (!html.includes('href="/' + lang + link.route + '"')) throw new Error('Nearest 8 link missing: ' + pathname + ' -> ' + link.route)
     }
 
     const internalLinks = [...html.matchAll(/href=["'](\/[^"'#?]+)["']/g)].map(match => match[1])
@@ -75,4 +81,29 @@ for (const destination of targets) {
     checked++
   }
 }
-console.log('Static SEO output/routing/link/Nearest 8 check PASS: ' + checked + ' files; ' + targets.length + ' routes excluded from Pages Functions via /*/places*.')
+
+// The registry is the single source of truth: sitemap and map export must
+// include every active, implemented destination, not merely whichever shards exist.
+const sitemapPath = path.join(ROOT, 'public/sitemap.xml')
+if (!fs.existsSync(sitemapPath)) throw new Error('public/sitemap.xml missing after build')
+const sitemap = fs.readFileSync(sitemapPath, 'utf8')
+for (const destination of registry.destinations.filter(item => item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status))) {
+  for (const lang of LOCALES) {
+    const url = ORIGIN + '/' + lang + destination.route
+    if (!sitemap.includes('<loc>' + url + '</loc>')) throw new Error('Active destination missing from sitemap: ' + destination.id + ' [' + lang + ']')
+  }
+}
+const mapManifestPath = path.join(ROOT, 'public/data/seo-map/manifest.json')
+if (!fs.existsSync(mapManifestPath)) throw new Error('SEO map export manifest missing')
+const mapManifest = JSON.parse(fs.readFileSync(mapManifestPath, 'utf8'))
+const mapIds = new Set()
+for (const cell of mapManifest.cells || []) {
+  const cellPath = path.join(ROOT, 'public/data/seo-map', cell.file.replace(/^\\/data\\/seo-map\\//, ''))
+  if (!fs.existsSync(cellPath)) throw new Error('SEO map cell missing: ' + cell.file)
+  for (const item of JSON.parse(fs.readFileSync(cellPath, 'utf8')).destinations || []) mapIds.add(item.id)
+}
+const publicIds = registry.destinations.filter(item => item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status)).map(item => item.id)
+for (const id of publicIds) if (!mapIds.has(id)) throw new Error('Active destination missing from SEO map export: ' + id)
+if (mapIds.size !== publicIds.length) throw new Error('SEO map export contains unregistered or duplicate active destination records: map=' + mapIds.size + ' registry=' + publicIds.length)
+
+console.log('Static SEO output/routing/link/Nearest 8/sitemap/map check PASS: ' + checked + ' files; ' + targets.length + ' routes excluded from Pages Functions via /*/places*.')
