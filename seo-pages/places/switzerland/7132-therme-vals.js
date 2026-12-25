@@ -56,7 +56,7 @@ function renderPage(lang) {
 
 export async function onRequest(context) {
   const pathname = new URL(context.request.url).pathname
-  const lang = pathname.split('/').filter(Boolean).at(-1)
+  const lang = pathname.split('/').filter(Boolean)[0]
   if (SUPPORTED.includes(lang)) return renderPage(lang)
   return renderPage('cs')
 }
