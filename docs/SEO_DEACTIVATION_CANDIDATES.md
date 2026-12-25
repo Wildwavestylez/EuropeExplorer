@@ -572,3 +572,534 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 996] Schweizerisches Nationalmuseum – národní muzeum švýcarských dějin a kultury v historické budově u hlavního nádraží; podstránka Zürichu
 - [SEO 997] Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím
 - [SEO 941] Stein am Rhein – malované hrázděné domy, historické centrum a hrad Hohenklingen na horním Rýnu
+
+
+## Bavorsko – doplnění podle SEO_SEQUENCE (ponechat Kreisstädte a druhá největší města okresů)
+
+- [SEO 1010] Neuötting – historické obchodní město s charakteristickým náměstím a architekturou regionu Inn-Salzach — PSČ
+- [SEO 1011] Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu — HOTOVO
+- [SEO 1012] Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě — HOTOVO
+- [SEO 1013] Marktl am Inn – historická obec na Innu, rodiště papeže Benedikta XVI. s muzeem v jeho rodném domě — PSČ
+- [SEO 1015] Wolfratshausen – historické město s tradicí voroplavby, starým centrem a polohou mezi řekami Isar a Loisach — PSČ
+- [SEO 1016] Lenggries a Brauneck – horské středisko v údolí Isaru a výchozí bod k vrcholu Brauneck s horskou lanovkou — PSČ
+- [SEO 1017] Kloster Benediktbeuern – raně středověký klášterní areál s mimořádnou barokní architekturou a bazilikou sv. Benedikta — PSČ
+- [SEO 1018] Walchensee – alpské jezero proslulé průzračnou tyrkysovou vodou a horskou krajinou — HOTOVO
+- [SEO 1019] Kochelsee a Loisach-Kochelsee-Moore – alpské jezero a rozsáhlá mokřadní krajina s mimořádnou přírodní hodnotou — PSČ
+- [SEO 1020] Sylvensteinsee – alpská přehradní nádrž s ikonickým mostem a horskou krajinou v oblasti Isarwinkel — PSČ
+- [SEO 1021] Herzogstand – výrazný vyhlídkový vrchol nad Walchensee s panoramaty bavorských jezer a Alp — PSČ
+- [SEO 1024] Laufen an der Salzach – historické město na rakouské hranici se starým centrem, kolegiátním kostelem a mostem přes Salzach — PSČ
+- [SEO 1026] Schönau am Königssee – turistické středisko a výchozí bod k jezeru Königssee a do národního parku — PSČ
+- [SEO 1027] Königssee a St. Bartholomä – slavné alpské jezero s lodní dopravou a poutním kostelem s charakteristickými červenými věžemi — HOTOVO
+- [SEO 1029] Watzmann – legendární horský masiv s výraznou východní stěnou, symbolem Berchtesgadenských Alp — HOTOVO
+- [SEO 1030] Hintersee a Zauberwald – horské jezero a pohádkový les s balvany, potoky a turistickými stezkami — PSČ
+- [SEO 1031] Kehlsteinhaus a Obersalzberg – historické místo spojené s nacistickým režimem, s dokumentačním a paměťovým kontextem 20. století — HOTOVO
+- [SEO 1034] Almbachklamm – horská soutěska s vodopády, lávkami a potokem u Marktschellenbergu — PSČ
+- [SEO 1035] Wimbachklamm – horská soutěska s vodopády a dřevěnými chodníky u Ramsau — PSČ
+- [SEO 1036] Freilassing – významné město na železničním a dopravním uzlu u rakouské hranice, s historickým centrem — PSČ
+- [SEO 1037] Bischofswiesen – alpská obec v údolí Bischofswiesener Ache s tradičními osadami a výhledy na horské masivy — PSČ
+- [SEO 1039] Altomünster – historické tržní městečko s výrazným klášterním areálem a kostelem sv. Alta a sv. Birgitty — PSČ
+- [SEO 1040] Markt Indersdorf – historické tržní městečko s bývalým augustiniánským klášterem a významným klášterním kostelem — PSČ
+- [SEO 1041] Karlsfeld – největší obec okresu Dachau, významné sídlo na severním okraji Mnichova s rekreačním zázemím — PSČ
+- [SEO 1043] Basilika St. Peter am Petersberg – významná románská bazilika z počátku 12. století na vrchu Petersberg u Erdwegu — PSČ
+- [SEO 1045] Grafing bei München – historické město s tradičním centrem, městským muzeem a významnou polohou východně od Mnichova — PSČ
+- [SEO 1046] Vaterstetten – největší obec okresu Ebersberg, významné sídlo na východním okraji Mnichova — PSČ
+- [SEO 1047] Poing – rozvíjející se obec s římskými archeologickými stopami a významným rekreačním zázemím — PSČ
+- [SEO 1048] Markt Schwaben – historické tržní městečko s dochovaným centrem a kulturní tradicí — PSČ
+- [SEO 1049] Kirchseeon – významné tržní městečko na železničním spojení Mnichova s jihovýchodním Bavorskem — PSČ
+- [SEO 1050] Glonn – historické tržní městečko v jižní části okresu, zasazené do podhorské krajiny — PSČ
+- [SEO 1052] Dorfen – historické město s výrazným náměstím, městskými branami a církevní architekturou — PSČ
+- [SEO 1053] Taufkirchen (Vils) – významné sídlo na řece Vils s historickým centrem a vodním zámkem — PSČ
+- [SEO 1055] Wartenberg – historické tržní městečko v údolí řeky Strogen s tradičním centrem a církevními památkami — PSČ
+- [SEO 1057] Beilngries – historické město v údolí Altmühlu s dochovanými středověkými věžemi, barokním centrem a zámkem Hirschberg — PSČ
+- [SEO 1058] Gaimersheim – významné tržní městečko u Ingolstadtu s historickým centrem a kostelem sv. Martina — PSČ
+- [SEO 1059] Kösching – historické tržní městečko s dědictvím sahajícím do římského období a kostelem sv. Mořice — PSČ
+- [SEO 1060] Kipfenberg – historické tržní městečko na Altmühlu s hradem, římsko-bavorským muzeem a polohou u geografického středu Bavorska — PSČ
+- [SEO 1061] Altmannstein – historické tržní městečko s hradní zříceninou a středověkým dědictvím údolí Schambach — PSČ
+- [SEO 1062] Dollnstein – historické tržní městečko v údolí Altmühlu s historickým centrem, hradem a vápencovou krajinou — PSČ
+- [SEO 1063] Wellheim – tržní městečko v údolí Urdonautal s hradní zříceninou a výraznou krasovou krajinou — PSČ
+- [SEO 1064] Kinding – historické tržní městečko v údolí Altmühlu obklopené skalními útvary a církevními památkami — PSČ
+- [SEO 1065] UNESCO-Welterbe Römischer Limes bei Pfünz und Böhming – pozůstatky římského pohraničního systému a pevností Pfünz a Böhming, součást světového dědictví Frontiers of the Roman Empire — PSČ
+- [SEO 1067] Moosburg an der Isar – historické město s malebným centrem, významným kostelem St. Kastulus a polohou mezi Isarou a Amperou — PSČ
+- [SEO 1069] Eching – významná obec mnichovské aglomerace s vlastním centrem a rekreační krajinou v okolí — PSČ
+- [SEO 1070] Hallbergmoos – rychle se rozvíjející obec u mnichovského letiště s mezinárodním dopravním a hospodářským významem — PSČ
+- [SEO 1071] Au in der Hallertau – historické tržní městečko v srdci chmelařské oblasti Hallertau s výraznou pivovarnickou tradicí — PSČ
+- [SEO 1072] Nandlstadt – historické tržní městečko v oblasti Hallertau, spojené s tradičním pěstováním chmele — PSČ
+- [SEO 1073] Allershausen – významná obec v západní části okresu Freising s historickým centrem a polohou na důležitých dopravních trasách — PSČ
+- [SEO 1074] Schloss Hohenkammer – renesanční vodní zámek ze 16. století, významná historická památka obce Hohenkammer — PSČ
+- [SEO 1076] Germering – velké město na západním okraji Mnichova s archeologickým dědictvím, muzeem a moderním kulturním životem — PSČ
+- [SEO 1077] Olching – město na řece Amper s historickými částmi, rekreační krajinou a výraznou místní tradicí — PSČ
+- [SEO 1079] Maisach – významná obec s tradičním bavorským charakterem, pivovarnickou historií a venkovskými sídly — PSČ
+- [SEO 1080] Gröbenzell – hustě osídlená obec na okraji Mnichova s vlastní kulturní identitou a příměstským charakterem — PSČ
+- [SEO 1081] Mammendorf – významná obec západní části okresu s historickým jádrem a železničním spojením — PSČ
+- [SEO 1082] Grafrath – historická obec v údolí Amperu známá poutním kostelem sv. Rassa a okolní přírodní krajinou — PSČ
+- [SEO 1083] Jesenwang – historická obec s poutním kostelem sv. Willibalda a tradičním jezdeckým svátkem Willibaldsritt — PSČ
+- [SEO 1084] Kloster Fürstenfeld – bývalý cisterciácký klášter s mimořádným barokním kostelem Nanebevzetí Panny Marie a významným kulturním areálem — PSČ
+- [SEO 1086] Murnau am Staffelsee – historické městečko a kulturní centrum oblasti Blaues Land spojené se skupinou Der Blaue Reiter — HOTOVO
+- [SEO 1087] Mittenwald – alpské městečko s malovanými fasádami, tradicí výroby houslí a horskou kulisou Karwendelu — HOTOVO
+- [SEO 1088] Oberammergau – světoznámé městečko pašijových her, malovaných domů a tradiční řezbářské tvorby — HOTOVO
+- [SEO 1089] Grainau – alpská obec pod Zugspitze a výchozí bod k jezeru Eibsee — PSČ
+- [SEO 1090] Bad Kohlgrub – tradiční lázeňská obec v Ammergauských Alpách s horskou krajinou — PSČ
+- [SEO 1091] Farchant – obec v údolí Loisach s historickým centrem a přístupem k alpským vodopádům — PSČ
+- [SEO 1092] Uffing am Staffelsee – obec na břehu Staffelsee s tradičním centrem a jezerní krajinou — PSČ
+- [SEO 1093] Seehausen am Staffelsee – historická obec u Staffelsee s ostrovní a jezerní krajinou — PSČ
+- [SEO 1094] Krün – tradiční alpská obec v horním údolí Isaru, známá krajinou Buckelwiesen — PSČ
+- [SEO 1095] Wallgau – horská obec s tradiční bavorskou architekturou a výhledy na Karwendel — PSČ
+- [SEO 1096] Ohlstadt – historická obec na úpatí Alp mezi Murnau a údolím Loisach — PSČ
+- [SEO 1097] Oberau – obec v údolí Loisach na historické dopravní trase mezi Garmischem a Ettalem — PSČ
+- [SEO 1098] Schloss Linderhof – královský zámek Ludvíka II. s historickými zahradami, součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského — HOTOVO
+- [SEO 1099] Königshaus am Schachen – horské královské sídlo Ludvíka II., součást světového dědictví UNESCO Paláce Ludvíka II. Bavorského — PSČ
+- [SEO 1100] Zugspitze – nejvyšší hora Německa a mimořádný vysokohorský turistický cíl v pohoří Wetterstein — HOTOVO
+- [SEO 1101] Eibsee – průzračné alpské jezero pod Zugspitze s ostrovy a panoramatickou horskou krajinou — HOTOVO
+- [SEO 1102] Partnachklamm – působivá alpská soutěska s vodopády, skalními stěnami a lávkami nad řekou Partnach — HOTOVO
+- [SEO 1103] Kloster Ettal – významný benediktinský klášter s monumentální barokní bazilikou a dlouhou kulturní tradicí — HOTOVO
+- [SEO 1106] Dießen am Ammersee – historické tržní městečko s významným barokním Marienmünsterem, uměleckou tradicí a polohou u Ammersee — PSČ
+- [SEO 1107] Kaufering – významné tržní městečko na řece Lech s historickým jádrem a důležitou polohou v aglomeraci Landsbergu — PSČ
+- [SEO 1108] Utting am Ammersee – rekreační obec na západním břehu Ammersee s jezerní promenádou a kulturní tradicí — PSČ
+- [SEO 1109] Schondorf am Ammersee – historická obec na západním břehu Ammersee s románským kostelem sv. Jakuba — PSČ
+- [SEO 1110] Geltendorf – významná obec s historickými sídelními částmi a archeologickým dědictvím v podobě pravěké lokality Unfriedshausen — PSČ
+- [SEO 1111] Penzing – významná obec v centrální části okresu s tradičním venkovským charakterem a historickými sídelními částmi — PSČ
+- [SEO 1112] Denklingen – historická obec v oblasti Lechrain spojená s trasou Via Claudia Augusta a římským dědictvím — PSČ
+- [SEO 1113] Fuchstal – obec tvořená částmi Leeder a Asch s historickým venkovským dědictvím oblasti Lechrain — PSČ
+- [SEO 1114] Windach – významná obec východní části okresu s tradičním centrem mezi Landsbergem a Ammersee — PSČ
+- [SEO 1115] UNESCO-Welterbe Prähistorische Pfahlbauten in Pestenacker und Unfriedshausen – dvě archeologické lokality v okrese, součást světového dědictví pravěkých kůlových staveb kolem Alp — PSČ
+- [SEO 1116] Erzabtei Sankt Ottilien – významný benediktinský misijní klášter u Eresingu s rozsáhlým areálem a bazilikou — PSČ
+- [SEO 1117] Wallfahrtskirche Vilgertshofen – významné barokní poutní místo s mimořádnou architekturou a uměleckou výzdobou — PSČ
+- [SEO 1119] Tegernsee – historické město na břehu stejnojmenného jezera s bývalým benediktinským klášterem a významným kulturním dědictvím — HOTOVO
+- [SEO 1120] Holzkirchen – významné tržní město a regionální centrum severní části okresu Miesbach — PSČ
+- [SEO 1121] Schliersee – historické tržní městečko u stejnojmenného alpského jezera s výraznou turistickou tradicí — HOTOVO
+- [SEO 1122] Rottach-Egern – známé rekreační sídlo na jižním břehu Tegernsee s historickými částmi a horskou kulisou Wallbergu — PSČ
+- [SEO 1123] Bad Wiessee – lázeňské městečko na západním břehu Tegernsee proslulé jodovo-sirnými prameny — PSČ
+- [SEO 1124] Bayrischzell – výrazná alpská obec pod Wendelsteinem s tradičním centrem a celoroční turistickou nabídkou — PSČ
+- [SEO 1125] Tegernsee – alpské jezero – významná jezerní krajina obklopená historickými obcemi, promenádami a horskými vyhlídkami — HOTOVO
+- [SEO 1126] Schloss Ringberg – architektonicky pozoruhodný zámek nad Tegernsee s výhledy na jezero a okolní Alpy — PSČ
+- [SEO 1128] Waldkraiburg – největší město okresu s poválečnou historií, kulturními institucemi a industriálním dědictvím — PSČ
+- [SEO 1129] Neumarkt-Sankt Veit – historické město s bývalým benediktinským klášterem, starým náměstím a sakrálními památkami — PSČ
+- [SEO 1130] Haag in Oberbayern – historické tržní městečko s výrazným hradním areálem a zámeckou věží — PSČ
+- [SEO 1131] Kraiburg am Inn – historické tržní městečko nad údolím Innu s centrem, Schlossbergem a výhledy do krajiny — PSČ
+- [SEO 1132] Gars am Inn – historické tržní sídlo s významným klášterním areálem a barokním kostelem — PSČ
+- [SEO 1133] Burg Haag – historický hradní areál s mohutnou věží a panoramatickými výhledy v Haagu in Oberbayern — PSČ
+- [SEO 1134] Schloss Schwindegg – renesanční vodní zámek s výraznou historickou architekturou v obci Schwindegg — PSČ
+- [SEO 1135] Garching bei München – univerzitní a vědecké město severně od Mnichova s významným výzkumným kampusem a vědeckými institucemi — PSČ
+- [SEO 1136] Unterschleißheim – významné město severně od Mnichova s historickými kořeny a vlastním městským centrem — PSČ
+- [SEO 1137] Haar – město na východním okraji Mnichova s vlastní historií a kulturními institucemi — PSČ
+- [SEO 1138] Grünwald – historicky významná obec v údolí Isaru s vlastním centrem a hradem Grünwald, který bude součástí městské landing page — PSČ
+- [SEO 1139] Ismaning – historická obec se zámkem, zámeckým parkem a muzeem — PSČ
+- [SEO 1140] Oberschleißheim – historické sídlo s mimořádným zámeckým komplexem a významnou leteckou historií — PSČ
+- [SEO 1141] Pullach im Isartal – obec v údolí Isaru s historickými sídelními částmi a výraznou přírodní krajinou — PSČ
+- [SEO 1142] Schlösser Schleißheim – rozsáhlý barokní zámecký komplex tvořený Starým a Novým zámkem a zámkem Lustheim — HOTOVO
+- [SEO 1143] München – samostatné bavorské zemské hlavní město a významná evropská metropole s historickým centrem, mimořádným kulturním dědictvím a rozsáhlou nabídkou městských památek — HOTOVO
+- [SEO 1144] Marienplatz a Neues Rathaus – historické srdce Mnichova s novou radnicí, slavnou zvonkohrou a Mariensäule — HOTOVO
+- [SEO 1146] Alter Peter – kostel sv. Petra, jeden z nejstarších chrámů města s vyhlídkovou věží nad historickým centrem — PSČ
+- [SEO 1147] Münchner Residenz a Hofgarten – bývalá panovnická rezidence Wittelsbachů s reprezentačními sály, pokladnicí a historickou zahradou — HOTOVO
+- [SEO 1148] Viktualienmarkt – tradiční mnichovský trh v historickém centru s dlouhou gastronomickou a společenskou tradicí — HOTOVO
+- [SEO 1149] Odeonsplatz, Theatinerkirche a Feldherrnhalle – monumentální náměstí s výraznou barokní architekturou a významnou historií — HOTOVO
+- [SEO 1150] Asamkirche – mimořádně zdobný barokní kostel, jedna z nejvýraznějších sakrálních památek Mnichova — HOTOVO
+- [SEO 1151] Schloss Nymphenburg a zámecký park – rozsáhlá barokní rezidence bavorských panovníků s historickými pavilony a zahradami — HOTOVO
+- [SEO 1152] Englischer Garten – rozsáhlý městský park s ikonickými místy Eisbachwelle, Monopteros a Chinesischer Turm — HOTOVO
+- [SEO 1153] Olympiapark a Olympiastadion – areál olympijských her 1972 s charakteristickou architekturou, sportovní historií a veřejným parkem — HOTOVO
+- [SEO 1154] Königsplatz – monumentální klasicistní náměstí obklopené významnými kulturními institucemi a antikizující architekturou — PSČ
+- [SEO 1155] Bavaria a Ruhmeshalle – monumentální socha Bavorska a sousední síň slávy nad prostranstvím Theresienwiese — PSČ
+- [SEO 1156] Deutsches Museum – významné muzeum vědy a techniky s rozsáhlými expozicemi na ostrově v řece Isar — HOTOVO
+- [SEO 1157] Kunstareal München – významná muzejní a kulturní čtvrť s Pinakotheken, Lenbachhausem, Museum Brandhorst a dalšími institucemi — PSČ
+- [SEO 1158] Bayerisches Nationalmuseum – významné muzeum evropského a bavorského umění, řemesel a kulturních dějin — PSČ
+- [SEO 1159] NS-Dokumentationszentrum München – veřejná dokumentační a vzdělávací instituce věnovaná dějinám nacismu a roli Mnichova — PSČ
+- [SEO 1161] Schrobenhausen – historické město s dochovanými městskými hradbami, městským valem a kulturní tradicí spojenou s Franzem von Lenbachem — HOTOVO
+- [SEO 1162] Burgheim – historické tržní městečko na severu okresu Neuburg-Schrobenhausen s tradičním centrem a sakrálními památkami — PSČ
+- [SEO 1163] Hofkirche Zu Unserer Lieben Frau – významný pozdně renesanční a manýristický kostel na Karlsplatzu v Neuburgu an der Donau — PSČ
+- [SEO 1165] Geisenfeld – historické město s bývalým benediktinským klášterem, klášterním kostelem a polohou v oblasti Hallertau — PSČ
+- [SEO 1166] Vohburg an der Donau – historické město na Dunaji s hradním areálem, městskými branami a dochovaným historickým jádrem — PSČ
+- [SEO 1167] Wolnzach – významné tržní městečko v centru chmelařské oblasti Hallertau s výraznou regionální identitou — PSČ
+- [SEO 1168] Manching – významná obec s mimořádným keltským a římským archeologickým dědictvím — PSČ
+- [SEO 1169] Reichertshofen – historické tržní městečko na řece Paar s tradičním centrem a regionálním významem — PSČ
+- [SEO 1170] Wasserburg am Inn – výjimečně zachovalé historické centrum na poloostrově v meandru Innu s městskými branami a barevnými fasádami — HOTOVO
+- [SEO 1171] Bad Aibling – historické lázeňské město s centrem, městskými parky a tradicí rašelinového lázeňství — PSČ
+- [SEO 1172] Kolbermoor – město s průmyslovou historií spojenou s textilní výrobou a zajímavým industriálním dědictvím — PSČ
+- [SEO 1173] Prien am Chiemsee – významné turistické městečko a hlavní výchozí přístav pro výlety na Chiemsee a jeho ostrovy — HOTOVO
+- [SEO 1174] Aschau im Chiemgau – alpská obec pod Kampenwandem s historickým zámkem Hohenaschau a výraznou horskou krajinou — HOTOVO
+- [SEO 1175] Bad Endorf – lázeňské městečko u Eggstätt-Hemhofer Seenplatte s historickým centrem a polohou v jezerní krajině — PSČ
+- [SEO 1176] Neubeuern – malebné historické tržní městečko s barevným náměstím, tradičními domy a zámkem nad obcí — PSČ
+- [SEO 1177] Bernau am Chiemsee – významné rekreační sídlo na jižním břehu jezera s výhledy na Chiemsee a Alpy — PSČ
+- [SEO 1178] Schloss Herrenchiemsee a Herreninsel – královský zámek Ludvíka II. inspirovaný Versailles, zámecké zahrady, muzeum a bývalý klášterní areál — HOTOVO
+- [SEO 1179] Fraueninsel a klášter Frauenwörth – malebný ostrov Chiemsee s benediktinským klášterem, historickým kostelem a tradiční ostrovní zástavbou — HOTOVO
+- [SEO 1180] Wendelstein – výrazný alpský vrchol s horským kostelem, observatoří, jeskyní a panoramatickými výhledy — HOTOVO
+- [SEO 1181] Kampenwand – charakteristický skalnatý horský masiv nad Chiemsee a jeden ze symbolů Chiemgauských Alp — HOTOVO
+- [SEO 1182] Hochries a Samerberg – panoramatický horský vrchol a okolní krajina tradičních osad s výhledy do Alp — PSČ
+- [SEO 1183] Eggstätt-Hemhofer Seenplatte – přírodní rezervace tvořená soustavou jezer, mokřadů a pozůstatků ledovcové krajiny — PSČ
+- [SEO 1184] Schloss Hohenaschau – významný hradní a zámecký komplex nad údolím Prienu a historická dominanta Aschau — PSČ
+- [SEO 1187] Max-Josefs-Platz a historické centrum Rosenheimu – hlavní městské náměstí s barevnými fasádami, podloubími a historickou zástavbou — PSČ
+- [SEO 1188] Stadtpfarrkirche St. Nikolaus Rosenheim – významný městský kostel s charakteristickou věží a historickým interiérem — PSČ
+- [SEO 1189] Ausstellungszentrum Lokschuppen Rosenheim – veřejné výstavní centrum v historické železniční budově se známými tematickými výstavami — PSČ
+- [SEO 1190] Innspitz a soutok Inn–Mangfall – veřejně přístupná přírodní a rekreační oblast u soutoku řek — PSČ
+- [SEO 1192] Herrsching am Ammersee – významné letovisko na břehu Ammersee s dlouhou promenádou, přístavem a přístupem k poutnímu areálu Andechs — PSČ
+- [SEO 1193] Tutzing – historické sídlo na západním břehu Starnberger See s promenádou, přístavem a kulturní tradicí — PSČ
+- [SEO 1194] Gauting – významná obec v údolí Würmu s historickým jádrem a archeologickými stopami římského osídlení — PSČ
+- [SEO 1195] Andechs – poutní obec na posvátném kopci nad Ammersee, spojená s benediktinským klášterem — PSČ
+- [SEO 1196] Feldafing – historické letovisko u Starnberger See s krajinářským parkem Lenné a přístupem k ostrovu Roseninsel — PSČ
+- [SEO 1197] Pöcking a Possenhofen – obec a historická lokalita spojená s císařovnou Alžbětou, veřejným zámeckým parkem a muzeem Sisi — PSČ
+- [SEO 1198] Gilching – významná obec s archeologickým dědictvím z římského období a regionální historií — PSČ
+- [SEO 1199] Roseninsel a UNESCO – ostrov ve Starnberger See s růžovou zahradou a královským kasinem, součást světového dědictví pravěkých kůlových staveb v Alpách — HOTOVO
+- [SEO 1200] Kloster Andechs – benediktinský poutní klášter s významným barokním kostelem a dlouhou poutní tradicí — HOTOVO
+- [SEO 1201] Votivkapelle a Gedenkkreuz König Ludwig II. – pamětní kaple a kříž u místa tragického úmrtí bavorského krále Ludvíka II. — PSČ
+- [SEO 1202] Bismarckturm bei Assenhausen – historická vyhlídková věž na východním břehu Starnberger See — PSČ
+- [SEO 1203] Schloss Seefeld – historický zámecký areál nad Pilsensee s dochovanými stavebními částmi a kulturním zázemím — PSČ
+- [SEO 1204] Starnberger See – významné alpské jezero s historickými sídly, královskými památkami a rekreační krajinou — HOTOVO
+- [SEO 1206] Tittmoning – historické město s hradem, městským náměstím a zachovalou zástavbou — PSČ
+- [SEO 1207] Trostberg – historické centrum v inn-salzachském stylu a průmyslová historie na řece Alz — PSČ
+- [SEO 1208] Traunreut – modernější město s poválečnou historií a kulturním zázemím — PSČ
+- [SEO 1209] Ruhpolding – významné alpské turistické středisko s tradiční bavorskou architekturou — HOTOVO
+- [SEO 1210] Reit im Winkl – známé horské letovisko a centrum pěší i zimní turistiky — HOTOVO
+- [SEO 1211] Inzell – alpské rekreační středisko známé také rychlobruslařskou tradicí — PSČ
+- [SEO 1212] Waging am See – historické městečko a hlavní turistické centrum u jezera Waginger See — PSČ
+- [SEO 1213] Siegsdorf – obec s významným paleontologickým nálezem a muzeem mamuta — PSČ
+- [SEO 1214] Grassau – historická obec v Achentalu s regionálními muzei a tradicí zpracování rašeliny — PSČ
+- [SEO 1215] Chieming – významné sídlo na východním břehu Chiemsee — PSČ
+- [SEO 1216] Bergen – horská obec a důležité nástupní místo do oblasti Hochfellnu — PSČ
+- [SEO 1217] Kloster Seeon – historický benediktinský klášterní areál na ostrově v jezeře Seeoner See — PSČ
+- [SEO 1218] Burg Stein an der Traun – mimořádný hradní komplex s částmi vytesanými do skalního masivu — PSČ
+- [SEO 1219] Weilheim in Oberbayern — HOTOVO
+- [SEO 1220] Schongau — HOTOVO
+- [SEO 1221] Penzberg – město s výraznou hornickou historií a průmyslovým dědictvím — PSČ
+- [SEO 1222] Peißenberg – historické hornické městečko spojené s těžbou uhlí a průmyslovou minulostí — PSČ
+- [SEO 1223] Peiting – významné sídlo v Pfaffenwinkelu s historickými kořeny a regionální identitou — PSČ
+- [SEO 1224] Steingaden – historická klášterní obec a důležité centrum kulturní krajiny Pfaffenwinkel — PSČ
+- [SEO 1225] Bernried am Starnberger See – historická obec u jezera s klášterní minulostí a kulturním zázemím — PSČ
+- [SEO 1226] Iffeldorf – obec u známé jezerní krajiny Osterseen — PSČ
+- [SEO 1227] Wessobrunn – historická klášterní obec spojená s významnou bavorskou štukatérskou tradicí — PSČ
+- [SEO 1228] Polling – historická klášterní obec s významným kostelem a barokním kulturním dědictvím — PSČ
+- [SEO 1229] Rottenbuch – historická obec s bývalým augustiniánským klášterem a významným kostelem — PSČ
+- [SEO 1230] Wieskirche – rokokový poutní kostel ve Steingadenu, památka světového dědictví UNESCO — HOTOVO
+- [SEO 1231] Kloster Wessobrunn – historický klášterní areál s barokním prelátstvím a významnou uměleckou tradicí — PSČ
+- [SEO 1232] Kloster Polling – bývalý klášter s barokním kostelem a mimořádným historickým interiérem — PSČ
+- [SEO 1233] Kloster Rottenbuch – významný historický klášterní areál s bohatou barokní výzdobou — PSČ
+- [SEO 1234] Basilika St. Michael Altenstadt – mimořádná pozdně románská bazilika, významná památka sakrální architektury — PSČ
+- [SEO 1236] Plattling – historické město na Isaru s kostelem sv. Jakuba a železniční tradicí — PSČ1237. Osterhofen – historické město, jehož nejvýznamnější památkou je Asambasilika v Altenmarktu — PSČ
+- [SEO 1238] Hengersberg – historické tržní městečko s poutními kostely na Frauenbergu a Rohrbergu — PSČ
+- [SEO 1239] Metten – historické sídlo spojené s významným benediktinským klášterem — PSČ
+- [SEO 1240] Niederalteich – historická klášterní obec na Dunaji s výraznou kulturní a duchovní tradicí — PSČ
+- [SEO 1241] Winzer – historické tržní městečko nad Dunajem s pozůstatky středověkého hradu — PSČ
+- [SEO 1242] Benediktinerabtei Metten – významný benediktinský klášter s barokním kostelem a proslulou knihovnou — PSČ
+- [SEO 1243] Abtei Niederaltaich – historický benediktinský klášter s mimořádným významem pro regionální dějiny — PSČ
+- [SEO 1244] Asambasilika Altenmarkt – mimořádný barokní kostel bratří Asamů, jedna z nejvýraznějších sakrálních památek Dolního Bavorska — PSČ
+- [SEO 1245] Schloss Egg – středověký vodní hrad přestavěný v romantickém novogotickém stylu — PSČ
+- [SEO 1246] Museum Quintana a římské dědictví Künzingu – archeologické muzeum a lokalita římského vicu, součást světového dědictví UNESCO Dunajský limes — PSČ
+- [SEO 1248] Landau an der Isar – historické vévodské město s výrazným náměstím, kostely a archeologickým dědictvím — HOTOVO
+- [SEO 1249] Frontenhausen – historické tržní městečko známé také díky filmové sérii Eberhofer — PSČ
+- [SEO 1250] Reisbach – významný tržní celek ve Vilstalu s historickými sídly a regionální tradicí — PSČ
+- [SEO 1251] Eichendorf – historické tržní městečko a správní centrum venkovské oblasti Vilstalu — PSČ
+- [SEO 1252] Kloster Niederviehbach – historický klášterní areál s kostelem a dlouhou řeholní tradicí — PSČ
+- [SEO 1254] Grafenau – historické město a důležité centrum turistické oblasti Bavorského lesa — HOTOVO
+- [SEO 1255] Waldkirchen – historické město s kostelem sv. Petra a Pavla a pozůstatky městského opevnění — PSČ
+- [SEO 1256] Schönberg – historické tržní městečko na západním okraji národního parku — PSČ
+- [SEO 1257] Spiegelau – tradiční sklářská obec a významné výchozí místo do národního parku — PSČ
+- [SEO 1258] Neuschönau – významná turistická obec a vstupní brána k návštěvnickému centru Lusen — PSČ
+- [SEO 1260] Finsterau a Freilichtmuseum Finsterau – pohraniční sídlo a muzeum v přírodě s historickými usedlostmi, dílnami a tradiční architekturou Bavorského lesa — PSČ
+- [SEO 1261] Dreisessel a kamenné moře – charakteristický horský masiv s rozsáhlými žulovými skalními útvary a geologickými zvláštnostmi — PSČ
+- [SEO 1262] Abensberg – historické město s věží Kuchlbauer, KunstHaus a tradicí pivovarnictví — HOTOVO
+- [SEO 1263] Bad Abbach – historické lázeňské město na Dunaji s termální tradicí a pozůstatky hradu — PSČ
+- [SEO 1265] Mainburg – významné město v srdci chmelařské oblasti Hallertau — PSČ
+- [SEO 1266] Neustadt an der Donau – historické město spojené s římským dědictvím a lázeňskou oblastí Bad Gögging — PSČ
+- [SEO 1267] Riedenburg – město tří hradů v malebném údolí Altmühlu — PSČ
+- [SEO 1268] Essing – mimořádně malebný historický trh v údolí Altmühlu, sevřený vápencovými skalami — PSČ
+- [SEO 1269] Langquaid – historické tržní městečko s dochovaným centrem a regionálním významem — PSČ
+- [SEO 1270] Befreiungshalle Kelheim – monumentální památník krále Ludvíka I. na Michelsbergu nad Dunajem — HOTOVO
+- [SEO 1271] Römerkastell Abusina v Einingu – pozůstatky římského pohraničního kastelu, součást světového dědictví UNESCO Dunajský limes — PSČ
+- [SEO 1272] Rottenburg an der Laaber – historické město s tradičním centrem a regionálním významem — PSČ
+- [SEO 1273] Vilsbiburg – historické město na řece Vils s městským centrem a poutní tradicí — PSČ
+- [SEO 1274] Geisenhausen – historické tržní městečko s výrazným kostelem sv. Martina — PSČ
+- [SEO 1275] Velden – historické tržní městečko v údolí Vils s tradičním náměstím — PSČ
+- [SEO 1276] Pfeffenhausen – historické tržní městečko v oblasti Hallertau — PSČ
+- [SEO 1277] Ergoldsbach – významný historický trh mezi Landshutem a Regensburgem — PSČ
+- [SEO 1278] Essenbach – významné sídlo v údolí Isaru s historickými kořeny — PSČ
+- [SEO 1279] Schloss Kronwinkl – historický hradní a zámecký areál nad údolím Isaru u obce Eching — PSČ
+- [SEO 1280] Wallfahrtskirche Mariä Himmelfahrt Heiligenbrunn – významné poutní místo s barokním kostelem a dlouhou tradicí — PSČ
+- [SEO 1288] Vilshofen an der Donau – největší město okresu Passau, historické centrum na Dunaji a významná poloha na soutoku Vilsu a Dunaje — HOTOVO
+- [SEO 1289] Pocking – významné město v jižní části okresu s historickým centrem a regionální identitou oblasti Rottal — PSČ
+- [SEO 1290] Hauzenberg – město v Bavorském lese s žulovou historií, tradičním centrem a charakteristickou krajinou — PSČ
+- [SEO 1291] Bad Griesbach im Rottal – historické město v oblasti Rottal s lázeňskou tradicí a venkovským kulturním zázemím — PSČ
+- [SEO 1292] Fürstenzell – historické tržní městečko s výrazným bývalým cisterciáckým klášterním areálem a barokním dědictvím — PSČ
+- [SEO 1293] Bad Füssing – významné lázeňské město s historií termálních pramenů a charakteristickou architekturou lázeňského centra — HOTOVO
+- [SEO 1294] Tittling – historické tržní městečko v Bavorském lese s tradičním centrem a regionální historií — PSČ
+- [SEO 1295] Hutthurm – historické tržní městečko severně od Pasova s tradičním centrem a významem pro okolní venkovskou oblast — PSČ
+- [SEO 1296] Aldersbach – historické tržní městečko s bývalým cisterciáckým Kloster Aldersbach a mimořádnou barokní Asamkirche — PSČ
+- [SEO 1297] Kößlarn – historické tržní městečko s mimořádně zachovalou opevněnou Kirchenburg Kößlarn a poutní tradicí — PSČ
+- [SEO 1298] Eggenfelden – největší město okresu Rottal-Inn s historickým centrem a výraznou sakrální architekturou — HOTOVO
+- [SEO 1300] Simbach am Inn – pohraniční město na Innu s historickým centrem a vazbou na sousední Braunau — PSČ
+- [SEO 1301] Arnstorf – historické tržní městečko s tradičním centrem a zámeckými areály — PSČ
+- [SEO 1302] Gangkofen – historické tržní městečko s tradičním centrem a sakrálními památkami — PSČ
+- [SEO 1303] Bad Birnbach – historické tržní městečko v krajině Rottalu s tradiční bavorskou architekturou — PSČ
+- [SEO 1304] Triftern – historické tržní městečko v kopcovité krajině Rottalu — PSČ
+- [SEO 1305] Wallfahrtskirche Gartlberg – výrazný barokní poutní kostel na návrší nad Pfarrkirchen — PSČ
+- [SEO 1306] Schloss Mariakirchen – historický zámecký areál v Mariakirchen u Arnstorfu — PSČ
+- [SEO 1307] Wasserschloss Schönau – historický vodní zámek s parkovým areálem v Schönau — PSČ
+- [SEO 1308] Wallfahrtskirche Anzenberg – výrazný poutní kostel v malé venkovské lokalitě Anzenberg u Massingu — PSČ
+- [SEO 1310] Zwiesel – historické sklářské město s tradičním centrem a kostelem sv. Mikuláše — HOTOVO
+- [SEO 1311] Viechtach – historické město v údolí řeky Schwarzer Regen, známé také geologickou lokalitou Großer Pfahl — PSČ
+- [SEO 1312] Bodenmais – horské tržní městečko pod masivem Arberu s hornickou a sklářskou historií — HOTOVO
+- [SEO 1313] Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy — HOTOVO
+- [SEO 1314] Rinchnach – historická klášterní obec spojená se sv. Guntherem a benediktinským dědictvím Bavorského lesa — PSČ
+- [SEO 1315] Kloster Rinchnach – historický benediktinský klášterní areál založený sv. Guntherem, významná součást duchovních dějin regionu — PSČ
+- [SEO 1317] Bogen – největší město okresu Straubing-Bogen, historické centrum a významná poloha nad Dunajem — PSČ
+- [SEO 1318] Geiselhöring – historické město v úrodné oblasti Gäuboden s tradičním centrem a sakrálními památkami — PSČ
+- [SEO 1319] Mallersdorf-Pfaffenberg – historický tržní celek s výraznou klášterní dominantou a kulturním dědictvím — PSČ
+- [SEO 1320] Sankt Englmar – horská obec v Bavorském lese s výraznou krajinou a připravenou návazností na místní turistickou stezku — PSČ
+- [SEO 1321] Wallfahrtskirche Bogenberg – významný poutní kostel na výrazném návrší nad Dunajem s dlouhou mariánskou tradicí — PSČ
+- [SEO 1322] Klosterkirche Oberalteich – monumentální barokní klášterní kostel bývalého benediktinského opatství u Bogenu — PSČ
+- [SEO 1324] Sulzbach-Rosenberg – historické hornické a správní centrum Horní Falce se zachovalým starým městem a výrazným zámeckým areálem — HOTOVO
+- [SEO 1325] Auerbach in der Oberpfalz – historické město na severozápadě okresu s tradičním centrem a kulturním dědictvím místní části Michelfeld — PSČ
+- [SEO 1326] Vilseck – historické město s hradem Dagestein, městskými branami a dochovanými pozůstatky opevnění — PSČ
+- [SEO 1327] Hirschau – historické město spojené s těžbou kaolinu a charakteristickou průmyslovou krajinou severovýchodní Horní Falce — PSČ
+- [SEO 1328] Schnaittenbach – historické město v oblasti kaolinové těžby s tradičním centrem a regionální historií — PSČ
+- [SEO 1329] Klosteranlage Michelfeld a Asamkirche – bývalý benediktinský klášter s významným barokním kostelem a výzdobou spojenou s Cosmasem Damianem Asamem — PSČ
+- [SEO 1330] Klosterburg Kastl – monumentální románský klášterní a hradní areál na skalnatém ostrohu nad údolím Lauterach — PSČ
+- [SEO 1331] Kloster Ensdorf a kostel sv. Jakuba – historický benediktinský klášterní areál s barokním kostelem a uměleckou tradicí rodiny Asamů — PSČ
+- [SEO 1332] Burg Dagestein – středověký hrad ve Vilsecku s románským bergfriedem, dochovanými stavebními částmi a historickými malbami — PSČ
+- [SEO 1334] Furth im Wald – historické pohraniční město s tradičním náměstím a kulturním dědictvím na česko-bavorské hranici — PSČ
+- [SEO 1335] Bad Kötzting – historické lázeňské město s kostely, poutní tradicí a významnými místními slavnostmi — PSČ
+- [SEO 1336] Roding – historické město na řece Regen s tradičním centrem a sakrálními památkami — PSČ
+- [SEO 1337] Rötz – historické město pod vrchem Schwarzwihrberg s vazbou na zříceninu hradu Schwarzenburg — PSČ
+- [SEO 1338] Waldmünchen – historické pohraniční město v podhůří Českého lesa s dochovaným centrem a okolní přírodou — PSČ
+- [SEO 1339] Falkenstein – historický trh s výrazným hradem a zámeckým parkem s žulovými skalními útvary — PSČ
+- [SEO 1340] Neukirchen beim Heiligen Blut – historické pohraniční poutní městečko s mariánskou poutní tradicí — PSČ
+- [SEO 1341] Marienmünster Chammünster – významný historický kostelní areál s gotickým kostelem a raně středověkými kořeny — PSČ
+- [SEO 1342] Biertor Cham – dochovaná středověká městská brána Chamu s příběhem proměny z Burgtoru na pivovarskou bránu a dramatickým poškozením v roce 1742 — PSČ
+- [SEO 1344] Berching – mimořádně zachovalé středověké město s téměř kompletním městským opevněním, věžemi, branami a historickými uličkami — HOTOVO
+- [SEO 1345] Dietfurt an der Altmühl – historické město v údolí Altmühlu, známé jako město sedmi údolí, s tradičním centrem a sakrálními památkami — PSČ
+- [SEO 1346] Freystadt – historické město s opevněným centrem a významnou barokní poutní tradicí — PSČ
+- [SEO 1347] Parsberg – historické město s dominantním hradním a zámeckým areálem a dědictvím někdejšího rytířského panství — PSČ
+- [SEO 1348] Velburg – historické město v krajině Bavorského Jury s tradičním centrem, hradními pozůstatky a vápencovou krajinou — PSČ
+- [SEO 1350] Hohenfels – historický trh s venkovským charakterem a stopami někdejšího hradního a šlechtického dědictví — PSČ
+- [SEO 1351] Lauterhofen – starobylé tržní sídlo na historických cestách mezi Norimberkem a Horní Falcí s tradičním centrem a sakrálními památkami — PSČ
+- [SEO 1352] Lupburg – historický trh s výrazným hradem z 12. století nad obcí a dochovaným historickým jádrem — PSČ
+- [SEO 1353] Postbauer-Heng – tržní obec na severu okresu s historickými místními částmi a polohou na okraji Norimberské pánve — PSČ
+- [SEO 1354] Pyrbaum – historický trh s tradičním centrem a venkovskou kulturní krajinou severní části okresu — PSČ
+- [SEO 1355] Burgruine Wolfstein – hradní zřícenina nad Neumarktem, poprvé písemně doložená roku 1120, s panoramatickými výhledy na město a okolní krajinu — PSČ
+- [SEO 1356] Benediktinerabtei Plankstetten – benediktinské opatství u Berchingu s dlouhou duchovní tradicí, historickým klášterním areálem a významnou sakrální architekturou — PSČ
+- [SEO 1357] Wallfahrtskirche Maria Hilf Freystadt – barokní poutní kostel z počátku 18. století s výraznou kupolí a uměleckou výzdobou spojenou s bratry Asamovými — PSČ
+- [SEO 1358] Burg Parsberg – dochovaný hradní a zámecký areál, připomínající dějiny rytířského rodu Parsbergů a tvořící dominantu města — PSČ
+- [SEO 1359] Wallfahrtskirche Maria Heil der Kranken am Habsberg – rokokový poutní kostel z 18. století na výrazném návrší s dlouhou poutní tradicí a výhledy do krajiny — PSČ
+- [SEO 1360] Ludwig-Donau-Main-Kanal – historická vodní cesta z 19. století s dochovanými plavebními komorami a technickými památkami mezi Dunajem a Mohanem — PSČ
+- [SEO 1362] Vohenstrauß – historické město s renesančním zámkem Friedrichsburg a dochovaným městským jádrem — PSČ
+- [SEO 1363] Windischeschenbach – historické město u údolí Waldnaabtal s výraznou místní částí Neuhaus — PSČ
+- [SEO 1364] Pleystein – historické město s poutním kostelem na mimořádném křemencovém vrchu Kreuzberg — PSČ
+- [SEO 1365] Grafenwöhr – historické město s výraznou vojenskou historií a charakteristickou vodárenskou věží — PSČ
+- [SEO 1366] Eschenbach in der Oberpfalz – historické město s tradičním centrem u rybniční krajiny Großer Rußweiher — PSČ
+- [SEO 1367] Neustadt am Kulm – malé historické město pod výrazným vulkanickým vrchem Rauher Kulm — PSČ
+- [SEO 1368] Pressath – historické město v západní části okresu s tradičním městským centrem — PSČ
+- [SEO 1369] Leuchtenberg – historický trh s dominantní hradní zříceninou Burg Leuchtenberg — PSČ
+- [SEO 1370] Kloster Speinshart – významný barokní klášterní areál s mimořádným klášterním kostelem — PSČ
+- [SEO 1371] KZ-Gedenkstätte Flossenbürg – památník na místě bývalého nacistického koncentračního tábora, významné evropské místo paměti — HOTOVO
+- [SEO 1372] Naturschutzgebiet Waldnaabtal – chráněné říční údolí s výraznými žulovými skalními útvary a lesní krajinou — PSČ
+- [SEO 1374] Dom St. Peter – samostatná SEO podstránka Regensburgu — HOTOVO
+- [SEO 1375] Steinerne Brücke – samostatná SEO podstránka Regensburgu — HOTOVO
+- [SEO 1376] Porta Praetoria – samostatná SEO podstránka Regensburgu — PSČ
+- [SEO 1377] Altes Rathaus und Reichssaal – samostatná SEO podstránka Regensburgu — PSČ
+- [SEO 1378] Schloss St. Emmeram / Schloss Thurn und Taxis – samostatná SEO podstránka Regensburgu — HOTOVO
+- [SEO 1379] Goliathhaus – samostatná SEO podstránka Regensburgu — PSČ
+- [SEO 1380] document Neupfarrplatz – samostatná SEO podstránka Regensburgu — PSČ
+- [SEO 1381] Schottenportal St. Jakob – samostatná SEO podstránka Regensburgu — PSČ
+- [SEO 1382] Ostentor – samostatná SEO podstránka Regensburgu — PSČ
+- [SEO 1383] Alte Kapelle – samostatná SEO podstránka Regensburgu — PSČ
+- [SEO 1384] Dreieinigkeitskirche – samostatná SEO podstránka Regensburgu — PSČ
+- [SEO 1385] document Niedermünster – samostatná SEO podstránka Regensburgu — PSČ
+- [SEO 1386] Hemau – historické město na náhorní plošině Bavorského Jury s tradičním centrem a sakrálními památkami — PSČ
+- [SEO 1387] Neutraubling – město s poválečným příběhem osídlení a proměnou někdejšího letištního prostoru — PSČ
+- [SEO 1388] Wörth an der Donau – historické město nad Dunajem s výrazným zámeckým areálem — PSČ
+- [SEO 1389] Donaustauf – historický trh pod Walhallou, se zříceninou středověkého hradu a významnou polohou nad Dunajem — PSČ
+- [SEO 1390] Kallmünz – malebné historické městečko na soutoku Naabu a Vilsu s hradní dominantou — PSČ
+- [SEO 1391] Laaber – historický trh v údolí Schwarze Laber s hradní zříceninou — PSČ
+- [SEO 1392] Regenstauf – historický trh na řece Regen se Schlossbergem a vyhlídkovou věží — PSČ
+- [SEO 1393] Walhalla – monumentální klasicistní síň slávy nad Dunajem, vybudovaná bavorským králem Ludvíkem I. — HOTOVO
+- [SEO 1394] Burg Wolfsegg – výjimečně zachovalý středověký hrad s příběhy šlechtických rodů a místními pověstmi — PSČ
+- [SEO 1395] Burgruine Donaustauf – rozsáhlá středověká hradní zřícenina na kopci nad Dunajem — PSČ
+- [SEO 1396] Burgruine Kallmünz – hradní zřícenina nad soutokem Naabu a Vilsu s výraznou středověkou a válečnou historií — PSČ
+- [SEO 1397] Kloster Pielenhofen – bývalý cisterciácký klášter s výrazným barokním kostelem a duchovní historií — PSČ
+- [SEO 1398] Burgruine Brennberg – středověký hrad na žulovém návrší spojený s dějinami rodu Brennbergerů — PSČ
+- [SEO 1399] Schloss Wörth an der Donau – historický zámecký komplex nad Dunajem s kořeny ve středověkém hradě — PSČ
+- [SEO 1400] Höllbachtal – Die Hölle – divoké chráněné údolí s mohutnými žulovými balvany, lesem a potokem — PSČ
+- [SEO 1401] Kloster Frauenzell – bývalé benediktinské opatství s barokním kostelem a historií klášterního života — PSČ
+- [SEO 1402] Burglengenfeld – historické město nad Naabou s výrazným hradem a zachovalým městským jádrem — PSČ
+- [SEO 1403] Maxhütte-Haidhof – město s průmyslovou historií spojenou s někdejší železárnou Maxhütte — PSČ
+- [SEO 1404] Nabburg – mimořádně zachovalé středověké město s hradbami, branami a gotickým kostelem — HOTOVO
+- [SEO 1405] Neunburg vorm Wald – historické město s městským opevněním, hradem a kulturní tradicí — PSČ
+- [SEO 1406] Nittenau – historické město na řece Regen s vazbami na okolní hrady a říční krajinu — PSČ
+- [SEO 1407] Oberviechtach – historické město spojené s hornickou minulostí a tradicí těžby zlata — PSČ
+- [SEO 1408] Pfreimd – historické město na soutoku řek Pfreimd a Naab s významnými sakrálními památkami — PSČ
+- [SEO 1409] Schönsee – historické pohraniční město v krajině Hornofalckého lesa — PSČ
+- [SEO 1411] Teublitz – historické město na jihu okresu s tradičním centrem a zámeckým dědictvím — PSČ
+- [SEO 1412] Bruck in der Oberpfalz – historický trh v údolí řeky, s tradičním centrem a regionální historií — PSČ
+- [SEO 1413] Schwarzenfeld – historický trh na řece Naab s významnými sakrálními památkami — PSČ
+- [SEO 1414] Oberpfälzer Freilandmuseum Neusath-Perschen – muzeum v přírodě představující historickou venkovskou architekturu a život Horní Falce — PSČ
+- [SEO 1415] Burg Haus Murach – středověký hradní areál nad krajinou u Oberviechtachu — PSČ
+- [SEO 1416] Burg Stockenfels – romantická hradní zřícenina nad údolím řeky Regen, opředená pověstmi — PSČ
+- [SEO 1417] Burg Trausnitz im Tal – historický hradní areál v údolí řeky Pfreimd — PSČ
+- [SEO 1418] Historische Felsenkeller Schwandorf – rozsáhlý historický systém podzemních sklepů spojený s pivovarnictvím a skladováním — PSČ
+- [SEO 1419] Schloss Guteneck – historický zámecký areál s gotickými kořeny a pozdějšími stavebními úpravami — PSČ
+- [SEO 1420] Bärnau – historické pohraniční město s dlouhou tradicí řemesel a obchodních cest mezi Bavorskem a Čechami — PSČ
+- [SEO 1421] Erbendorf – historické město na úpatí Steinwaldu s hornickou minulostí a tradičním městským centrem — PSČ
+- [SEO 1422] Kemnath – historické město s dochovaným centrem, městskými branami a polohou mezi rybniční krajinou a Steinwaldem — PSČ
+- [SEO 1423] Mitterteich – město spojené s tradiční výrobou porcelánu a keramiky a průmyslovou historií regionu — PSČ
+- [SEO 1425] Waldershof – město na okraji přírodního parku Steinwald s vazbami na historické hrady a žulovou krajinu — PSČ
+- [SEO 1426] Waldsassen – historické město Stiftlandu s mimořádným cisterciáckým klášterním dědictvím — PSČ
+- [SEO 1427] Bad Neualbenreuth – historický pohraniční trh ve Stiftlandu s tradiční venkovskou architekturou — PSČ
+- [SEO 1428] Falkenberg – malebný historický trh sevřený kolem středověkého hradu nad řekou Waldnaab — PSČ
+- [SEO 1429] Burg Falkenberg – středověký hrad nad obcí s historií sahající do 12. století a významnou vazbou na dějiny Stiftlandu — PSČ
+- [SEO 1430] Stiftsbasilika und Kloster Waldsassen – monumentální barokní klášterní areál s mimořádným interiérem baziliky a cisterciáckou historií — HOTOVO
+- [SEO 1431] Dreifaltigkeitskirche Kappl – výjimečný barokní kostel Georga Dientzenhofera s trojúhelníkovým půdorysem a symbolikou Nejsvětější Trojice — PSČ
+- [SEO 1432] Burgruine Weißenstein – středověká hradní zřícenina na žulovém vrcholu ve Steinwaldu s dalekými výhledy do okolní krajiny — PSČ
+- [SEO 1434] Baunach – historické městečko na soutoku několika řek s tradičním náměstím a starými měšťanskými domy — PSČ
+- [SEO 1435] Hallstadt – historické město severně od Bambergu s dlouhou tradicí osídlení v údolí Mohanu — PSČ
+- [SEO 1436] Scheßlitz – historické město na okraji Fränkische Schweiz, obklopené hrady, skalami a poutními místy — PSČ
+- [SEO 1437] Schlüsselfeld – historické město s městskými branami, tradičním centrem a vazbou na staré obchodní cesty — PSČ
+- [SEO 1438] Ebrach – historický trh spojený s významným cisterciáckým klášterním dědictvím — PSČ
+- [SEO 1440] Bamberger Dom St. Peter und St. Georg – samostatná SEO podstránka Bambergu — HOTOVO
+- [SEO 1448] Schloss Seehof – rokoková letní rezidence bamberských knížecích biskupů v Memmelsdorfu s parkem, kaskádami a zahradní architekturou — PSČ
+- [SEO 1449] Schloss Weißenstein Pommersfelden – mimořádný barokní zámecký komplex vybudovaný pro knížete-biskupa Lothara Franze von Schönborn — HOTOVO
+- [SEO 1450] Ehemaliges Zisterzienserkloster Ebrach – významný cisterciácký klášter založený ve 12. století s monumentálním klášterním kostelem — PSČ
+- [SEO 1451] Giechburg – středověký hrad na výrazném kopci nad krajinou u Scheßlitz, poprvé písemně doložený roku 1125 — PSČ
+- [SEO 1452] Burg Lisberg – výjimečně zachovalý historický hrad ve Frankách s písemnými kořeny sahajícími do 9. století — PSČ
+- [SEO 1455] Hofgarten Eremitage – volně přístupný historický park Markraběnky Vilemíny s alejemi, vodními prvky, grottami a romantickými zahradními stavbami — HOTOVO
+- [SEO 1456] Barockgarten Schloss Birken – bezplatně přístupná obnovená barokní zahrada s historickým čajovým pavilonem — PSČ
+- [SEO 1458] Park Fantaisie – volně přístupný historický zámecký park v Eckersdorfu s obnovenými vodními kaskádami a zahradní architekturou — PSČ
+- [SEO 1459] Felsengarten Sanspareil – celoročně volně přístupná historická skalní zahrada s bizarními skalními útvary, jeskyněmi a romantickým zahradním divadlem — PSČ
+- [SEO 1461] Bad Berneck im Fichtelgebirge – historické lázeňské město s kolonádami, lázeňskými parky a hradními zříceninami — PSČ
+- [SEO 1462] Betzenstein – malé historické město s městskou branou, věžemi a pozůstatky středověkého opevnění — PSČ
+- [SEO 1463] Creußen – historické město proslulé tradiční kameninou a dochovaným městským jádrem — PSČ
+- [SEO 1464] Gefrees – historické město na rozhraní Fichtelgebirge a franské krajiny — PSČ
+- [SEO 1465] Goldkronach – historické hornické město spojené s těžbou zlata a geologickým dědictvím Fichtelgebirge — PSČ
+- [SEO 1466] Hollfeld – historické centrum s charakteristickými barevnými domy, kostely a středověkou atmosférou — PSČ
+- [SEO 1467] Pegnitz – historické město u pramenné oblasti řeky Pegnitz s tradičním centrem — PSČ
+- [SEO 1469] Waischenfeld – historické město s dominantou Steinerner Beutel a hradem nad údolím Wiesent — PSČ
+- [SEO 1470] Plech – tržní obec v krajině franského Jura s tradičním venkovským jádrem — PSČ
+- [SEO 1471] Schnabelwaid – historická tržní obec na starých regionálních dopravních cestách — PSČ
+- [SEO 1472] Weidenberg – tržní obec se zachovalou historickou horní částí, tradičními domy a markraběcími stopami — PSČ
+- [SEO 1473] Burg Pottenstein – středověký hrad nad městem, spojený také s pobytem svaté Alžběty Durynské — PSČ
+- [SEO 1474] Burg Rabenstein – výrazný hradní areál nad údolím Ailsbachu s dlouhou šlechtickou historií — PSČ
+- [SEO 1477] Schloss Ehrenburg – samostatná SEO podstránka Coburgu; bývalá vévodská rezidence s výraznou novogotickou fasádou a bohatou panovnickou historií — HOTOVO
+- [SEO 1478] Schloss Callenberg – samostatná SEO podstránka Coburgu; historické vévodské sídlo spojené s rodem Sachsen-Coburg und Gotha — PSČ
+- [SEO 1488] Rödental – město s vévodskou historií, zámkem Rosenau a klášterním dědictvím Mönchröden — PSČ
+- [SEO 1489] Seßlach – mimořádně zachovalé středověké město s hradbami a historickými branami — PSČ
+- [SEO 1490] Ahorn – obec s historickými zámeckými areály Hohenstein a Ahorn — PSČ
+- [SEO 1491] Sonnefeld – obec s významným středověkým cisterciáckým klášterním dědictvím — PSČ
+- [SEO 1492] Schloss Rosenau – novogotický vévodský zámek v Rödentalu, rodiště prince Alberta, obklopený anglickým krajinářským parkem — PSČ
+- [SEO 1493] Schloss Hohenstein – výrazný historický zámecký areál v obci Ahorn — PSČ
+- [SEO 1494] Schloss Ahorn – historické šlechtické sídlo v centru obce Ahorn — PSČ
+- [SEO 1495] Schloss Tambach – historický zámecký areál s klášterními kořeny v části Tambach u Weitramsdorfu — PSČ
+- [SEO 1497] Ebermannstadt – historické město na řece Wiesent s tradičním centrem, hrázděnými domy a sakrálními památkami — PSČ
+- [SEO 1498] Gräfenberg – historické město s tradičním náměstím a dochovaným městským charakterem na okraji Fränkische Schweiz — PSČ
+- [SEO 1499] Eggolsheim – historická tržní obec v údolí Regnitz s tradiční zástavbou a sakrálními památkami — PSČ
+- [SEO 1500] Egloffstein – historická tržní obec v údolí Trubach s dominantou středověkého hradu — PSČ
+- [SEO 1501] Gößweinstein – historické poutní městečko s hradem, bazilikou a výraznou polohou v krajině Fränkische Schweiz
+- [SEO 1502] Wallfahrtsbasilika Gößweinstein – samostatná SEO podstránka Gößweinsteinu; významná barokní poutní bazilika, dílo architekta Balthasara Neumanna — PSČ
+- [SEO 1503] Burg Gößweinstein – samostatná SEO podstránka Gößweinsteinu; středověký hrad nad poutním městečkem s dominantní polohou nad údolím — PSČ
+- [SEO 1504] Bad Steben – lázeňské městečko s historickým lázeňským parkem a architekturou tradičních bavorských lázní — PSČ
+- [SEO 1505] Lichtenberg – historické městečko ve Frankenwaldu s dochovaným městským charakterem a dominantou hradní zříceniny — PSČ
+- [SEO 1506] Münchberg – historické město s textilní a řemeslnou tradicí v severovýchodním Bavorsku — PSČ
+- [SEO 1507] Naila – historické město ve Frankenwaldu s tradičním centrem a regionálním dědictvím — PSČ
+- [SEO 1508] Schauenstein – historické městečko s hradem a výraznou polohou nad okolní krajinou — PSČ
+- [SEO 1509] Schwarzenbach an der Saale – historické město na řece Saale s průmyslovou a řemeslnou minulostí — PSČ
+- [SEO 1510] Schwarzenbach am Wald – městečko ve Frankenwaldu v krajině kolem vrchu Döbraberg — PSČ
+- [SEO 1511] Helmbrechts – historické město s významnou textilní a řemeslnou tradicí — PSČ
+- [SEO 1512] Burgruine Lichtenberg – zřícenina někdejšího hradu nad městečkem Lichtenberg, samostatná SEO podstránka města — PSČ
+- [SEO 1514] Ludwigstraße und Biedermeierviertel Hof – dochovaný architektonický celek z období obnovy města po požáru roku 1823 — PSČ
+- [SEO 1515] Rathaus und Rathausturm Hof – historická radnice s renesanční věží, významná dominanta města — PSČ
+- [SEO 1516] St. Michaeliskirche Hof – hlavní evangelický kostel města s historií sahající do středověku — PSČ
+- [SEO 1517] St. Lorenzkirche Hof – nejstarší kostel města, písemně doložený již ve 13. století — PSČ
+- [SEO 1518] Theater Hof – významná divadelní a kulturní instituce města s vlastním historickým příběhem — PSČ
+- [SEO 1519] Bürgerpark Theresienstein Hof – rozsáhlý historický městský park s krajinářskou a zahradní hodnotou — PSČ
+- [SEO 1521] Ludwigsstadt – historické pohraniční město na severu Frankenwaldu s tradičním centrem a železniční historií — PSČ
+- [SEO 1522] Mitwitz – historický tržní městys s výraznou šlechtickou historií a vodním zámkem — PSČ
+- [SEO 1523] Küps – historický tržní městys s pozoruhodným souborem šlechtických sídel a zámků — PSČ
+- [SEO 1524] Wallenfels – historické město ve Frankenwaldu s tradicí voroplavby a dřevařského hospodářství — PSČ
+- [SEO 1525] Teuschnitz – historické městečko ve Frankenwaldu s vlastní správní a církevní minulostí — PSČ
+- [SEO 1526] Festung Rosenberg – rozsáhlá raně novověká pevnost nad Kronachem, významná obranná stavba někdejšího bamberského knížecího biskupství — HOTOVO
+- [SEO 1527] Burg Lauenstein – středověký hrad nad údolím Loquitz u Ludwigsstadtu, s výraznou pohraniční a šlechtickou historií — PSČ
+- [SEO 1528] Wasserschloss Mitwitz – významný vodní zámek spojený s rodem von Würtzburg a dějinami šlechty v Horních Frankách — PSČ
+- [SEO 1529] Heunischenburg – archeologické opevnění z pozdní doby bronzové u Gehülz, mimořádná památka evropského pravěku — PSČ
+- [SEO 1531] Thurnau – historický tržní městys s dochovaným centrem, zámeckým areálem a významným sakrálním dědictvím — PSČ
+- [SEO 1532] Stadtsteinach – historické město v údolí Steinach s městským dědictvím a vazbou na okolní přírodní krajinu — PSČ
+- [SEO 1533] Neudrossenfeld – historická obec s markraběcím zámeckým areálem a barokní zahradní architekturou — PSČ
+- [SEO 1534] Plassenburg Kulmbach – mohutná renesanční pevnost Hohenzollernů nad městem Kulmbach, významná památka německých dějin — HOTOVO
+- [SEO 1535] Schloss Thurnau – rozsáhlý historický zámecký komplex s nádvořími a unikátním krytým mostem ke kostelu — PSČ
+- [SEO 1536] Burg Zwernitz – středověký hrad na dolomitové skále u Wonsees, písemně doložený již v roce 1156 — PSČ
+- [SEO 1537] Wallfahrtsbasilika Marienweiher – významný mariánský poutní kostel a historické poutní místo v Marktleugastu — PSČ
+- [SEO 1538] Ehemaliges Zisterzienserkloster Himmelkron – bývalý cisterciácký klášter s pozdně gotickým chórem a mimořádnou sochařskou výzdobou — PSČ
+- [SEO 1539] Schloss und Terrassengärten Neudrossenfeld – historický zámecký areál s barokními terasovými zahradami a markraběcí historií — PSČ
+- [SEO 1540] Steinachklamm – výrazná přírodní soutěska řeky Steinach a geologicky cenná přírodní památka u Stadtsteinachu — PSČ
+- [SEO 1542] Bad Staffelstein – historické lázeňské město v údolí Mohanu, obklopené významnými poutními, klášterními a přírodními památkami — HOTOVO
+- [SEO 1543] Weismain – historické městečko na okraji franského Jury s tradičním centrem a vazbou na krajinu Kleinziegenfelder Tal — PSČ
+- [SEO 1544] Burgkunstadt – historické město na Mohanu s tradičním centrem, radnicí a dlouhou obchodní a řemeslnou minulostí — PSČ
+- [SEO 1545] Wallfahrtsbasilika Vierzehnheiligen – významná barokní poutní bazilika navržená Balthasarem Neumannem, jedna z nejvýznamnějších církevních staveb Frank — HOTOVO
+- [SEO 1546] Kloster Banz – bývalé benediktinské opatství nad údolím Mohanu, mimořádný barokní klášterní komplex — HOTOVO
+- [SEO 1547] Staffelberg – výrazná stolová hora nad Bad Staffelsteinem, významné keltské archeologické naleziště a přírodní vyhlídková dominanta — PSČ
+- [SEO 1548] Kleinziegenfelder Tal – malebné vápencové údolí s výraznými skalními útvary, loukami a přírodními scenériemi franského Jury — PSČ
+- [SEO 1550] Marktredwitz – historické město Egerlandu s výrazným náměstím, starou radnicí a tradicí obchodního pohraničního sídla — PSČ
+- [SEO 1551] Selb – město porcelánu s osobitou průmyslovou architekturou, porcelánovým uměním ve veřejném prostoru a designovým dědictvím — PSČ
+- [SEO 1552] Arzberg – historické město s pozoruhodnou opevněnou Kirchenburg a kulturní krajinou údolí Röslau — PSČ
+- [SEO 1553] Hohenberg an der Eger – historické pohraniční městečko s výrazným středověkým hradem nad údolím Ohře — PSČ
+- [SEO 1554] Thierstein – historické městečko s dominantní hradní zříceninou a dochovaným charakterem starého sídla — PSČ
+- [SEO 1555] Kirchenlamitz – historické město na úpatí Epprechtsteinu s tradicí zpracování žuly a osobitou krajinou severního Fichtelgebirge — PSČ
+- [SEO 1556] Weißenstadt – historické město s tradiční zástavbou, starými hospodářskými sklepy a kulturní krajinou horního údolí Ohře — PSČ
+- [SEO 1557] Luisenburg-Felsenlabyrinth – mimořádné žulové skalní město a Národní přírodní památka s jedinečným geologickým i kulturním příběhem — HOTOVO
+- [SEO 1558] Katharinenberg bei Wunsiedel – pozůstatky středověkého poutního kostela sv. Kateřiny a historická parková krajina na výrazném vrchu — PSČ
+- [SEO 1559] Rothenburg ob der Tauber – mimořádně zachovalé středověké město s městskými hradbami, věžemi, branami a jedinečným historickým centrem — HOTOVO
+- [SEO 1560] Dinkelsbühl – výjimečně dochované středověké město s hradbami, městskými branami a pozoruhodným kostelem sv. Jiří — HOTOVO
+- [SEO 1561] Feuchtwangen – historické město s bývalým benediktinským klášterem, románským ambitem a významným tržištěm — PSČ
+- [SEO 1562] Wolframs-Eschenbach – opevněné středověké město s historickými branami a kulturním odkazem básníka Wolframa von Eschenbach — PSČ
+- [SEO 1563] Herrieden – historické město s klášterními kořeny, kolegiátním kostelem a dochovaným historickým jádrem v údolí Altmühl — PSČ
+- [SEO 1564] Festung Lichtenau – mohutná renesanční pevnost spojená s dějinami svobodného říšského města Norimberku — PSČ
+- [SEO 1565] Römerpark Ruffenhofen – archeologická lokalita římského vojenského tábora na hranici římského Limes, součást světového dědictví UNESCO — HOTOVO
+- [SEO 1566] Ansbach – historické rezidenční město markrabat z rodu Hohenzollernů s barokním centrem a významným kulturním dědictvím — HOTOVO
+- [SEO 1567] Residenz Ansbach – barokní markraběcí rezidence s reprezentativními sály, slavnostními interiéry a výzdobou Carla Carloneho — HOTOVO
+- [SEO 1568] St. Gumbertus Ansbach – významný kolegiátní kostel s kořeny v raně středověkém klášteře, knížecí hrobkou a bohatou stavební historií — PSČ
+- [SEO 1569] Hofgarten Ansbach und Orangerie – historická barokní zahrada s reprezentativní oranžerií a pozdějšími krajinářskými úpravami — PSČ
+- [SEO 1570] St. Johannis Ansbach – historický městský kostel s pozdně středověkým původem a významnou rolí v duchovních dějinách Ansbachu — PSČ
+- [SEO 1571] Markgräfliche Hofkanzlei Ansbach – reprezentativní historická budova někdejší markraběcí správy a součást rezidenčního urbanismu města — PSČ
+- [SEO 1572] Synagoge Ansbach – výjimečně dochovaná barokní synagoga z 18. století, významná památka dějin židovské komunity ve městě — PSČ
+- [SEO 1573] Herrieder Tor und Stadtbefestigung Ansbach – historická městská brána a dochované části někdejšího opevnění Ansbachu — PSČ
+- [SEO 1574] Höchstadt an der Aisch – historické město s dochovaným centrem, městskou věží a někdejším biskupským zámkem — PSČ
+- [SEO 1575] Herzogenaurach – středověké město s hrázděným centrem, historickými věžemi, starou radnicí a městským zámkem — HOTOVO
+- [SEO 1576] Schloss Höchstadt – někdejší hrad a pozdější biskupská rezidence s historií sahající do počátku 13. století — PSČ
+- [SEO 1577] Wehrkirche Hannberg – mimořádný opevněný církevní areál s mohutným obranným systémem, jeden z nejvýznamnějších svého druhu v Německu — PSČ
+- [SEO 1578] Klosterkirche Münchaurach – románský klášterní kostel někdejšího benediktinského opatství s mimořádně cennou středověkou podlahovou výzdobou — PSČ
+- [SEO 1579] Historische Wasserschöpfräder Möhrendorf – soubor historických vodních kol na řece Regnitz, výjimečné technické a kulturní dědictví regionu — PSČ
+- [SEO 1580] St. Andreas Kalchreuth – pozdně gotický kostel s unikátní terakotovou skupinou apoštolů a významným pozdně středověkým mobiliářem — PSČ
+- [SEO 1584] Oberasbach – významné město Landkreis Fürth v norimberské metropolitní oblasti — HOTOVO
+- [SEO 1587] Uffenheim – třetí největší město okresu, historické městské centrum a významné sídlo jižní části regionu — PSČ
+- [SEO 1590] Hersbruck – významné historické město v údolí Pegnitz, s tradičním centrem a regionální turistickou rolí — PSČ
+- [SEO 1591] Nürnberg – významné historické město Frank, někdejší centrum Svaté říše římské s císařským hradem, dochovaným starým městem a mimořádně důležitou moderní historií — HOTOVO
+- [SEO 1592] Kaiserburg Nürnberg – mimořádně významný císařský hrad a jedna z nejdůležitějších historických pevností Svaté říše římské, dominantní památka Norimberku — HOTOVO
+- [SEO 1594] Wendelstein – největší další město Landkreis Roth, významné sídlo severní části okresu v metropolitním zázemí Norimberku — HOTOVO
+- [SEO 1595] Hilpoltstein – druhé největší další město okresu, historické město s hradem a dochovaným centrem — PSČ
+- [SEO 1599] Treuchtlingen – třetí největší město okresu, historické sídlo v údolí Altmühl a důležitý železniční i turistický uzel — PSČ
+- [SEO 1601] Alzenau – největší další město Landkreis Aschaffenburg, historické centrum pod pohořím Spessart a významné sídlo v oblasti Kahlgrund — HOTOVO
+- [SEO 1602] Großostheim – významné třetí město okresu, historické tržní městečko na západním okraji Spessartu — PSČ
+- [SEO 1604] Hammelburg – největší další město okresu, historické vinařské město na Frankách Saale s dlouhou vojenskou a klášterní historií — HOTOVO
+- [SEO 1605] Bad Brückenau – významné lázeňské město v jižní části okresu, s historickým lázeňským areálem a zámeckou architekturou — PSČ
+- [SEO 1608] Knetzgau – třetí největší obec okresu, významné sídlo v oblasti Main a Haßberge — PSČ
+- [SEO 1610] Volkach – největší další město okresu, známé vinařskou krajinou, historickým centrem a poutním kostelem Maria im Weingarten — HOTOVO
+- [SEO 1611] Iphofen – významné historické vinařské město s dochovanými hradbami, branami a středověkým jádrem — PSČ
+- [SEO 1613] Lohr am Main – největší město okresu, malebné historické centrum na Mohanu a významné regionální hospodářské i kulturní středisko — HOTOVO
+- [SEO 1614] Marktheidenfeld – třetí největší město okresu, historické město na Mohanu a důležité regionální centrum — PSČ
+- [SEO 1616] Erlenbach am Main – největší město okresu, významné regionální centrum na Mohanu — HOTOVO
+- [SEO 1617] Obernburg am Main – historické město s římskými kořeny a důležitým centrem dolního údolí Mohanu — PSČ
+- [SEO 1620] Mellrichstadt – třetí největší město okresu, historické centrum na řece Streu a významné severní regionální sídlo — PSČ
+- [SEO 1622] Gerolzhofen – největší město uvnitř Landkreis Schweinfurt, historické centrum jižní části okresu — HOTOVO
+- [SEO 1623] Werneck – významné tržní městečko a rozsáhlé lokální centrum západní části okresu — PSČ
+- [SEO 1625] Ochsenfurt – největší město uvnitř Landkreis Würzburg, historické město na Mohanu s dochovaným středověkým jádrem — HOTOVO
+- [SEO 1626] Veitshöchheim – významné městečko na Mohanu, známé würzburskou rezidencí letních zahrad a kulturním areálem — PSČ
+- [SEO 1627] Festung Marienberg – monumentální würzburgská pevnost nad Mohanem, historická biskupská rezidence, rozsáhlé opevnění, nádvoří, zahrady a vyhlídky na město — HOTOVO
+- [SEO 1632] Königsbrunn – největší město Landkreis Augsburg, významné sídlo jižně od Augsburgu v metropolitní oblasti — HOTOVO
+- [SEO 1635] Lauingen (Donau) – významné historické město na Dunaji s renesančním centrem, druhé největší sídlo okresu — HOTOVO
+- [SEO 1636] Höchstädt an der Donau – historické město na Dunaji, významné regionální centrum s dědictvím bitvy u Höchstädtu — PSČ
+- [SEO 1639] Burgau – třetí největší město okresu, historické centrum na řece Mindel s regionálním významem — PSČ
+- [SEO 1641] Lindenberg im Allgäu – největší město okresu na pevnině, horské a regionální centrum Westallgäu — HOTOVO
+- [SEO 1642] Wasserburg (Bodensee) – malebné jezerní městečko na poloostrově, významná turistická destinace Bodamského jezera — PSČ
+- [SEO 1645] Vöhringen – třetí největší město okresu, průmyslové a regionální centrum v údolí Illeru — PSČ
+- [SEO 1648] Oberstdorf – významná alpská turistická destinace, horské středisko a centrum pěší turistiky i zimních sportů — PSČ
+- [SEO 1650] Füssen – historické město na Lechu, turistické centrum Königswinkelu u Alp a významná destinace s historickým jádrem — HOTOVO
+- [SEO 1651] Buchloe – třetí největší město okresu, významný železniční uzel a regionální centrum severního Ostallgäu — PSČ
+- [SEO 1652] Schloss Neuschwanstein – světově proslulý pohádkový zámek u Schwangau, ikonická bavorská památka a hlavní turistický cíl Ostallgäu — HOTOVO
+- [SEO 1654] Nördlingen – největší město okresu, zachovalé středověké opevněné centrum v kráteru Nördlinger Ries a významná turistická destinace — HOTOVO
+- [SEO 1655] Rain – třetí největší město okresu, historické centrum na soutoku Lechu a Dunaje a regionální hospodářské centrum — PSČ
+- [SEO 1657] Bad Wörishofen – největší město okresu, známé lázeňské a Kneippovo léčebné centrum s významnou turistickou tradicí — HOTOVO
+- [SEO 1658] Ottobeuren – třetí největší sídlo okresu, proslulé benediktinské opatství a barokní bazilika tvoří výraznou kulturní dominantu Allgäu — PSČ
