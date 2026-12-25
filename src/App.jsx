@@ -4,9 +4,9 @@ import { Search, Compass, MapPin, Globe2, ArrowUpRight, X, LoaderCircle, Sliders
 import ViewportFactLayer from './components/ViewportFactLayer'
 import AboutDialog from './components/AboutDialog'
 import countryPageRegistry from '../data/geography/countries.json'
-import destinationRegistry from '../data/geography/registry.json'
+import activeMapCountryCodes from '../data/geography/map-country-codes.json'
 
-const ACTIVE_MAP_COUNTRIES = new Set((destinationRegistry.destinations || []).filter(destination => destination.record_status === 'active' && ['source_implemented', 'published'].includes(destination.publication_status) && destination.route && destination.coordinates).map(destination => destination.country_code))
+const ACTIVE_MAP_COUNTRIES = new Set(activeMapCountryCodes)
 
 
 async function apiGet(path) {
