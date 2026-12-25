@@ -9,7 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
-  { file: 'germany/burg-bei-magdeburg.js', slug: '/places/germany/burg-bei-magdeburg', name: 'Burg bei Magdeburg', lat: '52.2718', lon: '11.8558', mapLat: '52.2718', mapLon: '11.8558', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'germany/burg-bei-magdeburg.js', slug: '/places/germany/burg-bei-magdeburg', name: 'Burg bei Magdeburg', lat: '52.2718', lon: '11.8558', mapLat: '52.2718', mapLon: '11.8558', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
   { file: 'germany/falkensee.js', slug: '/places/germany/falkensee', name: 'Falkensee', lat: '52.5609', lon: '13.0927', mapLat: '52.5609', mapLon: '13.0927', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/rathenow.js', slug: '/places/germany/rathenow', name: 'Rathenow', lat: '52.6069', lon: '12.3267', mapLat: '52.6069', mapLon: '12.3267', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/seelow.js', slug: '/places/germany/seelow', name: 'Seelow', lat: '52.5332', lon: '14.3830', mapLat: '52.5332', mapLon: '14.3830', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
