@@ -1,5 +1,5 @@
 {
-  "registry_version": 1532,
+  "registry_version": 1533,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -78745,6 +78745,57 @@
         "https://commons.wikimedia.org/wiki/File:Goethe_park,_Bad_Berka_2.jpg"
       ],
       "editorial_notes": "Kleine Kurstadt im Weimarer Land, Thüringen. Erstmals als Bercha 1119 erwähnt; 1813 wurde mit Unterstützung des Weimarer Herzogs Carl August eine Badeanstalt an Schwefel- und Eisenquellen gegründet, Goethe wirkte an der Entwicklung des Kurparks mit. Coudray-Haus 1825 eröffnet; Bad Berka erhielt 1911 offiziell den Zusatz Bad. Kurpark rund 11 ha, Goethebrunnen, klassizistischer Markt/Rathaus, Paulinenturm und Ilmtal. Kartenmittelpunkt Kurpark/Goethebrunnen: 50.8985,11.2886, zoom 16. Hero-Foto Goethepark Bad Berka 2.jpg, Aschroet, Wikimedia Commons, CC0 1.0. Quellen: Stadt Bad Berka, Weimarer Land Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-sonneberg",
+      "name": "Sonneberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sonneberg",
+      "source_file": "seo-pages/places/germany/sonneberg.js",
+      "coordinates": {
+        "lat": 50.359,
+        "lon": 11.174
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sonneberg",
+        "de": "Sonneberg",
+        "en": "Sonneberg",
+        "es": "Sonneberg",
+        "fr": "Sonneberg",
+        "it": "Sonneberg",
+        "nl": "Sonneberg"
+      },
+      "aliases": [
+        "Sonneberg",
+        "Sonneberg Thüringen",
+        "Sonneberg Germany",
+        "Spielzeugstadt Sonneberg"
+      ],
+      "sources": [
+        "https://sonneberg.de/erleben/tourismus.html",
+        "https://sonneberg.de/erleben/interessantes-vor-ort/stadtarchiv/historische-bauten.html",
+        "https://www.spielzeugmuseum-sonneberg.de/das-haus/",
+        "https://www.thueringen-entdecken.de/en/w/opendata/destination/sonneberg",
+        "https://commons.wikimedia.org/wiki/File:Sonneberg_Spielzeugmuseum_01.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Sonneberg in Südthüringen am Südhang des Thüringer Waldes, nahe der bayerischen Grenze. Ortsname erstmals 1207 belegt; mittelalterliche Siedlung unterhalb der Burg. Spielwarenindustrie entwickelte sich aus saisonaler Heimarbeit, Sonneberg wurde im 19. und frühen 20. Jahrhundert zu einem weltweit bekannten Spielzeugzentrum. Deutsches Spielzeugmuseum 1901 gegründet, älteste Spielzeugsammlung Deutschlands laut regionalem Tourismus; offizielles Museum beschreibt Sammlung mit rund 100.000 Objekten und mehr als 6.000 ausgestellten Exponaten. Historische Meile zeigt Produktionsstätten, Villen und den Bahnhof als früheren Versandknoten. Weitere Stadtmerkmale: Neues Rathaus von 1927/28, Stadtkirche St. Peter, Sternwarte/Astronomiemuseum, Nautiland und naturnahes Umfeld. Repräsentativ map center: 50.3590,11.1740 zoom 16 (Spielzeugmuseum/PIKO-Platz zentrale Innenstadt). Hero photo: Sonneberg Spielzeugmuseum 01.jpg, author ErwinMeier, Wikimedia Commons, CC BY-SA 4.0; image depicts museum building, license and author verified on file page. Quellen: Stadt Sonneberg Tourismus; Historische Meile; Deutsches Spielzeugmuseum; Thüringen Tourismus; Wikimedia Commons."
     }
   ],
   "version": 1521
