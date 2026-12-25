@@ -2186,7 +2186,7 @@ První společně potvrzené destinace v pořadí výroby:
 2174. Haldensleben – Kreisstadt Landkreis Börde, historické město s hradem Hundisburg, starým centrem a polohou mezi Magdeburgem a Altmarkem — HOTOVO
 2175. Oschersleben (Bode) – významné město Landkreis Börde s historickým centrem, zemědělskou tradicí a známým motoristickým okruhem — HOTOVO
 2176. Burg bei Magdeburg – Kreisstadt Landkreis Jerichower Land, historické město s věžemi, kostely, starým centrem a polohou u kanálu Elbe-Havel — HOTOVO
-2177. Genthin – významné město Landkreis Jerichower Land s historickým centrem, vodními cestami a tradicí průmyslu i dopravy
+2177. Genthin – významné město Landkreis Jerichower Land s historickým centrem, vodními cestami a tradicí průmyslu i dopravy — HOTOVO
 2178. Halberstadt – Kreisstadt Landkreis Harz, historické město s gotickým dómem, kostelem sv. Martina, starým centrem a kulturním dědictvím Harzu
 2179. Wernigerode – významné město Landkreis Harz s barevným hrázděným centrem, pohádkovým zámkem a přístupem k pohoří Harz a Brocken
 2180. Bernburg (Saale) – Kreisstadt Salzlandkreis, historické město na Saale s renesančním zámkem, starým centrem a kulturními památkami Anhaltska
