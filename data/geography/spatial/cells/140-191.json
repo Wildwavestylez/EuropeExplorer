@@ -349,6 +349,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-schleiz",
+      "name": "Schleiz",
+      "route": "/places/germany/schleiz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5786,
+        "lon": 11.812
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schleiz",
+        "de": "Schleiz",
+        "en": "Schleiz",
+        "es": "Schleiz",
+        "fr": "Schleiz",
+        "it": "Schleiz",
+        "nl": "Schleiz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-sonneberg",
       "name": "Sonneberg",
       "route": "/places/germany/sonneberg",
