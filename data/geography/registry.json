@@ -1,7 +1,7 @@
 {
-  "registry_version": 1567,
+  "registry_version": 1568,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T22:42:00+01:00",
+  "updated_at": "2026-12-25T23:16:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82899,6 +82899,66 @@
         "height": 3264
       },
       "created_from": "SEO_SEQUENCE.md item 2175; seven-language city landing page"
+    },
+    {
+      "id": "de-burg-bei-magdeburg",
+      "name": "Burg bei Magdeburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/burg-bei-magdeburg",
+      "source_file": "seo-pages/places/germany/burg-bei-magdeburg.js",
+      "coordinates": {
+        "lat": 52.2718,
+        "lon": 11.8558
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Burg bei Magdeburg",
+        "de": "Burg bei Magdeburg",
+        "en": "Burg bei Magdeburg",
+        "es": "Burg bei Magdeburg",
+        "fr": "Burg bei Magdeburg",
+        "it": "Burg bei Magdeburg",
+        "nl": "Burg bei Magdeburg"
+      },
+      "aliases": [
+        "Burg",
+        "Stadt Burg",
+        "Burg (bei Magdeburg)",
+        "Burg bei Magdeburg, Jerichower Land"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Burg%20%28bei%20Magdeburg%29%2C%20der%20Roland.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Burg_(bei_Magdeburg),_der_Roland.jpg",
+        "author": "Dguendel",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25",
+      "version": 1,
+      "description": "Historische Stadt im Jerichower Land in Sachsen-Anhalt mit mittelalterlichen Türmen, romanischen Kirchen, Rolandfigur und grünen Parkanlagen.",
+      "sources": [
+        "https://touristinfo-burg.de/sehenswertes/stadt-burg/die-gruene-stadt-der-tuerme.html",
+        "https://www.touristinfo-burg.de/service/prospekte-downloads.html?cid=4029&file=files%2Fcontent%2Fprospekte_und_downloads%2FRoland-Orte.pdf"
+      ],
+      "editorial_notes": "Historische Stadt Burg bei Magdeburg, schriftlich erwähnt 948 als Burgward-Zentrum. Bedeutende Elemente: Berliner Torturm (erhaltene Brandenburgische Stadttor), Nicolaikirche romanisch, Kirche Unser Lieben Frauen gotisch, historisches Rathaus, Rolandfigur am Rolandplatz (ca. 5,6 m, 12 t), Burger Landrecht/jus Burgense, Textil- und Getreidehandel, historische Parks und Gärten. Keine Inhalte zu anderen Städten als eigenständige Landingpage-Themen. Repräsentativer Map-Fokus Altstadt 52.2718, 11.8558, Zoom 16.",
+      "created_from": "city_landing_page_agent"
     }
   ],
   "version": 1534
