@@ -1,5 +1,5 @@
 {
-  "registry_version": 1535,
+  "registry_version": 1536,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79001,6 +79001,57 @@
         "https://commons.wikimedia.org/wiki/File:20040507040DR_Eisenberg_Schlo%C3%9F_Christianenburg.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace a Kreisstadt Saale-Holzland-Kreis v Durynsku. Plánované město a opevnění vznikaly ve 2. polovině 12. století, městská práva 1274. Herzog Christian von Sachsen-Eisenberg zvolil Eisenberg za rezidenci roku 1675 a přestavěl hrad na barokní Schloss Christiansburg; Schlosskirche St. Trinitatis byla dokončena 1692. Zámecká zahrada, historické tržiště, Stadtkirche St. Peter a Klötznersches Haus / Stadtmuseum jsou další zajímavosti. Reprezentativní mapový bod v historickém centru u Schloss Christiansburg: 50.9670, 11.9045, zoom 17. Hero photo: 20040507040DR Eisenberg Schloß Christianenburg.jpg, Jörg Blobelt, Wikimedia Commons, CC BY-SA 4.0. Zdroje: město Eisenberg, Saale-Unstrut Tourismus a Wikimedia Commons."
+    },
+    {
+      "id": "de-stadtroda",
+      "name": "Stadtroda",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/stadtroda",
+      "source_file": "seo-pages/places/germany/stadtroda.js",
+      "coordinates": {
+        "lat": 50.8572,
+        "lon": 11.7276
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stadtroda",
+        "de": "Stadtroda",
+        "en": "Stadtroda",
+        "es": "Stadtroda",
+        "fr": "Stadtroda",
+        "it": "Stadtroda",
+        "nl": "Stadtroda"
+      },
+      "aliases": [
+        "Stadtroda, Thüringen",
+        "Stadtroda, Thuringia",
+        "Stadtroda, Saale-Holzland-Kreis",
+        "Stadtroda, Germany"
+      ],
+      "sources": [
+        "https://www.stadtroda.de/seite/150675/startseite.html",
+        "https://www.stadtroda.de/seite/154099/stadtgeschichte.html",
+        "https://www.stadtroda.de/verzeichnis/objekt.php?mandat=123911",
+        "https://www.stadtroda.de/verzeichnis/objekt.php?mandat=123912",
+        "https://commons.wikimedia.org/wiki/File:Stadtroda.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a významné město Saale-Holzland-Kreis v Durynsku. Stadtroda (historicky Roda) vznikla v údolí stejnojmenné řeky; měšťané doloženi 1251, širší městská práva 1310. Velký požár 1638 zničil kostel, zámek, radnici a řadu domů. Stadtkirche St. Salvator byla vysvěcena 1655; zámek získával současnou podobu 1663–1734. Heilig-Kreuz-Kirche má románský východní věžový trakt. Charakter města tvoří údolí Rody, červené pískovcové svahy, schodiště, mosty a okolní lesy. Reprezentativní mapový bod v historickém centru: 50.8572, 11.7276, zoom 17. Hero photo: Stadtroda.jpg, ArtMechanic, Wikimedia Commons, GFDL 1.2 or later. Zdroje: město Stadtroda a Wikimedia Commons."
     }
   ],
   "version": 1522
