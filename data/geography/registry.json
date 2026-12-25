@@ -1,5 +1,5 @@
 {
-  "registry_version": 1527,
+  "registry_version": 1528,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79325,6 +79325,50 @@
         "https://commons.wikimedia.org/wiki/File:Universit%C3%A4ts_Hauptgeb%C3%A4ude._Jena.jpg"
       ],
       "editorial_notes": "Jena is an independent city in Thuringia and university/science hub on the Saale. University founded 1558; associated with German classicism and Schiller/Goethe; later optical industry connected to Carl Zeiss, Ernst Abbe and Otto Schott. Old market and town hall, historic university main building, JenTower and limestone hills around the valley. Map centre 50.9271,11.5875 zoom 17, historic university/old town. Hero photo Universitäts Hauptgebäude. Jena.jpg by Vitold Muratov, Wikimedia Commons, CC BY-SA 3.0; file page and license checked."
+    },
+    {
+      "id": "de-salzwedel",
+      "name": "Salzwedel",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/salzwedel",
+      "source_file": "seo-pages/places/germany/salzwedel.js",
+      "coordinates": {
+        "lat": 52.8517,
+        "lon": 11.1522
+      },
+      "parent_id": "de-sachsen-anhalt",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salzwedel",
+        "de": "Salzwedel",
+        "en": "Salzwedel",
+        "es": "Salzwedel",
+        "fr": "Salzwedel",
+        "it": "Salzwedel",
+        "nl": "Salzwedel"
+      },
+      "aliases": [
+        "Hansestadt Salzwedel",
+        "Salzwedel, Altmark",
+        "Salzwedel, Saxony-Anhalt",
+        "Salzwedel, Sachsen-Anhalt"
+      ],
+      "editorial_notes": "Historická hanzovní městská destinace v Altmarku na řece Jeetze, hlavní město okresu Altmarkkreis Salzwedel v Sasku-Anhaltsku. Historické jádro má hrázděné domy, cihlové kostely, zbytky středověkého opevnění a dvě městské brány; známé je šikmou věží kostela Panny Marie, Burggartenem, kulturními místy Kunsthaus/Kulturhaus a tradičním Salzwedeler Baumkuchen pečeným po vrstvách na otáčejícím se válci. Centrum 52.8517,11.1522 zoom 16. Hero fotografie Salzwedel Norden.jpg, Silesia711, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Altmark tourism https://www.altmark.de/fileadmin/redaktion/altmark_de/service/broschueren/200513_web_brosch%C3%BCre_EN.pdf ; https://www.altmark.de/fileadmin/redaktion/design_altmark_de/user_upload/SAW_In_und_um_2022_final.pdf ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Salzwedel_Norden.jpg"
     }
   ],
   "version": 1527
