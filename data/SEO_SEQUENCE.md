@@ -3097,3 +3097,70 @@ První společně potvrzené destinace v pořadí výroby:
 3038. Funchal
 3039. Câmara de Lobos
 3040. Porto Santo
+
+3041. Crna Gora (Černá Hora) – přehled státu, jadranského pobřeží, horských oblastí, historických měst a dovolenkových letovisek
+3042. Podgorica
+3043. Nikšić
+3044. Pljevlja
+3045. Bijelo Polje
+3046. Cetinje
+3047. Bar
+3048. Ulcinj
+3049. Budva
+3050. Kotor
+3051. Herceg Novi
+3052. Tivat
+3053. Berane
+3054. Rožaje
+3055. Plav
+3056. Žabljak
+3057. Kolašin
+3058. Plužine
+3059. Danilovgrad
+3060. Mojkovac
+3061. Petrovac na Moru – pobřežní letovisko s plážemi a historickým centrem
+3062. Sveti Stefan – ikonické ostrovní letovisko a pláže Budvanské riviéry
+3063. Perast – historické pobřežní městečko v Bokě Kotorské s ostrovními kostely
+3064. Ada Bojana – ostrovní plážová oblast a přírodní lokalita u Ulcinje
+3065. Durmitor – horský národní park, jezera, kaňony a turistické trasy
+
+3066. Shqipëria (Albánie) – přehled státu, jadranského a Jónského pobřeží, historických měst, hor a dovolenkových destinací
+3067. Tiranë
+3068. Durrës
+3069. Shkodër
+3070. Vlorë
+3071. Sarandë
+3072. Berat
+3073. Gjirokastër
+3074. Korçë
+3075. Elbasan
+3076. Fier
+3077. Lezhë
+3078. Krujë
+3079. Pogradec
+3080. Përmet
+3081. Lushnjë
+3082. Kavajë
+3083. Kukës
+3084. Peshkopi
+3085. Burrel
+3086. Tepelenë
+3087. Librazhd
+3088. Gramsh
+3089. Ersekë
+3090. Ksamil – oblíbené letovisko s tyrkysovými plážemi a ostrovy
+3091. Himarë – pobřežní městečko a letovisko Albánské riviéry
+3092. Dhërmi – plážové letovisko podél Jónského pobřeží
+3093. Borsh – dlouhá pobřežní pláž a letovisko na Albánské riviéře
+3094. Qeparo – pobřežní letovisko s historickou vesnicí a plážemi
+3095. Jalë – zátoka a plážová turistická oblast
+3096. Golem – velké přímořské letovisko jižně od Durrës
+3097. Shëngjin – pobřežní letovisko u Lezhë s písečnými plážemi
+3098. Velipojë – plážové letovisko na severu Albánie
+3099. Divjakë – pobřežní přírodní a turistická oblast u laguny
+3100. Spille – klidnější pobřežní letovisko s dlouhou pláží
+3101. Theth – horská vesnice a turistické centrum v Albánských Alpách
+3102. Valbonë – horské údolí a výchozí bod treků v Albánských Alpách
+3103. Tushemisht – turistická obec u Ohridského jezera
+3104. Zvërnec – ostrovní klášter a pobřežní přírodní lokalita u Vlorë
+
