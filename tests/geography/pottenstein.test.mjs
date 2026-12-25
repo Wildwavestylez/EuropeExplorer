@@ -22,7 +22,7 @@ test('Pottenstein renders seven localized SSR landing pages with SEO, map CTA, s
   const response=await onRequestGet({params:{lang}})
   assert.equal(response.status,200,lang)
   const html=await response.text()
-  const issues=inspectDestinationHtml(html,{locale:lang,slug:route,name:'Pottenstein',lat:'49.7681',lon:'11.4088',mapLat:'49.7681',mapLon:'11.4088',entityType:'City',storyMinLength:700,storyMaxLength:1200})
+  const issues=inspectDestinationHtml(html,{locale:lang,slug:route,name:'Pottenstein',lat:'49.7681',lon:'11.4088',mapLat:'49.7681',mapLon:'11.4088',entityType:'City',storyMinLength:700,storyMaxLength:800})
   assert.deepEqual(issues,[],lang+' page contract')
   assert.ok(html.includes('Pottenstein%2C%20Stadt%20und%20Burg.jpg')||html.includes('Pottenstein%2C%20Stadt%20und%20Burg.jpg'),lang+': Wikimedia photo')
   assert.ok(html.includes('Palickap')&&html.includes('CC BY 4.0')&&html.includes('https://creativecommons.org/licenses/by/4.0/'),lang+': complete photo attribution')
