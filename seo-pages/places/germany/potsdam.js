@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-// Map focus: parish church of St George and the historic market centre.
+// Map focus: Alter Markt and St Nicholas Church in Potsdam’s historic centre.
 // Seven localized editorial versions, a verified landmark photo, and global nearest-eight discovery.
 
 const SITE = 'https://europe-explorer.org'
@@ -11,7 +11,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/germany'
 const REGION_PATH = '/places/germany/brandenburg'
 const PHOTO = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Potsdam_-_Kirche_%28b%29.JPG/960px-Frankenmarkt_-_Kirche_%28b%29.JPG",
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanssouci%20Palace%2C%20Potsdam.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:Sanssouci_Palace,_Potsdam.jpg",
   "author": "Beko",
   "license": "CC BY-SA 4.0",
