@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-bad-belzig",
+      "name": "Bad Belzig",
+      "localized_names": {
+        "cs": "Bad Belzig",
+        "de": "Bad Belzig",
+        "en": "Bad Belzig",
+        "es": "Bad Belzig",
+        "fr": "Bad Belzig",
+        "it": "Bad Belzig",
+        "nl": "Bad Belzig"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.1369,
+        "lon": 12.587
+      },
+      "route": "/places/germany/bad-belzig",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-neuruppin",
       "name": "Neuruppin",
       "localized_names": {
