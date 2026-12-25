@@ -1,0 +1,42 @@
+{
+  "cell_id": "143-193",
+  "bounds": {
+    "minLat": 53,
+    "maxLat": 54,
+    "minLon": 13,
+    "maxLon": 14
+  },
+  "destinations": [
+    {
+      "id": "de-prenzlau",
+      "name": "Prenzlau",
+      "route": "/places/germany/prenzlau",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.3135,
+        "lon": 13.8566
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prenzlau",
+        "de": "Prenzlau",
+        "en": "Prenzlau",
+        "es": "Prenzlau",
+        "fr": "Prenzlau",
+        "it": "Prenzlau",
+        "nl": "Prenzlau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
