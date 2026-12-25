@@ -253,7 +253,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "format": "iri"
+              "format": "uri"
             },
             "uniqueItems": true,
             "description": "Optional provenance URLs for editorial research and destination verification."
@@ -312,7 +312,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "format": "iri"
+              "format": "uri"
             },
             "uniqueItems": true,
             "description": "Optional authoritative URLs specifically identified as official destination sources."
