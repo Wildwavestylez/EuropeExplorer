@@ -26,129 +26,129 @@ function escapeHtml(value = '') {
 
 const LANGS = {
   "cs": {
-    "locale": "cs_AT",
-    "country": "Rakousko",
-    "region": "Horní Rakousko",
-    "title": "Frankenmarkt – gotický kostel sv. Mikuláše a franské dědictví | Europe Explorer",
-    "description": "Objevte Frankenmarkt v Horním Rakousku: pozdně gotický kostel sv. Mikuláše, fresky z 16. století a muzeum Frankomarchia na zámku Stauff.",
-    "kicker": "Historické tržní městečko v údolí Vöckly",
-    "lead": "Frankenmarkt spojuje raně středověké franské kořeny, tržní tradici od roku 1236 a výraznou dominantu kostela sv. Mikuláše s barokní věží a vzácnými freskami.",
-    "support": "Prozkoumejte historický střed, kostel sv. Mikuláše, Schloss Stauff i údolí Vöckly na mapě Europe Exploreru.",
-    "cta": "Prozkoumat Frankenmarkt na mapě",
-    "storyTitle": "Franská mark, středověký trh a fresky ukryté v kostele",
+    "locale": "cs_DE",
+    "country": "Německo",
+    "region": "Braniborsko",
+    "title": "Potsdam – pruské paláce, zahrady UNESCO a filmová historie | Europe Explorer",
+    "description": "Objevte Potsdam, hlavní město Braniborska: palác Sanssouci, zahrady UNESCO, Holandskou čtvrť, Cecilienhof i filmovou čtvrť Babelsberg.",
+    "kicker": "Hlavní město Braniborska · město paláců a zahrad",
+    "lead": "Potsdam spojuje pruské královské dědictví, rozlehlé parky a jezera Havoly s živou kulturou, vědou a více než stoletou filmovou tradicí.",
+    "support": "Prozkoumejte Sanssouci, historický Alter Markt, Holandskou čtvrť, Cecilienhof a břehy Havoly na mapě Europe Exploreru.",
+    "cta": "Prozkoumat Potsdam na mapě",
+    "storyTitle": "Královské sídlo, světové dědictví a filmové město",
     "factLabel": "Věděli jste?",
-    "fact": "Frankenmarkt získal tržní právo roku 1236 od císaře Fridricha II.",
-    "imageAlt": "Pozdně gotický farní kostel sv. Mikuláše ve Frankenmarktu s barokní cibulovou věží",
-    "back": "Zpět na průvodce Horním Rakouskem",
-    "story": "Frankenmarkt leží v údolí Vöckly mezi Kobernaußerwaldem a krajinou Attergau. Jeho jméno připomíná raně středověké osídlení Franky a „Frankenmark“, území s dlouhou sídelní strukturou podél cesty. Roku 1236 udělil císař Fridrich II. místu tržní právo. Nad centrem stojí farní kostel sv. Mikuláše, pozdně gotická stavba spojená s farářem Erasmus Kunigwiserem, který zde působil od roku 1513. Po požáru roku 1759 získal kostel barokní podobu a věž s cibulovou střechou byla obnovena od roku 1767. Při opravách roku 1959 se odkryl cyklus fresek z doby kolem 1530. Jejich náměty zahrnují Desatero, Mariinu slávu, svátosti a Poslední soud. Nedaleko zve Schloss Stauff s muzeem Frankomarchia o franském osídlení regionu."
+    "fact": "Paláce a parky Potsdamu a Berlína jsou zapsány na seznamu UNESCO od roku 1990.",
+    "imageAlt": "Palác Sanssouci v Potsdamu obklopený historickými zahradami",
+    "back": "Zpět na průvodce Braniborskem",
+    "story": "Potsdam leží jihozápadně od Berlína na řece Havole a je hlavním městem Braniborska. Jeho podobu po staletí utvářeli prusští kurfiřti a králové, kteří zde budovali rezidence, paláce a rozsáhlé zahradní areály. Nejznámější Sanssouci vzniklo jako letní sídlo Fridricha II.; k významným památkám patří také Nový palác a Cecilienhof, kde se roku 1945 konala Potsdamská konference. Historické centrum kolem Alter Markt doplňuje Holandská čtvrť s cihlovými domy a ruská kolonie Alexandrowka. Potsdam je zároveň UNESCO Kreativním městem filmu: filmová studia Babelsberg patří k nejstarším významným produkčním místům v Evropě. Jezera a zelené parky město propojují s okolní krajinou."
   },
   "de": {
-    "locale": "de_AT",
-    "country": "Österreich",
-    "region": "Oberösterreich",
-    "title": "Frankenmarkt – spätgotische Nikolauskirche und fränkisches Erbe | Europe Explorer",
-    "description": "Entdecken Sie Frankenmarkt in Oberösterreich mit der spätgotischen Nikolauskirche, Fresken aus dem 16. Jahrhundert und dem Museum Frankomarchia.",
-    "kicker": "Historischer Marktort im Vöcklatal",
-    "lead": "Frankenmarkt vereint frühmittelalterliche fränkische Wurzeln, Marktrecht seit 1236 und die Nikolauskirche mit barockem Turm und bedeutenden Fresken.",
-    "support": "Entdecken Sie Ortskern, Nikolauskirche, Schloss Stauff und das Vöcklatal auf der Europe-Explorer-Karte.",
-    "cta": "Frankenmarkt auf der Karte entdecken",
-    "storyTitle": "Frankenmark, mittelalterlicher Markt und wiederentdeckte Fresken",
+    "locale": "de_DE",
+    "country": "Deutschland",
+    "region": "Brandenburg",
+    "title": "Potsdam – preußische Schlösser, UNESCO-Gärten und Filmgeschichte | Europe Explorer",
+    "description": "Entdecken Sie Potsdam, Brandenburgs Landeshauptstadt: Schloss Sanssouci, UNESCO-Parks, das Holländische Viertel, Cecilienhof und Babelsbergs Filmgeschichte.",
+    "kicker": "Brandenburgs Landeshauptstadt · Stadt der Schlösser und Gärten",
+    "lead": "Potsdam verbindet preußisches Kulturerbe, weitläufige Parks und Havelseen mit lebendiger Kultur, Wissenschaft und einer über hundertjährigen Filmtradition.",
+    "support": "Entdecken Sie Sanssouci, den historischen Alten Markt, das Holländische Viertel, Cecilienhof und die Havelufer auf der Europe-Explorer-Karte.",
+    "cta": "Potsdam auf der Karte entdecken",
+    "storyTitle": "Königliche Residenz, UNESCO-Welterbe und Filmstadt",
     "factLabel": "Schon gewusst?",
-    "fact": "Frankenmarkt erhielt 1236 von Kaiser Friedrich II. das Marktrecht.",
-    "imageAlt": "Spätgotische Pfarrkirche St. Nikolaus in Frankenmarkt mit barocker Zwiebelhaube",
-    "back": "Zurück zum Oberösterreich-Guide",
-    "story": "Frankenmarkt liegt im Vöcklatal zwischen Kobernaußerwald und Attergau. Der Name erinnert an die frühmittelalterliche fränkische Besiedlung und die „Frankenmark“ – ein Gebiet mit lang gestreckter Straßensiedlung. 1236 verlieh Kaiser Friedrich II. dem Markt das Marktrecht. Über dem Zentrum erhebt sich die Pfarrkirche St. Nikolaus, ein spätgotischer Bau aus den frühen Jahren des Pfarrers Erasmus Kunigwiser, der 1513 hierher kam. Nach einem Brand 1759 erhielt die Kirche ihre barocke Gestalt; der Turm wurde ab 1767 mit seiner Zwiebelhaube wiederaufgebaut. Bei der Renovierung 1959 kam ein Freskenzyklus um 1530 zum Vorschein. Die Wandbilder zeigen die Zehn Gebote, Marienglorie, Sakramente und das Jüngste Gericht. Schloss Stauff beherbergt das Museum Frankomarchia."
+    "fact": "Die Schlösser und Parks von Potsdam und Berlin gehören seit 1990 zum UNESCO-Welterbe.",
+    "imageAlt": "Schloss Sanssouci in Potsdam mit seinen historischen Gartenanlagen",
+    "back": "Zurück zum Brandenburg-Guide",
+    "story": "Potsdam liegt südwestlich von Berlin an der Havel und ist die Landeshauptstadt Brandenburgs. Über Jahrhunderte prägten preußische Kurfürsten und Könige die Stadt mit Residenzen, Schlössern und weitläufigen Gartenanlagen. Das berühmte Sanssouci wurde als Sommerresidenz Friedrichs II. errichtet; zu den bedeutenden Bauwerken zählen auch das Neue Palais und Schloss Cecilienhof, wo 1945 die Potsdamer Konferenz stattfand. Die historische Mitte rund um den Alten Markt wird durch das Holländische Viertel mit seinen roten Backsteinhäusern und die russische Kolonie Alexandrowka ergänzt. Potsdam ist außerdem UNESCO Creative City of Film: Die Filmstudios Babelsberg zählen zu Europas traditionsreichsten Produktionsstandorten. Seen und grüne Parks verbinden die Stadt mit der umliegenden Landschaft."
   },
   "en": {
-    "locale": "en_AT",
-    "country": "Austria",
-    "region": "Upper Austria",
-    "title": "Frankenmarkt – Gothic St Nicholas Church and Frankish heritage | Europe Explorer",
-    "description": "Discover Frankenmarkt in Upper Austria: its late-Gothic St Nicholas Church, 16th-century frescoes and Frankomarchia museum at Schloss Stauff.",
-    "kicker": "Historic market town in the Vöckla Valley",
-    "lead": "Frankenmarkt blends early medieval Frankish roots, market rights dating to 1236 and the landmark St Nicholas Church with its Baroque tower and rare frescoes.",
-    "support": "Explore the historic centre, St Nicholas Church, Schloss Stauff and the Vöckla Valley on the Europe Explorer map.",
-    "cta": "Explore Frankenmarkt on the map",
-    "storyTitle": "Frankish settlement, medieval market and rediscovered frescoes",
+    "locale": "en_DE",
+    "country": "Germany",
+    "region": "Brandenburg",
+    "title": "Potsdam – Prussian palaces, UNESCO gardens and film heritage | Europe Explorer",
+    "description": "Explore Potsdam, Brandenburg’s capital: Sanssouci Palace, UNESCO gardens, the Dutch Quarter, Cecilienhof and Babelsberg’s film heritage.",
+    "kicker": "Brandenburg’s capital · city of palaces and gardens",
+    "lead": "Potsdam brings together Prussian royal heritage, expansive parks and Havel lakes with a vibrant cultural, scientific and film scene spanning more than a century.",
+    "support": "Explore Sanssouci, historic Alter Markt, the Dutch Quarter, Cecilienhof and the Havel waterfront on the Europe Explorer map.",
+    "cta": "Explore Potsdam on the map",
+    "storyTitle": "Royal residence, UNESCO heritage and a city of cinema",
     "factLabel": "Did you know?",
-    "fact": "Frankenmarkt received market rights from Emperor Frederick II in 1236.",
-    "imageAlt": "Late-Gothic parish church of St Nicholas in Frankenmarkt with its Baroque onion dome",
-    "back": "Back to the Upper Austria guide",
-    "story": "Frankenmarkt lies in the Vöckla Valley between the Kobernaußerwald and the Attergau. Its name recalls early medieval Frankish settlement and the “Frankish march”, whose elongated street-village form still shapes the town. In 1236 Emperor Frederick II granted market rights. The parish church of St Nicholas rises above the centre: a late-Gothic building linked to priest Erasmus Kunigwiser, appointed here in 1513. A fire in 1759 transformed the church, and its tower was rebuilt from 1767 with a Baroque onion dome. During restoration in 1959, a remarkable cycle of wall paintings dating to around 1530 was uncovered in the presbytery. Its scenes include the Ten Commandments, Marian glory, the sacraments and the Last Judgement. Nearby Schloss Stauff houses the Frankomarchia museum."
+    "fact": "The palaces and parks of Potsdam and Berlin have been part of the UNESCO World Heritage since 1990.",
+    "imageAlt": "Sanssouci Palace in Potsdam surrounded by historic gardens",
+    "back": "Back to the Brandenburg guide",
+    "story": "Potsdam lies southwest of Berlin on the River Havel and is the capital of Brandenburg. For centuries, Prussian electors and kings shaped the city with residences, palaces and extensive landscaped gardens. The best-known Sanssouci was built as Frederick II’s summer retreat; other landmarks include the New Palace and Cecilienhof, where the Potsdam Conference took place in 1945. The historic centre around Alter Markt is complemented by the Dutch Quarter with its red-brick houses and the Russian colony of Alexandrowka. Potsdam is also a UNESCO Creative City of Film: Babelsberg Studios are among Europe’s oldest renowned film production centres. Lakes and green parks connect the city to its surrounding landscape."
   },
   "es": {
-    "locale": "es_AT",
-    "country": "Austria",
-    "region": "Alta Austria",
-    "title": "Frankenmarkt – iglesia gótica de san Nicolás y legado franco | Europe Explorer",
-    "description": "Descubre Frankenmarkt en Alta Austria: la iglesia gótica tardía de san Nicolás, frescos del siglo XVI y el museo Frankomarchia en Schloss Stauff.",
-    "kicker": "Histórica localidad de mercado en el valle del Vöckla",
-    "lead": "Frankenmarkt reúne raíces francas medievales, derechos de mercado desde 1236 y la iglesia de san Nicolás, con torre barroca y frescos singulares.",
-    "support": "Explora el centro histórico, la iglesia de san Nicolás, Schloss Stauff y el valle del Vöckla en el mapa de Europe Explorer.",
-    "cta": "Explorar Frankenmarkt en el mapa",
-    "storyTitle": "La marca franca, el mercado medieval y los frescos recuperados",
+    "locale": "es_DE",
+    "country": "Alemania",
+    "region": "Brandeburgo",
+    "title": "Potsdam – palacios prusianos, jardines UNESCO e historia del cine | Europe Explorer",
+    "description": "Descubre Potsdam, capital de Brandeburgo: el palacio Sanssouci, jardines UNESCO, el Barrio Holandés, Cecilienhof y la historia cinematográfica de Babelsberg.",
+    "kicker": "Capital de Brandeburgo · ciudad de palacios y jardines",
+    "lead": "Potsdam combina el legado real prusiano, amplios parques y lagos del Havel con una intensa vida cultural, científica y cinematográfica de más de un siglo.",
+    "support": "Explora Sanssouci, el histórico Alter Markt, el Barrio Holandés, Cecilienhof y las orillas del Havel en el mapa de Europe Explorer.",
+    "cta": "Explorar Potsdam en el mapa",
+    "storyTitle": "Residencia real, patrimonio UNESCO y ciudad del cine",
     "factLabel": "¿Sabías que…?",
-    "fact": "Frankenmarkt recibió derechos de mercado del emperador Federico II en 1236.",
-    "imageAlt": "Iglesia parroquial gótica tardía de san Nicolás en Frankenmarkt con cúpula barroca",
-    "back": "Volver a la guía de Alta Austria",
-    "story": "Frankenmarkt se encuentra en el valle del Vöckla, entre el Kobernaußerwald y el Attergau. Su nombre recuerda el asentamiento franco medieval y la «Frankenmark», cuya forma alargada junto al camino todavía define el lugar. En 1236, el emperador Federico II concedió derechos de mercado. En el centro destaca la iglesia de san Nicolás, una construcción gótica tardía vinculada al sacerdote Erasmus Kunigwiser, nombrado en 1513. Tras el incendio de 1759, el templo adquirió su aspecto barroco y la torre se reconstruyó desde 1767 con su cúpula bulbosa. Durante la restauración de 1959 salió a la luz un ciclo de frescos de alrededor de 1530. Sus escenas representan los Diez Mandamientos, la gloria de María, los sacramentos y el Juicio Final. El castillo Stauff alberga el museo Frankomarchia."
+    "fact": "Los palacios y parques de Potsdam y Berlín forman parte del Patrimonio Mundial de la UNESCO desde 1990.",
+    "imageAlt": "Palacio Sanssouci en Potsdam rodeado de jardines históricos",
+    "back": "Volver a la guía de Brandeburgo",
+    "story": "Potsdam se encuentra al suroeste de Berlín, junto al río Havel, y es la capital de Brandeburgo. Durante siglos, los electores y reyes prusianos dieron forma a la ciudad con residencias, palacios y extensos jardines. El famoso Sanssouci fue construido como residencia de verano de Federico II; también destacan el Palacio Nuevo y Cecilienhof, donde se celebró la Conferencia de Potsdam en 1945. El centro histórico en torno a Alter Markt se complementa con el Barrio Holandés, de casas de ladrillo rojo, y la colonia rusa Alexandrowka. Potsdam es además Ciudad Creativa del Cine de la UNESCO: los estudios Babelsberg se cuentan entre los centros de producción cinematográfica más antiguos de Europa. Lagos y parques verdes enlazan la ciudad con su paisaje."
   },
   "fr": {
-    "locale": "fr_AT",
-    "country": "Autriche",
-    "region": "Haute-Autriche",
-    "title": "Frankenmarkt – église gothique Saint-Nicolas et héritage franc | Europe Explorer",
-    "description": "Découvrez Frankenmarkt en Haute-Autriche : l’église gothique Saint-Nicolas, ses fresques du XVIe siècle et le musée Frankomarchia au château Stauff.",
-    "kicker": "Bourg historique dans la vallée de la Vöckla",
-    "lead": "Frankenmarkt associe ses racines franques médiévales, le droit de marché accordé en 1236 et l’église Saint-Nicolas, dominée par une tour baroque et des fresques remarquables.",
-    "support": "Explorez le centre historique, l’église Saint-Nicolas, le château Stauff et la vallée de la Vöckla sur la carte Europe Explorer.",
-    "cta": "Explorer Frankenmarkt sur la carte",
-    "storyTitle": "La marche franque, le marché médiéval et les fresques retrouvées",
+    "locale": "fr_DE",
+    "country": "Allemagne",
+    "region": "Brandebourg",
+    "title": "Potsdam – palais prussiens, jardins UNESCO et histoire du cinéma | Europe Explorer",
+    "description": "Découvrez Potsdam, capitale du Brandebourg : le palais de Sanssouci, les jardins UNESCO, le quartier hollandais, Cecilienhof et l’histoire du cinéma à Babelsberg.",
+    "kicker": "Capitale du Brandebourg · ville des palais et des jardins",
+    "lead": "Potsdam associe l’héritage royal prussien, de vastes parcs et les lacs de la Havel à une vie culturelle et scientifique dynamique et à plus d’un siècle de cinéma.",
+    "support": "Explorez Sanssouci, l’Alter Markt historique, le quartier hollandais, Cecilienhof et les rives de la Havel sur la carte Europe Explorer.",
+    "cta": "Explorer Potsdam sur la carte",
+    "storyTitle": "Résidence royale, patrimoine UNESCO et ville du cinéma",
     "factLabel": "Le saviez-vous ?",
-    "fact": "Frankenmarkt reçut ses droits de marché de l’empereur Frédéric II en 1236.",
-    "imageAlt": "Église paroissiale gothique Saint-Nicolas à Frankenmarkt et son clocher baroque",
-    "back": "Retour au guide de Haute-Autriche",
-    "story": "Frankenmarkt se trouve dans la vallée de la Vöckla, entre le Kobernaußerwald et l’Attergau. Son nom évoque le peuplement franc du haut Moyen Âge et la « Frankenmark », territoire dont le village-rue étiré conserve encore la forme. En 1236, l’empereur Frédéric II accorda au bourg ses droits de marché. Au-dessus du centre se dresse l’église Saint-Nicolas, édifice gothique tardif lié au curé Erasmus Kunigwiser, nommé en 1513. Après l’incendie de 1759, l’église fut remaniée dans le goût baroque et sa tour reconstruite à partir de 1767 avec son bulbe caractéristique. La restauration de 1959 révéla un cycle de fresques vers 1530 dans le chœur. Elles illustrent les Dix Commandements, la gloire de Marie, les sacrements et le Jugement dernier. Le château Stauff accueille le musée Frankomarchia."
+    "fact": "Les palais et parcs de Potsdam et Berlin sont inscrits au patrimoine mondial de l’UNESCO depuis 1990.",
+    "imageAlt": "Palais de Sanssouci à Potsdam au milieu de ses jardins historiques",
+    "back": "Retour au guide du Brandebourg",
+    "story": "Potsdam se situe au sud-ouest de Berlin, sur la Havel, et est la capitale du Brandebourg. Pendant des siècles, les électeurs et rois de Prusse ont façonné la ville avec des résidences, des palais et de vastes jardins paysagers. Le célèbre Sanssouci fut construit comme résidence d’été de Frédéric II ; le Nouveau Palais et Cecilienhof comptent également parmi les sites majeurs. La conférence de Potsdam s’est tenue à Cecilienhof en 1945. Le centre historique autour de l’Alter Markt est complété par le quartier hollandais aux maisons de briques rouges et la colonie russe Alexandrowka. Potsdam est aussi une Ville créative de cinéma de l’UNESCO : les studios Babelsberg figurent parmi les plus anciens centres de production cinématographique d’Europe. Lacs et parcs relient la ville à son paysage."
   },
   "it": {
-    "locale": "it_AT",
-    "country": "Austria",
-    "region": "Alta Austria",
-    "title": "Frankenmarkt – chiesa gotica di San Nicola e memoria franca | Europe Explorer",
-    "description": "Scopri Frankenmarkt in Alta Austria: la chiesa tardogotica di San Nicola, gli affreschi del XVI secolo e il museo Frankomarchia a Schloss Stauff.",
-    "kicker": "Storico borgo di mercato nella valle della Vöckla",
-    "lead": "Frankenmarkt conserva radici franche medievali, il diritto di mercato del 1236 e la chiesa di San Nicola, con torre barocca e affreschi di grande interesse.",
-    "support": "Esplora il centro storico, la chiesa di San Nicola, Schloss Stauff e la valle della Vöckla sulla mappa Europe Explorer.",
-    "cta": "Esplora Frankenmarkt sulla mappa",
-    "storyTitle": "La marca franca, il mercato medievale e gli affreschi riscoperti",
+    "locale": "it_DE",
+    "country": "Germania",
+    "region": "Brandeburgo",
+    "title": "Potsdam – palazzi prussiani, giardini UNESCO e storia del cinema | Europe Explorer",
+    "description": "Scopri Potsdam, capitale del Brandeburgo: il palazzo Sanssouci, i giardini UNESCO, il Quartiere Olandese, Cecilienhof e la storia cinematografica di Babelsberg.",
+    "kicker": "Capitale del Brandeburgo · città di palazzi e giardini",
+    "lead": "Potsdam unisce il patrimonio reale prussiano, ampi parchi e laghi dell’Havel a una vivace scena culturale e scientifica e a oltre un secolo di cinema.",
+    "support": "Esplora Sanssouci, l’Alter Markt storico, il Quartiere Olandese, Cecilienhof e le rive dell’Havel sulla mappa Europe Explorer.",
+    "cta": "Esplora Potsdam sulla mappa",
+    "storyTitle": "Residenza reale, patrimonio UNESCO e città del cinema",
     "factLabel": "Lo sapevi?",
-    "fact": "Frankenmarkt ottenne i diritti di mercato dall’imperatore Federico II nel 1236.",
-    "imageAlt": "Chiesa parrocchiale tardogotica di San Nicola a Frankenmarkt con cupola barocca",
-    "back": "Torna alla guida dell’Alta Austria",
-    "story": "Frankenmarkt si trova nella valle della Vöckla, tra il Kobernaußerwald e l’Attergau. Il nome ricorda l’insediamento franco medievale e la «Frankenmark», la cui forma di villaggio allungato lungo la strada caratterizza ancora il centro. Nel 1236 l’imperatore Federico II concesse i diritti di mercato. Nel paese domina la chiesa di San Nicola, edificio tardogotico legato al parroco Erasmus Kunigwiser, nominato nel 1513. Dopo l’incendio del 1759 la chiesa assunse l’aspetto barocco e la torre fu ricostruita dal 1767 con la cupola a cipolla. Durante il restauro del 1959 venne scoperto nel presbiterio un ciclo di affreschi databile intorno al 1530. Le scene raffigurano i Dieci Comandamenti, la gloria di Maria, i sacramenti e il Giudizio universale. Schloss Stauff ospita il museo Frankomarchia."
+    "fact": "I palazzi e i parchi di Potsdam e Berlino fanno parte del Patrimonio mondiale UNESCO dal 1990.",
+    "imageAlt": "Palazzo Sanssouci a Potsdam circondato dai giardini storici",
+    "back": "Torna alla guida del Brandeburgo",
+    "story": "Potsdam si trova a sud-ovest di Berlino, lungo il fiume Havel, ed è la capitale del Brandeburgo. Per secoli gli elettori e i re prussiani hanno plasmato la città con residenze, palazzi e vasti giardini paesaggistici. Il celebre Sanssouci fu costruito come residenza estiva di Federico II; tra gli altri luoghi importanti figurano il Neues Palais e Cecilienhof, dove nel 1945 si svolse la Conferenza di Potsdam. Il centro storico intorno all’Alter Markt è affiancato dal Quartiere Olandese, con case in mattoni rossi, e dalla colonia russa Alexandrowka. Potsdam è anche Città creativa UNESCO per il cinema: gli studi Babelsberg sono tra i più antichi centri di produzione cinematografica d’Europa. Laghi e parchi verdi collegano la città al paesaggio circostante."
   },
   "nl": {
-    "locale": "nl_AT",
-    "country": "Oostenrijk",
-    "region": "Opper-Oostenrijk",
-    "title": "Frankenmarkt – gotische Nicolaaskerk en Frankisch erfgoed | Europe Explorer",
-    "description": "Ontdek Frankenmarkt in Opper-Oostenrijk: de laatgotische Nicolaaskerk, fresco’s uit de 16e eeuw en museum Frankomarchia in Schloss Stauff.",
-    "kicker": "Historisch marktstadje in het Vöcklatal",
-    "lead": "Frankenmarkt verbindt vroegmiddeleeuwse Frankische wortels, marktrechten uit 1236 en de Nicolaaskerk met barokke toren en bijzondere fresco’s.",
-    "support": "Verken het historische centrum, de Nicolaaskerk, Schloss Stauff en het Vöcklatal op de kaart van Europe Explorer.",
-    "cta": "Frankenmarkt op de kaart ontdekken",
-    "storyTitle": "Frankische mark, middeleeuwse markt en herontdekte fresco’s",
+    "locale": "nl_DE",
+    "country": "Duitsland",
+    "region": "Brandenburg",
+    "title": "Potsdam – Pruisische paleizen, UNESCO-tuinen en filmgeschiedenis | Europe Explorer",
+    "description": "Ontdek Potsdam, de hoofdstad van Brandenburg: Sanssouci, UNESCO-tuinen, de Hollandse wijk, Cecilienhof en de filmgeschiedenis van Babelsberg.",
+    "kicker": "Hoofdstad van Brandenburg · stad van paleizen en tuinen",
+    "lead": "Potsdam verenigt Pruisisch koninklijk erfgoed, uitgestrekte parken en Havelmeren met een bruisend cultureel en wetenschappelijk leven en ruim een eeuw filmgeschiedenis.",
+    "support": "Verken Sanssouci, de historische Alter Markt, de Hollandse wijk, Cecilienhof en de oevers van de Havel op de Europe Explorer-kaart.",
+    "cta": "Potsdam op de kaart ontdekken",
+    "storyTitle": "Koninklijke residentie, UNESCO-erfgoed en filmstad",
     "factLabel": "Wist je dat?",
-    "fact": "Frankenmarkt kreeg in 1236 marktrechten van keizer Frederik II.",
-    "imageAlt": "Laatgotische parochiekerk Sint-Nicolaas in Frankenmarkt met barokke uienspits",
-    "back": "Terug naar de gids voor Opper-Oostenrijk",
-    "story": "Frankenmarkt ligt in het Vöcklatal, tussen het Kobernaußerwald en het Attergau. De naam verwijst naar de Frankische vestiging in de vroege middeleeuwen en de „Frankenmark”, waarvan de langgerekte straatdorpstructuur nog steeds het plaatsbeeld bepaalt. In 1236 verleende keizer Frederik II marktrechten. Boven het centrum staat de parochiekerk van Sint-Nicolaas, een laatgotisch gebouw verbonden met priester Erasmus Kunigwiser, die in 1513 werd benoemd. Na een brand in 1759 kreeg de kerk haar barokke uitstraling; vanaf 1767 werd de toren met uienspits herbouwd. Bij de restauratie van 1959 kwam een fresco-cyclus uit circa 1530 tevoorschijn. De voorstellingen tonen de Tien Geboden, Maria’s glorie, sacramenten en het Laatste Oordeel. Schloss Stauff herbergt het museum Frankomarchia."
+    "fact": "De paleizen en parken van Potsdam en Berlijn staan sinds 1990 op de UNESCO-Werelderfgoedlijst.",
+    "imageAlt": "Slot Sanssouci in Potsdam omringd door historische tuinen",
+    "back": "Terug naar de gids voor Brandenburg",
+    "story": "Potsdam ligt ten zuidwesten van Berlijn aan de rivier de Havel en is de hoofdstad van Brandenburg. Eeuwenlang gaven Pruisische keurvorsten en koningen de stad vorm met residenties, paleizen en uitgestrekte tuinen. Het beroemde Sanssouci werd gebouwd als zomerverblijf van Frederik II; ook het Neues Palais en Cecilienhof zijn belangrijke bezienswaardigheden. In 1945 vond in Cecilienhof de Conferentie van Potsdam plaats. Het historische centrum rond de Alter Markt wordt aangevuld door de Hollandse wijk met rode bakstenen huizen en de Russische kolonie Alexandrowka. Potsdam is ook UNESCO Creative City of Film: de Babelsberg-studio’s behoren tot Europa’s oudste bekende filmproductielocaties. Meren en groene parken verbinden de stad met het omliggende landschap."
   }
 }
 
 function mapUrl(lang) {
   return '/?' + new URLSearchParams({
-    view: 'map', country: 'AT', lat: CENTER.lat, lon: CENTER.lon,
+    view: 'map', country: 'DE', lat: CENTER.lat, lon: CENTER.lon,
     zoom: CENTER.zoom, lang
   }).toString()
 }
@@ -173,16 +173,16 @@ export async function onRequestGet({ params }) {
   const breadcrumb = '<nav aria-label="Breadcrumb" class="eyebrow">' +
     '<a href="/' + lang + COUNTRY_PATH + '">' + escapeHtml(t.country) + '</a>' +
     '<span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + escapeHtml(t.region) + '</a>' +
-    '<span aria-hidden="true">›</span><span aria-current="page">Frankenmarkt</span></nav>'
+    '<span aria-hidden="true">›</span><span aria-current="page">Potsdam</span></nav>'
   const jsonLd = [
     {
       '@context': 'https://schema.org',
       '@type': 'City',
-      name: 'Frankenmarkt',
+      name: 'Potsdam',
       containedInPlace: { '@type': 'AdministrativeArea', name: t.region },
       description: t.description,
       url: canonical,
-      geo: { '@type': 'GeoCoordinates', latitude: 47.985340, longitude: 13.422530 }
+      geo: { '@type': 'GeoCoordinates', latitude: 52.4009, longitude: 13.0590 }
     },
     {
       '@context': 'https://schema.org',
@@ -190,7 +190,7 @@ export async function onRequestGet({ params }) {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: t.country, item: SITE + '/' + lang + COUNTRY_PATH },
         { '@type': 'ListItem', position: 2, name: t.region, item: SITE + '/' + lang + REGION_PATH },
-        { '@type': 'ListItem', position: 3, name: 'Frankenmarkt', item: canonical }
+        { '@type': 'ListItem', position: 3, name: 'Potsdam', item: canonical }
       ]
     }
   ]
@@ -213,7 +213,7 @@ export async function onRequestGet({ params }) {
 @media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:35px 22px 38px}.hero h1{letter-spacing:-1.8px}.lead{font-size:16px;line-height:1.65}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}
 </style></head><body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
-<main><section class="hero">${breadcrumb}<div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Frankenmarkt</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${escapeHtml(mapUrl(lang))}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
+<main><section class="hero">${breadcrumb}<div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Potsdam</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${escapeHtml(mapUrl(lang))}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="960" height="640" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${discovery}
