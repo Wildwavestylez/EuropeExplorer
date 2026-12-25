@@ -1,0 +1,42 @@
+{
+  "cell_id": "143-192",
+  "bounds": {
+    "minLat": 53,
+    "maxLat": 54,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "de-wittstock-dosse",
+      "name": "Wittstock/Dosse",
+      "route": "/places/germany/wittstock-dosse",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.163,
+        "lon": 12.485
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittstock/Dosse",
+        "de": "Wittstock/Dosse",
+        "en": "Wittstock/Dosse",
+        "es": "Wittstock/Dosse",
+        "fr": "Wittstock/Dosse",
+        "it": "Wittstock/Dosse",
+        "nl": "Wittstock/Dosse"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
