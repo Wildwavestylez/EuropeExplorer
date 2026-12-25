@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-frankfurt-oder",
+      "name": "Frankfurt (Oder)",
+      "route": "/places/germany/frankfurt-oder",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.3434,
+        "lon": 14.5538
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frankfurt (Oder)",
+        "de": "Frankfurt (Oder)",
+        "en": "Frankfurt (Oder)",
+        "es": "Frankfurt (Oder)",
+        "fr": "Francfort-sur-l’Oder",
+        "it": "Francoforte sull’Oder",
+        "nl": "Frankfurt (Oder)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-fuerstenwalde-spree",
       "name": "Fürstenwalde/Spree",
       "route": "/places/germany/fuerstenwalde-spree",
