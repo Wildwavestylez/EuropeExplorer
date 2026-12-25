@@ -383,17 +383,51 @@ jobs:
           sitemap="$(cat /tmp/ee-sitemap.xml)"
           if [ "$http_status" = "403" ]; then
             echo "::notice::Production edge returned HTTP 403 to this GitHub runner. Falling back to validation of the exact production build artifact; live HTTP status remains unverified."
-            test -s dist/sitemap.xml
-            for slug in weimar suhl gera magdeburg halle-saale eberswalde; do
+            if [ ! -s dist/sitemap.xml ]; then
+              echo "::error::Fallback check failed: expected non-empty dist/sitemap.xml in the downloaded production artifact."
+              exit 1
+            fi
+            # Verify the currently requested Germany destinations in the actual artifact
+            # against the registry-generated sitemap and their built SEO page payloads.
+            for slug in neuhaus-am-rennweg doberlug-kirchhain eisenhuettenstadt eberswalde weimar suhl gera magdeburg halle-saale; do
               route="/en/places/germany/$slug/"
-              grep -Fq "$route" dist/sitemap.xml
-              test -s "dist$route/index.html"
-              grep -Eiq '<title>[^<]*' "dist$route/index.html"
+              if ! grep -Fq "$route" dist/sitemap.xml; then
+                echo "::error::Fallback sitemap check failed: missing route $route in dist/sitemap.xml"
+                exit 1
+              fi
+              html="dist$route/index.html"
+              if [ ! -s "$html" ]; then
+                echo "::error::Fallback page artifact check failed: expected non-empty $html for $route"
+                exit 1
+              fi
+              if ! grep -Eiq '<title>[^<]*' "$html"; then
+                echo "::error::Fallback SEO title check failed: no <title> in $html"
+                exit 1
+              fi
+              if ! grep -Eiq '<link[^>]+rel="canonical"[^>]+href=' "$html"; then
+                echo "::error::Fallback canonical check failed: missing canonical link in $html"
+                exit 1
+              fi
+              if ! grep -Eiq '<meta[^>]+property="og:url"[^>]+content=' "$html"; then
+                echo "::error::Fallback og:url check failed: missing Open Graph URL in $html"
+                exit 1
+              fi
+              if ! grep -Eiq '<link[^>]+hreflang=' "$html"; then
+                echo "::error::Fallback hreflang check failed: missing hreflang links in $html"
+                exit 1
+              fi
             done
             for slug in erfurt jena weimar; do
               html="dist/en/places/germany/$slug/index.html"
+              if [ ! -s "$html" ]; then
+                echo "::error::Fallback Nearest 8 check failed: page artifact $html is missing or empty."
+                exit 1
+              fi
               cards="$(grep -o 'class="destination-discovery-card"' "$html" | wc -l | tr -d ' ')"
-              test "$cards" = "8"
+              if [ "$cards" != "8" ]; then
+                echo "::error::Fallback Nearest 8 check failed: $html has $cards cards, expected exactly 8."
+                exit 1
+              fi
             done
             for entry in "austria/admont:AT" "germany/weimar:DE" "czechia/prague:CZ"; do
               route="${entry%%:*}"
