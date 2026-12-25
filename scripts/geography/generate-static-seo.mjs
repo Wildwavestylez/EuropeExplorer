@@ -91,13 +91,13 @@ function validateHtml(html, destination, lang, route) {
     if (fs.existsSync(localRelationFile)) {
       const shard = JSON.parse(fs.readFileSync(localRelationFile, 'utf8'))
       const links = shard?.locales?.[lang] ?? []
-      if (Array.isArray(links) && links.length) {
+      if (Array.isArray(links) && links.length <= 8) {
         if (!html.includes('id="destination-local-landmarks"')) errors.push('Local Nearest 8 section missing')
         for (const link of links) {
           if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Local Nearest 8 internal link missing: ' + link.route)
         }
       } else {
-        errors.push('Local Nearest 8 shard must contain exactly 8 localized links: ' + destination.id + ' [' + lang + ']')
+        errors.push('Local Nearest 8 shard has an invalid localized list (maximum 8): ' + destination.id + ' [' + lang + ']')
       }
     } else {
       errors.push('Local Nearest 8 shard missing: ' + destination.id)
