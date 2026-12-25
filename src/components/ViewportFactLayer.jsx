@@ -30,6 +30,7 @@ import seoRegionIcon from '../assets/map-icons/seo-destinations/region.svg'
 import seoNaturalPlaceIcon from '../assets/map-icons/seo-destinations/natural-place.svg'
 import seoMuseumIcon from '../assets/map-icons/seo-destinations/museum.svg'
 import seoOtherIcon from '../assets/map-icons/seo-destinations/other.svg'
+import destinationRegistry from '../../data/geography/registry.json'
 
 // Add a country here only when its published source is ready.
 // Broad envelopes decide which country sources may intersect the viewport;
@@ -376,7 +377,21 @@ export default function ViewportFactLayer({ onSelectFact, onSourceTiming, lang =
       }
       if (requestId !== seoRequestIdRef.current || !layerRef.current) return
 
-      const visibleDestinations = results.flat().filter(destination =>
+      // The registry is the canonical source of active SEO destinations. Include
+      // its current records as a viewport fallback so newly published places
+      // appear immediately even when the committed map-cell export is stale.
+      const registryDestinations = (destinationRegistry.destinations || []).filter(destination =>
+        destination.record_status === 'active'
+        && ['source_implemented', 'published'].includes(destination.publication_status)
+        && destination.supported_languages?.includes(lang)
+        && Number.isFinite(destination.coordinates?.lat)
+        && Number.isFinite(destination.coordinates?.lon)
+        && destination.coordinates.lat >= bounds.getSouth()
+        && destination.coordinates.lat <= bounds.getNorth()
+        && destination.coordinates.lon >= bounds.getWest()
+        && destination.coordinates.lon <= bounds.getEast()
+      )
+      const visibleDestinations = [...results.flat(), ...registryDestinations].filter(destination =>
         destination.supported_languages?.includes(lang)
         && typeof destination.localized_names?.[lang] === 'string'
         && destination.localized_names[lang].trim()
