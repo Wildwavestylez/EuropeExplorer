@@ -1,5 +1,5 @@
 {
-  "registry_version": 1551,
+  "registry_version": 1552,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81682,6 +81682,67 @@
         "https://commons.wikimedia.org/wiki/File:Spreewald_04-2016_img08_Lehde.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace na jižním okraji Oberspreewaldu v Braniborsku, vstupní místo pro plavby tradičními spreewaldskými čluny. Historické centrum s tržištěm, kostelem sv. Mikuláše a zámeckým parkem; nedaleká Lehde je tradiční vodní vesnice a městská část, její domy představuje skanzen Freilandmuseum Lehde. Spreewald je známý rameny Sprévy, mokřady, lužními lesy a tradicí nakládání okurek; biosférická rezervace UNESCO chrání přírodní i kulturní krajinu. Reprezentativní mapový bod v historickém centru: 51.8667,13.9667, zoom 16. Hero fotografie: Spreewald 04-2016 img08 Lehde.jpg, A.Savin, Wikimedia Commons, Free Art License. Zdroje: oficiální turistický portál Lübbenau/Spreewald a turistický portál Spreewald."
+    },
+    {
+      "id": "de-calau",
+      "name": "Calau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/calau",
+      "source_file": "seo-pages/places/germany/calau.js",
+      "coordinates": {
+        "lat": 51.7466,
+        "lon": 13.9496
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Calau",
+        "de": "Calau",
+        "en": "Calau",
+        "es": "Calau",
+        "fr": "Calau",
+        "it": "Calau",
+        "nl": "Calau"
+      },
+      "aliases": [
+        "Calau",
+        "Kalawa",
+        "Calau, Brandenburg",
+        "Calau, Germany"
+      ],
+      "sources": [
+        "https://www.hennigsdorf.de/",
+        "https://www.hennigsdorf.de/Verwaltung/Politik/Ortsgeschichte/"
+      ],
+      "editorial_notes": "Město v okrese Oberspreewald-Lausitz na přechodu Dolní Lužice a Spreewaldu. Historické náměstí Platz des Friedens s neorenesanční radnicí z roku 1870, obnovenou po požáru za druhé světové války; kašna připomíná městské vodovody ze 14.–15. století a bronzové ševcovské postavičky místní humor. Pozdně gotický trojlodní kostel začal vznikat ve 13. století, věž přibyla kolem 1480. V bývalé dívčí škole je místní muzeum. Calau je známé jako Kalauerstadt a má u radnice Witzepost, schránku na vtipy. Reprezentativní mapový bod na Platz des Friedens 51.7466,13.9496, zoom 16. Hero fotografie: Calau - Markt - 0002.jpg, Stefan Fussan, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální město Calau, Reiseland Brandenburg a Wikimedia Commons.",
+      "official_sources": [
+        "https://www.calau.de/m/verzeichnis/visitenkarte.php?mandat=64758",
+        "https://www.calau.de/verzeichnis/objekt.php?mandat=64744",
+        "https://www.reiseland-brandenburg.de/poi/spreewald/historische-baudenkmaeler-und-staetten/rathaus-calau/",
+        "https://commons.wikimedia.org/wiki/File:Calau_-_Markt_-_0002.jpg"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Calau_-_Markt_-_0002.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Calau_-_Markt_-_0002.jpg",
+        "author": "Stefan Fussan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     }
   ],
   "version": 1530
