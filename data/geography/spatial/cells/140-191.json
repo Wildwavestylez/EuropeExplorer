@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-erfurt",
+      "name": "Erfurt",
+      "route": "/places/germany/erfurt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9787,
+        "lon": 11.0328
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erfurt",
+        "de": "Erfurt",
+        "en": "Erfurt",
+        "es": "Erfurt",
+        "fr": "Erfurt",
+        "it": "Erfurt",
+        "nl": "Erfurt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-hof",
       "name": "Hof",
       "route": "/places/germany/hof",
@@ -127,6 +158,37 @@
         "fr": "Hof",
         "it": "Hof",
         "nl": "Hof"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-jena",
+      "name": "Jena",
+      "route": "/places/germany/jena",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9271,
+        "lon": 11.5875
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jena",
+        "de": "Jena",
+        "en": "Jena",
+        "es": "Jena",
+        "fr": "Iéna",
+        "it": "Jena",
+        "nl": "Jena"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

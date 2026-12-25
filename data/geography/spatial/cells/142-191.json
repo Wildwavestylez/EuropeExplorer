@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-salzwedel",
+      "name": "Salzwedel",
+      "route": "/places/germany/salzwedel",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.8517,
+        "lon": 11.1522
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salzwedel",
+        "de": "Salzwedel",
+        "en": "Salzwedel",
+        "es": "Salzwedel",
+        "fr": "Salzwedel",
+        "it": "Salzwedel",
+        "nl": "Salzwedel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

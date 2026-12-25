@@ -411,6 +411,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-meiningen",
+      "name": "Meiningen",
+      "route": "/places/germany/meiningen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5678,
+        "lon": 10.4155
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Meiningen",
+        "de": "Meiningen",
+        "en": "Meiningen",
+        "es": "Meiningen",
+        "fr": "Meiningen",
+        "it": "Meiningen",
+        "nl": "Meiningen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-ruhla",
       "name": "Ruhla",
       "route": "/places/germany/ruhla",
@@ -469,6 +500,29 @@
         "it": "Schleusingen",
         "nl": "Schleusingen"
       },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-schmalkalden",
+      "name": "Schmalkalden",
+      "route": "/places/germany/schmalkalden",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7218,
+        "lon": 10.4517
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
       "record_status": "active",
       "publication_status": "source_implemented"
     },
