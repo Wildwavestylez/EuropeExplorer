@@ -2229,7 +2229,7 @@ První společně potvrzené destinace v pořadí výroby:
 2216. Perleberg – Kreisstadt Landkreis Prignitz, historické město s hrázděným centrem, gotickými kostely a tradicí staré Altmark a Prignitz — HOTOVO
 2217. Wittenberge – významné město Landkreis Prignitz na Labi s přístavem, průmyslovou historií, hodinovou věží a říční promenádou — HOTOVO
 2218. Forst (Lausitz) – Kreisstadt Landkreis Spree-Neiße, historické město s textilní tradicí, růžovou zahradou a polohou u německo-polské hranice — HOTOVO
-2219. Guben – významné město Landkreis Spree-Neiße na Nise, historické průmyslové centrum rozdělené hranicí s polským Gubinem
+2219. Guben – významné město Landkreis Spree-Neiße na Nise, historické průmyslové centrum rozdělené hranicí s polským Gubinem — HOTOVO
 2220. Luckenwalde – Kreisstadt Landkreis Teltow-Fläming, historické město s průmyslovou a textilní tradicí, tržištěm a architekturou moderního období
 2221. Jüterbog – významné město Landkreis Teltow-Fläming s mimořádně zachovalým středověkým centrem, městskými branami a cihlovou gotikou
 2222. Prenzlau – Kreisstadt Landkreis Uckermark, historické město u jezera Unteruckersee s gotickými kostely, hradbami a kulturním dědictvím severovýchodního Braniborska
