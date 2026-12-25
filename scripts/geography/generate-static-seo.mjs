@@ -92,7 +92,7 @@ function validateHtml(html, destination, lang, route) {
       const shard = JSON.parse(fs.readFileSync(localRelationFile, 'utf8'))
       const links = shard?.locales?.[lang] ?? []
       if (Array.isArray(links) && links.length <= 8) {
-        if (!html.includes('id="destination-local-landmarks"')) errors.push('Local Nearest 8 section missing')
+        if (!html.includes('id="destination-local-landmarks"')) errors.push('Local Nearest 8 section missing; middleware must inject complete local navigation')
         for (const link of links) {
           if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Local Nearest 8 internal link missing: ' + link.route)
         }
