@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-calau",
+      "name": "Calau",
+      "localized_names": {
+        "cs": "Calau",
+        "de": "Calau",
+        "en": "Calau",
+        "es": "Calau",
+        "fr": "Calau",
+        "it": "Calau",
+        "nl": "Calau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7466,
+        "lon": 13.9496
+      },
+      "route": "/places/germany/calau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-doebeln",
       "name": "Döbeln",
       "localized_names": {
