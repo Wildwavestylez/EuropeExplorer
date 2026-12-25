@@ -1,7 +1,7 @@
 {
   "registry_version": 1560,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T19:40:00+01:00",
+  "updated_at": "2026-12-25T19:55:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82355,6 +82355,58 @@
         "https://commons.wikimedia.org/wiki/File:Marienkirche_Prenzlau.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Uckermark am Nordufer des Unteruckersees, historischer Stadtkern und wichtige Stadt der nordöstlichen Mark Brandenburg. St. Marien als Wahrzeichen, Backsteingotik des 13./14. Jh.; 1250 Hauptpfarrkirche, Bau bis ca. 1340, 1945 ausgebrannt, Wiederaufbau. Dominikanerkloster mit Kulturhistorischem Museum. Stadtbefestigung ab 1287, ursprünglich ca. 2,6 km, vier Tore, Türme und 66 Wiekhäuser; erhaltene Türme u.a. Mitteltorturm, Hexenturm, Steintorturm. Prenzlau liegt unmittelbar am Unteruckersee mit Seepark und Uferpromenade. Representativer Punkt historisches Zentrum/Marienkirche 53.3135,13.8566, map zoom 16. Hero photo Marienkirche Prenzlau.jpg, Clemensfranz, Wikimedia Commons, CC BY-SA 4.0. Quellen siehe oben."
+    },
+    {
+      "id": "de-schwedt-oder",
+      "name": "Schwedt/Oder",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schwedt-oder",
+      "source_file": "seo-pages/places/germany/schwedt-oder.js",
+      "coordinates": {
+        "lat": 53.0553,
+        "lon": 14.2817
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwedt/Oder",
+        "de": "Schwedt/Oder",
+        "en": "Schwedt/Oder",
+        "es": "Schwedt/Oder",
+        "fr": "Schwedt/Oder",
+        "it": "Schwedt/Oder",
+        "nl": "Schwedt/Oder"
+      },
+      "aliases": [
+        "Schwedt/Oder",
+        "Schwedt an der Oder",
+        "Schwedt",
+        "Schwedt, Brandenburg",
+        "Schwedt, Uckermark"
+      ],
+      "sources": [
+        "https://www.schwedt.eu/de/schwedt-entdecken/sehenswertes/29615",
+        "https://www.schwedt.eu/de/schwedt-entdecken/sehenswertes/europaeischer-hugenottenpark/28137",
+        "https://www.tourismus-uckermark.de/pois/schwedt-oder-schwedt-das-tor-zum-nationalpark-unteres-odertal/",
+        "https://www.brandenburg.de/de/30275",
+        "https://commons.wikimedia.org/wiki/File:Schwedt.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Landkreis Uckermark na Odře. Schwedt/Oder spojuje historické kostely a pozůstatky markraběcího sídla, Evropský hugenotský park, Uckermärkische Bühnen, rafinerii a papírenský průmysl s blízkým národním parkem Dolní Odra. Zámek byl zničen 1945, ruiny odstraněny 1962; na místě stojí divadlo. Mapový bod historického centra: 53.0553,14.2817 zoom 16. Hero fotografie Schwedt.jpg, Sascha Nehls (Sane), public domain. Zdroje: město Schwedt, Tourismus Uckermark, Brandenburg tourism, Wikimedia Commons."
     }
   ],
   "version": 1532
