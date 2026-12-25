@@ -402,8 +402,18 @@ jobs:
 const fs = require('node:fs')
 const html = fs.readFileSync(process.argv[2], 'utf8').replace(/&amp;/g, '&')
 const country = process.argv[3]
-if (!html.includes(`href="/?view=map&country=${country}&lang=en&lat=`)) {
-  console.error(`Map CTA missing country=${country} and destination latitude in ${process.argv[2]}`)
+const links = [...html.matchAll(/href="([^"]+)"/g)].map(match => match[1])
+const mapCta = links.map(href => href.replace(/&amp;/g, '&')).find(href => {
+  if (!href.startsWith('/?')) return false
+  const query = new URLSearchParams(href.slice(2))
+  return query.get('view') === 'map'
+    && query.get('country') === country
+    && query.get('lang') === 'en'
+    && Number.isFinite(Number(query.get('lat')))
+    && Number.isFinite(Number(query.get('lon')))
+})
+if (!mapCta) {
+  console.error(`Map CTA missing valid map view, country=${country}, lang=en, lat/lon in ${process.argv[2]}`)
   process.exit(1)
 }
 NODE
