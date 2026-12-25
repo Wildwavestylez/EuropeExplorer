@@ -1,5 +1,5 @@
 {
-  "registry_version": 1538,
+  "registry_version": 1539,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -80259,10 +80259,12 @@
         "nl": "Englischer Garten"
       },
       "aliases": [
-        "Englischer Garten"
+        "Englischer Garten",
+        "English Garden",
+        "Munich English Garden"
       ],
       "sources": [],
-      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry.",
+      "editorial_notes": "Existing completed seven-language landmark page in the Munich local-cluster graph; registry-backed local relations keep its navigation within the same parent and group.",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
     },
@@ -80294,19 +80296,22 @@
         "nl"
       ],
       "localized_names": {
-        "cs": "Frauenkirche München",
+        "cs": "Frauenkirche Mnichov",
         "de": "Frauenkirche München",
-        "en": "Frauenkirche München",
-        "es": "Frauenkirche München",
-        "fr": "Frauenkirche München",
-        "it": "Frauenkirche München",
+        "en": "Frauenkirche Munich",
+        "es": "Frauenkirche de Múnich",
+        "fr": "Frauenkirche de Munich",
+        "it": "Frauenkirche di Monaco",
         "nl": "Frauenkirche München"
       },
       "aliases": [
-        "Frauenkirche München"
+        "Frauenkirche München",
+        "Frauenkirche",
+        "Munich Cathedral",
+        "Cathedral of Our Lady"
       ],
       "sources": [],
-      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry.",
+      "editorial_notes": "Existing completed seven-language landmark page in the Munich local-cluster graph; registry-backed local relations keep its navigation within the same parent and group.",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
     },
