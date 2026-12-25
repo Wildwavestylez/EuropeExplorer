@@ -28,6 +28,8 @@ export async function onRequest(context){
   else sections.push(...localSections);
  }
  if(!hasGlobal&&destination.discovery_scope!=="local_cluster"){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
+ // Local-cluster pages must never inherit an SSR/global Nearest Eight section.
+ if(destination.discovery_scope==="local_cluster")html=html.replace(/<section\\b[^>]*\\bid="destination-discovery"[\\s\\S]*?<\\/section>/g,"");
  if(!sections.length)return htmlResponse(html,response);
  html=html.replace("</main>",sections.join("")+"</main>");return htmlResponse(html,response);
 }
