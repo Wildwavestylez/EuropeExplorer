@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-potsdam",
+      "name": "Potsdam",
+      "route": "/places/germany/potsdam",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.4009,
+        "lon": 13.059
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Potsdam",
+        "de": "Potsdam",
+        "en": "Potsdam",
+        "es": "Potsdam",
+        "fr": "Potsdam",
+        "it": "Potsdam",
+        "nl": "Potsdam"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-storkow-mark",
       "name": "Storkow (Mark)",
       "route": "/places/germany/storkow-mark",
