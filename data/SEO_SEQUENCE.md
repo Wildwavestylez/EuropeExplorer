@@ -3255,3 +3255,60 @@ První společně potvrzené destinace v pořadí výroby:
 3176. Matala – pobřežní letovisko na Krétě se známými jeskyněmi a pláží
 
 3177. България (Bulharsko) – přehled státu, černomořského pobřeží, historických měst, hor a dovolenkových letovisek
+
+3178. Blagoevgrad – správní centrum bulharské oblasti
+3179. Petrich – další významné město oblasti Blagoevgrad
+3180. Burgas – správní centrum bulharské oblasti
+3181. Aytos – další významné město oblasti Burgas
+3182. Varna – správní centrum bulharské oblasti
+3183. Provadia – další významné město oblasti Varna
+3184. Veliko Tarnovo – správní centrum bulharské oblasti
+3185. Gorna Oryahovitsa – další významné město oblasti Veliko Tarnovo
+3186. Vidin – správní centrum bulharské oblasti
+3187. Belogradchik – další významné město oblasti Vidin
+3188. Vratsa – správní centrum bulharské oblasti
+3189. Kozloduy – další významné město oblasti Vratsa
+3190. Gabrovo – správní centrum bulharské oblasti
+3191. Sevlievo – další významné město oblasti Gabrovo
+3192. Dobrich – správní centrum bulharské oblasti
+3193. Balchik – další významné město oblasti Dobrich
+3194. Kardzhali – správní centrum bulharské oblasti
+3195. Momchilgrad – další významné město oblasti Kardzhali
+3196. Kyustendil – správní centrum bulharské oblasti
+3197. Dupnitsa – další významné město oblasti Kyustendil
+3198. Lovech – správní centrum bulharské oblasti
+3199. Troyan – další významné město oblasti Lovech
+3200. Montana – správní centrum bulharské oblasti
+3201. Lom – další významné město oblasti Montana
+3202. Pazardzhik – správní centrum bulharské oblasti
+3203. Velingrad – další významné město oblasti Pazardzhik
+3204. Pernik – správní centrum bulharské oblasti
+3205. Radomir – další významné město oblasti Pernik
+3206. Pleven – správní centrum bulharské oblasti
+3207. Cherven Bryag – další významné město oblasti Pleven
+3208. Plovdiv – správní centrum bulharské oblasti
+3209. Asenovgrad – další významné město oblasti Plovdiv
+3210. Razgrad – správní centrum bulharské oblasti
+3211. Isperih – další významné město oblasti Razgrad
+3212. Ruse – správní centrum bulharské oblasti
+3213. Byala – další významné město oblasti Ruse
+3214. Silistra – správní centrum bulharské oblasti
+3215. Tutrakan – další významné město oblasti Silistra
+3216. Sliven – správní centrum bulharské oblasti
+3217. Nova Zagora – další významné město oblasti Sliven
+3218. Smolyan – správní centrum bulharské oblasti
+3219. Devin – další významné město oblasti Smolyan
+3220. Sofia (oblast) – správní centrum bulharské oblasti
+3221. Samokov – další významné město oblasti Sofia (oblast)
+3222. Sofia (stolitsa) – správní centrum bulharské oblasti
+3223. Sofia – další významné město oblasti Sofia (stolitsa)
+3224. Stara Zagora – správní centrum bulharské oblasti
+3225. Kazanlak – další významné město oblasti Stara Zagora
+3226. Targovishte – správní centrum bulharské oblasti
+3227. Popovo – další významné město oblasti Targovishte
+3228. Haskovo – správní centrum bulharské oblasti
+3229. Dimitrovgrad – další významné město oblasti Haskovo
+3230. Shumen – správní centrum bulharské oblasti
+3231. Veliki Preslav – další významné město oblasti Shumen
+3232. Yambol – správní centrum bulharské oblasti
+3233. Elhovo – další významné město oblasti Yambol
