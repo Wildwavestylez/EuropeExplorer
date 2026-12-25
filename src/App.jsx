@@ -4,6 +4,9 @@ import { Search, Compass, MapPin, Globe2, ArrowUpRight, X, LoaderCircle, Sliders
 import ViewportFactLayer from './components/ViewportFactLayer'
 import AboutDialog from './components/AboutDialog'
 import countryPageRegistry from '../data/geography/countries.json'
+import destinationRegistry from '../data/geography/registry.json'
+
+const ACTIVE_MAP_COUNTRIES = new Set((destinationRegistry.destinations || []).filter(destination => destination.record_status === 'active' && ['source_implemented', 'published'].includes(destination.publication_status) && destination.route && destination.coordinates).map(destination => destination.country_code))
 
 
 async function apiGet(path) {
@@ -66,7 +69,7 @@ function getInitialMapLink() {
     const params = new URLSearchParams(window.location.search)
     if (params.get('view') !== 'map') return null
     const country = String(params.get('country') || '').toUpperCase()
-    if (!['CZ', 'IT', 'SK', 'DE'].includes(country)) return null
+    if (!ACTIVE_MAP_COUNTRIES.has(country)) return null
     const lat = Number(params.get('lat'))
     const lon = Number(params.get('lon'))
     const requestedZoom = Number(params.get('zoom') || 13)
