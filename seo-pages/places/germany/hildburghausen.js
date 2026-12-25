@@ -9,7 +9,7 @@ const DESTINATION_ID = 'de-hildburghausen'
 const CENTER = { lat: '50.4262', lon: '10.7298', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Markt%2C_1%2C_Hildburghausen%2C_Landkreis_Hildburghausen.jpg?width=1280', filePage: 'https://commons.wikimedia.org/wiki/File:Markt,_1,_Hildburghausen,_Landkreis_Hildburghausen.jpg', author: 'GeorgDerReisende', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }
-const REGION_PATH = '/places/germany/thuringia'
+const REGION_PATH = '/places/germany/thueringen'
 const COUNTRY_PATH = '/places/germany'
 const LANGS = {
   "cs": {

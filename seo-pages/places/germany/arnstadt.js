@@ -4,7 +4,7 @@ import { getDestinationRelations } from '../../../functions/_lib/relations-loade
 const SITE='https://europe-explorer.org', SLUG='/places/germany/arnstadt', DESTINATION_ID='de-arnstadt'
 const CENTER={lat:'50.8342',lon:'10.9460',zoom:'17'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Arnstadt_Bachkirche_476.jpg?width=1280',filePage:'https://commons.wikimedia.org/wiki/File:Arnstadt_Bachkirche_476.jpg',author:'GFreihalter',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
-const REGION_PATH='/places/germany/thuringia', COUNTRY_PATH='/places/germany'
+const REGION_PATH='/places/germany/thueringen', COUNTRY_PATH='/places/germany'
 const LANGS={
   "cs": {
     "locale": "cs_CZ",
