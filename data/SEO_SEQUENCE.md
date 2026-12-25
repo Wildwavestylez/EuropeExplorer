@@ -2225,7 +2225,7 @@ První společně potvrzené destinace v pořadí výroby:
 2212. Neuruppin – Kreisstadt Landkreis Ostprignitz-Ruppin, klasicistní město u jezera Ruppiner See spojené s Theodorem Fontanem, historickým centrem a promenádou — HOTOVO
 2213. Wittstock/Dosse – významné město Landkreis Ostprignitz-Ruppin s historickým opevněním, středověkým centrem a památkami severní Braniborska — HOTOVO
 2214. Bad Belzig – Kreisstadt Landkreis Potsdam-Mittelmark, historické město s hradem Eisenhardt, lázeňskou tradicí a krajinou přírodního parku Hoher Fläming — HOTOVO
-2215. Teltow – významné město Landkreis Potsdam-Mittelmark s historickým centrem, městskými památkami a polohou v berlínské aglomeraci
+2215. Teltow – významné město Landkreis Potsdam-Mittelmark s historickým centrem, městskými památkami a polohou v berlínské aglomeraci — HOTOVO
 2216. Perleberg – Kreisstadt Landkreis Prignitz, historické město s hrázděným centrem, gotickými kostely a tradicí staré Altmark a Prignitz
 2217. Wittenberge – významné město Landkreis Prignitz na Labi s přístavem, průmyslovou historií, hodinovou věží a říční promenádou
 2218. Forst (Lausitz) – Kreisstadt Landkreis Spree-Neiße, historické město s textilní tradicí, růžovou zahradou a polohou u německo-polské hranice
