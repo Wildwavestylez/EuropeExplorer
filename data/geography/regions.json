@@ -1,7 +1,7 @@
 {
-  "registry_version": 982,
+  "registry_version": 983,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "supported_languages": [
     "cs",
     "de",
@@ -4298,6 +4298,61 @@
       "indexing_status": "unknown",
       "route": "/places/germany/thueringen",
       "source_file": "seo-pages/places/germany/thueringen.js"
+    },
+    {
+      "id": "de-sachsen-anhalt",
+      "name": "Sachsen-Anhalt",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sasko-Anhaltsko",
+        "de": "Sachsen-Anhalt",
+        "en": "Saxony-Anhalt",
+        "es": "Sajonia-Anhalt",
+        "fr": "Saxe-Anhalt",
+        "it": "Sassonia-Anhalt",
+        "nl": "Saksen-Anhalt"
+      },
+      "aliases": [
+        "Sachsen-Anhalt",
+        "Saxony-Anhalt",
+        "Sajonia-Anhalt",
+        "Saxe-Anhalt",
+        "Sassonia-Anhalt",
+        "Saksen-Anhalt"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ],
+        "bbox": [
+          10.55,
+          50.9,
+          13.2,
+          53.1
+        ]
+      },
+      "editorial_notes": "Německá spolková země v centrální části Německa. Magdeburk je hlavním městem; další významná centra Halle (Saale) a Dessau-Roßlau. Hlavní kulturní a historická témata: Magdeburský dóm a Otto I., Lutherova reformace ve Wittenbergu a Eislebenu, Bauhaus a zahradní říše Dessau-Wörlitz, UNESCO Quedlinburg, Neberský disk v Halle, Naumburg a vinařská oblast Saale-Unstrut, Harz a Brocken. Mapa je vystředěna na střed spolkové země. Hero fotografie Magdeburger Dom, Michael Deutsch, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Sachsen-Anhalt Tourismus https://sachsen-anhalt-tourismus.de/unser-reiseland/land-leute/wissenswertes ; UNESCO Quedlinburg https://whc.unesco.org/en/list/535/ ; UNESCO Luther Memorials https://whc.unesco.org/en/list/783/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Magdeburger_Dom,_Sachsen-Anhalt.jpg",
+      "created_from": "SEO_SEQUENCE item 2169; seven-language regional landing page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/sachsen-anhalt",
+      "source_file": "seo-pages/places/germany/sachsen-anhalt.js"
     }
   ]
 }
