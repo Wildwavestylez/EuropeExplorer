@@ -1,5 +1,5 @@
 {
-  "registry_version": 1536,
+  "registry_version": 1524,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79100,7 +79100,57 @@
         "https://commons.wikimedia.org/wiki/File:Schleiz_Schloss_Turmruine_hell.JPG"
       ],
       "editorial_notes": "Schleiz, město a sídlo Saale-Orla-Kreis v Durynsku. Historické město spojené s mladší linií knížat Reuss; zámek doložen jako Haus zu Schleiz 1367, jako Schloss 1384. Po požárech byl přestavován, rezidenční podoba z roku 1840 zničena bombardováním 8. dubna 1945; zachovaly se dvě věžové ruiny. Historické centrum s neorenesanční radnicí (přestavba 1880), Stadtkirche St. Georg, Schlosspark a okolní krajina Saale. Saaleturm v místní části Burgk otevřen 2011, výška 43 m, vyhlídka na Saalekaskaden a Schloss Burgk. Mapa: centrum Schleiz 50.5786, 11.8120 zoom 17. Hero photo: Schleiz Schloss Turmruine hell.JPG, Wikswat, Wikimedia Commons, CC BY 3.0, ověřená stránka souboru."
+    },
+    {
+      "id": "de-greiz",
+      "name": "Greiz",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/greiz",
+      "source_file": "seo-pages/places/germany/greiz.js",
+      "coordinates": {
+        "lat": 50.6578,
+        "lon": 12.199
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Greiz",
+        "de": "Greiz",
+        "en": "Greiz",
+        "es": "Greiz",
+        "fr": "Greiz",
+        "it": "Greiz",
+        "nl": "Greiz"
+      },
+      "aliases": [
+        "Greiz Thüringen",
+        "Greiz Vogtland",
+        "Greiz Germany",
+        "Greiz Landkreis"
+      ],
+      "sources": [
+        "https://www.greiz.de/fileadmin/greiz/tourismus_kultur/tourismus/Sehenswuerdigkeiten/Greiz-entdecken_und_erleben.pdf",
+        "https://www.thueringerschloesser.de/themen/residenzenlandschaft/",
+        "https://www.urlaubsland-thueringen.de/staedte/greiz/",
+        "https://commons.wikimedia.org/wiki/File:Oberes_Schloss_Greiz.JPG"
+      ],
+      "editorial_notes": "Historische Kreisstadt im Thüringer Vogtland, ehemalige Residenz des Fürstentums Reuß älterer Linie im Tal der Weißen Elster. Oberes Schloss Höhenburg vor 1189 belegt; Unteres Schloss 1564 für jüngere Reuß-Linie, nach Stadtbrand 1802 klassizistisch wiederaufgebaut und ab 1809 Hauptresidenz. Stadtkirche St. Marien, Rathaus, Jugendstil-Altstadt. Fürstlich Greizer Park fast 50 ha, barocker Garten zum englischen Landschaftspark, Sommerpalais mit Kunst- und Satiricum-Sammlungen. Map centre historic palace ensemble 50.6578,12.1990 zoom 17. Hero photo Oberes Schloss Greiz.JPG by Michael Sander, Wikimedia Commons, CC BY-SA 3.0; file page/license verified. Sources city Greiz, Thuringian Castles and Gardens Foundation, Thuringia tourism, Wikimedia Commons."
     }
   ],
-  "version": 1523
+  "version": 1524
 }
