@@ -66,7 +66,7 @@ function getInitialMapLink() {
     const params = new URLSearchParams(window.location.search)
     if (params.get('view') !== 'map') return null
     const country = String(params.get('country') || '').toUpperCase()
-    if (!['CZ', 'IT', 'SK'].includes(country)) return null
+    if (!['CZ', 'IT', 'SK', 'DE'].includes(country)) return null
     const lat = Number(params.get('lat'))
     const lon = Number(params.get('lon'))
     const requestedZoom = Number(params.get('zoom') || 13)
