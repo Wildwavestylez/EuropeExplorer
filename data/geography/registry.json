@@ -1,7 +1,7 @@
 {
-  "registry_version": 1562,
+  "registry_version": 1563,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T20:26:00+01:00",
+  "updated_at": "2026-12-25T21:15:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82555,6 +82555,56 @@
         "https://commons.wikimedia.org/wiki/File:Marienkirche_Frankfurt_(Oder)_2024_001.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace na Odře a německo-polská evropská dvojměstská oblast se Słubice. Městská práva 1253, hanská obchodní tradice, radnice a Mariánský kostel severoněmecké cihlové gotiky, univerzita Alma Mater Viadrina založená 1506 (dnešní Evropská univerzita), rodiště Heinricha von Kleista a Kleistovo muzeum. Město zásadně poznamenala válečná destrukce, současné centrum propojuje historii a přeshraniční identitu. Reprezentativní bod: Mariánský kostel, 52.3434,14.5538, zoom 16. Hero foto Marienkirche Frankfurt (Oder) 2024 001.jpg, Sebastian Wallroth, Wikimedia Commons, CC BY-SA 4.0. Zdroje oficiální Stadt Frankfurt (Oder), Frankfurt-Słubice, Reiseland Brandenburg, Wikimedia Commons."
+    },
+    {
+      "id": "de-potsdam",
+      "name": "Potsdam",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/potsdam",
+      "source_file": "seo-pages/places/germany/potsdam.js",
+      "coordinates": {
+        "lat": 52.4009,
+        "lon": 13.059
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Potsdam",
+        "de": "Potsdam",
+        "en": "Potsdam",
+        "es": "Potsdam",
+        "fr": "Potsdam",
+        "it": "Potsdam",
+        "nl": "Potsdam"
+      },
+      "aliases": [
+        "Potsdam",
+        "Potsdam, Brandenburg",
+        "Potsdam, Germany",
+        "Landeshauptstadt Potsdam"
+      ],
+      "sources": [
+        "https://www.potsdam.de/en/content/discover-potsdam",
+        "https://www.potsdam.de/en/welcome-potsdam",
+        "https://www.germany.travel/en/cities-culture/potsdam.html",
+        "https://commons.wikimedia.org/wiki/File:Sanssouci_Palace,_Potsdam.jpg"
+      ],
+      "editorial_notes": "Samostatné město a hlavní město Braniborska, rezidenční město pruských panovníků a UNESCO kulturní krajina paláců a parků (zápis 1990). Sanssouci, letní palác Fridricha II. postavený 1745–1747; Nový palác, Cecilienhof (Potsdamská konference), Holandská čtvrť s červenými cihlovými domy, ruská kolonie Alexandrowka, bývalá česká tkalcovská čtvrť, jezera Havoly. Potsdam je UNESCO Creative City of Film. Reprezentativní mapový bod historického centra Alter Markt / St. Nikolaikirche: 52.4009,13.0590, zoom 16. Hero foto Sanssouci Palace, Beko, Wikimedia Commons, CC BY-SA 4.0. Zdrojové odkazy výše."
     }
   ],
   "version": 1532
