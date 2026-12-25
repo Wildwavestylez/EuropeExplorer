@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-berlin",
+      "name": "Berlin",
+      "localized_names": {
+        "cs": "Berlin",
+        "de": "Berlin",
+        "en": "Berlin",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "it": "Berlino",
+        "nl": "Berlijn"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.5163,
+        "lon": 13.3777
+      },
+      "route": "/places/germany/berlin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-bernau-bei-berlin",
       "name": "Bernau bei Berlin",
       "localized_names": {
