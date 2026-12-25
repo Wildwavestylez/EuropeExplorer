@@ -220,10 +220,9 @@ jobs:
             exit 1
           fi
 
-      - name: Run complete geography audit
-        # Full editorial audit is reserved for scheduled/manual runs or explicit selector decisions.
+      - name: Run blocking geography, registration, Nearest 8, sitemap and map audit
         if: steps.plan.outputs.run_full_geography == 'true'
-        run: npm run test:geography
+        run: npm run geography:registration:check && npm run sitemap:check && npm run geography:spatial:check && npm run geography:seo-map:check && npm run geography:required-audit
 
       - name: Run only tests selected by changed dependencies
         if: steps.plan.outputs.run_full_geography != 'true' && steps.plan.outputs.test_files != ''
@@ -235,7 +234,7 @@ jobs:
 
       - name: Build production application
         if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
-        run: npm run build
+        run: npm run build:ci
 
       - name: Upload production build artifact
         if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
