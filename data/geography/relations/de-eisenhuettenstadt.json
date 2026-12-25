@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-eisenhuettenstadt",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45.4
+      },
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 49.3
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 55.7
+      },
+      {
+        "id": "de-hoyerswerda",
+        "name": "Hoyerswerda",
+        "route": "/places/germany/hoyerswerda",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "de-bernau-bei-berlin",
+        "name": "Bernau bei Berlin",
+        "route": "/places/germany/bernau-bei-berlin",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 92.5
+      },
+      {
+        "id": "de-eberswalde",
+        "name": "Eberswalde",
+        "route": "/places/germany/eberswalde",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 94.4
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 108.1
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112.7
+      }
+    ],
+    "de": [
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45.4
+      },
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 49.3
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 55.7
+      },
+      {
+        "id": "de-hoyerswerda",
+        "name": "Hoyerswerda",
+        "route": "/places/germany/hoyerswerda",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "de-bernau-bei-berlin",
+        "name": "Bernau bei Berlin",
+        "route": "/places/germany/bernau-bei-berlin",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 92.5
+      },
+      {
+        "id": "de-eberswalde",
+        "name": "Eberswalde",
+        "route": "/places/germany/eberswalde",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 94.4
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 108.1
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112.7
+      }
+    ],
+    "en": [
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45.4
+      },
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 49.3
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 55.7
+      },
+      {
+        "id": "de-hoyerswerda",
+        "name": "Hoyerswerda",
+        "route": "/places/germany/hoyerswerda",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "de-bernau-bei-berlin",
+        "name": "Bernau bei Berlin",
+        "route": "/places/germany/bernau-bei-berlin",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 92.5
+      },
+      {
+        "id": "de-eberswalde",
+        "name": "Eberswalde",
+        "route": "/places/germany/eberswalde",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 94.4
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 108.1
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112.7
+      }
+    ],
+    "es": [
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45.4
+      },
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 49.3
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 55.7
+      },
+      {
+        "id": "de-hoyerswerda",
+        "name": "Hoyerswerda",
+        "route": "/places/germany/hoyerswerda",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "de-bernau-bei-berlin",
+        "name": "Bernau bei Berlin",
+        "route": "/places/germany/bernau-bei-berlin",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 92.5
+      },
+      {
+        "id": "de-eberswalde",
+        "name": "Eberswalde",
+        "route": "/places/germany/eberswalde",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 94.4
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 108.1
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112.7
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45.4
+      },
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 49.3
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 55.7
+      },
+      {
+        "id": "de-hoyerswerda",
+        "name": "Hoyerswerda",
+        "route": "/places/germany/hoyerswerda",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "de-bernau-bei-berlin",
+        "name": "Bernau bei Berlin",
+        "route": "/places/germany/bernau-bei-berlin",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 92.5
+      },
+      {
+        "id": "de-eberswalde",
+        "name": "Eberswalde",
+        "route": "/places/germany/eberswalde",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 94.4
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 108.1
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112.7
+      }
+    ],
+    "it": [
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45.4
+      },
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 49.3
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 55.7
+      },
+      {
+        "id": "de-hoyerswerda",
+        "name": "Hoyerswerda",
+        "route": "/places/germany/hoyerswerda",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "de-bernau-bei-berlin",
+        "name": "Bernau bei Berlin",
+        "route": "/places/germany/bernau-bei-berlin",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 92.5
+      },
+      {
+        "id": "de-eberswalde",
+        "name": "Eberswalde",
+        "route": "/places/germany/eberswalde",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 94.4
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 108.1
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112.7
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-fuerstenwalde-spree",
+        "name": "Fürstenwalde/Spree",
+        "route": "/places/germany/fuerstenwalde-spree",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45.4
+      },
+      {
+        "id": "de-storkow-mark",
+        "name": "Storkow (Mark)",
+        "route": "/places/germany/storkow-mark",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 49.3
+      },
+      {
+        "id": "de-luebben-spreewald",
+        "name": "Lübben (Spreewald)",
+        "route": "/places/germany/luebben-spreewald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 55.7
+      },
+      {
+        "id": "de-hoyerswerda",
+        "name": "Hoyerswerda",
+        "route": "/places/germany/hoyerswerda",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "de-bernau-bei-berlin",
+        "name": "Bernau bei Berlin",
+        "route": "/places/germany/bernau-bei-berlin",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 92.5
+      },
+      {
+        "id": "de-eberswalde",
+        "name": "Eberswalde",
+        "route": "/places/germany/eberswalde",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 94.4
+      },
+      {
+        "id": "de-bautzen",
+        "name": "Bautzen",
+        "route": "/places/germany/bautzen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 108.1
+      },
+      {
+        "id": "de-goerlitz",
+        "name": "Görlitz",
+        "route": "/places/germany/goerlitz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112.7
+      }
+    ]
+  }
+}
