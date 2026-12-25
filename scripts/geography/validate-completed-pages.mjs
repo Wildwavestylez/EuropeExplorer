@@ -20,7 +20,7 @@ for (const file of files) {
   if (guideSlugs.has(slug)) continue
   const source = 'seo-pages/places/germany/' + file
   const text = fs.readFileSync(path.join(base, file), 'utf8')
-    const hasSevenLanguagePage = ['cs','de','en','es','fr','it','nl'].every(lang => new RegExp('(^|[,{\\s])' + lang + '\\s*:', 'm').test(text))
+    const hasSevenLanguagePage = ['cs','de','en','es','fr','it','nl'].every(lang => new RegExp('(^|[,{\s])' + lang + '\s*:', 'm').test(text))
   const declaresPageId = /DESTINATION_ID\s*=\s*['\"]de-[a-z0-9-]+['\"]/.test(text) || /\bid:\s*['\"]de-[a-z0-9-]+['\"]/.test(text)
   const hasMapTarget = /CENTER\s*=|coordinates:\s*\[|coordinates:\s*\[/ .test(text)
   if ((hasSevenLanguagePage || declaresPageId || hasMapTarget) && !sources.has(source)) {
@@ -28,7 +28,7 @@ for (const file of files) {
   }
 }
 if (missing.length) {
-  throw new Error('Completed German city/landmark pages missing from data/geography/registry.json:\\n' + missing.join('\\n'))
+  throw new Error('Completed German city/landmark pages missing from data/geography/registry.json:\n' + missing.join('\n'))
 }
 for (const item of registry.destinations) {
   if (item.record_status !== 'active' || !['source_implemented','published'].includes(item.publication_status)) continue
@@ -67,8 +67,8 @@ function walkCountryPages(directory) {
     const source = path.relative(ROOT, absolute).split(path.sep).join('/')
     if (registeredPageSources.has(source)) continue
     const text = fs.readFileSync(absolute, 'utf8')
-    const completedPage = /export\\s+(?:async\\s+)?function\\s+onRequest(?:Get|Post)?\\b/.test(text)
-      || (/export\\s+default\\s*\\{/.test(text) && /\\bid\\s*:\s*['"](?:at|ch|cz|de|fr|it|li|sk|va)-[a-z0-9-]+['"]/.test(text) && /coordinates\\s*:/.test(text))
+    const completedPage = /export\s+(?:async\s+)?function\s+onRequest(?:Get|Post)?\b/.test(text)
+      || (/export\s+default\s*\{/.test(text) && /\bid\s*:\s*['"](?:at|ch|cz|de|fr|it|li|sk|va)-[a-z0-9-]+['"]/.test(text) && /coordinates\s*:/.test(text))
     if (completedPage) throw new Error('Completed destination page is not registered: ' + source)
   }
 }
