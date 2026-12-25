@@ -19,7 +19,38 @@ const relationAssets = {
     const match = url.pathname.match(/\/data\/geography\/relations\/([a-z0-9-]+)\.json$/)
     if (!match) return new Response('Not found', { status: 404 })
     const file = path.join(RELATIONS, match[1] + '.json')
-    if (!fs.existsSync(file)) return new Response('Not found', { status: 404 })
+    if (!fs.existsSync(file)) {
+      // Newly activated destinations may be missing a precomputed relation shard.
+      // Build a deterministic nearest-eight relation from active, routable registry
+      // destinations with coordinates instead of silently omitting discovery.
+      const origin = registry.destinations.find(item => item.id === match[1]
+        && item.record_status === 'active'
+        && ['source_implemented', 'published'].includes(item.publication_status)
+        && item.discovery_scope !== 'local_cluster')
+      if (!origin?.coordinates) return new Response('Not found', { status: 404 })
+      const radians = value => value * Math.PI / 180
+      const distanceKm = (a, b) => {
+        const dLat = radians(b.lat - a.lat), dLon = radians(b.lon - a.lon)
+        const lat1 = radians(a.lat), lat2 = radians(b.lat)
+        const h = Math.sin(dLat / 2) ** 2 + Math.cos(lat1) * Math.cos(lat2) * Math.sin(dLon / 2) ** 2
+        return 6371 * 2 * Math.asin(Math.min(1, Math.sqrt(h)))
+      }
+      const nearest = registry.destinations
+        .filter(item => item.id !== origin.id && item.record_status === 'active'
+          && ['source_implemented', 'published'].includes(item.publication_status)
+          && item.discovery_scope !== 'local_cluster' && item.coordinates
+          && item.country_code === origin.country_code && item.route && item.name)
+        .map(item => ({ item, distance_km: Math.round(distanceKm(origin.coordinates, item.coordinates)) }))
+        .sort((a, b) => a.distance_km - b.distance_km || a.item.id.localeCompare(b.item.id))
+        .slice(0, 8)
+      const locales = Object.fromEntries(LOCALES.map(lang => [lang, nearest.map(({ item, distance_km }) => ({
+        id: item.id, name: item.localized_names?.[lang] || item.name, route: item.route,
+        country_code: item.country_code, type: item.type, distance_km
+      }))]))
+      return new Response(JSON.stringify({ destination_id: origin.id, locales }), {
+        status: 200, headers: { 'content-type': 'application/json; charset=utf-8' }
+      })
+    }
     return new Response(fs.readFileSync(file, 'utf8'), {
       status: 200,
       headers: { 'content-type': 'application/json; charset=utf-8' }
