@@ -1,5 +1,5 @@
 {
-  "registry_version": 1566,
+  "registry_version": 1567,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25T22:42:00+01:00",
   "supported_languages": [
@@ -82840,7 +82840,66 @@
         "https://commons.wikimedia.org/wiki/File:100717_Hundisburg,_Haldensleben.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Börde v Sasku-Anhaltsku. První písemná zmínka 966. Dochované části středověkého opevnění: Bülstringer Torturm z 13. století, Stendaler Tor; historické centrum, Kühnesches Haus. Okolí s významnou koncentrací neolitických Großsteingräber a archeologickou stezkou Zeitspuren. Hundisburg: středověká hraniční pevnost (Hunoldesburg doložena 1140), přestavba na renesanční zámek od 1544, barokní přestavba od 1693 pod Johann Friedrich II. von Alvensleben; požár 1945 poškodil hlavní budovu, obnova pokračovala po 1990 a významná fáze dokončena 2022. Mapový bod historického centra Haldensleben 52.2896,11.4098, zoom 16. Hero fotografie Schloss Hundisburg mit Garten, Otto Reinhold, Wikimedia Commons, CC BY-SA 4.0. Zdroje v poli sources."
+    },
+    {
+      "id": "de-oschersleben",
+      "name": "Oschersleben (Bode)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/oschersleben",
+      "source_file": "seo-pages/places/germany/oschersleben.js",
+      "coordinates": {
+        "lat": 52.0278,
+        "lon": 11.2267
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oschersleben (Bode)",
+        "de": "Oschersleben (Bode)",
+        "en": "Oschersleben (Bode)",
+        "es": "Oschersleben (Bode)",
+        "fr": "Oschersleben (Bode)",
+        "it": "Oschersleben (Bode)",
+        "nl": "Oschersleben (Bode)"
+      },
+      "aliases": [
+        "Oschersleben",
+        "Oschersleben (Bode)",
+        "Oschersleben, Sachsen-Anhalt",
+        "Oschersleben, Germany"
+      ],
+      "sources": [
+        "https://www.oscherslebenbode.de/Home/Kultur-Sport-Tourismus/Tourismus/%C3%9Cber-Oschersleben/",
+        "https://commons.wikimedia.org/wiki/File:Halberst%C3%A4dter_Stra%C3%9Fe_Oschersleben_Bode.jpg",
+        "https://www.motorsportarena.com/"
+      ],
+      "editorial_notes": "Samostatná městská destinace Landkreis Börde v Sasku-Anhaltsku. Leží v Magdeburské Börde mezi Magdeburgem a Halberstadtem, má více než tisíciletou historii a historické centrum s kostelem sv. Mikuláše, staršími ulicemi a stopami opevnění. Řeka Bode a zemědělská krajina dávají městu charakter; významné obory zahrnují zemědělství, potravinářství, strojírenství a ocelářství. Motorsport Arena Oschersleben je moderní dominanta a podle města nejsevernější závodní okruh Německa. Nedaleko jsou Hohes Holz a Großes Bruch. Reprezentativní bod 52.0278,11.2267, zoom 16. Hero fotografie Halberstädter Straße Oschersleben Bode.jpg, Clemensfranz, Wikimedia Commons, CC BY-SA 3.0. Zdroje: oficiální Stadt Oschersleben, Wikimedia Commons, Motorsport Arena.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Halberst%C3%A4dter%20Stra%C3%9Fe%20Oschersleben%20Bode.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Halberst%C3%A4dter_Stra%C3%9Fe_Oschersleben_Bode.jpg",
+        "author": "Clemensfranz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 4928,
+        "height": 3264
+      },
+      "created_from": "SEO_SEQUENCE.md item 2175; seven-language city landing page"
     }
   ],
-  "version": 1533
+  "version": 1534
 }
