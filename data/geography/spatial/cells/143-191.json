@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-perleberg",
+      "name": "Perleberg",
+      "route": "/places/germany/perleberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.0774,
+        "lon": 11.8628
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Perleberg",
+        "de": "Perleberg",
+        "en": "Perleberg",
+        "es": "Perleberg",
+        "fr": "Perleberg",
+        "it": "Perleberg",
+        "nl": "Perleberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
