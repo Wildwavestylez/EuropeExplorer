@@ -114,6 +114,7 @@ const loaders = {
   "de-regensburg-steinerne-bruecke": () => import("../../data/geography/local-relations/de-regensburg-steinerne-bruecke.json", { with: { type: "json" } }),
   "de-residenz-ansbach": () => import("../../data/geography/local-relations/de-residenz-ansbach.json", { with: { type: "json" } }),
   "de-roemerpark-ruffenhofen": () => import("../../data/geography/local-relations/de-roemerpark-ruffenhofen.json", { with: { type: "json" } }),
+  "de-schleissheim-palaces": () => import("../../data/geography/local-relations/de-schleissheim-palaces.json", { with: { type: "json" } }),
   "de-schloss-ehrenburg": () => import("../../data/geography/local-relations/de-schloss-ehrenburg.json", { with: { type: "json" } }),
   "de-schloss-herrenchiemsee-herreninsel": () => import("../../data/geography/local-relations/de-schloss-herrenchiemsee-herreninsel.json", { with: { type: "json" } }),
   "de-schloss-neuschwanstein": () => import("../../data/geography/local-relations/de-schloss-neuschwanstein.json", { with: { type: "json" } }),
