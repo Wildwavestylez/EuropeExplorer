@@ -2223,7 +2223,7 @@ První společně potvrzené destinace v pořadí výroby:
 2210. Beeskow – Kreisstadt Landkreis Oder-Spree, historické město na Sprévě s hradem, středověkým centrem a říční krajinou východního Braniborska — HOTOVO
 2211. Fürstenwalde/Spree – významné město Landkreis Oder-Spree s dómem, historickým centrem a polohou na řece Sprévě — HOTOVO
 2212. Neuruppin – Kreisstadt Landkreis Ostprignitz-Ruppin, klasicistní město u jezera Ruppiner See spojené s Theodorem Fontanem, historickým centrem a promenádou — HOTOVO
-2213. Wittstock/Dosse – významné město Landkreis Ostprignitz-Ruppin s historickým opevněním, středověkým centrem a památkami severní Braniborska
+2213. Wittstock/Dosse – významné město Landkreis Ostprignitz-Ruppin s historickým opevněním, středověkým centrem a památkami severní Braniborska — HOTOVO
 2214. Bad Belzig – Kreisstadt Landkreis Potsdam-Mittelmark, historické město s hradem Eisenhardt, lázeňskou tradicí a krajinou přírodního parku Hoher Fläming
 2215. Teltow – významné město Landkreis Potsdam-Mittelmark s historickým centrem, městskými památkami a polohou v berlínské aglomeraci
 2216. Perleberg – Kreisstadt Landkreis Prignitz, historické město s hrázděným centrem, gotickými kostely a tradicí staré Altmark a Prignitz
