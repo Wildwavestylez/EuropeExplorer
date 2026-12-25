@@ -55,7 +55,7 @@ const regions = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/regio
 const registeredPageSources = new Set([
   ...registry.destinations.map(item => item.source_file).filter(Boolean),
   ...(regions.regions || []).map(item => item.source_file).filter(Boolean),
-  ...['czechia','austria','italy','slovakia','vatican','switzerland'].map(country => 'seo-pages/places/' + country + '.js')
+  ...['austria','czechia','germany','italy','liechtenstein','slovakia','switzerland'].map(country => 'seo-pages/places/' + country + '.js')
 ])
 const placesRoot = path.join(ROOT, 'seo-pages/places')
 function walkCountryPages(directory) {
