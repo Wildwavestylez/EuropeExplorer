@@ -3253,3 +3253,5 @@ První společně potvrzené destinace v pořadí výroby:
 3174. Malia – krétské plážové letovisko s historickým palácovým areálem
 3175. Plakias – klidnější letovisko na jižním pobřeží Kréty s širokou pláží
 3176. Matala – pobřežní letovisko na Krétě se známými jeskyněmi a pláží
+
+3177. България (Bulharsko) – přehled státu, černomořského pobřeží, historických měst, hor a dovolenkových letovisek
