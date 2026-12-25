@@ -1,5 +1,5 @@
 {
-  "registry_version": 1525,
+  "registry_version": 1526,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79227,6 +79227,56 @@
         "it",
         "nl"
       ]
+    },
+    {
+      "id": "de-erfurt",
+      "name": "Erfurt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/erfurt",
+      "source_file": "seo-pages/places/germany/erfurt.js",
+      "coordinates": {
+        "lat": 50.9787,
+        "lon": 11.0328
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erfurt",
+        "de": "Erfurt",
+        "en": "Erfurt",
+        "es": "Erfurt",
+        "fr": "Erfurt",
+        "it": "Erfurt",
+        "nl": "Erfurt"
+      },
+      "aliases": [
+        "Erfurt",
+        "Erfurt Thüringen",
+        "Erfurt Germany",
+        "Landeshauptstadt Erfurt"
+      ],
+      "sources": [
+        "https://www.erfurt-tourismus.de/en/unesco/",
+        "https://www.erfurt-tourismus.de/en/all-about-erfurt/places-of-interest",
+        "https://whc.unesco.org/en/list/1656/",
+        "https://commons.wikimedia.org/wiki/File:Kraemerbruecke_und_Aegidienkirche_Erfurt_2017.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace a hlavní město Thüringen. Historické centrum s Krämerbrücke (kamenná, přestavěna 1325, nepřetržitě zastavěná a obývaná), Domplatz s Mariánským dómem a Severinskou kostelí, Augustiniánský klášter a Petersberg. Židovské středověké dědictví Erfurtu (Stará synagoga, mikve, Kamenný dům) zapsáno na UNESCO 2023; dokládá komunitu od konce 11. do poloviny 14. století. Reprezentativní mapový bod u Krämerbrücke 50.9787,11.0328, zoom 17. Hero fotografie: Krämerbrücke und Ägidienkirche Erfurt 2017.jpg, Neptuul, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Erfurt Tourismus, UNESCO World Heritage Centre."
     }
   ],
   "version": 1524
