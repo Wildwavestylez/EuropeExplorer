@@ -203,6 +203,11 @@
               "type": "string"
             }
           },
+          "photo": { "type": "object", "additionalProperties": false, "required": ["src", "filePage", "author", "license", "licenseUrl"], "properties": { "src": { "type": "string", "format": "uri" }, "filePage": { "type": "string", "format": "uri" }, "author": { "type": "string" }, "license": { "type": "string" }, "licenseUrl": { "type": "string", "format": "uri" } } },
+          "created_at": { "type": "string", "format": "date" },
+          "updated_at": { "type": "string", "format": "date" },
+          "version": { "type": "integer", "minimum": 1 },
+          "description": { "type": "string" },
           "sources": {
             "type": "array",
             "items": {
