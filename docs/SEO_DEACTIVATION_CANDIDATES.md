@@ -175,3 +175,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Pöchlarn
 - Maria Taferl
 - Spitz an der Donau
+- Lutzmannsburg
+- Lockenhaus
+- Kirchschlag in der Buckligen Welt
