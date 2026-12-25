@@ -1,5 +1,5 @@
 {
-  "registry_version": 1537,
+  "registry_version": 1538,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79927,6 +79927,892 @@
         "https://de.wikipedia.org/wiki/Eisenh%C3%BCttenstadt"
       ],
       "editorial_notes": "Samostatná plánovaná průmyslová městská destinace na Odře. Založena 1950 jako Stalinstadt pro zaměstnance nového Eisenhüttenkombinatu; v roce 1961 přejmenována na Eisenhüttenstadt. Urbanismus a architektura poválečné NDR, modernistické obytné čtvrti a Dokumentationszentrum Alltagskultur der DDR. Reprezentativní mapový bod v centrální obytné a kulturní zóně: 52.1458,14.6334, zoom 16. Hero fotografie zatím potřebuje ověření konkrétního Wikimedia souboru, autora a licence."
+    },
+    {
+      "id": "de-aachen",
+      "name": "Aachen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/aachen",
+      "source_file": "seo-pages/places/germany/aachen.js",
+      "coordinates": {
+        "lat": 50.7753,
+        "lon": 6.0839
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aachen",
+        "de": "Aachen",
+        "en": "Aachen",
+        "es": "Aachen",
+        "fr": "Aachen",
+        "it": "Aachen",
+        "nl": "Aachen"
+      },
+      "aliases": [
+        "Aachen"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-altenburg",
+      "name": "Altenburg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/altenburg",
+      "source_file": "seo-pages/places/germany/altenburg.js",
+      "coordinates": {
+        "lat": 50.9852,
+        "lon": 12.4333
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Altenburg",
+        "de": "Altenburg",
+        "en": "Altenburg",
+        "es": "Altenburg",
+        "fr": "Altenburg",
+        "it": "Altenburg",
+        "nl": "Altenburg"
+      },
+      "aliases": [
+        "Altenburg"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-bad-bevensen",
+      "name": "Bad Bevensen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-bevensen",
+      "source_file": "seo-pages/places/germany/bad-bevensen.js",
+      "coordinates": {
+        "lat": 53.0794,
+        "lon": 10.5819
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Bevensen",
+        "de": "Bad Bevensen",
+        "en": "Bad Bevensen",
+        "es": "Bad Bevensen",
+        "fr": "Bad Bevensen",
+        "it": "Bad Bevensen",
+        "nl": "Bad Bevensen"
+      },
+      "aliases": [
+        "Bad Bevensen"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-bad-ems",
+      "name": "Bad Ems",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-ems",
+      "source_file": "seo-pages/places/germany/bad-ems.js",
+      "coordinates": {
+        "lat": 50.3298,
+        "lon": 7.7279
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Ems",
+        "de": "Bad Ems",
+        "en": "Bad Ems",
+        "es": "Bad Ems",
+        "fr": "Bad Ems",
+        "it": "Bad Ems",
+        "nl": "Bad Ems"
+      },
+      "aliases": [
+        "Bad Ems"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-braunschweig",
+      "name": "Braunschweig",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/braunschweig",
+      "source_file": "seo-pages/places/germany/braunschweig.js",
+      "coordinates": {
+        "lat": 52.023,
+        "lon": 10.5415
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Braunschweig",
+        "de": "Braunschweig",
+        "en": "Braunschweig",
+        "es": "Braunschweig",
+        "fr": "Braunschweig",
+        "it": "Braunschweig",
+        "nl": "Braunschweig"
+      },
+      "aliases": [
+        "Braunschweig"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-cuxhaven",
+      "name": "Cuxhaven",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/cuxhaven",
+      "source_file": "seo-pages/places/germany/cuxhaven.js",
+      "coordinates": {
+        "lat": 53.8617,
+        "lon": 8.6947
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cuxhaven",
+        "de": "Cuxhaven",
+        "en": "Cuxhaven",
+        "es": "Cuxhaven",
+        "fr": "Cuxhaven",
+        "it": "Cuxhaven",
+        "nl": "Cuxhaven"
+      },
+      "aliases": [
+        "Cuxhaven"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-dingolfing",
+      "name": "Dingolfing",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/dingolfing",
+      "source_file": "seo-pages/places/germany/dingolfing.js",
+      "coordinates": {
+        "lat": 48.6312,
+        "lon": 12.4965
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dingolfing",
+        "de": "Dingolfing",
+        "en": "Dingolfing",
+        "es": "Dingolfing",
+        "fr": "Dingolfing",
+        "it": "Dingolfing",
+        "nl": "Dingolfing"
+      },
+      "aliases": [
+        "Dingolfing"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-englischer-garten",
+      "name": "Englischer Garten",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/englischer-garten",
+      "source_file": "seo-pages/places/germany/englischer-garten.js",
+      "coordinates": {
+        "lat": 48.1642,
+        "lon": 11.6055
+      },
+      "parent_id": "de-munich",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Englischer Garten",
+        "de": "Englischer Garten",
+        "en": "Englischer Garten",
+        "es": "Englischer Garten",
+        "fr": "Englischer Garten",
+        "it": "Englischer Garten",
+        "nl": "Englischer Garten"
+      },
+      "aliases": [
+        "Englischer Garten"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry.",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-frauenkirche-munich",
+      "name": "Frauenkirche München",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/frauenkirche-munich",
+      "source_file": "seo-pages/places/germany/frauenkirche-munich.js",
+      "coordinates": {
+        "lat": 48.1382,
+        "lon": 11.5739
+      },
+      "parent_id": "de-munich",
+      "discovery_scope": "local_cluster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frauenkirche München",
+        "de": "Frauenkirche München",
+        "en": "Frauenkirche München",
+        "es": "Frauenkirche München",
+        "fr": "Frauenkirche München",
+        "it": "Frauenkirche München",
+        "nl": "Frauenkirche München"
+      },
+      "aliases": [
+        "Frauenkirche München"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry.",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "de-gardelegen",
+      "name": "Gardelegen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/gardelegen",
+      "source_file": "seo-pages/places/germany/gardelegen.js",
+      "coordinates": {
+        "lat": 52.52655,
+        "lon": 11.39297
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gardelegen",
+        "de": "Gardelegen",
+        "en": "Gardelegen",
+        "es": "Gardelegen",
+        "fr": "Gardelegen",
+        "it": "Gardelegen",
+        "nl": "Gardelegen"
+      },
+      "aliases": [
+        "Gardelegen"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-loehne",
+      "name": "Löhne",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/loehne",
+      "source_file": "seo-pages/places/germany/loehne.js",
+      "coordinates": {
+        "lat": 52.193,
+        "lon": 8.704
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Löhne",
+        "de": "Löhne",
+        "en": "Löhne",
+        "es": "Löhne",
+        "fr": "Löhne",
+        "it": "Löhne",
+        "nl": "Löhne"
+      },
+      "aliases": [
+        "Löhne"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-michelstadt",
+      "name": "Michelstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/michelstadt",
+      "source_file": "seo-pages/places/germany/michelstadt.js",
+      "coordinates": {
+        "lat": 49.6787,
+        "lon": 9.004
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Michelstadt",
+        "de": "Michelstadt",
+        "en": "Michelstadt",
+        "es": "Michelstadt",
+        "fr": "Michelstadt",
+        "it": "Michelstadt",
+        "nl": "Michelstadt"
+      },
+      "aliases": [
+        "Michelstadt"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-nienburg-weser",
+      "name": "Nienburg/Weser",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/nienburg-weser",
+      "source_file": "seo-pages/places/germany/nienburg-weser.js",
+      "coordinates": {
+        "lat": 52.6384,
+        "lon": 9.2058
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nienburg/Weser",
+        "de": "Nienburg/Weser",
+        "en": "Nienburg/Weser",
+        "es": "Nienburg/Weser",
+        "fr": "Nienburg/Weser",
+        "it": "Nienburg/Weser",
+        "nl": "Nienburg/Weser"
+      },
+      "aliases": [
+        "Nienburg/Weser"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-poessneck",
+      "name": "Pößneck",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/poessneck",
+      "source_file": "seo-pages/places/germany/poessneck.js",
+      "coordinates": {
+        "lat": 50.6936,
+        "lon": 11.5929
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pößneck",
+        "de": "Pößneck",
+        "en": "Pößneck",
+        "es": "Pößneck",
+        "fr": "Pößneck",
+        "it": "Pößneck",
+        "nl": "Pößneck"
+      },
+      "aliases": [
+        "Pößneck"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-schmoelln",
+      "name": "Schmölln",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schmoelln",
+      "source_file": "seo-pages/places/germany/schmoelln.js",
+      "coordinates": {
+        "lat": 50.8964,
+        "lon": 12.3548
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schmölln",
+        "de": "Schmölln",
+        "en": "Schmölln",
+        "es": "Schmölln",
+        "fr": "Schmölln",
+        "it": "Schmölln",
+        "nl": "Schmölln"
+      },
+      "aliases": [
+        "Schmölln"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-stendal",
+      "name": "Stendal",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/stendal",
+      "source_file": "seo-pages/places/germany/stendal.js",
+      "coordinates": {
+        "lat": 52.6069,
+        "lon": 11.8587
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stendal",
+        "de": "Stendal",
+        "en": "Stendal",
+        "es": "Stendal",
+        "fr": "Stendal",
+        "it": "Stendal",
+        "nl": "Stendal"
+      },
+      "aliases": [
+        "Stendal"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-tangermuende",
+      "name": "Tangermünde",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/tangermuende",
+      "source_file": "seo-pages/places/germany/tangermuende.js",
+      "coordinates": {
+        "lat": 52.5405,
+        "lon": 11.97
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tangermünde",
+        "de": "Tangermünde",
+        "en": "Tangermünde",
+        "es": "Tangermünde",
+        "fr": "Tangermünde",
+        "it": "Tangermünde",
+        "nl": "Tangermünde"
+      },
+      "aliases": [
+        "Tangermünde"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-ueberlingen",
+      "name": "Überlingen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ueberlingen",
+      "source_file": "seo-pages/places/germany/ueberlingen.js",
+      "coordinates": {
+        "lat": 47.76735,
+        "lon": 9.16276
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Überlingen",
+        "de": "Überlingen",
+        "en": "Überlingen",
+        "es": "Überlingen",
+        "fr": "Überlingen",
+        "it": "Überlingen",
+        "nl": "Überlingen"
+      },
+      "aliases": [
+        "Überlingen"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-uelzen",
+      "name": "Uelzen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/uelzen",
+      "source_file": "seo-pages/places/germany/uelzen.js",
+      "coordinates": {
+        "lat": 52.96572,
+        "lon": 10.56111
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Uelzen",
+        "de": "Uelzen",
+        "en": "Uelzen",
+        "es": "Uelzen",
+        "fr": "Uelzen",
+        "it": "Uelzen",
+        "nl": "Uelzen"
+      },
+      "aliases": [
+        "Uelzen"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-waldsassen",
+      "name": "Waldsassen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/waldsassen",
+      "source_file": "seo-pages/places/germany/waldsassen.js",
+      "coordinates": {
+        "lat": 50.00408,
+        "lon": 12.30939
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Waldsassen",
+        "de": "Waldsassen",
+        "en": "Waldsassen",
+        "es": "Waldsassen",
+        "fr": "Waldsassen",
+        "it": "Waldsassen",
+        "nl": "Waldsassen"
+      },
+      "aliases": [
+        "Waldsassen"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
+    },
+    {
+      "id": "de-westerstede",
+      "name": "Westerstede",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/westerstede",
+      "source_file": "seo-pages/places/germany/westerstede.js",
+      "coordinates": {
+        "lat": 53.2569,
+        "lon": 7.9278
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Westerstede",
+        "de": "Westerstede",
+        "en": "Westerstede",
+        "es": "Westerstede",
+        "fr": "Westerstede",
+        "it": "Westerstede",
+        "nl": "Westerstede"
+      },
+      "aliases": [
+        "Westerstede"
+      ],
+      "sources": [],
+      "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and discovery navigation are generated from the same registry."
     }
   ],
   "version": 1528
