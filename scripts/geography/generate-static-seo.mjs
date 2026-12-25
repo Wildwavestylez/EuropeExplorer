@@ -97,10 +97,10 @@ function validateHtml(html, destination, lang, route) {
           if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Local Nearest 8 internal link missing: ' + link.route)
         }
       } else {
-        validationWarnings.push('STATIC SEO: local nearest-eight shard has no localized links for ' + destination.id + ' [' + lang + ']; existing page behavior retained.')
+        errors.push('Local Nearest 8 shard must contain exactly 8 localized links: ' + destination.id + ' [' + lang + ']')
       }
     } else {
-      validationWarnings.push('STATIC SEO: local nearest-eight shard absent for ' + destination.id + '; existing page behavior retained.')
+      errors.push('Local Nearest 8 shard missing: ' + destination.id)
     }
   } else if (destination.discovery_scope !== 'local_cluster') {
     // Local-cluster pages intentionally render their local discovery cards only;
@@ -120,10 +120,10 @@ function validateHtml(html, destination, lang, route) {
           if (!html.includes('href="/' + lang + link.route + '"')) errors.push('Nearest 8 internal link missing: ' + link.route)
         }
       } else {
-        validationWarnings.push('STATIC SEO: nearest-eight shard does not contain 8 localized relations for ' + destination.id + ' [' + lang + ']; existing page behavior retained.')
+        errors.push('Global Nearest 8 shard must contain exactly 8 localized links: ' + destination.id + ' [' + lang + ']')
       }
     } else {
-      validationWarnings.push('STATIC SEO: nearest-eight shard absent for ' + destination.id + '; existing page behavior retained.')
+      errors.push('Global Nearest 8 shard missing: ' + destination.id)
     }
   }
   return errors
