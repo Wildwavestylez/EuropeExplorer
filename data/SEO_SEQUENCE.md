@@ -2226,7 +2226,7 @@ První společně potvrzené destinace v pořadí výroby:
 2213. Wittstock/Dosse – významné město Landkreis Ostprignitz-Ruppin s historickým opevněním, středověkým centrem a památkami severní Braniborska — HOTOVO
 2214. Bad Belzig – Kreisstadt Landkreis Potsdam-Mittelmark, historické město s hradem Eisenhardt, lázeňskou tradicí a krajinou přírodního parku Hoher Fläming — HOTOVO
 2215. Teltow – významné město Landkreis Potsdam-Mittelmark s historickým centrem, městskými památkami a polohou v berlínské aglomeraci — HOTOVO
-2216. Perleberg – Kreisstadt Landkreis Prignitz, historické město s hrázděným centrem, gotickými kostely a tradicí staré Altmark a Prignitz
+2216. Perleberg – Kreisstadt Landkreis Prignitz, historické město s hrázděným centrem, gotickými kostely a tradicí staré Altmark a Prignitz — HOTOVO
 2217. Wittenberge – významné město Landkreis Prignitz na Labi s přístavem, průmyslovou historií, hodinovou věží a říční promenádou
 2218. Forst (Lausitz) – Kreisstadt Landkreis Spree-Neiße, historické město s textilní tradicí, růžovou zahradou a polohou u německo-polské hranice
 2219. Guben – významné město Landkreis Spree-Neiße na Nise, historické průmyslové centrum rozdělené hranicí s polským Gubinem
