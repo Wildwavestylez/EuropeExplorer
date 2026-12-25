@@ -1,7 +1,7 @@
 {
-  "registry_version": 1556,
+  "registry_version": 1557,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T17:08:09.862Z",
+  "updated_at": "2026-12-25T17:24:28.603Z",
   "supported_languages": [
     "cs",
     "de",
@@ -82107,6 +82107,71 @@
         "https://commons.wikimedia.org/wiki/File:Wittenberge_Veritas_Uhrenturm.jpg"
       ],
       "editorial_notes": "Größte Stadt im Landkreis Prignitz, Brandenburg, am Elbufer im UNESCO-Biosphärenreservat Flusslandschaft Elbe. Historische Altstadt mit gotischem Steintor (13. Jh.), Torwächterhaus, Alte Burg (Fachwerkhaus von 1669 und Stadtmuseum), historistisches Rathaus von 1912–14, Elbspitze und Nedwighafen. Prägend ist der knapp 49,4 m hohe Uhrenturm/Wasserturm des früheren Singer/Veritas-Nähmaschinenwerkes, weithin sichtbares Wahrzeichen der Industriegeschichte. Im 19./20. Jh. wichtiger Eisenbahn- und Industriestandort, Singer-Nähmaschinenproduktion bis 1945. Alte Ölmühle und Elbuferpromenade zeigen den Wandel zum Kultur- und Naturtourismus. Map center: 52.9947,11.7515, zoom 16. Hero photo: Wittenberge Veritas Uhrenturm.jpg, Radler59, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Wittenberge, Berlin.de Tourismus, Wikimedia Commons."
+    },
+    {
+      "id": "de-forst-lausitz",
+      "name": "Forst (Lausitz)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/forst-lausitz",
+      "source_file": "seo-pages/places/germany/forst-lausitz.js",
+      "coordinates": {
+        "lat": 51.7444,
+        "lon": 14.6396
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Forst (Lausitz)",
+        "de": "Forst (Lausitz)",
+        "en": "Forst (Lausitz)",
+        "es": "Forst (Lausitz)",
+        "fr": "Forst (Lausitz)",
+        "it": "Forst (Lausitz)",
+        "nl": "Forst (Lausitz)"
+      },
+      "aliases": [
+        "Forst",
+        "Forst/Lausitz",
+        "Forst (Lausitz), Brandenburg",
+        "Forst (Lausitz), Germany"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Forst_Lausitz_%2828756%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Forst_Lausitz_(28756).jpg",
+        "author": "Jo Vert",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sources": [
+        "https://www.forst-lausitz.de/das-neue-museum.150190.htm",
+        "https://www.rosengarten-forst.de/history.154790.htm",
+        "https://www.reiseland-brandenburg.de/orte-regionen/top-orte/forst-lausitz/",
+        "https://commons.wikimedia.org/wiki/File:Forst_Lausitz_(28756).jpg"
+      ],
+      "official_sources": [
+        "https://www.forst-lausitz.de/das-neue-museum.150190.htm",
+        "https://www.rosengarten-forst.de/history.154790.htm"
+      ],
+      "editorial_notes": "Kreisstadt des Landkreises Spree-Neiße in der Niederlausitz, Brandenburg, an der Lausitzer Neiße direkt an der polnischen Grenze. Forst ist Rosenstadt mit dem 1913 eröffneten Ostdeutschen Rosengarten (Rosen, Skulpturen, Wasserspiele, Landschaftsarchitektur). Textilindustrie prägte den Ort seit dem 18./19. Jahrhundert; das Brandenburgische Textilmuseum zeigt die Tradition in einem denkmalgeschützten Fabrikkomplex von 1896/97. Map center: 51.7444,14.6396, zoom 16. Hero photo: Rosengarten Forst, Jo Vert, Wikimedia Commons, CC BY-SA 3.0.",
+      "description": "Forst (Lausitz), Rosenstadt und traditionsreicher Textilindustriestandort in der Niederlausitz, an der Neiße und an der deutsch-polnischen Grenze.",
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25",
+      "version": 1
     }
   ],
   "version": 1532
