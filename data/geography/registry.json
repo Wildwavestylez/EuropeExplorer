@@ -82668,7 +82668,68 @@
         "height": 2592
       },
       "created_from": "SEO_SEQUENCE.md item 2228; seven-language city landing page"
+    },
+    {
+      "id": "de-koethen-anhalt",
+      "name": "Köthen (Anhalt)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/koethen-anhalt",
+      "source_file": "seo-pages/places/germany/koethen-anhalt.js",
+      "coordinates": {
+        "lat": 51.7519,
+        "lon": 11.9735
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Köthen (Anhalt)",
+        "de": "Köthen (Anhalt)",
+        "en": "Köthen (Anhalt)",
+        "es": "Köthen (Anhalt)",
+        "fr": "Köthen (Anhalt)",
+        "it": "Köthen (Anhalt)",
+        "nl": "Köthen (Anhalt)"
+      },
+      "aliases": [
+        "Köthen",
+        "Köthen (Anhalt)",
+        "Koethen",
+        "Köthen, Sachsen-Anhalt",
+        "Köthen, Germany"
+      ],
+      "sources": [
+        "https://www.koethen-anhalt.de/de/datei/anzeigen/id/6941,1233/infoblatt.pdf",
+        "https://www.anhalt-dessau-wittenberg.de/staedte-sehenswuerdigkeiten-landschaften/koethen-anhalt",
+        "https://schlosskoethen.de/schloss",
+        "https://commons.wikimedia.org/wiki/File:KST_Schloss_Koethen_Bollmann.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, Kreisstadt Landkreis Anhalt-Bitterfeld v Sasku-Anhaltsku. Köthen je doloženo roku 1115, jako město roku 1313; historická rezidence anhaltských knížat. Zámek s dějinami někdejší vodní tvrze hostí historické muzeum, Bachovu expozici, Erlebniswelt Deutsche Sprache, Naumannovo muzeum a pravěkou sbírku. Johann Sebastian Bach zde působil jako dvorní kapelník knížete Leopolda 1717–1723; s köthenským obdobím jsou spojovány Braniborské koncerty. Další osobnosti: Samuel Hahnemann (homeopatie), Johann Friedrich Naumann (ornitologie), Fruchtbringende Gesellschaft. Dominanta: dvojvěžový kostel sv. Jakuba, vystavěný kolem 1400. Reprezentativní bod 51.7519,11.9735 u zámku a historického centra, zoom 16. Hlavní foto: KST Schloss Koethen Bollmann.jpg, Henrik Bollmann/Kulturstiftung Sachsen-Anhalt, CC BY-SA 3.0. Zdroje: městský infolist, WelterbeRegion Anhalt-Dessau-Wittenberg, Schloss Köthen, Wikimedia Commons.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/KST%20Schloss%20Koethen%20Bollmann.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:KST_Schloss_Koethen_Bollmann.jpg",
+        "author": "Kulturstiftung Sachsen-Anhalt, Henrik Bollmann",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1100,
+        "height": 733
+      },
+      "created_from": "SEO_SEQUENCE.md item 2172; seven-language city landing page"
     }
   ],
-  "version": 1532
+  "version": 1533
 }
