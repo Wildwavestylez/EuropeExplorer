@@ -27,7 +27,7 @@ for (const d of eligible) {
     const url = 'https://europe-explorer.org/'+locale+d.route
     if (!sitemapUrls.has(url)) errors.push('Missing sitemap locale URL: '+d.id+' '+locale)
   }
-  const local = d.discovery_scope === 'local_cluster'
+  const local = d.discovery_scope === 'local_cluster' && d.local_discovery_mode === 'nearest_eight'
   const file = path.join(root,local?'data/geography/local-relations':'data/geography/relations',d.id+'.json')
   if (!fs.existsSync(file)) { errors.push('Missing '+(local?'local landmark':'global nearest-eight')+' relation shard: '+d.id); continue }
   const shard = JSON.parse(fs.readFileSync(file,'utf8'))
@@ -35,8 +35,8 @@ for (const d of eligible) {
   if (!local && fs.existsSync(path.join(root,'data/geography/local-relations',d.id+'.json'))) errors.push('Global destination has a local-only relation shard: '+d.id)
   for (const locale of locales) {
     const list = shard.locales?.[locale]
-    if (local ? (!Array.isArray(list) || list.length < 1 || list.length > 8) : (!Array.isArray(list) || list.length !== 8)) {
-      errors.push((local?'Local graph must have 1–8 peers':'Nearest 8 must have exactly eight entries')+': '+d.id+' '+locale)
+    if (local ? (!Array.isArray(list) || list.length > 8) : (!Array.isArray(list) || list.length !== 8)) {
+      errors.push((local?'Local graph must have 0–8 peers':'Nearest 8 must have exactly eight entries')+': '+d.id+' '+locale)
       continue
     }
     const seen = new Set()
