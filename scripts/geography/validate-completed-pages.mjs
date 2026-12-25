@@ -24,7 +24,7 @@ for (const file of files) {
     new RegExp('(^|[,{\\s])' + lang + '\\s*:', 'm').test(text)
   )
   const declaresPageId = /DESTINATION_ID\\s*=\\s*['"]de-[a-z0-9-]+['"]/.test(text)
-    || /\\bid:\s*['"]de-[a-z0-9-]+['"]/.test(text)
+    || /\bid:\s*['"]de-[a-z0-9-]+['"]/.test(text)
   const hasMapTarget = /CENTER\s*=|coordinates:\s*\\[/.test(text)
   if (hasSevenLanguagePage && declaresPageId && hasMapTarget && !sources.has(source)) {
     missing.push(source)
