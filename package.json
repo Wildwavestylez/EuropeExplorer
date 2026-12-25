@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "npm run geography:registration:check && node scripts/check-pages-functions.mjs && vite build && npm run static-seo:check",
-    "build:ci": "npm run geography:registration:check && node scripts/check-pages-functions.mjs && vite build",
+    "build:ci": "npm run geography:registration:check && node scripts/check-pages-functions.mjs && node scripts/geography/generate-static-seo.mjs && vite build",
     "geography:required-audit": "node scripts/geography/required-audit.mjs",
     "preview": "vite preview",
     "geography:generate": "node scripts/geography/generate-relations.mjs",
