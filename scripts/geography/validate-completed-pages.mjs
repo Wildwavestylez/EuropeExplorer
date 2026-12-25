@@ -20,13 +20,10 @@ for (const file of files) {
   if (guideSlugs.has(slug)) continue
   const source = 'seo-pages/places/germany/' + file
   const text = fs.readFileSync(path.join(base, file), 'utf8')
-  const hasSevenLanguagePage = ['cs','de','en','es','fr','it','nl'].every(lang =>
-    new RegExp('(^|[,{\\s])' + lang + '\\s*:', 'm').test(text)
-  )
-  const declaresPageId = /DESTINATION_ID\\s*=\\s*['"]de-[a-z0-9-]+['"]/.test(text)
-    || /\bid:\s*['"]de-[a-z0-9-]+['"]/.test(text)
-  const hasMapTarget = /CENTER\s*=|coordinates:\s*\\[/.test(text)
-  if (hasSevenLanguagePage && declaresPageId && hasMapTarget && !sources.has(source)) {
+    const hasSevenLanguagePage = ['cs','de','en','es','fr','it','nl'].every(lang => new RegExp('(^|[,{\\s])' + lang + '\\s*:', 'm').test(text))
+  const declaresPageId = /DESTINATION_ID\s*=\s*['\"]de-[a-z0-9-]+['\"]/.test(text) || /\bid:\s*['\"]de-[a-z0-9-]+['\"]/.test(text)
+  const hasMapTarget = /CENTER\s*=|coordinates:\s*\[|coordinates:\s*\[/ .test(text)
+  if ((hasSevenLanguagePage || declaresPageId) && !sources.has(source)) {
     missing.push(source)
   }
 }
