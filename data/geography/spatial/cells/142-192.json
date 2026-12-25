@@ -1,0 +1,42 @@
+{
+  "cell_id": "142-192",
+  "bounds": {
+    "minLat": 52,
+    "maxLat": 53,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "de-rathenow",
+      "name": "Rathenow",
+      "route": "/places/germany/rathenow",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.6069,
+        "lon": 12.3267
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rathenow",
+        "de": "Rathenow",
+        "en": "Rathenow",
+        "es": "Rathenow",
+        "fr": "Rathenow",
+        "it": "Rathenow",
+        "nl": "Rathenow"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
