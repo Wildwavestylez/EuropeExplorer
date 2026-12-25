@@ -3515,7 +3515,11 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/germany/bayern",
-      "source_file": "seo-pages/places/germany/bayern.js"
+      "source_file": "seo-pages/places/germany/bayern.js",
+      "route_aliases": [
+        "bavaria",
+        "bayern"
+      ]
     },
     {
       "id": "de-oberbayern",
@@ -4243,7 +4247,11 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/germany/sachsen",
-      "source_file": "seo-pages/places/germany/sachsen.js"
+      "source_file": "seo-pages/places/germany/sachsen.js",
+      "route_aliases": [
+        "saxony",
+        "sachsen"
+      ]
     },
     {
       "id": "de-thueringen",
@@ -4297,7 +4305,12 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/germany/thueringen",
-      "source_file": "seo-pages/places/germany/thueringen.js"
+      "source_file": "seo-pages/places/germany/thueringen.js",
+      "route_aliases": [
+        "thuringia",
+        "thueringen",
+        "thuringen"
+      ]
     },
     {
       "id": "de-sachsen-anhalt",
@@ -4352,7 +4365,11 @@
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/germany/sachsen-anhalt",
-      "source_file": "seo-pages/places/germany/sachsen-anhalt.js"
+      "source_file": "seo-pages/places/germany/sachsen-anhalt.js",
+      "route_aliases": [
+        "saxony-anhalt",
+        "sachsen-anhalt"
+      ]
     },
     {
       "id": "de-brandenburg",
