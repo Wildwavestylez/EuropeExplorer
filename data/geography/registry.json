@@ -1,5 +1,5 @@
 {
-  "registry_version": 1534,
+  "registry_version": 1535,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -48288,6 +48288,55 @@
       ],
       "editorial_notes": "Historische Große Kreisstadt westlich von München an der Amper. Zwei Ortskerne: Markt Bruck am Flussübergang und Zisterzienserkloster Fürstenfeld. Markt Bruck erstmals 1306 urkundlich; Kloster 1263 von Herzog Ludwig II. als Bußstiftung gegründet. Barockanlage ab 1691, Klosterkirche Mariä Himmelfahrt ab 1700; heute Kultur- und Veranstaltungsareal, Museum und Konzertforum. Stadtname Fürstenfeldbruck seit 1908, Stadterhebung 1935, Große Kreisstadt seit 2006. Map center Altstadt/Amper/kloster connection 48.1797, 11.2554, zoom 16. Hero photo file to verify before release. Sources: Stadt Fürstenfeldbruck, Oberbayern Tourism, Munich Tourism, Wikimedia Commons.",
       "created_from": "SEO landing-page implementation; seven-language city page"
+    },
+    {
+      "id": "de-fuerstenwalde-spree",
+      "name": "Fürstenwalde/Spree",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/fuerstenwalde-spree",
+      "source_file": "seo-pages/places/germany/fuerstenwalde-spree.js",
+      "coordinates": {
+        "lat": 52.3583,
+        "lon": 14.0639
+      },
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fürstenwalde/Spree",
+        "de": "Fürstenwalde/Spree",
+        "en": "Fürstenwalde/Spree",
+        "es": "Fürstenwalde/Spree",
+        "fr": "Fürstenwalde/Spree",
+        "it": "Fürstenwalde/Spree",
+        "nl": "Fürstenwalde/Spree"
+      },
+      "aliases": [
+        "Fürstenwalde",
+        "Fürstenwalde an der Spree",
+        "Fuerstenwalde Spree",
+        "Fürstenwalde Brandenburg"
+      ],
+      "sources": [
+        "https://www.fuerstenwalde-tourismus.de/stadt-fuerstenwalde/stadtgeschichte",
+        "https://www.fuerstenwalde-spree.de/seite/159549/im-ueberblick",
+        "https://www.fuerstenwalde-tourismus.de/poi?cHash=f99133fd24f58c687db13e29758f7f80&tx_ndsdestinationdatapoi_poidetail%5Bpoi%5D=1404",
+        "https://commons.wikimedia.org/wiki/File:Dom_in_Fuerstenwalde_%28Spree%29.jpg"
+      ],
+      "editorial_notes": "Historické dómské město v Landkreis Oder-Spree, poprvé písemně zmíněno 1272, významné obchodní centrum na splavné Sprévě. Biskupské sídlo sem přeneseno z Lebusu 1373. Dóm sv. Marie, dnešní trojlodní podoba z poloviny 15. století, 68m věž, pozdně gotické Sakramentshaus 1517; téměř zničen 1945, obnoven a znovu otevřen 1995. Staré Rathaus, městské muzeum a Kulturfabrik v bývalém pivovaru. Historické centrum 52.3583,14.0639 zoom 17. Hero image A.Savin, Dom in Fuerstenwalde (Spree), Wikimedia Commons Free Art License; photo author credit per Commons."
     },
     {
       "id": "de-fuessen",
