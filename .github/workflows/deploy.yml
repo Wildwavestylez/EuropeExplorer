@@ -398,7 +398,15 @@ jobs:
               route="${entry%%:*}"
               country="${entry##*:}"
               html="dist/en/places/$route/index.html"
-              grep -Fq "href=\"/?view=map&amp;country=$country&amp;lang=en&amp;lat=" "$html"
+              node - "$html" "$country" <<'NODE'
+const fs = require('node:fs')
+const html = fs.readFileSync(process.argv[2], 'utf8').replace(/&amp;/g, '&')
+const country = process.argv[3]
+if (!html.includes(`href="/?view=map&country=${country}&lang=en&lat=`)) {
+  console.error(`Map CTA missing country=${country} and destination latitude in ${process.argv[2]}`)
+  process.exit(1)
+}
+NODE
             done
             echo "Production build artifact verified for sitemap, six German pages, three Nearest 8 sections, and AT/DE/CZ map CTAs. Live HTTP was blocked with 403."
             exit 0
