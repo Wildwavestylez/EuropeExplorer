@@ -1,5 +1,5 @@
 {
-  "registry_version": 1541,
+  "registry_version": 1542,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81041,6 +81041,46 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
+    },
+    {
+      "id": "de-pottenstein",
+      "name": "Pottenstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/pottenstein",
+      "source_file": "seo-pages/places/germany/pottenstein.js",
+      "coordinates": {
+        "lat": 49.7681,
+        "lon": 11.4088
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pottenstein",
+        "de": "Pottenstein",
+        "en": "Pottenstein",
+        "es": "Pottenstein",
+        "fr": "Pottenstein",
+        "it": "Pottenstein",
+        "nl": "Pottenstein"
+      },
+      "aliases": [
+        "Pottenstein in der Fränkischen Schweiz",
+        "Pottenstein, Landkreis Bayreuth"
+      ],
+      "editorial_notes": "Historisches Felsenstädtchen in der Fränkischen Schweiz, unterhalb der Burg Pottenstein; distinct from the separate Burg Pottenstein landmark page. Features historic centre, castle, Teufelshöhle and karst landscape."
     }
   ],
   "version": 1528
