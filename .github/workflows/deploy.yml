@@ -378,9 +378,8 @@ jobs:
           # GitHub-hosted runners can be denied by the production site's edge firewall (HTTP 403).
           # If that happens, validate the exact uploaded production artifact locally rather than
           # failing deployment verification for runner IP access; do not claim live HTTP was verified.
-          sitemap="$(curl --silent --show-error --location --retry 5 --retry-delay 10 --write-out 'HTTP_STATUS:%{http_code}' https://europe-explorer.org/sitemap.xml)"
-          http_status="$(printf '%s' "$sitemap" | sed -n 's/^HTTP_STATUS://p' | tail -n 1)"
-          sitemap="$(printf '%s' "$sitemap" | sed '/^HTTP_STATUS:/d')"
+          http_status="$(curl --silent --show-error --location --retry 5 --retry-delay 10 --output /tmp/ee-sitemap.xml --write-out '%{http_code}' https://europe-explorer.org/sitemap.xml)"
+          sitemap="$(cat /tmp/ee-sitemap.xml)"
           if [ "$http_status" = "403" ]; then
             echo "::notice::Production edge returned HTTP 403 to this GitHub runner. Falling back to validation of the exact production build artifact; live HTTP status remains unverified."
             test -s dist/sitemap.xml
