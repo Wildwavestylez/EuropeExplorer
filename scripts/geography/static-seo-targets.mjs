@@ -31,7 +31,7 @@ export function resolveStaticSeoTargets(registry, regionRegistry, root = process
 
   for (const region of regionRegistry?.regions || []) {
     if (!region.route || !region.source_file) continue
-    add({ ...region, discovery_scope: region.discovery_scope || 'global' })
+    add({ ...region, discovery_scope: 'region' })
   }
 
   for (const country of COUNTRY_ROUTES) {
@@ -40,7 +40,7 @@ export function resolveStaticSeoTargets(registry, regionRegistry, root = process
       console.warn('STATIC SEO: country guide source missing, route skipped: /places/' + country)
       continue
     }
-    add({ id: 'country-' + country, route: '/places/' + country, source_file: sourceFile, discovery_scope: 'global' })
+    add({ id: 'country-' + country, route: '/places/' + country, source_file: sourceFile, discovery_scope: 'country_guide' })
   }
 
   return targets
