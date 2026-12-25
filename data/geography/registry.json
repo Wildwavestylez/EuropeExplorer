@@ -78848,6 +78848,58 @@
       "created_from": "SEO_SEQUENCE.md item 2153; seven-language city landing page"
     },
     {
+      "id": "de-rudolstadt",
+      "name": "Rudolstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/rudolstadt",
+      "source_file": "seo-pages/places/germany/rudolstadt.js",
+      "coordinates": {
+        "lat": 50.7209,
+        "lon": 11.3400
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rudolstadt",
+        "de": "Rudolstadt",
+        "en": "Rudolstadt",
+        "es": "Rudolstadt",
+        "fr": "Rudolstadt",
+        "it": "Rudolstadt",
+        "nl": "Rudolstadt"
+      },
+      "aliases": [
+        "Rudolstadt",
+        "Rudolstadt Thüringen",
+        "Rudolstadt Germany",
+        "Schwarzburg-Rudolstadt"
+      ],
+      "sources": [
+        "https://www.rudolstadt.de/tourismus/entdecken-erleben/residenzschloss-heidecksburg",
+        "https://www.rudolstadt.de/kultur/schiller/schloss-heidecksburg",
+        "https://www.thueringer-staedte.de/en/citys/rudolstadt",
+        "https://www.thueringerschloesser.de/en/object/heidecksburg-castle-and-the-castle-gardens/",
+        "https://commons.wikimedia.org/wiki/File:Rudolstadt_Schloss_1.JPG"
+      ],
+      "editorial_notes": "Thuringian former residence town on the Saale. Name first documented 776; town rights 1326; became Schwarzburg-Rudolstadt residence around 1571. Heidecksburg Palace, originally castle, rebuilt in magnificent Baroque style after 1735 fire; palace and museum collections. Goethe and Friedrich Schiller first met in Rudolstadt in 1788; Schiller met Charlotte von Lengefeld, later his wife, here. Historic old town, Schiller House, churches, Thüringer Bauernhäuser open-air folk museum in Heinrich-Heine-Park. Map centre 50.7209,11.3400 zoom 17, historic centre with palace hill. Hero photo Rudolstadt Schloss 1.JPG by Zairon, Wikimedia Commons, CC0 1.0; license verified.",
+      "created_from": "SEO_SEQUENCE.md Rudolstadt city landing page; seven-language implementation"
+    },
+    {
       "id": "de-saalfeld-saale",
       "name": "Saalfeld/Saale",
       "country_code": "DE",
@@ -78901,5 +78953,5 @@
       "created_from": "SEO_SEQUENCE.md item 2154; seven-language city landing page"
     }
   ],
-  "version": 1521
+  "version": 1522
 }
