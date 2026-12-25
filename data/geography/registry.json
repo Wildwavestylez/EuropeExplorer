@@ -1,7 +1,7 @@
 {
-  "registry_version": 1568,
+  "registry_version": 1569,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T23:16:00+01:00",
+  "updated_at": "2026-12-25T23:33:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82959,7 +82959,69 @@
       ],
       "editorial_notes": "Historische Stadt Burg bei Magdeburg, schriftlich erwähnt 948 als Burgward-Zentrum. Bedeutende Elemente: Berliner Torturm (erhaltene Brandenburgische Stadttor), Nicolaikirche romanisch, Kirche Unser Lieben Frauen gotisch, historisches Rathaus, Rolandfigur am Rolandplatz (ca. 5,6 m, 12 t), Burger Landrecht/jus Burgense, Textil- und Getreidehandel, historische Parks und Gärten. Keine Inhalte zu anderen Städten als eigenständige Landingpage-Themen. Repräsentativer Map-Fokus Altstadt 52.2718, 11.8558, Zoom 16.",
       "created_from": "city_landing_page_agent"
+    },
+    {
+      "id": "de-genthin",
+      "name": "Genthin",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/genthin",
+      "source_file": "seo-pages/places/germany/genthin.js",
+      "coordinates": {
+        "lat": 52.405,
+        "lon": 12.157
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Genthin",
+        "de": "Genthin",
+        "en": "Genthin",
+        "es": "Genthin",
+        "fr": "Genthin",
+        "it": "Genthin",
+        "nl": "Genthin"
+      },
+      "aliases": [
+        "Genthin",
+        "Genthin, Jerichower Land",
+        "Genthin, Sachsen-Anhalt",
+        "Genthin, Germany"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wasserturm%20am%20Bahnhof%20Genthin.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Wasserturm_am_Bahnhof_Genthin.jpg",
+        "author": "Olaf Meister",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25",
+      "version": 1,
+      "description": "Genthin, historische Kanalstadt im Jerichower Land in Sachsen-Anhalt mit achteckigem Wasserturm und industrieller Waschmitteltradition.",
+      "sources": [
+        "https://www.stadt-genthin.de/seite/44370/stadtgeschichte",
+        "https://www.lkjl.de/de/ausflugsdetails/genthin.html",
+        "https://www.stadt-genthin.de/verzeichnis/visitenkarte.php?mandat=111413",
+        "https://commons.wikimedia.org/wiki/File:Wasserturm_am_Bahnhof_Genthin.jpg"
+      ],
+      "editorial_notes": "Eigenständige Stadt im Jerichower Land, erste schriftliche Erwähnung 1171; Marktrecht und Stadtstatus im 15. Jahrhundert. Lage zwischen Elbe, Havel und Fläming, historisch geprägt durch Plauer Kanal und heutigen Elbe-Havel-Kanal, später Eisenbahn. Bedeutende lokale Identität: Waschmittelproduktion 1921–2009, Marken Persil und Spee; Waschmittelmuseum und Persiluhr am Marktplatz. Wahrzeichen ist der 48 m hohe achteckige Wasserturm von 1934/35. Stadtzentrum mit St. Trinitatis, St. Marien, Rathaus und Marktplatz. Repräsentativer Map-Fokus Altstadt/Marktplatz 52.4050,12.1570, Zoom 16. Kein eigenständiger redaktioneller Inhalt o jiných městech.",
+      "created_from": "city_landing_page_agent"
     }
   ],
-  "version": 1534
+  "version": 1535
 }
