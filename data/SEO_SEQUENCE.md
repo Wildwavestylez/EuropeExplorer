@@ -2210,7 +2210,7 @@ První společně potvrzené destinace v pořadí výroby:
 2197. Bernau bei Berlin – významné město Landkreis Barnim s dochovaným středověkým opevněním, historickým centrem a polohou na okraji Berlína — HOTOVO
 2198. Lübben (Spreewald) – Kreisstadt Landkreis Dahme-Spreewald, historické město v biosférické rezervaci Spreewald s vodními kanály, tradičními čluny a lužickou kulturou — HOTOVO
 2199. Königs Wusterhausen – významné město Landkreis Dahme-Spreewald s barokním zámkem, rozhlasovou historií a jezerní krajinou jihovýchodně od Berlína — HOTOVO
-2200. Herzberg (Elster) – Kreisstadt Landkreis Elbe-Elster, historické město na řece Schwarze Elster s kostely, starým centrem a venkovskou krajinou jižního Braniborska
+2200. Herzberg (Elster) – Kreisstadt Landkreis Elbe-Elster, historické město na řece Schwarze Elster s kostely, starým centrem a venkovskou krajinou jižního Braniborska — HOTOVO
 2201. Finsterwalde – významné město Landkreis Elbe-Elster s historickým centrem, hudební tradicí a kulturním dědictvím Dolní Lužice
 2202. Rathenow – Kreisstadt Landkreis Havelland, historické město na Havole známé optickou tradicí, muzei a říční krajinou Havellandu
 2203. Falkensee – významné město Landkreis Havelland na západním okraji Berlína s parky, místní historií a příměstskou atmosférou
