@@ -100,7 +100,7 @@ function validateHtml(html, destination, lang, route) {
         errors.push('Local Nearest 8 shard has an invalid localized list (maximum 8): ' + destination.id + ' [' + lang + ']')
       }
     } else {
-      errors.push('Local Nearest 8 shard missing: ' + destination.id)
+      errors.push('Local Nearest 8 shard missing; local relation regeneration required: ' + destination.id)
     }
   } else if (destination.discovery_scope === 'global' || !destination.discovery_scope) {
     // Local-cluster pages intentionally render their local discovery cards only;
@@ -123,7 +123,7 @@ function validateHtml(html, destination, lang, route) {
         errors.push('Global Nearest 8 shard must contain exactly 8 localized links: ' + destination.id + ' [' + lang + ']')
       }
     } else {
-      errors.push('Global Nearest 8 shard missing: ' + destination.id)
+      errors.push('Global Nearest 8 shard missing; full relation regeneration required: ' + destination.id)
     }
   }
   return errors
