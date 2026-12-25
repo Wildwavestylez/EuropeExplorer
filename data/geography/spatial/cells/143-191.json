@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-wittenberge",
+      "name": "Wittenberge",
+      "route": "/places/germany/wittenberge",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53,
+        "lon": 11.75
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittenberge",
+        "de": "Wittenberge",
+        "en": "Wittenberge",
+        "es": "Wittenberge",
+        "fr": "Wittenberge",
+        "it": "Wittenberge",
+        "nl": "Wittenberge"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
