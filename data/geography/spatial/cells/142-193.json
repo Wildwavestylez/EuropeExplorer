@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-hennigsdorf",
+      "name": "Hennigsdorf",
+      "route": "/places/germany/hennigsdorf",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.6365,
+        "lon": 13.2078
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hennigsdorf",
+        "de": "Hennigsdorf",
+        "en": "Hennigsdorf",
+        "es": "Hennigsdorf",
+        "fr": "Hennigsdorf",
+        "it": "Hennigsdorf",
+        "nl": "Hennigsdorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-koenigs-wusterhausen",
       "name": "Königs Wusterhausen",
       "route": "/places/germany/koenigs-wusterhausen",
