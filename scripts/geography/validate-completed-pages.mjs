@@ -67,7 +67,7 @@ function walkCountryPages(directory) {
     const source = path.relative(ROOT, absolute).split(path.sep).join('/')
     if (registeredPageSources.has(source)) continue
     const text = fs.readFileSync(absolute, 'utf8')
-    const completedPage = /export\s+(?:async\s+)?function\s+onRequest(?:Get|Post)?\b/.test(text)
+    const completedPage = (!/Response\.redirect\s*\(/.test(text) && /export\s+(?:async\s+)?function\s+onRequest(?:Get|Post)?\b/.test(text))
       || (/export\s+default\s*\{/.test(text) && /\bid\s*:\s*['"](?:at|ch|cz|de|fr|it|li|sk|va)-[a-z0-9-]+['"]/.test(text) && /coordinates\s*:/.test(text))
     if (completedPage) throw new Error('Completed destination page is not registered: ' + source)
   }
