@@ -805,6 +805,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/koenigslutter-am-elm.js', slug: '/places/germany/koenigslutter-am-elm', name: 'Königslutter am Elm', lat: '52.2517', lon: '10.8168', mapLat: '52.2517', mapLon: '10.8168', entityType: 'City', storyMinLength: 700, storyMaxLength: 1200 },
   { file: 'germany/waltershausen.js', slug: '/places/germany/waltershausen', name: 'Waltershausen', lat: '50.8960', lon: '10.5502', mapLat: '50.8960', mapLon: '10.5502', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/wittmund.js', slug: '/places/germany/wittmund', name: 'Wittmund', lat: '53.5753', lon: '7.7786', mapLat: '53.5753', mapLon: '7.7786', entityType: 'City', storyMinLength: 600, storyMaxLength: 800 },
+  { file: 'germany/wittenberge.js', slug: '/places/germany/wittenberge', name: 'Wittenberge', lat: '53.0000', lon: '11.7500', mapLat: '52.9947', mapLon: '11.7515', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
