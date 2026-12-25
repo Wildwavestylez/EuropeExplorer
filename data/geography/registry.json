@@ -1,7 +1,7 @@
 {
-  "registry_version": 1558,
+  "registry_version": 1559,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T18:39:00+01:00",
+  "updated_at": "2026-12-25T19:00:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82224,6 +82224,63 @@
         "https://commons.wikimedia.org/wiki/File:Niederlausitz_08-13_img15_Guben_Stadthaus.jpg"
       ],
       "editorial_notes": "Guben, významné město Landkreis Spree-Neiße v Braniborsku, leží na Lužické Nise a tvoří německo-polskou dvojměstskou Eurostadt s polským Gubinem. První zmínka o Gubenu jako solném obchodním místě pochází z roku 1211; městská práva získal 1235. Středověké město prosperovalo z vinařství, ovocnářství, soukenictví a obchodu. V 19. století se rozvinul textilní a kloboučnický průmysl; Guben proslul výrobou vlněných plstěných klobouků a později chemických vláken. Po druhé světové válce byla historická část na polské straně hranice v Gubinu, zatímco německá Guben prošla průmyslovou přeměnou a obnovou centra. Reprezentativní mapový bod 51.9517,14.7158, zoom 16, oblast Neissebrücke/Stadthaus. Hero fotografie: Niederlausitz 08-13 img15 Guben Stadthaus.jpg, Wikimedia Commons; ověřit autora a licenci přes stránku souboru. Zdroje: Stadt Guben, touristinformation-guben.de, Guben-Gubin Eurostadt, Wikimedia Commons."
+    },
+    {
+      "id": "de-luckenwalde",
+      "name": "Luckenwalde",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/luckenwalde",
+      "source_file": "seo-pages/places/germany/luckenwalde.js",
+      "coordinates": {
+        "lat": 52.0892,
+        "lon": 13.173
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Luckenwalde",
+        "de": "Luckenwalde",
+        "en": "Luckenwalde",
+        "es": "Luckenwalde",
+        "fr": "Luckenwalde",
+        "it": "Luckenwalde",
+        "nl": "Luckenwalde"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Luckenwalde_Rathaus.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Luckenwalde_Rathaus.jpg",
+        "author": "Radler59",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25",
+      "version": 1,
+      "description": "Kreisstadt Teltow-Fläming in Brandenburg mit mittelalterlichem Marktturm, historischem Marktplatz, Textilgeschichte und Architektur der Moderne.",
+      "sources": [
+        "https://www.luckenwalde.de/Stadt/Entdecken-und-er-leben/Geschichte/",
+        "https://www.luckenwalde.de/Stadt/Tourismus/Interessant-Sehenswert",
+        "https://www.luckenwalde.de/Stadt/Kultur/Museen/HeimatMuseum/",
+        "https://commons.wikimedia.org/wiki/File:Luckenwalde_Rathaus.jpg"
+      ],
+      "editorial_notes": "Historischer Marktturm und Marktplatz als charakteristische Stadtansicht; die Industrie- und Architekturgeschichte Mendelsohns verleiht Luckenwalde eine besondere moderne Dimension.",
+      "source_notes": "Stadt Luckenwalde official history and tourism; Wikimedia Commons image metadata and CC BY-SA 4.0 licensing.",
+      "created_from": "city-landing-page-agent"
     }
   ],
   "version": 1532
