@@ -11,8 +11,6 @@ const ids = [
   'at-retz',
   'at-waidhofen-an-der-thaya',
   'cz-dacice',
-  'cz-hrad-bitov',
-  'cz-hrad-vranov-nad-dyji',
   'cz-moravske-budejovice',
   'cz-slavonice'
 ]
