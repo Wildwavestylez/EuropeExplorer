@@ -23,7 +23,7 @@ export function localClusterDiscoveryHtml(lang,id){
  else{
   const parent=registry.destinations.find(d=>d.id===current.parent_id&&eligible(d)&&d.supported_languages.includes(lang));
   if(!parent)return "";
-  items=[parent,...members.filter(d=>d.parent_id===parent.id&&d.id!==current.id&&d.supported_languages.includes(lang))];
+  items=[parent,current,...members.filter(d=>d.parent_id===parent.id&&d.id!==current.id&&d.supported_languages.includes(lang))];
  }
  items=items.filter(d=>d.supported_languages.includes(lang));
  if(!items.length)return "";
