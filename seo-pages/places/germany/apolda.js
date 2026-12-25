@@ -1,3 +1,5 @@
+import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
+import { getDestinationRelations } from '../../../functions/_lib/relations-loader.js'
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/apolda'
 const DESTINATION_ID='de-apolda'
