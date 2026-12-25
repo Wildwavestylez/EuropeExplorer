@@ -1,5 +1,5 @@
 {
-  "registry_version": 1554,
+  "registry_version": 1555,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81957,6 +81957,54 @@
         "https://commons.wikimedia.org/wiki/File:Bad_Belzig_asv2022-07_img17_Burg_Eisenhardt.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace Bad Belzig v okrese Potsdam-Mittelmark, Braniborsko, jihozápadně od Berlína a v centru Naturpark Hoher Fläming. Charakteristická dominanta Burg Eisenhardt; 24 m vysoký Bergfried/Butterturm s výhledem, místní muzeum v Torhaus, historické centrum a Stadtkirche St. Marien. Bad Belzig je Thermalsoleheilbad a výchozí bod pěších a cyklistických tras. Reprezentativní bod historického centra/hraďní oblasti 52.1369,12.5870; mapa zoom 16. Hero foto Burg Eisenhardt, Bad Belzig asv2022-07 img17; autor A.Savin, Wikimedia Commons, Free Art License (Licence Art Libre). Ověřeno přes oficiální městský portál belzig.com, Naturpark Hoher Fläming a Berlin.de tourism."
+    },
+    {
+      "id": "de-teltow",
+      "name": "Teltow",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/teltow",
+      "source_file": "seo-pages/places/germany/teltow.js",
+      "coordinates": {
+        "lat": 52.4026,
+        "lon": 13.264
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Teltow",
+        "de": "Teltow",
+        "en": "Teltow",
+        "es": "Teltow",
+        "fr": "Teltow",
+        "it": "Teltow",
+        "nl": "Teltow"
+      },
+      "aliases": [
+        "Teltow",
+        "Teltow, Brandenburg",
+        "Teltow, Potsdam-Mittelmark",
+        "Teltow, Germany"
+      ],
+      "sources": [
+        "https://www.teltow.de/",
+        "https://commons.wikimedia.org/wiki/File:%22Rath_Haus%22,_Altes_Rathaus_in_Teltow_(2026).jpg"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace v Landkreis Potsdam-Mittelmark, Brandenburg, jihozápadně od Berlína. Historické centrum s Marktplatz, St.-Andreas-Kirche, starou radnicí (Rath Haus), Bäckerstraße a Teltowkanalem. Město má středověké kořeny a současně je součástí berlínské aglomerace. Reprezentativní bod staré radnice/Marktplatz: 52.4026,13.2640, zoom 17. Hero photo „Rath Haus“, Altes Rathaus in Teltow (2026).jpg, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroj: Stadt Teltow a Wikimedia Commons."
     }
   ],
   "version": 1531
