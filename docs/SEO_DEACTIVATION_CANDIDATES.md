@@ -162,3 +162,7 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Semmering
 - Semmeringská železnice
 - Reichenau an der Rax
+- Raxalpe
+- Vorau
+- Birkfeld
+- Mariazell
