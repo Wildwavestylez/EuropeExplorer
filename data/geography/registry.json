@@ -1,7 +1,7 @@
 {
-  "registry_version": 1559,
+  "registry_version": 1560,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T19:00:00+01:00",
+  "updated_at": "2026-12-25T19:40:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82305,6 +82305,56 @@
       "source_file": "seo-pages/places/germany/juterbog.js",
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-prenzlau",
+      "name": "Prenzlau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/prenzlau",
+      "source_file": "seo-pages/places/germany/prenzlau.js",
+      "coordinates": {
+        "lat": 53.3135,
+        "lon": 13.8566
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prenzlau",
+        "de": "Prenzlau",
+        "en": "Prenzlau",
+        "es": "Prenzlau",
+        "fr": "Prenzlau",
+        "it": "Prenzlau",
+        "nl": "Prenzlau"
+      },
+      "aliases": [
+        "Prenzlau",
+        "Prenzlau, Brandenburg",
+        "Prenzlau, Uckermark",
+        "Kreisstadt Prenzlau"
+      ],
+      "sources": [
+        "https://www.prenzlau-tourismus.de/prenzlau/geschichte/",
+        "https://www.prenzlau-tourismus.de/prenzlau/sehenswuerdigkeiten/",
+        "https://www.prenzlau.eu/cms/detail.php/land_bb_boa_01.c.386557.de",
+        "https://commons.wikimedia.org/wiki/File:Marienkirche_Prenzlau.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Uckermark am Nordufer des Unteruckersees, historischer Stadtkern und wichtige Stadt der nordöstlichen Mark Brandenburg. St. Marien als Wahrzeichen, Backsteingotik des 13./14. Jh.; 1250 Hauptpfarrkirche, Bau bis ca. 1340, 1945 ausgebrannt, Wiederaufbau. Dominikanerkloster mit Kulturhistorischem Museum. Stadtbefestigung ab 1287, ursprünglich ca. 2,6 km, vier Tore, Türme und 66 Wiekhäuser; erhaltene Türme u.a. Mitteltorturm, Hexenturm, Steintorturm. Prenzlau liegt unmittelbar am Unteruckersee mit Seepark und Uferpromenade. Representativer Punkt historisches Zentrum/Marienkirche 53.3135,13.8566, map zoom 16. Hero photo Marienkirche Prenzlau.jpg, Clemensfranz, Wikimedia Commons, CC BY-SA 4.0. Quellen siehe oben."
     }
   ],
   "version": 1532
