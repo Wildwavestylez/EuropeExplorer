@@ -1,7 +1,7 @@
 {
-  "registry_version": 1564,
+  "registry_version": 1565,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T21:34:00+01:00",
+  "updated_at": "2026-12-25T22:25:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82729,6 +82729,67 @@
         "height": 733
       },
       "created_from": "SEO_SEQUENCE.md item 2172; seven-language city landing page"
+    },
+    {
+      "id": "de-bitterfeld-wolfen",
+      "name": "Bitterfeld-Wolfen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bitterfeld-wolfen",
+      "source_file": "seo-pages/places/germany/bitterfeld-wolfen.js",
+      "coordinates": {
+        "lat": 51.6236,
+        "lon": 12.33
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bitterfeld-Wolfen",
+        "de": "Bitterfeld-Wolfen",
+        "en": "Bitterfeld-Wolfen",
+        "es": "Bitterfeld-Wolfen",
+        "fr": "Bitterfeld-Wolfen",
+        "it": "Bitterfeld-Wolfen",
+        "nl": "Bitterfeld-Wolfen"
+      },
+      "aliases": [
+        "Bitterfeld-Wolfen",
+        "Bitterfeld",
+        "Wolfen",
+        "Bitterfeld-Wolfen, Sachsen-Anhalt",
+        "Bitterfeld-Wolfen, Germany"
+      ],
+      "sources": [
+        "https://www.bitterfeld-wolfen.de/de/wisl_s-cms/_redaktionell/6/Geschichte_history_/1583/Stadtgeschichte_Bitterfeld_Wolfen.html",
+        "https://www.bitterfeld-wolfen.de/en/BTF800/",
+        "https://www.anhalt-dessau-wittenberg.de/en/staedte-sehenswuerdigkeiten-landschaften/bitterfeld-wolfen",
+        "https://commons.wikimedia.org/wiki/File:Bitterfeld-Wolfen_Goitzschesee_asv2023-06_img2.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace, významné město Landkreis Anhalt-Bitterfeld v Sasku-Anhaltsku. Bitterfeld-Wolfen vznikl 1. 7. 2007 spojením Bitterfeldu, Wolfenu, Greppinu, Holzweißigu a Thalheimu; Bobbau se připojilo 2009. Historie regionu spojená s hnědouhelnou těžbou a chemickým průmyslem, Wolfen s filmovou a fotografickou továrnou Agfa a později ORWO. Goitzsche vznikla zatopením bývalého povrchového dolu a dnes má promenádu, přístav, marinu a pláže. Bitterfelder Bogen je výrazná architektonická dominanta; centrum Bitterfeldu s historickými místy a městskými čtvrtěmi. Reprezentativní bod 51.6236,12.3300 u radnice ve Wolfenu, zoom 15; foto Goitzschesee. Zdroje: oficiální Stadt Bitterfeld-Wolfen, WelterbeRegion Anhalt-Dessau-Wittenberg, Wikimedia Commons.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitterfeld-Wolfen%20Goitzschesee%20asv2023-06%20img2.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Bitterfeld-Wolfen_Goitzschesee_asv2023-06_img2.jpg",
+        "author": "A.Savin",
+        "license": "Free Art License",
+        "licenseUrl": "https://artlibre.org/licence/lal/en/",
+        "width": 7863,
+        "height": 4423
+      },
+      "created_from": "SEO_SEQUENCE.md item 2173; seven-language city landing page"
     }
   ],
   "version": 1533
