@@ -3168,66 +3168,54 @@ První společně potvrzené destinace v pořadí výroby:
 
 3105. Ελλάδα (Řecko)
 
-Attika
 3106. Athény
 3107. Pireus
 
-Střední Makedonie
 3108. Soluň
 3109. Katerini
 3110. Polygyros
 
-Východní Makedonie a Thrákie
 3111. Kavala
 3112. Alexandroupoli
 3113. Xanthi
 
-Západní Makedonie
 3114. Kastoria
 3115. Florina
 
-Epirus
 3116. Ioannina
 3117. Parga
 3118. Preveza
 
-Thessálie
 3119. Volos
 3120. Larisa
 3121. Kalambaka
 3122. Skiathos
 
-Jónské ostrovy
 3123. Korfu
 3124. Lefkada
 3125. Argostoli
 3126. Zakynthos
 
-Západní Řecko
 3127. Patras
 3128. Nafpaktos
 3129. Olympia
 
-Střední Řecko
 3130. Delphi
 3131. Arachova
 3132. Chalkida
 3133. Karpenisi
 3134. Théby (Thiva)
 
-Peloponés
 3135. Nafplio
 3136. Kalamata
 3137. Sparta
 3138. Monemvasia
 3139. Pylos
 
-Severní Egejské ostrovy
 3140. Mytilene
 3141. Chios
 3142. Samos
 
-Jižní Egejské ostrovy
 3143. Rhodos
 3144. Kos
 3145. Santorini
@@ -3236,7 +3224,6 @@ Jižní Egejské ostrovy
 3148. Paros
 3149. Syros
 
-Kréta
 3150. Heraklion
 3151. Chania
 3152. Rethymno
