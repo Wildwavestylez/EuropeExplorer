@@ -172,3 +172,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Traisen
 - Traismauer
 - Mautern an der Donau
+- Pöchlarn
+- Maria Taferl
+- Spitz an der Donau
