@@ -1,7 +1,7 @@
 {
-  "registry_version": 1557,
+  "registry_version": 1558,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T17:24:28.603Z",
+  "updated_at": "2026-12-25T18:39:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82172,6 +82172,58 @@
       "created_at": "2026-12-25",
       "updated_at": "2026-12-25",
       "version": 1
+    },
+    {
+      "id": "de-guben",
+      "name": "Guben",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/guben",
+      "source_file": "seo-pages/places/germany/guben.js",
+      "coordinates": {
+        "lat": 51.9517,
+        "lon": 14.7158
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Guben",
+        "de": "Guben",
+        "en": "Guben",
+        "es": "Guben",
+        "fr": "Guben",
+        "it": "Guben",
+        "nl": "Guben"
+      },
+      "aliases": [
+        "Guben",
+        "Guben-Gubin",
+        "Eurostadt Guben",
+        "Guben Brandenburg",
+        "Guben Spree-Neiße",
+        "Guben Germany"
+      ],
+      "sources": [
+        "https://www.guben.de/images/downloads/FreizeitTourismus/MuT/Broschuere_Guben-Gubin_DoppelstadtAn%20DerNeisse.pdf",
+        "https://touristinformation-guben.de/en/discover/sights-in-guben.html",
+        "https://guben-gubin.eu/en/discover-guben-gubin/about-guben",
+        "https://commons.wikimedia.org/wiki/File:Niederlausitz_08-13_img15_Guben_Stadthaus.jpg"
+      ],
+      "editorial_notes": "Guben, významné město Landkreis Spree-Neiße v Braniborsku, leží na Lužické Nise a tvoří německo-polskou dvojměstskou Eurostadt s polským Gubinem. První zmínka o Gubenu jako solném obchodním místě pochází z roku 1211; městská práva získal 1235. Středověké město prosperovalo z vinařství, ovocnářství, soukenictví a obchodu. V 19. století se rozvinul textilní a kloboučnický průmysl; Guben proslul výrobou vlněných plstěných klobouků a později chemických vláken. Po druhé světové válce byla historická část na polské straně hranice v Gubinu, zatímco německá Guben prošla průmyslovou přeměnou a obnovou centra. Reprezentativní mapový bod 51.9517,14.7158, zoom 16, oblast Neissebrücke/Stadthaus. Hero fotografie: Niederlausitz 08-13 img15 Guben Stadthaus.jpg, Wikimedia Commons; ověřit autora a licenci přes stránku souboru. Zdroje: Stadt Guben, touristinformation-guben.de, Guben-Gubin Eurostadt, Wikimedia Commons."
     }
   ],
   "version": 1532
