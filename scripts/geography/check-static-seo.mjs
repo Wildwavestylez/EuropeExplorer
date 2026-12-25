@@ -98,7 +98,7 @@ if (!fs.existsSync(mapManifestPath)) throw new Error('SEO map export manifest mi
 const mapManifest = JSON.parse(fs.readFileSync(mapManifestPath, 'utf8'))
 const mapIds = new Set()
 for (const cell of mapManifest.cells || []) {
-  const cellPath = path.join(ROOT, 'public/data/seo-map', cell.file.replace(/^\\/data\\/seo-map\\//, ''))
+  const cellPath = path.join(ROOT, 'public/data/seo-map', cell.file.replace('/data/seo-map/', ''))
   if (!fs.existsSync(cellPath)) throw new Error('SEO map cell missing: ' + cell.file)
   for (const item of JSON.parse(fs.readFileSync(cellPath, 'utf8')).destinations || []) mapIds.add(item.id)
 }
