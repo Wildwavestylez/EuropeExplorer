@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-burg-bei-magdeburg",
+      "name": "Burg bei Magdeburg",
+      "localized_names": {
+        "cs": "Burg bei Magdeburg",
+        "de": "Burg bei Magdeburg",
+        "en": "Burg bei Magdeburg",
+        "es": "Burg bei Magdeburg",
+        "fr": "Burg bei Magdeburg",
+        "it": "Burg bei Magdeburg",
+        "nl": "Burg bei Magdeburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.2718,
+        "lon": 11.8558
+      },
+      "route": "/places/germany/burg-bei-magdeburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-gardelegen",
       "name": "Gardelegen",
       "localized_names": {
