@@ -1,5 +1,5 @@
 {
-  "registry_version": 1555,
+  "registry_version": 1556,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -82005,6 +82005,56 @@
         "https://commons.wikimedia.org/wiki/File:%22Rath_Haus%22,_Altes_Rathaus_in_Teltow_(2026).jpg"
       ],
       "editorial_notes": "Samostatná historická městská destinace v Landkreis Potsdam-Mittelmark, Brandenburg, jihozápadně od Berlína. Historické centrum s Marktplatz, St.-Andreas-Kirche, starou radnicí (Rath Haus), Bäckerstraße a Teltowkanalem. Město má středověké kořeny a současně je součástí berlínské aglomerace. Reprezentativní bod staré radnice/Marktplatz: 52.4026,13.2640, zoom 17. Hero photo „Rath Haus“, Altes Rathaus in Teltow (2026).jpg, JoachimKohler-HB, Wikimedia Commons, CC BY-SA 4.0. Zdroj: Stadt Teltow a Wikimedia Commons."
+    },
+    {
+      "id": "de-perleberg",
+      "name": "Perleberg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/perleberg",
+      "source_file": "seo-pages/places/germany/perleberg.js",
+      "coordinates": {
+        "lat": 53.0774,
+        "lon": 11.8628
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Perleberg",
+        "de": "Perleberg",
+        "en": "Perleberg",
+        "es": "Perleberg",
+        "fr": "Perleberg",
+        "it": "Perleberg",
+        "nl": "Perleberg"
+      },
+      "aliases": [
+        "Perleberg",
+        "Perleberg, Brandenburg",
+        "Perleberg, Prignitz",
+        "Perleberg, Germany"
+      ],
+      "sources": [
+        "https://www.brandenburg-tourism.com/poi/prignitz/historic-monuments-and-sites/perleberg-town-hall/",
+        "https://mil.brandenburg.de/mil/de/staedtebaufoerderung/perleberg/",
+        "https://ag-historische-stadtkerne.de/historische-stadtkerne/perleberg/",
+        "https://commons.wikimedia.org/wiki/File:Rathaus_Perleberg_Ostseite_2011.jpg"
+      ],
+      "editorial_notes": "Kreisstadt Landkreis Prignitz, Brandenburg. Historisches Hansestadtzentrum am Großen Markt mit steinernem Roland (seit 1546), Rathaus in neugotischer Gestalt 1839/40 nach Friedrich August Stüler, gotischer St.-Jacobi-Kirche und Fachwerkstraßen. Perleberg wurde 1239 bereits als Stadt erwähnt; Hansemitglied und von 1359 bis 1447 Vertretung kleinerer Prignitz-Städte auf Hansetagen. Stepenitz teilt sich und umfließt die Altstadt. Repräsentativer Punkt Großer Markt: 53.0774, 11.8628, Zoom 17. Hero photo Rathaus Perleberg Ostseite 2011.jpg, Clemensfranz, Wikimedia Commons, CC BY-SA 4.0. Quellen: Brandenburg Tourism, Brandenburg Landesministerium, Arbeitsgemeinschaft Historische Stadtkerne, Wikimedia Commons."
     }
   ],
   "version": 1531
