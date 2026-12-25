@@ -292,6 +292,38 @@ jobs:
         run: git diff --exit-code -- data/geography/relations.json data/geography/relations-data.js data/geography/relations functions/_lib/relations-loader.js
 
 
+  editorial_audit:
+    name: Non-blocking legacy editorial/content test report
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install --before=2026-12-10T00:00:00Z; fi
+      - name: Run full legacy editorial/content suite and retain report
+        run: |
+          set +e
+          npm run test:geography > editorial-audit.log 2>&1
+          result=$?
+          echo "Full editorial/content suite exit code: $result (non-blocking report; deploy gate is the focused geography audit)." >> editorial-audit.log
+          cat editorial-audit.log
+          exit $result
+      - name: Upload editorial/content audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-content-audit-report
+          path: editorial-audit.log
+          if-no-files-found: warn
+          retention-days: 30
+
   deploy:
     name: Deploy production to Cloudflare Pages
     runs-on: ubuntu-latest
