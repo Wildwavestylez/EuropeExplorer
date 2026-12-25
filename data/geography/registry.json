@@ -1,7 +1,7 @@
 {
-  "registry_version": 1569,
+  "registry_version": 1570,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T23:33:00+01:00",
+  "updated_at": "2026-12-25T23:49:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -83020,6 +83020,48 @@
         "https://commons.wikimedia.org/wiki/File:Wasserturm_am_Bahnhof_Genthin.jpg"
       ],
       "editorial_notes": "Eigenständige Stadt im Jerichower Land, erste schriftliche Erwähnung 1171; Marktrecht und Stadtstatus im 15. Jahrhundert. Lage zwischen Elbe, Havel und Fläming, historisch geprägt durch Plauer Kanal und heutigen Elbe-Havel-Kanal, später Eisenbahn. Bedeutende lokale Identität: Waschmittelproduktion 1921–2009, Marken Persil und Spee; Waschmittelmuseum und Persiluhr am Marktplatz. Wahrzeichen ist der 48 m hohe achteckige Wasserturm von 1934/35. Stadtzentrum mit St. Trinitatis, St. Marien, Rathaus und Marktplatz. Repräsentativer Map-Fokus Altstadt/Marktplatz 52.4050,12.1570, Zoom 16. Kein eigenständiger redaktioneller Inhalt o jiných městech.",
+      "created_from": "city_landing_page_agent"
+    },
+    {
+      "id": "de-halberstadt",
+      "name": "Halberstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/halberstadt",
+      "source_file": "seo-pages/places/germany/halberstadt.js",
+      "coordinates": {
+        "lat": 51.8955,
+        "lon": 11.0477
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Halberstadt",
+        "de": "Halberstadt",
+        "en": "Halberstadt",
+        "es": "Halberstadt",
+        "fr": "Halberstadt",
+        "it": "Halberstadt",
+        "nl": "Halberstadt"
+      },
+      "aliases": [
+        "Halberstadt"
+      ],
+      "editorial_notes": "Historische Bischofsstadt am Nordrand des Harzes. Dom St. Stephanus und St. Sixtus mit mittelalterlichem Domschatz, romanische Liebfrauenkirche, St.-Martini-Kirche, Fachwerkaltstadt und jüdisches Viertel. Historische Eckdaten: Bischofssitz ab 804, Markt-, Münz- und Zollrecht 989; Domneubau ab 1236. Repräsentativer Map-Fokus Domplatz/Altstadt 51.8955, 11.0477, Zoom 16. Kein Landingpage-Text zu anderen Städten.",
       "created_from": "city_landing_page_agent"
     }
   ],
