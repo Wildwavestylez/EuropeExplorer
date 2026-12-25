@@ -1,5 +1,5 @@
 {
-  "registry_version": 1528,
+  "registry_version": 1529,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79420,6 +79420,55 @@
         "https://commons.wikimedia.org/wiki/File:Bauhausgeb%C3%A4ude,_Dessau.jpg"
       ],
       "editorial_notes": "Samostatné město (kreisfreie Stadt) v Sasku-Anhaltsku, vzniklé sloučením Dessau a Roßlau v roce 2007. Významné kulturní centrum Bauhausu: škola zde působila 1925–1932, Bauhausgebäude a Meisterhäuser jsou UNESCO; město má více než 300 Bauhaus staveb. Zahradní říše Dessau-Wörlitz, historické zámky Georgium, Luisium a Mosigkau a biosférická rezervace Střední Labe doplňují moderní architekturu. Mapový bod 51.8317,12.2426 zoom 16, centrum a Bauhaus. Hero photo Bauhausgebäude, Dessau.jpg by Martavictor, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Visit Dessau, UNESCO, Wikimedia Commons."
+    },
+    {
+      "id": "de-weimar",
+      "name": "Weimar",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/weimar",
+      "source_file": "seo-pages/places/germany/weimar.js",
+      "coordinates": {
+        "lat": 50.9795,
+        "lon": 11.329
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weimar",
+        "de": "Weimar",
+        "en": "Weimar",
+        "es": "Weimar",
+        "fr": "Weimar",
+        "it": "Weimar",
+        "nl": "Weimar"
+      },
+      "aliases": [
+        "Weimar",
+        "Weimar Thüringen",
+        "Weimar Germany",
+        "Kulturstadt Weimar"
+      ],
+      "sources": [
+        "https://www.weimar.de/en/",
+        "https://www.unesco.org/en",
+        "https://commons.wikimedia.org/wiki/File:Weimar_Marktplatz_mit_Rathaus.jpg"
+      ],
+      "editorial_notes": "Samostatná historická a kulturní městská destinace v Durynsku. Mapový bod 50.9795,11.3290 vychází z existující landing page a centra na Marktplatz. Město je spojeno s Goethe a Schillerem, německou klasikou, Bauhausem a UNESCO památkami; má vlastní sedmijazyčnou landing page."
     }
   ],
   "version": 1527
