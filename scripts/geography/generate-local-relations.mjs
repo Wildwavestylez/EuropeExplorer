@@ -102,6 +102,18 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
   }
  }
  const output=buildLocalLandmarkRelations(registry);
+ for (const destination of registry.destinations.filter(d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status)&&d.discovery_scope==="local_cluster"&&d.local_discovery_mode==="nearest_eight")) {
+  const locales=output.relations[destination.id];
+  if (!locales) throw Error("Missing local nearest-eight shard for " + destination.id);
+  for (const locale of destination.supported_languages) {
+   const links=locales[locale];
+   if (!Array.isArray(links)||links.length>8||new Set(links.map(link=>link.id)).size!==links.length) throw Error("Invalid local nearest-eight list for " + destination.id + " [" + locale + "]");
+   for (const link of links) {
+    const target=registry.destinations.find(item=>item.id===link.id);
+    if (!target||target.parent_id!==destination.parent_id||target.local_discovery_group!==destination.local_discovery_group||target.discovery_scope!=="local_cluster") throw Error("Local relation crosses cluster boundary: " + destination.id + " -> " + link.id);
+   }
+  }
+ }
  writeLocalRelationShards(output);
  writeLocalRelationLoader(output);
  console.log("Generated isolated local landmark nearest-eight shards: "+output.destination_count+" pages; sources: "+Object.keys(output.relations).sort().join(", ")+"; global relations and spatial/source indexes were not read or modified.");
