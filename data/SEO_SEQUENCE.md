@@ -2142,14 +2142,14 @@ První společně potvrzené destinace v pořadí výroby:
 2131. Leinefelde-Worbis – významné město Landkreis Eichsfeld, dvojměstí s historickými částmi Worbis a Leinefelde, regionálními službami a krajinou severozápadního Durynska — HOTOVO
 2132. Nordhausen – Kreisstadt Landkreis Nordhausen, historické město na jižním okraji Harzu s dómem, muzei, starým centrem a tradicí výroby alkoholu — HOTOVO
 2133. Bleicherode – významné město Landkreis Nordhausen s historickým centrem, hornickou tradicí a polohou v krajině jižního Harzu — HOTOVO
-2134. Bad Salzungen – Kreisstadt Wartburgkreis, historické lázeňské město u Werra s solnými prameny, promenádou a kulturními památkami
-2135. Eisenach – významné město Wartburgkreis s hradem Wartburg UNESCO, dědictvím Martina Luthera, Johannem Sebastianem Bachem a historickým centrem
+2134. Bad Salzungen – Kreisstadt Wartburgkreis, historické lázeňské město u Werra s solnými prameny, promenádou a kulturními památkami — HOTOVO
+2135. Eisenach – významné město Wartburgkreis s hradem Wartburg UNESCO, dědictvím Martina Luthera, Johannem Sebastianem Bachem a historickým centrem — HOTOVO
 2136. Mühlhausen/Thüringen – Kreisstadt Unstrut-Hainich-Kreis, historické město s gotickými kostely, středověkým opevněním a významnou reformátorskou tradicí
 2137. Bad Langensalza – významné město Unstrut-Hainich-Kreis s historickým centrem, lázeňskými parky, zahradami a termálními prameny
 2138. Sondershausen – Kreisstadt Kyffhäuserkreis, historické rezidenční město se zámkem, hudební tradicí a památkami v severním Durynsku
 2139. Artern – významné město Kyffhäuserkreis v údolí Unstrut s historickým centrem, solnou tradicí a okolní zemědělskou krajinou
-2140. Meiningen – Kreisstadt Landkreis Schmalkalden-Meiningen, kulturní město s vévodským zámkem, divadlem, historickým centrem a parky
-2141. Schmalkalden – významné město Landkreis Schmalkalden-Meiningen s hrázděným centrem, renesančním zámkem Wilhelmsburg a reformátorskou historií
+2140. Meiningen – Kreisstadt Landkreis Schmalkalden-Meiningen, kulturní město s vévodským zámkem, divadlem, historickým centrem a parky — HOTOVO
+2141. Schmalkalden – významné město Landkreis Schmalkalden-Meiningen s hrázděným centrem, renesančním zámkem Wilhelmsburg a reformátorskou historií — HOTOVO
 2142. Gotha – Kreisstadt Landkreis Gotha, historické rezidenční město s barokním zámkem Friedenstein, oranžerií, muzei a kulturním dědictvím — HOTOVO
 2143. Waltershausen – významné město Landkreis Gotha s historickým centrem, kostelem městské tradice a polohou na úpatí Durynského lesa — HOTOVO
 2144. Sömmerda – Kreisstadt Landkreis Sömmerda, historické město na řece Unstrut s městskými památkami, parky a průmyslovou tradicí — HOTOVO
@@ -2161,26 +2161,26 @@ První společně potvrzené destinace v pořadí výroby:
 2150. Apolda – Kreisstadt Weimarer Land, historické město známé zvonařstvím a textilní tradicí s muzei, parky a kulturním centrem — HOTOVO
 2151. Bad Berka – významné lázeňské město Weimarer Land s historickým centrem, léčebnými zařízeními a zelenou krajinou údolí Ilm — HOTOVO
 2152. Sonneberg – Kreisstadt Landkreis Sonneberg, historické město proslulé výrobou hraček, muzei, starým centrem a polohou u hranic s Bavorskem — HOTOVO
-2153. Neuhaus am Rennweg – významné město Landkreis Sonneberg v horské krajině Durynského lesa s tradiční sklářskou a lesnickou historií
-2154. Saalfeld/Saale – Kreisstadt Landkreis Saalfeld-Rudolstadt, historické město na Saale s městskými branami, kostely, starým centrem a barevnými jeskyněmi Feengrotten
-2155. Rudolstadt – významné město Landkreis Saalfeld-Rudolstadt s barokním zámkem Heidecksburg, historickým centrem a kulturními festivaly
-2156. Eisenberg – Kreisstadt Saale-Holzland-Kreis, historické město s tržištěm, kostely, zámkem a regionální polohou mezi Jena a Gera
-2157. Stadtroda – významné město Saale-Holzland-Kreis s historickým centrem, kostelem, městskou tradicí a okolní zalesněnou krajinou
-2158. Schleiz – Kreisstadt Saale-Orla-Kreis, historické město s rezidenční tradicí, zámkem, motoristickým okruhem a polohou v krajině východního Durynska
-2159. Pößneck – významné město Saale-Orla-Kreis s historickým centrem, průmyslovou a textilní tradicí a městskými památkami
-2160. Greiz – Kreisstadt Landkreis Greiz, historické rezidenční město s horním a dolním zámkem, parkem a malebnou polohou v údolí řeky Weiße Elster
-2161. Zeulenroda-Triebes – významné město Landkreis Greiz s historickým centrem, průmyslovou tradicí a blízkostí přehrady Zeulenroda
-2162. Altenburg – Kreisstadt Landkreis Altenburger Land, historické město s vévodským zámkem, kostely, muzei a tradicí výroby hracích karet
-2163. Schmölln – významné město Landkreis Altenburger Land s historickým centrem, průmyslovou tradicí a dědictvím výroby knoflíků
-2164. Erfurt – samostatné město (kreisfreie Stadt) a hlavní město Thüringen, historické centrum s dómem, Krämerbrücke, klášterními památkami a významnou kulturní tradicí
-2165. Gera – samostatné město (kreisfreie Stadt) východního Durynska s historickými vilami, divadlem, muzei a průmyslovým dědictvím
-2166. Jena – samostatné město (kreisfreie Stadt), univerzitní a vědecké centrum s historickým jádrem, muzei, optickou tradicí a okolními kopci
-2167. Suhl – samostatné město (kreisfreie Stadt) v Durynském lese s tradicí zbrojního a strojírenského průmyslu, muzei a horskou krajinou
-2168. Weimar – samostatné město (kreisfreie Stadt) UNESCO s dědictvím Goetheho, Schillera a Bauhausu, historickým centrem, zámky a významnou kulturní historií
+2153. Neuhaus am Rennweg – významné město Landkreis Sonneberg v horské krajině Durynského lesa s tradiční sklářskou a lesnickou historií — HOTOVO
+2154. Saalfeld/Saale – Kreisstadt Landkreis Saalfeld-Rudolstadt, historické město na Saale s městskými branami, kostely, starým centrem a barevnými jeskyněmi Feengrotten — HOTOVO
+2155. Rudolstadt – významné město Landkreis Saalfeld-Rudolstadt s barokním zámkem Heidecksburg, historickým centrem a kulturními festivaly — HOTOVO
+2156. Eisenberg – Kreisstadt Saale-Holzland-Kreis, historické město s tržištěm, kostely, zámkem a regionální polohou mezi Jena a Gera — HOTOVO
+2157. Stadtroda – významné město Saale-Holzland-Kreis s historickým centrem, kostelem, městskou tradicí a okolní zalesněnou krajinou — HOTOVO
+2158. Schleiz – Kreisstadt Saale-Orla-Kreis, historické město s rezidenční tradicí, zámkem, motoristickým okruhem a polohou v krajině východního Durynska — HOTOVO
+2159. Pößneck – významné město Saale-Orla-Kreis s historickým centrem, průmyslovou a textilní tradicí a městskými památkami — HOTOVO
+2160. Greiz – Kreisstadt Landkreis Greiz, historické rezidenční město s horním a dolním zámkem, parkem a malebnou polohou v údolí řeky Weiße Elster — HOTOVO
+2161. Zeulenroda-Triebes – významné město Landkreis Greiz s historickým centrem, průmyslovou tradicí a blízkostí přehrady Zeulenroda — HOTOVO
+2162. Altenburg – Kreisstadt Landkreis Altenburger Land, historické město s vévodským zámkem, kostely, muzei a tradicí výroby hracích karet — HOTOVO
+2163. Schmölln – významné město Landkreis Altenburger Land s historickým centrem, průmyslovou tradicí a dědictvím výroby knoflíků — HOTOVO
+2164. Erfurt – samostatné město (kreisfreie Stadt) a hlavní město Thüringen, historické centrum s dómem, Krämerbrücke, klášterními památkami a významnou kulturní tradicí — HOTOVO
+2165. Gera – samostatné město (kreisfreie Stadt) východního Durynska s historickými vilami, divadlem, muzei a průmyslovým dědictvím — HOTOVO
+2166. Jena – samostatné město (kreisfreie Stadt), univerzitní a vědecké centrum s historickým jádrem, muzei, optickou tradicí a okolními kopci — HOTOVO
+2167. Suhl – samostatné město (kreisfreie Stadt) v Durynském lese s tradicí zbrojního a strojírenského průmyslu, muzei a horskou krajinou — HOTOVO
+2168. Weimar – samostatné město (kreisfreie Stadt) UNESCO s dědictvím Goetheho, Schillera a Bauhausu, historickým centrem, zámky a významnou kulturní historií — HOTOVO
 
 2169. Sachsen-Anhalt – spolková země ve středním Německu s Magdeburkem, historickými městy, krajinou řek Labe a Saale, pohořím Harz a dědictvím středověku i reformace
-2170. Salzwedel – Kreisstadt Altmarkkreis Salzwedel, historické město s hrázděným centrem, věžemi, tradičním pečivem Baumkuchen a krajinou severní Altmark
-2171. Gardelegen – významné město Altmarkkreis Salzwedel s historickým centrem, městskými branami a venkovskou krajinou severního Saska-Anhaltska
+2170. Salzwedel – Kreisstadt Altmarkkreis Salzwedel, historické město s hrázděným centrem, věžemi, tradičním pečivem Baumkuchen a krajinou severní Altmark — HOTOVO
+2171. Gardelegen – významné město Altmarkkreis Salzwedel s historickým centrem, městskými branami a venkovskou krajinou severního Saska-Anhaltska — HOTOVO
 2172. Köthen (Anhalt) – Kreisstadt Landkreis Anhalt-Bitterfeld, historické rezidenční město spojené s Johannem Sebastianem Bachem, zámkem a kulturní tradicí Anhaltska
 2173. Bitterfeld-Wolfen – významné město Landkreis Anhalt-Bitterfeld s průmyslovou historií, muzei, přeměněnou jezerní krajinou a Goitzsche
 2174. Haldensleben – Kreisstadt Landkreis Börde, historické město s hradem Hundisburg, starým centrem a polohou mezi Magdeburgem a Altmarkem
@@ -2199,16 +2199,16 @@ První společně potvrzené destinace v pořadí výroby:
 2187. Querfurt – významné město Saalekreis s mohutným středověkým hradem, historickým centrem a krajinou jižního Saska-Anhaltska
 2188. Naumburg (Saale) – Kreisstadt Burgenlandkreis, historické město s dómem UNESCO, středověkým centrem, vinařskou tradicí a okolím údolí Saale a Unstrut
 2189. Zeitz – významné město Burgenlandkreis s barokním zámkem Moritzburg, historickým centrem a průmyslovým dědictvím jižního regionu
-2190. Stendal – Kreisstadt Landkreis Stendal, historické město Altmark s gotickými kostely, hrázděným centrem a tradicí cihlové gotiky
-2191. Tangermünde – významné město Landkreis Stendal s mimořádně zachovalým středověkým centrem, městskými hradbami a polohou na soutoku Labe a Tangeru
-2192. Dessau-Roßlau – samostatné město (kreisfreie Stadt) v Anhaltsku, kulturní centrum Bauhausu UNESCO s historickými zámky, parky a dědictvím moderní architektury
-2193. Halle (Saale) – samostatné město (kreisfreie Stadt) s historickým centrem, univerzitou, Händelovým dědictvím, muzei a významnou kulturní i průmyslovou tradicí
-2194. Magdeburg – samostatné město (kreisfreie Stadt) a hlavní město Sachsen-Anhalt, historická metropole na Labi s dómem, kláštery, Hundertwasserovou Zelenou citadelou a moderní architekturou
+2190. Stendal – Kreisstadt Landkreis Stendal, historické město Altmark s gotickými kostely, hrázděným centrem a tradicí cihlové gotiky — HOTOVO
+2191. Tangermünde – významné město Landkreis Stendal s mimořádně zachovalým středověkým centrem, městskými hradbami a polohou na soutoku Labe a Tangeru — HOTOVO
+2192. Dessau-Roßlau – samostatné město (kreisfreie Stadt) v Anhaltsku, kulturní centrum Bauhausu UNESCO s historickými zámky, parky a dědictvím moderní architektury — HOTOVO
+2193. Halle (Saale) – samostatné město (kreisfreie Stadt) s historickým centrem, univerzitou, Händelovým dědictvím, muzei a významnou kulturní i průmyslovou tradicí — HOTOVO
+2194. Magdeburg – samostatné město (kreisfreie Stadt) a hlavní město Sachsen-Anhalt, historická metropole na Labi s dómem, kláštery, Hundertwasserovou Zelenou citadelou a moderní architekturou — HOTOVO
 
 2195. Land Brandenburg – severovýchodní spolková země s Berlínem uprostřed, historickými městy, jezery, lesy, řekami, Spreewaldem a kulturním dědictvím Pruska
-2196. Eberswalde – Kreisstadt Landkreis Barnim, historické město s lesnickou univerzitou, kanálem Finow, muzei a okolní jezerní i lesní krajinou
-2197. Bernau bei Berlin – významné město Landkreis Barnim s dochovaným středověkým opevněním, historickým centrem a polohou na okraji Berlína
-2198. Lübben (Spreewald) – Kreisstadt Landkreis Dahme-Spreewald, historické město v biosférické rezervaci Spreewald s vodními kanály, tradičními čluny a lužickou kulturou
+2196. Eberswalde – Kreisstadt Landkreis Barnim, historické město s lesnickou univerzitou, kanálem Finow, muzei a okolní jezerní i lesní krajinou — HOTOVO
+2197. Bernau bei Berlin – významné město Landkreis Barnim s dochovaným středověkým opevněním, historickým centrem a polohou na okraji Berlína — HOTOVO
+2198. Lübben (Spreewald) – Kreisstadt Landkreis Dahme-Spreewald, historické město v biosférické rezervaci Spreewald s vodními kanály, tradičními čluny a lužickou kulturou — HOTOVO
 2199. Königs Wusterhausen – významné město Landkreis Dahme-Spreewald s barokním zámkem, rozhlasovou historií a jezerní krajinou jihovýchodně od Berlína
 2200. Herzberg (Elster) – Kreisstadt Landkreis Elbe-Elster, historické město na řece Schwarze Elster s kostely, starým centrem a venkovskou krajinou jižního Braniborska
 2201. Finsterwalde – významné město Landkreis Elbe-Elster s historickým centrem, hudební tradicí a kulturním dědictvím Dolní Lužice
@@ -2221,7 +2221,7 @@ První společně potvrzené destinace v pořadí výroby:
 2208. Senftenberg – Kreisstadt Landkreis Oberspreewald-Lausitz, historické město s renesančním zámkem, přístavem a rekreační krajinou Lužických jezer
 2209. Lübbenau/Spreewald – významné město Landkreis Oberspreewald-Lausitz s historickým centrem, přístavem, tradičními čluny a přístupem do Spreewaldu
 2210. Beeskow – Kreisstadt Landkreis Oder-Spree, historické město na Sprévě s hradem, středověkým centrem a říční krajinou východního Braniborska
-2211. Fürstenwalde/Spree – významné město Landkreis Oder-Spree s dómem, historickým centrem a polohou na řece Sprévě
+2211. Fürstenwalde/Spree – významné město Landkreis Oder-Spree s dómem, historickým centrem a polohou na řece Sprévě — HOTOVO
 2212. Neuruppin – Kreisstadt Landkreis Ostprignitz-Ruppin, klasicistní město u jezera Ruppiner See spojené s Theodorem Fontanem, historickým centrem a promenádou
 2213. Wittstock/Dosse – významné město Landkreis Ostprignitz-Ruppin s historickým opevněním, středověkým centrem a památkami severní Braniborska
 2214. Bad Belzig – Kreisstadt Landkreis Potsdam-Mittelmark, historické město s hradem Eisenhardt, lázeňskou tradicí a krajinou přírodního parku Hoher Fläming
@@ -2712,7 +2712,7 @@ První společně potvrzené destinace v pořadí výroby:
 2684. Romilly-sur-Seine
 2685. Châlons-en-Champagne
 2686. Reims
-2687. Chaumont
+2687. Chaumont — HOTOVO
 2688. Saint-Dizier
 2689. Nancy
 2690. Vandœuvre-lès-Nancy
