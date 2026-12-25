@@ -1,5 +1,5 @@
 {
-  "registry_version": 1540,
+  "registry_version": 1541,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -80986,6 +80986,61 @@
       ],
       "sources": [],
       "editorial_notes": "Existing completed seven-language landing page; registered so sitemap, map export, and global Nearest Eight are generated from the same destination registry."
+    },
+    {
+      "id": "de-schleissheim-palaces",
+      "name": "Schlösser Schleißheim",
+      "country_code": "DE",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schleissheim-palaces",
+      "source_file": "seo-pages/places/germany/schleissheim-palaces.js",
+      "coordinates": {
+        "lat": 48.2509,
+        "lon": 11.5632
+      },
+      "parent_id": "de-munich",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámky Schleißheim",
+        "de": "Schlösser Schleißheim",
+        "en": "Schleissheim Palaces",
+        "es": "Palacios de Schleißheim",
+        "fr": "Châteaux de Schleißheim",
+        "it": "Palazzi di Schleißheim",
+        "nl": "Paleizen van Schleißheim"
+      },
+      "aliases": [
+        "Schleißheim Palace Complex",
+        "Schloss Schleißheim",
+        "Schleissheim Palaces",
+        "Schlösser Schleißheim",
+        "Oberschleißheim Palace Complex"
+      ],
+      "editorial_notes": "Významný barokní zámecký komplex severně od Mnichova: Starý zámek, Nový zámek a Lustheim propojené zahradní osou a rozlehlým parkem. Vlastní reprezentativní poloha komplexu; samostatný návštěvnický záměr a redakční obsah. Jako památková destinace patří do lokálního clusteru Mnichova, nikoli do globální sítě měst. Hero photo: Janwarna, Neues Schloss Schleißheim von oben.jpg, CC BY-SA 4.0, Wikimedia Commons.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "user_requested_landmark_landing_page",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Neues_Schloss_Schlei%C3%9Fheim_von_oben.jpg?width=1800",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlei%C3%9Fheim_von_oben.jpg",
+        "author": "Janwarna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     }
   ],
   "version": 1528
