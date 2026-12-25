@@ -189,6 +189,10 @@ jobs:
         if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: npm run geography:photos:generate
 
+      - name: Generate SEO map export before audit and commit
+        if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.run_build == 'true'
+        run: npm run geography:seo-map:build
+
       - name: Commit generated registry outputs before full audit
         if: steps.plan.outputs.run_full_geography == 'true' && github.event_name != 'pull_request'
         run: |
