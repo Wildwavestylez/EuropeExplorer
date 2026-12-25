@@ -4,9 +4,16 @@ import { Search, Compass, MapPin, Globe2, ArrowUpRight, X, LoaderCircle, Sliders
 import ViewportFactLayer from './components/ViewportFactLayer'
 import AboutDialog from './components/AboutDialog'
 import countryPageRegistry from '../data/geography/countries.json'
-import activeMapCountryCodes from '../data/geography/map-country-codes.json'
+import destinationRegistry from '../data/geography/registry.json'
 
-const ACTIVE_MAP_COUNTRIES = new Set(activeMapCountryCodes)
+// A map deep link is valid for any country with an active, routable registry destination.
+// This keeps page CTAs and supported map countries in sync without a hard-coded whitelist.
+const ACTIVE_MAP_COUNTRIES = new Set(destinationRegistry.destinations
+  .filter(destination => destination.record_status === 'active'
+    && ['source_implemented', 'published'].includes(destination.publication_status)
+    && destination.route && destination.coordinates)
+  .map(destination => String(destination.country_code || '').toUpperCase())
+  .filter(Boolean))
 
 
 async function apiGet(path) {
