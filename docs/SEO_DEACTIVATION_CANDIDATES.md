@@ -147,4 +147,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Ebenfurth
 - Bad Fischau-Brunn
 - Přírodní park Hohe Wand
-- Bad Vöslau
+- Lipensko
+- Hrad Roštejn
