@@ -1,5 +1,5 @@
 {
-  "registry_version": 1535,
+  "registry_version": 1536,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79830,6 +79830,55 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-storkow-mark",
+      "name": "Storkow (Mark)",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/storkow-mark",
+      "source_file": "seo-pages/places/germany/storkow-mark.js",
+      "coordinates": {
+        "lat": 52.2544,
+        "lon": 13.9315
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Storkow (Mark)",
+        "de": "Storkow (Mark)",
+        "en": "Storkow (Mark)",
+        "es": "Storkow (Mark)",
+        "fr": "Storkow (Mark)",
+        "it": "Storkow (Mark)",
+        "nl": "Storkow (Mark)"
+      },
+      "aliases": [
+        "Storkow",
+        "Storkow in der Mark",
+        "Storkow, Brandenburg"
+      ],
+      "sources": [
+        "https://www.storkow-mark.de/verzeichnis/visitenkarte.php?mandat=23406",
+        "https://www.scharmuetzelsee.de/region-entdecken/orte/storkow",
+        "https://www.storkow-mark.de/seite/275769/burggeschichte.html",
+        "https://commons.wikimedia.org/wiki/File:LOS_08-13_img09_Storkow.jpg"
+      ],
+      "editorial_notes": "Historische Kleinstadt im Landkreis Oder-Spree am Storkower See, eine der ältesten Siedlungen Brandenburgs. Burg Storkow erstmals 1209 urkundlich erwähnt; Wiederaufbau nach Brand von 1978, Fertigstellung 2009. Historischer Markt mit Friedenseiche und Linden, Marienkirche, hölzerne Zugbrücke über den Storkower Kanal, Dampfmaschine am Mühlenfließ; Naturpark Dahme-Heideseen mit Waltersberge-Binnendüne, Seen, Wäldern und Feuchtgebieten. Repräsentativer Map-Punkt 52.2544,13.9315; Zoom 16. Hero photo: A.Savin, Wikimedia Commons, Free Art License. Quellen: Stadt Storkow, Tourismusverein Scharmützelsee, Wikimedia Commons."
     }
   ],
   "version": 1528
