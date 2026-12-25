@@ -2218,7 +2218,7 @@ První společně potvrzené destinace v pořadí výroby:
 2205. Strausberg – významné město Landkreis Märkisch-Oderland u jezera Straussee s historickým centrem, přírodou a rekreačním zázemím nedaleko Berlína — HOTOVO
 2206. Oranienburg – Kreisstadt Landkreis Oberhavel, historické město s barokním zámkem, parky, muzei a památníkem Sachsenhausen — HOTOVO
 2207. Hennigsdorf – významné město Landkreis Oberhavel u Berlína s průmyslovou a dopravní historií, vodními cestami a moderním městským centrem — HOTOVO
-2208. Senftenberg – Kreisstadt Landkreis Oberspreewald-Lausitz, historické město s renesančním zámkem, přístavem a rekreační krajinou Lužických jezer
+2208. Senftenberg – Kreisstadt Landkreis Oberspreewald-Lausitz, historické město s renesančním zámkem, přístavem a rekreační krajinou Lužických jezer — HOTOVO
 2209. Lübbenau/Spreewald – významné město Landkreis Oberspreewald-Lausitz s historickým centrem, přístavem, tradičními čluny a přístupem do Spreewaldu
 2210. Beeskow – Kreisstadt Landkreis Oder-Spree, historické město na Sprévě s hradem, středověkým centrem a říční krajinou východního Braniborska
 2211. Fürstenwalde/Spree – významné město Landkreis Oder-Spree s dómem, historickým centrem a polohou na řece Sprévě — HOTOVO
