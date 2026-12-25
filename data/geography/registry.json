@@ -1,5 +1,5 @@
 {
-  "registry_version": 1529,
+  "registry_version": 1530,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -78604,6 +78604,46 @@
       ],
       "editorial_notes": "Historische Stadt in Thüringen, erstmals 704 erwähnt; Stadtrecht 1266. Johann Sebastian Bach war 1703–1707 Organist in der heutigen Bachkirche; Renaissance-Rathaus nach Stadtbrand 1581, Liebfrauenkirche und Schlossmuseum mit Mon plaisir. Map center: Markt/Bachkirche, 50.8342,10.9460, zoom 17. Hero photo: Arnstadt Bachkirche 476.jpg, GFreihalter, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Arnstadt Geschichte und Sehenswürdigkeiten, Thüringer Städte, Wikimedia Commons.",
       "created_from": "Seven-language city landing page; Arnstadt historical city destination"
+    }
+    ,{
+      "id": "de-ilmenau",
+      "name": "Ilmenau",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/ilmenau",
+      "source_file": "seo-pages/places/germany/ilmenau.js",
+      "coordinates": {
+        "lat": 50.6833,
+        "lon": 10.9167
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ilmenau",
+        "de": "Ilmenau",
+        "en": "Ilmenau",
+        "es": "Ilmenau",
+        "fr": "Ilmenau",
+        "it": "Ilmenau",
+        "nl": "Ilmenau"
+      },
+      "aliases": [
+        "Ilmenau"
+      ]
     }
   ],
   "version": 1521
