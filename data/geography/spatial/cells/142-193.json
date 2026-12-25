@@ -254,6 +254,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-teltow",
+      "name": "Teltow",
+      "route": "/places/germany/teltow",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.4026,
+        "lon": 13.264
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Teltow",
+        "de": "Teltow",
+        "en": "Teltow",
+        "es": "Teltow",
+        "fr": "Teltow",
+        "it": "Teltow",
+        "nl": "Teltow"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
