@@ -3310,4 +3310,28 @@ První společně potvrzené destinace v pořadí výroby:
 3230. Shumen – správní centrum bulharské oblasti
 3231. Veliki Preslav – další významné město oblasti Shumen
 3232. Yambol – správní centrum bulharské oblasti
-3232. Elhovo – další významné město oblasti Yambol
+3233. Elhovo – další významné město oblasti Yambol
+
+
+3234. Kavarna – přímořské město u mysu Kaliakra
+3235. Albena – velké rodinné plážové letovisko
+3236. Zlaté písky (Golden Sands) – významné černomořské turistické centrum
+3237. Kranevo – menší letovisko mezi Albenou a Varnou
+3238. Sveti Konstantin i Elena – lázeňské a pobřežní letovisko
+3239. Byala – přímořské město s plážemi
+3240. Obzor – plážové město mezi Varnou a Burgasem
+3241. Sveti Vlas – moderní letovisko s přístavem
+3242. Slunečné pobřeží (Sunny Beach) – velké bulharské plážové letovisko
+3243. Nesebar – historické pobřežní město UNESCO
+3244. Ravda – turistické letovisko u Nesebaru
+3245. Pomorie – historické město a lázeňská oblast
+3246. Chernomorets – klidnější přímořské městečko
+3247. Sozopol – historické pobřežní město a letovisko
+3248. Duni – resortní letovisko na jižním pobřeží
+3249. Primorsko – oblíbené letovisko s dlouhými plážemi
+3250. Kiten – menší prázdninové město
+3251. Lozenets – pobřežní letovisko na jihu Bulharska
+3252. Tsarevo – přímořské město u pohoří Strandža
+3253. Ahtopol – malé historické pobřežní město
+3254. Sinemorets – jižní letovisko u ústí řeky Veleky
+3255. Rezovo – nejjižnější pobřežní vesnice u turecké hranice
