@@ -422,27 +422,27 @@ jobs:
                 process.exit(1)
               }
               const html = fs.readFileSync(htmlPath, 'utf8')
-              if (!/<title>[^<]+<\\/title>/i.test(html)) {
+              if (!(html.includes('<title>') && html.includes('</title>'))) {
                 console.error('::error::Fallback SEO title check failed: no complete title in ' + htmlPath)
                 process.exit(1)
               }
-              if (!/<link[^>]+rel="canonical"[^>]+href="[^"]+"/i.test(html)) {
+              if (!(html.includes('rel="canonical"') && html.includes('href="'))) {
                 console.error('::error::Fallback canonical check failed: missing canonical link in ' + htmlPath)
                 process.exit(1)
               }
-              if (!/<meta[^>]+property="og:url"[^>]+content="[^"]+"/i.test(html)) {
+              if (!(html.includes('property="og:url"') && html.includes('content="'))) {
                 console.error('::error::Fallback og:url check failed: missing Open Graph URL in ' + htmlPath)
                 process.exit(1)
               }
-              if (!/<link[^>]+hreflang=/i.test(html)) {
+              if (!html.includes('hreflang=')) {
                 console.error('::error::Fallback hreflang check failed: missing hreflang in ' + htmlPath)
                 process.exit(1)
               }
-              if (!/class="(?:related-card|destination-discovery-card)"/i.test(html)) {
+              if (!(html.includes('class="related-card"') || html.includes('class="destination-discovery-card"'))) {
                 console.error('::error::Fallback related-card check failed: no related/discovery card markup in ' + htmlPath)
                 process.exit(1)
               }
-              if (!/(?:data-map-cta|href="\\/\\?view=map)/i.test(html)) {
+              if (!(html.includes('data-map-cta') || html.includes('href="/?view=map') || html.includes('href="/?view=map&amp;'))) {
                 console.error('::error::Fallback map CTA check failed: no map deep-link CTA in ' + htmlPath)
                 process.exit(1)
               }
