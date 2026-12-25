@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/neuruppin', DESTINATION_ID='de-neuruppin'
 const CENTER={lat:'52.9282',lon:'12.8031',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Klosterkirche_Neuruppin.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Klosterkirche_Neuruppin.jpg',author:'Wikimedia Commons contributor',license:'CC BY-SA (verify file page)',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Neuruppin_St._Trinitatis-01.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Neuruppin_St._Trinitatis-01.jpg',author:'Radler59',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
