@@ -65,9 +65,15 @@ test('Žďárské vrchy participates in the Europe-wide nearest-eight network', 
   }
 })
 
-test('Žďárské vrchy is included in all seven sitemap locales', () => {
+test('Žďárské vrchy sitemap membership follows registry lifecycle', () => {
+  const item = registry.destinations.find(entry => entry.id === 'cz-zdarske-vrchy')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
-    assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale + ': sitemap entry')
+    const url = 'https://europe-explorer.org/' + locale + slug
+    if (item.record_status === 'paused' || item.publication_status !== 'published') {
+      assert.ok(!sitemap.includes(url), locale + ': unpublished/paused destination is excluded')
+    } else {
+      assert.ok(sitemap.includes(url), locale + ': published active destination is indexed')
+    }
   }
 })
 
