@@ -2239,7 +2239,7 @@ První společně potvrzené destinace v pořadí výroby:
 2226. Frankfurt (Oder) – samostatné město (kreisfreie Stadt) na Odře s historickým centrem, univerzitní tradicí a přeshraničním spojením s polským Słubice — HOTOVO
 2227. Potsdam – samostatné město (kreisfreie Stadt) a hlavní město Braniborska, kulturní metropole s paláci a parky UNESCO, Sanssouci, historickými čtvrtěmi a jezery — HOTOVO
 
-2228. Berlin – samostatné město a spolková země (Stadtstaat), hlavní město Německa s historickými památkami, muzei, kulturními čtvrtěmi, moderní architekturou a významnou evropskou historií
+2228. Berlin – samostatné město a spolková země (Stadtstaat), hlavní město Německa s historickými památkami, muzei, kulturními čtvrtěmi, moderní architekturou a významnou evropskou historií — HOTOVO
 
 2229. Mecklenburg-Vorpommern – severovýchodní spolková země na pobřeží Baltského moře s historickými hanzovními městy, ostrovy Rügen a Usedom, jezery, přímořskými letovisky a přírodou
 2230. Parchim – Kreisstadt Landkreis Ludwigslust-Parchim, historické město s gotickými kostely, starým centrem, městskými branami a jezerní krajinou jižního Meklenburska
