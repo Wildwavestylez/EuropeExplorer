@@ -159,3 +159,6 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Traiskirchen
 - Myrafälle
 - Puchberg am Schneeberg
+- Semmering
+- Semmeringská železnice
+- Reichenau an der Rax
