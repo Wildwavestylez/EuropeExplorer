@@ -1,5 +1,5 @@
 {
-  "registry_version": 1543,
+  "registry_version": 1544,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81127,6 +81127,55 @@
         "https://www.kulturerlebnis-fraenkische-schweiz.de/assets/pdf/Kultur/Basilika%20und%20Wallfahrtsmuseum%20G%C3%B6%C3%9Fweinstein.pdf"
       ],
       "editorial_notes": "Wallfahrtsort in der Fränkischen Schweiz mit barocker Dreifaltigkeitsbasilika (1730–1739 nach Plänen Balthasar Neumanns), mittelalterlicher Burg und charakteristischer Kalksteinlandschaft. Hero photo: Rainerhaufe, Basilika und Burg-Gößweinstein.jpg, CC BY-SA 4.0, Wikimedia Commons."
+    },
+    {
+      "id": "de-koenigs-wusterhausen",
+      "name": "Königs Wusterhausen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/koenigs-wusterhausen",
+      "source_file": "seo-pages/places/germany/koenigs-wusterhausen.js",
+      "coordinates": {
+        "lat": 52.2968,
+        "lon": 13.633
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Königs Wusterhausen",
+        "de": "Königs Wusterhausen",
+        "en": "Königs Wusterhausen",
+        "es": "Königs Wusterhausen",
+        "fr": "Königs Wusterhausen",
+        "it": "Königs Wusterhausen",
+        "nl": "Königs Wusterhausen"
+      },
+      "aliases": [
+        "Königs Wusterhausen",
+        "KW",
+        "Wendisch Wusterhausen"
+      ],
+      "official_sources": [
+        "https://www.koenigs-wusterhausen.de/museum-funkerberg-e31c49bd9ff476c2",
+        "https://www.koenigs-wusterhausen.de/entwicklung-funkerberg-f4af08a304407e77",
+        "https://www.berlin.de/tourismus/brandenburg/1160428-1098592-k%C3%B6nigswusterhausen.html",
+        "https://commons.wikimedia.org/wiki/File:Mannschaftsgebaeude_und_Mast_17_auf_dem_Funkerberg.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Braniborsku jižně od Berlína, v oblasti Dahme-Seen. První zmínka o Wendisch Wusterhausen kolem 1320; kurfiřt Fridrich Vilém získal panství 1682 pro svého syna, Fridrich Vilém I. zde rozvinul lovecké sídlo; při otevření zámku bylo místo roku 1718 přejmenováno na Königs Wusterhausen. Funkerberg je kolébkou německého veřejného rozhlasu: 22. 12. 1920 odsud zaznělo vánoční koncertní vysílání. Museum Funkerberg na autentickém místě uchovává historické vysílače, přijímače a technické dědictví. Charakter destinace propojuje zámek, historické centrum, Nottekanal, Funkerberg a jezera Dahme-Seen. Reprezentativní mapový bod v historickém centru: 52.2968,13.6330 zoom 16. Hero fotografie: Mannschaftsgebaeude und Mast 17 auf dem Funkerberg.jpg, Wikimedia Commons; attribution/license metadata require confirmation from file page before publishing. Zdroje: město Königs Wusterhausen, Museum Funkerberg, Berlin.de tourism, Wikimedia Commons."
     }
   ],
   "version": 1528
