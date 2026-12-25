@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bitterfeld-wolfen",
+      "name": "Bitterfeld-Wolfen",
+      "route": "/places/germany/bitterfeld-wolfen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.6236,
+        "lon": 12.33
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bitterfeld-Wolfen",
+        "de": "Bitterfeld-Wolfen",
+        "en": "Bitterfeld-Wolfen",
+        "es": "Bitterfeld-Wolfen",
+        "fr": "Bitterfeld-Wolfen",
+        "it": "Bitterfeld-Wolfen",
+        "nl": "Bitterfeld-Wolfen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-borna",
       "name": "Borna",
       "route": "/places/germany/borna",
