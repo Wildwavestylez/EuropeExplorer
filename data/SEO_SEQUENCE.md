@@ -2214,7 +2214,7 @@ První společně potvrzené destinace v pořadí výroby:
 2201. Finsterwalde – významné město Landkreis Elbe-Elster s historickým centrem, hudební tradicí a kulturním dědictvím Dolní Lužice — HOTOVO
 2202. Rathenow – Kreisstadt Landkreis Havelland, historické město na Havole známé optickou tradicí, muzei a říční krajinou Havellandu — HOTOVO
 2203. Falkensee – významné město Landkreis Havelland na západním okraji Berlína s parky, místní historií a příměstskou atmosférou — HOTOVO
-2204. Seelow – Kreisstadt Landkreis Märkisch-Oderland, historické město s památníkem bitvy o Seelow, muzei a krajinou východního Braniborska
+2204. Seelow – Kreisstadt Landkreis Märkisch-Oderland, historické město s památníkem bitvy o Seelow, muzei a krajinou východního Braniborska — HOTOVO
 2205. Strausberg – významné město Landkreis Märkisch-Oderland u jezera Straussee s historickým centrem, přírodou a rekreačním zázemím nedaleko Berlína
 2206. Oranienburg – Kreisstadt Landkreis Oberhavel, historické město s barokním zámkem, parky, muzei a památníkem Sachsenhausen
 2207. Hennigsdorf – významné město Landkreis Oberhavel u Berlína s průmyslovou a dopravní historií, vodními cestami a moderním městským centrem
