@@ -47,4 +47,33 @@ for (const item of publicDestinations) {
   if (!Number.isFinite(item.coordinates?.lat) || !Number.isFinite(item.coordinates?.lon)) throw new Error('Active public destination has no map coordinates: ' + item.id)
 }
 
+
+// Scan all country folders for finished handler-backed destination modules, not
+// only Germany. A complete public page must be registered before it can enter
+// sitemap/map generation or ship without the relation contract.
+const regions = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/regions.json'), 'utf8'))
+const registeredPageSources = new Set([
+  ...registry.destinations.map(item => item.source_file).filter(Boolean),
+  ...(regions.regions || []).map(item => item.source_file).filter(Boolean),
+  ...['czechia','austria','italy','slovakia','vatican','switzerland'].map(country => 'seo-pages/places/' + country + '.js')
+])
+const placesRoot = path.join(ROOT, 'seo-pages/places')
+function walkCountryPages(directory) {
+  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+    if (entry.name.startsWith('_')) continue
+    const absolute = path.join(directory, entry.name)
+    if (entry.isDirectory()) { walkCountryPages(absolute); continue }
+    if (!entry.isFile() || !entry.name.endsWith('.js')) continue
+    const source = path.relative(ROOT, absolute).split(path.sep).join('/')
+    if (registeredPageSources.has(source)) continue
+    const text = fs.readFileSync(absolute, 'utf8')
+    const completedPage = /export\\s+(?:async\\s+)?function\\s+onRequest(?:Get|Post)?\\b/.test(text)
+      || (/export\\s+default\\s*\\{/.test(text) && /\\bid\\s*:\s*['"](?:at|ch|cz|de|fr|it|li|sk|va)-[a-z0-9-]+['"]/.test(text) && /coordinates\\s*:/.test(text))
+    if (completedPage) throw new Error('Completed destination page is not registered: ' + source)
+  }
+}
+for (const entry of fs.readdirSync(placesRoot, { withFileTypes: true })) {
+  if (entry.isDirectory() && !entry.name.startsWith('_')) walkCountryPages(path.join(placesRoot, entry.name))
+}
+
 console.log('Completed page registration PASS: ' + files.length + ' German sources scanned; all completed destinations registered.')
