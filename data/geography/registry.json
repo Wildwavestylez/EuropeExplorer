@@ -1,5 +1,5 @@
 {
-  "registry_version": 1533,
+  "registry_version": 1534,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -78796,6 +78796,56 @@
         "https://commons.wikimedia.org/wiki/File:Sonneberg_Spielzeugmuseum_01.jpg"
       ],
       "editorial_notes": "Kreisstadt Landkreis Sonneberg in Südthüringen am Südhang des Thüringer Waldes, nahe der bayerischen Grenze. Ortsname erstmals 1207 belegt; mittelalterliche Siedlung unterhalb der Burg. Spielwarenindustrie entwickelte sich aus saisonaler Heimarbeit, Sonneberg wurde im 19. und frühen 20. Jahrhundert zu einem weltweit bekannten Spielzeugzentrum. Deutsches Spielzeugmuseum 1901 gegründet, älteste Spielzeugsammlung Deutschlands laut regionalem Tourismus; offizielles Museum beschreibt Sammlung mit rund 100.000 Objekten und mehr als 6.000 ausgestellten Exponaten. Historische Meile zeigt Produktionsstätten, Villen und den Bahnhof als früheren Versandknoten. Weitere Stadtmerkmale: Neues Rathaus von 1927/28, Stadtkirche St. Peter, Sternwarte/Astronomiemuseum, Nautiland und naturnahes Umfeld. Repräsentativ map center: 50.3590,11.1740 zoom 16 (Spielzeugmuseum/PIKO-Platz zentrale Innenstadt). Hero photo: Sonneberg Spielzeugmuseum 01.jpg, author ErwinMeier, Wikimedia Commons, CC BY-SA 4.0; image depicts museum building, license and author verified on file page. Quellen: Stadt Sonneberg Tourismus; Historische Meile; Deutsches Spielzeugmuseum; Thüringen Tourismus; Wikimedia Commons."
+    },
+    {
+      "id": "de-neuhaus-am-rennweg",
+      "name": "Neuhaus am Rennweg",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/neuhaus-am-rennweg",
+      "source_file": "seo-pages/places/germany/neuhaus-am-rennweg.js",
+      "coordinates": {
+        "lat": 50.505,
+        "lon": 11.135
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neuhaus am Rennweg",
+        "de": "Neuhaus am Rennweg",
+        "en": "Neuhaus am Rennweg",
+        "es": "Neuhaus am Rennweg",
+        "fr": "Neuhaus am Rennweg",
+        "it": "Neuhaus am Rennweg",
+        "nl": "Neuhaus am Rennweg"
+      },
+      "aliases": [
+        "Neuhaus am Rennweg",
+        "Neuhaus am Rennweg Thüringen",
+        "Neuhaus am Rennweg Germany"
+      ],
+      "sources": [
+        "https://www.neuhaus-am-rennweg.de/seite/216357/geschichte-von-neuhaus-am-rennweg",
+        "https://www.rennsteig.de/neuhaus-am-rennweg",
+        "https://www.coburg-rennsteig.de/neuhaus-am-rennweg",
+        "https://www.werratal.de/orte/zubringer-neuhaus-am-rennweg/"
+      ],
+      "editorial_notes": "Historical city on the ridge of the southern Thuringian Forest. Rennsteig passes through town; glassworks in Schmalenbuche established 1607, Neuhaus settlement formed around hunting lodge in 1673; Neuhaus, Schmalenbuche and Igelshieb merged in 1923, town status 1933. Wooden Protestant town church consecrated 1892; Geißlerhaus presents glassmaking and technical glass instruments. Hiking and cross-country skiing destination. Map centre 50.5050,11.1350 zoom 16. Hero photo intended to show town wooden church; image/licence metadata needs verified Wikimedia Commons asset before production publication.",
+      "created_from": "SEO_SEQUENCE.md item 2153; seven-language city landing page"
     }
   ],
   "version": 1521
