@@ -1474,7 +1474,7 @@ První společně potvrzené destinace v pořadí výroby:
 1465. Goldkronach – historické hornické město spojené s těžbou zlata a geologickým dědictvím Fichtelgebirge — PSČ
 1466. Hollfeld – historické centrum s charakteristickými barevnými domy, kostely a středověkou atmosférou — PSČ
 1467. Pegnitz – historické město u pramenné oblasti řeky Pegnitz s tradičním centrem — PSČ
-1468. Pottenstein – historické město pod dominantním středověkým hradem v krajině Fränkische Schweiz
+1468. Pottenstein – historické město pod dominantním středověkým hradem v krajině Fränkische Schweiz — HOTOVO
 1469. Waischenfeld – historické město s dominantou Steinerner Beutel a hradem nad údolím Wiesent — PSČ
 1470. Plech – tržní obec v krajině franského Jura s tradičním venkovským jádrem — PSČ
 1471. Schnabelwaid – historická tržní obec na starých regionálních dopravních cestách — PSČ
