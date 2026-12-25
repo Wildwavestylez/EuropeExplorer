@@ -1,5 +1,5 @@
 {
-  "registry_version": 1552,
+  "registry_version": 1553,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81863,6 +81863,50 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
+    },
+    {
+      "id": "de-wittstock-dosse",
+      "name": "Wittstock/Dosse",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/wittstock-dosse",
+      "source_file": "seo-pages/places/germany/wittstock-dosse.js",
+      "coordinates": {
+        "lat": 53.163,
+        "lon": 12.485
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wittstock/Dosse",
+        "de": "Wittstock/Dosse",
+        "en": "Wittstock/Dosse",
+        "es": "Wittstock/Dosse",
+        "fr": "Wittstock/Dosse",
+        "it": "Wittstock/Dosse",
+        "nl": "Wittstock/Dosse"
+      },
+      "aliases": [
+        "Wittstock",
+        "Wittstock an der Dosse",
+        "Wittstock/Dosse, Brandenburg",
+        "Wittstock/Dosse, Germany"
+      ],
+      "editorial_notes": "Historické město v Ostprignitz-Ruppin v severním Braniborsku. První zmínka 946, městská práva 1248; středověké městské opevnění a Alte Bischofsburg s Amtsturmem, sídlo havelských biskupů 1271–1548. Historické centrum s hrázděnými domy, kostelem St. Marien, Gröpertor a muzeem třicetileté války. Mapa: centrum a Alte Bischofsburg, 53.1630,12.4850, zoom 16. Hlavní foto Wikimedia Commons: 20030703260DR Wittstock (Dosse) Alte Bischofsburg.jpg, autor Dr. Jörg Blobelt, CC BY-SA 4.0, licenční stránka https://creativecommons.org/licenses/by-sa/4.0/. Zdroje: Stadt Wittstock, Berlin.de, AG Historische Stadtkerne Brandenburg."
     }
   ],
   "version": 1531
