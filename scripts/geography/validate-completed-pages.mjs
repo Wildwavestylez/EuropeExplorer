@@ -37,4 +37,14 @@ for (const item of registry.destinations) {
   }
   if (!item.route || !routes.has(item.route)) throw new Error('Active public destination missing route: ' + item.id)
 }
+
+// Global registration contract: every active implemented destination must have
+// a real source, unique route, seven locales, valid coordinates and a registry record.
+const publicDestinations = registry.destinations.filter(item => item.record_status === 'active' && ['source_implemented','published'].includes(item.publication_status))
+for (const item of publicDestinations) {
+  if (!item.id || !item.route || !item.source_file || !fs.existsSync(path.join(ROOT, item.source_file))) throw new Error('Active public destination has incomplete page registration: ' + item.id)
+  if (!Array.isArray(item.supported_languages) || !['cs','de','en','es','fr','it','nl'].every(lang => item.supported_languages.includes(lang))) throw new Error('Active public destination must support all seven locales: ' + item.id)
+  if (!Number.isFinite(item.coordinates?.lat) || !Number.isFinite(item.coordinates?.lon)) throw new Error('Active public destination has no map coordinates: ' + item.id)
+}
+
 console.log('Completed page registration PASS: ' + files.length + ' German sources scanned; all completed destinations registered.')
