@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-// Map focus: Alter Markt and St Nicholas Church in Berlin’s historic centre.
+// Map focus: Brandenburg Gate, Pariser Platz and Berlin’s central historic government district.
 // Seven localized editorial versions, a verified landmark photo, and global nearest-eight discovery.
 
 const SITE = 'https://europe-explorer.org'
