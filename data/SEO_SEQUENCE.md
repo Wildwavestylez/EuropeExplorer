@@ -2222,7 +2222,7 @@ První společně potvrzené destinace v pořadí výroby:
 2209. Lübbenau/Spreewald – významné město Landkreis Oberspreewald-Lausitz s historickým centrem, přístavem, tradičními čluny a přístupem do Spreewaldu — HOTOVO
 2210. Beeskow – Kreisstadt Landkreis Oder-Spree, historické město na Sprévě s hradem, středověkým centrem a říční krajinou východního Braniborska — HOTOVO
 2211. Fürstenwalde/Spree – významné město Landkreis Oder-Spree s dómem, historickým centrem a polohou na řece Sprévě — HOTOVO
-2212. Neuruppin – Kreisstadt Landkreis Ostprignitz-Ruppin, klasicistní město u jezera Ruppiner See spojené s Theodorem Fontanem, historickým centrem a promenádou
+2212. Neuruppin – Kreisstadt Landkreis Ostprignitz-Ruppin, klasicistní město u jezera Ruppiner See spojené s Theodorem Fontanem, historickým centrem a promenádou — HOTOVO
 2213. Wittstock/Dosse – významné město Landkreis Ostprignitz-Ruppin s historickým opevněním, středověkým centrem a památkami severní Braniborska
 2214. Bad Belzig – Kreisstadt Landkreis Potsdam-Mittelmark, historické město s hradem Eisenhardt, lázeňskou tradicí a krajinou přírodního parku Hoher Fläming
 2215. Teltow – významné město Landkreis Potsdam-Mittelmark s historickým centrem, městskými památkami a polohou v berlínské aglomeraci
