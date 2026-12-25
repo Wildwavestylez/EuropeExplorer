@@ -158,3 +158,4 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Berndorf
 - Traiskirchen
 - Myrafälle
+- Puchberg am Schneeberg
