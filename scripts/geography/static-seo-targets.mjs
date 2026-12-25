@@ -64,8 +64,8 @@ export function normalizeRegionalGuideLinks(html, regionRegistry, lang) {
   const escapeRegex = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   const legacyRoutes = [...aliases.keys()].sort((a, b) => b.length - a.length)
   const pattern = legacyRoutes.map(escapeRegex).join('|')
-  const linkPattern = new RegExp('href=(["\\'])/' + lang + '(' + pattern + ')\\1', 'g')
-  return html.replace(linkPattern, (match, quote, legacyRoute) =>
-    'href=' + quote + '/' + lang + aliases.get(legacyRoute) + quote
+  const linkPattern = new RegExp('href=([\\x22\\x27])/' + lang + '(' + pattern + ')([\\x22\\x27])', 'g')
+  return html.replace(linkPattern, (match, openQuote, legacyRoute, closeQuote) =>
+    'href=' + openQuote + '/' + lang + aliases.get(legacyRoute) + closeQuote
   )
 }
