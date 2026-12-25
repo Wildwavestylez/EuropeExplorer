@@ -1,0 +1,765 @@
+{
+  "cell_id": "139-197",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 17,
+    "maxLon": 18
+  },
+  "destinations": [
+    {
+      "id": "cz-bruntal",
+      "name": "Bruntál",
+      "localized_names": {
+        "cs": "Bruntál",
+        "de": "Freudenthal",
+        "en": "Bruntál",
+        "es": "Bruntál",
+        "fr": "Bruntál",
+        "it": "Bruntál",
+        "nl": "Bruntál"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9903794,
+        "lon": 17.4647331
+      },
+      "route": "/places/czechia/bruntal",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-bucovice",
+      "name": "Bučovice",
+      "localized_names": {
+        "cs": "Bučovice",
+        "de": "Bučovice",
+        "en": "Bučovice",
+        "es": "Bučovice",
+        "fr": "Bučovice",
+        "it": "Bučovice",
+        "nl": "Bučovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1502586,
+        "lon": 17.0030547
+      },
+      "route": "/places/czechia/bucovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-bystrice-pod-hostynem",
+      "name": "Bystřice pod Hostýnem",
+      "localized_names": {
+        "cs": "Bystřice pod Hostýnem",
+        "de": "Bystřice pod Hostýnem",
+        "en": "Bystřice pod Hostýnem",
+        "es": "Bystřice pod Hostýnem",
+        "fr": "Bystřice pod Hostýnem",
+        "it": "Bystřice pod Hostýnem",
+        "nl": "Bystřice pod Hostýnem"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.3979,
+        "lon": 17.6743
+      },
+      "route": "/places/czechia/bystrice-pod-hostynem",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-holesov",
+      "name": "Holešov",
+      "localized_names": {
+        "cs": "Holešov",
+        "de": "Holleschau",
+        "en": "Holešov",
+        "es": "Holešov",
+        "fr": "Holešov",
+        "it": "Holešov",
+        "nl": "Holešov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.33331,
+        "lon": 17.57832
+      },
+      "route": "/places/czechia/holesov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-hranice",
+      "name": "Hranice",
+      "localized_names": {
+        "cs": "Hranice",
+        "de": "Mährisch Weißkirchen",
+        "en": "Hranice",
+        "es": "Hranice",
+        "fr": "Hranice",
+        "it": "Hranice",
+        "nl": "Hranice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5486,
+        "lon": 17.7343
+      },
+      "route": "/places/czechia/hranice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-kromeriz",
+      "name": "Kroměříž",
+      "localized_names": {
+        "cs": "Kroměříž",
+        "de": "Kremsier",
+        "en": "Kroměříž",
+        "es": "Kroměříž",
+        "fr": "Kroměříž",
+        "it": "Kroměříž",
+        "nl": "Kroměříž"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2994,
+        "lon": 17.3932
+      },
+      "route": "/places/czechia/kromeriz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-kyjov",
+      "name": "Kyjov",
+      "localized_names": {
+        "cs": "Kyjov",
+        "de": "Gaya",
+        "en": "Kyjov",
+        "es": "Kyjov",
+        "fr": "Kyjov",
+        "it": "Kyjov",
+        "nl": "Kyjov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.010278,
+        "lon": 17.1225
+      },
+      "route": "/places/czechia/kyjov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-lipnik-nad-becvou",
+      "name": "Lipník nad Bečvou",
+      "localized_names": {
+        "cs": "Lipník nad Bečvou",
+        "de": "Lipník nad Bečvou",
+        "en": "Lipník nad Bečvou",
+        "es": "Lipník nad Bečvou",
+        "fr": "Lipník nad Bečvou",
+        "it": "Lipník nad Bečvou",
+        "nl": "Lipník nad Bečvou"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5275,
+        "lon": 17.5862
+      },
+      "route": "/places/czechia/lipnik-nad-becvou",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-litovel",
+      "name": "Litovel",
+      "localized_names": {
+        "cs": "Litovel",
+        "de": "Littau",
+        "en": "Litovel",
+        "es": "Litovel",
+        "fr": "Litovel",
+        "it": "Litovel",
+        "nl": "Litovel"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7016,
+        "lon": 17.0752
+      },
+      "route": "/places/czechia/litovel",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-luhacovice",
+      "name": "Luhačovice",
+      "localized_names": {
+        "cs": "Luhačovice",
+        "de": "Luhačovice",
+        "en": "Luhačovice",
+        "es": "Luhačovice",
+        "fr": "Luhačovice",
+        "it": "Luhačovice",
+        "nl": "Luhačovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.106225,
+        "lon": 17.761664
+      },
+      "route": "/places/czechia/luhacovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-odry",
+      "name": "Odry",
+      "localized_names": {
+        "cs": "Odry",
+        "de": "Odrau",
+        "en": "Odry",
+        "es": "Odry",
+        "fr": "Odry",
+        "it": "Odry",
+        "nl": "Odry"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6625,
+        "lon": 17.83083
+      },
+      "route": "/places/czechia/odry",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-olomouc",
+      "name": "Olomouc",
+      "localized_names": {
+        "cs": "Olomouc",
+        "de": "Olmütz",
+        "en": "Olomouc",
+        "es": "Olomouc",
+        "fr": "Olomouc",
+        "it": "Olomouc",
+        "nl": "Olomouc"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.593933,
+        "lon": 17.250458
+      },
+      "route": "/places/czechia/olomouc",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-opava",
+      "name": "Opava",
+      "localized_names": {
+        "cs": "Opava",
+        "de": "Troppau",
+        "en": "Opava",
+        "es": "Opava",
+        "fr": "Opava",
+        "it": "Opava",
+        "nl": "Opava"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.93886,
+        "lon": 17.90264
+      },
+      "route": "/places/czechia/opava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-otrokovice",
+      "name": "Otrokovice",
+      "localized_names": {
+        "cs": "Otrokovice",
+        "de": "Otrokovice",
+        "en": "Otrokovice",
+        "es": "Otrokovice",
+        "fr": "Otrokovice",
+        "it": "Otrokovice",
+        "nl": "Otrokovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.215397,
+        "lon": 17.513217
+      },
+      "route": "/places/czechia/otrokovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-prerov",
+      "name": "Přerov",
+      "localized_names": {
+        "cs": "Přerov",
+        "de": "Prerau",
+        "en": "Přerov",
+        "es": "Přerov",
+        "fr": "Přerov",
+        "it": "Přerov",
+        "nl": "Přerov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.455792,
+        "lon": 17.451161
+      },
+      "route": "/places/czechia/prerov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-prostejov",
+      "name": "Prostějov",
+      "localized_names": {
+        "cs": "Prostějov",
+        "de": "Proßnitz",
+        "en": "Prostějov",
+        "es": "Prostějov",
+        "fr": "Prostějov",
+        "it": "Prostějov",
+        "nl": "Prostějov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.472214,
+        "lon": 17.109372
+      },
+      "route": "/places/czechia/prostejov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-rymarov",
+      "name": "Rýmařov",
+      "localized_names": {
+        "cs": "Rýmařov",
+        "de": "Römerstadt",
+        "en": "Rýmařov",
+        "es": "Rýmařov",
+        "fr": "Rýmařov",
+        "it": "Rýmařov",
+        "nl": "Rýmařov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.931944,
+        "lon": 17.271944
+      },
+      "route": "/places/czechia/rymarov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-sternberk",
+      "name": "Šternberk",
+      "localized_names": {
+        "cs": "Šternberk",
+        "de": "Sternberg",
+        "en": "Šternberk",
+        "es": "Šternberk",
+        "fr": "Šternberk",
+        "it": "Šternberk",
+        "nl": "Šternberk"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7315025,
+        "lon": 17.2998256
+      },
+      "route": "/places/czechia/sternberk",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-uherske-hradiste",
+      "name": "Uherské Hradiště",
+      "localized_names": {
+        "cs": "Uherské Hradiště",
+        "de": "Uherské Hradiště",
+        "en": "Uherské Hradiště",
+        "es": "Uherské Hradiště",
+        "fr": "Uherské Hradiště",
+        "it": "Uherské Hradiště",
+        "nl": "Uherské Hradiště"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.06975,
+        "lon": 17.45969
+      },
+      "route": "/places/czechia/uherske-hradiste",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-uhersky-brod",
+      "name": "Uherský Brod",
+      "localized_names": {
+        "cs": "Uherský Brod",
+        "de": "Ungarisch Brod",
+        "en": "Uherský Brod",
+        "es": "Uherský Brod",
+        "fr": "Uherský Brod",
+        "it": "Uherský Brod",
+        "nl": "Uherský Brod"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.024923,
+        "lon": 17.647382
+      },
+      "route": "/places/czechia/uhersky-brod",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-unicov",
+      "name": "Uničov",
+      "localized_names": {
+        "cs": "Uničov",
+        "de": "Mährisch Neustadt",
+        "en": "Uničov",
+        "es": "Uničov",
+        "fr": "Uničov",
+        "it": "Uničov",
+        "nl": "Uničov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7709167,
+        "lon": 17.1214361
+      },
+      "route": "/places/czechia/unicov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-valasske-mezirici",
+      "name": "Valašské Meziříčí",
+      "localized_names": {
+        "cs": "Valašské Meziříčí",
+        "de": "Wallachisch Meseritsch",
+        "en": "Valašské Meziříčí",
+        "es": "Valašské Meziříčí",
+        "fr": "Valašské Meziříčí",
+        "it": "Valašské Meziříčí",
+        "nl": "Valašské Meziříčí"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.471944,
+        "lon": 17.971667
+      },
+      "route": "/places/czechia/valasske-mezirici",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-vitkov",
+      "name": "Vítkov",
+      "localized_names": {
+        "cs": "Vítkov",
+        "de": "Wigstadtl",
+        "en": "Vítkov",
+        "es": "Vítkov",
+        "fr": "Vítkov",
+        "it": "Vítkov",
+        "nl": "Vítkov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.774103,
+        "lon": 17.755808
+      },
+      "route": "/places/czechia/vitkov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-vizovice",
+      "name": "Vizovice",
+      "localized_names": {
+        "cs": "Vizovice",
+        "de": "Wisowitz",
+        "en": "Vizovice",
+        "es": "Vizovice",
+        "fr": "Vizovice",
+        "it": "Vizovice",
+        "nl": "Vizovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2199086,
+        "lon": 17.8506533
+      },
+      "route": "/places/czechia/vizovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-vsetin",
+      "name": "Vsetín",
+      "localized_names": {
+        "cs": "Vsetín",
+        "de": "Wsetin",
+        "en": "Vsetín",
+        "es": "Vsetín",
+        "fr": "Vsetín",
+        "it": "Vsetín",
+        "nl": "Vsetín"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.34089454103963,
+        "lon": 17.99941618562994
+      },
+      "route": "/places/czechia/vsetin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-zlin",
+      "name": "Zlín",
+      "localized_names": {
+        "cs": "Zlín",
+        "de": "Zlin",
+        "en": "Zlín",
+        "es": "Zlín",
+        "fr": "Zlín",
+        "it": "Zlín",
+        "nl": "Zlín"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.222775,
+        "lon": 17.659306
+      },
+      "route": "/places/czechia/zlin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

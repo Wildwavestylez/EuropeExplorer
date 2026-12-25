@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-cuxhaven",
+      "name": "Cuxhaven",
+      "route": "/places/germany/cuxhaven",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.8617,
+        "lon": 8.6947
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cuxhaven",
+        "de": "Cuxhaven",
+        "en": "Cuxhaven",
+        "es": "Cuxhaven",
+        "fr": "Cuxhaven",
+        "it": "Cuxhaven",
+        "nl": "Cuxhaven"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-delmenhorst",
       "name": "Delmenhorst",
       "route": "/places/germany/delmenhorst",

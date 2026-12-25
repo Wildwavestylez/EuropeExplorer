@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-waldsassen",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kz-gedenkstaette-flossenbuerg",
+        "name": "KZ-Gedenkstätte Flossenbürg",
+        "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Franzensbad",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-as",
+        "name": "Asch",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kz-gedenkstaette-flossenbuerg",
+        "name": "KZ-Gedenkstätte Flossenbürg",
+        "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kz-gedenkstaette-flossenbuerg",
+        "name": "Flossenbürg Concentration Camp Memorial",
+        "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kz-gedenkstaette-flossenbuerg",
+        "name": "Memorial de Flossenbürg",
+        "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kz-gedenkstaette-flossenbuerg",
+        "name": "Mémorial de Flossenbürg",
+        "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kz-gedenkstaette-flossenbuerg",
+        "name": "Memoriale di Flossenbürg",
+        "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-cheb",
+        "name": "Cheb",
+        "route": "/places/czechia/cheb",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "de-tirschenreuth",
+        "name": "Tirschenreuth",
+        "route": "/places/germany/tirschenreuth",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "de-wunsiedel",
+        "name": "Wunsiedel",
+        "route": "/places/germany/wunsiedel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-as",
+        "name": "Aš",
+        "route": "/places/czechia/as",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "de-kz-gedenkstaette-flossenbuerg",
+        "name": "Herdenkingsplaats Flossenbürg",
+        "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+        "country_code": "DE",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

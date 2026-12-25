@@ -1,0 +1,475 @@
+{
+  "cell_id": "139-192",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "cz-domazlice",
+      "name": "Domažlice",
+      "localized_names": {
+        "cs": "Domažlice",
+        "de": "Taus",
+        "en": "Domažlice",
+        "es": "Domažlice",
+        "fr": "Domažlice",
+        "it": "Domažlice",
+        "nl": "Domažlice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4405,
+        "lon": 12.9298
+      },
+      "route": "/places/czechia/domazlice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-horsovsky-tyn",
+      "name": "Horšovský Týn",
+      "localized_names": {
+        "cs": "Horšovský Týn",
+        "de": "Bischofteinitz",
+        "en": "Horšovský Týn",
+        "es": "Horšovský Týn",
+        "fr": "Horšovský Týn",
+        "it": "Horšovský Týn",
+        "nl": "Horšovský Týn"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5294417,
+        "lon": 12.9443
+      },
+      "route": "/places/czechia/horsovsky-tyn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-marianske-lazne",
+      "name": "Mariánské Lázně",
+      "localized_names": {
+        "cs": "Mariánské Lázně",
+        "de": "Mariánské Lázně",
+        "en": "Mariánské Lázně",
+        "es": "Mariánské Lázně",
+        "fr": "Mariánské Lázně",
+        "it": "Mariánské Lázně",
+        "nl": "Mariánské Lázně"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9775,
+        "lon": 12.7
+      },
+      "route": "/places/czechia/marianske-lazne",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-tachov",
+      "name": "Tachov",
+      "localized_names": {
+        "cs": "Tachov",
+        "de": "Tachau",
+        "en": "Tachov",
+        "es": "Tachov",
+        "fr": "Tachov",
+        "it": "Tachov",
+        "nl": "Tachov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.795,
+        "lon": 12.6335
+      },
+      "route": "/places/czechia/tachov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-cham",
+      "name": "Cham",
+      "localized_names": {
+        "cs": "Cham",
+        "de": "Cham",
+        "en": "Cham",
+        "es": "Cham",
+        "fr": "Cham",
+        "it": "Cham",
+        "nl": "Cham"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2179,
+        "lon": 12.6661
+      },
+      "route": "/places/germany/cham",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kz-gedenkstaette-flossenbuerg",
+      "name": "KZ-Gedenkstätte Flossenbürg",
+      "localized_names": {
+        "cs": "KZ-Gedenkstätte Flossenbürg",
+        "de": "KZ-Gedenkstätte Flossenbürg",
+        "en": "Flossenbürg Concentration Camp Memorial",
+        "es": "Memorial de Flossenbürg",
+        "fr": "Mémorial de Flossenbürg",
+        "it": "Memoriale di Flossenbürg",
+        "nl": "Herdenkingsplaats Flossenbürg"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.7349,
+        "lon": 12.3591
+      },
+      "route": "/places/germany/kz-gedenkstaette-flossenbuerg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-nabburg",
+      "name": "Nabburg",
+      "localized_names": {
+        "cs": "Nabburg",
+        "de": "Nabburg",
+        "en": "Nabburg",
+        "es": "Nabburg",
+        "fr": "Nabburg",
+        "it": "Nabburg",
+        "nl": "Nabburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.454,
+        "lon": 12.18
+      },
+      "route": "/places/germany/nabburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-neustadt-an-der-waldnaab",
+      "name": "Neustadt an der Waldnaab",
+      "localized_names": {
+        "cs": "Neustadt an der Waldnaab",
+        "de": "Neustadt an der Waldnaab",
+        "en": "Neustadt an der Waldnaab",
+        "es": "Neustadt an der Waldnaab",
+        "fr": "Neustadt an der Waldnaab",
+        "it": "Neustadt an der Waldnaab",
+        "nl": "Neustadt an der Waldnaab"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7309,
+        "lon": 12.1726
+      },
+      "route": "/places/germany/neustadt-an-der-waldnaab",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-regensburg",
+      "name": "Regensburg",
+      "localized_names": {
+        "cs": "Řezno",
+        "de": "Regensburg",
+        "en": "Regensburg",
+        "es": "Ratisbona",
+        "fr": "Ratisbonne",
+        "it": "Ratisbona",
+        "nl": "Regensburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.022,
+        "lon": 12.096
+      },
+      "route": "/places/germany/regensburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-regensburg-dom-st-peter",
+      "name": "Regensburg – Dom St. Peter",
+      "localized_names": {
+        "cs": "Dóm sv. Petra v Řezně",
+        "de": "Dom St. Peter",
+        "en": "St Peter’s Cathedral",
+        "es": "Catedral de San Pedro",
+        "fr": "Cathédrale Saint-Pierre",
+        "it": "Cattedrale di San Pietro",
+        "nl": "Dom van Sint-Pieter"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.01963,
+        "lon": 12.09708
+      },
+      "route": "/places/germany/dom-st-peter",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-regensburg-schloss-st-emmeram",
+      "name": "Schloss St. Emmeram / Schloss Thurn und Taxis",
+      "localized_names": {
+        "cs": "Schloss St. Emmeram / Schloss Thurn und Taxis",
+        "de": "Schloss St. Emmeram / Schloss Thurn und Taxis",
+        "en": "St. Emmeram Palace / Thurn and Taxis Palace",
+        "es": "Palacio de San Emmeram / Palacio Thurn y Taxis",
+        "fr": "Palais Saint-Emmeram / Palais Thurn et Taxis",
+        "it": "Palazzo Sant’Emmeram / Palazzo Thurn und Taxis",
+        "nl": "Slot St. Emmeram / Slot Thurn und Taxis"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.01572,
+        "lon": 12.09583
+      },
+      "route": "/places/germany/schloss-st-emmeram",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-regensburg-steinerne-bruecke",
+      "name": "Regensburg – Steinerne Brücke",
+      "localized_names": {
+        "cs": "Kamenný most v Řezně",
+        "de": "Steinerne Brücke",
+        "en": "Stone Bridge",
+        "es": "Puente de Piedra",
+        "fr": "Pont de pierre",
+        "it": "Ponte di pietra",
+        "nl": "Stenen Brug"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.02105,
+        "lon": 12.0985
+      },
+      "route": "/places/germany/steinerne-bruecke",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schwandorf",
+      "name": "Schwandorf",
+      "localized_names": {
+        "cs": "Schwandorf",
+        "de": "Schwandorf",
+        "en": "Schwandorf",
+        "es": "Schwandorf",
+        "fr": "Schwandorf",
+        "it": "Schwandorf",
+        "nl": "Schwandorf"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.3264,
+        "lon": 12.1095
+      },
+      "route": "/places/germany/schwandorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-tirschenreuth",
+      "name": "Tirschenreuth",
+      "localized_names": {
+        "cs": "Tirschenreuth",
+        "de": "Tirschenreuth",
+        "en": "Tirschenreuth",
+        "es": "Tirschenreuth",
+        "fr": "Tirschenreuth",
+        "it": "Tirschenreuth",
+        "nl": "Tirschenreuth"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8802,
+        "lon": 12.342
+      },
+      "route": "/places/germany/tirschenreuth",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-walhalla",
+      "name": "Walhalla",
+      "localized_names": {
+        "cs": "Walhalla",
+        "de": "Walhalla",
+        "en": "Walhalla",
+        "es": "Walhalla",
+        "fr": "Walhalla",
+        "it": "Walhalla",
+        "nl": "Walhalla"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.0301,
+        "lon": 12.2237
+      },
+      "route": "/places/germany/walhalla",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-weiden",
+      "name": "Weiden in der Oberpfalz",
+      "localized_names": {
+        "cs": "Weiden in der Oberpfalz",
+        "de": "Weiden in der Oberpfalz",
+        "en": "Weiden in the Upper Palatinate",
+        "es": "Weiden in el Alto Palatinado",
+        "fr": "Weiden dans le Haut-Palatinat",
+        "it": "Weiden nell'Alto Palatinato",
+        "nl": "Weiden in Opper-Palts"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.67528,
+        "lon": 12.16316
+      },
+      "route": "/places/germany/weiden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

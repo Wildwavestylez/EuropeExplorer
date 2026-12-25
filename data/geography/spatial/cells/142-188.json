@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-loehne",
+      "name": "Löhne",
+      "route": "/places/germany/loehne",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.193,
+        "lon": 8.704
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Löhne",
+        "de": "Löhne",
+        "en": "Löhne",
+        "es": "Löhne",
+        "fr": "Löhne",
+        "it": "Löhne",
+        "nl": "Löhne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-lohne-oldenburg",
       "name": "Lohne (Oldenburg)",
       "route": "/places/germany/lohne-oldenburg",

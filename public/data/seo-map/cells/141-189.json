@@ -1,0 +1,417 @@
+{
+  "cell_id": "141-189",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "de-alfeld-leine",
+      "name": "Alfeld (Leine)",
+      "localized_names": {
+        "cs": "Alfeld (Leine)",
+        "de": "Alfeld (Leine)",
+        "en": "Alfeld (Leine)",
+        "es": "Alfeld (Leine)",
+        "fr": "Alfeld (Leine)",
+        "it": "Alfeld (Leine)",
+        "nl": "Alfeld (Leine)"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9857,
+        "lon": 9.8194
+      },
+      "route": "/places/germany/alfeld-leine",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-driburg",
+      "name": "Bad Driburg",
+      "localized_names": {
+        "cs": "Bad Driburg",
+        "de": "Bad Driburg",
+        "en": "Bad Driburg",
+        "es": "Bad Driburg",
+        "fr": "Bad Driburg",
+        "it": "Bad Driburg",
+        "nl": "Bad Driburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7328,
+        "lon": 9.0194
+      },
+      "route": "/places/germany/bad-driburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-pyrmont",
+      "name": "Bad Pyrmont",
+      "localized_names": {
+        "cs": "Bad Pyrmont",
+        "de": "Bad Pyrmont",
+        "en": "Bad Pyrmont",
+        "es": "Bad Pyrmont",
+        "fr": "Bad Pyrmont",
+        "it": "Bad Pyrmont",
+        "nl": "Bad Pyrmont"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9853,
+        "lon": 9.252
+      },
+      "route": "/places/germany/bad-pyrmont",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-baunatal",
+      "name": "Baunatal",
+      "localized_names": {
+        "cs": "Baunatal",
+        "de": "Baunatal",
+        "en": "Baunatal",
+        "es": "Baunatal",
+        "fr": "Baunatal",
+        "it": "Baunatal",
+        "nl": "Baunatal"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2518,
+        "lon": 9.4154
+      },
+      "route": "/places/germany/baunatal",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-einbeck",
+      "name": "Einbeck",
+      "localized_names": {
+        "cs": "Einbeck",
+        "de": "Einbeck",
+        "en": "Einbeck",
+        "es": "Einbeck",
+        "fr": "Einbeck",
+        "it": "Einbeck",
+        "nl": "Einbeck"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.82,
+        "lon": 9.87
+      },
+      "route": "/places/germany/einbeck",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-goettingen",
+      "name": "Göttingen",
+      "localized_names": {
+        "cs": "Göttingen",
+        "de": "Göttingen",
+        "en": "Göttingen",
+        "es": "Göttingen",
+        "fr": "Göttingen",
+        "it": "Göttingen",
+        "nl": "Göttingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.5328,
+        "lon": 9.9356
+      },
+      "route": "/places/germany/goettingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-hann-muenden",
+      "name": "Hann. Münden",
+      "localized_names": {
+        "cs": "Hann. Münden",
+        "de": "Hann. Münden",
+        "en": "Hann. Münden",
+        "es": "Hann. Münden",
+        "fr": "Hann. Münden",
+        "it": "Hann. Münden",
+        "nl": "Hann. Münden"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4154,
+        "lon": 9.65
+      },
+      "route": "/places/germany/hann-muenden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-hoexter",
+      "name": "Höxter",
+      "localized_names": {
+        "cs": "Höxter",
+        "de": "Höxter",
+        "en": "Höxter",
+        "es": "Höxter",
+        "fr": "Höxter",
+        "it": "Höxter",
+        "nl": "Höxter"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.775,
+        "lon": 9.381
+      },
+      "route": "/places/germany/hoexter",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-holzminden",
+      "name": "Holzminden",
+      "localized_names": {
+        "cs": "Holzminden",
+        "de": "Holzminden",
+        "en": "Holzminden",
+        "es": "Holzminden",
+        "fr": "Holzminden",
+        "it": "Holzminden",
+        "nl": "Holzminden"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.8277,
+        "lon": 9.445
+      },
+      "route": "/places/germany/holzminden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-homberg-efze",
+      "name": "Homberg (Efze)",
+      "localized_names": {
+        "cs": "Homberg (Efze)",
+        "de": "Homberg (Efze)",
+        "en": "Homberg (Efze)",
+        "es": "Homberg (Efze)",
+        "fr": "Homberg (Efze)",
+        "it": "Homberg (Efze)",
+        "nl": "Homberg (Efze)"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0328,
+        "lon": 9.4038
+      },
+      "route": "/places/germany/homberg-efze",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kassel",
+      "name": "Kassel",
+      "localized_names": {
+        "cs": "Kassel",
+        "de": "Kassel",
+        "en": "Kassel",
+        "es": "Kassel",
+        "fr": "Cassel",
+        "it": "Kassel",
+        "nl": "Kassel"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3159,
+        "lon": 9.3936
+      },
+      "route": "/places/germany/kassel",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-stadtoldendorf",
+      "name": "Stadtoldendorf",
+      "localized_names": {
+        "cs": "Stadtoldendorf",
+        "de": "Stadtoldendorf",
+        "en": "Stadtoldendorf",
+        "es": "Stadtoldendorf",
+        "fr": "Stadtoldendorf",
+        "it": "Stadtoldendorf",
+        "nl": "Stadtoldendorf"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.88535,
+        "lon": 9.62753
+      },
+      "route": "/places/germany/stadtoldendorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-vellmar",
+      "name": "Vellmar",
+      "localized_names": {
+        "cs": "Vellmar",
+        "de": "Vellmar",
+        "en": "Vellmar",
+        "es": "Vellmar",
+        "fr": "Vellmar",
+        "it": "Vellmar",
+        "nl": "Vellmar"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3592,
+        "lon": 9.4631
+      },
+      "route": "/places/germany/vellmar",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-witzenhausen",
+      "name": "Witzenhausen",
+      "localized_names": {
+        "cs": "Witzenhausen",
+        "de": "Witzenhausen",
+        "en": "Witzenhausen",
+        "es": "Witzenhausen",
+        "fr": "Witzenhausen",
+        "it": "Witzenhausen",
+        "nl": "Witzenhausen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3419,
+        "lon": 9.8554
+      },
+      "route": "/places/germany/witzenhausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

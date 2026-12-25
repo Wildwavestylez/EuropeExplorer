@@ -1,0 +1,562 @@
+{
+  "cell_id": "140-192",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "cz-as",
+      "name": "Aš",
+      "localized_names": {
+        "cs": "Aš",
+        "de": "Asch",
+        "en": "Aš",
+        "es": "Aš",
+        "fr": "Aš",
+        "it": "Aš",
+        "nl": "Aš"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2239,
+        "lon": 12.1949
+      },
+      "route": "/places/czechia/as",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-cheb",
+      "name": "Cheb",
+      "localized_names": {
+        "cs": "Cheb",
+        "de": "Cheb",
+        "en": "Cheb",
+        "es": "Cheb",
+        "fr": "Cheb",
+        "it": "Cheb",
+        "nl": "Cheb"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0796,
+        "lon": 12.3739
+      },
+      "route": "/places/czechia/cheb",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-frantiskovy-lazne",
+      "name": "Františkovy Lázně",
+      "localized_names": {
+        "cs": "Františkovy Lázně",
+        "de": "Franzensbad",
+        "en": "Františkovy Lázně",
+        "es": "Františkovy Lázně",
+        "fr": "Františkovy Lázně",
+        "it": "Františkovy Lázně",
+        "nl": "Františkovy Lázně"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.117222,
+        "lon": 12.350556
+      },
+      "route": "/places/czechia/frantiskovy-lazne",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-karlovy-vary",
+      "name": "Karlovy Vary",
+      "localized_names": {
+        "cs": "Karlovy Vary",
+        "de": "Karlovy Vary",
+        "en": "Karlovy Vary",
+        "es": "Karlovy Vary",
+        "fr": "Karlovy Vary",
+        "it": "Karlovy Vary",
+        "nl": "Karlovy Vary"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.22386,
+        "lon": 12.88249
+      },
+      "route": "/places/czechia/karlovy-vary",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-kraslice",
+      "name": "Kraslice",
+      "localized_names": {
+        "cs": "Kraslice",
+        "de": "Graslitz",
+        "en": "Kraslice",
+        "es": "Kraslice",
+        "fr": "Kraslice",
+        "it": "Kraslice",
+        "nl": "Kraslice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.323722,
+        "lon": 12.517469
+      },
+      "route": "/places/czechia/kraslice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-ostrov",
+      "name": "Ostrov",
+      "localized_names": {
+        "cs": "Ostrov",
+        "de": "Schlackenwerth",
+        "en": "Ostrov",
+        "es": "Ostrov",
+        "fr": "Ostrov",
+        "it": "Ostrov",
+        "nl": "Ostrov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.305926,
+        "lon": 12.939067
+      },
+      "route": "/places/czechia/ostrov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-sokolov",
+      "name": "Sokolov",
+      "localized_names": {
+        "cs": "Sokolov",
+        "de": "Sokolov",
+        "en": "Sokolov",
+        "es": "Sokolov",
+        "fr": "Sokolov",
+        "it": "Sokolov",
+        "nl": "Sokolov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.180583,
+        "lon": 12.639028
+      },
+      "route": "/places/czechia/sokolov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-altenburg",
+      "name": "Altenburg",
+      "localized_names": {
+        "cs": "Altenburg",
+        "de": "Altenburg",
+        "en": "Altenburg",
+        "es": "Altenburg",
+        "fr": "Altenburg",
+        "it": "Altenburg",
+        "nl": "Altenburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9852,
+        "lon": 12.4333
+      },
+      "route": "/places/germany/altenburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-aue-bad-schlema",
+      "name": "Aue-Bad Schlema",
+      "localized_names": {
+        "cs": "Aue-Bad Schlema",
+        "de": "Aue-Bad Schlema",
+        "en": "Aue-Bad Schlema",
+        "es": "Aue-Bad Schlema",
+        "fr": "Aue-Bad Schlema",
+        "it": "Aue-Bad Schlema",
+        "nl": "Aue-Bad Schlema"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5908,
+        "lon": 12.6982
+      },
+      "route": "/places/germany/aue-bad-schlema",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-auerbach-vogtl",
+      "name": "Auerbach/Vogtl.",
+      "localized_names": {
+        "cs": "Auerbach/Vogtl.",
+        "de": "Auerbach/Vogtl.",
+        "en": "Auerbach/Vogtl.",
+        "es": "Auerbach/Vogtl.",
+        "fr": "Auerbach/Vogtl.",
+        "it": "Auerbach/Vogtl.",
+        "nl": "Auerbach/Vogtl."
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5093,
+        "lon": 12.3997
+      },
+      "route": "/places/germany/auerbach-vogtl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-chemnitz",
+      "name": "Chemnitz",
+      "localized_names": {
+        "cs": "Chemnitz",
+        "de": "Chemnitz",
+        "en": "Chemnitz",
+        "es": "Chemnitz",
+        "fr": "Chemnitz",
+        "it": "Chemnitz",
+        "nl": "Chemnitz"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8322,
+        "lon": 12.9252
+      },
+      "route": "/places/germany/chemnitz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-gera",
+      "name": "Gera",
+      "localized_names": {
+        "cs": "Gera",
+        "de": "Gera",
+        "en": "Gera",
+        "es": "Gera",
+        "fr": "Gera",
+        "it": "Gera",
+        "nl": "Gera"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8803,
+        "lon": 12.0819
+      },
+      "route": "/places/germany/gera",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-glauchau",
+      "name": "Glauchau",
+      "localized_names": {
+        "cs": "Glauchau",
+        "de": "Glauchau",
+        "en": "Glauchau",
+        "es": "Glauchau",
+        "fr": "Glauchau",
+        "it": "Glauchau",
+        "nl": "Glauchau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8167,
+        "lon": 12.5388
+      },
+      "route": "/places/germany/glauchau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-greiz",
+      "name": "Greiz",
+      "localized_names": {
+        "cs": "Greiz",
+        "de": "Greiz",
+        "en": "Greiz",
+        "es": "Greiz",
+        "fr": "Greiz",
+        "it": "Greiz",
+        "nl": "Greiz"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6578,
+        "lon": 12.199
+      },
+      "route": "/places/germany/greiz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-plauen",
+      "name": "Plauen",
+      "localized_names": {
+        "cs": "Plauen",
+        "de": "Plauen",
+        "en": "Plauen",
+        "es": "Plauen",
+        "fr": "Plauen",
+        "it": "Plauen",
+        "nl": "Plauen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.4942,
+        "lon": 12.1354
+      },
+      "route": "/places/germany/plauen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schmoelln",
+      "name": "Schmölln",
+      "localized_names": {
+        "cs": "Schmölln",
+        "de": "Schmölln",
+        "en": "Schmölln",
+        "es": "Schmölln",
+        "fr": "Schmölln",
+        "it": "Schmölln",
+        "nl": "Schmölln"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8964,
+        "lon": 12.3548
+      },
+      "route": "/places/germany/schmoelln",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-waldsassen",
+      "name": "Waldsassen",
+      "localized_names": {
+        "cs": "Waldsassen",
+        "de": "Waldsassen",
+        "en": "Waldsassen",
+        "es": "Waldsassen",
+        "fr": "Waldsassen",
+        "it": "Waldsassen",
+        "nl": "Waldsassen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.00408,
+        "lon": 12.30939
+      },
+      "route": "/places/germany/waldsassen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wunsiedel",
+      "name": "Wunsiedel",
+      "localized_names": {
+        "cs": "Wunsiedel",
+        "de": "Wunsiedel",
+        "en": "Wunsiedel",
+        "es": "Wunsiedel",
+        "fr": "Wunsiedel",
+        "it": "Wunsiedel",
+        "nl": "Wunsiedel"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.038,
+        "lon": 12.00423
+      },
+      "route": "/places/germany/wunsiedel",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-zwickau",
+      "name": "Zwickau",
+      "localized_names": {
+        "cs": "Zwickau",
+        "de": "Zwickau",
+        "en": "Zwickau",
+        "es": "Zwickau",
+        "fr": "Zwickau",
+        "it": "Zwickau",
+        "nl": "Zwickau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7189,
+        "lon": 12.4969
+      },
+      "route": "/places/germany/zwickau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

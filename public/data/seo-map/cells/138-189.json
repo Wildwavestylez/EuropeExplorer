@@ -1,0 +1,678 @@
+{
+  "cell_id": "138-189",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "de-albstadt",
+      "name": "Albstadt",
+      "localized_names": {
+        "cs": "Albstadt",
+        "de": "Albstadt",
+        "en": "Albstadt",
+        "es": "Albstadt",
+        "fr": "Albstadt",
+        "it": "Albstadt",
+        "nl": "Albstadt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2127,
+        "lon": 9.0265
+      },
+      "route": "/places/germany/albstadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-saulgau",
+      "name": "Bad Saulgau",
+      "localized_names": {
+        "cs": "Bad Saulgau",
+        "de": "Bad Saulgau",
+        "en": "Bad Saulgau",
+        "es": "Bad Saulgau",
+        "fr": "Bad Saulgau",
+        "it": "Bad Saulgau",
+        "nl": "Bad Saulgau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0176,
+        "lon": 9.4997
+      },
+      "route": "/places/germany/bad-saulgau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-biberach-an-der-riss",
+      "name": "Biberach an der Riß",
+      "localized_names": {
+        "cs": "Biberach an der Riß",
+        "de": "Biberach an der Riß",
+        "en": "Biberach an der Riß",
+        "es": "Biberach an der Riß",
+        "fr": "Biberach an der Riß",
+        "it": "Biberach an der Riß",
+        "nl": "Biberach an der Riß"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0992,
+        "lon": 9.79
+      },
+      "route": "/places/germany/biberach-an-der-riss",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bietigheim-bissingen",
+      "name": "Bietigheim-Bissingen",
+      "localized_names": {
+        "cs": "Bietigheim-Bissingen",
+        "de": "Bietigheim-Bissingen",
+        "en": "Bietigheim-Bissingen",
+        "es": "Bietigheim-Bissingen",
+        "fr": "Bietigheim-Bissingen",
+        "it": "Bietigheim-Bissingen",
+        "nl": "Bietigheim-Bissingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.95929,
+        "lon": 9.12567
+      },
+      "route": "/places/germany/bietigheim-bissingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-blaustein",
+      "name": "Blaustein",
+      "localized_names": {
+        "cs": "Blaustein",
+        "de": "Blaustein",
+        "en": "Blaustein",
+        "es": "Blaustein",
+        "fr": "Blaustein",
+        "it": "Blaustein",
+        "nl": "Blaustein"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.4166,
+        "lon": 9.8982
+      },
+      "route": "/places/germany/blaustein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-boeblingen",
+      "name": "Böblingen",
+      "localized_names": {
+        "cs": "Böblingen",
+        "de": "Böblingen",
+        "en": "Böblingen",
+        "es": "Böblingen",
+        "fr": "Böblingen",
+        "it": "Böblingen",
+        "nl": "Böblingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.6833,
+        "lon": 9.0117
+      },
+      "route": "/places/germany/boeblingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-ehingen-donau",
+      "name": "Ehingen (Donau)",
+      "localized_names": {
+        "cs": "Ehingen (Donau)",
+        "de": "Ehingen (Donau)",
+        "en": "Ehingen (Danube)",
+        "es": "Ehingen (Danubio)",
+        "fr": "Ehingen (Danube)",
+        "it": "Ehingen (Danubio)",
+        "nl": "Ehingen (Donau)"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2834,
+        "lon": 9.7275
+      },
+      "route": "/places/germany/ehingen-donau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-esslingen-am-neckar",
+      "name": "Esslingen am Neckar",
+      "localized_names": {
+        "cs": "Esslingen am Neckar",
+        "de": "Esslingen am Neckar",
+        "en": "Esslingen am Neckar",
+        "es": "Esslingen am Neckar",
+        "fr": "Esslingen am Neckar",
+        "it": "Esslingen am Neckar",
+        "nl": "Esslingen am Neckar"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.741,
+        "lon": 9.304
+      },
+      "route": "/places/germany/esslingen-am-neckar",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-filderstadt",
+      "name": "Filderstadt",
+      "localized_names": {
+        "cs": "Filderstadt",
+        "de": "Filderstadt",
+        "en": "Filderstadt",
+        "es": "Filderstadt",
+        "fr": "Filderstadt",
+        "it": "Filderstadt",
+        "nl": "Filderstadt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.680261,
+        "lon": 9.218619
+      },
+      "route": "/places/germany/filderstadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-geislingen-an-der-steige",
+      "name": "Geislingen an der Steige",
+      "localized_names": {
+        "cs": "Geislingen an der Steige",
+        "de": "Geislingen an der Steige",
+        "en": "Geislingen an der Steige",
+        "es": "Geislingen an der Steige",
+        "fr": "Geislingen an der Steige",
+        "it": "Geislingen an der Steige",
+        "nl": "Geislingen an der Steige"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.61438,
+        "lon": 9.84348
+      },
+      "route": "/places/germany/geislingen-an-der-steige",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-goeppingen",
+      "name": "Göppingen",
+      "localized_names": {
+        "cs": "Göppingen",
+        "de": "Göppingen",
+        "en": "Göppingen",
+        "es": "Göppingen",
+        "fr": "Göppingen",
+        "it": "Göppingen",
+        "nl": "Göppingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.705524,
+        "lon": 9.651435
+      },
+      "route": "/places/germany/goeppingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-laupheim",
+      "name": "Laupheim",
+      "localized_names": {
+        "cs": "Laupheim",
+        "de": "Laupheim",
+        "en": "Laupheim",
+        "es": "Laupheim",
+        "fr": "Laupheim",
+        "it": "Laupheim",
+        "nl": "Laupheim"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2274,
+        "lon": 9.8847
+      },
+      "route": "/places/germany/laupheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-ludwigsburg",
+      "name": "Ludwigsburg",
+      "localized_names": {
+        "cs": "Ludwigsburg",
+        "de": "Ludwigsburg",
+        "en": "Ludwigsburg",
+        "es": "Ludwigsburg",
+        "fr": "Ludwigsburg",
+        "it": "Ludwigsburg",
+        "nl": "Ludwigsburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8975,
+        "lon": 9.1919
+      },
+      "route": "/places/germany/ludwigsburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-metzingen",
+      "name": "Metzingen",
+      "localized_names": {
+        "cs": "Metzingen",
+        "de": "Metzingen",
+        "en": "Metzingen",
+        "es": "Metzingen",
+        "fr": "Metzingen",
+        "it": "Metzingen",
+        "nl": "Metzingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.54075,
+        "lon": 9.28664
+      },
+      "route": "/places/germany/metzingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-reutlingen",
+      "name": "Reutlingen",
+      "localized_names": {
+        "cs": "Reutlingen",
+        "de": "Reutlingen",
+        "en": "Reutlingen",
+        "es": "Reutlingen",
+        "fr": "Reutlingen",
+        "it": "Reutlingen",
+        "nl": "Reutlingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.4926,
+        "lon": 9.2076
+      },
+      "route": "/places/germany/reutlingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schorndorf",
+      "name": "Schorndorf",
+      "localized_names": {
+        "cs": "Schorndorf",
+        "de": "Schorndorf",
+        "en": "Schorndorf",
+        "es": "Schorndorf",
+        "fr": "Schorndorf",
+        "it": "Schorndorf",
+        "nl": "Schorndorf"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8056,
+        "lon": 9.5279
+      },
+      "route": "/places/germany/schorndorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schwabisch-gmuend",
+      "name": "Schwäbisch Gmünd",
+      "localized_names": {
+        "cs": "Schwäbisch Gmünd",
+        "de": "Schwäbisch Gmünd",
+        "en": "Schwäbisch Gmünd",
+        "es": "Schwäbisch Gmünd",
+        "fr": "Schwäbisch Gmünd",
+        "it": "Schwäbisch Gmünd",
+        "nl": "Schwäbisch Gmünd"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7994,
+        "lon": 9.7984
+      },
+      "route": "/places/germany/schwabisch-gmuend",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-sigmaringen",
+      "name": "Sigmaringen",
+      "localized_names": {
+        "cs": "Sigmaringen",
+        "de": "Sigmaringen",
+        "en": "Sigmaringen",
+        "es": "Sigmaringen",
+        "fr": "Sigmaringen",
+        "it": "Sigmaringen",
+        "nl": "Sigmaringen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.085,
+        "lon": 9.2165
+      },
+      "route": "/places/germany/sigmaringen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-sindelfingen",
+      "name": "Sindelfingen",
+      "localized_names": {
+        "cs": "Sindelfingen",
+        "de": "Sindelfingen",
+        "en": "Sindelfingen",
+        "es": "Sindelfingen",
+        "fr": "Sindelfingen",
+        "it": "Sindelfingen",
+        "nl": "Sindelfingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.713,
+        "lon": 9.003
+      },
+      "route": "/places/germany/sindelfingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-stuttgart",
+      "name": "Stuttgart",
+      "localized_names": {
+        "cs": "Stuttgart",
+        "de": "Stuttgart",
+        "en": "Stuttgart",
+        "es": "Stuttgart",
+        "fr": "Stuttgart",
+        "it": "Stoccarda",
+        "nl": "Stuttgart"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7785,
+        "lon": 9.1795
+      },
+      "route": "/places/germany/stuttgart",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-tuebingen",
+      "name": "Tübingen",
+      "localized_names": {
+        "cs": "Tübingen",
+        "de": "Tübingen",
+        "en": "Tübingen",
+        "es": "Tubinga",
+        "fr": "Tübingen",
+        "it": "Tubinga",
+        "nl": "Tübingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5205,
+        "lon": 9.0538
+      },
+      "route": "/places/germany/tuebingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-ulm",
+      "name": "Ulm",
+      "localized_names": {
+        "cs": "Ulm",
+        "de": "Ulm",
+        "en": "Ulm",
+        "es": "Ulm",
+        "fr": "Ulm",
+        "it": "Ulm",
+        "nl": "Ulm"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3985,
+        "lon": 9.9915
+      },
+      "route": "/places/germany/ulm",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-waiblingen",
+      "name": "Waiblingen",
+      "localized_names": {
+        "cs": "Waiblingen",
+        "de": "Waiblingen",
+        "en": "Waiblingen",
+        "es": "Waiblingen",
+        "fr": "Waiblingen",
+        "it": "Waiblingen",
+        "nl": "Waiblingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8318,
+        "lon": 9.3143
+      },
+      "route": "/places/germany/waiblingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "cell_id": "139-200",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 20,
+    "maxLon": 21
+  },
+  "destinations": [
+    {
+      "id": "sk-belianska-jaskyna",
+      "name": "Belianská jeskyně",
+      "localized_names": {
+        "cs": "Belianská jeskyně",
+        "de": "Belaer Tropfsteinhöhle",
+        "en": "Belianska Cave",
+        "es": "Cueva de Belianska",
+        "fr": "Grotte de Belianska",
+        "it": "Grotta di Belianska",
+        "nl": "Belianska-grot"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.2288017,
+        "lon": 20.3115997
+      },
+      "route": "/places/slovakia/belianska-jaskyna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-cerveny-klastor",
+      "name": "Červený kláštor",
+      "localized_names": {
+        "cs": "Červený kláštor",
+        "de": "Rotes Kloster Červený Kláštor",
+        "en": "Červený Kláštor Monastery",
+        "es": "Monasterio de Červený Kláštor",
+        "fr": "Monastère de Červený Kláštor",
+        "it": "Monastero di Červený Kláštor",
+        "nl": "Klooster Červený Kláštor"
+      },
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.3994,
+        "lon": 20.41667
+      },
+      "route": "/places/slovakia/cerveny-klastor",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-hrebienok",
+      "name": "Hrebienok",
+      "localized_names": {
+        "cs": "Hrebienok",
+        "de": "Hrebienok",
+        "en": "Hrebienok",
+        "es": "Hrebienok",
+        "fr": "Hrebienok",
+        "it": "Hrebienok",
+        "nl": "Hrebienok"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.1587219,
+        "lon": 20.2247047
+      },
+      "route": "/places/slovakia/hrebienok",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-kezmarok",
+      "name": "Kežmarok",
+      "localized_names": {
+        "cs": "Kežmarok",
+        "de": "Kežmarok",
+        "en": "Kežmarok",
+        "es": "Kežmarok",
+        "fr": "Kežmarok",
+        "it": "Kežmarok",
+        "nl": "Kežmarok"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1354008,
+        "lon": 20.4303697
+      },
+      "route": "/places/slovakia/kezmarok",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-kezmarsky-hrad",
+      "name": "Kežmarský hrad",
+      "localized_names": {
+        "cs": "Kežmarský hrad",
+        "de": "Burg Kežmarok",
+        "en": "Kežmarok Castle",
+        "es": "Castillo de Kežmarok",
+        "fr": "Château de Kežmarok",
+        "it": "Castello di Kežmarok",
+        "nl": "Kasteel Kežmarok"
+      },
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.139836,
+        "lon": 20.433114
+      },
+      "route": "/places/slovakia/kezmarsky-hrad",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-levoca",
+      "name": "Levoča",
+      "localized_names": {
+        "cs": "Levoča",
+        "de": "Levoča",
+        "en": "Levoča",
+        "es": "Levoča",
+        "fr": "Levoča",
+        "it": "Levoča",
+        "nl": "Levoča"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.026,
+        "lon": 20.5888
+      },
+      "route": "/places/slovakia/levoca",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-lipany",
+      "name": "Lipany",
+      "localized_names": {
+        "cs": "Lipany",
+        "de": "Lipany",
+        "en": "Lipany",
+        "es": "Lipany",
+        "fr": "Lipany",
+        "it": "Lipany",
+        "nl": "Lipany"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.15453,
+        "lon": 20.96339
+      },
+      "route": "/places/slovakia/lipany",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-lomnicky-stit",
+      "name": "Lomnický štít",
+      "localized_names": {
+        "cs": "Lomnický štít",
+        "de": "Lomnický štít",
+        "en": "Lomnický Peak",
+        "es": "Pico Lomnický",
+        "fr": "Pic Lomnický",
+        "it": "Cima Lomnický",
+        "nl": "Lomnický-berg"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.195214,
+        "lon": 20.213405
+      },
+      "route": "/places/slovakia/lomnicky-stit",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-lubovniansky-hrad-a-skanzen",
+      "name": "Ľubovniansky hrad a skanzen",
+      "localized_names": {
+        "cs": "Ľubovniansky hrad a skanzen",
+        "de": "Burg Ľubovňa und Freilichtmuseum",
+        "en": "Ľubovňa Castle and Open-Air Museum",
+        "es": "Castillo de Ľubovňa y museo al aire libre",
+        "fr": "Château de Ľubovňa et musée de plein air",
+        "it": "Castello di Ľubovňa e museo all’aperto",
+        "nl": "Kasteel Ľubovňa en openluchtmuseum"
+      },
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.315264,
+        "lon": 20.699533
+      },
+      "route": "/places/slovakia/lubovniansky-hrad-a-skanzen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-pieniny-prielom-dunajca",
+      "name": "Pieniny a Prielom Dunajca",
+      "localized_names": {
+        "cs": "Pieniny a Prielom Dunajca",
+        "de": "Pieninen und Dunajec-Durchbruch",
+        "en": "Pieniny and the Dunajec Gorge",
+        "es": "Pieniny y el desfiladero del Dunajec",
+        "fr": "Pieniny et les gorges du Dunajec",
+        "it": "Pieniny e gola del Dunajec",
+        "nl": "Pieniny en de Dunajec-kloof"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.3894445,
+        "lon": 20.4556945
+      },
+      "route": "/places/slovakia/pieniny-prielom-dunajca",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-podolinec",
+      "name": "Podolínec",
+      "localized_names": {
+        "cs": "Podolínec",
+        "de": "Podolínec",
+        "en": "Podolínec",
+        "es": "Podolínec",
+        "fr": "Podolínec",
+        "it": "Podolínec",
+        "nl": "Podolínec"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2575,
+        "lon": 20.53417
+      },
+      "route": "/places/slovakia/podolinec",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-poprad",
+      "name": "Poprad",
+      "localized_names": {
+        "cs": "Poprad",
+        "de": "Poprad",
+        "en": "Poprad",
+        "es": "Poprad",
+        "fr": "Poprad",
+        "it": "Poprad",
+        "nl": "Poprad"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.05478,
+        "lon": 20.299691
+      },
+      "route": "/places/slovakia/poprad",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-popradske-pleso-symbolicky-cintorin",
+      "name": "Popradské pleso a Symbolický cintorín",
+      "localized_names": {
+        "cs": "Popradské pleso a Symbolický cintorín",
+        "de": "Popradské Pleso und der Symbolische Friedhof",
+        "en": "Popradské Pleso and the Symbolic Cemetery",
+        "es": "Popradské pleso y el Cementerio Simbólico",
+        "fr": "Popradské pleso et le cimetière symbolique",
+        "it": "Popradské pleso e il Cimitero simbolico",
+        "nl": "Popradské pleso en de Symbolische Begraafplaats"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.1535602,
+        "lon": 20.0798558
+      },
+      "route": "/places/slovakia/popradske-pleso-symbolicky-cintorin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-spisska-bela",
+      "name": "Spišská Belá",
+      "localized_names": {
+        "cs": "Spišská Belá",
+        "de": "Spišská Belá",
+        "en": "Spišská Belá",
+        "es": "Spišská Belá",
+        "fr": "Spišská Belá",
+        "it": "Spišská Belá",
+        "nl": "Spišská Belá"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.185833,
+        "lon": 20.456667
+      },
+      "route": "/places/slovakia/spisska-bela",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-spisska-stara-ves",
+      "name": "Spišská Stará Ves",
+      "localized_names": {
+        "cs": "Spišská Stará Ves",
+        "de": "Spišská Stará Ves",
+        "en": "Spišská Stará Ves",
+        "es": "Spišská Stará Ves",
+        "fr": "Spišská Stará Ves",
+        "it": "Spišská Stará Ves",
+        "nl": "Spišská Stará Ves"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.383344,
+        "lon": 20.358365
+      },
+      "route": "/places/slovakia/spisska-stara-ves",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-spissky-hrad-spisska-kapitula",
+      "name": "Spišský hrad a Spišská Kapitula",
+      "localized_names": {
+        "cs": "Spišský hrad a Spišská Kapitula",
+        "de": "Zipser Burg und Zipser Kapitel",
+        "en": "Spiš Castle and Spiš Chapter",
+        "es": "Castillo de Spiš y Capítulo de Spiš",
+        "fr": "Château de Spiš et Chapitre de Spiš",
+        "it": "Castello di Spiš e Capitolo di Spiš",
+        "nl": "Burcht van Spiš en Spišská Kapitula"
+      },
+      "country_code": "SK",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 49,
+        "lon": 20.759
+      },
+      "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-stara-lubovna",
+      "name": "Stará Ľubovňa",
+      "localized_names": {
+        "cs": "Stará Ľubovňa",
+        "de": "Stará Ľubovňa",
+        "en": "Stará Ľubovňa",
+        "es": "Stará Ľubovňa",
+        "fr": "Stará Ľubovňa",
+        "it": "Stará Ľubovňa",
+        "nl": "Stará Ľubovňa"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.3025,
+        "lon": 20.69056
+      },
+      "route": "/places/slovakia/stara-lubovna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-strbske-pleso",
+      "name": "Štrbské pleso",
+      "localized_names": {
+        "cs": "Štrbské pleso",
+        "de": "Štrbské pleso",
+        "en": "Štrbské pleso",
+        "es": "Lago Štrbské pleso",
+        "fr": "Lac Štrbské pleso",
+        "it": "Lago Štrbské pleso",
+        "nl": "Meer van Štrbské pleso"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.12222,
+        "lon": 20.05777
+      },
+      "route": "/places/slovakia/strbske-pleso",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-svit",
+      "name": "Svit",
+      "localized_names": {
+        "cs": "Svit",
+        "de": "Svit",
+        "en": "Svit",
+        "es": "Svit",
+        "fr": "Svit",
+        "it": "Svit",
+        "nl": "Svit"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.059817,
+        "lon": 20.194349
+      },
+      "route": "/places/slovakia/svit",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-vysoke-tatry",
+      "name": "Vysoké Tatry",
+      "localized_names": {
+        "cs": "Vysoké Tatry",
+        "de": "Hohe Tatra",
+        "en": "High Tatras",
+        "es": "Altos Tatras",
+        "fr": "Hautes Tatras",
+        "it": "Alti Tatra",
+        "nl": "Hoge Tatra"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.140556,
+        "lon": 20.223611
+      },
+      "route": "/places/slovakia/vysoke-tatry",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-zla-diera",
+      "name": "Jeskyně Zlá diera",
+      "localized_names": {
+        "cs": "Jeskyně Zlá diera",
+        "de": "Höhle Zlá diera",
+        "en": "Zlá diera Cave",
+        "es": "Cueva Zlá diera",
+        "fr": "Grotte Zlá diera",
+        "it": "Grotta Zlá diera",
+        "nl": "Grot Zlá diera"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.070092,
+        "lon": 20.9403422
+      },
+      "route": "/places/slovakia/zla-diera",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

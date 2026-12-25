@@ -349,6 +349,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-poessneck",
+      "name": "Pößneck",
+      "route": "/places/germany/poessneck",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6936,
+        "lon": 11.5929
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pößneck",
+        "de": "Pößneck",
+        "en": "Pößneck",
+        "es": "Pößneck",
+        "fr": "Pößneck",
+        "it": "Pößneck",
+        "nl": "Pößneck"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-rudolstadt",
       "name": "Rudolstadt",
       "route": "/places/germany/rudolstadt",
@@ -499,6 +530,68 @@
         "fr": "Stadtroda",
         "it": "Stadtroda",
         "nl": "Stadtroda"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-weimar",
+      "name": "Weimar",
+      "route": "/places/germany/weimar",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9795,
+        "lon": 11.329
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Weimar",
+        "de": "Weimar",
+        "en": "Weimar",
+        "es": "Weimar",
+        "fr": "Weimar",
+        "it": "Weimar",
+        "nl": "Weimar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-zeulenroda-triebes",
+      "name": "Zeulenroda-Triebes",
+      "route": "/places/thuringia/zeulenroda-triebes",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6522,
+        "lon": 11.9837
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zeulenroda-Triebes",
+        "de": "Zeulenroda-Triebes",
+        "en": "Zeulenroda-Triebes",
+        "es": "Zeulenroda-Triebes",
+        "fr": "Zeulenroda-Triebes",
+        "it": "Zeulenroda-Triebes",
+        "nl": "Zeulenroda-Triebes"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

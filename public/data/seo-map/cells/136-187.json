@@ -1,0 +1,533 @@
+{
+  "cell_id": "136-187",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "ch-bern",
+      "name": "Bern",
+      "localized_names": {
+        "cs": "Bern",
+        "de": "Bern",
+        "en": "Bern",
+        "es": "Berna",
+        "fr": "Berne",
+        "it": "Berna",
+        "nl": "Bern"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.948,
+        "lon": 7.4474
+      },
+      "route": "/places/switzerland/bern",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-berner-muenster",
+      "name": "Berner Münster",
+      "localized_names": {
+        "cs": "Berner Münster",
+        "de": "Berner Münster",
+        "en": "Bern Minster",
+        "es": "Catedral de Berna",
+        "fr": "Münster de Berne",
+        "it": "Cattedrale di Berna",
+        "nl": "Berner Münster"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.9473,
+        "lon": 7.4512
+      },
+      "route": "/places/switzerland/berner-muenster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-bundeshaus",
+      "name": "Bundeshaus",
+      "localized_names": {
+        "cs": "Bundeshaus",
+        "de": "Bundeshaus",
+        "en": "Bundeshaus",
+        "es": "Bundeshaus",
+        "fr": "Bundeshaus",
+        "it": "Bundeshaus",
+        "nl": "Bundeshaus"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.9472,
+        "lon": 7.4442
+      },
+      "route": "/places/switzerland/bundeshaus",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-crans-montana",
+      "name": "Crans-Montana",
+      "localized_names": {
+        "cs": "Crans-Montana",
+        "de": "Crans-Montana",
+        "en": "Crans-Montana",
+        "es": "Crans-Montana",
+        "fr": "Crans-Montana",
+        "it": "Crans-Montana",
+        "nl": "Crans-Montana"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.3075,
+        "lon": 7.4675
+      },
+      "route": "/places/switzerland/crans-montana",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-fribourg",
+      "name": "Fribourg",
+      "localized_names": {
+        "cs": "Fribourg",
+        "de": "Freiburg im Üechtland",
+        "en": "Fribourg",
+        "es": "Friburgo",
+        "fr": "Fribourg",
+        "it": "Friburgo",
+        "nl": "Fribourg"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8065,
+        "lon": 7.1619
+      },
+      "route": "/places/switzerland/fribourg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-grande-dixence",
+      "name": "Grande Dixence",
+      "localized_names": {
+        "cs": "Grande Dixence",
+        "de": "Grande Dixence",
+        "en": "Grande Dixence",
+        "es": "Grande Dixence",
+        "fr": "Grande Dixence",
+        "it": "Grande Dixence",
+        "nl": "Grande Dixence"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.0803,
+        "lon": 7.4077
+      },
+      "route": "/places/switzerland/grande-dixence",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-gruyeres",
+      "name": "Gruyères",
+      "localized_names": {
+        "cs": "Gruyères",
+        "de": "Gruyères / Greyerz",
+        "en": "Gruyères",
+        "es": "Gruyères",
+        "fr": "Gruyères",
+        "it": "Gruyères",
+        "nl": "Gruyères"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.5778,
+        "lon": 7.0821
+      },
+      "route": "/places/switzerland/gruyeres",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-interlaken",
+      "name": "Interlaken",
+      "localized_names": {
+        "cs": "Interlaken",
+        "de": "Interlaken",
+        "en": "Interlaken",
+        "es": "Interlaken",
+        "fr": "Interlaken",
+        "it": "Interlaken",
+        "nl": "Interlaken"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6863,
+        "lon": 7.8632
+      },
+      "route": "/places/switzerland/interlaken",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-jungfraujoch",
+      "name": "Jungfraujoch",
+      "localized_names": {
+        "cs": "Jungfraujoch",
+        "de": "Jungfraujoch",
+        "en": "Jungfraujoch",
+        "es": "Jungfraujoch",
+        "fr": "Jungfraujoch",
+        "it": "Jungfraujoch",
+        "nl": "Jungfraujoch"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.5475,
+        "lon": 7.9827
+      },
+      "route": "/places/switzerland/jungfraujoch",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-lauterbrunnen",
+      "name": "Lauterbrunnen",
+      "localized_names": {
+        "cs": "Lauterbrunnen",
+        "de": "Lauterbrunnen",
+        "en": "Lauterbrunnen",
+        "es": "Lauterbrunnen",
+        "fr": "Lauterbrunnen",
+        "it": "Lauterbrunnen",
+        "nl": "Lauterbrunnen"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.5933,
+        "lon": 7.9094
+      },
+      "route": "/places/switzerland/lauterbrunnen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-martigny",
+      "name": "Martigny",
+      "localized_names": {
+        "cs": "Martigny",
+        "de": "Martigny",
+        "en": "Martigny",
+        "es": "Martigny",
+        "fr": "Martigny",
+        "it": "Martigny",
+        "nl": "Martigny"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1028,
+        "lon": 7.0724
+      },
+      "route": "/places/switzerland/martigny",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-murten-morat",
+      "name": "Murten / Morat",
+      "localized_names": {
+        "cs": "Murten / Morat",
+        "de": "Murten / Morat",
+        "en": "Murten / Morat",
+        "es": "Murten / Morat",
+        "fr": "Morat / Murten",
+        "it": "Murten / Morat",
+        "nl": "Murten / Morat"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.9285,
+        "lon": 7.1172
+      },
+      "route": "/places/switzerland/murten-morat",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-oeschinensee",
+      "name": "Oeschinensee",
+      "localized_names": {
+        "cs": "Oeschinensee",
+        "de": "Oeschinensee",
+        "en": "Oeschinensee",
+        "es": "Oeschinensee",
+        "fr": "Oeschinensee",
+        "it": "Oeschinensee",
+        "nl": "Oeschinensee"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.5017,
+        "lon": 7.7169
+      },
+      "route": "/places/switzerland/oeschinensee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-saas-fee",
+      "name": "Saas-Fee",
+      "localized_names": {
+        "cs": "Saas-Fee",
+        "de": "Saas-Fee",
+        "en": "Saas-Fee",
+        "es": "Saas-Fee",
+        "fr": "Saas-Fee",
+        "it": "Saas-Fee",
+        "nl": "Saas-Fee"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1011,
+        "lon": 7.927
+      },
+      "route": "/places/switzerland/saas-fee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-sion",
+      "name": "Sion (Sitten)",
+      "localized_names": {
+        "cs": "Sion (Sitten)",
+        "de": "Sitten",
+        "en": "Sion",
+        "es": "Sion",
+        "fr": "Sion",
+        "it": "Sion",
+        "nl": "Sion"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.2339,
+        "lon": 7.3639
+      },
+      "route": "/places/switzerland/sion-sitten",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-thun",
+      "name": "Thun",
+      "localized_names": {
+        "cs": "Thun",
+        "de": "Thun",
+        "en": "Thun",
+        "es": "Thun",
+        "fr": "Thoune",
+        "it": "Thun",
+        "nl": "Thun"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.7512,
+        "lon": 7.6217
+      },
+      "route": "/places/switzerland/thun",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-zermatt",
+      "name": "Zermatt",
+      "localized_names": {
+        "cs": "Zermatt",
+        "de": "Zermatt",
+        "en": "Zermatt",
+        "es": "Zermatt",
+        "fr": "Zermatt",
+        "it": "Zermatt",
+        "nl": "Zermatt"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.0207,
+        "lon": 7.7491
+      },
+      "route": "/places/switzerland/zermatt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-zytglogge",
+      "name": "Zytglogge",
+      "localized_names": {
+        "cs": "Zytglogge",
+        "de": "Zytglogge",
+        "en": "Zytglogge",
+        "es": "Zytglogge",
+        "fr": "Zytglogge",
+        "it": "Zytglogge",
+        "nl": "Zytglogge"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.9486,
+        "lon": 7.4474
+      },
+      "route": "/places/switzerland/zytglogge",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

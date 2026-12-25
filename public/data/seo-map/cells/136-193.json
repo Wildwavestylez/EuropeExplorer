@@ -1,0 +1,649 @@
+{
+  "cell_id": "136-193",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 13,
+    "maxLon": 14
+  },
+  "destinations": [
+    {
+      "id": "at-bad-kleinkirchheim",
+      "name": "Bad Kleinkirchheim",
+      "localized_names": {
+        "cs": "Bad Kleinkirchheim",
+        "de": "Bad Kleinkirchheim",
+        "en": "Bad Kleinkirchheim",
+        "es": "Bad Kleinkirchheim",
+        "fr": "Bad Kleinkirchheim",
+        "it": "Bad Kleinkirchheim",
+        "nl": "Bad Kleinkirchheim"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.813762,
+        "lon": 13.792475
+      },
+      "route": "/places/austria/bad-kleinkirchheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-bunkermuseum-wurzenpass",
+      "name": "Bunkermuseum Wurzenpass",
+      "localized_names": {
+        "cs": "Bunkermuseum Wurzenpass",
+        "de": "Bunkermuseum Wurzenpass",
+        "en": "Bunkermuseum Wurzenpass",
+        "es": "Bunkermuseum Wurzenpass",
+        "fr": "Bunkermuseum Wurzenpass",
+        "it": "Bunkermuseum Wurzenpass",
+        "nl": "Bunkermuseum Wurzenpass"
+      },
+      "country_code": "AT",
+      "type": "museum",
+      "coordinates": {
+        "lat": 46.53523,
+        "lon": 13.74665
+      },
+      "route": "/places/austria/bunkermuseum-wurzenpass",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-dreilaendereck",
+      "name": "Dreiländereck",
+      "localized_names": {
+        "cs": "Dreiländereck",
+        "de": "Dreiländereck",
+        "en": "Three-Country Point",
+        "es": "Punto de las Tres Fronteras",
+        "fr": "Point des Trois Frontières",
+        "it": "Punto dei Tre Confini",
+        "nl": "Drielandenpunt"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.523031,
+        "lon": 13.714192
+      },
+      "route": "/places/austria/dreilaendereck",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-faaker-see",
+      "name": "Faaker See – korutanské jezero",
+      "localized_names": {
+        "cs": "Faaker See",
+        "de": "Faaker See",
+        "en": "Lake Faak",
+        "es": "Lago Faak",
+        "fr": "Lac de Faak",
+        "it": "Lago di Faak",
+        "nl": "Faaker See"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.57778,
+        "lon": 13.925
+      },
+      "route": "/places/austria/faaker-see",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-garnitzenklamm",
+      "name": "Garnitzenklamm",
+      "localized_names": {
+        "cs": "Garnitzenklamm",
+        "de": "Garnitzenklamm",
+        "en": "Garnitzenklamm",
+        "es": "Garnitzenklamm",
+        "fr": "Garnitzenklamm",
+        "it": "Garnitzenklamm",
+        "nl": "Garnitzenklamm"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.596986,
+        "lon": 13.351422
+      },
+      "route": "/places/austria/garnitzenklamm",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-geopark-karnische-alpen",
+      "name": "Geopark Karnische Alpen",
+      "localized_names": {
+        "cs": "Geopark Karnské Alpy",
+        "de": "Geopark Karnische Alpen",
+        "en": "Carnic Alps Geopark",
+        "es": "Geoparque de los Alpes Cárnicos",
+        "fr": "Géoparc des Alpes carniques",
+        "it": "Geoparco delle Alpi Carniche",
+        "nl": "Geopark Karnische Alpen"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.662504,
+        "lon": 13.079027
+      },
+      "route": "/places/austria/geopark-karnische-alpen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-gerlitzen-alpe",
+      "name": "Gerlitzen Alpe",
+      "localized_names": {
+        "cs": "Gerlitzen Alpe",
+        "de": "Gerlitzen Alpe",
+        "en": "Gerlitzen Alpe",
+        "es": "Monte Gerlitzen",
+        "fr": "Mont Gerlitzen",
+        "it": "Monte Gerlitzen",
+        "nl": "Gerlitzen Alpe"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.69476,
+        "lon": 13.91433
+      },
+      "route": "/places/austria/gerlitzen-alpe",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-gmuend-in-kaernten",
+      "name": "Gmünd in Kärnten",
+      "localized_names": {
+        "cs": "Gmünd in Kärnten",
+        "de": "Gmünd in Kärnten",
+        "en": "Gmünd in Kärnten",
+        "es": "Gmünd in Kärnten",
+        "fr": "Gmünd in Kärnten",
+        "it": "Gmünd in Kärnten",
+        "nl": "Gmünd in Kärnten"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.90637,
+        "lon": 13.53413
+      },
+      "route": "/places/austria/gmuend-in-kaernten",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-groppensteinschlucht",
+      "name": "Groppensteinschlucht",
+      "localized_names": {
+        "cs": "Groppensteinschlucht",
+        "de": "Groppensteinschlucht",
+        "en": "Groppenstein Gorge",
+        "es": "Garganta de Groppenstein",
+        "fr": "Gorge de Groppenstein",
+        "it": "Gola di Groppenstein",
+        "nl": "Groppensteinschlucht"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.94014,
+        "lon": 13.185761
+      },
+      "route": "/places/austria/groppensteinschlucht",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-hermagor-pressegger-see",
+      "name": "Hermagor-Pressegger See",
+      "localized_names": {
+        "cs": "Hermagor-Pressegger See",
+        "de": "Hermagor-Pressegger See",
+        "en": "Hermagor-Pressegger See",
+        "es": "Hermagor-Pressegger See",
+        "fr": "Hermagor-Pressegger See",
+        "it": "Hermagor-Pressegger See",
+        "nl": "Hermagor-Pressegger See"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6267345,
+        "lon": 13.3717332
+      },
+      "route": "/places/austria/hermagor-pressegger-see",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-hochrindl",
+      "name": "Hochrindl",
+      "localized_names": {
+        "cs": "Hochrindl",
+        "de": "Hochrindl",
+        "en": "Hochrindl",
+        "es": "Hochrindl",
+        "fr": "Hochrindl",
+        "it": "Hochrindl",
+        "nl": "Hochrindl"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.86,
+        "lon": 13.9942
+      },
+      "route": "/places/austria/hochrindl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-koetschach-mauthen",
+      "name": "Kötschach-Mauthen",
+      "localized_names": {
+        "cs": "Kötschach-Mauthen",
+        "de": "Kötschach-Mauthen",
+        "en": "Kötschach-Mauthen",
+        "es": "Kötschach-Mauthen",
+        "fr": "Kötschach-Mauthen",
+        "it": "Kötschach-Mauthen",
+        "nl": "Kötschach-Mauthen"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.67837,
+        "lon": 13.00461
+      },
+      "route": "/places/austria/koetschach-mauthen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-millstaetter-see-stift-millstatt",
+      "name": "Millstätter See a Stift Millstatt – společná destinace",
+      "localized_names": {
+        "cs": "Millstätter See a Stift Millstatt",
+        "de": "Millstätter See und Stift Millstatt",
+        "en": "Lake Millstatt and Millstatt Abbey",
+        "es": "Lago Millstätter See y abadía de Millstatt",
+        "fr": "Lac Millstätter See et abbaye de Millstatt",
+        "it": "Lago Millstätter See e abbazia di Millstatt",
+        "nl": "Millstätter See en abdij van Millstatt"
+      },
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 46.794167,
+        "lon": 13.581667
+      },
+      "route": "/places/austria/millstaetter-see-stift-millstatt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-nassfeld",
+      "name": "Nassfeld",
+      "localized_names": {
+        "cs": "Nassfeld",
+        "de": "Nassfeld",
+        "en": "Nassfeld",
+        "es": "Nassfeld",
+        "fr": "Nassfeld",
+        "it": "Nassfeld",
+        "nl": "Nassfeld"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.5844,
+        "lon": 13.2708
+      },
+      "route": "/places/austria/nassfeld",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-naturpark-dobratsch-villacher-alpenstrasse",
+      "name": "Naturpark Dobratsch a Villacher Alpenstraße – společná destinace",
+      "localized_names": {
+        "cs": "Naturpark Dobratsch a Villacher Alpenstraße",
+        "de": "Naturpark Dobratsch und Villacher Alpenstraße",
+        "en": "Dobratsch Nature Park and Villach Alpine Road",
+        "es": "Parque natural del Dobratsch y carretera alpina de Villach",
+        "fr": "Parc naturel du Dobratsch et route alpine de Villach",
+        "it": "Parco naturale del Dobratsch e strada alpina di Villach",
+        "nl": "Naturpark Dobratsch en Villacher Alpenstraße"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.59327,
+        "lon": 13.710724
+      },
+      "route": "/places/austria/naturpark-dobratsch-villacher-alpenstrasse",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-ossiacher-see-stift-ossiach",
+      "name": "Ossiacher See a Stift Ossiach – společná destinace",
+      "localized_names": {
+        "cs": "Ossiašské jezero a klášter Ossiach",
+        "de": "Ossiacher See und Stift Ossiach",
+        "en": "Lake Ossiach and Ossiach Abbey",
+        "es": "Lago Ossiach y abadía de Ossiach",
+        "fr": "Lac d’Ossiach et abbaye d’Ossiach",
+        "it": "Lago di Ossiach e abbazia di Ossiach",
+        "nl": "Ossiacher See en abdij van Ossiach"
+      },
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 46.668702,
+        "lon": 13.960528
+      },
+      "route": "/places/austria/ossiacher-see-stift-ossiach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-raggaschlucht",
+      "name": "Raggaschlucht",
+      "localized_names": {
+        "cs": "Raggaschlucht",
+        "de": "Raggaschlucht",
+        "en": "Ragga Gorge (Raggaschlucht)",
+        "es": "Garganta de Ragga (Raggaschlucht)",
+        "fr": "Gorge de la Ragga (Raggaschlucht)",
+        "it": "Gola della Ragga (Raggaschlucht)",
+        "nl": "Raggakloof (Raggaschlucht)"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.92883,
+        "lon": 13.14099
+      },
+      "route": "/places/austria/raggaschlucht",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-spittal-an-der-drau",
+      "name": "Spittal an der Drau",
+      "localized_names": {
+        "cs": "Spittal an der Drau",
+        "de": "Spittal an der Drau",
+        "en": "Spittal an der Drau",
+        "es": "Spittal an der Drau",
+        "fr": "Spittal an der Drau",
+        "it": "Spittal an der Drau",
+        "nl": "Spittal an der Drau"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.797775,
+        "lon": 13.495842
+      },
+      "route": "/places/austria/spittal-an-der-drau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-terra-mystica-terra-montana",
+      "name": "Terra Mystica a Terra Montana",
+      "localized_names": {
+        "cs": "Terra Mystica a Terra Montana",
+        "de": "Terra Mystica und Terra Montana",
+        "en": "Terra Mystica and Terra Montana",
+        "es": "Terra Mystica y Terra Montana",
+        "fr": "Terra Mystica et Terra Montana",
+        "it": "Terra Mystica e Terra Montana",
+        "nl": "Terra Mystica en Terra Montana"
+      },
+      "country_code": "AT",
+      "type": "museum",
+      "coordinates": {
+        "lat": 46.6289,
+        "lon": 13.64863
+      },
+      "route": "/places/austria/terra-mystica-terra-montana",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-turracher-hoehe",
+      "name": "Turracher Höhe",
+      "localized_names": {
+        "cs": "Turracher Höhe",
+        "de": "Turracher Höhe",
+        "en": "Turracher Höhe",
+        "es": "Turracher Höhe",
+        "fr": "Turracher Höhe",
+        "it": "Turracher Höhe",
+        "nl": "Turracher Höhe"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.915861,
+        "lon": 13.880556
+      },
+      "route": "/places/austria/turracher-hoehe",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-villach",
+      "name": "Villach",
+      "localized_names": {
+        "cs": "Villach",
+        "de": "Villach",
+        "en": "Villach",
+        "es": "Villach",
+        "fr": "Villach",
+        "it": "Villach",
+        "nl": "Villach"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.61456,
+        "lon": 13.847165
+      },
+      "route": "/places/austria/villach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-weissensee",
+      "name": "Weißensee",
+      "localized_names": {
+        "cs": "Weißensee",
+        "de": "Weißensee",
+        "en": "Weißensee",
+        "es": "Weißensee",
+        "fr": "Weißensee",
+        "it": "Weißensee",
+        "nl": "Weißensee"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.71795,
+        "lon": 13.29024
+      },
+      "route": "/places/austria/weissensee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

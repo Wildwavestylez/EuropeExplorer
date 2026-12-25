@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-bad-bevensen",
+      "name": "Bad Bevensen",
+      "route": "/places/germany/bad-bevensen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.0794,
+        "lon": 10.5819
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Bevensen",
+        "de": "Bad Bevensen",
+        "en": "Bad Bevensen",
+        "es": "Bad Bevensen",
+        "fr": "Bad Bevensen",
+        "it": "Bad Bevensen",
+        "nl": "Bad Bevensen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bleckede",
       "name": "Bleckede",
       "route": "/places/germany/bleckede",

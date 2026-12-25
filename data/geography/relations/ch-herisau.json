@@ -11,6 +11,14 @@
         "distance_km": 8
       },
       {
+        "id": "ch-stiftsbezirk-st-gallen",
+        "name": "Stiftsbezirk St. Gallen",
+        "route": "/places/switzerland/st-gallen/stiftsbezirk",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
         "id": "ch-appenzell",
         "name": "Appenzell",
         "route": "/places/switzerland/appenzell",
@@ -57,14 +65,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "li-vaduz",
-        "name": "Vaduz",
-        "route": "/places/liechtenstein/vaduz",
-        "country_code": "LI",
-        "type": "city",
-        "distance_km": 33
       }
     ],
     "de": [
@@ -77,6 +77,14 @@
         "distance_km": 8
       },
       {
+        "id": "ch-stiftsbezirk-st-gallen",
+        "name": "Stiftsbezirk St. Gallen",
+        "route": "/places/switzerland/st-gallen/stiftsbezirk",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
         "id": "ch-appenzell",
         "name": "Appenzell",
         "route": "/places/switzerland/appenzell",
@@ -123,14 +131,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "li-vaduz",
-        "name": "Vaduz",
-        "route": "/places/liechtenstein/vaduz",
-        "country_code": "LI",
-        "type": "city",
-        "distance_km": 33
       }
     ],
     "en": [
@@ -143,6 +143,14 @@
         "distance_km": 8
       },
       {
+        "id": "ch-stiftsbezirk-st-gallen",
+        "name": "Stiftsbezirk St. Gallen",
+        "route": "/places/switzerland/st-gallen/stiftsbezirk",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
         "id": "ch-appenzell",
         "name": "Appenzell",
         "route": "/places/switzerland/appenzell",
@@ -189,14 +197,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "li-vaduz",
-        "name": "Vaduz",
-        "route": "/places/liechtenstein/vaduz",
-        "country_code": "LI",
-        "type": "city",
-        "distance_km": 33
       }
     ],
     "es": [
@@ -209,6 +209,14 @@
         "distance_km": 8
       },
       {
+        "id": "ch-stiftsbezirk-st-gallen",
+        "name": "Stiftsbezirk St. Gallen",
+        "route": "/places/switzerland/st-gallen/stiftsbezirk",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
         "id": "ch-appenzell",
         "name": "Appenzell",
         "route": "/places/switzerland/appenzell",
@@ -255,14 +263,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "li-vaduz",
-        "name": "Vaduz",
-        "route": "/places/liechtenstein/vaduz",
-        "country_code": "LI",
-        "type": "city",
-        "distance_km": 33
       }
     ],
     "fr": [
@@ -275,6 +275,14 @@
         "distance_km": 8
       },
       {
+        "id": "ch-stiftsbezirk-st-gallen",
+        "name": "Stiftsbezirk St. Gallen",
+        "route": "/places/switzerland/st-gallen/stiftsbezirk",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
         "id": "ch-appenzell",
         "name": "Appenzell",
         "route": "/places/switzerland/appenzell",
@@ -321,14 +329,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "li-vaduz",
-        "name": "Vaduz",
-        "route": "/places/liechtenstein/vaduz",
-        "country_code": "LI",
-        "type": "city",
-        "distance_km": 33
       }
     ],
     "it": [
@@ -341,69 +341,11 @@
         "distance_km": 8
       },
       {
-        "id": "ch-appenzell",
-        "name": "Appenzell",
-        "route": "/places/switzerland/appenzell",
+        "id": "ch-stiftsbezirk-st-gallen",
+        "name": "Stiftsbezirk St. Gallen",
+        "route": "/places/switzerland/st-gallen/stiftsbezirk",
         "country_code": "CH",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 16
-      },
-      {
-        "id": "at-feldkirch",
-        "name": "Feldkirch",
-        "route": "/places/austria/feldkirch",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-walensee",
-        "name": "Walensee",
-        "route": "/places/switzerland/walensee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 30
-      },
-      {
-        "id": "de-konstanz",
-        "name": "Konstanz",
-        "route": "/places/germany/konstanz",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "li-vaduz",
-        "name": "Vaduz",
-        "route": "/places/liechtenstein/vaduz",
-        "country_code": "LI",
-        "type": "city",
-        "distance_km": 33
-      }
-    ],
-    "nl": [
-      {
-        "id": "ch-st-gallen",
-        "name": "St. Gallen",
-        "route": "/places/switzerland/st-gallen",
-        "country_code": "CH",
-        "type": "city",
+        "type": "landmark",
         "distance_km": 8
       },
       {
@@ -453,14 +395,72 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-st-gallen",
+        "name": "St. Gallen",
+        "route": "/places/switzerland/st-gallen",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 8
       },
       {
-        "id": "li-vaduz",
-        "name": "Vaduz",
-        "route": "/places/liechtenstein/vaduz",
-        "country_code": "LI",
+        "id": "ch-stiftsbezirk-st-gallen",
+        "name": "Stiftsbezirk St. Gallen",
+        "route": "/places/switzerland/st-gallen/stiftsbezirk",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 8
+      },
+      {
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
         "type": "city",
-        "distance_km": 33
+        "distance_km": 11
+      },
+      {
+        "id": "ch-saentis",
+        "name": "Säntis",
+        "route": "/places/switzerland/saentis",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "ch-seealpsee",
+        "name": "Seealpsee",
+        "route": "/places/switzerland/seealpsee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 16
+      },
+      {
+        "id": "at-feldkirch",
+        "name": "Feldkirch",
+        "route": "/places/austria/feldkirch",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "ch-walensee",
+        "name": "Walensee",
+        "route": "/places/switzerland/walensee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
       }
     ]
   }

@@ -1,0 +1,678 @@
+{
+  "cell_id": "131-192",
+  "bounds": {
+    "minLat": 41,
+    "maxLat": 42,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "it-albano-laziale",
+      "name": "Albano Laziale",
+      "localized_names": {
+        "cs": "Albano Laziale",
+        "de": "Albano Laziale",
+        "en": "Albano Laziale",
+        "es": "Albano Laziale",
+        "fr": "Albano Laziale",
+        "it": "Albano Laziale",
+        "nl": "Albano Laziale"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.73105,
+        "lon": 12.65813
+      },
+      "route": "/places/italy/albano-laziale",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-anzio",
+      "name": "Anzio",
+      "localized_names": {
+        "cs": "Anzio",
+        "de": "Anzio",
+        "en": "Anzio",
+        "es": "Anzio",
+        "fr": "Anzio",
+        "it": "Anzio",
+        "nl": "Anzio"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.447333,
+        "lon": 12.6286
+      },
+      "route": "/places/italy/anzio",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-castel-gandolfo",
+      "name": "Castel Gandolfo",
+      "localized_names": {
+        "cs": "Castel Gandolfo",
+        "de": "Castel Gandolfo",
+        "en": "Castel Gandolfo",
+        "es": "Castel Gandolfo",
+        "fr": "Castel Gandolfo",
+        "it": "Castel Gandolfo",
+        "nl": "Castel Gandolfo"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.747147,
+        "lon": 12.650297
+      },
+      "route": "/places/italy/castel-gandolfo",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-castel-sant-angelo",
+      "name": "Andělský hrad",
+      "localized_names": {
+        "cs": "Andělský hrad",
+        "de": "Engelsburg",
+        "en": "Castel Sant’Angelo",
+        "es": "Castillo de Sant’Angelo",
+        "fr": "Château Saint-Ange",
+        "it": "Castel Sant’Angelo",
+        "nl": "Engelenburcht"
+      },
+      "country_code": "IT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.9031,
+        "lon": 12.4663
+      },
+      "route": "/places/italy/rome/castel-sant-angelo",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-cerveteri",
+      "name": "Cerveteri",
+      "localized_names": {
+        "cs": "Cerveteri",
+        "de": "Cerveteri",
+        "en": "Cerveteri",
+        "es": "Cerveteri",
+        "fr": "Cerveteri",
+        "it": "Cerveteri",
+        "nl": "Cerveteri"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.998362,
+        "lon": 12.099153
+      },
+      "route": "/places/italy/cerveteri",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-colosseum",
+      "name": "Koloseum",
+      "localized_names": {
+        "cs": "Koloseum",
+        "de": "Kolosseum",
+        "en": "Colosseum",
+        "es": "Coliseo",
+        "fr": "Colisée",
+        "it": "Colosseo",
+        "nl": "Colosseum"
+      },
+      "country_code": "IT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.8902,
+        "lon": 12.4922
+      },
+      "route": "/places/italy/rome/colosseum",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-fiumicino",
+      "name": "Fiumicino",
+      "localized_names": {
+        "cs": "Fiumicino",
+        "de": "Fiumicino",
+        "en": "Fiumicino",
+        "es": "Fiumicino",
+        "fr": "Fiumicino",
+        "it": "Fiumicino",
+        "nl": "Fiumicino"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.7706,
+        "lon": 12.205
+      },
+      "route": "/places/italy/fiumicino",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-frascati",
+      "name": "Frascati",
+      "localized_names": {
+        "cs": "Frascati",
+        "de": "Frascati",
+        "en": "Frascati",
+        "es": "Frascati",
+        "fr": "Frascati",
+        "it": "Frascati",
+        "nl": "Frascati"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.80766,
+        "lon": 12.68034
+      },
+      "route": "/places/italy/frascati",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-ladispoli",
+      "name": "Ladispoli",
+      "localized_names": {
+        "cs": "Ladispoli",
+        "de": "Ladispoli",
+        "en": "Ladispoli",
+        "es": "Ladispoli",
+        "fr": "Ladispoli",
+        "it": "Ladispoli",
+        "nl": "Ladispoli"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.95372,
+        "lon": 12.07346
+      },
+      "route": "/places/italy/ladispoli",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-palestrina",
+      "name": "Palestrina",
+      "localized_names": {
+        "cs": "Palestrina",
+        "de": "Palestrina",
+        "en": "Palestrina",
+        "es": "Palestrina",
+        "fr": "Palestrina",
+        "it": "Palestrina",
+        "nl": "Palestrina"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.839,
+        "lon": 12.8912
+      },
+      "route": "/places/italy/palestrina",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-pantheon",
+      "name": "Pantheon",
+      "localized_names": {
+        "cs": "Pantheon",
+        "de": "Pantheon",
+        "en": "Pantheon",
+        "es": "Panteón de Roma",
+        "fr": "Panthéon de Rome",
+        "it": "Pantheon",
+        "nl": "Pantheon in Rome"
+      },
+      "country_code": "IT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.898996,
+        "lon": 12.476993
+      },
+      "route": "/places/italy/rome/pantheon",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-piazza-navona",
+      "name": "Piazza Navona",
+      "localized_names": {
+        "cs": "Piazza Navona",
+        "de": "Piazza Navona",
+        "en": "Piazza Navona",
+        "es": "Piazza Navona",
+        "fr": "Piazza Navona",
+        "it": "Piazza Navona",
+        "nl": "Piazza Navona"
+      },
+      "country_code": "IT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.899004,
+        "lon": 12.473061
+      },
+      "route": "/places/italy/rome/piazza-navona",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-roman-forum",
+      "name": "Roman Forum",
+      "localized_names": {
+        "cs": "Forum Romanum",
+        "de": "Forum Romanum",
+        "en": "Roman Forum",
+        "es": "Foro Romano",
+        "fr": "Forum romain",
+        "it": "Foro Romano",
+        "nl": "Forum Romanum"
+      },
+      "country_code": "IT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.892461,
+        "lon": 12.483667
+      },
+      "route": "/places/italy/rome/roman-forum",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-rome",
+      "name": "Řím",
+      "localized_names": {
+        "cs": "Řím",
+        "de": "Rom",
+        "en": "Rome",
+        "es": "Roma",
+        "fr": "Rome",
+        "it": "Roma",
+        "nl": "Rome"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.9009,
+        "lon": 12.4833
+      },
+      "route": "/places/italy/rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-rome-trastevere",
+      "name": "Trastevere",
+      "localized_names": {
+        "cs": "Trastevere",
+        "de": "Trastevere",
+        "en": "Trastevere",
+        "es": "Trastevere",
+        "fr": "Trastevere",
+        "it": "Trastevere",
+        "nl": "Trastevere"
+      },
+      "country_code": "IT",
+      "type": "neighbourhood",
+      "coordinates": {
+        "lat": 41.8897,
+        "lon": 12.4692
+      },
+      "route": "/places/italy/rome/trastevere",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-santa-maria-maggiore",
+      "name": "Santa Maria Maggiore",
+      "localized_names": {
+        "cs": "Santa Maria Maggiore",
+        "de": "Santa Maria Maggiore",
+        "en": "Santa Maria Maggiore",
+        "es": "Basílica de Santa María la Mayor",
+        "fr": "Basilique Sainte-Marie-Majeure",
+        "it": "Basilica di Santa Maria Maggiore",
+        "nl": "Basiliek van Santa Maria Maggiore"
+      },
+      "country_code": "VA",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.897515,
+        "lon": 12.499443
+      },
+      "route": "/places/italy/rome/santa-maria-maggiore",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-sistine-chapel",
+      "name": "Sixtinská kaple",
+      "localized_names": {
+        "cs": "Sixtinská kaple",
+        "de": "Sixtinische Kapelle",
+        "en": "Sistine Chapel",
+        "es": "Capilla Sixtina",
+        "fr": "Chapelle Sixtine",
+        "it": "Cappella Sistina",
+        "nl": "Sixtijnse Kapel"
+      },
+      "country_code": "VA",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.903056,
+        "lon": 12.454444
+      },
+      "route": "/places/italy/rome/sistine-chapel",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-spanish-steps",
+      "name": "Španělské schody",
+      "localized_names": {
+        "cs": "Španělské schody",
+        "de": "Spanische Treppe",
+        "en": "Spanish Steps",
+        "es": "Escalinata Española",
+        "fr": "Escalier de la Trinité-des-Monts",
+        "it": "Scalinata di Trinità dei Monti",
+        "nl": "Spaanse Trappen"
+      },
+      "country_code": "IT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.9061,
+        "lon": 12.4828
+      },
+      "route": "/places/italy/rome/spanish-steps",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-st-peters-basilica",
+      "name": "Bazilika svatého Petra",
+      "localized_names": {
+        "cs": "Bazilika svatého Petra",
+        "de": "Petersdom",
+        "en": "St Peter’s Basilica",
+        "es": "Basílica de San Pedro",
+        "fr": "Basilique Saint-Pierre",
+        "it": "Basilica di San Pietro",
+        "nl": "Sint-Pietersbasiliek"
+      },
+      "country_code": "VA",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.902236,
+        "lon": 12.456911
+      },
+      "route": "/places/italy/rome/st-peters-basilica",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-st-peters-square",
+      "name": "Svatopetrské náměstí",
+      "localized_names": {
+        "cs": "Svatopetrské náměstí",
+        "de": "Petersplatz",
+        "en": "St Peter’s Square",
+        "es": "Plaza de San Pedro",
+        "fr": "Place Saint-Pierre",
+        "it": "Piazza San Pietro",
+        "nl": "Sint-Pietersplein"
+      },
+      "country_code": "VA",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.9022,
+        "lon": 12.4565
+      },
+      "route": "/places/italy/rome/st-peters-square",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-tivoli",
+      "name": "Tivoli",
+      "localized_names": {
+        "cs": "Tivoli",
+        "de": "Tivoli",
+        "en": "Tivoli",
+        "es": "Tívoli",
+        "fr": "Tivoli",
+        "it": "Tivoli",
+        "nl": "Tivoli"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.96309,
+        "lon": 12.79972
+      },
+      "route": "/places/italy/tivoli",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-trevi-fountain",
+      "name": "Trevi Fountain",
+      "localized_names": {
+        "cs": "Fontána di Trevi",
+        "de": "Trevi-Brunnen",
+        "en": "Trevi Fountain",
+        "es": "Fontana di Trevi",
+        "fr": "Fontaine de Trevi",
+        "it": "Fontana di Trevi",
+        "nl": "Trevifontein"
+      },
+      "country_code": "IT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.900765,
+        "lon": 12.483238
+      },
+      "route": "/places/italy/rome/trevi-fountain",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-vatican-museums",
+      "name": "Vatikánská muzea",
+      "localized_names": {
+        "cs": "Vatikánská muzea",
+        "de": "Vatikanische Museen",
+        "en": "Vatican Museums",
+        "es": "Museos Vaticanos",
+        "fr": "Musées du Vatican",
+        "it": "Musei Vaticani",
+        "nl": "Vaticaanse Musea"
+      },
+      "country_code": "VA",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.906994,
+        "lon": 12.453481
+      },
+      "route": "/places/italy/rome/vatican-museums",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

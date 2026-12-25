@@ -1,0 +1,736 @@
+{
+  "cell_id": "139-193",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 13,
+    "maxLon": 14
+  },
+  "destinations": [
+    {
+      "id": "cz-blatna",
+      "name": "Blatná",
+      "localized_names": {
+        "cs": "Blatná",
+        "de": "Blatná",
+        "en": "Blatná",
+        "es": "Blatná",
+        "fr": "Blatná",
+        "it": "Blatná",
+        "nl": "Blatná"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.42472,
+        "lon": 13.88194
+      },
+      "route": "/places/czechia/blatna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-blovice",
+      "name": "Blovice",
+      "localized_names": {
+        "cs": "Blovice",
+        "de": "Blovice",
+        "en": "Blovice",
+        "es": "Blovice",
+        "fr": "Blovice",
+        "it": "Blovice",
+        "nl": "Blovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5802,
+        "lon": 13.5422
+      },
+      "route": "/places/czechia/blovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-breznice",
+      "name": "Březnice",
+      "localized_names": {
+        "cs": "Březnice",
+        "de": "Březnice",
+        "en": "Březnice",
+        "es": "Březnice",
+        "fr": "Březnice",
+        "it": "Březnice",
+        "nl": "Březnice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5574331,
+        "lon": 13.9504147
+      },
+      "route": "/places/czechia/breznice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-horazdovice",
+      "name": "Horažďovice",
+      "localized_names": {
+        "cs": "Horažďovice",
+        "de": "Horaschdowitz",
+        "en": "Horažďovice",
+        "es": "Horažďovice",
+        "fr": "Horažďovice",
+        "it": "Horažďovice",
+        "nl": "Horažďovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.320687,
+        "lon": 13.701002
+      },
+      "route": "/places/czechia/horazdovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-horovice",
+      "name": "Hořovice",
+      "localized_names": {
+        "cs": "Hořovice",
+        "de": "Horschowitz",
+        "en": "Hořovice",
+        "es": "Hořovice",
+        "fr": "Hořovice",
+        "it": "Hořovice",
+        "nl": "Hořovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8363153,
+        "lon": 13.9027975
+      },
+      "route": "/places/czechia/horovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-kasperske-hory",
+      "name": "Kašperské Hory",
+      "localized_names": {
+        "cs": "Kašperské Hory",
+        "de": "Bergreichenstein",
+        "en": "Kašperské Hory",
+        "es": "Kašperské Hory",
+        "fr": "Kašperské Hory",
+        "it": "Kašperské Hory",
+        "nl": "Kašperské Hory"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1438,
+        "lon": 13.5555
+      },
+      "route": "/places/czechia/kasperske-hory",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-klatovy",
+      "name": "Klatovy",
+      "localized_names": {
+        "cs": "Klatovy",
+        "de": "Klattau",
+        "en": "Klatovy",
+        "es": "Klatovy",
+        "fr": "Klatovy",
+        "it": "Klatovy",
+        "nl": "Klatovy"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.395,
+        "lon": 13.295
+      },
+      "route": "/places/czechia/klatovy",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-kralovice",
+      "name": "Kralovice",
+      "localized_names": {
+        "cs": "Kralovice",
+        "de": "Kralowitz",
+        "en": "Kralovice",
+        "es": "Kralovice",
+        "fr": "Kralovice",
+        "it": "Kralovice",
+        "nl": "Kralovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9795966,
+        "lon": 13.4839299
+      },
+      "route": "/places/czechia/kralovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-nepomuk",
+      "name": "Nepomuk",
+      "localized_names": {
+        "cs": "Nepomuk",
+        "de": "Nepomuk",
+        "en": "Nepomuk",
+        "es": "Nepomuk",
+        "fr": "Nepomuk",
+        "it": "Nepomuk",
+        "nl": "Nepomuk"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.48639,
+        "lon": 13.58222
+      },
+      "route": "/places/czechia/nepomuk",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-nyrany",
+      "name": "Nýřany",
+      "localized_names": {
+        "cs": "Nýřany",
+        "de": "Nýřany",
+        "en": "Nýřany",
+        "es": "Nýřany",
+        "fr": "Nýřany",
+        "it": "Nýřany",
+        "nl": "Nýřany"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7112,
+        "lon": 13.211
+      },
+      "route": "/places/czechia/nyrany",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-plasy",
+      "name": "Plasy",
+      "localized_names": {
+        "cs": "Plasy",
+        "de": "Plasy",
+        "en": "Plasy",
+        "es": "Plasy",
+        "fr": "Plasy",
+        "it": "Plasy",
+        "nl": "Plasy"
+      },
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.934548,
+        "lon": 13.390104
+      },
+      "route": "/places/czechia/plasy",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-plzen",
+      "name": "Plzeň",
+      "localized_names": {
+        "cs": "Plzeň",
+        "de": "Plzeň",
+        "en": "Plzeň",
+        "es": "Plzeň",
+        "fr": "Plzeň",
+        "it": "Plzeň",
+        "nl": "Plzeň"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7475,
+        "lon": 13.3776
+      },
+      "route": "/places/czechia/plzen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-prachatice",
+      "name": "Prachatice",
+      "localized_names": {
+        "cs": "Prachatice",
+        "de": "Prachatitz",
+        "en": "Prachatice",
+        "es": "Prachatice",
+        "fr": "Prachatice",
+        "it": "Prachatice",
+        "nl": "Prachatice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.012797,
+        "lon": 13.997767
+      },
+      "route": "/places/czechia/prachatice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-prestice",
+      "name": "Přeštice",
+      "localized_names": {
+        "cs": "Přeštice",
+        "de": "Přeštice",
+        "en": "Přeštice",
+        "es": "Přeštice",
+        "fr": "Přeštice",
+        "it": "Přeštice",
+        "nl": "Přeštice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.570022,
+        "lon": 13.328608
+      },
+      "route": "/places/czechia/prestice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-rokycany",
+      "name": "Rokycany",
+      "localized_names": {
+        "cs": "Rokycany",
+        "de": "Rokycany",
+        "en": "Rokycany",
+        "es": "Rokycany",
+        "fr": "Rokycany",
+        "it": "Rokycany",
+        "nl": "Rokycany"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.742278,
+        "lon": 13.596
+      },
+      "route": "/places/czechia/rokycany",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-rozmital-pod-tremsinem",
+      "name": "Rožmitál pod Třemšínem",
+      "localized_names": {
+        "cs": "Rožmitál pod Třemšínem",
+        "de": "Rožmitál pod Třemšínem",
+        "en": "Rožmitál pod Třemšínem",
+        "es": "Rožmitál pod Třemšínem",
+        "fr": "Rožmitál pod Třemšínem",
+        "it": "Rožmitál pod Třemšínem",
+        "nl": "Rožmitál pod Třemšínem"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6018,
+        "lon": 13.8648
+      },
+      "route": "/places/czechia/rozmital-pod-tremsinem",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-stod",
+      "name": "Stod",
+      "localized_names": {
+        "cs": "Stod",
+        "de": "Stod",
+        "en": "Stod",
+        "es": "Stod",
+        "fr": "Stod",
+        "it": "Stod",
+        "nl": "Stod"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6389,
+        "lon": 13.1661
+      },
+      "route": "/places/czechia/stod",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-strakonice",
+      "name": "Strakonice",
+      "localized_names": {
+        "cs": "Strakonice",
+        "de": "Strakonice",
+        "en": "Strakonice",
+        "es": "Strakonice",
+        "fr": "Strakonice",
+        "it": "Strakonice",
+        "nl": "Strakonice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.25816,
+        "lon": 13.90104
+      },
+      "route": "/places/czechia/strakonice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-stribro",
+      "name": "Stříbro",
+      "localized_names": {
+        "cs": "Stříbro",
+        "de": "Mies",
+        "en": "Stříbro",
+        "es": "Stříbro",
+        "fr": "Stříbro",
+        "it": "Stříbro",
+        "nl": "Stříbro"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.75295,
+        "lon": 13.00392
+      },
+      "route": "/places/czechia/stribro",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-susice",
+      "name": "Sušice",
+      "localized_names": {
+        "cs": "Sušice",
+        "de": "Schüttenhofen",
+        "en": "Sušice",
+        "es": "Sušice",
+        "fr": "Sušice",
+        "it": "Sušice",
+        "nl": "Sušice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.23127,
+        "lon": 13.51978
+      },
+      "route": "/places/czechia/susice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-vimperk",
+      "name": "Vimperk",
+      "localized_names": {
+        "cs": "Vimperk",
+        "de": "Winterberg",
+        "en": "Vimperk",
+        "es": "Vimperk",
+        "fr": "Vimperk",
+        "it": "Vimperk",
+        "nl": "Vimperk"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.05232,
+        "lon": 13.77316
+      },
+      "route": "/places/czechia/vimperk",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-zelezna-ruda",
+      "name": "Železná Ruda",
+      "localized_names": {
+        "cs": "Železná Ruda",
+        "de": "Markt Eisenstein",
+        "en": "Železná Ruda",
+        "es": "Železná Ruda",
+        "fr": "Železná Ruda",
+        "it": "Železná Ruda",
+        "nl": "Železná Ruda"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1375,
+        "lon": 13.2337
+      },
+      "route": "/places/czechia/zelezna-ruda",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bodenmais",
+      "name": "Bodenmais",
+      "localized_names": {
+        "cs": "Bodenmais",
+        "de": "Bodenmais",
+        "en": "Bodenmais",
+        "es": "Bodenmais",
+        "fr": "Bodenmais",
+        "it": "Bodenmais",
+        "nl": "Bodenmais"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.0667,
+        "lon": 13.1
+      },
+      "route": "/places/germany/bodenmais",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-grosser-arber",
+      "name": "Großer Arber",
+      "localized_names": {
+        "cs": "Großer Arber (Velký Javor)",
+        "de": "Großer Arber",
+        "en": "Großer Arber",
+        "es": "Großer Arber",
+        "fr": "Großer Arber",
+        "it": "Großer Arber",
+        "nl": "Großer Arber"
+      },
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.112,
+        "lon": 13.137
+      },
+      "route": "/places/germany/grosser-arber",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-zwiesel",
+      "name": "Zwiesel",
+      "localized_names": {
+        "cs": "Zwiesel",
+        "de": "Zwiesel",
+        "en": "Zwiesel",
+        "es": "Zwiesel",
+        "fr": "Zwiesel",
+        "it": "Zwiesel",
+        "nl": "Zwiesel"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.015,
+        "lon": 13.2336
+      },
+      "route": "/places/germany/zwiesel",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,939 @@
+{
+  "cell_id": "137-188",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "ch-aarau",
+      "name": "Aarau",
+      "localized_names": {
+        "cs": "Aarau",
+        "de": "Aarau",
+        "en": "Aarau",
+        "es": "Aarau",
+        "fr": "Aarau",
+        "it": "Aarau",
+        "nl": "Aarau"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3925,
+        "lon": 8.0406
+      },
+      "route": "/places/switzerland/aarau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-baden-aargau",
+      "name": "Baden (Aargau)",
+      "localized_names": {
+        "cs": "Baden (Aargau)",
+        "de": "Baden (Aargau)",
+        "en": "Baden (Aargau)",
+        "es": "Baden (Argovia)",
+        "fr": "Baden (Argovie)",
+        "it": "Baden (Argovia)",
+        "nl": "Baden (Aargau)"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.47345,
+        "lon": 8.31069
+      },
+      "route": "/places/switzerland/baden-aargau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-buergenstock-felsenweg-hammetschwand",
+      "name": "Bürgenstock, Felsenweg and Hammetschwand Lift",
+      "localized_names": {
+        "cs": "Bürgenstock, Felsenweg a Hammetschwand-Lift",
+        "de": "Bürgenstock, Felsenweg und Hammetschwand-Lift",
+        "en": "Bürgenstock, Felsenweg and Hammetschwand Lift",
+        "es": "Bürgenstock, Felsenweg y ascensor Hammetschwand",
+        "fr": "Bürgenstock, Felsenweg et ascenseur du Hammetschwand",
+        "it": "Bürgenstock, Felsenweg e ascensore Hammetschwand",
+        "nl": "Bürgenstock, Felsenweg en Hammetschwand-lift"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.001,
+        "lon": 8.3961
+      },
+      "route": "/places/switzerland/buergenstock-felsenweg-hammetschwand",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-einsiedeln",
+      "name": "Einsiedeln",
+      "localized_names": {
+        "cs": "Einsiedeln",
+        "de": "Einsiedeln",
+        "en": "Einsiedeln",
+        "es": "Einsiedeln",
+        "fr": "Einsiedeln",
+        "it": "Einsiedeln",
+        "nl": "Einsiedeln"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1269,
+        "lon": 8.7513
+      },
+      "route": "/places/switzerland/einsiedeln",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-fraumuenster",
+      "name": "Fraumünster",
+      "localized_names": {
+        "cs": "Fraumünster",
+        "de": "Fraumünster",
+        "en": "Fraumünster",
+        "es": "Fraumünster de Zúrich",
+        "fr": "Fraumünster de Zurich",
+        "it": "Fraumünster di Zurigo",
+        "nl": "Fraumünster Zürich"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.369742,
+        "lon": 8.541237
+      },
+      "route": "/places/switzerland/fraumuenster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-grosser-mythen",
+      "name": "Grosser Mythen",
+      "localized_names": {
+        "cs": "Grosser Mythen",
+        "de": "Grosser Mythen",
+        "en": "Grosser Mythen",
+        "es": "Grosser Mythen",
+        "fr": "Grosser Mythen",
+        "it": "Grosser Mythen",
+        "nl": "Grosser Mythen"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.018,
+        "lon": 8.675
+      },
+      "route": "/places/switzerland/grosser-mythen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-grossmunster",
+      "name": "Grossmünster",
+      "localized_names": {
+        "cs": "Grossmünster",
+        "de": "Grossmünster",
+        "en": "Grossmünster",
+        "es": "Grossmünster",
+        "fr": "Grossmünster",
+        "it": "Grossmünster",
+        "nl": "Grossmünster"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.37019,
+        "lon": 8.54388
+      },
+      "route": "/places/switzerland/grossmunster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-kanton-thurgau",
+      "name": "Kanton Thurgau",
+      "localized_names": {
+        "cs": "Kanton Thurgau",
+        "de": "Kanton Thurgau",
+        "en": "Canton of Thurgau",
+        "es": "Cantón de Turgovia",
+        "fr": "Canton de Thurgovie",
+        "it": "Cantone di Turgovia",
+        "nl": "Kanton Thurgau"
+      },
+      "country_code": "CH",
+      "type": "region",
+      "coordinates": {
+        "lat": 47.555515,
+        "lon": 8.897778
+      },
+      "route": "/places/switzerland/kanton-thurgau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-kapellbruecke-wasserturm",
+      "name": "Kapellbrücke and Wasserturm",
+      "localized_names": {
+        "cs": "Kapellbrücke a Wasserturm",
+        "de": "Kapellbrücke und Wasserturm",
+        "en": "Chapel Bridge and Water Tower",
+        "es": "Puente de la Capilla y Torre del Agua",
+        "fr": "Pont de la Chapelle et Tour d’Eau",
+        "it": "Ponte della Cappella e Torre dell’Acqua",
+        "nl": "Kapelbrug en Watertoren"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.05167,
+        "lon": 8.3075
+      },
+      "route": "/places/switzerland/kapellbruecke-wasserturm",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-kloentalersee",
+      "name": "Klöntalersee",
+      "localized_names": {
+        "cs": "Klöntalersee",
+        "de": "Klöntalersee",
+        "en": "Lake Klöntal",
+        "es": "Lago de Klöntal",
+        "fr": "Lac de Klöntal",
+        "it": "Lago di Klöntal",
+        "nl": "Klöntalersee"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.0259,
+        "lon": 8.9889
+      },
+      "route": "/places/switzerland/kloentalersee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-kloster-einsiedeln",
+      "name": "Kloster Einsiedeln",
+      "localized_names": {
+        "cs": "Klášter Einsiedeln",
+        "de": "Kloster Einsiedeln",
+        "en": "Einsiedeln Abbey",
+        "es": "Abadía de Einsiedeln",
+        "fr": "Abbaye d’Einsiedeln",
+        "it": "Abbazia di Einsiedeln",
+        "nl": "Abdij van Einsiedeln"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.126905,
+        "lon": 8.751295
+      },
+      "route": "/places/switzerland/kloster-einsiedeln",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-kunsthaus-zurich",
+      "name": "Kunsthaus Zürich",
+      "localized_names": {
+        "cs": "Kunsthaus Zürich",
+        "de": "Kunsthaus Zürich",
+        "en": "Kunsthaus Zürich",
+        "es": "Kunsthaus de Zúrich",
+        "fr": "Kunsthaus de Zurich",
+        "it": "Kunsthaus di Zurigo",
+        "nl": "Kunsthaus Zürich"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.3711,
+        "lon": 8.5487
+      },
+      "route": "/places/switzerland/kunsthaus-zurich",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-lenzburg",
+      "name": "Lenzburg",
+      "localized_names": {
+        "cs": "Lenzburg",
+        "de": "Lenzburg",
+        "en": "Lenzburg",
+        "es": "Lenzburg",
+        "fr": "Lenzburg",
+        "it": "Lenzburg",
+        "nl": "Lenzburg"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3886,
+        "lon": 8.1764
+      },
+      "route": "/places/switzerland/lenzburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-lowendenkmal",
+      "name": "Löwendenkmal",
+      "localized_names": {
+        "cs": "Löwendenkmal",
+        "de": "Löwendenkmal",
+        "en": "Lion Monument",
+        "es": "Monumento al León",
+        "fr": "Monument du Lion",
+        "it": "Monumento del Leone",
+        "nl": "Löwendenkmal"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.0584,
+        "lon": 8.31111
+      },
+      "route": "/places/switzerland/lowendenkmal",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-luzern",
+      "name": "Luzern",
+      "localized_names": {
+        "cs": "Luzern",
+        "de": "Luzern",
+        "en": "Lucerne",
+        "es": "Lucerna",
+        "fr": "Lucerne",
+        "it": "Lucerna",
+        "nl": "Luzern"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0523,
+        "lon": 8.3089
+      },
+      "route": "/places/switzerland/luzern",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-munot",
+      "name": "Munot",
+      "localized_names": {
+        "cs": "Munot",
+        "de": "Munot",
+        "en": "Munot",
+        "es": "Munot",
+        "fr": "Munot",
+        "it": "Munot",
+        "nl": "Munot"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.6965,
+        "lon": 8.6395
+      },
+      "route": "/places/switzerland/munot",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-rapperswil-jona",
+      "name": "Rapperswil-Jona",
+      "localized_names": {
+        "cs": "Rapperswil-Jona",
+        "de": "Rapperswil-Jona",
+        "en": "Rapperswil-Jona",
+        "es": "Rapperswil-Jona",
+        "fr": "Rapperswil-Jona",
+        "it": "Rapperswil-Jona",
+        "nl": "Rapperswil-Jona"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2273,
+        "lon": 8.8165
+      },
+      "route": "/places/switzerland/rapperswil-jona",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-rheinfall",
+      "name": "Rheinfall",
+      "localized_names": {
+        "cs": "Rheinfall",
+        "de": "Rheinfall",
+        "en": "Rhine Falls",
+        "es": "Rheinfall",
+        "fr": "Rheinfall",
+        "it": "Cascate del Reno (Rheinfall)",
+        "nl": "Rheinfall"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.677,
+        "lon": 8.6151
+      },
+      "route": "/places/switzerland/rheinfall",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-rigi",
+      "name": "Rigi",
+      "localized_names": {
+        "cs": "Rigi",
+        "de": "Rigi",
+        "en": "Mount Rigi",
+        "es": "Monte Rigi",
+        "fr": "Mont Rigi",
+        "it": "Monte Rigi",
+        "nl": "Rigi"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.0553,
+        "lon": 8.4854
+      },
+      "route": "/places/switzerland/rigi",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-schaffhausen",
+      "name": "Schaffhausen",
+      "localized_names": {
+        "cs": "Schaffhausen",
+        "de": "Schaffhausen",
+        "en": "Schaffhausen",
+        "es": "Schaffhausen",
+        "fr": "Schaffhouse",
+        "it": "Sciaffusa",
+        "nl": "Schaffhausen"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6965,
+        "lon": 8.634
+      },
+      "route": "/places/switzerland/schaffhausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-schweizerisches-nationalmuseum",
+      "name": "Schweizerisches Nationalmuseum",
+      "localized_names": {
+        "cs": "Švýcarské národní muzeum",
+        "de": "Schweizerisches Nationalmuseum",
+        "en": "Swiss National Museum",
+        "es": "Museo Nacional Suizo",
+        "fr": "Musée national suisse",
+        "it": "Museo nazionale svizzero",
+        "nl": "Zwitsers Nationaal Museum"
+      },
+      "country_code": "CH",
+      "type": "museum",
+      "coordinates": {
+        "lat": 47.3792,
+        "lon": 8.54
+      },
+      "route": "/places/switzerland/schweizerisches-nationalmuseum",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-schwyz",
+      "name": "Schwyz",
+      "localized_names": {
+        "cs": "Schwyz",
+        "de": "Schwyz",
+        "en": "Schwyz",
+        "es": "Schwyz",
+        "fr": "Schwyz",
+        "it": "Schwyz",
+        "nl": "Schwyz"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0209,
+        "lon": 8.6532
+      },
+      "route": "/places/switzerland/schwyz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-stein-am-rhein",
+      "name": "Stein am Rhein",
+      "localized_names": {
+        "cs": "Stein am Rhein",
+        "de": "Stein am Rhein",
+        "en": "Stein am Rhein",
+        "es": "Stein am Rhein",
+        "fr": "Stein am Rhein",
+        "it": "Stein am Rhein",
+        "nl": "Stein am Rhein"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6594,
+        "lon": 8.8595
+      },
+      "route": "/places/switzerland/stein-am-rhein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-verkehrshaus",
+      "name": "Verkehrshaus der Schweiz",
+      "localized_names": {
+        "cs": "Verkehrshaus der Schweiz",
+        "de": "Verkehrshaus der Schweiz",
+        "en": "Swiss Museum of Transport",
+        "es": "Museo Suizo del Transporte",
+        "fr": "Musée suisse des transports",
+        "it": "Museo svizzero dei trasporti",
+        "nl": "Zwitserse Verkehrshaus"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.0521,
+        "lon": 8.3359
+      },
+      "route": "/places/switzerland/verkehrshaus-der-schweiz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-winterthur",
+      "name": "Winterthur",
+      "localized_names": {
+        "cs": "Winterthur",
+        "de": "Winterthur",
+        "en": "Winterthur",
+        "es": "Winterthur",
+        "fr": "Winterthour",
+        "it": "Winterthur",
+        "nl": "Winterthur"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4992,
+        "lon": 8.729
+      },
+      "route": "/places/switzerland/winterthur",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-zug",
+      "name": "Zug",
+      "localized_names": {
+        "cs": "Zug",
+        "de": "Zug",
+        "en": "Zug",
+        "es": "Zug",
+        "fr": "Zoug",
+        "it": "Zugo",
+        "nl": "Zug"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1668,
+        "lon": 8.5155
+      },
+      "route": "/places/switzerland/zug",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-zurich",
+      "name": "Zürich",
+      "localized_names": {
+        "cs": "Zürich",
+        "de": "Zürich",
+        "en": "Zürich",
+        "es": "Zúrich",
+        "fr": "Zurich",
+        "it": "Zurigo",
+        "nl": "Zürich"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3769,
+        "lon": 8.5417
+      },
+      "route": "/places/switzerland/zurich",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-donaueschingen",
+      "name": "Donaueschingen",
+      "localized_names": {
+        "cs": "Donaueschingen",
+        "de": "Donaueschingen",
+        "en": "Donaueschingen",
+        "es": "Donaueschingen",
+        "fr": "Donaueschingen",
+        "it": "Donaueschingen",
+        "nl": "Donaueschingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.952,
+        "lon": 8.5032
+      },
+      "route": "/places/germany/donaueschingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-radolfzell-am-bodensee",
+      "name": "Radolfzell am Bodensee",
+      "localized_names": {
+        "cs": "Radolfzell am Bodensee",
+        "de": "Radolfzell am Bodensee",
+        "en": "Radolfzell am Bodensee",
+        "es": "Radolfzell am Bodensee",
+        "fr": "Radolfzell am Bodensee",
+        "it": "Radolfzell am Bodensee",
+        "nl": "Radolfzell am Bodensee"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7376,
+        "lon": 8.9692
+      },
+      "route": "/places/germany/radolfzell-am-bodensee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-singen-hohentwiel",
+      "name": "Singen (Hohentwiel)",
+      "localized_names": {
+        "cs": "Singen (Hohentwiel)",
+        "de": "Singen (Hohentwiel)",
+        "en": "Singen (Hohentwiel)",
+        "es": "Singen (Hohentwiel)",
+        "fr": "Singen (Hohentwiel)",
+        "it": "Singen (Hohentwiel)",
+        "nl": "Singen (Hohentwiel)"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7596,
+        "lon": 8.84
+      },
+      "route": "/places/germany/singen-hohentwiel",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-tuttlingen",
+      "name": "Tuttlingen",
+      "localized_names": {
+        "cs": "Tuttlingen",
+        "de": "Tuttlingen",
+        "en": "Tuttlingen",
+        "es": "Tuttlingen",
+        "fr": "Tuttlingen",
+        "it": "Tuttlingen",
+        "nl": "Tuttlingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.9846,
+        "lon": 8.8177
+      },
+      "route": "/places/germany/tuttlingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-waldshut-tiengen",
+      "name": "Waldshut-Tiengen",
+      "localized_names": {
+        "cs": "Waldshut-Tiengen",
+        "de": "Waldshut-Tiengen",
+        "en": "Waldshut-Tiengen",
+        "es": "Waldshut-Tiengen",
+        "fr": "Waldshut-Tiengen",
+        "it": "Waldshut-Tiengen",
+        "nl": "Waldshut-Tiengen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6231,
+        "lon": 8.2172
+      },
+      "route": "/places/germany/waldshut-tiengen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

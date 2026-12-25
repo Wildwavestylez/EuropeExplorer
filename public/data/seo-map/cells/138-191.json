@@ -1,0 +1,794 @@
+{
+  "cell_id": "138-191",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "de-abensberg",
+      "name": "Abensberg",
+      "localized_names": {
+        "cs": "Abensberg",
+        "de": "Abensberg",
+        "en": "Abensberg",
+        "es": "Abensberg",
+        "fr": "Abensberg",
+        "it": "Abensberg",
+        "nl": "Abensberg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8167,
+        "lon": 11.8494
+      },
+      "route": "/places/germany/abensberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-aichach",
+      "name": "Aichach",
+      "localized_names": {
+        "cs": "Aichach",
+        "de": "Aichach",
+        "en": "Aichach",
+        "es": "Aichach",
+        "fr": "Aichach",
+        "it": "Aichach",
+        "nl": "Aichach"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.459687,
+        "lon": 11.131483
+      },
+      "route": "/places/germany/aichach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-asamkirche",
+      "name": "Asamkirche",
+      "localized_names": {
+        "cs": "Asamkirche",
+        "de": "Asamkirche München",
+        "en": "Munich Asamkirche",
+        "es": "Asamkirche de Múnich",
+        "fr": "Asamkirche de Munich",
+        "it": "Asamkirche di Monaco",
+        "nl": "Asamkirche München"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.134936,
+        "lon": 11.569367
+      },
+      "route": "/places/germany/asamkirche",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-befreiungshalle-kelheim",
+      "name": "Befreiungshalle Kelheim",
+      "localized_names": {
+        "cs": "Befreiungshalle Kelheim",
+        "de": "Befreiungshalle Kelheim",
+        "en": "Befreiungshalle Kelheim",
+        "es": "Befreiungshalle Kelheim",
+        "fr": "Befreiungshalle Kelheim",
+        "it": "Befreiungshalle Kelheim",
+        "nl": "Befreiungshalle Kelheim"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.918528,
+        "lon": 11.858667
+      },
+      "route": "/places/germany/befreiungshalle-kelheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-dachau",
+      "name": "Dachau",
+      "localized_names": {
+        "cs": "Dachau",
+        "de": "Dachau",
+        "en": "Dachau",
+        "es": "Dachau",
+        "fr": "Dachau",
+        "it": "Dachau",
+        "nl": "Dachau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2606,
+        "lon": 11.434
+      },
+      "route": "/places/germany/dachau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-ebersberg",
+      "name": "Ebersberg",
+      "localized_names": {
+        "cs": "Ebersberg",
+        "de": "Ebersberg",
+        "en": "Ebersberg",
+        "es": "Ebersberg",
+        "fr": "Ebersberg",
+        "it": "Ebersberg",
+        "nl": "Ebersberg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.077,
+        "lon": 11.971
+      },
+      "route": "/places/germany/ebersberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-eichstaett",
+      "name": "Eichstätt",
+      "localized_names": {
+        "cs": "Eichstätt",
+        "de": "Eichstätt",
+        "en": "Eichstätt",
+        "es": "Eichstätt",
+        "fr": "Eichstätt",
+        "it": "Eichstätt",
+        "nl": "Eichstätt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8924,
+        "lon": 11.1846
+      },
+      "route": "/places/germany/eichstaett",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-englischer-garten",
+      "name": "Englischer Garten",
+      "localized_names": {
+        "cs": "Englischer Garten",
+        "de": "Englischer Garten",
+        "en": "Englischer Garten",
+        "es": "Englischer Garten",
+        "fr": "Englischer Garten",
+        "it": "Englischer Garten",
+        "nl": "Englischer Garten"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1642,
+        "lon": 11.6055
+      },
+      "route": "/places/germany/englischer-garten",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-erding",
+      "name": "Erding",
+      "localized_names": {
+        "cs": "Erding",
+        "de": "Erding",
+        "en": "Erding",
+        "es": "Erding",
+        "fr": "Erding",
+        "it": "Erding",
+        "nl": "Erding"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3064,
+        "lon": 11.9069
+      },
+      "route": "/places/germany/erding",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-frauenkirche-munich",
+      "name": "Frauenkirche München",
+      "localized_names": {
+        "cs": "Frauenkirche Mnichov",
+        "de": "Frauenkirche München",
+        "en": "Frauenkirche Munich",
+        "es": "Frauenkirche de Múnich",
+        "fr": "Frauenkirche de Munich",
+        "it": "Frauenkirche di Monaco",
+        "nl": "Frauenkirche München"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1382,
+        "lon": 11.5739
+      },
+      "route": "/places/germany/frauenkirche-munich",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-freising",
+      "name": "Freising",
+      "localized_names": {
+        "cs": "Freising",
+        "de": "Freising",
+        "en": "Freising",
+        "es": "Freising",
+        "fr": "Freising",
+        "it": "Freising",
+        "nl": "Freising"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3958,
+        "lon": 11.7405
+      },
+      "route": "/places/germany/freising",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-fuerstenfeldbruck",
+      "name": "Fürstenfeldbruck",
+      "localized_names": {
+        "cs": "Fürstenfeldbruck",
+        "de": "Fürstenfeldbruck",
+        "en": "Fürstenfeldbruck",
+        "es": "Fürstenfeldbruck",
+        "fr": "Fürstenfeldbruck",
+        "it": "Fürstenfeldbruck",
+        "nl": "Fürstenfeldbruck"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1797,
+        "lon": 11.2554
+      },
+      "route": "/places/germany/fuerstenfeldbruck",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-ingolstadt",
+      "name": "Ingolstadt",
+      "localized_names": {
+        "cs": "Ingolstadt",
+        "de": "Ingolstadt",
+        "en": "Ingolstadt",
+        "es": "Ingolstadt",
+        "fr": "Ingolstadt",
+        "it": "Ingolstadt",
+        "nl": "Ingolstadt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7636,
+        "lon": 11.425
+      },
+      "route": "/places/germany/ingolstadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kelheim",
+      "name": "Kelheim",
+      "localized_names": {
+        "cs": "Kelheim",
+        "de": "Kelheim",
+        "en": "Kelheim",
+        "es": "Kelheim",
+        "fr": "Kelheim",
+        "it": "Kelheim",
+        "nl": "Kelheim"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.91858,
+        "lon": 11.87268
+      },
+      "route": "/places/germany/kelheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kz-gedenkstaette-dachau",
+      "name": "KZ-Gedenkstätte Dachau",
+      "localized_names": {
+        "cs": "Památník KZ Dachau",
+        "de": "KZ-Gedenkstätte Dachau",
+        "en": "Dachau Concentration Camp Memorial Site",
+        "es": "Memorial del campo de concentración de Dachau",
+        "fr": "Mémorial du camp de concentration de Dachau",
+        "it": "Memoriale del campo di concentramento di Dachau",
+        "nl": "Herdenkingsplaats concentratiekamp Dachau"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.2678,
+        "lon": 11.4677
+      },
+      "route": "/places/germany/kz-gedenkstaette-dachau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-marienplatz-neues-rathaus",
+      "name": "Marienplatz und Neues Rathaus",
+      "localized_names": {
+        "cs": "Marienplatz a Nová radnice",
+        "de": "Marienplatz und Neues Rathaus",
+        "en": "Marienplatz and New Town Hall",
+        "es": "Marienplatz y Nuevo Ayuntamiento",
+        "fr": "Marienplatz et nouvel hôtel de ville",
+        "it": "Marienplatz e Nuovo Municipio",
+        "nl": "Marienplatz en het Nieuwe Stadhuis"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1377,
+        "lon": 11.5755
+      },
+      "route": "/places/germany/marienplatz-neues-rathaus",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-munich",
+      "name": "München",
+      "localized_names": {
+        "cs": "Mnichov",
+        "de": "München",
+        "en": "Munich",
+        "es": "Múnich",
+        "fr": "Munich",
+        "it": "Monaco di Baviera",
+        "nl": "München"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1372,
+        "lon": 11.5756
+      },
+      "route": "/places/germany/munich",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-munich-deutsches-museum",
+      "name": "Deutsches Museum",
+      "localized_names": {
+        "cs": "Deutsches Museum",
+        "de": "Deutsches Museum",
+        "en": "Deutsches Museum",
+        "es": "Deutsches Museum",
+        "fr": "Deutsches Museum",
+        "it": "Deutsches Museum",
+        "nl": "Deutsches Museum"
+      },
+      "country_code": "DE",
+      "type": "museum",
+      "coordinates": {
+        "lat": 48.1299,
+        "lon": 11.5831
+      },
+      "route": "/places/germany/deutsches-museum",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-munich-odeonsplatz",
+      "name": "Odeonsplatz, Theatinerkirche und Feldherrnhalle",
+      "localized_names": {
+        "cs": "Odeonsplatz, Theatinerkirche a Feldherrnhalle",
+        "de": "Odeonsplatz, Theatinerkirche und Feldherrnhalle",
+        "en": "Odeonsplatz, Theatinerkirche and Feldherrnhalle",
+        "es": "Odeonsplatz, Theatinerkirche y Feldherrnhalle",
+        "fr": "Odeonsplatz, Theatinerkirche et Feldherrnhalle",
+        "it": "Odeonsplatz, Theatinerkirche e Feldherrnhalle",
+        "nl": "Odeonsplatz, Theatinerkirche en Feldherrnhalle"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1414,
+        "lon": 11.5775
+      },
+      "route": "/places/germany/odeonsplatz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-munich-residenz",
+      "name": "Münchner Residenz a Hofgarten",
+      "localized_names": {
+        "cs": "Münchner Residenz a Hofgarten",
+        "de": "Münchner Residenz und Hofgarten",
+        "en": "Munich Residenz and Hofgarten",
+        "es": "Residenz y Hofgarten de Múnich",
+        "fr": "Résidence de Munich et Hofgarten",
+        "it": "Residenza di Monaco e Hofgarten",
+        "nl": "Münchner Residenz en Hofgarten"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1416,
+        "lon": 11.5799
+      },
+      "route": "/places/germany/munich-residenz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-munich-viktualienmarkt",
+      "name": "Viktualienmarkt",
+      "localized_names": {
+        "cs": "Viktualienmarkt",
+        "de": "Viktualienmarkt",
+        "en": "Viktualienmarkt",
+        "es": "Viktualienmarkt",
+        "fr": "Viktualienmarkt",
+        "it": "Viktualienmarkt",
+        "nl": "Viktualienmarkt"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1351,
+        "lon": 11.5759
+      },
+      "route": "/places/germany/viktualienmarkt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-neuburg-an-der-donau",
+      "name": "Neuburg an der Donau",
+      "localized_names": {
+        "cs": "Neuburg an der Donau",
+        "de": "Neuburg an der Donau",
+        "en": "Neuburg an der Donau",
+        "es": "Neuburg an der Donau",
+        "fr": "Neuburg an der Donau",
+        "it": "Neuburg an der Donau",
+        "nl": "Neuburg an der Donau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7375,
+        "lon": 11.185
+      },
+      "route": "/places/germany/neuburg-an-der-donau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-olympiapark-olympiastadion",
+      "name": "Olympiapark und Olympiastadion",
+      "localized_names": {
+        "cs": "Olympiapark a Olympiastadion",
+        "de": "Olympiapark und Olympiastadion",
+        "en": "Olympic Park and Olympic Stadium",
+        "es": "Parque Olímpico y Estadio Olímpico",
+        "fr": "Parc olympique et stade olympique",
+        "it": "Parco Olimpico e Stadio Olimpico",
+        "nl": "Olympiapark en Olympiastadion"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1765,
+        "lon": 11.5512
+      },
+      "route": "/places/germany/olympiapark-olympiastadion",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-pfaffenhofen-an-der-ilm",
+      "name": "Pfaffenhofen an der Ilm",
+      "localized_names": {
+        "cs": "Pfaffenhofen an der Ilm",
+        "de": "Pfaffenhofen an der Ilm",
+        "en": "Pfaffenhofen an der Ilm",
+        "es": "Pfaffenhofen an der Ilm",
+        "fr": "Pfaffenhofen an der Ilm",
+        "it": "Pfaffenhofen an der Ilm",
+        "nl": "Pfaffenhofen an der Ilm"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5298,
+        "lon": 11.5077
+      },
+      "route": "/places/germany/pfaffenhofen-an-der-ilm",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schloss-nymphenburg",
+      "name": "Schloss Nymphenburg und Schlosspark",
+      "localized_names": {
+        "cs": "Schloss Nymphenburg a zámecký park",
+        "de": "Schloss Nymphenburg und Schlosspark",
+        "en": "Nymphenburg Palace and Park",
+        "es": "Palacio y parque de Nymphenburg",
+        "fr": "Château et parc de Nymphenburg",
+        "it": "Palazzo e parco di Nymphenburg",
+        "nl": "Schloss Nymphenburg en park"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1584,
+        "lon": 11.5038
+      },
+      "route": "/places/germany/schloss-nymphenburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schrobenhausen",
+      "name": "Schrobenhausen",
+      "localized_names": {
+        "cs": "Schrobenhausen",
+        "de": "Schrobenhausen",
+        "en": "Schrobenhausen",
+        "es": "Schrobenhausen",
+        "fr": "Schrobenhausen",
+        "it": "Schrobenhausen",
+        "nl": "Schrobenhausen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5634,
+        "lon": 11.2607
+      },
+      "route": "/places/germany/schrobenhausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-weihenstephan",
+      "name": "Weihenstephan",
+      "localized_names": {
+        "cs": "Weihenstephan",
+        "de": "Weihenstephan",
+        "en": "Weihenstephan",
+        "es": "Weihenstephan",
+        "fr": "Weihenstephan",
+        "it": "Weihenstephan",
+        "nl": "Weihenstephan"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.395003,
+        "lon": 11.729053
+      },
+      "route": "/places/germany/weihenstephan",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

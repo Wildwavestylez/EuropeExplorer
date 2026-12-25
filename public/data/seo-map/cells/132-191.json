@@ -1,0 +1,69 @@
+{
+  "cell_id": "132-191",
+  "bounds": {
+    "minLat": 42,
+    "maxLat": 43,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "it-civitavecchia",
+      "name": "Civitavecchia",
+      "localized_names": {
+        "cs": "Civitavecchia",
+        "de": "Civitavecchia",
+        "en": "Civitavecchia",
+        "es": "Civitavecchia",
+        "fr": "Civitavecchia",
+        "it": "Civitavecchia",
+        "nl": "Civitavecchia"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.0934,
+        "lon": 11.7921
+      },
+      "route": "/places/italy/civitavecchia",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-santa-marinella",
+      "name": "Santa Marinella",
+      "localized_names": {
+        "cs": "Santa Marinella",
+        "de": "Santa Marinella",
+        "en": "Santa Marinella",
+        "es": "Santa Marinella",
+        "fr": "Santa Marinella",
+        "it": "Santa Marinella",
+        "nl": "Santa Marinella"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.03474,
+        "lon": 11.87017
+      },
+      "route": "/places/italy/santa-marinella",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "cell_id": "136-188",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "ch-aletschgletscher",
+      "name": "Aletschgletscher",
+      "localized_names": {
+        "cs": "Aletschgletscher",
+        "de": "Aletschgletscher",
+        "en": "Aletsch Glacier",
+        "es": "Glaciar Aletsch",
+        "fr": "Glacier d’Aletsch",
+        "it": "Ghiacciaio dell’Aletsch",
+        "nl": "Aletschgletsjer"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.413651,
+        "lon": 8.079975
+      },
+      "route": "/places/switzerland/aletschgletscher",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-altdorf",
+      "name": "Altdorf",
+      "localized_names": {
+        "cs": "Altdorf",
+        "de": "Altdorf",
+        "en": "Altdorf",
+        "es": "Altdorf",
+        "fr": "Altdorf",
+        "it": "Altdorf",
+        "nl": "Altdorf"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8808,
+        "lon": 8.6441
+      },
+      "route": "/places/switzerland/altdorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-andermatt",
+      "name": "Andermatt",
+      "localized_names": {
+        "cs": "Andermatt",
+        "de": "Andermatt",
+        "en": "Andermatt",
+        "es": "Andermatt",
+        "fr": "Andermatt",
+        "it": "Andermatt",
+        "nl": "Andermatt"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6357,
+        "lon": 8.5939
+      },
+      "route": "/places/switzerland/andermatt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-ascona",
+      "name": "Ascona",
+      "localized_names": {
+        "cs": "Ascona",
+        "de": "Ascona",
+        "en": "Ascona",
+        "es": "Ascona",
+        "fr": "Ascona",
+        "it": "Ascona",
+        "nl": "Ascona"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1548,
+        "lon": 8.769
+      },
+      "route": "/places/switzerland/ascona",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-engelberg",
+      "name": "Engelberg",
+      "localized_names": {
+        "cs": "Engelberg",
+        "de": "Engelberg",
+        "en": "Engelberg",
+        "es": "Engelberg",
+        "fr": "Engelberg",
+        "it": "Engelberg",
+        "nl": "Engelberg"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8198,
+        "lon": 8.4074
+      },
+      "route": "/places/switzerland/engelberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-gotthardpass-tremola",
+      "name": "Gotthardpass Tremola",
+      "localized_names": {
+        "cs": "Gotthardpass Tremola",
+        "de": "Gotthardpass Tremola",
+        "en": "Gotthardpass Tremola",
+        "es": "Gotthardpass Tremola",
+        "fr": "Gotthardpass Tremola",
+        "it": "Gotthardpass Tremola",
+        "nl": "Gotthardpass Tremola"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.557,
+        "lon": 8.565
+      },
+      "route": "/places/switzerland/gotthardpass-tremola",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-grindelwald",
+      "name": "Grindelwald",
+      "localized_names": {
+        "cs": "Grindelwald",
+        "de": "Grindelwald",
+        "en": "Grindelwald",
+        "es": "Grindelwald",
+        "fr": "Grindelwald",
+        "it": "Grindelwald",
+        "nl": "Grindelwald"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6244,
+        "lon": 8.0414
+      },
+      "route": "/places/switzerland/grindelwald",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-locarno",
+      "name": "Locarno",
+      "localized_names": {
+        "cs": "Locarno",
+        "de": "Locarno",
+        "en": "Locarno",
+        "es": "Locarno",
+        "fr": "Locarno",
+        "it": "Locarno",
+        "nl": "Locarno"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1692,
+        "lon": 8.7959
+      },
+      "route": "/places/switzerland/locarno",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-lugano",
+      "name": "Lugano",
+      "localized_names": {
+        "cs": "Lugano",
+        "de": "Lugano",
+        "en": "Lugano",
+        "es": "Lugano",
+        "fr": "Lugano",
+        "it": "Lugano",
+        "nl": "Lugano"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.0037,
+        "lon": 8.9514
+      },
+      "route": "/places/switzerland/lugano",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-lungernsee",
+      "name": "Lungernsee",
+      "localized_names": {
+        "cs": "Lungernsee",
+        "de": "Lungernsee",
+        "en": "Lake Lungern",
+        "es": "Lago Lungern",
+        "fr": "Lac de Lungern",
+        "it": "Lago di Lungern",
+        "nl": "Lungernsee"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.8025,
+        "lon": 8.1633
+      },
+      "route": "/places/switzerland/lungernsee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-pilatus",
+      "name": "Pilatus",
+      "localized_names": {
+        "cs": "Pilatus",
+        "de": "Pilatus",
+        "en": "Mount Pilatus",
+        "es": "Monte Pilatus",
+        "fr": "Mont Pilate",
+        "it": "Monte Pilatus",
+        "nl": "Pilatus"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.9794,
+        "lon": 8.2536
+      },
+      "route": "/places/switzerland/pilatus",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-sarnen",
+      "name": "Sarnen",
+      "localized_names": {
+        "cs": "Sarnen",
+        "de": "Sarnen",
+        "en": "Sarnen",
+        "es": "Sarnen",
+        "fr": "Sarnen",
+        "it": "Sarnen",
+        "nl": "Sarnen"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8965,
+        "lon": 8.2454
+      },
+      "route": "/places/switzerland/sarnen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-schoellenenschlucht-teufelsbruecke",
+      "name": "Schöllenenschlucht und Teufelsbrücke",
+      "localized_names": {
+        "cs": "Schöllenenská soutěska a Ďáblův most",
+        "de": "Schöllenenschlucht und Teufelsbrücke",
+        "en": "Schöllenen Gorge and Devil’s Bridge",
+        "es": "Garganta de Schöllenen y Puente del Diablo",
+        "fr": "Gorge de Schöllenen et pont du Diable",
+        "it": "Gola della Schöllenen e Ponte del Diavolo",
+        "nl": "Schöllenenschlucht en Duivelsbrug"
+      },
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.6475,
+        "lon": 8.5892
+      },
+      "route": "/places/switzerland/schoellenenschlucht-teufelsbruecke",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-stans",
+      "name": "Stans",
+      "localized_names": {
+        "cs": "Stans",
+        "de": "Stans",
+        "en": "Stans",
+        "es": "Stans",
+        "fr": "Stans",
+        "it": "Stans",
+        "nl": "Stans"
+      },
+      "country_code": "CH",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.9574,
+        "lon": 8.3661
+      },
+      "route": "/places/switzerland/stans",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-stanserhorn",
+      "name": "Stanserhorn",
+      "localized_names": {
+        "cs": "Stanserhorn",
+        "de": "Stanserhorn",
+        "en": "Stanserhorn",
+        "es": "Stanserhorn",
+        "fr": "Stanserhorn",
+        "it": "Stanserhorn",
+        "nl": "Stanserhorn"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.92,
+        "lon": 8.34
+      },
+      "route": "/places/switzerland/stanserhorn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-stoos-fronalpstock",
+      "name": "Stoos and Fronalpstock",
+      "localized_names": {
+        "cs": "Stoos a Fronalpstock",
+        "de": "Stoos und Fronalpstock",
+        "en": "Stoos and Fronalpstock",
+        "es": "Stoos y Fronalpstock",
+        "fr": "Stoos et Fronalpstock",
+        "it": "Stoos e Fronalpstock",
+        "nl": "Stoos en Fronalpstock"
+      },
+      "country_code": "CH",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 46.9825,
+        "lon": 8.665
+      },
+      "route": "/places/switzerland/stoos-fronalpstock",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-titlis",
+      "name": "Titlis",
+      "localized_names": {
+        "cs": "Titlis",
+        "de": "Titlis",
+        "en": "Titlis",
+        "es": "Titlis",
+        "fr": "Titlis",
+        "it": "Titlis",
+        "nl": "Titlis"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.7721,
+        "lon": 8.4253
+      },
+      "route": "/places/switzerland/titlis",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-unesco-biosphaere-entlebuch",
+      "name": "UNESCO Biosphäre Entlebuch",
+      "localized_names": {
+        "cs": "Biosféra UNESCO Entlebuch",
+        "de": "UNESCO Biosphäre Entlebuch",
+        "en": "UNESCO Biosphere Entlebuch",
+        "es": "Biosfera UNESCO de Entlebuch",
+        "fr": "Biosphère UNESCO de l’Entlebuch",
+        "it": "Biosfera UNESCO dell’Entlebuch",
+        "nl": "UNESCO Biosfeer Entlebuch"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.8216,
+        "lon": 8.0157
+      },
+      "route": "/places/switzerland/unesco-biosphaere-entlebuch",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-urnersee-weg-der-schweiz",
+      "name": "Urnersee and Weg der Schweiz",
+      "localized_names": {
+        "cs": "Urnersee a Weg der Schweiz",
+        "de": "Urnersee und Weg der Schweiz",
+        "en": "Lake Uri and the Swiss Path",
+        "es": "Lago de Uri y Camino de Suiza",
+        "fr": "Lac d’Uri et Voie suisse",
+        "it": "Lago di Uri e Sentiero della Svizzera",
+        "nl": "Urnersee en Weg der Schweiz"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.923,
+        "lon": 8.62
+      },
+      "route": "/places/switzerland/urnersee-weg-der-schweiz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-valle-verzasca",
+      "name": "Valle Verzasca",
+      "localized_names": {
+        "cs": "Valle Verzasca",
+        "de": "Verzascatal",
+        "en": "Verzasca Valley",
+        "es": "Valle Verzasca",
+        "fr": "Vallée de la Verzasca",
+        "it": "Valle Verzasca",
+        "nl": "Verzasca-dal"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.265,
+        "lon": 8.82
+      },
+      "route": "/places/switzerland/valle-verzasca",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "ch-vierwaldstaettersee",
+      "name": "Vierwaldstättersee",
+      "localized_names": {
+        "cs": "Lucernské jezero",
+        "de": "Vierwaldstättersee",
+        "en": "Lake Lucerne",
+        "es": "Lago de Lucerna",
+        "fr": "Lac des Quatre-Cantons",
+        "it": "Lago dei Quattro Cantoni",
+        "nl": "Vierwoudstrekenmeer"
+      },
+      "country_code": "CH",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 46.9794,
+        "lon": 8.4748
+      },
+      "route": "/places/switzerland/vierwaldstaettersee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

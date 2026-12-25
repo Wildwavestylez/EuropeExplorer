@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-halle-saale",
+      "name": "Halle (Saale)",
+      "route": "/places/germany/halle-saale",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4828,
+        "lon": 11.969
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Halle (Saale)",
+        "de": "Halle (Saale)",
+        "en": "Halle (Saale)",
+        "es": "Halle (Saale)",
+        "fr": "Halle (Saale)",
+        "it": "Halle (Saale)",
+        "nl": "Halle (Saale)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-koelleda",
       "name": "Kölleda",
       "route": "/places/germany/koelleda",

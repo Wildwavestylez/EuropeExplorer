@@ -1,0 +1,1258 @@
+{
+  "cell_id": "138-194",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "at-amstetten",
+      "name": "Amstetten",
+      "localized_names": {
+        "cs": "Amstetten",
+        "de": "Amstetten",
+        "en": "Amstetten",
+        "es": "Amstetten",
+        "fr": "Amstetten",
+        "it": "Amstetten",
+        "nl": "Amstetten"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.12298,
+        "lon": 14.87121
+      },
+      "route": "/places/austria/amstetten",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-ansfelden",
+      "name": "Ansfelden",
+      "localized_names": {
+        "cs": "Ansfelden",
+        "de": "Ansfelden",
+        "en": "Ansfelden",
+        "es": "Ansfelden",
+        "fr": "Ansfelden",
+        "it": "Ansfelden",
+        "nl": "Ansfelden"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.209443,
+        "lon": 14.291004
+      },
+      "route": "/places/austria/ansfelden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-aschach-an-der-donau",
+      "name": "Aschach an der Donau",
+      "localized_names": {
+        "cs": "Aschach an der Donau",
+        "de": "Aschach an der Donau",
+        "en": "Aschach an der Donau",
+        "es": "Aschach an der Donau",
+        "fr": "Aschach an der Donau",
+        "it": "Aschach an der Donau",
+        "nl": "Aschach an der Donau"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3678,
+        "lon": 14.0258
+      },
+      "route": "/places/austria/aschach-an-der-donau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-bad-hall",
+      "name": "Bad Hall",
+      "localized_names": {
+        "cs": "Bad Hall",
+        "de": "Bad Hall",
+        "en": "Bad Hall",
+        "es": "Bad Hall",
+        "fr": "Bad Hall",
+        "it": "Bad Hall",
+        "nl": "Bad Hall"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.033403,
+        "lon": 14.208658
+      },
+      "route": "/places/austria/bad-hall",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-bad-kreuzen",
+      "name": "Bad Kreuzen",
+      "localized_names": {
+        "cs": "Bad Kreuzen",
+        "de": "Bad Kreuzen",
+        "en": "Bad Kreuzen",
+        "es": "Bad Kreuzen",
+        "fr": "Bad Kreuzen",
+        "it": "Bad Kreuzen",
+        "nl": "Bad Kreuzen"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.26658,
+        "lon": 14.80741
+      },
+      "route": "/places/austria/bad-kreuzen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-bad-leonfelden",
+      "name": "Bad Leonfelden",
+      "localized_names": {
+        "cs": "Bad Leonfelden",
+        "de": "Bad Leonfelden",
+        "en": "Bad Leonfelden",
+        "es": "Bad Leonfelden",
+        "fr": "Bad Leonfelden",
+        "it": "Bad Leonfelden",
+        "nl": "Bad Leonfelden"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.52265,
+        "lon": 14.29294
+      },
+      "route": "/places/austria/bad-leonfelden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-bad-zell",
+      "name": "Bad Zell",
+      "localized_names": {
+        "cs": "Bad Zell",
+        "de": "Bad Zell",
+        "en": "Bad Zell",
+        "es": "Bad Zell",
+        "fr": "Bad Zell",
+        "it": "Bad Zell",
+        "nl": "Bad Zell"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.34998,
+        "lon": 14.66932
+      },
+      "route": "/places/austria/bad-zell",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-burg-clam",
+      "name": "Burg Clam",
+      "localized_names": {
+        "cs": "Hrad Clam",
+        "de": "Burg Clam",
+        "en": "Clam Castle",
+        "es": "Castillo de Clam",
+        "fr": "Château de Clam",
+        "it": "Castello di Clam",
+        "nl": "Burg Clam"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.22092,
+        "lon": 14.77848
+      },
+      "route": "/places/austria/burg-clam",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-eferding",
+      "name": "Eferding",
+      "localized_names": {
+        "cs": "Eferding",
+        "de": "Eferding",
+        "en": "Eferding",
+        "es": "Eferding",
+        "fr": "Eferding",
+        "it": "Eferding",
+        "nl": "Eferding"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.30858,
+        "lon": 14.02339
+      },
+      "route": "/places/austria/eferding",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-enns",
+      "name": "Enns",
+      "localized_names": {
+        "cs": "Enns",
+        "de": "Enns",
+        "en": "Enns",
+        "es": "Enns",
+        "fr": "Enns",
+        "it": "Enns",
+        "nl": "Enns"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.214234,
+        "lon": 14.47953
+      },
+      "route": "/places/austria/enns",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-freistadt",
+      "name": "Freistadt",
+      "localized_names": {
+        "cs": "Freistadt",
+        "de": "Freistadt",
+        "en": "Freistadt",
+        "es": "Freistadt",
+        "fr": "Freistadt",
+        "it": "Freistadt",
+        "nl": "Freistadt"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5113,
+        "lon": 14.5048
+      },
+      "route": "/places/austria/freistadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-gallneukirchen",
+      "name": "Gallneukirchen",
+      "localized_names": {
+        "cs": "Gallneukirchen",
+        "de": "Gallneukirchen",
+        "en": "Gallneukirchen",
+        "es": "Gallneukirchen",
+        "fr": "Gallneukirchen",
+        "it": "Gallneukirchen",
+        "nl": "Gallneukirchen"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.352539,
+        "lon": 14.41669
+      },
+      "route": "/places/austria/gallneukirchen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-garsten",
+      "name": "Garsten",
+      "localized_names": {
+        "cs": "Garsten",
+        "de": "Garsten",
+        "en": "Garsten",
+        "es": "Garsten",
+        "fr": "Garsten",
+        "it": "Garsten",
+        "nl": "Garsten"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.02222,
+        "lon": 14.4078
+      },
+      "route": "/places/austria/garsten",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-gmuend",
+      "name": "Gmünd",
+      "localized_names": {
+        "cs": "Gmünd",
+        "de": "Gmünd",
+        "en": "Gmünd",
+        "es": "Gmünd",
+        "fr": "Gmünd",
+        "it": "Gmünd",
+        "nl": "Gmünd"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.772891,
+        "lon": 14.985475
+      },
+      "route": "/places/austria/gmuend",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-grein",
+      "name": "Grein",
+      "localized_names": {
+        "cs": "Grein",
+        "de": "Grein",
+        "en": "Grein",
+        "es": "Grein",
+        "fr": "Grein",
+        "it": "Grein",
+        "nl": "Grein"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.227385,
+        "lon": 14.854815
+      },
+      "route": "/places/austria/grein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-gross-gerungs",
+      "name": "Groß Gerungs",
+      "localized_names": {
+        "cs": "Groß Gerungs",
+        "de": "Groß Gerungs",
+        "en": "Groß Gerungs",
+        "es": "Groß Gerungs",
+        "fr": "Groß Gerungs",
+        "it": "Groß Gerungs",
+        "nl": "Groß Gerungs"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.57418,
+        "lon": 14.958064
+      },
+      "route": "/places/austria/gross-gerungs",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-haag",
+      "name": "Haag",
+      "localized_names": {
+        "cs": "Haag",
+        "de": "Haag",
+        "en": "Haag",
+        "es": "Haag",
+        "fr": "Haag",
+        "it": "Haag",
+        "nl": "Haag"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1122,
+        "lon": 14.56502
+      },
+      "route": "/places/austria/haag",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-haslach-an-der-muehl",
+      "name": "Haslach an der Mühl",
+      "localized_names": {
+        "cs": "Haslach an der Mühl",
+        "de": "Haslach an der Mühl",
+        "en": "Haslach an der Mühl",
+        "es": "Haslach an der Mühl",
+        "fr": "Haslach an der Mühl",
+        "it": "Haslach an der Mühl",
+        "nl": "Haslach an der Mühl"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.575367,
+        "lon": 14.041382
+      },
+      "route": "/places/austria/haslach-an-der-muehl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-kremsmuenster",
+      "name": "Kremsmünster",
+      "localized_names": {
+        "cs": "Kremsmünster",
+        "de": "Kremsmünster",
+        "en": "Kremsmünster",
+        "es": "Kremsmünster",
+        "fr": "Kremsmünster",
+        "it": "Kremsmünster",
+        "nl": "Kremsmünster"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.054806,
+        "lon": 14.129917
+      },
+      "route": "/places/austria/kremsmuenster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-leonding",
+      "name": "Leonding",
+      "localized_names": {
+        "cs": "Leonding",
+        "de": "Leonding",
+        "en": "Leonding",
+        "es": "Leonding",
+        "fr": "Leonding",
+        "it": "Leonding",
+        "nl": "Leonding"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2796,
+        "lon": 14.2487
+      },
+      "route": "/places/austria/leonding",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-linz",
+      "name": "Linz",
+      "localized_names": {
+        "cs": "Linz",
+        "de": "Linz",
+        "en": "Linz",
+        "es": "Linz",
+        "fr": "Linz",
+        "it": "Linz",
+        "nl": "Linz"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.305539,
+        "lon": 14.287057
+      },
+      "route": "/places/austria/linz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-marchtrenk",
+      "name": "Marchtrenk",
+      "localized_names": {
+        "cs": "Marchtrenk",
+        "de": "Marchtrenk",
+        "en": "Marchtrenk",
+        "es": "Marchtrenk",
+        "fr": "Marchtrenk",
+        "it": "Marchtrenk",
+        "nl": "Marchtrenk"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.199016,
+        "lon": 14.129956
+      },
+      "route": "/places/austria/marchtrenk",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-mauthausen",
+      "name": "Mauthausen",
+      "localized_names": {
+        "cs": "Mauthausen",
+        "de": "Mauthausen",
+        "en": "Mauthausen",
+        "es": "Mauthausen",
+        "fr": "Mauthausen",
+        "it": "Mauthausen",
+        "nl": "Mauthausen"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2409,
+        "lon": 14.51677
+      },
+      "route": "/places/austria/mauthausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-mauthausen-memorial",
+      "name": "Mauthausen Memorial",
+      "localized_names": {
+        "cs": "Památník Mauthausen",
+        "de": "KZ-Gedenkstätte Mauthausen",
+        "en": "Mauthausen Memorial",
+        "es": "Memorial de Mauthausen",
+        "fr": "Mémorial de Mauthausen",
+        "it": "Memoriale di Mauthausen",
+        "nl": "Mauthausen Memorial"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.25754,
+        "lon": 14.50064
+      },
+      "route": "/places/austria/mauthausen-memorial",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-ottensheim",
+      "name": "Ottensheim",
+      "localized_names": {
+        "cs": "Ottensheim",
+        "de": "Ottensheim",
+        "en": "Ottensheim",
+        "es": "Ottensheim",
+        "fr": "Ottensheim",
+        "it": "Ottensheim",
+        "nl": "Ottensheim"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.33217,
+        "lon": 14.17559
+      },
+      "route": "/places/austria/ottensheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-perg",
+      "name": "Perg",
+      "localized_names": {
+        "cs": "Perg",
+        "de": "Perg",
+        "en": "Perg",
+        "es": "Perg",
+        "fr": "Perg",
+        "it": "Perg",
+        "nl": "Perg"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.250019,
+        "lon": 14.63336
+      },
+      "route": "/places/austria/perg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-pesenbachtal-kerzenstein",
+      "name": "Pesenbachtal a Kerzenstein",
+      "localized_names": {
+        "cs": "Pesenbachtal a Kerzenstein",
+        "de": "Pesenbachtal und Kerzenstein",
+        "en": "Pesenbach Valley and Kerzenstein",
+        "es": "Valle del Pesenbach y Kerzenstein",
+        "fr": "Vallée du Pesenbach et Kerzenstein",
+        "it": "Valle del Pesenbach e Kerzenstein",
+        "nl": "Pesenbachtal en Kerzenstein"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 48.387778,
+        "lon": 14.055
+      },
+      "route": "/places/austria/pesenbachtal-kerzenstein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-pregarten",
+      "name": "Pregarten",
+      "localized_names": {
+        "cs": "Pregarten",
+        "de": "Pregarten",
+        "en": "Pregarten",
+        "es": "Pregarten",
+        "fr": "Pregarten",
+        "it": "Pregarten",
+        "nl": "Pregarten"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.35498,
+        "lon": 14.5308
+      },
+      "route": "/places/austria/pregarten",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-schloss-hartheim",
+      "name": "Schloss Hartheim",
+      "localized_names": {
+        "cs": "Schloss Hartheim",
+        "de": "Schloss Hartheim",
+        "en": "Hartheim Castle",
+        "es": "Castillo de Hartheim",
+        "fr": "Château de Hartheim",
+        "it": "Castello di Hartheim",
+        "nl": "Kasteel Hartheim"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.28103,
+        "lon": 14.11387
+      },
+      "route": "/places/austria/schloss-hartheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-st-florian",
+      "name": "St. Florian",
+      "localized_names": {
+        "cs": "St. Florian",
+        "de": "St. Florian",
+        "en": "St. Florian",
+        "es": "St. Florian",
+        "fr": "St. Florian",
+        "it": "St. Florian",
+        "nl": "St. Florian"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2062,
+        "lon": 14.3789
+      },
+      "route": "/places/austria/st-florian",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-st-valentin",
+      "name": "St. Valentin",
+      "localized_names": {
+        "cs": "St. Valentin",
+        "de": "St. Valentin",
+        "en": "St. Valentin",
+        "es": "St. Valentin",
+        "fr": "St. Valentin",
+        "it": "St. Valentin",
+        "nl": "St. Valentin"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.17497,
+        "lon": 14.53315
+      },
+      "route": "/places/austria/st-valentin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-steyr",
+      "name": "Steyr",
+      "localized_names": {
+        "cs": "Steyr",
+        "de": "Steyr",
+        "en": "Steyr",
+        "es": "Steyr",
+        "fr": "Steyr",
+        "it": "Steyr",
+        "nl": "Steyr"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0391,
+        "lon": 14.4191
+      },
+      "route": "/places/austria/steyr",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-steyregg",
+      "name": "Steyregg",
+      "localized_names": {
+        "cs": "Steyregg",
+        "de": "Steyregg",
+        "en": "Steyregg",
+        "es": "Steyregg",
+        "fr": "Steyregg",
+        "it": "Steyregg",
+        "nl": "Steyregg"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.285847,
+        "lon": 14.373181
+      },
+      "route": "/places/austria/steyregg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-traun",
+      "name": "Traun",
+      "localized_names": {
+        "cs": "Traun",
+        "de": "Traun",
+        "en": "Traun",
+        "es": "Traun",
+        "fr": "Traun",
+        "it": "Traun",
+        "nl": "Traun"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.218779,
+        "lon": 14.237105
+      },
+      "route": "/places/austria/traun",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-weitra",
+      "name": "Weitra",
+      "localized_names": {
+        "cs": "Weitra",
+        "de": "Weitra",
+        "en": "Weitra",
+        "es": "Weitra",
+        "fr": "Weitra",
+        "it": "Weitra",
+        "nl": "Weitra"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7008,
+        "lon": 14.894
+      },
+      "route": "/places/austria/weitra",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-wels",
+      "name": "Wels",
+      "localized_names": {
+        "cs": "Wels",
+        "de": "Wels",
+        "en": "Wels",
+        "es": "Wels",
+        "fr": "Wels",
+        "it": "Wels",
+        "nl": "Wels"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.15698,
+        "lon": 14.02549
+      },
+      "route": "/places/austria/wels",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-wilhering",
+      "name": "Wilhering",
+      "localized_names": {
+        "cs": "Wilhering",
+        "de": "Wilhering",
+        "en": "Wilhering",
+        "es": "Wilhering",
+        "fr": "Wilhering",
+        "it": "Wilhering",
+        "nl": "Wilhering"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.32333,
+        "lon": 14.18798
+      },
+      "route": "/places/austria/wilhering",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-ceske-budejovice",
+      "name": "České Budějovice",
+      "localized_names": {
+        "cs": "České Budějovice",
+        "de": "České Budějovice",
+        "en": "České Budějovice",
+        "es": "České Budějovice",
+        "fr": "České Budějovice",
+        "it": "České Budějovice",
+        "nl": "České Budějovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.97456,
+        "lon": 14.47428
+      },
+      "route": "/places/czechia/ceske-budejovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-cesky-krumlov",
+      "name": "Český Krumlov",
+      "localized_names": {
+        "cs": "Český Krumlov",
+        "de": "Český Krumlov",
+        "en": "Český Krumlov",
+        "es": "Český Krumlov",
+        "fr": "Český Krumlov",
+        "it": "Český Krumlov",
+        "nl": "Český Krumlov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8106,
+        "lon": 14.315
+      },
+      "route": "/places/czechia/cesky-krumlov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-holasovice",
+      "name": "Holašovice",
+      "localized_names": {
+        "cs": "Holašovice",
+        "de": "Holašovice",
+        "en": "Holašovice",
+        "es": "Holašovice",
+        "fr": "Holašovice",
+        "it": "Holašovice",
+        "nl": "Holašovice"
+      },
+      "country_code": "CZ",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 48.9696389,
+        "lon": 14.2726111
+      },
+      "route": "/places/czechia/holasovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-kaplice",
+      "name": "Kaplice",
+      "localized_names": {
+        "cs": "Kaplice",
+        "de": "Kaplice",
+        "en": "Kaplice",
+        "es": "Kaplice",
+        "fr": "Kaplice",
+        "it": "Kaplice",
+        "nl": "Kaplice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.73836,
+        "lon": 14.49628
+      },
+      "route": "/places/czechia/kaplice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-lipensko",
+      "name": "Lipensko",
+      "localized_names": {
+        "cs": "Lipensko",
+        "de": "Lipno-Gebiet",
+        "en": "Lipno Region",
+        "es": "Región de Lipno",
+        "fr": "Région de Lipno",
+        "it": "Regione di Lipno",
+        "nl": "Lipno-regio"
+      },
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 48.7379680987,
+        "lon": 14.1105410671
+      },
+      "route": "/places/czechia/lipensko",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-trhove-sviny",
+      "name": "Trhové Sviny",
+      "localized_names": {
+        "cs": "Trhové Sviny",
+        "de": "Trhové Sviny",
+        "en": "Trhové Sviny",
+        "es": "Trhové Sviny",
+        "fr": "Trhové Sviny",
+        "it": "Trhové Sviny",
+        "nl": "Trhové Sviny"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.84185,
+        "lon": 14.63912
+      },
+      "route": "/places/czechia/trhove-sviny",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

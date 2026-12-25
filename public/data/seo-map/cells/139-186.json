@@ -1,0 +1,417 @@
+{
+  "cell_id": "139-186",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 6,
+    "maxLon": 7
+  },
+  "destinations": [
+    {
+      "id": "de-bitburg",
+      "name": "Bitburg",
+      "localized_names": {
+        "cs": "Bitburg",
+        "de": "Bitburg",
+        "en": "Bitburg",
+        "es": "Bitburg",
+        "fr": "Bitburg",
+        "it": "Bitburg",
+        "nl": "Bitburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9746,
+        "lon": 6.5238
+      },
+      "route": "/places/germany/bitburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-dillingen-saar",
+      "name": "Dillingen/Saar",
+      "localized_names": {
+        "cs": "Dillingen/Saar",
+        "de": "Dillingen/Saar",
+        "en": "Dillingen/Saar",
+        "es": "Dillingen/Saar",
+        "fr": "Dillingen/Saar",
+        "it": "Dillingen/Saar",
+        "nl": "Dillingen/Saar"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.35412,
+        "lon": 6.72756
+      },
+      "route": "/places/germany/dillingen-saar",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-eppelborn",
+      "name": "Eppelborn",
+      "localized_names": {
+        "cs": "Eppelborn",
+        "de": "Eppelborn",
+        "en": "Eppelborn",
+        "es": "Eppelborn",
+        "fr": "Eppelborn",
+        "it": "Eppelborn",
+        "nl": "Eppelborn"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.41345,
+        "lon": 6.94941
+      },
+      "route": "/places/germany/eppelborn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-konz",
+      "name": "Konz",
+      "localized_names": {
+        "cs": "Konz",
+        "de": "Konz",
+        "en": "Konz",
+        "es": "Konz",
+        "fr": "Konz",
+        "it": "Konz",
+        "nl": "Konz"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7008,
+        "lon": 6.5753
+      },
+      "route": "/places/germany/konz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-losheim-am-see",
+      "name": "Losheim am See",
+      "localized_names": {
+        "cs": "Losheim am See",
+        "de": "Losheim am See",
+        "en": "Losheim am See",
+        "es": "Losheim am See",
+        "fr": "Losheim am See",
+        "it": "Losheim am See",
+        "nl": "Losheim am See"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5174,
+        "lon": 6.7362
+      },
+      "route": "/places/germany/losheim-am-see",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-merzig",
+      "name": "Merzig",
+      "localized_names": {
+        "cs": "Merzig",
+        "de": "Merzig",
+        "en": "Merzig",
+        "es": "Merzig",
+        "fr": "Merzig",
+        "it": "Merzig",
+        "nl": "Merzig"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4432,
+        "lon": 6.642
+      },
+      "route": "/places/germany/merzig",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-saarbruecken",
+      "name": "Saarbrücken",
+      "localized_names": {
+        "cs": "Saarbrücken",
+        "de": "Saarbrücken",
+        "en": "Saarbrücken",
+        "es": "Saarbrücken",
+        "fr": "Saarbrücken",
+        "it": "Saarbrücken",
+        "nl": "Saarbrücken"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2349,
+        "lon": 6.9967
+      },
+      "route": "/places/germany/saarbruecken",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-saarland",
+      "name": "Saarland",
+      "localized_names": {
+        "cs": "Saarland",
+        "de": "Saarland",
+        "en": "Saarland",
+        "es": "Sarre",
+        "fr": "Sarre",
+        "it": "Saarland",
+        "nl": "Saarland"
+      },
+      "country_code": "DE",
+      "type": "region",
+      "coordinates": {
+        "lat": 49.5077,
+        "lon": 6.5421
+      },
+      "route": "/places/germany/saarland",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-saarlouis",
+      "name": "Saarlouis",
+      "localized_names": {
+        "cs": "Saarlouis",
+        "de": "Saarlouis",
+        "en": "Saarlouis",
+        "es": "Saarlouis",
+        "fr": "Saarlouis",
+        "it": "Saarlouis",
+        "nl": "Saarlouis"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.314863,
+        "lon": 6.744986
+      },
+      "route": "/places/germany/saarlouis",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schweich",
+      "name": "Schweich",
+      "localized_names": {
+        "cs": "Schweich",
+        "de": "Schweich",
+        "en": "Schweich",
+        "es": "Schweich",
+        "fr": "Schweich",
+        "it": "Schweich",
+        "nl": "Schweich"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.822,
+        "lon": 6.752
+      },
+      "route": "/places/germany/schweich",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-trier",
+      "name": "Trier",
+      "localized_names": {
+        "cs": "Trier",
+        "de": "Trier",
+        "en": "Trier",
+        "es": "Tréveris",
+        "fr": "Trèves",
+        "it": "Treviri",
+        "nl": "Trier"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7567,
+        "lon": 6.6414
+      },
+      "route": "/places/germany/trier",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-voelklingen",
+      "name": "Völklingen",
+      "localized_names": {
+        "cs": "Völklingen",
+        "de": "Völklingen",
+        "en": "Völklingen",
+        "es": "Völklingen",
+        "fr": "Völklingen",
+        "it": "Völklingen",
+        "nl": "Völklingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2472,
+        "lon": 6.8439
+      },
+      "route": "/places/germany/voelklingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wadern",
+      "name": "Wadern",
+      "localized_names": {
+        "cs": "Wadern",
+        "de": "Wadern",
+        "en": "Wadern",
+        "es": "Wadern",
+        "fr": "Wadern",
+        "it": "Wadern",
+        "nl": "Wadern"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.54102,
+        "lon": 6.88893
+      },
+      "route": "/places/germany/wadern",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wittlich",
+      "name": "Wittlich",
+      "localized_names": {
+        "cs": "Wittlich",
+        "de": "Wittlich",
+        "en": "Wittlich",
+        "es": "Wittlich",
+        "fr": "Wittlich",
+        "it": "Wittlich",
+        "nl": "Wittlich"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.98612,
+        "lon": 6.88691
+      },
+      "route": "/places/germany/wittlich",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

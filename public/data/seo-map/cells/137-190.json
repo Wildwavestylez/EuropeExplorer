@@ -1,0 +1,649 @@
+{
+  "cell_id": "137-190",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "at-burgenwelt-ehrenberg",
+      "name": "Burgenwelt Ehrenberg",
+      "localized_names": {
+        "cs": "Burgenwelt Ehrenberg",
+        "de": "Burgenwelt Ehrenberg",
+        "en": "Burgenwelt Ehrenberg",
+        "es": "Burgenwelt Ehrenberg",
+        "fr": "Burgenwelt Ehrenberg",
+        "it": "Burgenwelt Ehrenberg",
+        "nl": "Burgenwelt Ehrenberg"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.4657,
+        "lon": 10.718
+      },
+      "route": "/places/austria/burgenwelt-ehrenberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-imst",
+      "name": "Imst",
+      "localized_names": {
+        "cs": "Imst",
+        "de": "Imst",
+        "en": "Imst",
+        "es": "Imst",
+        "fr": "Imst",
+        "it": "Imst",
+        "nl": "Imst"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2404,
+        "lon": 10.7394
+      },
+      "route": "/places/austria/imst",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-landeck",
+      "name": "Landeck",
+      "localized_names": {
+        "cs": "Landeck",
+        "de": "Landeck",
+        "en": "Landeck",
+        "es": "Landeck",
+        "fr": "Landeck",
+        "it": "Landeck",
+        "nl": "Landeck"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1392,
+        "lon": 10.5658
+      },
+      "route": "/places/austria/landeck",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-lech-am-arlberg",
+      "name": "Lech am Arlberg",
+      "localized_names": {
+        "cs": "Lech am Arlberg",
+        "de": "Lech am Arlberg",
+        "en": "Lech am Arlberg",
+        "es": "Lech am Arlberg",
+        "fr": "Lech am Arlberg",
+        "it": "Lech am Arlberg",
+        "nl": "Lech am Arlberg"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2109,
+        "lon": 10.1428
+      },
+      "route": "/places/austria/lech-am-arlberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-nassereith",
+      "name": "Nassereith",
+      "localized_names": {
+        "cs": "Nassereith",
+        "de": "Nassereith",
+        "en": "Nassereith",
+        "es": "Nassereith",
+        "fr": "Nassereith",
+        "it": "Nassereith",
+        "nl": "Nassereith"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.30793,
+        "lon": 10.85148
+      },
+      "route": "/places/austria/nassereith",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-oetz-piburger-see",
+      "name": "Oetz a Piburger See – historická obec a horské jezero",
+      "localized_names": {
+        "cs": "Oetz a Piburger See – historická obec a horské jezero",
+        "de": "Oetz und Piburger See – historischer Ort und Bergsee",
+        "en": "Oetz and Lake Piburger See – historic village and mountain lake",
+        "es": "Oetz y Piburger See – pueblo histórico y lago alpino",
+        "fr": "Oetz et Piburger See – village historique et lac alpin",
+        "it": "Oetz e Piburger See – borgo storico e lago alpino",
+        "nl": "Oetz en Piburger See – historisch dorp en bergmeer"
+      },
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 47.195,
+        "lon": 10.894
+      },
+      "route": "/places/austria/oetz-piburger-see",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-paznauntal-ischgl",
+      "name": "Paznauntal & Ischgl",
+      "localized_names": {
+        "cs": "Paznauntal a Ischgl",
+        "de": "Paznauntal und Ischgl",
+        "en": "Paznaun Valley and Ischgl",
+        "es": "Valle de Paznaun e Ischgl",
+        "fr": "Vallée de Paznaun et Ischgl",
+        "it": "Valle del Paznaun e Ischgl",
+        "nl": "Paznauntal en Ischgl"
+      },
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 47.015,
+        "lon": 10.29
+      },
+      "route": "/places/austria/paznauntal-ischgl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-reutte",
+      "name": "Reutte",
+      "localized_names": {
+        "cs": "Reutte",
+        "de": "Reutte",
+        "en": "Reutte",
+        "es": "Reutte",
+        "fr": "Reutte",
+        "it": "Reutte",
+        "nl": "Reutte"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4902,
+        "lon": 10.7184
+      },
+      "route": "/places/austria/reutte",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-st-anton-am-arlberg",
+      "name": "St. Anton am Arlberg",
+      "localized_names": {
+        "cs": "St. Anton am Arlberg",
+        "de": "St. Anton am Arlberg",
+        "en": "St. Anton am Arlberg",
+        "es": "St. Anton am Arlberg",
+        "fr": "St. Anton am Arlberg",
+        "it": "St. Anton am Arlberg",
+        "nl": "St. Anton am Arlberg"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.1275,
+        "lon": 10.2687
+      },
+      "route": "/places/austria/st-anton-am-arlberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-stift-stams",
+      "name": "Stift Stams",
+      "localized_names": {
+        "cs": "Stift Stams",
+        "de": "Stift Stams",
+        "en": "Stams Abbey",
+        "es": "Abadía de Stams",
+        "fr": "Abbaye de Stams",
+        "it": "Abbazia di Stams",
+        "nl": "Stift Stams"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.2767,
+        "lon": 10.9907
+      },
+      "route": "/places/austria/stift-stams",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-stuibenfall-umhausen",
+      "name": "Stuibenfall a Umhausen",
+      "localized_names": {
+        "cs": "Stuibenfall a Umhausen",
+        "de": "Stuibenfall und Umhausen",
+        "en": "Stuibenfall and Umhausen",
+        "es": "Stuibenfall y Umhausen",
+        "fr": "Stuibenfall et Umhausen",
+        "it": "Stuibenfall e Umhausen",
+        "nl": "Stuibenfall en Umhausen"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.1264,
+        "lon": 10.9494
+      },
+      "route": "/places/austria/stuibenfall-umhausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-eibsee",
+      "name": "Eibsee",
+      "localized_names": {
+        "cs": "Eibsee",
+        "de": "Eibsee",
+        "en": "Eibsee",
+        "es": "Eibsee",
+        "fr": "Eibsee",
+        "it": "Eibsee",
+        "nl": "Eibsee"
+      },
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.4598,
+        "lon": 10.9862
+      },
+      "route": "/places/germany/eibsee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-fuessen",
+      "name": "Füssen",
+      "localized_names": {
+        "cs": "Füssen",
+        "de": "Füssen",
+        "en": "Füssen",
+        "es": "Füssen",
+        "fr": "Füssen",
+        "it": "Füssen",
+        "nl": "Füssen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5676,
+        "lon": 10.7004
+      },
+      "route": "/places/germany/fuessen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-immenstadt-im-allgaeu",
+      "name": "Immenstadt im Allgäu",
+      "localized_names": {
+        "cs": "Immenstadt im Allgäu",
+        "de": "Immenstadt im Allgäu",
+        "en": "Immenstadt im Allgäu",
+        "es": "Immenstadt im Allgäu",
+        "fr": "Immenstadt im Allgäu",
+        "it": "Immenstadt im Allgäu",
+        "nl": "Immenstadt im Allgäu"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5597,
+        "lon": 10.2192
+      },
+      "route": "/places/germany/immenstadt-im-allgaeu",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-marktoberdorf",
+      "name": "Marktoberdorf",
+      "localized_names": {
+        "cs": "Marktoberdorf",
+        "de": "Marktoberdorf",
+        "en": "Marktoberdorf",
+        "es": "Marktoberdorf",
+        "fr": "Marktoberdorf",
+        "it": "Marktoberdorf",
+        "nl": "Marktoberdorf"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7784,
+        "lon": 10.6176
+      },
+      "route": "/places/germany/marktoberdorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-memmingen",
+      "name": "Memmingen",
+      "localized_names": {
+        "cs": "Memmingen",
+        "de": "Memmingen",
+        "en": "Memmingen",
+        "es": "Memmingen",
+        "fr": "Memmingen",
+        "it": "Memmingen",
+        "nl": "Memmingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.9878,
+        "lon": 10.1817
+      },
+      "route": "/places/germany/memmingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schloss-linderhof",
+      "name": "Schloss Linderhof",
+      "localized_names": {
+        "cs": "Schloss Linderhof",
+        "de": "Schloss Linderhof",
+        "en": "Linderhof Palace",
+        "es": "Palacio de Linderhof",
+        "fr": "Château de Linderhof",
+        "it": "Castello di Linderhof",
+        "nl": "Slot Linderhof"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.5712,
+        "lon": 10.9559
+      },
+      "route": "/places/germany/schloss-linderhof",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schloss-neuschwanstein",
+      "name": "Schloss Neuschwanstein",
+      "localized_names": {
+        "cs": "Schloss Neuschwanstein",
+        "de": "Schloss Neuschwanstein",
+        "en": "Neuschwanstein Castle",
+        "es": "Castillo de Neuschwanstein",
+        "fr": "Château de Neuschwanstein",
+        "it": "Castello di Neuschwanstein",
+        "nl": "Slot Neuschwanstein"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.5576,
+        "lon": 10.7498
+      },
+      "route": "/places/germany/schloss-neuschwanstein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schongau",
+      "name": "Schongau",
+      "localized_names": {
+        "cs": "Schongau",
+        "de": "Schongau",
+        "en": "Schongau",
+        "es": "Schongau",
+        "fr": "Schongau",
+        "it": "Schongau",
+        "nl": "Schongau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.8121,
+        "lon": 10.8967
+      },
+      "route": "/places/germany/schongau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-sonthofen",
+      "name": "Sonthofen",
+      "localized_names": {
+        "cs": "Sonthofen",
+        "de": "Sonthofen",
+        "en": "Sonthofen",
+        "es": "Sonthofen",
+        "fr": "Sonthofen",
+        "it": "Sonthofen",
+        "nl": "Sonthofen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.511,
+        "lon": 10.2805
+      },
+      "route": "/places/germany/sonthofen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wieskirche",
+      "name": "Wieskirche",
+      "localized_names": {
+        "cs": "Wieskirche",
+        "de": "Wieskirche",
+        "en": "Wieskirche",
+        "es": "Wieskirche",
+        "fr": "Wieskirche",
+        "it": "Wieskirche",
+        "nl": "Wieskirche"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.6817,
+        "lon": 10.8985
+      },
+      "route": "/places/germany/wieskirche",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-zugspitze",
+      "name": "Zugspitze",
+      "localized_names": {
+        "cs": "Zugspitze",
+        "de": "Zugspitze",
+        "en": "Zugspitze",
+        "es": "Zugspitze",
+        "fr": "Zugspitze",
+        "it": "Zugspitze",
+        "nl": "Zugspitze"
+      },
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.4211,
+        "lon": 10.9853
+      },
+      "route": "/places/germany/zugspitze",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "cell_id": "140-197",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 17,
+    "maxLon": 18
+  },
+  "destinations": [
+    {
+      "id": "cz-jesenik",
+      "name": "Jeseník",
+      "localized_names": {
+        "cs": "Jeseník",
+        "de": "Freiwaldau",
+        "en": "Jeseník",
+        "es": "Jeseník",
+        "fr": "Jeseník",
+        "it": "Jeseník",
+        "nl": "Jeseník"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2297,
+        "lon": 17.2069
+      },
+      "route": "/places/czechia/jesenik",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-krnov",
+      "name": "Krnov",
+      "localized_names": {
+        "cs": "Krnov",
+        "de": "Jägerndorf",
+        "en": "Krnov",
+        "es": "Krnov",
+        "fr": "Krnov",
+        "it": "Krnov",
+        "nl": "Krnov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.08976,
+        "lon": 17.7035
+      },
+      "route": "/places/czechia/krnov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

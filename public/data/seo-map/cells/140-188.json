@@ -1,0 +1,765 @@
+{
+  "cell_id": "140-188",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "de-bad-camberg",
+      "name": "Bad Camberg",
+      "localized_names": {
+        "cs": "Bad Camberg",
+        "de": "Bad Camberg",
+        "en": "Bad Camberg",
+        "es": "Bad Camberg",
+        "fr": "Bad Camberg",
+        "it": "Bad Camberg",
+        "nl": "Bad Camberg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.298,
+        "lon": 8.266
+      },
+      "route": "/places/germany/bad-camberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-homburg-vor-der-hoehe",
+      "name": "Bad Homburg vor der Höhe",
+      "localized_names": {
+        "cs": "Bad Homburg vor der Höhe",
+        "de": "Bad Homburg vor der Höhe",
+        "en": "Bad Homburg vor der Höhe",
+        "es": "Bad Homburg vor der Höhe",
+        "fr": "Bad Homburg vor der Höhe",
+        "it": "Bad Homburg vor der Höhe",
+        "nl": "Bad Homburg vor der Höhe"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2277,
+        "lon": 8.61
+      },
+      "route": "/places/germany/bad-homburg-vor-der-hoehe",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-nauheim",
+      "name": "Bad Nauheim",
+      "localized_names": {
+        "cs": "Bad Nauheim",
+        "de": "Bad Nauheim",
+        "en": "Bad Nauheim",
+        "es": "Bad Nauheim",
+        "fr": "Bad Nauheim",
+        "it": "Bad Nauheim",
+        "nl": "Bad Nauheim"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.3673,
+        "lon": 8.7448
+      },
+      "route": "/places/germany/bad-nauheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-schwalbach",
+      "name": "Bad Schwalbach",
+      "localized_names": {
+        "cs": "Bad Schwalbach",
+        "de": "Bad Schwalbach",
+        "en": "Bad Schwalbach",
+        "es": "Bad Schwalbach",
+        "fr": "Bad Schwalbach",
+        "it": "Bad Schwalbach",
+        "nl": "Bad Schwalbach"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1414,
+        "lon": 8.0718
+      },
+      "route": "/places/germany/bad-schwalbach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-biedenkopf",
+      "name": "Biedenkopf",
+      "localized_names": {
+        "cs": "Biedenkopf",
+        "de": "Biedenkopf",
+        "en": "Biedenkopf",
+        "es": "Biedenkopf",
+        "fr": "Biedenkopf",
+        "it": "Biedenkopf",
+        "nl": "Biedenkopf"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9102,
+        "lon": 8.5315
+      },
+      "route": "/places/germany/biedenkopf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-dietzenbach",
+      "name": "Dietzenbach",
+      "localized_names": {
+        "cs": "Dietzenbach",
+        "de": "Dietzenbach",
+        "en": "Dietzenbach",
+        "es": "Dietzenbach",
+        "fr": "Dietzenbach",
+        "it": "Dietzenbach",
+        "nl": "Dietzenbach"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0102,
+        "lon": 8.777
+      },
+      "route": "/places/germany/dietzenbach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-dillenburg",
+      "name": "Dillenburg",
+      "localized_names": {
+        "cs": "Dillenburg",
+        "de": "Dillenburg",
+        "en": "Dillenburg",
+        "es": "Dillenburg",
+        "fr": "Dillenburg",
+        "it": "Dillenburg",
+        "nl": "Dillenburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7415,
+        "lon": 8.2865
+      },
+      "route": "/places/germany/dillenburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-dreieich",
+      "name": "Dreieich",
+      "localized_names": {
+        "cs": "Dreieich",
+        "de": "Dreieich",
+        "en": "Dreieich",
+        "es": "Dreieich",
+        "fr": "Dreieich",
+        "it": "Dreieich",
+        "nl": "Dreieich"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.00255,
+        "lon": 8.71751
+      },
+      "route": "/places/germany/dreieich",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-eschborn",
+      "name": "Eschborn",
+      "localized_names": {
+        "cs": "Eschborn",
+        "de": "Eschborn",
+        "en": "Eschborn",
+        "es": "Eschborn",
+        "fr": "Eschborn",
+        "it": "Eschborn",
+        "nl": "Eschborn"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1437,
+        "lon": 8.5688
+      },
+      "route": "/places/germany/eschborn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-frankfurt-altstadt",
+      "name": "Frankfurt Altstadt",
+      "localized_names": {
+        "cs": "Frankfurt Altstadt",
+        "de": "Frankfurter Altstadt",
+        "en": "Frankfurt Old Town",
+        "es": "Casco antiguo de Fráncfort",
+        "fr": "Vieille ville de Francfort",
+        "it": "Città vecchia di Francoforte",
+        "nl": "Oude binnenstad van Frankfurt"
+      },
+      "country_code": "DE",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 50.1105,
+        "lon": 8.6842
+      },
+      "route": "/places/germany/frankfurt-altstadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "localized_names": {
+        "cs": "Frankfurt nad Mohanem",
+        "de": "Frankfurt am Main",
+        "en": "Frankfurt am Main",
+        "es": "Fráncfort del Meno",
+        "fr": "Francfort-sur-le-Main",
+        "it": "Francoforte sul Meno",
+        "nl": "Frankfurt am Main"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1106,
+        "lon": 8.6821
+      },
+      "route": "/places/germany/frankfurt-am-main",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-friedberg-hessen",
+      "name": "Friedberg (Hessen)",
+      "localized_names": {
+        "cs": "Friedberg (Hessen)",
+        "de": "Friedberg (Hessen)",
+        "en": "Friedberg (Hesse)",
+        "es": "Friedberg (Hesse)",
+        "fr": "Friedberg (Hesse)",
+        "it": "Friedberg (Assia)",
+        "nl": "Friedberg (Hessen)"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.3428,
+        "lon": 8.7528
+      },
+      "route": "/places/germany/friedberg-hessen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-giessen",
+      "name": "Gießen",
+      "localized_names": {
+        "cs": "Gießen",
+        "de": "Gießen",
+        "en": "Giessen",
+        "es": "Gießen",
+        "fr": "Gießen",
+        "it": "Gießen",
+        "nl": "Gießen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5875,
+        "lon": 8.6752
+      },
+      "route": "/places/germany/giessen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-hanau",
+      "name": "Hanau",
+      "localized_names": {
+        "cs": "Hanau",
+        "de": "Hanau",
+        "en": "Hanau",
+        "es": "Hanau",
+        "fr": "Hanau",
+        "it": "Hanau",
+        "nl": "Hanau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.132,
+        "lon": 8.9167
+      },
+      "route": "/places/germany/hanau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-hofheim-am-taunus",
+      "name": "Hofheim am Taunus",
+      "localized_names": {
+        "cs": "Hofheim am Taunus",
+        "de": "Hofheim am Taunus",
+        "en": "Hofheim am Taunus",
+        "es": "Hofheim am Taunus",
+        "fr": "Hofheim am Taunus",
+        "it": "Hofheim am Taunus",
+        "nl": "Hofheim am Taunus"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0906,
+        "lon": 8.4494
+      },
+      "route": "/places/germany/hofheim-am-taunus",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kronberg-im-taunus",
+      "name": "Kronberg im Taunus",
+      "localized_names": {
+        "cs": "Kronberg im Taunus",
+        "de": "Kronberg im Taunus",
+        "en": "Kronberg im Taunus",
+        "es": "Kronberg im Taunus",
+        "fr": "Kronberg im Taunus",
+        "it": "Kronberg im Taunus",
+        "nl": "Kronberg im Taunus"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.181,
+        "lon": 8.5078
+      },
+      "route": "/places/germany/kronberg-im-taunus",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-limburg-an-der-lahn",
+      "name": "Limburg an der Lahn",
+      "localized_names": {
+        "cs": "Limburg an der Lahn",
+        "de": "Limburg an der Lahn",
+        "en": "Limburg an der Lahn",
+        "es": "Limburg an der Lahn",
+        "fr": "Limburg an der Lahn",
+        "it": "Limburg an der Lahn",
+        "nl": "Limburg an der Lahn"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.389,
+        "lon": 8.0645
+      },
+      "route": "/places/germany/limburg-an-der-lahn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-maintal",
+      "name": "Maintal",
+      "localized_names": {
+        "cs": "Maintal",
+        "de": "Maintal",
+        "en": "Maintal",
+        "es": "Maintal",
+        "fr": "Maintal",
+        "it": "Maintal",
+        "nl": "Maintal"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1508,
+        "lon": 8.8331
+      },
+      "route": "/places/germany/maintal",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-marburg",
+      "name": "Marburg",
+      "localized_names": {
+        "cs": "Marburg",
+        "de": "Marburg",
+        "en": "Marburg",
+        "es": "Marburgo",
+        "fr": "Marbourg",
+        "it": "Marburgo",
+        "nl": "Marburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.809,
+        "lon": 8.77
+      },
+      "route": "/places/germany/marburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-oberursel-taunus",
+      "name": "Oberursel (Taunus)",
+      "localized_names": {
+        "cs": "Oberursel (Taunus)",
+        "de": "Oberursel (Taunus)",
+        "en": "Oberursel (Taunus)",
+        "es": "Oberursel (Taunus)",
+        "fr": "Oberursel (Taunus)",
+        "it": "Oberursel (Taunus)",
+        "nl": "Oberursel (Taunus)"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2031,
+        "lon": 8.5746
+      },
+      "route": "/places/germany/oberursel-taunus",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-offenbach-am-main",
+      "name": "Offenbach am Main",
+      "localized_names": {
+        "cs": "Offenbach am Main",
+        "de": "Offenbach am Main",
+        "en": "Offenbach am Main",
+        "es": "Offenbach am Main",
+        "fr": "Offenbach-sur-le-Main",
+        "it": "Offenbach sul Meno",
+        "nl": "Offenbach am Main"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1087,
+        "lon": 8.7654
+      },
+      "route": "/places/germany/offenbach-am-main",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-pohlheim",
+      "name": "Pohlheim",
+      "localized_names": {
+        "cs": "Pohlheim",
+        "de": "Pohlheim",
+        "en": "Pohlheim",
+        "es": "Pohlheim",
+        "fr": "Pohlheim",
+        "it": "Pohlheim",
+        "nl": "Pohlheim"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5218,
+        "lon": 8.7105
+      },
+      "route": "/places/germany/pohlheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-siegen",
+      "name": "Siegen",
+      "localized_names": {
+        "cs": "Siegen",
+        "de": "Siegen",
+        "en": "Siegen",
+        "es": "Siegen",
+        "fr": "Siegen",
+        "it": "Siegen",
+        "nl": "Siegen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8743,
+        "lon": 8.0243
+      },
+      "route": "/places/germany/siegen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-taunusstein",
+      "name": "Taunusstein",
+      "localized_names": {
+        "cs": "Taunusstein",
+        "de": "Taunusstein",
+        "en": "Taunusstein",
+        "es": "Taunusstein",
+        "fr": "Taunusstein",
+        "it": "Taunusstein",
+        "nl": "Taunusstein"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.14993,
+        "lon": 8.15206
+      },
+      "route": "/places/germany/taunusstein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wetzlar",
+      "name": "Wetzlar",
+      "localized_names": {
+        "cs": "Wetzlar",
+        "de": "Wetzlar",
+        "en": "Wetzlar",
+        "es": "Wetzlar",
+        "fr": "Wetzlar",
+        "it": "Wetzlar",
+        "nl": "Wetzlar"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5549,
+        "lon": 8.4988
+      },
+      "route": "/places/germany/wetzlar",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wiesbaden",
+      "name": "Wiesbaden",
+      "localized_names": {
+        "cs": "Wiesbaden",
+        "de": "Wiesbaden",
+        "en": "Wiesbaden",
+        "es": "Wiesbaden",
+        "fr": "Wiesbaden",
+        "it": "Wiesbaden",
+        "nl": "Wiesbaden"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0826,
+        "lon": 8.2415
+      },
+      "route": "/places/germany/wiesbaden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

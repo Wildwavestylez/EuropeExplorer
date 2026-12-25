@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-ueberlingen",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 31
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "de": [
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 31
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "en": [
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton of Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 31
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "es": [
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantón de Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 31
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Canton de Thurgovie",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 31
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "it": [
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Cantone di Turgovia",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 31
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-konstanz",
+        "name": "Konstanz",
+        "route": "/places/germany/konstanz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-radolfzell-am-bodensee",
+        "name": "Radolfzell am Bodensee",
+        "route": "/places/germany/radolfzell-am-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "de-singen-hohentwiel",
+        "name": "Singen (Hohentwiel)",
+        "route": "/places/germany/singen-hohentwiel",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-stein-am-rhein",
+        "name": "Stein am Rhein",
+        "route": "/places/switzerland/stein-am-rhein",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-friedrichshafen",
+        "name": "Friedrichshafen",
+        "route": "/places/germany/friedrichshafen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "ch-kanton-thurgau",
+        "name": "Kanton Thurgau",
+        "route": "/places/switzerland/kanton-thurgau",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 31
+      },
+      {
+        "id": "de-ravensburg",
+        "name": "Ravensburg",
+        "route": "/places/germany/ravensburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      }
+    ]
+  }
+}

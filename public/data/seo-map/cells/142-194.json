@@ -1,0 +1,69 @@
+{
+  "cell_id": "142-194",
+  "bounds": {
+    "minLat": 52,
+    "maxLat": 53,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "de-eisenhuettenstadt",
+      "name": "Eisenhüttenstadt",
+      "localized_names": {
+        "cs": "Eisenhüttenstadt",
+        "de": "Eisenhüttenstadt",
+        "en": "Eisenhüttenstadt",
+        "es": "Eisenhüttenstadt",
+        "fr": "Eisenhüttenstadt",
+        "it": "Eisenhüttenstadt",
+        "nl": "Eisenhüttenstadt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.1458,
+        "lon": 14.6334
+      },
+      "route": "/places/germany/eisenhuettenstadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-fuerstenwalde-spree",
+      "name": "Fürstenwalde/Spree",
+      "localized_names": {
+        "cs": "Fürstenwalde/Spree",
+        "de": "Fürstenwalde/Spree",
+        "en": "Fürstenwalde/Spree",
+        "es": "Fürstenwalde/Spree",
+        "fr": "Fürstenwalde/Spree",
+        "it": "Fürstenwalde/Spree",
+        "nl": "Fürstenwalde/Spree"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.3583,
+        "lon": 14.0639
+      },
+      "route": "/places/germany/fuerstenwalde-spree",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

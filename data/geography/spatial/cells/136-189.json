@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "ch-7132-therme-vals",
+      "name": "7132 Therme Vals",
+      "route": "/places/switzerland/7132-therme-vals",
+      "country_code": "CH",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 46.6179,
+        "lon": 9.1804
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "7132 Therme Vals",
+        "de": "7132 Therme Vals",
+        "en": "7132 Therme Vals",
+        "es": "7132 Therme Vals",
+        "fr": "7132 Therme Vals",
+        "it": "7132 Therme Vals",
+        "nl": "7132 Therme Vals"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "ch-arosa",
       "name": "Arosa",
       "route": "/places/switzerland/arosa",

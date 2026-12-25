@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bad-ems",
+      "name": "Bad Ems",
+      "route": "/places/germany/bad-ems",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.3298,
+        "lon": 7.7279
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Ems",
+        "de": "Bad Ems",
+        "en": "Bad Ems",
+        "es": "Bad Ems",
+        "fr": "Bad Ems",
+        "it": "Bad Ems",
+        "nl": "Bad Ems"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bad-neuenahr-ahrweiler",
       "name": "Bad Neuenahr-Ahrweiler",
       "route": "/places/germany/bad-neuenahr-ahrweiler",

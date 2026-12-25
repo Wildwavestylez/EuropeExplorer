@@ -1,0 +1,446 @@
+{
+  "cell_id": "139-199",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 19,
+    "maxLon": 20
+  },
+  "destinations": [
+    {
+      "id": "sk-demanovske-jaskyne",
+      "name": "Demänovské jeskyně",
+      "localized_names": {
+        "cs": "Demänovské jeskyně",
+        "de": "Demänová-Höhlen",
+        "en": "Demänová Caves",
+        "es": "Cuevas de Demänová",
+        "fr": "Grottes de Demänová",
+        "it": "Grotte di Demänová",
+        "nl": "Grotten van Demänová"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.00715065,
+        "lon": 19.58395005
+      },
+      "route": "/places/slovakia/demanovske-jaskyne",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-dolny-kubin",
+      "name": "Dolný Kubín",
+      "localized_names": {
+        "cs": "Dolný Kubín",
+        "de": "Dolný Kubín",
+        "en": "Dolný Kubín",
+        "es": "Dolný Kubín",
+        "fr": "Dolný Kubín",
+        "it": "Dolný Kubín",
+        "nl": "Dolný Kubín"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.208889,
+        "lon": 19.295278
+      },
+      "route": "/places/slovakia/dolny-kubin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-dreveny-kostol-vsetkych-svatych",
+      "name": "Dřevěný kostel Všech svatých",
+      "localized_names": {
+        "cs": "Dřevěný kostel Všech svatých",
+        "de": "Allerheiligen-Holzkirche",
+        "en": "All Saints Wooden Church",
+        "es": "Iglesia de madera de Todos los Santos",
+        "fr": "Église en bois de Tous-les-Saints",
+        "it": "Chiesa lignea di Ognissanti",
+        "nl": "Houten Allerheiligenkerk"
+      },
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.3366667,
+        "lon": 19.5591667
+      },
+      "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-janosikove-diery",
+      "name": "Jánošíkove diery",
+      "localized_names": {
+        "cs": "Jánošíkovy diery",
+        "de": "Jánošík-Schluchten",
+        "en": "Jánošík’s Holes",
+        "es": "Gargantas de Jánošík",
+        "fr": "Gorges de Jánošík",
+        "it": "Gole di Jánošík",
+        "nl": "Jánošík-kloof"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.25023,
+        "lon": 19.0733
+      },
+      "route": "/places/slovakia/janosikove-diery",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-liptovska-mara",
+      "name": "Liptovská Mara",
+      "localized_names": {
+        "cs": "Liptovská Mara",
+        "de": "Stausee Liptovská Mara",
+        "en": "Liptovská Mara Reservoir",
+        "es": "Embalse de Liptovská Mara",
+        "fr": "Réservoir de Liptovská Mara",
+        "it": "Bacino di Liptovská Mara",
+        "nl": "Stuwmeer Liptovská Mara"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.103,
+        "lon": 19.5
+      },
+      "route": "/places/slovakia/liptovska-mara",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-liptovsky-hradok",
+      "name": "Liptovský Hrádok",
+      "localized_names": {
+        "cs": "Liptovský Hrádok",
+        "de": "Liptovský Hrádok",
+        "en": "Liptovský Hrádok",
+        "es": "Liptovský Hrádok",
+        "fr": "Liptovský Hrádok",
+        "it": "Liptovský Hrádok",
+        "nl": "Liptovský Hrádok"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.03725051879883,
+        "lon": 19.720985412597656
+      },
+      "route": "/places/slovakia/liptovsky-hradok",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-liptovsky-mikulas",
+      "name": "Liptovský Mikuláš",
+      "localized_names": {
+        "cs": "Liptovský Mikuláš",
+        "de": "Liptovský Mikuláš",
+        "en": "Liptovský Mikuláš",
+        "es": "Liptovský Mikuláš",
+        "fr": "Liptovský Mikuláš",
+        "it": "Liptovský Mikuláš",
+        "nl": "Liptovský Mikuláš"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.083333,
+        "lon": 19.6125
+      },
+      "route": "/places/slovakia/liptovsky-mikulas",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-namestovo",
+      "name": "Námestovo",
+      "localized_names": {
+        "cs": "Námestovo",
+        "de": "Námestovo",
+        "en": "Námestovo",
+        "es": "Námestovo",
+        "fr": "Námestovo",
+        "it": "Námestovo",
+        "nl": "Námestovo"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.408333,
+        "lon": 19.483333
+      },
+      "route": "/places/slovakia/namestovo",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-oravsky-hrad",
+      "name": "Oravský hrad",
+      "localized_names": {
+        "cs": "Oravský hrad",
+        "de": "Burg Orava",
+        "en": "Orava Castle",
+        "es": "Castillo de Orava",
+        "fr": "Château d’Orava",
+        "it": "Castello di Orava",
+        "nl": "Kasteel van Orava"
+      },
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.261194,
+        "lon": 19.357833
+      },
+      "route": "/places/slovakia/oravsky-hrad",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-rohace-rohacske-plesa",
+      "name": "Roháče a Roháčská plesa",
+      "localized_names": {
+        "cs": "Roháče a Roháčská plesa",
+        "de": "Roháče und Roháč-Seen",
+        "en": "Roháče and Roháč Tarns",
+        "es": "Roháče y lagos de Roháče",
+        "fr": "Roháče et lacs de Roháče",
+        "it": "Roháče e laghi di Roháče",
+        "nl": "Roháče en de Roháč-meren"
+      },
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.20658056,
+        "lon": 19.74393056
+      },
+      "route": "/places/slovakia/rohace-rohacske-plesa",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-ruzomberok",
+      "name": "Ružomberok",
+      "localized_names": {
+        "cs": "Ružomberok",
+        "de": "Ružomberok",
+        "en": "Ružomberok",
+        "es": "Ružomberok",
+        "fr": "Ružomberok",
+        "it": "Ružomberok",
+        "nl": "Ružomberok"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.0815,
+        "lon": 19.30345
+      },
+      "route": "/places/slovakia/ruzomberok",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-trstena",
+      "name": "Trstená",
+      "localized_names": {
+        "cs": "Trstená",
+        "de": "Trstená",
+        "en": "Trstená",
+        "es": "Trstená",
+        "fr": "Trstená",
+        "it": "Trstená",
+        "nl": "Trstená"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.35921,
+        "lon": 19.60861
+      },
+      "route": "/places/slovakia/trstena",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-turany",
+      "name": "Turany",
+      "localized_names": {
+        "cs": "Turany",
+        "de": "Turany",
+        "en": "Turany",
+        "es": "Turany",
+        "fr": "Turany",
+        "it": "Turany",
+        "nl": "Turany"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1165672,
+        "lon": 19.0352604
+      },
+      "route": "/places/slovakia/turany",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-tvrdosin",
+      "name": "Tvrdošín",
+      "localized_names": {
+        "cs": "Tvrdošín",
+        "de": "Tvrdošín",
+        "en": "Tvrdošín",
+        "es": "Tvrdošín",
+        "fr": "Tvrdošín",
+        "it": "Tvrdošín",
+        "nl": "Tvrdošín"
+      },
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.333178,
+        "lon": 19.554806
+      },
+      "route": "/places/slovakia/tvrdosin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-vlkolinec",
+      "name": "Vlkolínec",
+      "localized_names": {
+        "cs": "Vlkolínec",
+        "de": "Vlkolínec",
+        "en": "Vlkolínec",
+        "es": "Vlkolínec",
+        "fr": "Vlkolínec",
+        "it": "Vlkolínec",
+        "nl": "Vlkolínec"
+      },
+      "country_code": "SK",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 49.0397,
+        "lon": 19.2784
+      },
+      "route": "/places/slovakia/vlkolinec",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

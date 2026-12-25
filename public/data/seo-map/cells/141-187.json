@@ -1,0 +1,823 @@
+{
+  "cell_id": "141-187",
+  "bounds": {
+    "minLat": 51,
+    "maxLat": 52,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "de-ahlen",
+      "name": "Ahlen",
+      "localized_names": {
+        "cs": "Ahlen",
+        "de": "Ahlen",
+        "en": "Ahlen",
+        "es": "Ahlen",
+        "fr": "Ahlen",
+        "it": "Ahlen",
+        "nl": "Ahlen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7627,
+        "lon": 7.8899
+      },
+      "route": "/places/germany/ahlen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-attendorn",
+      "name": "Attendorn",
+      "localized_names": {
+        "cs": "Attendorn",
+        "de": "Attendorn",
+        "en": "Attendorn",
+        "es": "Attendorn",
+        "fr": "Attendorn",
+        "it": "Attendorn",
+        "nl": "Attendorn"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.1275,
+        "lon": 7.9034
+      },
+      "route": "/places/germany/attendorn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bochum",
+      "name": "Bochum",
+      "localized_names": {
+        "cs": "Bochum",
+        "de": "Bochum",
+        "en": "Bochum",
+        "es": "Bochum",
+        "fr": "Bochum",
+        "it": "Bochum",
+        "nl": "Bochum"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4818,
+        "lon": 7.2162
+      },
+      "route": "/places/germany/bochum",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-coesfeld",
+      "name": "Coesfeld",
+      "localized_names": {
+        "cs": "Coesfeld",
+        "de": "Coesfeld",
+        "en": "Coesfeld",
+        "es": "Coesfeld",
+        "fr": "Coesfeld",
+        "it": "Coesfeld",
+        "nl": "Coesfeld"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9459,
+        "lon": 7.1684
+      },
+      "route": "/places/germany/coesfeld",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-dortmund",
+      "name": "Dortmund",
+      "localized_names": {
+        "cs": "Dortmund",
+        "de": "Dortmund",
+        "en": "Dortmund",
+        "es": "Dortmund",
+        "fr": "Dortmund",
+        "it": "Dortmund",
+        "nl": "Dortmund"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.5136,
+        "lon": 7.4653
+      },
+      "route": "/places/germany/dortmund",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-duelmen",
+      "name": "Dülmen",
+      "localized_names": {
+        "cs": "Dülmen",
+        "de": "Dülmen",
+        "en": "Dülmen",
+        "es": "Dülmen",
+        "fr": "Dülmen",
+        "it": "Dülmen",
+        "nl": "Dülmen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.8312,
+        "lon": 7.28
+      },
+      "route": "/places/germany/duelmen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-essen",
+      "name": "Essen",
+      "localized_names": {
+        "cs": "Essen",
+        "de": "Essen",
+        "en": "Essen",
+        "es": "Essen",
+        "fr": "Essen",
+        "it": "Essen",
+        "nl": "Essen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4566,
+        "lon": 7.0126
+      },
+      "route": "/places/germany/essen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-gelsenkirchen",
+      "name": "Gelsenkirchen",
+      "localized_names": {
+        "cs": "Gelsenkirchen",
+        "de": "Gelsenkirchen",
+        "en": "Gelsenkirchen",
+        "es": "Gelsenkirchen",
+        "fr": "Gelsenkirchen",
+        "it": "Gelsenkirchen",
+        "nl": "Gelsenkirchen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.5278,
+        "lon": 7.0305
+      },
+      "route": "/places/germany/gelsenkirchen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-gummersbach",
+      "name": "Gummersbach",
+      "localized_names": {
+        "cs": "Gummersbach",
+        "de": "Gummersbach",
+        "en": "Gummersbach",
+        "es": "Gummersbach",
+        "fr": "Gummersbach",
+        "it": "Gummersbach",
+        "nl": "Gummersbach"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0261,
+        "lon": 7.5647
+      },
+      "route": "/places/germany/gummersbach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-hagen",
+      "name": "Hagen",
+      "localized_names": {
+        "cs": "Hagen",
+        "de": "Hagen",
+        "en": "Hagen",
+        "es": "Hagen",
+        "fr": "Hagen",
+        "it": "Hagen",
+        "nl": "Hagen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3584,
+        "lon": 7.4738
+      },
+      "route": "/places/germany/hagen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-hamm",
+      "name": "Hamm",
+      "localized_names": {
+        "cs": "Hamm",
+        "de": "Hamm",
+        "en": "Hamm",
+        "es": "Hamm",
+        "fr": "Hamm",
+        "it": "Hamm",
+        "nl": "Hamm"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.6803,
+        "lon": 7.8209
+      },
+      "route": "/places/germany/hamm",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-herne",
+      "name": "Herne",
+      "localized_names": {
+        "cs": "Herne",
+        "de": "Herne",
+        "en": "Herne",
+        "es": "Herne",
+        "fr": "Herne",
+        "it": "Herne",
+        "nl": "Herne"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.5383,
+        "lon": 7.219
+      },
+      "route": "/places/germany/herne",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-iserlohn",
+      "name": "Iserlohn",
+      "localized_names": {
+        "cs": "Iserlohn",
+        "de": "Iserlohn",
+        "en": "Iserlohn",
+        "es": "Iserlohn",
+        "fr": "Iserlohn",
+        "it": "Iserlohn",
+        "nl": "Iserlohn"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3743,
+        "lon": 7.6973
+      },
+      "route": "/places/germany/iserlohn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-luedenscheid",
+      "name": "Lüdenscheid",
+      "localized_names": {
+        "cs": "Lüdenscheid",
+        "de": "Lüdenscheid",
+        "en": "Lüdenscheid",
+        "es": "Lüdenscheid",
+        "fr": "Lüdenscheid",
+        "it": "Lüdenscheid",
+        "nl": "Lüdenscheid"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2197,
+        "lon": 7.6278
+      },
+      "route": "/places/germany/luedenscheid",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-luenen",
+      "name": "Lünen",
+      "localized_names": {
+        "cs": "Lünen",
+        "de": "Lünen",
+        "en": "Lünen",
+        "es": "Lünen",
+        "fr": "Lünen",
+        "it": "Lünen",
+        "nl": "Lünen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.6167,
+        "lon": 7.5167
+      },
+      "route": "/places/germany/luenen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-marl",
+      "name": "Marl",
+      "localized_names": {
+        "cs": "Marl",
+        "de": "Marl",
+        "en": "Marl",
+        "es": "Marl",
+        "fr": "Marl",
+        "it": "Marl",
+        "nl": "Marl"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.6565,
+        "lon": 7.0907
+      },
+      "route": "/places/germany/marl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-muenster",
+      "name": "Münster",
+      "localized_names": {
+        "cs": "Münster",
+        "de": "Münster",
+        "en": "Münster",
+        "es": "Münster",
+        "fr": "Münster",
+        "it": "Münster",
+        "nl": "Münster"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9625,
+        "lon": 7.6257
+      },
+      "route": "/places/germany/muenster",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-olpe",
+      "name": "Olpe",
+      "localized_names": {
+        "cs": "Olpe",
+        "de": "Olpe",
+        "en": "Olpe",
+        "es": "Olpe",
+        "fr": "Olpe",
+        "it": "Olpe",
+        "nl": "Olpe"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0292,
+        "lon": 7.8449
+      },
+      "route": "/places/germany/olpe",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-recklinghausen",
+      "name": "Recklinghausen",
+      "localized_names": {
+        "cs": "Recklinghausen",
+        "de": "Recklinghausen",
+        "en": "Recklinghausen",
+        "es": "Recklinghausen",
+        "fr": "Recklinghausen",
+        "it": "Recklinghausen",
+        "nl": "Recklinghausen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.6121,
+        "lon": 7.1999
+      },
+      "route": "/places/germany/recklinghausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-remscheid",
+      "name": "Remscheid",
+      "localized_names": {
+        "cs": "Remscheid",
+        "de": "Remscheid",
+        "en": "Remscheid",
+        "es": "Remscheid",
+        "fr": "Remscheid",
+        "it": "Remscheid",
+        "nl": "Remscheid"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.179,
+        "lon": 7.189
+      },
+      "route": "/places/germany/remscheid",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schwelm",
+      "name": "Schwelm",
+      "localized_names": {
+        "cs": "Schwelm",
+        "de": "Schwelm",
+        "en": "Schwelm",
+        "es": "Schwelm",
+        "fr": "Schwelm",
+        "it": "Schwelm",
+        "nl": "Schwelm"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.2836,
+        "lon": 7.2937
+      },
+      "route": "/places/germany/schwelm",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-solingen",
+      "name": "Solingen",
+      "localized_names": {
+        "cs": "Solingen",
+        "de": "Solingen",
+        "en": "Solingen",
+        "es": "Solingen",
+        "fr": "Solingen",
+        "it": "Solingen",
+        "nl": "Solingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.165,
+        "lon": 7.067
+      },
+      "route": "/places/germany/solingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-unna",
+      "name": "Unna",
+      "localized_names": {
+        "cs": "Unna",
+        "de": "Unna",
+        "en": "Unna",
+        "es": "Unna",
+        "fr": "Unna",
+        "it": "Unna",
+        "nl": "Unna"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.5347,
+        "lon": 7.6903
+      },
+      "route": "/places/germany/unna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-velbert",
+      "name": "Velbert",
+      "localized_names": {
+        "cs": "Velbert",
+        "de": "Velbert",
+        "en": "Velbert",
+        "es": "Velbert",
+        "fr": "Velbert",
+        "it": "Velbert",
+        "nl": "Velbert"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3354,
+        "lon": 7.043
+      },
+      "route": "/places/germany/velbert",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-warendorf",
+      "name": "Warendorf",
+      "localized_names": {
+        "cs": "Warendorf",
+        "de": "Warendorf",
+        "en": "Warendorf",
+        "es": "Warendorf",
+        "fr": "Warendorf",
+        "it": "Warendorf",
+        "nl": "Warendorf"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.9526,
+        "lon": 7.9878
+      },
+      "route": "/places/germany/warendorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wermelskirchen",
+      "name": "Wermelskirchen",
+      "localized_names": {
+        "cs": "Wermelskirchen",
+        "de": "Wermelskirchen",
+        "en": "Wermelskirchen",
+        "es": "Wermelskirchen",
+        "fr": "Wermelskirchen",
+        "it": "Wermelskirchen",
+        "nl": "Wermelskirchen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.1401,
+        "lon": 7.2165
+      },
+      "route": "/places/germany/wermelskirchen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-witten",
+      "name": "Witten",
+      "localized_names": {
+        "cs": "Witten",
+        "de": "Witten",
+        "en": "Witten",
+        "es": "Witten",
+        "fr": "Witten",
+        "it": "Witten",
+        "nl": "Witten"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.4291,
+        "lon": 7.3143
+      },
+      "route": "/places/germany/witten",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wuppertal",
+      "name": "Wuppertal",
+      "localized_names": {
+        "cs": "Wuppertal",
+        "de": "Wuppertal",
+        "en": "Wuppertal",
+        "es": "Wuppertal",
+        "fr": "Wuppertal",
+        "it": "Wuppertal",
+        "nl": "Wuppertal"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.256,
+        "lon": 7.15
+      },
+      "route": "/places/germany/wuppertal",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-gardelegen",
+      "name": "Gardelegen",
+      "route": "/places/germany/gardelegen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.52655,
+        "lon": 11.39297
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gardelegen",
+        "de": "Gardelegen",
+        "en": "Gardelegen",
+        "es": "Gardelegen",
+        "fr": "Gardelegen",
+        "it": "Gardelegen",
+        "nl": "Gardelegen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-helmstedt",
       "name": "Helmstedt",
       "route": "/places/germany/helmstedt",
@@ -70,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-magdeburg",
+      "name": "Magdeburg",
+      "route": "/places/germany/magdeburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.1205,
+        "lon": 11.6276
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Magdeburg",
+        "de": "Magdeburg",
+        "en": "Magdeburg",
+        "es": "Magdeburgo",
+        "fr": "Magdebourg",
+        "it": "Magdeburgo",
+        "nl": "Maagdenburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-salzwedel",
       "name": "Salzwedel",
       "route": "/places/germany/salzwedel",
@@ -96,6 +158,68 @@
         "fr": "Salzwedel",
         "it": "Salzwedel",
         "nl": "Salzwedel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-stendal",
+      "name": "Stendal",
+      "route": "/places/germany/stendal",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.6069,
+        "lon": 11.8587
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stendal",
+        "de": "Stendal",
+        "en": "Stendal",
+        "es": "Stendal",
+        "fr": "Stendal",
+        "it": "Stendal",
+        "nl": "Stendal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-tangermuende",
+      "name": "Tangermünde",
+      "route": "/places/germany/tangermuende",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.5405,
+        "lon": 11.97
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tangermünde",
+        "de": "Tangermünde",
+        "en": "Tangermünde",
+        "es": "Tangermünde",
+        "fr": "Tangermünde",
+        "it": "Tangermünde",
+        "nl": "Tangermünde"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

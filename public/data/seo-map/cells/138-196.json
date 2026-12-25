@@ -1,0 +1,1548 @@
+{
+  "cell_id": "138-196",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "at-albertina",
+      "name": "Albertina",
+      "localized_names": {
+        "cs": "Albertina",
+        "de": "Albertina",
+        "en": "Albertina",
+        "es": "Albertina",
+        "fr": "Albertina",
+        "it": "Albertina",
+        "nl": "Albertina"
+      },
+      "country_code": "AT",
+      "type": "museum",
+      "coordinates": {
+        "lat": 48.204577,
+        "lon": 16.369066
+      },
+      "route": "/places/austria/albertina",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-baden",
+      "name": "Baden",
+      "localized_names": {
+        "cs": "Baden",
+        "de": "Baden bei Wien",
+        "en": "Baden bei Vienna",
+        "es": "Baden bei Viena",
+        "fr": "Baden près de Vienne",
+        "it": "Baden presso Vienna",
+        "nl": "Baden bij Wenen"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.01018,
+        "lon": 16.23207
+      },
+      "route": "/places/austria/baden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-belvedere",
+      "name": "Belvedere",
+      "localized_names": {
+        "cs": "Belvedere",
+        "de": "Belvedere",
+        "en": "Belvedere",
+        "es": "Belvedere",
+        "fr": "Belvédère",
+        "it": "Belvedere",
+        "nl": "Belvedere"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1915,
+        "lon": 16.3808
+      },
+      "route": "/places/austria/belvedere",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-bruck-an-der-leitha",
+      "name": "Bruck an der Leitha",
+      "localized_names": {
+        "cs": "Bruck an der Leitha",
+        "de": "Bruck an der Leitha",
+        "en": "Bruck an der Leitha",
+        "es": "Bruck an der Leitha",
+        "fr": "Bruck an der Leitha",
+        "it": "Bruck an der Leitha",
+        "nl": "Bruck an der Leitha"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.02605,
+        "lon": 16.77935
+      },
+      "route": "/places/austria/bruck-an-der-leitha",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-burg-liechtenstein",
+      "name": "Burg Liechtenstein",
+      "localized_names": {
+        "cs": "Hrad Liechtenstein",
+        "de": "Burg Liechtenstein",
+        "en": "Liechtenstein Castle",
+        "es": "Castillo de Liechtenstein",
+        "fr": "Château de Liechtenstein",
+        "it": "Castello di Liechtenstein",
+        "nl": "Kasteel Liechtenstein"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.09272,
+        "lon": 16.27037
+      },
+      "route": "/places/austria/burg-liechtenstein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-carnuntum",
+      "name": "Římské město Carnuntum",
+      "localized_names": {
+        "cs": "Římské město Carnuntum",
+        "de": "Römerstadt Carnuntum",
+        "en": "Roman City of Carnuntum",
+        "es": "Ciudad romana de Carnuntum",
+        "fr": "Ville romaine de Carnuntum",
+        "it": "Città romana di Carnuntum",
+        "nl": "Romeinse stad Carnuntum"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.113188,
+        "lon": 16.861547
+      },
+      "route": "/places/austria/carnuntum",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-deutsch-wagram",
+      "name": "Deutsch-Wagram",
+      "localized_names": {
+        "cs": "Deutsch-Wagram",
+        "de": "Deutsch-Wagram",
+        "en": "Deutsch-Wagram",
+        "es": "Deutsch-Wagram",
+        "fr": "Deutsch-Wagram",
+        "it": "Deutsch-Wagram",
+        "nl": "Deutsch-Wagram"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.29664,
+        "lon": 16.55707
+      },
+      "route": "/places/austria/deutsch-wagram",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-eckartsau",
+      "name": "Schloss Eckartsau",
+      "localized_names": {
+        "cs": "Zámek Eckartsau",
+        "de": "Schloss Eckartsau",
+        "en": "Eckartsau Castle",
+        "es": "Castillo de Eckartsau",
+        "fr": "Château d’Eckartsau",
+        "it": "Castello di Eckartsau",
+        "nl": "Kasteel Eckartsau"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1405,
+        "lon": 16.79391
+      },
+      "route": "/places/austria/eckartsau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-fischamend",
+      "name": "Fischamend",
+      "localized_names": {
+        "cs": "Fischamend",
+        "de": "Fischamend",
+        "en": "Fischamend",
+        "es": "Fischamend",
+        "fr": "Fischamend",
+        "it": "Fischamend",
+        "nl": "Fischamend"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.11891,
+        "lon": 16.61117
+      },
+      "route": "/places/austria/fischamend",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-ganserndorf",
+      "name": "Gänserndorf",
+      "localized_names": {
+        "cs": "Gänserndorf",
+        "de": "Gänserndorf",
+        "en": "Gänserndorf",
+        "es": "Gänserndorf",
+        "fr": "Gänserndorf",
+        "it": "Gänserndorf",
+        "nl": "Gänserndorf"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.34009,
+        "lon": 16.71695
+      },
+      "route": "/places/austria/gaenserndorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-gerasdorf-bei-wien",
+      "name": "Gerasdorf bei Wien",
+      "localized_names": {
+        "cs": "Gerasdorf bei Wien",
+        "de": "Gerasdorf bei Wien",
+        "en": "Gerasdorf bei Wien",
+        "es": "Gerasdorf bei Wien",
+        "fr": "Gerasdorf bei Wien",
+        "it": "Gerasdorf bei Wien",
+        "nl": "Gerasdorf bei Wien"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.29484,
+        "lon": 16.47138
+      },
+      "route": "/places/austria/gerasdorf-bei-wien",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-gross-enzersdorf",
+      "name": "Groß-Enzersdorf",
+      "localized_names": {
+        "cs": "Groß-Enzersdorf",
+        "de": "Groß-Enzersdorf",
+        "en": "Groß-Enzersdorf",
+        "es": "Groß-Enzersdorf",
+        "fr": "Groß-Enzersdorf",
+        "it": "Groß-Enzersdorf",
+        "nl": "Groß-Enzersdorf"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2025,
+        "lon": 16.550556
+      },
+      "route": "/places/austria/gross-enzersdorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-hainburg-an-der-donau",
+      "name": "Hainburg an der Donau",
+      "localized_names": {
+        "cs": "Hainburg an der Donau",
+        "de": "Hainburg an der Donau",
+        "en": "Hainburg an der Donau",
+        "es": "Hainburg an der Donau",
+        "fr": "Hainburg an der Donau",
+        "it": "Hainburg an der Donau",
+        "nl": "Hainburg an der Donau"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.14752,
+        "lon": 16.94103
+      },
+      "route": "/places/austria/hainburg-an-der-donau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-hofburg",
+      "name": "Hofburg",
+      "localized_names": {
+        "cs": "Hofburg",
+        "de": "Hofburg",
+        "en": "Hofburg",
+        "es": "Palacio de Hofburg",
+        "fr": "Hofburg",
+        "it": "Hofburg",
+        "nl": "Hofburg"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.2066,
+        "lon": 16.3665
+      },
+      "route": "/places/austria/hofburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-hollabrunn",
+      "name": "Hollabrunn",
+      "localized_names": {
+        "cs": "Hollabrunn",
+        "de": "Hollabrunn",
+        "en": "Hollabrunn",
+        "es": "Hollabrunn",
+        "fr": "Hollabrunn",
+        "it": "Hollabrunn",
+        "nl": "Hollabrunn"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.56182,
+        "lon": 16.07911
+      },
+      "route": "/places/austria/hollabrunn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-hundertwasserhaus",
+      "name": "Hundertwasserhaus",
+      "localized_names": {
+        "cs": "Hundertwasserhaus",
+        "de": "Hundertwasserhaus",
+        "en": "Hundertwasser House",
+        "es": "Casa Hundertwasser",
+        "fr": "Maison Hundertwasser",
+        "it": "Casa Hundertwasser",
+        "nl": "Hundertwasserhuis"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.20742,
+        "lon": 16.39407
+      },
+      "route": "/places/austria/hundertwasserhaus",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-karlskirche",
+      "name": "Karlskirche",
+      "localized_names": {
+        "cs": "Karlskirche (Kostel sv. Karla Boromejského)",
+        "de": "Karlskirche",
+        "en": "St. Charles’s Church (Karlskirche)",
+        "es": "Iglesia de San Carlos Borromeo (Karlskirche)",
+        "fr": "Église Saint-Charles-Borromée (Karlskirche)",
+        "it": "Chiesa di San Carlo Borromeo (Karlskirche)",
+        "nl": "Karlskirche (Sint-Karel-Borromeuskerk)"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.198234,
+        "lon": 16.371901
+      },
+      "route": "/places/austria/karlskirche",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-klosterneuburg",
+      "name": "Klosterneuburg",
+      "localized_names": {
+        "cs": "Klosterneuburg",
+        "de": "Klosterneuburg",
+        "en": "Klosterneuburg",
+        "es": "Klosterneuburg",
+        "fr": "Klosterneuburg",
+        "it": "Klosterneuburg",
+        "nl": "Klosterneuburg"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.307735,
+        "lon": 16.326379
+      },
+      "route": "/places/austria/klosterneuburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-korneuburg",
+      "name": "Korneuburg",
+      "localized_names": {
+        "cs": "Korneuburg",
+        "de": "Korneuburg",
+        "en": "Korneuburg",
+        "es": "Korneuburg",
+        "fr": "Korneuburg",
+        "it": "Korneuburg",
+        "nl": "Korneuburg"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.34392,
+        "lon": 16.33377
+      },
+      "route": "/places/austria/korneuburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-kunsthistorisches-museum",
+      "name": "Kunsthistorisches Museum",
+      "localized_names": {
+        "cs": "Uměleckohistorické muzeum",
+        "de": "Kunsthistorisches Museum",
+        "en": "Kunsthistorisches Museum",
+        "es": "Museo de Historia del Arte",
+        "fr": "Musée d’Histoire de l’art",
+        "it": "Museo di Storia dell’Arte",
+        "nl": "Kunsthistorisches Museum"
+      },
+      "country_code": "AT",
+      "type": "museum",
+      "coordinates": {
+        "lat": 48.20366,
+        "lon": 16.361378
+      },
+      "route": "/places/austria/kunsthistorisches-museum",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-laa-an-der-thaya",
+      "name": "Laa an der Thaya",
+      "localized_names": {
+        "cs": "Laa an der Thaya",
+        "de": "Laa an der Thaya",
+        "en": "Laa an der Thaya",
+        "es": "Laa an der Thaya",
+        "fr": "Laa an der Thaya",
+        "it": "Laa an der Thaya",
+        "nl": "Laa an der Thaya"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.72096,
+        "lon": 16.38521
+      },
+      "route": "/places/austria/laa-an-der-thaya",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-leobendorf",
+      "name": "Leobendorf",
+      "localized_names": {
+        "cs": "Leobendorf",
+        "de": "Leobendorf",
+        "en": "Leobendorf",
+        "es": "Leobendorf",
+        "fr": "Leobendorf",
+        "it": "Leobendorf",
+        "nl": "Leobendorf"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.37742,
+        "lon": 16.31984
+      },
+      "route": "/places/austria/leobendorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-marchegg",
+      "name": "Marchegg",
+      "localized_names": {
+        "cs": "Marchegg",
+        "de": "Marchegg",
+        "en": "Marchegg",
+        "es": "Marchegg",
+        "fr": "Marchegg",
+        "it": "Marchegg",
+        "nl": "Marchegg"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.28173,
+        "lon": 16.90669
+      },
+      "route": "/places/austria/marchegg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-mistelbach",
+      "name": "Mistelbach",
+      "localized_names": {
+        "cs": "Mistelbach",
+        "de": "Mistelbach",
+        "en": "Mistelbach",
+        "es": "Mistelbach",
+        "fr": "Mistelbach",
+        "it": "Mistelbach",
+        "nl": "Mistelbach"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.569372,
+        "lon": 16.572342
+      },
+      "route": "/places/austria/mistelbach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-moedling",
+      "name": "Mödling",
+      "localized_names": {
+        "cs": "Mödling",
+        "de": "Mödling",
+        "en": "Mödling",
+        "es": "Mödling",
+        "fr": "Mödling",
+        "it": "Mödling",
+        "nl": "Mödling"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.085533,
+        "lon": 16.281657
+      },
+      "route": "/places/austria/moedling",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-museumsquartier",
+      "name": "MuseumsQuartier",
+      "localized_names": {
+        "cs": "MuseumsQuartier",
+        "de": "MuseumsQuartier Wien",
+        "en": "MuseumsQuartier",
+        "es": "MuseumsQuartier de Viena",
+        "fr": "MuseumsQuartier de Vienne",
+        "it": "MuseumsQuartier di Vienna",
+        "nl": "MuseumsQuartier Wenen"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.20358,
+        "lon": 16.35808
+      },
+      "route": "/places/austria/museumsquartier",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-musikverein",
+      "name": "Musikverein",
+      "localized_names": {
+        "cs": "Musikverein",
+        "de": "Wiener Musikverein",
+        "en": "Vienna Musikverein",
+        "es": "Musikverein de Viena",
+        "fr": "Musikverein de Vienne",
+        "it": "Musikverein di Vienna",
+        "nl": "Musikverein Wenen"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.20049,
+        "lon": 16.37274
+      },
+      "route": "/places/austria/musikverein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-perchtoldsdorf",
+      "name": "Perchtoldsdorf",
+      "localized_names": {
+        "cs": "Perchtoldsdorf",
+        "de": "Perchtoldsdorf",
+        "en": "Perchtoldsdorf",
+        "es": "Perchtoldsdorf",
+        "fr": "Perchtoldsdorf",
+        "it": "Perchtoldsdorf",
+        "nl": "Perchtoldsdorf"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.11922,
+        "lon": 16.26508
+      },
+      "route": "/places/austria/perchtoldsdorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-poysdorf",
+      "name": "Poysdorf",
+      "localized_names": {
+        "cs": "Poysdorf",
+        "de": "Poysdorf",
+        "en": "Poysdorf",
+        "es": "Poysdorf",
+        "fr": "Poysdorf",
+        "it": "Poysdorf",
+        "nl": "Poysdorf"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.66902,
+        "lon": 16.62958
+      },
+      "route": "/places/austria/poysdorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-prater",
+      "name": "Vienna Prater and Giant Ferris Wheel",
+      "localized_names": {
+        "cs": "Vídeňský Prater a obří ruské kolo",
+        "de": "Wiener Prater und Riesenrad",
+        "en": "Vienna Prater and Giant Ferris Wheel",
+        "es": "Prater de Viena y noria gigante",
+        "fr": "Prater de Vienne et grande roue",
+        "it": "Prater di Vienna e ruota panoramica",
+        "nl": "Weense Prater en reuzenrad"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.21665,
+        "lon": 16.39589
+      },
+      "route": "/places/austria/prater",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-schloss-hof",
+      "name": "Schloss Hof",
+      "localized_names": {
+        "cs": "Zámek Schloss Hof",
+        "de": "Schloss Hof",
+        "en": "Schloss Hof",
+        "es": "Palacio de Schloss Hof",
+        "fr": "Château de Schloss Hof",
+        "it": "Palazzo di Schloss Hof",
+        "nl": "Paleis Schloss Hof"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.21389,
+        "lon": 16.93726
+      },
+      "route": "/places/austria/schloss-hof",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-schlosspark-laxenburg",
+      "name": "Schlosspark Laxenburg",
+      "localized_names": {
+        "cs": "Schlosspark Laxenburg",
+        "de": "Schlosspark Laxenburg",
+        "en": "Laxenburg Palace Park",
+        "es": "Parque palaciego de Laxenburg",
+        "fr": "Parc du château de Laxenburg",
+        "it": "Parco del castello di Laxenburg",
+        "nl": "Schlosspark Laxenburg"
+      },
+      "country_code": "AT",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 48.065821,
+        "lon": 16.371597
+      },
+      "route": "/places/austria/schlosspark-laxenburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-schoenbrunn",
+      "name": "Schönbrunn Palace",
+      "localized_names": {
+        "cs": "Zámek Schönbrunn",
+        "de": "Schloss Schönbrunn",
+        "en": "Schönbrunn Palace",
+        "es": "Palacio de Schönbrunn",
+        "fr": "Château de Schönbrunn",
+        "it": "Palazzo di Schönbrunn",
+        "nl": "Paleis Schönbrunn"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.18575,
+        "lon": 16.31275
+      },
+      "route": "/places/austria/schoenbrunn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-schwechat",
+      "name": "Schwechat",
+      "localized_names": {
+        "cs": "Schwechat",
+        "de": "Schwechat",
+        "en": "Schwechat",
+        "es": "Schwechat",
+        "fr": "Schwechat",
+        "it": "Schwechat",
+        "nl": "Schwechat"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.14033,
+        "lon": 16.47727
+      },
+      "route": "/places/austria/schwechat",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-seegrotte-hinterbruehl",
+      "name": "Seegrotte Hinterbrühl",
+      "localized_names": {
+        "cs": "Seegrotte Hinterbrühl",
+        "de": "Seegrotte Hinterbrühl",
+        "en": "Seegrotte Hinterbrühl",
+        "es": "Seegrotte Hinterbrühl",
+        "fr": "Seegrotte Hinterbrühl",
+        "it": "Seegrotte Hinterbrühl",
+        "nl": "Seegrotte Hinterbrühl"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.08619,
+        "lon": 16.25722
+      },
+      "route": "/places/austria/seegrotte-hinterbruehl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-spanish-riding-school",
+      "name": "Spanish Riding School",
+      "localized_names": {
+        "cs": "Španělská dvorní jezdecká škola",
+        "de": "Spanische Hofreitschule",
+        "en": "Spanish Riding School",
+        "es": "Escuela Española de Equitación",
+        "fr": "École espagnole d’équitation",
+        "it": "Scuola di equitazione spagnola",
+        "nl": "Spaanse Rijschool"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.207129,
+        "lon": 16.366898
+      },
+      "route": "/places/austria/spanish-riding-school",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-stephansdom",
+      "name": "St. Stephen’s Cathedral",
+      "localized_names": {
+        "cs": "Stephansdom",
+        "de": "Stephansdom",
+        "en": "St. Stephen’s Cathedral",
+        "es": "Catedral de San Esteban",
+        "fr": "Cathédrale Saint-Étienne",
+        "it": "Duomo di Santo Stefano",
+        "nl": "Stephansdom"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.208333,
+        "lon": 16.372778
+      },
+      "route": "/places/austria/stephansdom",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-stift-heiligenkreuz",
+      "name": "Klášter Heiligenkreuz",
+      "localized_names": {
+        "cs": "Klášter Heiligenkreuz",
+        "de": "Stift Heiligenkreuz",
+        "en": "Heiligenkreuz Abbey",
+        "es": "Abadía de Heiligenkreuz",
+        "fr": "Abbaye de Heiligenkreuz",
+        "it": "Abbazia di Heiligenkreuz",
+        "nl": "Abdij Heiligenkreuz"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.0551,
+        "lon": 16.13122
+      },
+      "route": "/places/austria/stift-heiligenkreuz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-stockerau",
+      "name": "Stockerau",
+      "localized_names": {
+        "cs": "Stockerau",
+        "de": "Stockerau",
+        "en": "Stockerau",
+        "es": "Stockerau",
+        "fr": "Stockerau",
+        "it": "Stockerau",
+        "nl": "Stockerau"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3861,
+        "lon": 16.2113
+      },
+      "route": "/places/austria/stockerau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-strasshof-an-der-nordbahn",
+      "name": "Strasshof an der Nordbahn",
+      "localized_names": {
+        "cs": "Strasshof an der Nordbahn",
+        "de": "Strasshof an der Nordbahn",
+        "en": "Strasshof an der Nordbahn",
+        "es": "Strasshof an der Nordbahn",
+        "fr": "Strasshof an der Nordbahn",
+        "it": "Strasshof an der Nordbahn",
+        "nl": "Strasshof an der Nordbahn"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.32599,
+        "lon": 16.67154
+      },
+      "route": "/places/austria/strasshof-an-der-nordbahn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-traiskirchen",
+      "name": "Traiskirchen",
+      "localized_names": {
+        "cs": "Traiskirchen",
+        "de": "Traiskirchen",
+        "en": "Traiskirchen",
+        "es": "Traiskirchen",
+        "fr": "Traiskirchen",
+        "it": "Traiskirchen",
+        "nl": "Traiskirchen"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.01359,
+        "lon": 16.29541
+      },
+      "route": "/places/austria/traiskirchen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-tulln-an-der-donau",
+      "name": "Tulln an der Donau",
+      "localized_names": {
+        "cs": "Tulln an der Donau",
+        "de": "Tulln an der Donau",
+        "en": "Tulln an der Donau",
+        "es": "Tulln an der Donau",
+        "fr": "Tulln an der Donau",
+        "it": "Tulln an der Donau",
+        "nl": "Tulln an der Donau"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.331151,
+        "lon": 16.053163
+      },
+      "route": "/places/austria/tulln-an-der-donau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-vienna",
+      "name": "Vienna",
+      "localized_names": {
+        "cs": "Vídeň",
+        "de": "Wien",
+        "en": "Vienna",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "nl": "Wenen"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2083,
+        "lon": 16.3731
+      },
+      "route": "/places/austria/vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-vienna-rathaus",
+      "name": "Vídeňská radnice (Rathaus)",
+      "localized_names": {
+        "cs": "Vídeňská radnice (Rathaus)",
+        "de": "Wiener Rathaus",
+        "en": "Vienna City Hall",
+        "es": "Ayuntamiento de Viena",
+        "fr": "Hôtel de ville de Vienne",
+        "it": "Municipio di Vienna",
+        "nl": "Weens stadhuis"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.210833,
+        "lon": 16.356944
+      },
+      "route": "/places/austria/rathaus",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-vienna-state-opera",
+      "name": "Vienna State Opera",
+      "localized_names": {
+        "cs": "Vídeňská státní opera",
+        "de": "Wiener Staatsoper",
+        "en": "Vienna State Opera",
+        "es": "Ópera Estatal de Viena",
+        "fr": "Opéra d’État de Vienne",
+        "it": "Opera di Stato di Vienna",
+        "nl": "Weense Staatsopera"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.20327,
+        "lon": 16.36921
+      },
+      "route": "/places/austria/vienna-state-opera",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-zistersdorf",
+      "name": "Zistersdorf",
+      "localized_names": {
+        "cs": "Zistersdorf",
+        "de": "Zistersdorf",
+        "en": "Zistersdorf",
+        "es": "Zistersdorf",
+        "fr": "Zistersdorf",
+        "it": "Zistersdorf",
+        "nl": "Zistersdorf"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.545458,
+        "lon": 16.763361
+      },
+      "route": "/places/austria/zistersdorf",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-breclav",
+      "name": "Břeclav",
+      "localized_names": {
+        "cs": "Břeclav",
+        "de": "Lundenburg",
+        "en": "Břeclav",
+        "es": "Břeclav",
+        "fr": "Břeclav",
+        "it": "Břeclav",
+        "nl": "Břeclav"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.75895,
+        "lon": 16.880646
+      },
+      "route": "/places/czechia/breclav",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-hustopece",
+      "name": "Hustopeče",
+      "localized_names": {
+        "cs": "Hustopeče",
+        "de": "Auspitz",
+        "en": "Hustopeče",
+        "es": "Hustopeče",
+        "fr": "Hustopeče",
+        "it": "Hustopeče",
+        "nl": "Hustopeče"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.94085,
+        "lon": 16.73762
+      },
+      "route": "/places/czechia/hustopece",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-lednicko-valticky-areal",
+      "name": "Lednicko-valtický areál",
+      "localized_names": {
+        "cs": "Lednicko-valtický areál",
+        "de": "Kulturlandschaft Lednice-Valtice",
+        "en": "Lednice-Valtice Cultural Landscape",
+        "es": "Paisaje cultural de Lednice-Valtice",
+        "fr": "Paysage culturel de Lednice-Valtice",
+        "it": "Paesaggio culturale di Lednice-Valtice",
+        "nl": "Cultuurlandschap Lednice-Valtice"
+      },
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 48.799944,
+        "lon": 16.803386
+      },
+      "route": "/places/czechia/lednicko-valticky-areal",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-mikulov",
+      "name": "Mikulov",
+      "localized_names": {
+        "cs": "Mikulov",
+        "de": "Nikolsburg",
+        "en": "Mikulov",
+        "es": "Mikulov",
+        "fr": "Mikulov",
+        "it": "Mikulov",
+        "nl": "Mikulov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.80556,
+        "lon": 16.6373
+      },
+      "route": "/places/czechia/mikulov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-pohorelice",
+      "name": "Pohořelice",
+      "localized_names": {
+        "cs": "Pohořelice",
+        "de": "Pohrlitz",
+        "en": "Pohořelice",
+        "es": "Pohořelice",
+        "fr": "Pohořelice",
+        "it": "Pohořelice",
+        "nl": "Pohořelice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.9809,
+        "lon": 16.5236
+      },
+      "route": "/places/czechia/pohorelice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-znojmo",
+      "name": "Znojmo",
+      "localized_names": {
+        "cs": "Znojmo",
+        "de": "Znaim",
+        "en": "Znojmo",
+        "es": "Znojmo",
+        "fr": "Znojmo",
+        "it": "Znojmo",
+        "nl": "Znojmo"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8555,
+        "lon": 16.0488
+      },
+      "route": "/places/czechia/znojmo",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "sk-bratislava-devin",
+      "name": "Hrad Devín",
+      "localized_names": {
+        "cs": "Hrad Devín",
+        "de": "Burg Devín",
+        "en": "Devín Castle",
+        "es": "Castillo de Devín",
+        "fr": "Château de Devín",
+        "it": "Castello di Devín",
+        "nl": "Kasteel Devín"
+      },
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1739,
+        "lon": 16.9781
+      },
+      "route": "/places/slovakia/bratislava/devin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,968 @@
+{
+  "cell_id": "137-192",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "at-brixen-im-thale",
+      "name": "Brixen im Thale",
+      "localized_names": {
+        "cs": "Brixen im Thale",
+        "de": "Brixen im Thale",
+        "en": "Brixen im Thale",
+        "es": "Brixen im Thale",
+        "fr": "Brixen im Thale",
+        "it": "Brixen im Thale",
+        "nl": "Brixen im Thale"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4504,
+        "lon": 12.251
+      },
+      "route": "/places/austria/brixen-im-thale",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-heiligenblut-am-grossglockner",
+      "name": "Heiligenblut am Großglockner",
+      "localized_names": {
+        "cs": "Heiligenblut am Großglockner",
+        "de": "Heiligenblut am Großglockner",
+        "en": "Heiligenblut am Großglockner",
+        "es": "Heiligenblut am Großglockner",
+        "fr": "Heiligenblut am Großglockner",
+        "it": "Heiligenblut am Großglockner",
+        "nl": "Heiligenblut am Großglockner"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.03937,
+        "lon": 12.84141
+      },
+      "route": "/places/austria/heiligenblut-am-grossglockner",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-hochgebirgsstauseen-kaprun",
+      "name": "Kaprun High Alpine Reservoirs",
+      "localized_names": {
+        "cs": "Vysokohorské přehrady Kaprun",
+        "de": "Kapruner Hochgebirgsstauseen",
+        "en": "Kaprun High Alpine Reservoirs",
+        "es": "Embalses alpinos de Kaprun",
+        "fr": "Retenues alpines de Kaprun",
+        "it": "Bacini alpini di Kaprun",
+        "nl": "Hoogalpiene stuwmeren van Kaprun"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.174,
+        "lon": 12.727
+      },
+      "route": "/places/austria/hochgebirgsstauseen-kaprun",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-hopfgarten-im-brixental",
+      "name": "Hopfgarten im Brixental",
+      "localized_names": {
+        "cs": "Hopfgarten im Brixental",
+        "de": "Hopfgarten im Brixental",
+        "en": "Hopfgarten im Brixental",
+        "es": "Hopfgarten im Brixental",
+        "fr": "Hopfgarten im Brixental",
+        "it": "Hopfgarten im Brixental",
+        "nl": "Hopfgarten im Brixental"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4492,
+        "lon": 12.1567
+      },
+      "route": "/places/austria/hopfgarten-im-brixental",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-kaisertal-kaisergebirge",
+      "name": "Kaisertal und Kaisergebirge",
+      "localized_names": {
+        "cs": "Kaisertal a Kaisergebirge",
+        "de": "Kaisertal und Kaisergebirge",
+        "en": "Kaisertal and Kaisergebirge",
+        "es": "Kaisertal y Kaisergebirge",
+        "fr": "Kaisertal et Kaisergebirge",
+        "it": "Kaisertal e Kaisergebirge",
+        "nl": "Kaisertal en Kaisergebirge"
+      },
+      "country_code": "AT",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.595,
+        "lon": 12.25
+      },
+      "route": "/places/austria/kaisertal-kaisergebirge",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-kalser-tal-grossglockner",
+      "name": "Kalser Tal und Großglockner",
+      "localized_names": {
+        "cs": "Kalser Tal a Großglockner",
+        "de": "Kalser Tal und Großglockner",
+        "en": "Kalser Tal and Großglockner",
+        "es": "Kalser Tal y Großglockner",
+        "fr": "Kalser Tal et Großglockner",
+        "it": "Kalser Tal e Großglockner",
+        "nl": "Kalser Tal en Großglockner"
+      },
+      "country_code": "AT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 47.0153,
+        "lon": 12.6837
+      },
+      "route": "/places/austria/kalser-tal-grossglockner",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-kaprun",
+      "name": "Kaprun",
+      "localized_names": {
+        "cs": "Kaprun",
+        "de": "Kaprun",
+        "en": "Kaprun",
+        "es": "Kaprun",
+        "fr": "Kaprun",
+        "it": "Kaprun",
+        "nl": "Kaprun"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2725,
+        "lon": 12.7598
+      },
+      "route": "/places/austria/kaprun",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-kitzbuehel",
+      "name": "Kitzbühel",
+      "localized_names": {
+        "cs": "Kitzbühel",
+        "de": "Kitzbühel",
+        "en": "Kitzbühel",
+        "es": "Kitzbühel",
+        "fr": "Kitzbühel",
+        "it": "Kitzbühel",
+        "nl": "Kitzbühel"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.44639,
+        "lon": 12.39194
+      },
+      "route": "/places/austria/kitzbuehel",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-krimmler-wasserfaelle",
+      "name": "Krimmler Wasserfälle und Krimmler Achental",
+      "localized_names": {
+        "cs": "Krimmelské vodopády a Krimmler Achental",
+        "de": "Krimmler Wasserfälle und Krimmler Achental",
+        "en": "Krimml Waterfalls and Krimmler Achental",
+        "es": "Cascadas de Krimml y Krimmler Achental",
+        "fr": "Cascades de Krimml et Krimmler Achental",
+        "it": "Cascate di Krimml e Krimmler Achental",
+        "nl": "Krimmler Wasserfälle en Krimmler Achental"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.2053,
+        "lon": 12.1717
+      },
+      "route": "/places/austria/krimmler-wasserfaelle",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-kufstein",
+      "name": "Kufstein",
+      "localized_names": {
+        "cs": "Kufstein",
+        "de": "Kufstein",
+        "en": "Kufstein",
+        "es": "Kufstein",
+        "fr": "Kufstein",
+        "it": "Kufstein",
+        "nl": "Kufstein"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.58333,
+        "lon": 12.16667
+      },
+      "route": "/places/austria/kufstein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-maria-alm-am-steinernen-meer",
+      "name": "Maria Alm am Steinernen Meer",
+      "localized_names": {
+        "cs": "Maria Alm am Steinernen Meer",
+        "de": "Maria Alm am Steinernen Meer",
+        "en": "Maria Alm am Steinernen Meer",
+        "es": "Maria Alm am Steinernen Meer",
+        "fr": "Maria Alm am Steinernen Meer",
+        "it": "Maria Alm am Steinernen Meer",
+        "nl": "Maria Alm am Steinernen Meer"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.40487,
+        "lon": 12.90009
+      },
+      "route": "/places/austria/maria-alm-am-steinernen-meer",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-mariastein",
+      "name": "Mariastein",
+      "localized_names": {
+        "cs": "Mariastein",
+        "de": "Mariastein",
+        "en": "Mariastein",
+        "es": "Mariastein",
+        "fr": "Mariastein",
+        "it": "Mariastein",
+        "nl": "Mariastein"
+      },
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.52673,
+        "lon": 12.0533
+      },
+      "route": "/places/austria/mariastein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-matrei-in-osttirol",
+      "name": "Matrei in Osttirol",
+      "localized_names": {
+        "cs": "Matrei in Osttirol",
+        "de": "Matrei in Osttirol",
+        "en": "Matrei in Osttirol",
+        "es": "Matrei in Osttirol",
+        "fr": "Matrei in Osttirol",
+        "it": "Matrei in Osttirol",
+        "nl": "Matrei in Osttirol"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0006,
+        "lon": 12.5408
+      },
+      "route": "/places/austria/matrei-in-osttirol",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-mittersill",
+      "name": "Mittersill",
+      "localized_names": {
+        "cs": "Mittersill",
+        "de": "Mittersill",
+        "en": "Mittersill",
+        "es": "Mittersill",
+        "fr": "Mittersill",
+        "it": "Mittersill",
+        "nl": "Mittersill"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2819,
+        "lon": 12.4811
+      },
+      "route": "/places/austria/mittersill",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-oberndorf-bei-salzburg",
+      "name": "Oberndorf bei Salzburg",
+      "localized_names": {
+        "cs": "Oberndorf bei Salzburg",
+        "de": "Oberndorf bei Salzburg",
+        "en": "Oberndorf bei Salzburg",
+        "es": "Oberndorf bei Salzburg",
+        "fr": "Oberndorf bei Salzburg",
+        "it": "Oberndorf bei Salzburg",
+        "nl": "Oberndorf bei Salzburg"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.94555,
+        "lon": 12.93655
+      },
+      "route": "/places/austria/oberndorf-bei-salzburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-saalfelden",
+      "name": "Saalfelden am Steinernen Meer",
+      "localized_names": {
+        "cs": "Saalfelden am Steinernen Meer",
+        "de": "Saalfelden am Steinernen Meer",
+        "en": "Saalfelden am Steinernen Meer",
+        "es": "Saalfelden am Steinernen Meer",
+        "fr": "Saalfelden am Steinernen Meer",
+        "it": "Saalfelden am Steinernen Meer",
+        "nl": "Saalfelden am Steinernen Meer"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.4232,
+        "lon": 12.8472
+      },
+      "route": "/places/austria/saalfelden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-salzburger-freilichtmuseum-grossgmain",
+      "name": "Salzburger Freilichtmuseum – Großgmain",
+      "localized_names": {
+        "cs": "Salcburské muzeum v přírodě",
+        "de": "Salzburger Freilichtmuseum",
+        "en": "Salzburg Open-Air Museum",
+        "es": "Museo al Aire Libre de Salzburgo",
+        "fr": "Musée en plein air de Salzbourg",
+        "it": "Museo all’aperto di Salisburgo",
+        "nl": "Salzburgs openluchtmuseum"
+      },
+      "country_code": "AT",
+      "type": "museum",
+      "coordinates": {
+        "lat": 47.7515,
+        "lon": 12.9468
+      },
+      "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-st-johann-in-tirol",
+      "name": "St. Johann in Tirol",
+      "localized_names": {
+        "cs": "St. Johann in Tirol",
+        "de": "St. Johann in Tirol",
+        "en": "St. Johann in Tirol",
+        "es": "St. Johann in Tirol",
+        "fr": "St. Johann in Tirol",
+        "it": "St. Johann in Tirol",
+        "nl": "St. Johann in Tirol"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5224,
+        "lon": 12.4287
+      },
+      "route": "/places/austria/st-johann-in-tirol",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "at-zell-am-see",
+      "name": "Zell am See",
+      "localized_names": {
+        "cs": "Zell am See",
+        "de": "Zell am See",
+        "en": "Zell am See",
+        "es": "Zell am See",
+        "fr": "Zell am See",
+        "it": "Zell am See",
+        "nl": "Zell am See"
+      },
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.323,
+        "lon": 12.7982
+      },
+      "route": "/places/austria/zell-am-see",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-reichenhall",
+      "name": "Bad Reichenhall",
+      "localized_names": {
+        "cs": "Bad Reichenhall",
+        "de": "Bad Reichenhall",
+        "en": "Bad Reichenhall",
+        "es": "Bad Reichenhall",
+        "fr": "Bad Reichenhall",
+        "it": "Bad Reichenhall",
+        "nl": "Bad Reichenhall"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7235,
+        "lon": 12.8787
+      },
+      "route": "/places/germany/bad-reichenhall",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-chiemsee",
+      "name": "Chiemsee",
+      "localized_names": {
+        "cs": "Chiemsee",
+        "de": "Chiemsee",
+        "en": "Lake Chiemsee",
+        "es": "Lago Chiemsee",
+        "fr": "Lac Chiemsee",
+        "it": "Lago Chiemsee",
+        "nl": "Chiemsee"
+      },
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.866,
+        "lon": 12.405
+      },
+      "route": "/places/germany/chiemsee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-fraueninsel-frauenwoerth",
+      "name": "Fraueninsel und Kloster Frauenwörth",
+      "localized_names": {
+        "cs": "Fraueninsel a klášter Frauenwörth",
+        "de": "Fraueninsel und Kloster Frauenwörth",
+        "en": "Fraueninsel and Frauenwörth Abbey",
+        "es": "Fraueninsel y la abadía Frauenwörth",
+        "fr": "Fraueninsel et l’abbaye Frauenwörth",
+        "it": "Fraueninsel e abbazia Frauenwörth",
+        "nl": "Fraueninsel en Frauenwörth-abdij"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.873,
+        "lon": 12.421
+      },
+      "route": "/places/germany/fraueninsel-frauenwoerth",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kampenwand",
+      "name": "Kampenwand",
+      "localized_names": {
+        "cs": "Kampenwand",
+        "de": "Kampenwand",
+        "en": "Kampenwand",
+        "es": "Kampenwand",
+        "fr": "Kampenwand",
+        "it": "Kampenwand",
+        "nl": "Kampenwand"
+      },
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.75552,
+        "lon": 12.36419
+      },
+      "route": "/places/germany/kampenwand",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-koenigssee-st-bartholomae",
+      "name": "Königssee and St. Bartholomä",
+      "localized_names": {
+        "cs": "Königssee a St. Bartholomä",
+        "de": "Königssee und St. Bartholomä",
+        "en": "Königssee and St. Bartholomä",
+        "es": "Königssee y St. Bartholomä",
+        "fr": "Königssee et St. Bartholomä",
+        "it": "Königssee e St. Bartholomä",
+        "nl": "Königssee en St. Bartholomä"
+      },
+      "country_code": "DE",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 47.5461,
+        "lon": 12.9656
+      },
+      "route": "/places/germany/koenigssee-st-bartholomae",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-nationalpark-berchtesgaden",
+      "name": "Nationalpark Berchtesgaden",
+      "localized_names": {
+        "cs": "Národní park Berchtesgaden",
+        "de": "Nationalpark Berchtesgaden",
+        "en": "Berchtesgaden National Park",
+        "es": "Parque Nacional de Berchtesgaden",
+        "fr": "Parc national de Berchtesgaden",
+        "it": "Parco nazionale di Berchtesgaden",
+        "nl": "Nationaal park Berchtesgaden"
+      },
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.546,
+        "lon": 12.965
+      },
+      "route": "/places/germany/nationalpark-berchtesgaden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-prien-am-chiemsee",
+      "name": "Prien am Chiemsee",
+      "localized_names": {
+        "cs": "Prien am Chiemsee",
+        "de": "Prien am Chiemsee",
+        "en": "Prien am Chiemsee",
+        "es": "Prien am Chiemsee",
+        "fr": "Prien am Chiemsee",
+        "it": "Prien am Chiemsee",
+        "nl": "Prien am Chiemsee"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.8569,
+        "lon": 12.3472
+      },
+      "route": "/places/germany/prien-am-chiemsee",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-reit-im-winkl",
+      "name": "Reit im Winkl",
+      "localized_names": {
+        "cs": "Reit im Winkl",
+        "de": "Reit im Winkl",
+        "en": "Reit im Winkl",
+        "es": "Reit im Winkl",
+        "fr": "Reit im Winkl",
+        "it": "Reit im Winkl",
+        "nl": "Reit im Winkl"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6769,
+        "lon": 12.4648
+      },
+      "route": "/places/germany/reit-im-winkl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-rosenheim",
+      "name": "Rosenheim",
+      "localized_names": {
+        "cs": "Rosenheim",
+        "de": "Rosenheim",
+        "en": "Rosenheim",
+        "es": "Rosenheim",
+        "fr": "Rosenheim",
+        "it": "Rosenheim",
+        "nl": "Rosenheim"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.8557,
+        "lon": 12.127
+      },
+      "route": "/places/germany/rosenheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-ruhpolding",
+      "name": "Ruhpolding",
+      "localized_names": {
+        "cs": "Ruhpolding",
+        "de": "Ruhpolding",
+        "en": "Ruhpolding",
+        "es": "Ruhpolding",
+        "fr": "Ruhpolding",
+        "it": "Ruhpolding",
+        "nl": "Ruhpolding"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7628,
+        "lon": 12.6481
+      },
+      "route": "/places/germany/ruhpolding",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schloss-herrenchiemsee-herreninsel",
+      "name": "Schloss Herrenchiemsee und Herreninsel",
+      "localized_names": {
+        "cs": "Schloss Herrenchiemsee a Herreninsel",
+        "de": "Schloss Herrenchiemsee und Herreninsel",
+        "en": "Herrenchiemsee Palace and Herreninsel",
+        "es": "Palacio de Herrenchiemsee y Herreninsel",
+        "fr": "Château de Herrenchiemsee et Herreninsel",
+        "it": "Palazzo di Herrenchiemsee e Herreninsel",
+        "nl": "Schloss Herrenchiemsee en Herreninsel"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 47.8667,
+        "lon": 12.3988
+      },
+      "route": "/places/germany/schloss-herrenchiemsee-herreninsel",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-traunstein",
+      "name": "Traunstein",
+      "localized_names": {
+        "cs": "Traunstein",
+        "de": "Traunstein",
+        "en": "Traunstein",
+        "es": "Traunstein",
+        "fr": "Traunstein",
+        "it": "Traunstein",
+        "nl": "Traunstein"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.8682,
+        "lon": 12.6435
+      },
+      "route": "/places/germany/traunstein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-watzmann",
+      "name": "Watzmann",
+      "localized_names": {
+        "cs": "Watzmann",
+        "de": "Watzmann",
+        "en": "Watzmann",
+        "es": "Watzmann",
+        "fr": "Watzmann",
+        "it": "Watzmann",
+        "nl": "Watzmann"
+      },
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.555,
+        "lon": 12.923
+      },
+      "route": "/places/germany/watzmann",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wendelstein",
+      "name": "Wendelstein",
+      "localized_names": {
+        "cs": "Wendelstein",
+        "de": "Wendelstein",
+        "en": "Wendelstein",
+        "es": "Wendelstein",
+        "fr": "Wendelstein",
+        "it": "Wendelstein",
+        "nl": "Wendelstein"
+      },
+      "country_code": "DE",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 47.7036,
+        "lon": 12.0082
+      },
+      "route": "/places/germany/wendelstein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

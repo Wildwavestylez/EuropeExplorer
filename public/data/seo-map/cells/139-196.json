@@ -1,0 +1,881 @@
+{
+  "cell_id": "139-196",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "cz-bitva-u-slavkova",
+      "name": "Bitva u Slavkova",
+      "localized_names": {
+        "cs": "Bitva u Slavkova",
+        "de": "Schlacht bei Austerlitz",
+        "en": "Battle of Austerlitz",
+        "es": "Batalla de Austerlitz",
+        "fr": "Bataille d’Austerlitz",
+        "it": "Battaglia di Austerlitz",
+        "nl": "Slag bij Austerlitz"
+      },
+      "country_code": "CZ",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 49.12827,
+        "lon": 16.76233
+      },
+      "route": "/places/czechia/bitva-u-slavkova",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-blansko",
+      "name": "Blansko",
+      "localized_names": {
+        "cs": "Blansko",
+        "de": "Blansko",
+        "en": "Blansko",
+        "es": "Blansko",
+        "fr": "Blansko",
+        "it": "Blansko",
+        "nl": "Blansko"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.36175,
+        "lon": 16.64461
+      },
+      "route": "/places/czechia/blansko",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-boskovice",
+      "name": "Boskovice",
+      "localized_names": {
+        "cs": "Boskovice",
+        "de": "Boskovice",
+        "en": "Boskovice",
+        "es": "Boskovice",
+        "fr": "Boskovice",
+        "it": "Boskovice",
+        "nl": "Boskovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4875,
+        "lon": 16.6599
+      },
+      "route": "/places/czechia/boskovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-brno",
+      "name": "Brno",
+      "localized_names": {
+        "cs": "Brno",
+        "de": "Brno",
+        "en": "Brno",
+        "es": "Brno",
+        "fr": "Brno",
+        "it": "Brno",
+        "nl": "Brno"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1947,
+        "lon": 16.6059
+      },
+      "route": "/places/czechia/brno",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-bystrice-nad-pernstejnem",
+      "name": "Bystřice nad Pernštejnem",
+      "localized_names": {
+        "cs": "Bystřice nad Pernštejnem",
+        "de": "Bystřice nad Pernštejnem",
+        "en": "Bystřice nad Pernštejnem",
+        "es": "Bystřice nad Pernštejnem",
+        "fr": "Bystřice nad Pernštejnem",
+        "it": "Bystřice nad Pernštejnem",
+        "nl": "Bystřice nad Pernštejnem"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.523208,
+        "lon": 16.260633
+      },
+      "route": "/places/czechia/bystrice-nad-pernstejnem",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-ceska-trebova",
+      "name": "Česká Třebová",
+      "localized_names": {
+        "cs": "Česká Třebová",
+        "de": "Böhmisch Trübau",
+        "en": "Česká Třebová",
+        "es": "Česká Třebová",
+        "fr": "Česká Třebová",
+        "it": "Česká Třebová",
+        "nl": "Česká Třebová"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.90182,
+        "lon": 16.44765
+      },
+      "route": "/places/czechia/ceska-trebova",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-ivancice",
+      "name": "Ivančice",
+      "localized_names": {
+        "cs": "Ivančice",
+        "de": "Ivančice",
+        "en": "Ivančice",
+        "es": "Ivančice",
+        "fr": "Ivančice",
+        "it": "Ivančice",
+        "nl": "Ivančice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1014447,
+        "lon": 16.3775183
+      },
+      "route": "/places/czechia/ivancice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-konice",
+      "name": "Konice",
+      "localized_names": {
+        "cs": "Konice",
+        "de": "Konice",
+        "en": "Konice",
+        "es": "Konice",
+        "fr": "Konice",
+        "it": "Konice",
+        "nl": "Konice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5903,
+        "lon": 16.8897
+      },
+      "route": "/places/czechia/konice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-kurim",
+      "name": "Kuřim",
+      "localized_names": {
+        "cs": "Kuřim",
+        "de": "Kuřim",
+        "en": "Kuřim",
+        "es": "Kuřim",
+        "fr": "Kuřim",
+        "it": "Kuřim",
+        "nl": "Kuřim"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.29868,
+        "lon": 16.53124
+      },
+      "route": "/places/czechia/kurim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-lanskroun",
+      "name": "Lanškroun",
+      "localized_names": {
+        "cs": "Lanškroun",
+        "de": "Landskron",
+        "en": "Lanškroun",
+        "es": "Lanškroun",
+        "fr": "Lanškroun",
+        "it": "Lanškroun",
+        "nl": "Lanškroun"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9120097,
+        "lon": 16.6115542
+      },
+      "route": "/places/czechia/lanskroun",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-litomysl",
+      "name": "Litomyšl",
+      "localized_names": {
+        "cs": "Litomyšl",
+        "de": "Leitomischl",
+        "en": "Litomyšl",
+        "es": "Litomyšl",
+        "fr": "Litomyšl",
+        "it": "Litomyšl",
+        "nl": "Litomyšl"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.87361,
+        "lon": 16.31444
+      },
+      "route": "/places/czechia/litomysl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-mohelnice",
+      "name": "Mohelnice",
+      "localized_names": {
+        "cs": "Mohelnice",
+        "de": "Müglitz",
+        "en": "Mohelnice",
+        "es": "Mohelnice",
+        "fr": "Mohelnice",
+        "it": "Mohelnice",
+        "nl": "Mohelnice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.77668,
+        "lon": 16.91867
+      },
+      "route": "/places/czechia/mohelnice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-moravska-trebova",
+      "name": "Moravská Třebová",
+      "localized_names": {
+        "cs": "Moravská Třebová",
+        "de": "Mährisch Trübau",
+        "en": "Moravská Třebová",
+        "es": "Moravská Třebová",
+        "fr": "Moravská Třebová",
+        "it": "Moravská Třebová",
+        "nl": "Moravská Třebová"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7573931,
+        "lon": 16.6640139
+      },
+      "route": "/places/czechia/moravska-trebova",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-moravsky-krumlov",
+      "name": "Moravský Krumlov",
+      "localized_names": {
+        "cs": "Moravský Krumlov",
+        "de": "Mährisch Kromau",
+        "en": "Moravský Krumlov",
+        "es": "Moravský Krumlov",
+        "fr": "Moravský Krumlov",
+        "it": "Moravský Krumlov",
+        "nl": "Moravský Krumlov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.049289,
+        "lon": 16.30855
+      },
+      "route": "/places/czechia/moravsky-krumlov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-namest-nad-oslavou",
+      "name": "Náměšť nad Oslavou",
+      "localized_names": {
+        "cs": "Náměšť nad Oslavou",
+        "de": "Namiest an der Oslawa",
+        "en": "Náměšť nad Oslavou",
+        "es": "Náměšť nad Oslavou",
+        "fr": "Náměšť nad Oslavou",
+        "it": "Náměšť nad Oslavou",
+        "nl": "Náměšť nad Oslavou"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2072639,
+        "lon": 16.1584861
+      },
+      "route": "/places/czechia/namest-nad-oslavou",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-nove-mesto-na-morave",
+      "name": "Nové Město na Moravě",
+      "localized_names": {
+        "cs": "Nové Město na Moravě",
+        "de": "Neustadt in Mähren",
+        "en": "Nové Město na Moravě",
+        "es": "Nové Město na Moravě",
+        "fr": "Nové Město na Moravě",
+        "it": "Nové Město na Moravě",
+        "nl": "Nové Město na Moravě"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5610313,
+        "lon": 16.073988
+      },
+      "route": "/places/czechia/nove-mesto-na-morave",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-policka",
+      "name": "Polička",
+      "localized_names": {
+        "cs": "Polička",
+        "de": "Polička",
+        "en": "Polička",
+        "es": "Polička",
+        "fr": "Polička",
+        "it": "Polička",
+        "nl": "Polička"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7142,
+        "lon": 16.2653
+      },
+      "route": "/places/czechia/policka",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-rosice",
+      "name": "Rosice",
+      "localized_names": {
+        "cs": "Rosice",
+        "de": "Rosice",
+        "en": "Rosice",
+        "es": "Rosice",
+        "fr": "Rosice",
+        "it": "Rosice",
+        "nl": "Rosice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.182445,
+        "lon": 16.386256
+      },
+      "route": "/places/czechia/rosice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-slapanice",
+      "name": "Šlapanice",
+      "localized_names": {
+        "cs": "Šlapanice",
+        "de": "Schlappanitz",
+        "en": "Šlapanice",
+        "es": "Šlapanice",
+        "fr": "Šlapanice",
+        "it": "Šlapanice",
+        "nl": "Šlapanice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.169338,
+        "lon": 16.726651
+      },
+      "route": "/places/czechia/slapanice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-slavkov-u-brna",
+      "name": "Slavkov u Brna",
+      "localized_names": {
+        "cs": "Slavkov u Brna",
+        "de": "Slavkov u Brna",
+        "en": "Slavkov u Brna",
+        "es": "Slavkov u Brna",
+        "fr": "Slavkov u Brna",
+        "it": "Slavkov u Brna",
+        "nl": "Slavkov u Brna"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1539,
+        "lon": 16.8765
+      },
+      "route": "/places/czechia/slavkov-u-brna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-spilberk",
+      "name": "Špilberk",
+      "localized_names": {
+        "cs": "Špilberk",
+        "de": "Špilberk",
+        "en": "Špilberk",
+        "es": "Špilberk",
+        "fr": "Špilberk",
+        "it": "Špilberk",
+        "nl": "Špilberk"
+      },
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.1945,
+        "lon": 16.5997
+      },
+      "route": "/places/czechia/brno/spilberk",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-sumperk",
+      "name": "Šumperk",
+      "localized_names": {
+        "cs": "Šumperk",
+        "de": "Mährisch Schönberg",
+        "en": "Šumperk",
+        "es": "Šumperk",
+        "fr": "Šumperk",
+        "it": "Šumperk",
+        "nl": "Šumperk"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.96537,
+        "lon": 16.97058
+      },
+      "route": "/places/czechia/sumperk",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-svitavy",
+      "name": "Svitavy",
+      "localized_names": {
+        "cs": "Svitavy",
+        "de": "Zwittau",
+        "en": "Svitavy",
+        "es": "Svitavy",
+        "fr": "Svitavy",
+        "it": "Svitavy",
+        "nl": "Svitavy"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7546583,
+        "lon": 16.4725583
+      },
+      "route": "/places/czechia/svitavy",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-tisnov",
+      "name": "Tišnov",
+      "localized_names": {
+        "cs": "Tišnov",
+        "de": "Tišnov",
+        "en": "Tišnov",
+        "es": "Tišnov",
+        "fr": "Tišnov",
+        "it": "Tišnov",
+        "nl": "Tišnov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.34872,
+        "lon": 16.42438
+      },
+      "route": "/places/czechia/tisnov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-usti-nad-orlici",
+      "name": "Ústí nad Orlicí",
+      "localized_names": {
+        "cs": "Ústí nad Orlicí",
+        "de": "Wildenschwert",
+        "en": "Ústí nad Orlicí",
+        "es": "Ústí nad Orlicí",
+        "fr": "Ústí nad Orlicí",
+        "it": "Ústí nad Orlicí",
+        "nl": "Ústí nad Orlicí"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.97363,
+        "lon": 16.39391
+      },
+      "route": "/places/czechia/usti-nad-orlici",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-velke-mezirici",
+      "name": "Velké Meziříčí",
+      "localized_names": {
+        "cs": "Velké Meziříčí",
+        "de": "Groß Meseritsch",
+        "en": "Velké Meziříčí",
+        "es": "Velké Meziříčí",
+        "fr": "Velké Meziříčí",
+        "it": "Velké Meziříčí",
+        "nl": "Velké Meziříčí"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.355,
+        "lon": 16.0116667
+      },
+      "route": "/places/czechia/velke-mezirici",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-vyskov",
+      "name": "Vyškov",
+      "localized_names": {
+        "cs": "Vyškov",
+        "de": "Wischau",
+        "en": "Vyškov",
+        "es": "Vyškov",
+        "fr": "Vyškov",
+        "it": "Vyškov",
+        "nl": "Vyškov"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2775,
+        "lon": 16.9989
+      },
+      "route": "/places/czechia/vyskov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-vysoke-myto",
+      "name": "Vysoké Mýto",
+      "localized_names": {
+        "cs": "Vysoké Mýto",
+        "de": "Vysoké Mýto",
+        "en": "Vysoké Mýto",
+        "es": "Vysoké Mýto",
+        "fr": "Vysoké Mýto",
+        "it": "Vysoké Mýto",
+        "nl": "Vysoké Mýto"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.953525,
+        "lon": 16.160725
+      },
+      "route": "/places/czechia/vysoke-myto",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-zabreh",
+      "name": "Zábřeh",
+      "localized_names": {
+        "cs": "Zábřeh",
+        "de": "Zábřeh",
+        "en": "Zábřeh",
+        "es": "Zábřeh",
+        "fr": "Zábřeh",
+        "it": "Zábřeh",
+        "nl": "Zábřeh"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8819,
+        "lon": 16.872
+      },
+      "route": "/places/czechia/zabreh",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "cz-zidlochovice",
+      "name": "Židlochovice",
+      "localized_names": {
+        "cs": "Židlochovice",
+        "de": "Seelowitz",
+        "en": "Židlochovice",
+        "es": "Židlochovice",
+        "fr": "Židlochovice",
+        "it": "Židlochovice",
+        "nl": "Židlochovice"
+      },
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.03725,
+        "lon": 16.61793
+      },
+      "route": "/places/czechia/zidlochovice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

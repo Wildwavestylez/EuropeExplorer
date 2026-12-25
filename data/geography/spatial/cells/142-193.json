@@ -1,0 +1,104 @@
+{
+  "cell_id": "142-193",
+  "bounds": {
+    "minLat": 52,
+    "maxLat": 53,
+    "minLon": 13,
+    "maxLon": 14
+  },
+  "destinations": [
+    {
+      "id": "de-bernau-bei-berlin",
+      "name": "Bernau bei Berlin",
+      "route": "/places/germany/bernau-bei-berlin",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.6797,
+        "lon": 13.5877
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bernau bei Berlin",
+        "de": "Bernau bei Berlin",
+        "en": "Bernau bei Berlin",
+        "es": "Bernau bei Berlin",
+        "fr": "Bernau bei Berlin",
+        "it": "Bernau bei Berlin",
+        "nl": "Bernau bei Berlin"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-eberswalde",
+      "name": "Eberswalde",
+      "route": "/places/germany/eberswalde",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.8347,
+        "lon": 13.8195
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eberswalde",
+        "de": "Eberswalde",
+        "en": "Eberswalde",
+        "es": "Eberswalde",
+        "fr": "Eberswalde",
+        "it": "Eberswalde",
+        "nl": "Eberswalde"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-storkow-mark",
+      "name": "Storkow (Mark)",
+      "route": "/places/germany/storkow-mark",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.2544,
+        "lon": 13.9315
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Storkow (Mark)",
+        "de": "Storkow (Mark)",
+        "en": "Storkow (Mark)",
+        "es": "Storkow (Mark)",
+        "fr": "Storkow (Mark)",
+        "it": "Storkow (Mark)",
+        "nl": "Storkow (Mark)"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

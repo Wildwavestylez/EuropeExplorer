@@ -1,0 +1,649 @@
+{
+  "cell_id": "140-190",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "de-arnstadt",
+      "name": "Arnstadt",
+      "localized_names": {
+        "cs": "Arnstadt",
+        "de": "Arnstadt",
+        "en": "Arnstadt",
+        "es": "Arnstadt",
+        "fr": "Arnstadt",
+        "it": "Arnstadt",
+        "nl": "Arnstadt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8342,
+        "lon": 10.946
+      },
+      "route": "/places/germany/arnstadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-kissingen",
+      "name": "Bad Kissingen",
+      "localized_names": {
+        "cs": "Bad Kissingen",
+        "de": "Bad Kissingen",
+        "en": "Bad Kissingen",
+        "es": "Bad Kissingen",
+        "fr": "Bad Kissingen",
+        "it": "Bad Kissingen",
+        "nl": "Bad Kissingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1986,
+        "lon": 10.0772
+      },
+      "route": "/places/germany/bad-kissingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-koenigshofen-im-grabfeld",
+      "name": "Bad Königshofen im Grabfeld",
+      "localized_names": {
+        "cs": "Bad Königshofen im Grabfeld",
+        "de": "Bad Königshofen im Grabfeld",
+        "en": "Bad Königshofen im Grabfeld",
+        "es": "Bad Königshofen im Grabfeld",
+        "fr": "Bad Königshofen im Grabfeld",
+        "it": "Bad Königshofen im Grabfeld",
+        "nl": "Bad Königshofen im Grabfeld"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.3,
+        "lon": 10.468
+      },
+      "route": "/places/germany/bad-koenigshofen-im-grabfeld",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-liebenstein",
+      "name": "Bad Liebenstein",
+      "localized_names": {
+        "cs": "Bad Liebenstein",
+        "de": "Bad Liebenstein",
+        "en": "Bad Liebenstein",
+        "es": "Bad Liebenstein",
+        "fr": "Bad Liebenstein",
+        "it": "Bad Liebenstein",
+        "nl": "Bad Liebenstein"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8158,
+        "lon": 10.3515
+      },
+      "route": "/places/germany/bad-liebenstein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-neustadt-an-der-saale",
+      "name": "Bad Neustadt an der Saale",
+      "localized_names": {
+        "cs": "Bad Neustadt an der Saale",
+        "de": "Bad Neustadt an der Saale",
+        "en": "Bad Neustadt an der Saale",
+        "es": "Bad Neustadt an der Saale",
+        "fr": "Bad Neustadt an der Saale",
+        "it": "Bad Neustadt an der Saale",
+        "nl": "Bad Neustadt an der Saale"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.3224,
+        "lon": 10.2166
+      },
+      "route": "/places/germany/bad-neustadt-an-der-saale",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-salzungen",
+      "name": "Bad Salzungen",
+      "localized_names": {
+        "cs": "Bad Salzungen",
+        "de": "Bad Salzungen",
+        "en": "Bad Salzungen",
+        "es": "Bad Salzungen",
+        "fr": "Bad Salzungen",
+        "it": "Bad Salzungen",
+        "nl": "Bad Salzungen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8159,
+        "lon": 10.2331
+      },
+      "route": "/places/germany/bad-salzungen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-coburg",
+      "name": "Coburg",
+      "localized_names": {
+        "cs": "Coburg",
+        "de": "Coburg",
+        "en": "Coburg",
+        "es": "Coburg",
+        "fr": "Cobourg",
+        "it": "Coburgo",
+        "nl": "Coburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2597,
+        "lon": 10.9639
+      },
+      "route": "/places/germany/coburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-ebern",
+      "name": "Ebern",
+      "localized_names": {
+        "cs": "Ebern",
+        "de": "Ebern",
+        "en": "Ebern",
+        "es": "Ebern",
+        "fr": "Ebern",
+        "it": "Ebern",
+        "nl": "Ebern"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.09374,
+        "lon": 10.79338
+      },
+      "route": "/places/germany/ebern",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-eisenach",
+      "name": "Eisenach",
+      "localized_names": {
+        "cs": "Eisenach",
+        "de": "Eisenach",
+        "en": "Eisenach",
+        "es": "Eisenach",
+        "fr": "Eisenach",
+        "it": "Eisenach",
+        "nl": "Eisenach"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9747,
+        "lon": 10.3161
+      },
+      "route": "/places/germany/eisenach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-gotha",
+      "name": "Gotha",
+      "localized_names": {
+        "cs": "Gotha",
+        "de": "Gotha",
+        "en": "Gotha",
+        "es": "Gotha",
+        "fr": "Gotha",
+        "it": "Gotha",
+        "nl": "Gotha"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9481,
+        "lon": 10.7017
+      },
+      "route": "/places/germany/gotha",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-hassfurt",
+      "name": "Haßfurt",
+      "localized_names": {
+        "cs": "Haßfurt",
+        "de": "Haßfurt",
+        "en": "Haßfurt",
+        "es": "Haßfurt",
+        "fr": "Haßfurt",
+        "it": "Haßfurt",
+        "nl": "Haßfurt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.03156,
+        "lon": 10.50709
+      },
+      "route": "/places/germany/hassfurt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-hildburghausen",
+      "name": "Hildburghausen",
+      "localized_names": {
+        "cs": "Hildburghausen",
+        "de": "Hildburghausen",
+        "en": "Hildburghausen",
+        "es": "Hildburghausen",
+        "fr": "Hildburghausen",
+        "it": "Hildburghausen",
+        "nl": "Hildburghausen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.4262,
+        "lon": 10.7298
+      },
+      "route": "/places/germany/hildburghausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-ilmenau",
+      "name": "Ilmenau",
+      "localized_names": {
+        "cs": "Ilmenau",
+        "de": "Ilmenau",
+        "en": "Ilmenau",
+        "es": "Ilmenau",
+        "fr": "Ilmenau",
+        "it": "Ilmenau",
+        "nl": "Ilmenau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6833,
+        "lon": 10.9167
+      },
+      "route": "/places/germany/ilmenau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-meiningen",
+      "name": "Meiningen",
+      "localized_names": {
+        "cs": "Meiningen",
+        "de": "Meiningen",
+        "en": "Meiningen",
+        "es": "Meiningen",
+        "fr": "Meiningen",
+        "it": "Meiningen",
+        "nl": "Meiningen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5678,
+        "lon": 10.4155
+      },
+      "route": "/places/germany/meiningen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-ruhla",
+      "name": "Ruhla",
+      "localized_names": {
+        "cs": "Ruhla",
+        "de": "Ruhla",
+        "en": "Ruhla",
+        "es": "Ruhla",
+        "fr": "Ruhla",
+        "it": "Ruhla",
+        "nl": "Ruhla"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8941,
+        "lon": 10.3662
+      },
+      "route": "/places/germany/ruhla",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schleusingen",
+      "name": "Schleusingen",
+      "localized_names": {
+        "cs": "Schleusingen",
+        "de": "Schleusingen",
+        "en": "Schleusingen",
+        "es": "Schleusingen",
+        "fr": "Schleusingen",
+        "it": "Schleusingen",
+        "nl": "Schleusingen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5104,
+        "lon": 10.7568
+      },
+      "route": "/places/germany/schleusingen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schloss-ehrenburg",
+      "name": "Schloss Ehrenburg",
+      "localized_names": {
+        "cs": "Schloss Ehrenburg",
+        "de": "Schloss Ehrenburg",
+        "en": "Ehrenburg Palace",
+        "es": "Palacio Ehrenburg",
+        "fr": "Palais Ehrenburg",
+        "it": "Palazzo Ehrenburg",
+        "nl": "Schloss Ehrenburg"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.259038,
+        "lon": 10.96844
+      },
+      "route": "/places/germany/schloss-ehrenburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schmalkalden",
+      "name": "Schmalkalden",
+      "localized_names": {
+        "cs": "Schmalkalden",
+        "de": "Schmalkalden",
+        "en": "Schmalkalden",
+        "es": "Schmalkalden",
+        "fr": "Schmalkalden",
+        "it": "Schmalkalden",
+        "nl": "Schmalkalden"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7218,
+        "lon": 10.4517
+      },
+      "route": "/places/germany/schmalkalden",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schweinfurt",
+      "name": "Schweinfurt",
+      "localized_names": {
+        "cs": "Schweinfurt",
+        "de": "Schweinfurt",
+        "en": "Schweinfurt",
+        "es": "Schweinfurt",
+        "fr": "Schweinfurt",
+        "it": "Schweinfurt",
+        "nl": "Schweinfurt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.045,
+        "lon": 10.234
+      },
+      "route": "/places/germany/schweinfurt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-suhl",
+      "name": "Suhl",
+      "localized_names": {
+        "cs": "Suhl",
+        "de": "Suhl",
+        "en": "Suhl",
+        "es": "Suhl",
+        "fr": "Suhl",
+        "it": "Suhl",
+        "nl": "Suhl"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6097,
+        "lon": 10.688
+      },
+      "route": "/places/germany/suhl",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-veste-coburg",
+      "name": "Veste Coburg",
+      "localized_names": {
+        "cs": "Veste Coburg",
+        "de": "Veste Coburg",
+        "en": "Veste Coburg",
+        "es": "Veste Coburg",
+        "fr": "Veste Coburg",
+        "it": "Veste Coburg",
+        "nl": "Veste Coburg"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.263889,
+        "lon": 10.981389
+      },
+      "route": "/places/germany/veste-coburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-waltershausen",
+      "name": "Waltershausen",
+      "localized_names": {
+        "cs": "Waltershausen",
+        "de": "Waltershausen",
+        "en": "Waltershausen",
+        "es": "Waltershausen",
+        "fr": "Waltershausen",
+        "it": "Waltershausen",
+        "nl": "Waltershausen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.896,
+        "lon": 10.5502
+      },
+      "route": "/places/germany/waltershausen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

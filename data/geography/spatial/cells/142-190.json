@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-braunschweig",
+      "name": "Braunschweig",
+      "route": "/places/germany/braunschweig",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.023,
+        "lon": 10.5415
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Braunschweig",
+        "de": "Braunschweig",
+        "en": "Braunschweig",
+        "es": "Braunschweig",
+        "fr": "Braunschweig",
+        "it": "Braunschweig",
+        "nl": "Braunschweig"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-celle",
       "name": "Celle",
       "route": "/places/germany/celle",
@@ -220,6 +251,37 @@
         "fr": "Schladen",
         "it": "Schladen",
         "nl": "Schladen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-uelzen",
+      "name": "Uelzen",
+      "route": "/places/germany/uelzen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 52.96572,
+        "lon": 10.56111
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Uelzen",
+        "de": "Uelzen",
+        "en": "Uelzen",
+        "es": "Uelzen",
+        "fr": "Uelzen",
+        "it": "Uelzen",
+        "nl": "Uelzen"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

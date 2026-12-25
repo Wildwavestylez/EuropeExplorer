@@ -1,0 +1,533 @@
+{
+  "cell_id": "139-189",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "de-aschaffenburg",
+      "name": "Aschaffenburg",
+      "localized_names": {
+        "cs": "Aschaffenburg",
+        "de": "Aschaffenburg",
+        "en": "Aschaffenburg",
+        "es": "Aschaffenburg",
+        "fr": "Aschaffenburg",
+        "it": "Aschaffenburg",
+        "nl": "Aschaffenburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9778,
+        "lon": 9.1528
+      },
+      "route": "/places/germany/aschaffenburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-mergentheim",
+      "name": "Bad Mergentheim",
+      "localized_names": {
+        "cs": "Bad Mergentheim",
+        "de": "Bad Mergentheim",
+        "en": "Bad Mergentheim",
+        "es": "Bad Mergentheim",
+        "fr": "Bad Mergentheim",
+        "it": "Bad Mergentheim",
+        "nl": "Bad Mergentheim"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4925,
+        "lon": 9.7733
+      },
+      "route": "/places/germany/bad-mergentheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-rappenau",
+      "name": "Bad Rappenau",
+      "localized_names": {
+        "cs": "Bad Rappenau",
+        "de": "Bad Rappenau",
+        "en": "Bad Rappenau",
+        "es": "Bad Rappenau",
+        "fr": "Bad Rappenau",
+        "it": "Bad Rappenau",
+        "nl": "Bad Rappenau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2389,
+        "lon": 9.0968
+      },
+      "route": "/places/germany/bad-rappenau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-buchen-odenwald",
+      "name": "Buchen (Odenwald)",
+      "localized_names": {
+        "cs": "Buchen (Odenwald)",
+        "de": "Buchen (Odenwald)",
+        "en": "Buchen (Odenwald)",
+        "es": "Buchen (Odenwald)",
+        "fr": "Buchen (Odenwald)",
+        "it": "Buchen (Odenwald)",
+        "nl": "Buchen (Odenwald)"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5218,
+        "lon": 9.3238
+      },
+      "route": "/places/germany/buchen-odenwald",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-erlenbach-am-main",
+      "name": "Erlenbach am Main",
+      "localized_names": {
+        "cs": "Erlenbach am Main",
+        "de": "Erlenbach am Main",
+        "en": "Erlenbach am Main",
+        "es": "Erlenbach am Main",
+        "fr": "Erlenbach am Main",
+        "it": "Erlenbach am Main",
+        "nl": "Erlenbach am Main"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8004,
+        "lon": 9.1587
+      },
+      "route": "/places/germany/erlenbach-am-main",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-festung-marienberg",
+      "name": "Festung Marienberg",
+      "localized_names": {
+        "cs": "Festung Marienberg",
+        "de": "Festung Marienberg",
+        "en": "Marienberg Fortress",
+        "es": "Fortaleza de Marienberg",
+        "fr": "Forteresse de Marienberg",
+        "it": "Fortezza di Marienberg",
+        "nl": "Festung Marienberg"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.791,
+        "lon": 9.9353
+      },
+      "route": "/places/germany/festung-marienberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-heilbronn",
+      "name": "Heilbronn",
+      "localized_names": {
+        "cs": "Heilbronn",
+        "de": "Heilbronn",
+        "en": "Heilbronn",
+        "es": "Heilbronn",
+        "fr": "Heilbronn",
+        "it": "Heilbronn",
+        "nl": "Heilbronn"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1402,
+        "lon": 9.2186
+      },
+      "route": "/places/germany/heilbronn",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-karlstadt",
+      "name": "Karlstadt",
+      "localized_names": {
+        "cs": "Karlstadt",
+        "de": "Karlstadt",
+        "en": "Karlstadt",
+        "es": "Karlstadt",
+        "fr": "Karlstadt",
+        "it": "Karlstadt",
+        "nl": "Karlstadt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.96145,
+        "lon": 9.76463
+      },
+      "route": "/places/germany/karlstadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kuenzelsau",
+      "name": "Künzelsau",
+      "localized_names": {
+        "cs": "Künzelsau",
+        "de": "Künzelsau",
+        "en": "Künzelsau",
+        "es": "Künzelsau",
+        "fr": "Künzelsau",
+        "it": "Künzelsau",
+        "nl": "Künzelsau"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2793,
+        "lon": 9.6915
+      },
+      "route": "/places/germany/kuenzelsau",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-lohr-am-main",
+      "name": "Lohr am Main",
+      "localized_names": {
+        "cs": "Lohr am Main",
+        "de": "Lohr am Main",
+        "en": "Lohr am Main",
+        "es": "Lohr am Main",
+        "fr": "Lohr am Main",
+        "it": "Lohr am Main",
+        "nl": "Lohr am Main"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9957,
+        "lon": 9.57334
+      },
+      "route": "/places/germany/lohr-am-main",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-michelstadt",
+      "name": "Michelstadt",
+      "localized_names": {
+        "cs": "Michelstadt",
+        "de": "Michelstadt",
+        "en": "Michelstadt",
+        "es": "Michelstadt",
+        "fr": "Michelstadt",
+        "it": "Michelstadt",
+        "nl": "Michelstadt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6787,
+        "lon": 9.004
+      },
+      "route": "/places/germany/michelstadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-miltenberg",
+      "name": "Miltenberg",
+      "localized_names": {
+        "cs": "Miltenberg",
+        "de": "Miltenberg",
+        "en": "Miltenberg",
+        "es": "Miltenberg",
+        "fr": "Miltenberg",
+        "it": "Miltenberg",
+        "nl": "Miltenberg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7041,
+        "lon": 9.2591
+      },
+      "route": "/places/germany/miltenberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-mosbach",
+      "name": "Mosbach",
+      "localized_names": {
+        "cs": "Mosbach",
+        "de": "Mosbach",
+        "en": "Mosbach",
+        "es": "Mosbach",
+        "fr": "Mosbach",
+        "it": "Mosbach",
+        "nl": "Mosbach"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.352,
+        "lon": 9.1455
+      },
+      "route": "/places/germany/mosbach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-neckarsulm",
+      "name": "Neckarsulm",
+      "localized_names": {
+        "cs": "Neckarsulm",
+        "de": "Neckarsulm",
+        "en": "Neckarsulm",
+        "es": "Neckarsulm",
+        "fr": "Neckarsulm",
+        "it": "Neckarsulm",
+        "nl": "Neckarsulm"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1916,
+        "lon": 9.225
+      },
+      "route": "/places/germany/neckarsulm",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-oehringen",
+      "name": "Öhringen",
+      "localized_names": {
+        "cs": "Öhringen",
+        "de": "Öhringen",
+        "en": "Öhringen",
+        "es": "Öhringen",
+        "fr": "Öhringen",
+        "it": "Öhringen",
+        "nl": "Öhringen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.199899,
+        "lon": 9.502973
+      },
+      "route": "/places/germany/oehringen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schwabisch-hall",
+      "name": "Schwäbisch Hall",
+      "localized_names": {
+        "cs": "Schwäbisch Hall",
+        "de": "Schwäbisch Hall",
+        "en": "Schwäbisch Hall",
+        "es": "Schwäbisch Hall",
+        "fr": "Schwäbisch Hall",
+        "it": "Schwäbisch Hall",
+        "nl": "Schwäbisch Hall"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1128,
+        "lon": 9.7391
+      },
+      "route": "/places/germany/schwabisch-hall",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-tauberbischofsheim",
+      "name": "Tauberbischofsheim",
+      "localized_names": {
+        "cs": "Tauberbischofsheim",
+        "de": "Tauberbischofsheim",
+        "en": "Tauberbischofsheim",
+        "es": "Tauberbischofsheim",
+        "fr": "Tauberbischofsheim",
+        "it": "Tauberbischofsheim",
+        "nl": "Tauberbischofsheim"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.622756,
+        "lon": 9.663312
+      },
+      "route": "/places/germany/tauberbischofsheim",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-wuerzburg",
+      "name": "Würzburg",
+      "localized_names": {
+        "cs": "Würzburg",
+        "de": "Würzburg",
+        "en": "Würzburg",
+        "es": "Würzburg",
+        "fr": "Würzburg",
+        "it": "Würzburg",
+        "nl": "Würzburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7939,
+        "lon": 9.9293
+      },
+      "route": "/places/germany/wuerzburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

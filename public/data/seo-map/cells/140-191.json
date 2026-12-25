@@ -1,0 +1,678 @@
+{
+  "cell_id": "140-191",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "de-bad-berka",
+      "name": "Bad Berka",
+      "localized_names": {
+        "cs": "Bad Berka",
+        "de": "Bad Berka",
+        "en": "Bad Berka",
+        "es": "Bad Berka",
+        "fr": "Bad Berka",
+        "it": "Bad Berka",
+        "nl": "Bad Berka"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8985,
+        "lon": 11.2886
+      },
+      "route": "/places/germany/bad-berka",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-bad-staffelstein",
+      "name": "Bad Staffelstein",
+      "localized_names": {
+        "cs": "Bad Staffelstein",
+        "de": "Bad Staffelstein",
+        "en": "Bad Staffelstein",
+        "es": "Bad Staffelstein",
+        "fr": "Bad Staffelstein",
+        "it": "Bad Staffelstein",
+        "nl": "Bad Staffelstein"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1013423,
+        "lon": 11.0002714
+      },
+      "route": "/places/germany/bad-staffelstein",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-eisenberg",
+      "name": "Eisenberg",
+      "localized_names": {
+        "cs": "Eisenberg",
+        "de": "Eisenberg",
+        "en": "Eisenberg",
+        "es": "Eisenberg",
+        "fr": "Eisenberg",
+        "it": "Eisenberg",
+        "nl": "Eisenberg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.967,
+        "lon": 11.9045
+      },
+      "route": "/places/germany/eisenberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-erfurt",
+      "name": "Erfurt",
+      "localized_names": {
+        "cs": "Erfurt",
+        "de": "Erfurt",
+        "en": "Erfurt",
+        "es": "Erfurt",
+        "fr": "Erfurt",
+        "it": "Erfurt",
+        "nl": "Erfurt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9787,
+        "lon": 11.0328
+      },
+      "route": "/places/germany/erfurt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-festung-rosenberg",
+      "name": "Festung Rosenberg",
+      "localized_names": {
+        "cs": "Festung Rosenberg",
+        "de": "Festung Rosenberg",
+        "en": "Rosenberg Fortress",
+        "es": "Fortaleza Rosenberg",
+        "fr": "Forteresse de Rosenberg",
+        "it": "Fortezza Rosenberg",
+        "nl": "Festung Rosenberg"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.244138,
+        "lon": 11.326475
+      },
+      "route": "/places/germany/festung-rosenberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-hof",
+      "name": "Hof",
+      "localized_names": {
+        "cs": "Hof",
+        "de": "Hof",
+        "en": "Hof",
+        "es": "Hof",
+        "fr": "Hof",
+        "it": "Hof",
+        "nl": "Hof"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.3218,
+        "lon": 11.9184
+      },
+      "route": "/places/germany/hof",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-jena",
+      "name": "Jena",
+      "localized_names": {
+        "cs": "Jena",
+        "de": "Jena",
+        "en": "Jena",
+        "es": "Jena",
+        "fr": "Iéna",
+        "it": "Jena",
+        "nl": "Jena"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9271,
+        "lon": 11.5875
+      },
+      "route": "/places/germany/jena",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kloster-banz",
+      "name": "Kloster Banz",
+      "localized_names": {
+        "cs": "Kloster Banz",
+        "de": "Kloster Banz",
+        "en": "Kloster Banz",
+        "es": "Kloster Banz",
+        "fr": "Kloster Banz",
+        "it": "Kloster Banz",
+        "nl": "Kloster Banz"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.13345,
+        "lon": 11.0001
+      },
+      "route": "/places/germany/kloster-banz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kronach",
+      "name": "Kronach",
+      "localized_names": {
+        "cs": "Kronach",
+        "de": "Kronach",
+        "en": "Kronach",
+        "es": "Kronach",
+        "fr": "Kronach",
+        "it": "Kronach",
+        "nl": "Kronach"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.239,
+        "lon": 11.326
+      },
+      "route": "/places/germany/kronach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-kulmbach",
+      "name": "Kulmbach",
+      "localized_names": {
+        "cs": "Kulmbach",
+        "de": "Kulmbach",
+        "en": "Kulmbach",
+        "es": "Kulmbach",
+        "fr": "Kulmbach",
+        "it": "Kulmbach",
+        "nl": "Kulmbach"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1088,
+        "lon": 11.4558
+      },
+      "route": "/places/germany/kulmbach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-lichtenfels",
+      "name": "Lichtenfels",
+      "localized_names": {
+        "cs": "Lichtenfels",
+        "de": "Lichtenfels",
+        "en": "Lichtenfels",
+        "es": "Lichtenfels",
+        "fr": "Lichtenfels",
+        "it": "Lichtenfels",
+        "nl": "Lichtenfels"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.145799,
+        "lon": 11.063377
+      },
+      "route": "/places/germany/lichtenfels",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-luisenburg-felsenlabyrinth",
+      "name": "Luisenburg-Felsenlabyrinth",
+      "localized_names": {
+        "cs": "Luisenburg-Felsenlabyrint",
+        "de": "Luisenburg-Felsenlabyrinth",
+        "en": "Luisenburg Rock Labyrinth",
+        "es": "Laberinto rocoso de Luisenburg",
+        "fr": "Labyrinthe rocheux de Luisenburg",
+        "it": "Labirinto roccioso di Luisenburg",
+        "nl": "Rotslabyrint Luisenburg"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.010528,
+        "lon": 11.994479
+      },
+      "route": "/places/germany/luisenburg-felsenlabyrinth",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-neuhaus-am-rennweg",
+      "name": "Neuhaus am Rennweg",
+      "localized_names": {
+        "cs": "Neuhaus am Rennweg",
+        "de": "Neuhaus am Rennweg",
+        "en": "Neuhaus am Rennweg",
+        "es": "Neuhaus am Rennweg",
+        "fr": "Neuhaus am Rennweg",
+        "it": "Neuhaus am Rennweg",
+        "nl": "Neuhaus am Rennweg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.505,
+        "lon": 11.135
+      },
+      "route": "/places/germany/neuhaus-am-rennweg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-plassenburg-kulmbach",
+      "name": "Plassenburg Kulmbach",
+      "localized_names": {
+        "cs": "Plassenburg u Kulmbachu",
+        "de": "Plassenburg Kulmbach",
+        "en": "Plassenburg Castle, Kulmbach",
+        "es": "Castillo de Plassenburg, Kulmbach",
+        "fr": "Château de Plassenburg, Kulmbach",
+        "it": "Castello di Plassenburg, Kulmbach",
+        "nl": "Plassenburg bij Kulmbach"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.1057,
+        "lon": 11.4508
+      },
+      "route": "/places/germany/plassenburg-kulmbach",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-poessneck",
+      "name": "Pößneck",
+      "localized_names": {
+        "cs": "Pößneck",
+        "de": "Pößneck",
+        "en": "Pößneck",
+        "es": "Pößneck",
+        "fr": "Pößneck",
+        "it": "Pößneck",
+        "nl": "Pößneck"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6936,
+        "lon": 11.5929
+      },
+      "route": "/places/germany/poessneck",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-rudolstadt",
+      "name": "Rudolstadt",
+      "localized_names": {
+        "cs": "Rudolstadt",
+        "de": "Rudolstadt",
+        "en": "Rudolstadt",
+        "es": "Rudolstadt",
+        "fr": "Rudolstadt",
+        "it": "Rudolstadt",
+        "nl": "Rudolstadt"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7209,
+        "lon": 11.34
+      },
+      "route": "/places/germany/rudolstadt",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-saalfeld-saale",
+      "name": "Saalfeld/Saale",
+      "localized_names": {
+        "cs": "Saalfeld/Saale",
+        "de": "Saalfeld/Saale",
+        "en": "Saalfeld/Saale",
+        "es": "Saalfeld/Saale",
+        "fr": "Saalfeld/Saale",
+        "it": "Saalfeld/Saale",
+        "nl": "Saalfeld/Saale"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6475,
+        "lon": 11.3602
+      },
+      "route": "/places/germany/saalfeld-saale",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-schleiz",
+      "name": "Schleiz",
+      "localized_names": {
+        "cs": "Schleiz",
+        "de": "Schleiz",
+        "en": "Schleiz",
+        "es": "Schleiz",
+        "fr": "Schleiz",
+        "it": "Schleiz",
+        "nl": "Schleiz"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5786,
+        "lon": 11.812
+      },
+      "route": "/places/germany/schleiz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-sonneberg",
+      "name": "Sonneberg",
+      "localized_names": {
+        "cs": "Sonneberg",
+        "de": "Sonneberg",
+        "en": "Sonneberg",
+        "es": "Sonneberg",
+        "fr": "Sonneberg",
+        "it": "Sonneberg",
+        "nl": "Sonneberg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.359,
+        "lon": 11.174
+      },
+      "route": "/places/germany/sonneberg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-stadtroda",
+      "name": "Stadtroda",
+      "localized_names": {
+        "cs": "Stadtroda",
+        "de": "Stadtroda",
+        "en": "Stadtroda",
+        "es": "Stadtroda",
+        "fr": "Stadtroda",
+        "it": "Stadtroda",
+        "nl": "Stadtroda"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8572,
+        "lon": 11.7276
+      },
+      "route": "/places/germany/stadtroda",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-vierzehnheiligen",
+      "name": "Wallfahrtsbasilika Vierzehnheiligen",
+      "localized_names": {
+        "cs": "Wallfahrtsbasilika Vierzehnheiligen",
+        "de": "Wallfahrtsbasilika Vierzehnheiligen",
+        "en": "Wallfahrtsbasilika Vierzehnheiligen",
+        "es": "Wallfahrtsbasilika Vierzehnheiligen",
+        "fr": "Wallfahrtsbasilika Vierzehnheiligen",
+        "it": "Wallfahrtsbasilika Vierzehnheiligen",
+        "nl": "Wallfahrtsbasilika Vierzehnheiligen"
+      },
+      "country_code": "DE",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.115667,
+        "lon": 11.054072
+      },
+      "route": "/places/germany/vierzehnheiligen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-weimar",
+      "name": "Weimar",
+      "localized_names": {
+        "cs": "Weimar",
+        "de": "Weimar",
+        "en": "Weimar",
+        "es": "Weimar",
+        "fr": "Weimar",
+        "it": "Weimar",
+        "nl": "Weimar"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9795,
+        "lon": 11.329
+      },
+      "route": "/places/germany/weimar",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "de-zeulenroda-triebes",
+      "name": "Zeulenroda-Triebes",
+      "localized_names": {
+        "cs": "Zeulenroda-Triebes",
+        "de": "Zeulenroda-Triebes",
+        "en": "Zeulenroda-Triebes",
+        "es": "Zeulenroda-Triebes",
+        "fr": "Zeulenroda-Triebes",
+        "it": "Zeulenroda-Triebes",
+        "nl": "Zeulenroda-Triebes"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6522,
+        "lon": 11.9837
+      },
+      "route": "/places/thuringia/zeulenroda-triebes",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
