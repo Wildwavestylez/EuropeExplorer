@@ -1103,3 +1103,85 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 1655] Rain – třetí největší město okresu, historické centrum na soutoku Lechu a Dunaje a regionální hospodářské centrum — PSČ
 - [SEO 1657] Bad Wörishofen – největší město okresu, známé lázeňské a Kneippovo léčebné centrum s významnou turistickou tradicí — HOTOVO
 - [SEO 1658] Ottobeuren – třetí největší sídlo okresu, proslulé benediktinské opatství a barokní bazilika tvoří výraznou kulturní dominantu Allgäu — PSČ
+
+
+## Baden-Württemberg – doplnění podle SEO_SEQUENCE (ponechat Kreisstädte a druhá největší města okresů)
+
+Položky jsou převzaté z `data/SEO_SEQUENCE.md`; číslo v hranaté závorkce odkazuje na původní pořadník. Kreisstädte, samostatná statutární města a druhá největší města okresů jsou vynechány. Již existující kandidáti nejsou znovu opakováni.
+
+- [SEO 1662] Sindelfingen
+- [SEO 1663] Herrenberg
+- [SEO 1665] Filderstadt
+- [SEO 1666] Nürtingen
+- [SEO 1668] Geislingen an der Steige
+- [SEO 1669] Eislingen/Fils
+- [SEO 1670] Neckarsulm
+- [SEO 1671] Bad Rappenau
+- [SEO 1672] Eppingen
+- [SEO 1675] Bietigheim-Bissingen
+- [SEO 1676] Kornwestheim
+- [SEO 1678] Öhringen
+- [SEO 1679] Bretzfeld
+- [SEO 1681] Bad Mergentheim
+- [SEO 1682] Wertheim
+- [SEO 1684] Schwäbisch Gmünd
+- [SEO 1685] Ellwangen (Jagst)
+- [SEO 1687] Schorndorf
+- [SEO 1688] Backnang
+- [SEO 1690] Crailsheim
+- [SEO 1691] Gaildorf
+- [SEO 1694] Giengen an der Brenz
+- [SEO 1695] Herbrechtingen
+- [SEO 1697] Ehingen (Donau)
+- [SEO 1698] Blaustein
+- [SEO 1700] Laupheim
+- [SEO 1701] Riedlingen
+- [SEO 1703] Überlingen
+- [SEO 1704] Tettnang
+- [SEO 1706] Wangen im Allgäu
+- [SEO 1707] Weingarten
+- [SEO 1709] Metzingen
+- [SEO 1710] Pfullingen
+- [SEO 1712] Bad Saulgau
+- [SEO 1713] Pfullendorf
+- [SEO 1715] Rottenburg am Neckar
+- [SEO 1716] Mössingen
+- [SEO 1718] Albstadt
+- [SEO 1719] Hechingen
+- [SEO 1720] Freiburg im Breisgau
+- [SEO 1721] Bad Krozingen
+- [SEO 1722] Müllheim im Markgräflerland
+- [SEO 1724] Waldkirch
+- [SEO 1725] Denzlingen
+- [SEO 1727] Singen (Hohentwiel)
+- [SEO 1728] Radolfzell am Bodensee
+- [SEO 1730] Rheinfelden (Baden)
+- [SEO 1731] Weil am Rhein
+- [SEO 1733] Lahr/Schwarzwald
+- [SEO 1734] Kehl
+- [SEO 1736] Schramberg
+- [SEO 1737] Oberndorf am Neckar
+- [SEO 1739] Donaueschingen
+- [SEO 1740] Bad Dürrheim
+- [SEO 1742] Bad Säckingen
+- [SEO 1743] Weilheim
+- [SEO 1745] Trossingen
+- [SEO 1746] Spaichingen
+- [SEO 1747] Karlsruhe
+- [SEO 1749] Ettlingen
+- [SEO 1750] Bretten
+- [SEO 1752] Mühlacker
+- [SEO 1754] Horb am Neckar
+- [SEO 1755] Baiersbronn
+- [SEO 1757] Gaggenau
+- [SEO 1758] Bühl
+- [SEO 1759] Baden-Baden
+- [SEO 1761] Nagold
+- [SEO 1762] Bad Wildbad
+- [SEO 1763] Mannheim
+- [SEO 1764] Heidelberg
+- [SEO 1765] Weinheim
+- [SEO 1766] Sinsheim
+- [SEO 1767] Wiesloch
+- [SEO 1769] Buchen (Odenwald)
+- [SEO 1770] Walldürn
