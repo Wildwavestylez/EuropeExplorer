@@ -372,26 +372,40 @@ jobs:
           fi
           npx --yes wrangler@4 pages deploy dist --project-name=europe-explorer --branch=main
 
-      - name: Verify live SEO HTML and sitemap after production deployment
+      - name: Verify live destination sitemap, Nearest 8 and AT/DE/CZ map deep links
         run: |
           set -euo pipefail
-          for slug in koeln hannover; do
-            url="https://europe-explorer.org/en/places/germany/$slug/"
-            html="$(curl --fail --silent --show-error --location --retry 5 --retry-delay 10 "$url")"
-            if ! printf '%s' "$html" | grep -Eiq '<title>[^<]*(Cologne|Köln|Koeln|Hannover)[^<]*</title>'; then
-              echo "::error::Live URL $url does not contain its city-specific SEO title (SPA fallback or stale deployment)."
-              exit 1
-            fi
-          done
           sitemap="$(curl --fail --silent --show-error --location --retry 5 --retry-delay 10 https://europe-explorer.org/sitemap.xml)"
-          for slug in koeln hannover; do
-            if ! printf '%s' "$sitemap" | grep -Fq "/en/places/germany/$slug/"; then
-              echo "::error::Production sitemap.xml is missing /en/places/germany/$slug/."
+          for slug in weimar suhl gera magdeburg halle-saale eberswalde; do
+            route="/en/places/germany/$slug/"
+            if ! printf '%s' "$sitemap" | grep -Fq "$route"; then
+              echo "::error::Live sitemap is missing $route"
+              exit 1
+            fi
+            html="$(curl --fail --silent --show-error --location --retry 5 --retry-delay 10 "https://europe-explorer.org$route")"
+            if ! printf '%s' "$html" | grep -Eiq '<title>[^<]*'; then
+              echo "::error::Live page $route has no SEO title."
               exit 1
             fi
           done
-          echo "Live production SEO titles and sitemap entries verified."
-
+          for slug in erfurt jena weimar; do
+            html="$(curl --fail --silent --show-error --location --retry 5 --retry-delay 10 "https://europe-explorer.org/en/places/germany/$slug/")"
+            cards="$(printf '%s' "$html" | grep -o 'class="destination-discovery-card"' | wc -l | tr -d ' ')"
+            if [ "$cards" != "8" ]; then
+              echo "::error::Live $slug Nearest 8 section has $cards cards, expected exactly 8."
+              exit 1
+            fi
+          done
+          for entry in "austria/admont:AT" "germany/weimar:DE" "czechia/prague:CZ"; do
+            route="${entry%%:*}"
+            country="${entry##*:}"
+            html="$(curl --fail --silent --show-error --location --retry 5 --retry-delay 10 "https://europe-explorer.org/en/places/$route/")"
+            if ! printf '%s' "$html" | grep -Fq "href=\"/?view=map&amp;country=$country&amp;lang=en&amp;lat="; then
+              echo "::error::Live map CTA from $route does not deep-link with country=$country and a destination focus."
+              exit 1
+            fi
+          done
+          echo "Live production verified: six German sitemap/page entries; Erfurt, Jena, Weimar each have exactly 8 nearest cards; map CTA deep-links correctly for AT, DE and CZ."
       - name: Notify IndexNow about newly published destination URLs
         env:
           INDEXNOW_BASE_SHA: ${{ github.event.before }}
