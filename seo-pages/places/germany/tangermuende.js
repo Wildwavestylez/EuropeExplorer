@@ -1,4 +1,4 @@
-import { westBohemiaBreadcrumb, westBohemiaRelated } from '../../_lib/west-bohemia-navigation.js'
+
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/germany/tangermuende'
 const CENTER = { lat: '52.5405', lon: '11.9700', zoom: '16' }
@@ -12,11 +12,11 @@ it:{locale:'it_IT',title:'Tangermünde – città anseatica tra case a graticcio
 nl:{locale:'nl_NL',title:'Tangermünde – Hanzestad met vakwerkhuizen en bakstenen stadspoorten | Europe Explorer',description:'Ontdek Tangermünde aan de Elbe: middeleeuwse stadsmuren, Neustädter Tor, laatgotisch stadhuis en historische straatjes.',eyebrow:'DUITSLAND · SAKSEN-ANHALT · ALTMARK',kicker:'Tangermünde – middeleeuwse stad waar de Tanger in de Elbe stroomt',lead:'Tangermünde betovert met goed bewaarde middeleeuwse vestingwerken, baksteengotiek, vakwerkhuizen en de ligging aan het brede Elbedal.',hook:'Tangermünde, ooit een keizerlijke Hanzestad, is een van de indrukwekkendste historische plaatsen in het noorden van Saksen-Anhalt. De oude stad is nog steeds omgeven door stadsmuren en drie poorten herinneren aan vroegere rijkdom en strategisch belang. Op het marktplein staat het laatgotische stadhuis met een rijk versierde bakstenen geveltop uit circa 1430. Smalle straatjes worden omzoomd door kleurrijke vakwerkhuizen, kerken en historische rode bakstenen gebouwen. De opvallende Neustädter Tor is een machtige poorttoren met decoratieve baksteenpatronen. De stad ligt waar de Tanger in de Elbe uitmondt; vanaf de kasteelheuvel kijk je uit over de rivier en haar uiterwaarden. Tangermünde combineert middeleeuwse architectuur, rivierlandschap en de rustige sfeer van een kleine historische stad.',factLabel:'Wist je dat?',fact:'Het historische stadhuis heeft een laatgotische bakstenen geveltop uit de vijftiende eeuw en een groot deel van de oude stad is nog ommuurd.',support:'Verken de oude stad, poorten, kasteelheuvel en Elbe-omgeving op de Europe Explorer-kaart.',cta:'Verken de stad',back:'Terug naar Europe Explorer',tag:'ONTDEKKINGSKAART',tagline:'Plaatsen, verhalen en onverwachte ontdekkingen',imageAlt:'Historisch bakstenen stadhuis op het marktplein van Tangermünde'}
 }
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Katedr%C3%A1la_sv._Bartolom%C4%9Bje%2C_Plze%C5%88.jpg/960px-Katedr%C3%A1la_sv._Bartolom%C4%9Bje%2C_Plze%C5%88.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_sv._Bartolom%C4%9Bje,_Plze%C5%88.jpg',
-  author: 'Ondřej Žváček',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tangerm%C3%BCnde%2C_das_Rathaus%2C_Bild_1.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Tangerm%C3%BCnde,_das_Rathaus,_Bild_1.jpg',
+  author: 'Dguendel',
+  license: 'CC BY 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by/4.0/'
 }
 
 const SUPPORTED = Object.keys(LANGS)
@@ -26,7 +26,7 @@ function escapeHtml(value = '') {
 }
 
 function mapUrl(lang) {
-  const params = new URLSearchParams({ view: 'map', country: 'CZ', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang })
+  const params = new URLSearchParams({ view: 'map', country: 'DE', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang })
   return '/?' + params.toString()
 }
 
@@ -39,18 +39,18 @@ export async function onRequestGet({ params }) {
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: 'Plzeň', alternateName: ['Pilsen', 'Plzeň'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Plzeň Region' }, description: t.description, url: canonical },
+    { '@context': 'https://schema.org', '@type': 'City', name: 'Tangermünde', alternateName: ['Tangermuende'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Saxony-Anhalt' }, description: t.description, url: canonical },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: eyebrowParts[0], item: SITE + '/' + lang + '/places/czechia' },
-        { '@type': 'ListItem', position: 2, name: eyebrowParts[1], item: SITE + '/' + lang + '/places/czechia/west-bohemia' },
-        { '@type': 'ListItem', position: 3, name: 'Plzeň', item: canonical }
+        { '@type': 'ListItem', position: 1, name: eyebrowParts[0], item: SITE + '/' + lang + '/places/germany' },
+        { '@type': 'ListItem', position: 2, name: eyebrowParts[1], item: SITE + '/' + lang + '/places/germany/sachsen-anhalt' },
+        { '@type': 'ListItem', position: 3, name: 'Tangermünde', item: canonical }
       ]
     }
   ]
-  const relatedHtml = await westBohemiaRelated(lang, 'cz-plzen')
+  const relatedHtml = ''
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -74,8 +74,8 @@ export async function onRequestGet({ params }) {
 <body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main>
-<section class="hero"><div class="crumb">${westBohemiaBreadcrumb(lang, 'cz-plzen')}</div><div class="hero-grid">
-<div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Plzeň</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
+<section class="hero"><div class="crumb">${'<a href="/">Europe Explorer</a> · ' + t.eyebrow + ' · Tangermünde'}</div><div class="hero-grid">
+<div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Tangermünde</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 <figure class="hero-media"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${escapeHtml(PHOTO.license)}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.kicker)}</h2><p>${escapeHtml(t.hook)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
