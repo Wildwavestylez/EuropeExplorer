@@ -1,5 +1,5 @@
 {
-  "registry_version": 1528,
+  "registry_version": 1529,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -78558,6 +78558,52 @@
         "https://commons.wikimedia.org/wiki/File:Schleusingen,_Betholdsburg-20160421-002.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace v Landkreis Hildburghausen, jižní Durynsko, na jižním okraji Thüringer Wald v údolí řek Erle, Nahe a Schleuse. Poprvé doložena jako villa Slusungen 1232, městská práva 1412. Bertholdsburg založena počátkem 13. století; od 1274 sídlo henneberské linie Henneberg-Schleusingen, do 1583 rezidence; v 15.–16. století přestavěna na renesanční zámek. Dnes NaturHistorisches Museum s regionální historií, minerály, geologií a fosiliemi. Historické tržiště s kašnou z 1710. Reprezentativní mapový bod 50.5104,10.7568, zoom 17. Hero photo: Schleusingen, Betholdsburg-20160421-002.jpg, Tilman2007, Wikimedia Commons, CC BY-SA 4.0. Zdroje: oficiální Stadt Schleusingen, Tourismusschleusingen, Museum Schleusingen a Wikimedia Commons."
+    },
+    {
+      "id": "de-arnstadt",
+      "name": "Arnstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/arnstadt",
+      "source_file": "seo-pages/places/germany/arnstadt.js",
+      "coordinates": {
+        "lat": 50.8342,
+        "lon": 10.946
+      },
+      "parent_id": "de-thueringen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Arnstadt",
+        "de": "Arnstadt",
+        "en": "Arnstadt",
+        "es": "Arnstadt",
+        "fr": "Arnstadt",
+        "it": "Arnstadt",
+        "nl": "Arnstadt"
+      },
+      "aliases": [
+        "Arnstadt",
+        "Bachstadt Arnstadt",
+        "Arnstadt, Thüringen",
+        "Arnstadt, Thuringia",
+        "Arnstadt, Germany"
+      ],
+      "editorial_notes": "Historische Stadt in Thüringen, erstmals 704 erwähnt; Stadtrecht 1266. Johann Sebastian Bach war 1703–1707 Organist in der heutigen Bachkirche; Renaissance-Rathaus nach Stadtbrand 1581, Liebfrauenkirche und Schlossmuseum mit Mon plaisir. Map center: Markt/Bachkirche, 50.8342,10.9460, zoom 17. Hero photo: Arnstadt Bachkirche 476.jpg, GFreihalter, Wikimedia Commons, CC BY-SA 4.0. Quellen: Stadt Arnstadt Geschichte und Sehenswürdigkeiten, Thüringer Städte, Wikimedia Commons.",
+      "created_from": "Seven-language city landing page; Arnstadt historical city destination"
     }
   ],
   "version": 1521
