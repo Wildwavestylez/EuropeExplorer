@@ -3301,7 +3301,6 @@ První společně potvrzené destinace v pořadí výroby:
 3220. Sofia (oblast) – správní centrum bulharské oblasti
 3221. Samokov – další významné město oblasti Sofia (oblast)
 3222. Sofia (stolitsa) – správní centrum bulharské oblasti
-3223. Sofia – další významné město oblasti Sofia (stolitsa)
 3224. Stara Zagora – správní centrum bulharské oblasti
 3225. Kazanlak – další významné město oblasti Stara Zagora
 3226. Targovishte – správní centrum bulharské oblasti
@@ -3311,4 +3310,4 @@ První společně potvrzené destinace v pořadí výroby:
 3230. Shumen – správní centrum bulharské oblasti
 3231. Veliki Preslav – další významné město oblasti Shumen
 3232. Yambol – správní centrum bulharské oblasti
-3233. Elhovo – další významné město oblasti Yambol
+3232. Elhovo – další významné město oblasti Yambol
