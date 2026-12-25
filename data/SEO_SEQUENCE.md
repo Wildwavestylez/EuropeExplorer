@@ -2212,7 +2212,7 @@ První společně potvrzené destinace v pořadí výroby:
 2199. Königs Wusterhausen – významné město Landkreis Dahme-Spreewald s barokním zámkem, rozhlasovou historií a jezerní krajinou jihovýchodně od Berlína — HOTOVO
 2200. Herzberg (Elster) – Kreisstadt Landkreis Elbe-Elster, historické město na řece Schwarze Elster s kostely, starým centrem a venkovskou krajinou jižního Braniborska — HOTOVO
 2201. Finsterwalde – významné město Landkreis Elbe-Elster s historickým centrem, hudební tradicí a kulturním dědictvím Dolní Lužice — HOTOVO
-2202. Rathenow – Kreisstadt Landkreis Havelland, historické město na Havole známé optickou tradicí, muzei a říční krajinou Havellandu
+2202. Rathenow – Kreisstadt Landkreis Havelland, historické město na Havole známé optickou tradicí, muzei a říční krajinou Havellandu — HOTOVO
 2203. Falkensee – významné město Landkreis Havelland na západním okraji Berlína s parky, místní historií a příměstskou atmosférou
 2204. Seelow – Kreisstadt Landkreis Märkisch-Oderland, historické město s památníkem bitvy o Seelow, muzei a krajinou východního Braniborska
 2205. Strausberg – významné město Landkreis Märkisch-Oderland u jezera Straussee s historickým centrem, přírodou a rekreačním zázemím nedaleko Berlína
