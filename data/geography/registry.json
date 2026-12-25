@@ -1,5 +1,5 @@
 {
-  "registry_version": 1536,
+  "registry_version": 1537,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79879,6 +79879,54 @@
         "https://commons.wikimedia.org/wiki/File:LOS_08-13_img09_Storkow.jpg"
       ],
       "editorial_notes": "Historische Kleinstadt im Landkreis Oder-Spree am Storkower See, eine der ältesten Siedlungen Brandenburgs. Burg Storkow erstmals 1209 urkundlich erwähnt; Wiederaufbau nach Brand von 1978, Fertigstellung 2009. Historischer Markt mit Friedenseiche und Linden, Marienkirche, hölzerne Zugbrücke über den Storkower Kanal, Dampfmaschine am Mühlenfließ; Naturpark Dahme-Heideseen mit Waltersberge-Binnendüne, Seen, Wäldern und Feuchtgebieten. Repräsentativer Map-Punkt 52.2544,13.9315; Zoom 16. Hero photo: A.Savin, Wikimedia Commons, Free Art License. Quellen: Stadt Storkow, Tourismusverein Scharmützelsee, Wikimedia Commons."
+    },
+    {
+      "id": "de-eisenhuettenstadt",
+      "name": "Eisenhüttenstadt",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eisenhuettenstadt",
+      "source_file": "seo-pages/places/germany/eisenhuettenstadt.js",
+      "coordinates": {
+        "lat": 52.1458,
+        "lon": 14.6334
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eisenhüttenstadt",
+        "de": "Eisenhüttenstadt",
+        "en": "Eisenhüttenstadt",
+        "es": "Eisenhüttenstadt",
+        "fr": "Eisenhüttenstadt",
+        "it": "Eisenhüttenstadt",
+        "nl": "Eisenhüttenstadt"
+      },
+      "aliases": [
+        "Eisenhüttenstadt",
+        "Stalinstadt",
+        "Eisenhüttenstadt, Brandenburg, Germany"
+      ],
+      "sources": [
+        "https://www.eisenhuettenstadt.de/",
+        "https://www.museum-eisenhuettenstadt.de/",
+        "https://de.wikipedia.org/wiki/Eisenh%C3%BCttenstadt"
+      ],
+      "editorial_notes": "Samostatná plánovaná průmyslová městská destinace na Odře. Založena 1950 jako Stalinstadt pro zaměstnance nového Eisenhüttenkombinatu; v roce 1961 přejmenována na Eisenhüttenstadt. Urbanismus a architektura poválečné NDR, modernistické obytné čtvrti a Dokumentationszentrum Alltagskultur der DDR. Reprezentativní mapový bod v centrální obytné a kulturní zóně: 52.1458,14.6334, zoom 16. Hero fotografie zatím potřebuje ověření konkrétního Wikimedia souboru, autora a licence."
     }
   ],
   "version": 1528
