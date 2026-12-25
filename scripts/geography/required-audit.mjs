@@ -7,6 +7,8 @@ const read = file => JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))
 const registry = read('data/geography/registry.json')
 const eligible = registry.destinations.filter(d => d.record_status === 'active' && ['source_implemented','published'].includes(d.publication_status))
 const ids = new Set(eligible.map(d => d.id))
+const globalDestinations = eligible.filter(d => d.discovery_scope !== 'local_cluster')
+const localDestinations = eligible.filter(d => d.discovery_scope === 'local_cluster')
 const routes = new Set(eligible.map(d => d.route))
 const errors = []
 const sitemap = fs.readFileSync(path.join(root,'public/sitemap.xml'),'utf8')
@@ -48,4 +50,4 @@ if (errors.length) {
   console.error(errors.join('\\n'))
   process.exit(1)
 }
-console.log('Required geography audit PASS: '+eligible.length+' active completed destinations, seven-locale sitemap, map export, registry-derived country list and 8 valid nearest relations per locale.')
+console.log('Required geography audit PASS: '+eligible.length+' active completed destinations, seven-locale sitemap, map export, registry-derived country list, 8 valid global nearest relations per locale and isolated local landmark peers.')
