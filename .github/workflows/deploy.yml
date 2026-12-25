@@ -64,9 +64,10 @@ jobs:
             {
               echo "run_spatial=true"
               echo "run_spatial_tests=true"
+              echo "run_local=true"
               echo "run_build=true"
               echo "skip_application_checks=false"
-              echo "reasons=explicit global nearest-eight regeneration from current spatial shards; run network integrity checks and production build without unrelated full editorial audit"
+              echo "reasons=explicit global and local nearest-eight regeneration from registry and spatial shards; run graph integrity checks and production build without unrelated full editorial audit"
             } >> "$GITHUB_OUTPUT"
           fi
 
