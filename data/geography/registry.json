@@ -1,5 +1,5 @@
 {
-  "registry_version": 1531,
+  "registry_version": 1532,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -78694,6 +78694,57 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "de-bad-berka",
+      "name": "Bad Berka",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-berka",
+      "source_file": "seo-pages/places/germany/bad-berka.js",
+      "coordinates": {
+        "lat": 50.8985,
+        "lon": 11.2886
+      },
+      "parent_id": "de-thueringen",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Berka",
+        "de": "Bad Berka",
+        "en": "Bad Berka",
+        "es": "Bad Berka",
+        "fr": "Bad Berka",
+        "it": "Bad Berka",
+        "nl": "Bad Berka"
+      },
+      "aliases": [
+        "Bad Berka",
+        "Bad Berka, Thüringen",
+        "Bad Berka, Thuringia",
+        "Bad Berka, Germany"
+      ],
+      "sources": [
+        "https://www.bad-berka.de/leben/stadtportrait/stadtgeschichte/",
+        "https://www.bad-berka.de/tourismus/sehenswertes/kurpark/",
+        "https://www.bad-berka.de/tourismus/sehenswertes/goethebrunnen/",
+        "https://www.bad-berka.de/tourismus/sehenswertes/rathaus-und-markt/",
+        "https://commons.wikimedia.org/wiki/File:Goethe_park,_Bad_Berka_2.jpg"
+      ],
+      "editorial_notes": "Kleine Kurstadt im Weimarer Land, Thüringen. Erstmals als Bercha 1119 erwähnt; 1813 wurde mit Unterstützung des Weimarer Herzogs Carl August eine Badeanstalt an Schwefel- und Eisenquellen gegründet, Goethe wirkte an der Entwicklung des Kurparks mit. Coudray-Haus 1825 eröffnet; Bad Berka erhielt 1911 offiziell den Zusatz Bad. Kurpark rund 11 ha, Goethebrunnen, klassizistischer Markt/Rathaus, Paulinenturm und Ilmtal. Kartenmittelpunkt Kurpark/Goethebrunnen: 50.8985,11.2886, zoom 16. Hero-Foto Goethepark Bad Berka 2.jpg, Aschroet, Wikimedia Commons, CC0 1.0. Quellen: Stadt Bad Berka, Weimarer Land Tourismus, Wikimedia Commons."
     }
   ],
   "version": 1521
