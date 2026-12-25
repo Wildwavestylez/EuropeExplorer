@@ -1,5 +1,5 @@
 {
-  "registry_version": 1553,
+  "registry_version": 1554,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81907,6 +81907,56 @@
         "Wittstock/Dosse, Germany"
       ],
       "editorial_notes": "Historické město v Ostprignitz-Ruppin v severním Braniborsku. První zmínka 946, městská práva 1248; středověké městské opevnění a Alte Bischofsburg s Amtsturmem, sídlo havelských biskupů 1271–1548. Historické centrum s hrázděnými domy, kostelem St. Marien, Gröpertor a muzeem třicetileté války. Mapa: centrum a Alte Bischofsburg, 53.1630,12.4850, zoom 16. Hlavní foto Wikimedia Commons: 20030703260DR Wittstock (Dosse) Alte Bischofsburg.jpg, autor Dr. Jörg Blobelt, CC BY-SA 4.0, licenční stránka https://creativecommons.org/licenses/by-sa/4.0/. Zdroje: Stadt Wittstock, Berlin.de, AG Historische Stadtkerne Brandenburg."
+    },
+    {
+      "id": "de-bad-belzig",
+      "name": "Bad Belzig",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bad-belzig",
+      "source_file": "seo-pages/places/germany/bad-belzig.js",
+      "coordinates": {
+        "lat": 52.1369,
+        "lon": 12.587
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Belzig",
+        "de": "Bad Belzig",
+        "en": "Bad Belzig",
+        "es": "Bad Belzig",
+        "fr": "Bad Belzig",
+        "it": "Bad Belzig",
+        "nl": "Bad Belzig"
+      },
+      "aliases": [
+        "Bad Belzig",
+        "Belzig",
+        "Bad Belzig, Brandenburg",
+        "Bad Belzig, Germany"
+      ],
+      "sources": [
+        "https://www.belzig.com/sehen-entdecken/229-burg-eisenhardt.html",
+        "https://www.hoher-flaeming-naturpark.de/themen/ausflugsziele-erlebnisse/bad-belzig-mit-burg-eisenhardt/",
+        "https://www.berlin.de/tourismus/brandenburg/1175303-1098592-bad-belzig-und-burg-eisenhardt.html",
+        "https://commons.wikimedia.org/wiki/File:Bad_Belzig_asv2022-07_img17_Burg_Eisenhardt.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Bad Belzig v okrese Potsdam-Mittelmark, Braniborsko, jihozápadně od Berlína a v centru Naturpark Hoher Fläming. Charakteristická dominanta Burg Eisenhardt; 24 m vysoký Bergfried/Butterturm s výhledem, místní muzeum v Torhaus, historické centrum a Stadtkirche St. Marien. Bad Belzig je Thermalsoleheilbad a výchozí bod pěších a cyklistických tras. Reprezentativní bod historického centra/hraďní oblasti 52.1369,12.5870; mapa zoom 16. Hero foto Burg Eisenhardt, Bad Belzig asv2022-07 img17; autor A.Savin, Wikimedia Commons, Free Art License (Licence Art Libre). Ověřeno přes oficiální městský portál belzig.com, Naturpark Hoher Fläming a Berlin.de tourism."
     }
   ],
   "version": 1531
