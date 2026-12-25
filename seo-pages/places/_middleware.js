@@ -20,7 +20,23 @@ export async function onRequest(context){
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
  const sections=[];
  const localSections=[];
- if(!hasLocalLandmarks){const landmarkSection=await localLandmarkDiscoveryHtml(lang,destination.id);if(landmarkSection)localSections.push(landmarkSection);}
+ if(!hasLocalLandmarks){
+  let landmarkSection=await localLandmarkDiscoveryHtml(lang,destination.id);
+  if(destination.discovery_scope==="local_cluster"&&destination.local_discovery_mode==="nearest_eight"){
+   const parent=registry.destinations.find(item=>item.id===destination.parent_id&&item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&item.route&&item.supported_languages.includes(lang));
+   const peers=registry.destinations.filter(item=>item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&item.discovery_scope==="local_cluster"&&item.local_discovery_mode==="nearest_eight"&&item.id!==destination.id&&item.parent_id===destination.parent_id&&item.local_discovery_group===destination.local_discovery_group&&item.route&&item.supported_languages.includes(lang));
+   const radians=value=>value*Math.PI/180;
+   const distance=(a,b)=>{const dLat=radians(b.lat-a.lat),dLon=radians(b.lon-a.lon),h=Math.sin(dLat/2)**2+Math.cos(radians(a.lat))*Math.cos(radians(b.lat))*Math.sin(dLon/2)**2;return 6371*2*Math.atan2(Math.sqrt(h),Math.sqrt(1-h));};
+   const nearest=peers.sort((a,b)=>distance(destination.coordinates,a.coordinates)-distance(destination.coordinates,b.coordinates)||a.id.localeCompare(b.id)).slice(0,8);
+   if(!landmarkSection||nearest.some(item=>!landmarkSection.includes('/'+lang+item.route))){
+    const labels={cs:{title:"Další místa v okolí",parent:"Zpět na město",item:"Místní památka"},de:{title:"Weitere Orte in der Nähe",parent:"Zurück zur Stadt",item:"Sehenswürdigkeit"},en:{title:"Nearby places",parent:"Back to the city",item:"Local landmark"},es:{title:"Otros lugares cercanos",parent:"Volver a la ciudad",item:"Monumento local"},fr:{title:"Autres lieux à proximité",parent:"Retour à la ville",item:"Monument local"},it:{title:"Altri luoghi nelle vicinanze",parent:"Torna alla città",item:"Monumento locale"},nl:{title:"Andere plaatsen in de buurt",parent:"Terug naar de stad",item:"Lokale bezienswaardigheid"}};
+    const copy=labels[lang]||labels.en;
+    const link=item=>'<a class="destination-local-landmark-card" href="/'+lang+item.route+'"><strong>'+String(item.localized_names?.[lang]||item.name).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))+'</strong><span>'+copy.item+'</span></a>';
+    landmarkSection='<section id="destination-local-landmarks" class="destination-local-cluster"><h2>'+copy.title+'</h2><nav aria-label="'+copy.title+'">'+(parent?link(parent):'')+nearest.map(link).join('')+'</nav></section>';
+   }
+  }
+  if(landmarkSection)localSections.push(landmarkSection);
+ }
  if(!hasLocalCluster){const areaSection=localClusterDiscoveryHtml(lang,destination.id);if(areaSection)localSections.push(areaSection);}
  if(localSections.length){
   const globalSectionIndex=html.search(/<section\b[^>]*\bid="destination-discovery"/);
