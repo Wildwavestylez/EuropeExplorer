@@ -21,7 +21,7 @@ test("Albertina has seven complete localized SSR pages",async()=>{
 });
 test("Albertina uses only the Vienna landmark peer graph",()=>{
  assert.equal(shard.destination_id,"at-albertina");
- for(const lang of locales){const peers=shard.locales[lang];assert.equal(peers.length,6,lang+" six available Vienna landmark peers");assert.ok(peers.every(p=>p.id!=="at-albertina"&&p.route.startsWith("/places/austria/")),lang+" same-city peer routes");assert.equal(new Set(peers.map(p=>p.id)).size,peers.length,lang+" no duplicates");assert.deepEqual(peers.map(p=>p.distance_km),[...peers.map(p=>p.distance_km)].sort((a,b)=>a-b),lang+" nearest-first");}
+ for(const lang of locales){const peers=shard.locales[lang];assert.equal(peers.length,8,lang+" eight generated Vienna landmark peers");assert.ok(peers.every(p=>p.id!=="at-albertina"&&p.route.startsWith("/places/austria/")),lang+" same-city peer routes");assert.equal(new Set(peers.map(p=>p.id)).size,peers.length,lang+" no duplicates");assert.deepEqual(peers.map(p=>p.distance_km),[...peers.map(p=>p.distance_km)].sort((a,b)=>a-b),lang+" nearest-first");}
 });
 test("Albertina is in all seven sitemap locales",()=>{
  const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");for(const lang of locales)assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+route),lang+" sitemap");
