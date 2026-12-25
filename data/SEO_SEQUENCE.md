@@ -2182,7 +2182,7 @@ První společně potvrzené destinace v pořadí výroby:
 2170. Salzwedel – Kreisstadt Altmarkkreis Salzwedel, historické město s hrázděným centrem, věžemi, tradičním pečivem Baumkuchen a krajinou severní Altmark — HOTOVO
 2171. Gardelegen – významné město Altmarkkreis Salzwedel s historickým centrem, městskými branami a venkovskou krajinou severního Saska-Anhaltska — HOTOVO
 2172. Köthen (Anhalt) – Kreisstadt Landkreis Anhalt-Bitterfeld, historické rezidenční město spojené s Johannem Sebastianem Bachem, zámkem a kulturní tradicí Anhaltska — HOTOVO
-2173. Bitterfeld-Wolfen – významné město Landkreis Anhalt-Bitterfeld s průmyslovou historií, muzei, přeměněnou jezerní krajinou a Goitzsche
+2173. Bitterfeld-Wolfen – významné město Landkreis Anhalt-Bitterfeld s průmyslovou historií, muzei, přeměněnou jezerní krajinou a Goitzsche — HOTOVO
 2174. Haldensleben – Kreisstadt Landkreis Börde, historické město s hradem Hundisburg, starým centrem a polohou mezi Magdeburgem a Altmarkem
 2175. Oschersleben (Bode) – významné město Landkreis Börde s historickým centrem, zemědělskou tradicí a známým motoristickým okruhem
 2176. Burg bei Magdeburg – Kreisstadt Landkreis Jerichower Land, historické město s věžemi, kostely, starým centrem a polohou u kanálu Elbe-Havel
