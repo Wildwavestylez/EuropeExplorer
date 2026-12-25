@@ -1,7 +1,7 @@
 {
-  "registry_version": 1561,
+  "registry_version": 1562,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-25T20:10:00+01:00",
+  "updated_at": "2026-12-25T20:26:00+01:00",
   "supported_languages": [
     "cs",
     "de",
@@ -82456,6 +82456,54 @@
         "https://commons.wikimedia.org/wiki/File:Luftaufnahme_Brandenburger_Dom_mit_Klausur_und_Havel.jpg"
       ],
       "editorial_notes": "Samostatné město (kreisfreie Stadt) na Havole západně od Berlína. Historické městské celky Altstadt a Neustadt se spojily roku 1715; dómský ostrov má více než tisíciletou historii a biskupství zde bylo založeno roku 948, první východně od Labe. Město má přibližně pětinu území tvořenou vodou. Mapový bod historického centra: 52.4155,12.5668 zoom 16. Hero fotografie Luftaufnahme Brandenburger Dom mit Klausur und Havel, Tilemachos Manos, CC BY-SA 4.0. Zdroje: Stadt Brandenburg an der Havel, Erlebnis Brandenburg, Wikimedia Commons."
+    },
+    {
+      "id": "de-cottbus",
+      "name": "Cottbus",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/cottbus",
+      "source_file": "seo-pages/places/germany/cottbus.js",
+      "coordinates": {
+        "lat": 51.7565,
+        "lon": 14.3329
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cottbus",
+        "de": "Cottbus",
+        "en": "Cottbus",
+        "es": "Cottbus",
+        "fr": "Cottbus",
+        "it": "Cottbus",
+        "nl": "Cottbus"
+      },
+      "aliases": [
+        "Chóśebuz",
+        "Cottbus, Brandenburg",
+        "Cottbus, Germany"
+      ],
+      "sources": [
+        "https://cottbus.de/kultur-und-tourismus/museen-galerien/fuerst-pueckler-museum-park-und-schloss-branitz/",
+        "https://cottbus-tourismus.de/de/winter/cottbus-entdecken/museen-galerien-kultur/artikel-spremberger-turm-cottbus.html",
+        "https://commons.wikimedia.org/wiki/File:Cottbus_-_Blick_von_dem_Spremberger_Turm_-_0034.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace Cottbus/Chóśebuz v Dolní Lužici, centrum lužickosrbské kultury. Historické centrum s cihlovými kostely a Spremberger Turm, původně součást jižní městské brány; věž je 31 m vysoká, cimbuří dle Schinkelových plánů 1823–25. Branitzer Park a zámek souvisí s Hermannem Fürstem von Pückler-Muskau (1785–1871), který od 1845 vytvářel krajinářský park s jezery, modelovanými terénními prvky a zemními pyramidami; zahrada je významným dílem evropského krajinářství. Město má lužickosrbský název Chóśebuz a zachovává jazykové a kulturní tradice. Reprezentativní bod historického centra: 51.7565,14.3329, mapový výřez zoom 16. Hero fotografie: Cottbus - Blick von dem Spremberger Turm - 0034.jpg, Stefan Fussan, Wikimedia Commons, CC BY-SA 3.0; pohled na historické střechy a věž zámku. Sources: Cottbus Stadt official Branitz Park; Cottbus tourism official Spremberger Turm; Wikimedia Commons image file."
     }
   ],
   "version": 1532
