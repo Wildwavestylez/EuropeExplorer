@@ -1,5 +1,5 @@
 {
-  "registry_version": 1529,
+  "registry_version": 1530,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -79469,7 +79469,55 @@
         "https://commons.wikimedia.org/wiki/File:Weimar_Marktplatz_mit_Rathaus.jpg"
       ],
       "editorial_notes": "Samostatná historická a kulturní městská destinace v Durynsku. Mapový bod 50.9795,11.3290 vychází z existující landing page a centra na Marktplatz. Město je spojeno s Goethe a Schillerem, německou klasikou, Bauhausem a UNESCO památkami; má vlastní sedmijazyčnou landing page."
+    },
+    {
+      "id": "de-eberswalde",
+      "name": "Eberswalde",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/eberswalde",
+      "source_file": "seo-pages/places/germany/eberswalde.js",
+      "coordinates": {
+        "lat": 52.8347,
+        "lon": 13.8195
+      },
+      "parent_id": "de-brandenburg",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eberswalde",
+        "de": "Eberswalde",
+        "en": "Eberswalde",
+        "es": "Eberswalde",
+        "fr": "Eberswalde",
+        "it": "Eberswalde",
+        "nl": "Eberswalde"
+      },
+      "aliases": [
+        "Eberswalde Brandenburg",
+        "Eberswalde Germany",
+        "Eberswalde Barnim"
+      ],
+      "sources": [
+        "https://www.eberswalde.de/",
+        "https://www.hnee.de/",
+        "https://commons.wikimedia.org/wiki/File:Paul-Wunderlich-Haus_Eberswalde.jpg"
+      ],
+      "editorial_notes": "Město v Braniborsku severovýchodně od Berlína, spojené s lesnictvím a Finowským kanálem. Lesnické vzdělávání zde začalo roku 1830. Paul-Wunderlich-Haus je současná architektonická dominanta; centrum 52.8347,13.8195 zoom 17. Hero photo Paul-Wunderlich-Haus Eberswalde; Wikimedia Commons attribution/license to verify on source page."
     }
   ],
-  "version": 1527
+  "version": 1528
 }
