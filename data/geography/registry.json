@@ -1,5 +1,5 @@
 {
-  "registry_version": 1542,
+  "registry_version": 1543,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81081,6 +81081,52 @@
         "Pottenstein, Landkreis Bayreuth"
       ],
       "editorial_notes": "Historisches Felsenstädtchen in der Fränkischen Schweiz, unterhalb der Burg Pottenstein; distinct from the separate Burg Pottenstein landmark page. Features historic centre, castle, Teufelshöhle and karst landscape."
+    },
+    {
+      "id": "de-goessweinstein",
+      "name": "Gößweinstein",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/goessweinstein",
+      "source_file": "seo-pages/places/germany/goessweinstein.js",
+      "coordinates": {
+        "lat": 49.7694,
+        "lon": 11.3377
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gößweinstein",
+        "de": "Gößweinstein",
+        "en": "Gößweinstein",
+        "es": "Gößweinstein",
+        "fr": "Gößweinstein",
+        "it": "Gößweinstein",
+        "nl": "Gößweinstein"
+      },
+      "aliases": [
+        "Goessweinstein",
+        "Gößweinstein in der Fränkischen Schweiz"
+      ],
+      "sources": [
+        "https://www.goessweinstein.de/",
+        "https://www.kulturerlebnis-fraenkische-schweiz.de/assets/pdf/Kultur/Basilika%20und%20Wallfahrtsmuseum%20G%C3%B6%C3%9Fweinstein.pdf"
+      ],
+      "editorial_notes": "Wallfahrtsort in der Fränkischen Schweiz mit barocker Dreifaltigkeitsbasilika (1730–1739 nach Plänen Balthasar Neumanns), mittelalterlicher Burg und charakteristischer Kalksteinlandschaft. Hero photo: Rainerhaufe, Basilika und Burg-Gößweinstein.jpg, CC BY-SA 4.0, Wikimedia Commons."
     }
   ],
   "version": 1528
