@@ -1,4 +1,4 @@
-export default {
+const PAGE = {
   id: "de-magdeburg",
   slug: "magdeburg",
   country: "Germany",
@@ -90,3 +90,19 @@ export default {
     "https://commons.wikimedia.org/wiki/Special:FilePath/Gr%C3%BCne%20Zitadelle%20Magdeburg.jpg"
   ]
 };
+
+export default PAGE;
+
+const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+export async function onRequestGet({ request, params = {} }) {
+  const lang = ['cs','de','en','es','fr','it','nl'].includes(params.lang)
+    ? params.lang
+    : (new URL(request.url).pathname.match(/^\\/([a-z]{2})\\//)?.[1] || 'en');
+  const content = PAGE.languages[lang] || PAGE.languages.en;
+  const path = '/places/germany/magdeburg';
+  const canonical = 'https://europe-explorer.org/' + lang + path;
+  const mapUrl = '/?view=map&country=DE&lang=' + lang + '&lat=' + PAGE.coordinates[0] + '&lon=' + PAGE.coordinates[1] + '&zoom=16';
+  const languageLinks = ['cs','de','en','es','fr','it','nl'].map(code => '<a href="/' + code + path + '" hreflang="' + code + '">' + code.toUpperCase() + '</a>').join(' · ');
+  const html = '<!doctype html><html lang="' + lang + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + escapeHtml(content.title) + ' | Europe Explorer</title><meta name="description" content="' + escapeHtml(content.lead) + '"><link rel="canonical" href="' + canonical + '">' + ['cs','de','en','es','fr','it','nl'].map(code => '<link rel="alternate" hreflang="' + code + '" href="https://europe-explorer.org/' + code + path + '">').join('') + '<style>body{margin:0;background:#101c2b;color:#e9edf0;font:17px/1.7 system-ui,sans-serif}.shell{max-width:1180px;margin:auto;padding:24px}.brand,a{color:#f2a65a}.hero,.story{padding:30px 0;border-bottom:1px solid #34495b}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.hero img{width:100%;height:auto;border-radius:12px}.lead{font-size:1.2em}.cta{display:inline-block;padding:12px 20px;border:1px solid #f2a65a;border-radius:8px;text-decoration:none}.languages{margin:18px 0}@media(max-width:700px){.hero-grid{grid-template-columns:1fr}}</style></head><body><div class="shell"><header><a href="/">EUROPE EXPLORER</a><nav class="languages" aria-label="Languages">' + languageLinks + '</nav></header><main><section class="hero"><div class="hero-grid"><div><h1>Magdeburg</h1><p class="lead">' + escapeHtml(content.lead) + '</p><p>' + escapeHtml(content.support) + '</p><a class="cta" href="' + mapUrl + '">' + escapeHtml(content.cta) + ' ↗</a></div><figure><img src="' + escapeHtml(PAGE.image) + '" alt="' + escapeHtml(content.imageAlt) + '" loading="eager"><figcaption>Magdeburg Cathedral</figcaption></figure></div></section><section class="story"><h2>' + escapeHtml(content.storyTitle) + '</h2><p>' + escapeHtml(content.story) + '</p><p><strong>' + escapeHtml(content.factLabel) + '</strong> ' + escapeHtml(content.fact) + '</p></section></main><footer>EUROPE EXPLORER · <a href="/">Discover more</a></footer></div></body></html>';
+  return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800' } });
+}
