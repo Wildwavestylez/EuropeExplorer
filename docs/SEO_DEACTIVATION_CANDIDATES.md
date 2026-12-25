@@ -152,3 +152,5 @@ Pracovní seznam míst, u kterých zvažujeme deaktivaci samostatné SEO landing
 - Schlosspark Laxenburg
 - Hrad Liechtenstein
 - Perchtoldsdorf
+- Seegrotte Hinterbrühl
+- Klášter Heiligenkreuz
