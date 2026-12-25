@@ -97,7 +97,7 @@ const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&
 export async function onRequestGet({ request, params = {} }) {
   const lang = ['cs','de','en','es','fr','it','nl'].includes(params.lang)
     ? params.lang
-    : (new URL(request.url).pathname.match(/^\\/([a-z]{2})\\//)?.[1] || 'en');
+    : (new URL(request.url).pathname.split('/')[1] || 'en');
   const content = PAGE.languages[lang] || PAGE.languages.en;
   const path = '/places/germany/magdeburg';
   const canonical = 'https://europe-explorer.org/' + lang + path;
