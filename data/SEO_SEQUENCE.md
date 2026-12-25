@@ -2205,7 +2205,7 @@ První společně potvrzené destinace v pořadí výroby:
 2193. Halle (Saale) – samostatné město (kreisfreie Stadt) s historickým centrem, univerzitou, Händelovým dědictvím, muzei a významnou kulturní i průmyslovou tradicí — HOTOVO
 2194. Magdeburg – samostatné město (kreisfreie Stadt) a hlavní město Sachsen-Anhalt, historická metropole na Labi s dómem, kláštery, Hundertwasserovou Zelenou citadelou a moderní architekturou — HOTOVO
 
-2195. Land Brandenburg – severovýchodní spolková země s Berlínem uprostřed, historickými městy, jezery, lesy, řekami, Spreewaldem a kulturním dědictvím Pruska
+2195. Land Brandenburg – severovýchodní spolková země s Berlínem uprostřed, historickými městy, jezery, lesy, řekami, Spreewaldem a kulturním dědictvím Pruska — HOTOVO
 2196. Eberswalde – Kreisstadt Landkreis Barnim, historické město s lesnickou univerzitou, kanálem Finow, muzei a okolní jezerní i lesní krajinou — HOTOVO
 2197. Bernau bei Berlin – významné město Landkreis Barnim s dochovaným středověkým opevněním, historickým centrem a polohou na okraji Berlína — HOTOVO
 2198. Lübben (Spreewald) – Kreisstadt Landkreis Dahme-Spreewald, historické město v biosférické rezervaci Spreewald s vodními kanály, tradičními čluny a lužickou kulturou — HOTOVO
