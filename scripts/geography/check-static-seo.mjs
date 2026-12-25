@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
 const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
-import { resolveStaticSeoTargets, LOCALES } from './static-seo-targets.mjs'
+import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, LOCALES } from './static-seo-targets.mjs'
 
 const ROOT = process.cwd()
 const DIST = path.join(ROOT, 'dist')
@@ -37,6 +37,7 @@ for (const destination of targets) {
     const file = path.join(DIST, lang, destination.route.slice(1), 'index.html')
     if (!fs.existsSync(file)) throw new Error('Static HTML missing: ' + pathname)
     const html = fs.readFileSync(file, 'utf8')
+    if (normalizeRegionalGuideLinks(html, regionRegistry, lang) !== html) throw new Error('Legacy regional slug link remains in static HTML: ' + pathname)
     const canonical = ORIGIN + pathname
     if (!html.includes('<title>') || !html.includes('name="description"') || !html.includes('rel="canonical"') || !html.includes(canonical)) {
       throw new Error('SEO title/description/canonical missing or wrong: ' + pathname)
