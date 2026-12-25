@@ -2237,7 +2237,7 @@ První společně potvrzené destinace v pořadí výroby:
 2224. Brandenburg an der Havel – samostatné město (kreisfreie Stadt) s historickými ostrovními centry, dómem, kostely a vodní krajinou Havoly — HOTOVO
 2225. Cottbus – samostatné město (kreisfreie Stadt) v Dolní Lužici, kulturní centrum s Branitzským parkem, divadlem a lužickosrbským dědictvím — HOTOVO
 2226. Frankfurt (Oder) – samostatné město (kreisfreie Stadt) na Odře s historickým centrem, univerzitní tradicí a přeshraničním spojením s polským Słubice — HOTOVO
-2227. Potsdam – samostatné město (kreisfreie Stadt) a hlavní město Braniborska, kulturní metropole s paláci a parky UNESCO, Sanssouci, historickými čtvrtěmi a jezery
+2227. Potsdam – samostatné město (kreisfreie Stadt) a hlavní město Braniborska, kulturní metropole s paláci a parky UNESCO, Sanssouci, historickými čtvrtěmi a jezery — HOTOVO
 
 2228. Berlin – samostatné město a spolková země (Stadtstaat), hlavní město Německa s historickými památkami, muzei, kulturními čtvrtěmi, moderní architekturou a významnou evropskou historií
 
