@@ -1,5 +1,5 @@
 {
-  "registry_version": 1546,
+  "registry_version": 1547,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-25",
   "supported_languages": [
@@ -81280,6 +81280,63 @@
         "author": "A.Savin",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "id": "de-falkensee",
+      "name": "Falkensee",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/falkensee",
+      "source_file": "seo-pages/places/germany/falkensee.js",
+      "coordinates": {
+        "lat": 52.5609,
+        "lon": 13.0927
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Falkensee",
+        "de": "Falkensee",
+        "en": "Falkensee",
+        "es": "Falkensee",
+        "fr": "Falkensee",
+        "it": "Falkensee",
+        "nl": "Falkensee"
+      },
+      "aliases": [
+        "Falkensee",
+        "Falkensee, Brandenburg",
+        "Falkensee, Havelland"
+      ],
+      "official_sources": [
+        "https://www.visithavelland.de/falkensee",
+        "https://www.falkensee.de/seite/18934/stadtspaziergang.html",
+        "https://www.falkensee.de/verzeichnis/objekt.php?mandat=65532",
+        "https://www.geschichte-falkensee.de/en/",
+        "https://commons.wikimedia.org/wiki/File:Neuer_See_Falkensee.jpg"
+      ],
+      "editorial_notes": "Stadt im östlichen Havelland unmittelbar westlich von Berlin, gegründet am 1. April 1923 durch Zusammenschluss von Falkenhagen und Seegefeld; Seegefeld 1265 und Falkenhagen 1336 erstmals erwähnt. Geschichtspark erinnert an das Außenlager des KZ Sachsenhausen im Zweiten Weltkrieg. Neuer See, Parks und Gartenstadtquartiere prägen die grüne Stadtseite. Museum und Galerie verbinden Naturgeschichte, Archäologie und Ortsgeschichte mit Gertrud Kolmar. Repräsentativer Map-Punkt Rathaus/Ortszentrum 52.5609,13.0927, Zoom 16. Hero-Foto Neuer See Falkensee.jpg, Dreizung, Wikimedia Commons, CC BY-SA 4.0. Quellen: Visit Havelland, Stadt Falkensee, Geschichte Falkensee, Wikimedia Commons.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Neuer_See_Falkensee.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Neuer_See_Falkensee.jpg",
+        "author": "Dreizung",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
     {
