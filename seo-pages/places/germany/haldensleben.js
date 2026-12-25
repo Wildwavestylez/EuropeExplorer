@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-// Map focus: Alter Markt and St Nicholas Church in Potsdam’s historic centre.
+// Map focus: historic centre of Haldensleben, near the old town and Stendal Gate.
 // Seven localized editorial versions, a verified landmark photo, and global nearest-eight discovery.
 
 const SITE = 'https://europe-explorer.org'
@@ -191,7 +191,7 @@ export async function onRequestGet({ params }) {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: t.country, item: SITE + '/' + lang + COUNTRY_PATH },
         { '@type': 'ListItem', position: 2, name: t.region, item: SITE + '/' + lang + REGION_PATH },
-        { '@type': 'ListItem', position: 3, name: 'Potsdam', item: canonical }
+        { '@type': 'ListItem', position: 3, name: 'Haldensleben', item: canonical }
       ]
     }
   ]
