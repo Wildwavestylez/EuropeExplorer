@@ -25,7 +25,7 @@ export function localClusterDiscoveryHtml(lang,id){
   if(!parent)return "";
   items=[parent,...members.filter(d=>d.parent_id===parent.id&&d.id!==current.id&&d.supported_languages.includes(lang))];
  }
- items=items.filter(d=>d.id!==current.id&&d.supported_languages.includes(lang));
+ items=items.filter(d=>d.supported_languages.includes(lang));
  if(!items.length)return "";
  const cards=items.map(d=>{
   const photo=localLandmarkPhoto(d.id);
