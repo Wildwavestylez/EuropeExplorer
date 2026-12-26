@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import route from '../../seo-pages/places/germany/sangerhausen.js'
+import { onRequestGet } from '../../seo-pages/places/germany/sangerhausen.js'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const destination = registry.destinations.find(item => item.id === 'de-sangerhausen')
@@ -19,7 +19,7 @@ test('Sangerhausen is registered as a complete seven-language global city destin
 
 test('Sangerhausen SSR page renders the city-specific content and map link in every locale', async () => {
   for (const lang of destination.supported_languages) {
-    const response = await route.onRequestGet({ params: { lang } })
+    const response = await onRequestGet({ params: { lang } })
     assert.equal(response.status, 200, lang)
     const html = await response.text()
     assert.ok(html.includes('<h1>Sangerhausen</h1>'), lang + ' H1')
