@@ -1,0 +1,42 @@
+{
+  "cell_id": "144-191",
+  "bounds": {
+    "minLat": 54,
+    "maxLat": 55,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "de-bad-doberan",
+      "name": "Bad Doberan",
+      "route": "/places/germany/bad-doberan",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.1075,
+        "lon": 11.9095
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Doberan",
+        "de": "Bad Doberan",
+        "en": "Bad Doberan",
+        "es": "Bad Doberan",
+        "fr": "Bad Doberan",
+        "it": "Bad Doberan",
+        "nl": "Bad Doberan"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
