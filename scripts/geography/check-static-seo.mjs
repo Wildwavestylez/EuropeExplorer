@@ -76,7 +76,7 @@ for (const destination of targets) {
     const internalLinks = [...html.matchAll(/href=["'](\/[^"'#?]+)["']/g)].map(match => match[1])
     for (const href of internalLinks) {
       if (!href.startsWith('/' + lang + '/places/')) continue
-      const route = href.slice(lang.length + 1)
+      const route = href.slice(lang.length + 1).replace(/\/$/, '')
       if (!pageRoutes.has(route)) throw new Error('Broken internal destination link in ' + pathname + ': ' + href)
     }
     checked++
