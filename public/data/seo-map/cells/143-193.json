@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-neubrandenburg",
+      "name": "Neubrandenburg",
+      "localized_names": {
+        "cs": "Neubrandenburg",
+        "de": "Neubrandenburg",
+        "en": "Neubrandenburg",
+        "es": "Neubrandenburg",
+        "fr": "Neubrandenburg",
+        "it": "Neubrandenburg",
+        "nl": "Neubrandenburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.5569,
+        "lon": 13.2606
+      },
+      "route": "/places/germany/neubrandenburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-prenzlau",
       "name": "Prenzlau",
       "localized_names": {
