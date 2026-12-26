@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-merate",
+      "name": "Merate",
+      "route": "/places/italy/merate",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.6984,
+        "lon": 9.4212
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Merate",
+        "de": "Merate",
+        "en": "Merate",
+        "es": "Merate",
+        "fr": "Merate",
+        "it": "Merate",
+        "nl": "Merate"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-treviglio",
       "name": "Treviglio",
       "route": "/places/italy/treviglio",

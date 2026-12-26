@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-merate",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardie",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 30
+      },
+      {
+        "id": "it-crema",
+        "name": "Crema",
+        "route": "/places/italy/crema",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "de": [
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardei",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 30
+      },
+      {
+        "id": "it-crema",
+        "name": "Crema",
+        "route": "/places/italy/crema",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "en": [
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardy",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 30
+      },
+      {
+        "id": "it-crema",
+        "name": "Crema",
+        "route": "/places/italy/crema",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "es": [
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bérgamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardía",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 30
+      },
+      {
+        "id": "it-crema",
+        "name": "Crema",
+        "route": "/places/italy/crema",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergame",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-como",
+        "name": "Côme",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardie",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 30
+      },
+      {
+        "id": "it-crema",
+        "name": "Crema",
+        "route": "/places/italy/crema",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "it": [
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardia",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 30
+      },
+      {
+        "id": "it-crema",
+        "name": "Crema",
+        "route": "/places/italy/crema",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardije",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 30
+      },
+      {
+        "id": "it-crema",
+        "name": "Crema",
+        "route": "/places/italy/crema",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 50
+      }
+    ]
+  }
+}

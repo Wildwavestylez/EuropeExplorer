@@ -1,5 +1,5 @@
 {
-  "registry_version": 1623,
+  "registry_version": 1624,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86605,6 +86605,58 @@
         "https://lakecomotourism.it/what-to-see/what-to-see-in-lecco/"
       ],
       "editorial_notes": "Město na východním rameni jezera Como, pod Resegone; literární vazba na Alessandro Manzoni a I Promessi Sposi (Pescarenico, Olate, Acquate), Villa Manzoni a muzeum, bazilika San Nicolò s vysokou zvonicí, Torre Viscontea, Ponte Azzone Visconti, průmyslová historie železa a strojírenství, Piani d’Erna a horské trasy. Hero photo Panorama con il Resegone.jpg, ACorana, Wikimedia Commons CC BY-SA 4.0. Editorial source Lecco Tourism and Italia.it."
+    },
+    {
+      "id": "it-merate",
+      "name": "Merate",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/merate",
+      "source_file": "seo-pages/places/italy/merate.js",
+      "coordinates": {
+        "lat": 45.6984,
+        "lon": 9.4212
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Merate",
+        "de": "Merate",
+        "en": "Merate",
+        "es": "Merate",
+        "fr": "Merate",
+        "it": "Merate",
+        "nl": "Merate"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Merate%2C%20chiesa%20di%20Sant%27Ambrogio%2001.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Merate,_chiesa_di_Sant%27Ambrogio_01.jpg",
+        "author": "Syrio",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5184,
+        "height": 3888
+      },
+      "sources": [
+        "https://www.comune.merate.lc.it/",
+        "https://www.brera.inaf.it/",
+        "https://www.in-lombardia.it/"
+      ],
+      "editorial_notes": "Merate is a Brianza town between Milan and Lecco. Its historic centre is marked by the church of Sant’Ambrogio, while Villa Confalonieri recalls the area’s aristocratic and cultural heritage. The town is also associated with astronomy: the Brera Astronomical Observatory has a research site in Merate, with a long tradition of scientific work and radio astronomy. Around the centre, streets and squares retain the scale of a regional market town, while the surrounding Brianza landscape offers green routes and links towards the Adda valley and Lake Como. Merate’s character combines a compact historic core, science, local industry and the wider cultural geography of Lombardy. Hero photo: Merate, chiesa di Sant'Ambrogio 01.jpg by Syrio, Wikimedia Commons CC BY-SA 4.0."
     }
   ],
   "version": 1589
