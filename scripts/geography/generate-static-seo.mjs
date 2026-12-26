@@ -241,7 +241,7 @@ for (const destination of TARGETS) {
 for (const [cacheKey, entry] of Object.entries(previousCache.entries || {})) {
   if (cacheEntries[cacheKey]) continue
   const cachedPath = path.join(CACHE_ROOT, entry.path)
-  const publicPath = path.join(PUBLIC, entry.path.replace(/^pages\\//, ''))
+  const publicPath = path.join(PUBLIC, entry.path.replace(/^pages\//, ''))
   fs.rmSync(cachedPath, { force: true })
   fs.rmSync(publicPath, { force: true })
 }
