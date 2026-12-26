@@ -54,6 +54,23 @@ function isReusablePhoto(photo){
  }catch{return false;}
 }
 
+const addIndex=process.argv.indexOf("--add");
+if(addIndex!==-1){
+ const destinationId=process.argv[addIndex+1];
+ if(!destinationId||process.argv.length!==addIndex+2)throw new Error("Usage: node scripts/geography/generate-destination-photos.mjs --add <destination-id>");
+ const current=fs.existsSync(OUTPUT_PATH)?JSON.parse(fs.readFileSync(OUTPUT_PATH,"utf8")):{photos:{}};
+ const destination=(registry.destinations||[]).find(item=>item.id===destinationId);
+ if(!destination||destination.record_status!=="active"||!["source_implemented","published"].includes(destination.publication_status)||!destination.source_file)throw new Error("Incremental photo destination must be active and published: "+destinationId);
+ const sourcePath=path.resolve(ROOT,destination.source_file);
+ if(!sourcePath.startsWith(ROOT+path.sep)||!fs.existsSync(sourcePath))throw new Error("Missing page source for photo update: "+destinationId);
+ const photo=photoObject(fs.readFileSync(sourcePath,"utf8"),sourcePath);
+ current.photos=current.photos||{};
+ if(isReusablePhoto(photo))current.photos[destinationId]=photo;
+ else delete current.photos[destinationId];
+ fs.writeFileSync(OUTPUT_PATH,JSON.stringify(current,null,2)+"\\n");
+ console.log("Incremental destination photo index updated: "+destinationId);
+ process.exit(0);
+}
 for(const destination of registry.destinations||[]){
  if(destination.record_status!=="active"||!["source_implemented","published"].includes(destination.publication_status)||!destination.source_file)continue;
  const sourcePath=path.resolve(ROOT,destination.source_file);
