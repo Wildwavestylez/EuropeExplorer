@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-ratzeburg",
+      "name": "Ratzeburg",
+      "route": "/places/germany/ratzeburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.70244,
+        "lon": 10.75322
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ratzeburg",
+        "de": "Ratzeburg",
+        "en": "Ratzeburg",
+        "es": "Ratzeburg",
+        "fr": "Ratzeburg",
+        "it": "Ratzeburg",
+        "nl": "Ratzeburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-winsen-luhe",
       "name": "Winsen (Luhe)",
       "route": "/places/germany/winsen-luhe",
