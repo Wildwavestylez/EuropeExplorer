@@ -2250,7 +2250,7 @@ První společně potvrzené destinace v pořadí výroby:
 2235. Grevesmühlen – významné město Landkreis Nordwestmecklenburg s historickým centrem, regionální tradicí a polohou mezi Wismarem a Lübeckem — HOTOVO
 2236. Güstrow – Kreisstadt Landkreis Rostock, historické rezidenční město s renesančním zámkem, dómem, muzei a kulturním dědictvím — HOTOVO
 2237. Bad Doberan – významné město Landkreis Rostock s cisterciáckým klášterem, gotickým dómem, lázeňskou tradicí a blízkostí Baltského moře — HOTOVO
-2238. Greifswald – Kreisstadt Landkreis Vorpommern-Greifswald, hanzovní a univerzitní město s historickým centrem, přístavem a kulturní tradicí Předního Pomořanska
+2238. Greifswald – Kreisstadt Landkreis Vorpommern-Greifswald, hanzovní a univerzitní město s historickým centrem, přístavem a kulturní tradicí Předního Pomořanska — HOTOVO
 2239. Anklam – významné město Landkreis Vorpommern-Greifswald s historickým centrem, muzei, říčním přístavem a polohou u řeky Peene
 2240. Stralsund – Kreisstadt Landkreis Vorpommern-Rügen, hanzovní město UNESCO s cihlovou gotikou, historickým přístavem, oceánáriem a branou na ostrov Rügen
 2241. Bergen auf Rügen – významné město Landkreis Vorpommern-Rügen v centru ostrova Rügen s historickým kostelem, městským centrem a přístupem k pobřežní krajině
