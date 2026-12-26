@@ -2192,7 +2192,7 @@ První společně potvrzené destinace v pořadí výroby:
 2180. Bernburg (Saale) – Kreisstadt Salzlandkreis, historické město na Saale s renesančním zámkem, starým centrem a kulturními památkami Anhaltska — HOTOVO
 2181. Aschersleben – významné město Salzlandkreis, jedno z nejstarších měst regionu s dochovaným opevněním, historickým centrem a městskou tradicí — HOTOVO
 2182. Lutherstadt Wittenberg – Kreisstadt Landkreis Wittenberg, město Martina Luthera a reformace s památkami UNESCO, zámeckým kostelem a historickým centrem — HOTOVO
-2183. Gräfenhainichen – významné město Landkreis Wittenberg s historickým centrem, regionální tradicí a blízkostí krajiny bývalé těžby i jezera Gremmin
+2183. Gräfenhainichen – významné město Landkreis Wittenberg s historickým centrem, regionální tradicí a blízkostí krajiny bývalé těžby i jezera Gremmin — HOTOVO
 2184. Sangerhausen – Kreisstadt Landkreis Mansfeld-Südharz, historické město s růžovou zahradou Europa-Rosarium, muzei a tradicí jižního Harzu
 2185. Lutherstadt Eisleben – významné město Landkreis Mansfeld-Südharz, rodiště a místo úmrtí Martina Luthera s památkami UNESCO a hornickou historií
 2186. Merseburg – Kreisstadt Saalekreis, historické město na Saale s dómem, zámkem, muzei a významným dědictvím středověkého arcibiskupství
