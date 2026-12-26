@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-lutherstadt-wittenberg",
+      "name": "Lutherstadt Wittenberg",
+      "route": "/places/germany/lutherstadt-wittenberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.8666,
+        "lon": 12.6391
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lutherstadt Wittenberg",
+        "de": "Lutherstadt Wittenberg",
+        "en": "Lutherstadt Wittenberg",
+        "es": "Lutherstadt Wittenberg",
+        "fr": "Lutherstadt Wittenberg",
+        "it": "Lutherstadt Wittenberg",
+        "nl": "Lutherstadt Wittenberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
