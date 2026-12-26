@@ -2297,7 +2297,7 @@ První společně potvrzené destinace v pořadí výroby:
 2281. Brescia – hlavní město provincie Brescia, římské památky UNESCO, historické náměstí a kulturní dědictví — HOTOVO
 2282. Desenzano del Garda – druhé největší město provincie Brescia, živé letovisko u Gardského jezera s přístavem a historickým centrem — HOTOVO
 2283. Como – hlavní město provincie Como, elegantní jezerní město s katedrálou, promenádou a výhledy na Alpy — HOTOVO
-2284. Cantù – druhé největší město provincie Como, známé nábytkářskou tradicí, historickým centrem a bazilikou San Vincenzo
+2284. Cantù – druhé největší město provincie Como, známé nábytkářskou tradicí, historickým centrem a bazilikou San Vincenzo — HOTOVO
 2285. Cremona – hlavní město provincie Cremona, město houslařství s dómem, Torrazzo a hudební tradicí
 2286. Crema – druhé největší město provincie Cremona, historické město s renesančními paláci, náměstími a filmovou atmosférou
 2287. Lecco – hlavní město provincie Lecco, město u jezera Como obklopené horami a spojené s literárním dílem I Promessi Sposi
