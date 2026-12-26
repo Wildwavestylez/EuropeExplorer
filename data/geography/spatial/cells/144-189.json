@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-flensburg",
+      "name": "Flensburg",
+      "route": "/places/germany/flensburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.7833,
+        "lon": 9.4333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Flensburg",
+        "de": "Flensburg",
+        "en": "Flensburg",
+        "es": "Flensburg",
+        "fr": "Flensburg",
+        "it": "Flensburg",
+        "nl": "Flensburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-heide",
       "name": "Heide",
       "route": "/places/germany/heide",
