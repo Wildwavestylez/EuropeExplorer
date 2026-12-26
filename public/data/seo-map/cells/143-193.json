@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-anklam",
+      "name": "Anklam",
+      "localized_names": {
+        "cs": "Anklam",
+        "de": "Anklam",
+        "en": "Anklam",
+        "es": "Anklam",
+        "fr": "Anklam",
+        "it": "Anklam",
+        "nl": "Anklam"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.8555,
+        "lon": 13.689
+      },
+      "route": "/places/germany/anklam",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-neubrandenburg",
       "name": "Neubrandenburg",
       "localized_names": {
