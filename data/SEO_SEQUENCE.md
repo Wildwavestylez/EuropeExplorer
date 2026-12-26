@@ -2276,7 +2276,7 @@ První společně potvrzené destinace v pořadí výroby:
 2260. Kappeln – významné přístavní město Kreis Schleswig-Flensburg na fjordu Schlei s rybářskou tradicí, mostem a přímořskou krajinou — HOTOVO
 2261. Bad Segeberg – Kreisstadt Kreis Segeberg, historické město s vápencovou skálou Kalkberg, lázeňskou tradicí a festivalem Karl-May-Spiele — HOTOVO
 2262. Norderstedt – významné město Kreis Segeberg v metropolitní oblasti Hamburku s parky, muzei a moderním městským zázemím — HOTOVO
-2263. Itzehoe – Kreisstadt Kreis Steinburg, historické město na Stör s klášterní tradicí, starým centrem a kulturními památkami
+2263. Itzehoe – Kreisstadt Kreis Steinburg, historické město na Stör s klášterní tradicí, starým centrem a kulturními památkami — HOTOVO
 2264. Glückstadt – významné město Kreis Steinburg na Labi s plánovaným historickým centrem, přístavem a tradicí rybolovu i námořní dopravy
 2265. Bad Oldesloe – Kreisstadt Kreis Stormarn, historické město na Trave s lázeňskou minulostí, centrem a polohou mezi Hamburkem a Lübeckem
 2266. Ahrensburg – významné město Kreis Stormarn s renesančním vodním zámkem, historickým dědictvím a příměstským zázemím Hamburku
