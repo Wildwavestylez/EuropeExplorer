@@ -1,0 +1,42 @@
+{
+  "cell_id": "135-189",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "it-lombardia",
+      "name": "Lombardia",
+      "route": "/places/italy/lombardia",
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 45.65,
+        "lon": 9.8
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lombardie",
+        "de": "Lombardei",
+        "en": "Lombardy",
+        "es": "Lombardía",
+        "fr": "Lombardie",
+        "it": "Lombardia",
+        "nl": "Lombardije"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

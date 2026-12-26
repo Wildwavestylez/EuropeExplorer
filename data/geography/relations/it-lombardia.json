@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-lombardia",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 86
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee a Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 88
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhétská železnice UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 98
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 86
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee und Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 88
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 98
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton of Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 86
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Lake Sils and Lake Silvaplana",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 88
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhaetian Railway UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 98
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantón del Tesino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 86
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee y Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 88
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrocarril rético UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 98
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzone",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton du Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 86
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee et Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 88
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Chemin de fer rhétique UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 98
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantone Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 86
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee e Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 88
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrovia Retica UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 98
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 86
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee en Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 88
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 93
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 98
+      }
+    ]
+  }
+}
