@@ -1,8 +1,8 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/wismar', DESTINATION_ID='de-wismar'
-const CENTER={lat:'53.8930',lon:'11.4650',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/1/1c/Wismar_Marktplatz_Wasserkunst.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Wismar_Marktplatz_Wasserkunst.jpg',author:'Andreas Trepte',license:'CC BY-SA 2.5',licenseUrl:'https://creativecommons.org/licenses/by-sa/2.5/',width:1600,height:1200}
+const CENTER={lat:'53.8914',lon:'11.4662',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Wismar%2C_Marktplatz%2C_Wasserkunst.JPG?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Wismar,_Marktplatz,_Wasserkunst.JPG',author:'Siegfried von Brilon',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',width:1869,height:1589}
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const LANGS={
