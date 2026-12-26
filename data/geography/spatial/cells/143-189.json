@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-itzehoe",
+      "name": "Itzehoe",
+      "route": "/places/germany/itzehoe",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.9197,
+        "lon": 9.516
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Itzehoe",
+        "de": "Itzehoe",
+        "en": "Itzehoe",
+        "es": "Itzehoe",
+        "fr": "Itzehoe",
+        "it": "Itzehoe",
+        "nl": "Itzehoe"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-norderstedt",
       "name": "Norderstedt",
       "route": "/places/germany/norderstedt",
