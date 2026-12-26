@@ -123,7 +123,7 @@ const LANGS = {
   }
 }
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Rathaus_Zeulenroda.JPG/1280px-Rathaus_Zeulenroda.JPG',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Rathaus_Zeulenroda.JPG/1280px-Rathaus_Zeulenroda.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:Rathaus_Zeulenroda.JPG',
   author: 'Michael Sander',
   license: 'CC BY-SA 3.0',
