@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-ludwigslust",
+      "name": "Ludwigslust",
+      "route": "/places/germany/ludwigslust",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.3248,
+        "lon": 11.4883
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ludwigslust",
+        "de": "Ludwigslust",
+        "en": "Ludwigslust",
+        "es": "Ludwigslust",
+        "fr": "Ludwigslust",
+        "it": "Ludwigslust",
+        "nl": "Ludwigslust"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-parchim",
       "name": "Parchim",
       "route": "/places/germany/parchim",
