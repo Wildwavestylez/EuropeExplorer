@@ -829,7 +829,6 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
 
   { file: 'germany/taunusstein.js', slug: '/places/germany/taunusstein', name: 'Taunusstein', lat: '50.14993', lon: '8.15206', mapLat: '50.14993', mapLon: '8.15206', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/waltershausen.js', slug: '/places/germany/waltershausen', name: 'Waltershausen', lat: '50.8960', lon: '10.5502', mapLat: '50.8960', mapLon: '10.5502', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
-  { file: 'germany/waltershausen.js', slug: '/places/germany/waltershausen', name: 'Waltershausen', lat: '50.8960', lon: '10.5502', mapLat: '50.8960', mapLon: '10.5502', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/grevesmuehlen.js', slug: '/places/germany/grevesmuehlen', name: 'Grevesmühlen', lat: '53.86911', lon: '11.18453', mapLat: '53.86911', mapLon: '11.18453', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ]).length
 
