@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-schwerin",
+      "name": "Schwerin",
+      "route": "/places/germany/schwerin",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.6253,
+        "lon": 11.4147
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwerin",
+        "de": "Schwerin",
+        "en": "Schwerin",
+        "es": "Schwerin",
+        "fr": "Schwerin",
+        "it": "Schwerin",
+        "nl": "Schwerin"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-wismar",
       "name": "Wismar",
       "route": "/places/germany/wismar",
