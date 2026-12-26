@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-lodi",
+      "name": "Lodi",
+      "route": "/places/italy/lodi",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.314,
+        "lon": 9.503
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lodi",
+        "de": "Lodi",
+        "en": "Lodi",
+        "es": "Lodi",
+        "fr": "Lodi",
+        "it": "Lodi",
+        "nl": "Lodi"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-lombardia",
       "name": "Lombardia",
       "route": "/places/italy/lombardia",
