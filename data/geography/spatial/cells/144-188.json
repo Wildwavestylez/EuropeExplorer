@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-niebuell",
+      "name": "Niebüll",
+      "route": "/places/germany/niebuell",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.79,
+        "lon": 8.828
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Niebüll",
+        "de": "Niebüll",
+        "en": "Niebüll",
+        "es": "Niebüll",
+        "fr": "Niebüll",
+        "it": "Niebüll",
+        "nl": "Niebüll"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
