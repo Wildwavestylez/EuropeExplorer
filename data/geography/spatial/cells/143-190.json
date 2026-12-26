@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-geesthacht",
+      "name": "Geesthacht",
+      "route": "/places/germany/geesthacht",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.4354,
+        "lon": 10.3747
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Geesthacht",
+        "de": "Geesthacht",
+        "en": "Geesthacht",
+        "es": "Geesthacht",
+        "fr": "Geesthacht",
+        "it": "Geesthacht",
+        "nl": "Geesthacht"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-lueneburg",
       "name": "Lüneburg",
       "route": "/places/germany/lueneburg",
