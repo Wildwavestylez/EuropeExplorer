@@ -2271,7 +2271,7 @@ První společně potvrzené destinace v pořadí výroby:
 2255. Plön – Kreisstadt Kreis Plön, malebné historické město na jezeře s vévodským zámkem, starým centrem a přírodou Holsteinské Švýcarsko — HOTOVO
 2256. Preetz – významné město Kreis Plön s historickým klášterním areálem, centrem, jezery a zelenou krajinou — HOTOVO
 2257. Rendsburg – Kreisstadt Kreis Rendsburg-Eckernförde, historické město na Kielském kanálu s železničním mostem, přístavem a vodními cestami — HOTOVO
-2258. Eckernförde – významné přímořské město Kreis Rendsburg-Eckernförde s plážemi, rybářským přístavem, promenádou a baltským pobřežím
+2258. Eckernförde – významné přímořské město Kreis Rendsburg-Eckernförde s plážemi, rybářským přístavem, promenádou a baltským pobřežím — HOTOVO
 2259. Schleswig – Kreisstadt Kreis Schleswig-Flensburg, historické město u fjordu Schlei s dómem, zámkem Gottorf a vikingským dědictvím Hedeby UNESCO
 2260. Kappeln – významné přístavní město Kreis Schleswig-Flensburg na fjordu Schlei s rybářskou tradicí, mostem a přímořskou krajinou
 2261. Bad Segeberg – Kreisstadt Kreis Segeberg, historické město s vápencovou skálou Kalkberg, lázeňskou tradicí a festivalem Karl-May-Spiele
