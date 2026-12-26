@@ -39,12 +39,6 @@
     {
       "id": "de-bad-oldesloe",
       "name": "Bad Oldesloe",
-      "country_code": "DE",
-      "route": "/places/germany/bad-oldesloe",
-      "coordinates": {
-        "lat": 53.81002,
-        "lon": 10.37304
-      },
       "localized_names": {
         "cs": "Bad Oldesloe",
         "de": "Bad Oldesloe",
@@ -54,6 +48,13 @@
         "it": "Bad Oldesloe",
         "nl": "Bad Oldesloe"
       },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.81002,
+        "lon": 10.37304
+      },
+      "route": "/places/germany/bad-oldesloe",
       "supported_languages": [
         "cs",
         "de",
@@ -62,9 +63,7 @@
         "fr",
         "it",
         "nl"
-      ],
-      "record_status": "active",
-      "publication_status": "source_implemented"
+      ]
     },
     {
       "id": "de-bad-segeberg",
