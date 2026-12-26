@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-como",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Valle Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 54
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Verzascatal",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 54
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton of Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Verzasca Valley",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 54
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantón del Tesino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bérgamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Valle Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 54
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzone",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton du Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergame",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Vallée de la Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 54
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantone Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Valle Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 54
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "ch-bellinzona",
+        "name": "Bellinzona",
+        "route": "/places/switzerland/bellinzona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Verzasca-dal",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 54
+      }
+    ]
+  }
+}

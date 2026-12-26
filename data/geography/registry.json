@@ -1,5 +1,5 @@
 {
-  "registry_version": 1618,
+  "registry_version": 1619,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86342,6 +86342,58 @@
         "nl": "Desenzano del Garda"
       },
       "editorial_notes": "Historické a rekreační město na jižním břehu Lago di Garda; Porto Vecchio, Palazzo Todeschini, středověký hrad, římská vila s mozaikami (1.–4. století), Museo Giovanni Rambotti s pravěkými nálezy a starým dřevěným pluhem. Foto Desenzano del Garda Porto Vecchio 05.jpg, Zairon, Wikimedia Commons CC BY-SA 4.0. Editorial source Italia.it, VisitGarda and Italian Ministry of Culture museums. Editorial source note: Italia.it and VisitGarda confirm Porto Vecchio, castle, Roman villa mosaics and Giovanni Rambotti museum; MiC museum directory identifies the Roman villa."
+    },
+    {
+      "id": "it-como",
+      "name": "Como",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/como",
+      "source_file": "seo-pages/places/italy/como.js",
+      "coordinates": {
+        "lat": 45.81175,
+        "lon": 9.08362
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Como",
+        "de": "Como",
+        "en": "Como",
+        "es": "Como",
+        "fr": "Côme",
+        "it": "Como",
+        "nl": "Como"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Como%20Piazza%20del%20Duomo%201.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Como_Piazza_del_Duomo_1.jpg",
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4083,
+        "height": 3419
+      },
+      "sources": [
+        "https://www.lakecomo.is/en/destination/como/",
+        "https://lakecomotourism.it/what-to-see/what-to-see-in-como/",
+        "https://www.italia.it/en/lombardy/things-to-do/one-day-itinerary-on-lake-como-what-to-visit"
+      ],
+      "editorial_notes": "Historické město na jihozápadním konci jezera Como; římské castrum, středověké hradby a Porta Torre (1192), katedrála Santa Maria Assunta (stavba od 1396), Broletto, románská bazilika San Fedele, hedvábnická tradice, Villa Olmo a muzeum Alessandra Volty. Hero photo Como Piazza del Duomo 1.jpg, Zairon, Wikimedia Commons CC BY-SA 4.0. Editorial source Lake Como Tourism and Italia.it."
     }
   ],
   "version": 1589
