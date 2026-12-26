@@ -2283,7 +2283,7 @@ První společně potvrzené destinace v pořadí výroby:
 2267. Flensburg – samostatné město (kreisfreie Stadt) na fjordu Flensburg u dánské hranice, historické přístavní centrum s námořní tradicí a dánsko-německou kulturou — HOTOVO
 2268. Kiel – samostatné město (kreisfreie Stadt) a hlavní město Schleswig-Holstein, baltský přístav s Kielským týdnem, námořní historií, univerzitou a promenádami — HOTOVO
 2269. Lübeck – samostatné město (kreisfreie Stadt), hanzovní metropole UNESCO s Holstentor, gotickými kostely, historickým centrem a tradicí marcipánu — HOTOVO
-2270. Neumünster – samostatné město (kreisfreie Stadt) s textilní a průmyslovou historií, muzei, kulturními institucemi a centrální polohou v Schleswig-Holstein
+2270. Neumünster – samostatné město (kreisfreie Stadt) s textilní a průmyslovou historií, muzei, kulturními institucemi a centrální polohou v Schleswig-Holstein — HOTOVO
 2271. Hamburg – samostatné město a spolková země (Stadtstaat), významná přístavní metropole s historickým centrem, Speicherstadt UNESCO, Elbphilharmonie a živou kulturní scénou
 2272. Bremen – samostatné město a spolková země (Stadtstaat), hanzovní město s historickým náměstím UNESCO, radnicí, sochou Rolanda a námořní tradicí
 2273. Bremerhaven – samostatné přístavní město ve spolkové zemi Bremen, významné námořní centrum s Deutsches Schifffahrtsmuseum, Klimahaus, přístavními promenádami a historií emigrace
