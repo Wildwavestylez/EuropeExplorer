@@ -216,8 +216,15 @@ jobs:
             exit 1
           fi
 
+      - name: Run focused audit for new destination and changed Nearest 8 pages
+        if: steps.sync.outputs.incremental == 'true' && steps.sync.outputs.incremental_destination_id != ''
+        env:
+          INCREMENTAL_DESTINATION_ID: ${{ steps.sync.outputs.incremental_destination_id }}
+          INCREMENTAL_AFFECTED_IDS: ${{ steps.sync.outputs.incremental_affected_ids }}
+        run: node scripts/geography/audit-incremental-geography.mjs "$INCREMENTAL_DESTINATION_ID" "$INCREMENTAL_AFFECTED_IDS"
+
       - name: Run blocking full geography, registration, Nearest 8, sitemap and map audit
-        if: steps.plan.outputs.run_full_geography == 'true'
+        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true')
         run: npm run geography:registration:check && npm run sitemap:check && npm run geography:spatial:check && npm run geography:seo-map:check && npm run geography:required-audit
 
       - name: Run only tests selected by changed dependencies
