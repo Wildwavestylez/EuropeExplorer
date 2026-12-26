@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bad-segeberg",
+      "name": "Bad Segeberg",
+      "route": "/places/germany/bad-segeberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.9413,
+        "lon": 10.3129
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bad Segeberg",
+        "de": "Bad Segeberg",
+        "en": "Bad Segeberg",
+        "es": "Bad Segeberg",
+        "fr": "Bad Segeberg",
+        "it": "Bad Segeberg",
+        "nl": "Bad Segeberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bleckede",
       "name": "Bleckede",
       "route": "/places/germany/bleckede",
