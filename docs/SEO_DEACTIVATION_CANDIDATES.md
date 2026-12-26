@@ -615,7 +615,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 1204] Starnberger See – významné alpské jezero s historickými sídly, královskými památkami a rekreační krajinou — HOTOVO
 - [SEO 1209] Ruhpolding – významné alpské turistické středisko s tradiční bavorskou architekturou — HOTOVO
 - [SEO 1210] Reit im Winkl – známé horské letovisko a centrum pěší i zimní turistiky — HOTOVO
-- [SEO 1219] Weilheim in Oberbayern — HOTOVO
 - [SEO 1220] Schongau — HOTOVO
 - [SEO 1230] Wieskirche – rokokový poutní kostel ve Steingadenu, památka světového dědictví UNESCO — HOTOVO
 - [SEO 1248] Landau an der Isar – historické vévodské město s výrazným náměstím, kostely a archeologickým dědictvím — HOTOVO
