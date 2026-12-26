@@ -2255,7 +2255,7 @@ První společně potvrzené destinace v pořadí výroby:
 2240. Stralsund – Kreisstadt Landkreis Vorpommern-Rügen, hanzovní město UNESCO s cihlovou gotikou, historickým přístavem, oceánáriem a branou na ostrov Rügen — HOTOVO
 2241. Bergen auf Rügen – významné město Landkreis Vorpommern-Rügen v centru ostrova Rügen s historickým kostelem, městským centrem a přístupem k pobřežní krajině — HOTOVO
 2242. Rostock – samostatné město (kreisfreie Stadt), největší město země a významný hanzovní přístav s historickým centrem, univerzitou, Warnemünde a baltským pobřežím — HOTOVO
-2243. Schwerin – samostatné město (kreisfreie Stadt) a hlavní město Mecklenburg-Vorpommern s pohádkovým zámkem na jezeře, historickým centrem, muzei a parky
+2243. Schwerin – samostatné město (kreisfreie Stadt) a hlavní město Mecklenburg-Vorpommern s pohádkovým zámkem na jezeře, historickým centrem, muzei a parky — HOTOVO
 
 2244. Schleswig-Holstein – nejsevernější spolková země Německa mezi Severním a Baltským mořem s hanzovními městy, ostrovy, přímořskými letovisky, wattovým pobřežím a dánským kulturním vlivem
 2245. Heide – Kreisstadt Kreis Dithmarschen, historické město s rozlehlým tržištěm, muzei a tradicí zemědělství i pobřežního regionu
