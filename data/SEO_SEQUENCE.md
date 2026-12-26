@@ -2307,7 +2307,7 @@ První společně potvrzené destinace v pořadí výroby:
 2291. Mantova – hlavní město provincie Mantova, renesanční město Gonzagů s paláci, jezery a památkami UNESCO — HOTOVO
 2292. Castiglione delle Stiviere – druhé největší město provincie Mantova, historické centrum a významné kulturní i průmyslové zázemí — HOTOVO
 2293. Milano – hlavní město metropolitní oblasti Milano a Lombardie, světová metropole módy, designu, umění a architektury — HOTOVO
-2294. Sesto San Giovanni – druhé největší město metropolitní oblasti Milano, významné bývalé průmyslové centrum s moderní městskou proměnou
+2294. Sesto San Giovanni – druhé největší město metropolitní oblasti Milano, významné bývalé průmyslové centrum s moderní městskou proměnou — HOTOVO
 2295. Monza – hlavní město provincie Monza e della Brianza, známé královskou vilou, parkem a závodním okruhem Formula 1
 2296. Lissone – druhé největší město provincie Monza e della Brianza, centrum nábytkářství a designu v oblasti Brianza
 2297. Pavia – hlavní město provincie Pavia, univerzitní město s historickým centrem, klášterem Certosa a krytým mostem přes Ticino
