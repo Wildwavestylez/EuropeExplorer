@@ -2259,7 +2259,7 @@ První společně potvrzené destinace v pořadí výroby:
 
 2244. Schleswig-Holstein – nejsevernější spolková země Německa mezi Severním a Baltským mořem s hanzovními městy, ostrovy, přímořskými letovisky, wattovým pobřežím a dánským kulturním vlivem — HOTOVO
 2245. Heide – Kreisstadt Kreis Dithmarschen, historické město s rozlehlým tržištěm, muzei a tradicí zemědělství i pobřežního regionu — HOTOVO
-2246. Büsum – významné přímořské město Kreis Dithmarschen s přístavem, plážemi, rybářskou tradicí a přístupem k Waddenskému moři
+2246. Büsum – významné přímořské město Kreis Dithmarschen s přístavem, plážemi, rybářskou tradicí a přístupem k Waddenskému moři — HOTOVO
 2247. Ratzeburg – Kreisstadt Kreis Herzogtum Lauenburg, historické ostrovní město s dómem, jezerem a kulturním dědictvím jižního Schleswig-Holsteinu
 2248. Geesthacht – významné město Kreis Herzogtum Lauenburg na Labi s vodní elektrárnou, říční krajinou a blízkostí Hamburku
 2249. Husum – Kreisstadt Kreis Nordfriesland, historické přístavní město s hrázděným centrem, muzei, pobřežní atmosférou a tradicí Theodora Storma
