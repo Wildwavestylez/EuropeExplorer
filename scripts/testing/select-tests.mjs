@@ -524,6 +524,7 @@ function writeGithubOutput(file, plan) {
     'run_spatial_tests=' + String(plan.runSpatialTests),
     'run_local=' + String(plan.runLocal),
     'run_full_geography=' + String(plan.runFullGeography),
+    'registry_changed=' + String(plan.registryChanged || false),
     'run_build=' + String(plan.runBuild),
     'skip_application_checks=' + String(plan.skipApplicationChecks),
     'reasons=' + plan.reasons.join('; '),
@@ -562,6 +563,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     }
   }
   const plan = selectTestPlan(changed, { globalRegistryChanged, localRegistryChanged })
+  plan.registryChanged = changed.includes('data/geography/registry.json')
   if (outputFlag === '--github-output' && outputPath) writeGithubOutput(outputPath, plan)
   console.log(JSON.stringify({ changed, ...plan }, null, 2))
 }
