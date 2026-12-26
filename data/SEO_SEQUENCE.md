@@ -2309,7 +2309,7 @@ První společně potvrzené destinace v pořadí výroby:
 2293. Milano – hlavní město metropolitní oblasti Milano a Lombardie, světová metropole módy, designu, umění a architektury — HOTOVO
 2294. Sesto San Giovanni – druhé největší město metropolitní oblasti Milano, významné bývalé průmyslové centrum s moderní městskou proměnou — HOTOVO
 2295. Monza – hlavní město provincie Monza e della Brianza, známé královskou vilou, parkem a závodním okruhem Formula 1 — HOTOVO
-2296. Lissone – druhé největší město provincie Monza e della Brianza, centrum nábytkářství a designu v oblasti Brianza
+2296. Lissone – druhé největší město provincie Monza e della Brianza, centrum nábytkářství a designu v oblasti Brianza — HOTOVO
 2297. Pavia – hlavní město provincie Pavia, univerzitní město s historickým centrem, klášterem Certosa a krytým mostem přes Ticino
 2298. Vigevano – druhé největší město provincie Pavia, renesanční Piazza Ducale, vévodský zámek a tradice obuvnictví
 2299. Sondrio – hlavní město provincie Sondrio, alpské město v údolí Valtellina s historickým centrem a horskou krajinou
