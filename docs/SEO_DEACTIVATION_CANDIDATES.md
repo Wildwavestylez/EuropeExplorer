@@ -576,8 +576,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 
 ## Bavorsko – doplnění podle SEO_SEQUENCE (ponechat Kreisstädte a druhá největší města okresů)
 
-- [SEO 1011] Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu — HOTOVO
-- [SEO 1012] Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě — HOTOVO
 - [SEO 1018] Walchensee – alpské jezero proslulé průzračnou tyrkysovou vodou a horskou krajinou — HOTOVO
 - [SEO 1027] Königssee a St. Bartholomä – slavné alpské jezero s lodní dopravou a poutním kostelem s charakteristickými červenými věžemi — HOTOVO
 - [SEO 1029] Watzmann – legendární horský masiv s výraznou východní stěnou, symbolem Berchtesgadenských Alp — HOTOVO
