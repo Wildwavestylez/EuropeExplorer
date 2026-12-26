@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import crypto from 'node:crypto'
 import { pathToFileURL } from 'node:url'
 const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
 const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
@@ -8,6 +9,22 @@ import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, LOCALES } from '.
 // All SEO pages are rendered through the existing page and discovery middleware
 // at build time; page sources live in seo-pages/, outside the Functions bundle.
 const ROOT = process.cwd()
+const CACHE_ROOT = path.join(ROOT, '.cache/static-seo')
+const CACHE_PAGES = path.join(CACHE_ROOT, 'pages')
+const CACHE_MANIFEST = path.join(CACHE_ROOT, 'manifest.json')
+const previousCache = fs.existsSync(CACHE_MANIFEST) ? JSON.parse(fs.readFileSync(CACHE_MANIFEST, 'utf8')) : { entries: {} }
+const cacheEntries = {}
+const sharedSignature = crypto.createHash('sha256').update([
+  fs.readFileSync(path.join(ROOT, 'scripts/geography/generate-static-seo.mjs'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'scripts/geography/static-seo-targets.mjs'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'seo-pages/places/_middleware.js'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'functions/_middleware.js'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/destination-discovery.js'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/local-cluster-discovery.js'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/country-guide-renderer.js'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'data/geography/regions.json'), 'utf8')
+].join('\\n')).digest('hex')
+fs.mkdirSync(CACHE_PAGES, { recursive: true })
 const PUBLIC = path.join(ROOT, 'public')
 const ORIGIN = 'https://europe-explorer.org'
 const RELATIONS = path.join(ROOT, 'data/geography/relations')
@@ -139,29 +156,50 @@ for (const rule of [...routes.include, ...routes.exclude]) {
   if (rule.length > 100) throw new Error('Cloudflare Pages route rule exceeds 100 characters: ' + rule)
 }
 
-for (const lang of LOCALES) fs.rmSync(path.join(PUBLIC, lang, 'places'), { recursive: true, force: true })
 let generated = 0
+let reused = 0
 const validationErrors = []
 for (const destination of TARGETS) {
   const file = routeFile(destination)
   if (!fs.existsSync(file)) {
     throw new Error('STATIC SEO: registered page source missing: ' + destination.id + ': ' + destination.source_file)
   }
+  const relationFile = path.join(RELATIONS, destination.id + '.json')
+  const signature = crypto.createHash('sha256').update(JSON.stringify({
+    sharedSignature,
+    destination,
+    pageSource: fs.readFileSync(file, 'utf8'),
+    relation: fs.existsSync(relationFile) ? fs.readFileSync(relationFile, 'utf8') : null
+  })).digest('hex')
   let page
-  try {
-    page = await import(pathToFileURL(file).href)
-  } catch (error) {
-    validationErrors.push(destination.id + ': page module import failed: ' + error.message)
-    continue
-  }
-  const handler = page.onRequest || page.onRequestGet
-  if (typeof handler !== 'function') {
-    validationErrors.push(destination.id + ': page module has no supported request handler: ' + destination.source_file)
-    continue
-  }
-
+  let handler
   for (const lang of LOCALES) {
    try {
+    const cacheKey = destination.id + '|' + lang
+    const cacheOutput = path.join(CACHE_PAGES, lang, destination.route.slice(1), 'index.html')
+    const output = path.join(PUBLIC, lang, destination.route.slice(1), 'index.html')
+    cacheEntries[cacheKey] = { signature, path: path.relative(CACHE_ROOT, cacheOutput) }
+    if (previousCache.entries?.[cacheKey]?.signature === signature && fs.existsSync(cacheOutput)) {
+      const cachedHtml = fs.readFileSync(cacheOutput, 'utf8')
+      for (const error of validateHtml(cachedHtml, destination, lang, destination.route)) validationErrors.push(destination.id + ' [' + lang + ']: cached output: ' + error)
+      fs.mkdirSync(path.dirname(output), { recursive: true })
+      fs.copyFileSync(cacheOutput, output)
+      reused++
+      continue
+    }
+    if (!page) {
+      try {
+        page = await import(pathToFileURL(file).href)
+      } catch (error) {
+        validationErrors.push(destination.id + ': page module import failed: ' + error.message)
+        break
+      }
+      handler = page.onRequest || page.onRequestGet
+      if (typeof handler !== 'function') {
+        validationErrors.push(destination.id + ': page module has no supported request handler: ' + destination.source_file)
+        break
+      }
+    }
     const pathname = '/' + lang + destination.route
     const request = new Request(ORIGIN + pathname)
     const context = { request, params: { lang }, env: { ASSETS: relationAssets } }
@@ -189,9 +227,10 @@ for (const destination of TARGETS) {
     for (const error of validateHtml(html, destination, lang, destination.route)) {
       validationErrors.push(destination.id + ' [' + lang + ']: ' + error)
     }
-    const output = path.join(PUBLIC, lang, destination.route.slice(1), 'index.html')
     fs.mkdirSync(path.dirname(output), { recursive: true })
+    fs.mkdirSync(path.dirname(cacheOutput), { recursive: true })
     fs.writeFileSync(output, html, 'utf8')
+    fs.writeFileSync(cacheOutput, html, 'utf8')
     generated++
    } catch (error) {
     validationErrors.push(destination.id + ' [' + lang + ']: render failed: ' + error.message)
@@ -199,6 +238,14 @@ for (const destination of TARGETS) {
   }
 }
 
+for (const [cacheKey, entry] of Object.entries(previousCache.entries || {})) {
+  if (cacheEntries[cacheKey]) continue
+  const cachedPath = path.join(CACHE_ROOT, entry.path)
+  const publicPath = path.join(PUBLIC, entry.path.replace(/^pages\\//, ''))
+  fs.rmSync(cachedPath, { force: true })
+  fs.rmSync(publicPath, { force: true })
+}
+fs.writeFileSync(CACHE_MANIFEST, JSON.stringify({ schema_version: 1, entries: cacheEntries }, null, 2) + '\n')
 fs.writeFileSync(path.join(PUBLIC, '_routes.json'), JSON.stringify(routes, null, 2) + '\n')
 if (validationErrors.length) {
   const byKind = {}
@@ -211,5 +258,5 @@ if (validationErrors.length) {
   process.exit(1)
 }
 if (validationWarnings.length) console.warn('STATIC SEO warnings: ' + validationWarnings.length + ' (first: ' + validationWarnings[0] + ')')
-console.log('Static SEO build PASS: ' + TARGETS.length + ' destinations × ' + LOCALES.length + ' locales = ' + generated + ' HTML files.')
+console.log('Static SEO build PASS: ' + TARGETS.length + ' destinations × ' + LOCALES.length + ' locales = ' + generated + ' rendered + ' + reused + ' cache-reused HTML files.')
 console.log('Pages Functions exclusion: /*/places* (route manifest uses ' + (routes.include.length + routes.exclude.length) + '/100 rules).')
