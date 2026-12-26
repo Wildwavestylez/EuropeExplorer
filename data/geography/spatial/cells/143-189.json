@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-pinneberg",
+      "name": "Pinneberg",
+      "route": "/places/germany/pinneberg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.65923,
+        "lon": 9.7965
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pinneberg",
+        "de": "Pinneberg",
+        "en": "Pinneberg",
+        "es": "Pinneberg",
+        "fr": "Pinneberg",
+        "it": "Pinneberg",
+        "nl": "Pinneberg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-rotenburg-wuemme",
       "name": "Rotenburg (Wümme)",
       "route": "/places/germany/rotenburg-wuemme",
