@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-ploen",
+      "name": "Plön",
+      "route": "/places/germany/ploen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.1572,
+        "lon": 10.4145
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Plön",
+        "de": "Plön",
+        "en": "Plön",
+        "es": "Plön",
+        "fr": "Plön",
+        "it": "Plön",
+        "nl": "Plön"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-schleswig-holstein",
       "name": "Schleswig-Holstein",
       "route": "/places/germany/schleswig-holstein",
