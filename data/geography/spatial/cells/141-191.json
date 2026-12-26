@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-querfurt",
+      "name": "Querfurt",
+      "route": "/places/germany/querfurt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3768,
+        "lon": 11.595
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Querfurt",
+        "de": "Querfurt",
+        "en": "Querfurt",
+        "es": "Querfurt",
+        "fr": "Querfurt",
+        "it": "Querfurt",
+        "nl": "Querfurt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-sangerhausen",
       "name": "Sangerhausen",
       "route": "/places/germany/sangerhausen",
