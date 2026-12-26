@@ -634,18 +634,3 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 
 Položky jsou převzaté z `data/SEO_SEQUENCE.md`; číslo v hranaté závorkce odkazuje na původní pořadník. Kreisstädte, samostatná statutární města a druhá největší města okresů jsou vynechány. Již existující kandidáti nejsou znovu opakováni.
 
-- [SEO 1662] Sindelfingen
-- [SEO 1665] Filderstadt
-- [SEO 1670] Neckarsulm
-- [SEO 1678] Öhringen
-- [SEO 1681] Bad Mergentheim
-- [SEO 1687] Schorndorf
-- [SEO 1697] Ehingen (Donau)
-- [SEO 1712] Bad Saulgau
-- [SEO 1718] Albstadt
-- [SEO 1721] Bad Krozingen
-- [SEO 1728] Radolfzell am Bodensee
-- [SEO 1731] Weil am Rhein
-- [SEO 1752] Mühlacker
-- [SEO 1761] Nagold
-- [SEO 1765] Weinheim
