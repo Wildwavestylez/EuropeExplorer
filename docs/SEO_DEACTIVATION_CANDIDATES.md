@@ -576,6 +576,7 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 
 ## Bavorsko – doplnění podle SEO_SEQUENCE (ponechat Kreisstädte a druhá největší města okresů)
 
+- [SEO 1012] Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě — HOTOVO
 - [SEO 1018] Walchensee – alpské jezero proslulé průzračnou tyrkysovou vodou a horskou krajinou — HOTOVO
 - [SEO 1027] Königssee a St. Bartholomä – slavné alpské jezero s lodní dopravou a poutním kostelem s charakteristickými červenými věžemi — HOTOVO
 - [SEO 1029] Watzmann – legendární horský masiv s výraznou východní stěnou, symbolem Berchtesgadenských Alp — HOTOVO
@@ -592,7 +593,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 1121] Schliersee – historické tržní městečko u stejnojmenného alpského jezera s výraznou turistickou tradicí — HOTOVO
 - [SEO 1125] Tegernsee – alpské jezero – významná jezerní krajina obklopená historickými obcemi, promenádami a horskými vyhlídkami — HOTOVO
 - [SEO 1142] Schlösser Schleißheim – rozsáhlý barokní zámecký komplex tvořený Starým a Novým zámkem a zámkem Lustheim — HOTOVO
-- [SEO 1143] München – samostatné bavorské zemské hlavní město a významná evropská metropole s historickým centrem, mimořádným kulturním dědictvím a rozsáhlou nabídkou městských památek — HOTOVO
 - [SEO 1144] Marienplatz a Neues Rathaus – historické srdce Mnichova s novou radnicí, slavnou zvonkohrou a Mariensäule — HOTOVO
 - [SEO 1147] Münchner Residenz a Hofgarten – bývalá panovnická rezidence Wittelsbachů s reprezentačními sály, pokladnicí a historickou zahradou — HOTOVO
 - [SEO 1148] Viktualienmarkt – tradiční mnichovský trh v historickém centru s dlouhou gastronomickou a společenskou tradicí — HOTOVO
