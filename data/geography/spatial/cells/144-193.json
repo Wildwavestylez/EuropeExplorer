@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-stralsund",
+      "name": "Stralsund",
+      "route": "/places/germany/stralsund",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.309,
+        "lon": 13.087
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stralsund",
+        "de": "Stralsund",
+        "en": "Stralsund",
+        "es": "Stralsund",
+        "fr": "Stralsund",
+        "it": "Stralsund",
+        "nl": "Stralsund"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
