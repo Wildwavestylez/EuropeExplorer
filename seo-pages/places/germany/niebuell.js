@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/niebuell', DESTINATION_ID='de-niebuell'
 const CENTER={lat:'54.7900',lon:'8.8280',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Pastorat_Kirchenstra%C3%9Fe_Nieb%C3%BCll.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Pastorat_Kirchenstra%C3%9Fe_Nieb%C3%BCll.jpg',author:'Wikimedia Commons contributor (see file page)',license:'CC BY-SA (verify file page)',licenseUrl:'https://commons.wikimedia.org/wiki/File:Pastorat_Kirchenstra%C3%9Fe_Nieb%C3%BCll.jpg',width:3840,height:2560}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Pastorat_Kirchenstra%C3%9Fe_Nieb%C3%BCll.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Pastorat_Kirchenstra%C3%9Fe_Nieb%C3%BCll.jpg',author:'Freistern',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',width:3840,height:2560}
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const LANGS={
