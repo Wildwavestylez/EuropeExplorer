@@ -27,6 +27,14 @@
         "distance_km": 66
       },
       {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
         "id": "de-bleckede",
         "name": "Bleckede",
         "route": "/places/germany/bleckede",
@@ -57,14 +65,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 86
-      },
-      {
-        "id": "de-mecklenburg-vorpommern",
-        "name": "Mecklenburg-Vorpommern",
-        "route": "/places/germany/mecklenburg-vorpommern",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 88
       }
     ],
     "de": [
@@ -93,6 +93,14 @@
         "distance_km": 66
       },
       {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
         "id": "de-bleckede",
         "name": "Bleckede",
         "route": "/places/germany/bleckede",
@@ -123,14 +131,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 86
-      },
-      {
-        "id": "de-mecklenburg-vorpommern",
-        "name": "Mecklenburg-Vorpommern",
-        "route": "/places/germany/mecklenburg-vorpommern",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 88
       }
     ],
     "en": [
@@ -159,6 +159,14 @@
         "distance_km": 66
       },
       {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
         "id": "de-bleckede",
         "name": "Bleckede",
         "route": "/places/germany/bleckede",
@@ -189,14 +197,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 86
-      },
-      {
-        "id": "de-mecklenburg-vorpommern",
-        "name": "Mecklenburg-Vorpommern",
-        "route": "/places/germany/mecklenburg-vorpommern",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 88
       }
     ],
     "es": [
@@ -225,6 +225,14 @@
         "distance_km": 66
       },
       {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
         "id": "de-bleckede",
         "name": "Bleckede",
         "route": "/places/germany/bleckede",
@@ -255,14 +263,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 86
-      },
-      {
-        "id": "de-mecklenburg-vorpommern",
-        "name": "Mecklemburgo-Pomerania Occidental",
-        "route": "/places/germany/mecklenburg-vorpommern",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 88
       }
     ],
     "fr": [
@@ -291,6 +291,14 @@
         "distance_km": 66
       },
       {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
         "id": "de-bleckede",
         "name": "Bleckede",
         "route": "/places/germany/bleckede",
@@ -321,14 +329,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 86
-      },
-      {
-        "id": "de-mecklenburg-vorpommern",
-        "name": "Mecklembourg-Poméranie-Occidentale",
-        "route": "/places/germany/mecklenburg-vorpommern",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 88
       }
     ],
     "it": [
@@ -357,67 +357,9 @@
         "distance_km": 66
       },
       {
-        "id": "de-bleckede",
-        "name": "Bleckede",
-        "route": "/places/germany/bleckede",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "de-winsen-luhe",
-        "name": "Winsen (Luhe)",
-        "route": "/places/germany/winsen-luhe",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 86
-      },
-      {
-        "id": "de-lueneburg",
-        "name": "Lüneburg",
-        "route": "/places/germany/lueneburg",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 86
-      },
-      {
-        "id": "de-dannenberg-elbe",
-        "name": "Dannenberg (Elbe)",
-        "route": "/places/germany/dannenberg-elbe",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 86
-      },
-      {
-        "id": "de-mecklenburg-vorpommern",
-        "name": "Meclemburgo-Pomerania Anteriore",
-        "route": "/places/germany/mecklenburg-vorpommern",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 88
-      }
-    ],
-    "nl": [
-      {
-        "id": "de-wismar",
-        "name": "Wismar",
-        "route": "/places/germany/wismar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "de-ludwigslust",
-        "name": "Ludwigslust",
-        "route": "/places/germany/ludwigslust",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
-        "id": "de-parchim",
-        "name": "Parchim",
-        "route": "/places/germany/parchim",
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
         "country_code": "DE",
         "type": "city",
         "distance_km": 66
@@ -453,14 +395,72 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 86
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-wismar",
+        "name": "Wismar",
+        "route": "/places/germany/wismar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 19
       },
       {
-        "id": "de-mecklenburg-vorpommern",
-        "name": "Mecklenburg-Voor-Pommeren",
-        "route": "/places/germany/mecklenburg-vorpommern",
+        "id": "de-ludwigslust",
+        "name": "Ludwigslust",
+        "route": "/places/germany/ludwigslust",
         "country_code": "DE",
-        "type": "region",
-        "distance_km": 88
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "de-parchim",
+        "name": "Parchim",
+        "route": "/places/germany/parchim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "de-bleckede",
+        "name": "Bleckede",
+        "route": "/places/germany/bleckede",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "de-winsen-luhe",
+        "name": "Winsen (Luhe)",
+        "route": "/places/germany/winsen-luhe",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "de-lueneburg",
+        "name": "Lüneburg",
+        "route": "/places/germany/lueneburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 86
+      },
+      {
+        "id": "de-dannenberg-elbe",
+        "name": "Dannenberg (Elbe)",
+        "route": "/places/germany/dannenberg-elbe",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 86
       }
     ]
   }

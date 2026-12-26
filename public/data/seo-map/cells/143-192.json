@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-guestrow",
+      "name": "Güstrow",
+      "localized_names": {
+        "cs": "Güstrow",
+        "de": "Güstrow",
+        "en": "Güstrow",
+        "es": "Güstrow",
+        "fr": "Güstrow",
+        "it": "Güstrow",
+        "nl": "Güstrow"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.7908,
+        "lon": 12.1771
+      },
+      "route": "/places/germany/guestrow",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-waren-mueritz",
       "name": "Waren (Müritz)",
       "localized_names": {
