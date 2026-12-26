@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-ahrensburg",
+      "name": "Ahrensburg",
+      "localized_names": {
+        "cs": "Ahrensburg",
+        "de": "Ahrensburg",
+        "en": "Ahrensburg",
+        "es": "Ahrensburg",
+        "fr": "Ahrensburg",
+        "it": "Ahrensburg",
+        "nl": "Ahrensburg"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.6802,
+        "lon": 10.2404
+      },
+      "route": "/places/germany/ahrensburg",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-bad-bevensen",
       "name": "Bad Bevensen",
       "localized_names": {
