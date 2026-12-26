@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-elmshorn",
+      "name": "Elmshorn",
+      "route": "/places/germany/elmshorn",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.7537,
+        "lon": 9.6538
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Elmshorn",
+        "de": "Elmshorn",
+        "en": "Elmshorn",
+        "es": "Elmshorn",
+        "fr": "Elmshorn",
+        "it": "Elmshorn",
+        "nl": "Elmshorn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-pinneberg",
       "name": "Pinneberg",
       "route": "/places/germany/pinneberg",
