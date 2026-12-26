@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-wismar",
+      "name": "Wismar",
+      "route": "/places/germany/wismar",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.8914,
+        "lon": 11.4662
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Wismar",
+        "de": "Wismar",
+        "en": "Wismar",
+        "es": "Wismar",
+        "fr": "Wismar",
+        "it": "Wismar",
+        "nl": "Wismar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-wittenberge",
       "name": "Wittenberge",
       "route": "/places/germany/wittenberge",
