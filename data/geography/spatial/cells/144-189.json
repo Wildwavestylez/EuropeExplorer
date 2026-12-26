@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-kappeln",
+      "name": "Kappeln",
+      "route": "/places/germany/kappeln",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.6618,
+        "lon": 9.9317
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kappeln",
+        "de": "Kappeln",
+        "en": "Kappeln",
+        "es": "Kappeln",
+        "fr": "Kappeln",
+        "it": "Kappeln",
+        "nl": "Kappeln"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-rendsburg",
       "name": "Rendsburg",
       "route": "/places/germany/rendsburg",
