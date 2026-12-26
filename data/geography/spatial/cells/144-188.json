@@ -1,0 +1,42 @@
+{
+  "cell_id": "144-188",
+  "bounds": {
+    "minLat": 54,
+    "maxLat": 55,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "de-buesum",
+      "name": "Büsum",
+      "route": "/places/germany/buesum",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.1272,
+        "lon": 8.8586
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Büsum",
+        "de": "Büsum",
+        "en": "Büsum",
+        "es": "Büsum",
+        "fr": "Büsum",
+        "it": "Büsum",
+        "nl": "Büsum"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
