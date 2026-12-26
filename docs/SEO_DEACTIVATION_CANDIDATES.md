@@ -624,9 +624,7 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 1254] Grafenau – historické město a důležité centrum turistické oblasti Bavorského lesa — HOTOVO
 - [SEO 1262] Abensberg – historické město s věží Kuchlbauer, KunstHaus a tradicí pivovarnictví — HOTOVO
 - [SEO 1270] Befreiungshalle Kelheim – monumentální památník krále Ludvíka I. na Michelsbergu nad Dunajem — HOTOVO
-- [SEO 1288] Vilshofen an der Donau – největší město okresu Passau, historické centrum na Dunaji a významná poloha na soutoku Vilsu a Dunaje — HOTOVO
 - [SEO 1293] Bad Füssing – významné lázeňské město s historií termálních pramenů a charakteristickou architekturou lázeňského centra — HOTOVO
-- [SEO 1298] Eggenfelden – největší město okresu Rottal-Inn s historickým centrem a výraznou sakrální architekturou — HOTOVO
 - [SEO 1310] Zwiesel – historické sklářské město s tradičním centrem a kostelem sv. Mikuláše — HOTOVO
 - [SEO 1312] Bodenmais – horské tržní městečko pod masivem Arberu s hornickou a sklářskou historií — HOTOVO
 - [SEO 1313] Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy — HOTOVO
@@ -659,22 +657,9 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 1584] Oberasbach – významné město Landkreis Fürth v norimberské metropolitní oblasti — HOTOVO
 - [SEO 1591] Nürnberg – významné historické město Frank, někdejší centrum Svaté říše římské s císařským hradem, dochovaným starým městem a mimořádně důležitou moderní historií — HOTOVO
 - [SEO 1592] Kaiserburg Nürnberg – mimořádně významný císařský hrad a jedna z nejdůležitějších historických pevností Svaté říše římské, dominantní památka Norimberku — HOTOVO
-- [SEO 1594] Wendelstein – největší další město Landkreis Roth, významné sídlo severní části okresu v metropolitním zázemí Norimberku — HOTOVO
-- [SEO 1601] Alzenau – největší další město Landkreis Aschaffenburg, historické centrum pod pohořím Spessart a významné sídlo v oblasti Kahlgrund — HOTOVO
-- [SEO 1604] Hammelburg – největší další město okresu, historické vinařské město na Frankách Saale s dlouhou vojenskou a klášterní historií — HOTOVO
-- [SEO 1610] Volkach – největší další město okresu, známé vinařskou krajinou, historickým centrem a poutním kostelem Maria im Weingarten — HOTOVO
-- [SEO 1613] Lohr am Main – největší město okresu, malebné historické centrum na Mohanu a významné regionální hospodářské i kulturní středisko — HOTOVO
-- [SEO 1616] Erlenbach am Main – největší město okresu, významné regionální centrum na Mohanu — HOTOVO
-- [SEO 1622] Gerolzhofen – největší město uvnitř Landkreis Schweinfurt, historické centrum jižní části okresu — HOTOVO
-- [SEO 1625] Ochsenfurt – největší město uvnitř Landkreis Würzburg, historické město na Mohanu s dochovaným středověkým jádrem — HOTOVO
 - [SEO 1627] Festung Marienberg – monumentální würzburgská pevnost nad Mohanem, historická biskupská rezidence, rozsáhlé opevnění, nádvoří, zahrady a vyhlídky na město — HOTOVO
-- [SEO 1632] Königsbrunn – největší město Landkreis Augsburg, významné sídlo jižně od Augsburgu v metropolitní oblasti — HOTOVO
-- [SEO 1635] Lauingen (Donau) – významné historické město na Dunaji s renesančním centrem, druhé největší sídlo okresu — HOTOVO
-- [SEO 1641] Lindenberg im Allgäu – největší město okresu na pevnině, horské a regionální centrum Westallgäu — HOTOVO
 - [SEO 1650] Füssen – historické město na Lechu, turistické centrum Königswinkelu u Alp a významná destinace s historickým jádrem — HOTOVO
 - [SEO 1652] Schloss Neuschwanstein – světově proslulý pohádkový zámek u Schwangau, ikonická bavorská památka a hlavní turistický cíl Ostallgäu — HOTOVO
-- [SEO 1654] Nördlingen – největší město okresu, zachovalé středověké opevněné centrum v kráteru Nördlinger Ries a významná turistická destinace — HOTOVO
-- [SEO 1657] Bad Wörishofen – největší město okresu, známé lázeňské a Kneippovo léčebné centrum s významnou turistickou tradicí — HOTOVO
 
 
 ## Baden-Württemberg – doplnění podle SEO_SEQUENCE (ponechat Kreisstädte a druhá největší města okresů)
