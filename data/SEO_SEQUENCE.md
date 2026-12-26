@@ -2265,7 +2265,7 @@ První společně potvrzené destinace v pořadí výroby:
 2249. Husum – Kreisstadt Kreis Nordfriesland, historické přístavní město s hrázděným centrem, muzei, pobřežní atmosférou a tradicí Theodora Storma — HOTOVO
 2250. Niebüll – významné město Kreis Nordfriesland, dopravní brána k ostrovům Föhr, Amrum a Sylt s frískou kulturou a pobřežní krajinou — HOTOVO
 2251. Eutin – Kreisstadt Kreis Ostholstein, historické rezidenční město s barokním zámkem, zámeckým parkem a jezerní krajinou Holsteinské Švýcarsko — HOTOVO
-2252. Neustadt in Holstein – významné přístavní a přímořské město Kreis Ostholstein s historickým centrem, marínou a baltskými plážemi
+2252. Neustadt in Holstein – významné přístavní a přímořské město Kreis Ostholstein s historickým centrem, marínou a baltskými plážemi — HOTOVO
 2253. Pinneberg – Kreisstadt Kreis Pinneberg, historické město s parkem, muzei, zahradnickou tradicí a polohou v metropolitní oblasti Hamburku
 2254. Elmshorn – významné město Kreis Pinneberg na řece Krückau s historickým centrem, průmyslovou minulostí a kulturními institucemi
 2255. Plön – Kreisstadt Kreis Plön, malebné historické město na jezeře s vévodským zámkem, starým centrem a přírodou Holsteinské Švýcarsko
