@@ -286,6 +286,7 @@ jobs:
           git add data/geography/relations/ data/geography/spatial/ data/geography/local-relations/ data/geography/destination-photos.json data/geography/map-country-codes.json functions/_lib/relations-loader.js
           # Incremental pending registration mutates the canonical registry and removes its queue file in this runner; both changes must be committed with the generated shards.
           git add -f data/geography/registry.json data/geography/pending-destination-additions/
+          git add -f public/data/seo-map/
           git add seo-pages/_lib/local-relations-loader.js
           git add public/sitemap.xml
           git add package-lock.json
