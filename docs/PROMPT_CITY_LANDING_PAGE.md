@@ -39,6 +39,19 @@ Plzeň je aktuální strukturální a vizuální reference. České Budějovice 
 
 Nevytvářej nový standard, pokud to není výslovně požadováno.
 
+## INKREMENTÁLNÍ STATICKÉ SEO — POVINNÝ BUILD KONTRAKT
+
+- Při běžném přidání jedné nové destinace se nesmí znovu renderovat ani znovu HTML-validovat všechny existující SEO stránky.
+- Geografický výběr pro novou destinaci musí určit **přesně osm nejbližších způsobilých destinací podle Haversinovy vzdálenosti** (pokud jich existuje alespoň osm). Jde o výběr jejího Nearest 8, nikoli o důvod spustit globální HTML render.
+- Inkrementální plán aktualizuje novou destinaci a pouze ty existující destinace, jejichž vlastní Nearest 8 relation se po změně skutečně změnilo. Změněné cíle se předají statickému SEO generátoru jako explicitní render targets.
+- Statický SEO generátor v incremental režimu vykreslí pouze vybrané destinace ve všech 7 locale. Nezměněné HTML stránky se převezmou z předchozí úplné cache baseline jako hotové soubory; nesmí se znovu importovat jejich page source, renderovat, kontrolovat podpis ani znovu provádět HTML audit.
+- Úplný deploy artifact přesto musí obsahovat všechny statické stránky. Kopírování předchozí baseline do výstupní složky je pouze sestavení kompletního artefaktu, ne globální render.
+- Incremental režim je povolen jen při ověřené úplné cache baseline a při změnách, které lze bezpečně zpracovat cíleně. Pokud baseline chybí/neúplná nebo se změnila sdílená HTML renderovací závislost, build musí incremental režim odmítnout či přepnout na explicitní full rebuild; nikdy nesmí potichu publikovat neúplný web.
+- Full geography/registration/Nearest 8/sitemap/map audit a full static SEO render jsou samostatné režimy pro výslovný full refresh, migraci nebo změnu sdílených závislostí. Nejsou běžným krokem při přidání jednoho města.
+- Při změně sdíleného rendereru, middleware, target resolveru, discovery rendereru nebo regionálních dat je nutné znovu vygenerovat HTML baseline, protože výstup může být dotčen pro všechny stránky.
+- CI má ověřit cílený geografický plán, změněné relation shardy, vybrané stránky, jejich 7 locale, produkční build a live deploy smoke testy. Kontroly mají odpovídat skutečnému rozsahu změny; globální audit se spouští pouze tehdy, když jej vyžaduje typ změny nebo explicitní full režim.
+- Technický detail, podmínky, fallbacky a CI kontrakt jsou popsány v `docs/INCREMENTAL_STATIC_SEO.md`. Tento dokument a uvedený technický kontrakt mají přednost před staršími obecnými pokyny, které by mohly nařizovat globální render/audit při každém přidání destinace.
+
 ## 2. CÍL STRÁNKY
 
 Každé město musí dostat vlastní krátkou, kvalitní a indexovatelnou landing page.
