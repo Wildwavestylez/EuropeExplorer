@@ -1,5 +1,5 @@
 {
-  "registry_version": 1604,
+  "registry_version": 1605,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -85779,6 +85779,54 @@
         "https://www.germany.travel/de/staedte-kultur/kiel.html"
       ],
       "editorial_notes": "Kiel capital of Schleswig-Holstein on Kiel Fjord; 13th-century port; naval and shipbuilding history; Kiel Week; town hall tower; Kiel Canal links Baltic and North Sea."
+    },
+    {
+      "id": "de-luebeck",
+      "name": "Lübeck",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "route": "/places/germany/luebeck",
+      "source_file": "seo-pages/places/germany/luebeck.js",
+      "coordinates": {
+        "lat": 53.8666,
+        "lon": 10.6866
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lübeck",
+        "de": "Lübeck",
+        "en": "Lübeck",
+        "es": "Lübeck",
+        "fr": "Lübeck",
+        "it": "Lübeck",
+        "nl": "Lübeck"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Holstentor%2C_L%C3%BCbeck.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Holstentor,_Lübeck.JPG",
+        "author": "A.Unnewehr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 4320,
+        "height": 3240
+      },
+      "sources": [
+        "https://whc.unesco.org/en/list/272",
+        "https://www.unesco.de/staette/hansestadt-luebeck/",
+        "https://www.luebeck.de/de/stadtleben/tourismus/luebeck/unesco/unesco"
+      ],
+      "editorial_notes": "Lübeck founded 1143; influential Hanseatic trade centre; UNESCO-listed old town island since 1987; seven church towers, Holstentor, salt stores and marzipan tradition."
     }
   ],
   "version": 1589

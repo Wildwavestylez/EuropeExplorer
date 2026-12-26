@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-luebeck",
+      "name": "Lübeck",
+      "route": "/places/germany/luebeck",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.8666,
+        "lon": 10.6866
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lübeck",
+        "de": "Lübeck",
+        "en": "Lübeck",
+        "es": "Lübeck",
+        "fr": "Lübeck",
+        "it": "Lübeck",
+        "nl": "Lübeck"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-lueneburg",
       "name": "Lüneburg",
       "route": "/places/germany/lueneburg",
