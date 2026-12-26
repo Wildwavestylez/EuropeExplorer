@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "de-eutin",
+      "name": "Eutin",
+      "route": "/places/germany/eutin",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.1377,
+        "lon": 10.6203
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Eutin",
+        "de": "Eutin",
+        "en": "Eutin",
+        "es": "Eutin",
+        "fr": "Eutin",
+        "it": "Eutin",
+        "nl": "Eutin"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-schleswig-holstein",
       "name": "Schleswig-Holstein",
       "route": "/places/germany/schleswig-holstein",
