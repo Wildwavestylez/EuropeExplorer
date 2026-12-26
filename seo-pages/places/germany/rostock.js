@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/rostock', DESTINATION_ID='de-rostock'
 const CENTER={lat:'54.0924',lon:'12.0991',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Rostock,_St._Marienkirche_und_Rathaus.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Rostock,_St._Marienkirche_und_Rathaus.jpg',author:'Unknown',license:'Wikimedia Commons',licenseUrl:'https://commons.wikimedia.org/wiki/File:Rostock,_St._Marienkirche_und_Rathaus.jpg',width:1600,height:1067}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Rostock%2C_Marienkirche_--_2024_--_5443.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Rostock,_Marienkirche_--_2024_--_5443.jpg',author:'Unknown',license:'Wikimedia Commons',licenseUrl:'https://commons.wikimedia.org/wiki/File:Rostock,_St._Marienkirche_und_Rathaus.jpg',width:1600,height:1067}
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const LANGS={
