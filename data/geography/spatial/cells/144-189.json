@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-neumuenster",
+      "name": "Neumünster",
+      "route": "/places/germany/neumuenster",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.071,
+        "lon": 9.981
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neumünster",
+        "de": "Neumünster",
+        "en": "Neumünster",
+        "es": "Neumünster",
+        "fr": "Neumünster",
+        "it": "Neumünster",
+        "nl": "Neumünster"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-rendsburg",
       "name": "Rendsburg",
       "route": "/places/germany/rendsburg",
