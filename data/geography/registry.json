@@ -1,5 +1,5 @@
 {
-  "registry_version": 1626,
+  "registry_version": 1627,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86762,6 +86762,58 @@
         "https://www.trenord.it/"
       ],
       "editorial_notes": "Codogno is a town in the lower Lodi plain, shaped by agriculture, trade and its position on an important railway corridor. The historic centre includes the municipal palace and civic squares, while churches and traditional streets preserve the character of a Lombard market town. Codogno’s railway station became a significant junction linking routes across the Po Valley, reinforcing its role as a service and commercial centre for the surrounding countryside. The town’s identity is also connected to local food traditions and the productive landscape of the Lodigiano. Its compact centre and transport links make Codogno a useful point from which to explore the plain between Lodi, Cremona and Piacenza. Hero photo: Codogno - municipio.jpg by Mariangela Ferrarini, Wikimedia Commons CC BY-SA 4.0."
+    },
+    {
+      "id": "it-mantova",
+      "name": "Mantova",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/mantova",
+      "source_file": "seo-pages/places/italy/mantova.js",
+      "coordinates": {
+        "lat": 45.16,
+        "lon": 10.798
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mantova",
+        "de": "Mantua",
+        "en": "Mantua",
+        "es": "Mantua",
+        "fr": "Mantoue",
+        "it": "Mantova",
+        "nl": "Mantua"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mantova%20-%20Palazzo%20Ducale.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Mantova_-_Palazzo_Ducale.jpg",
+        "author": "Blackcat",
+        "license": "GFDL 1.2 or later",
+        "licenseUrl": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+        "width": 2000,
+        "height": 1499
+      },
+      "sources": [
+        "https://whc.unesco.org/en/list/1287/",
+        "https://www.mantova.com/",
+        "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-mantua"
+      ],
+      "editorial_notes": "Mantova grew into one of northern Italy’s great Renaissance courts under the Gonzaga family. The historic centre is framed by three lakes formed by the Mincio River, creating a striking setting of water, walls and palace façades. Piazza Sordello leads to the Palazzo Ducale, a vast complex of residences, courtyards and the celebrated Camera degli Sposi painted by Andrea Mantegna. Nearby, Palazzo Te was built for Federico II Gonzaga as a refined suburban villa and is known for Giulio Romano’s dramatic frescoes, especially the Hall of the Giants. Mantova’s cathedral, Basilica di Sant’Andrea and arcaded squares add layers of medieval and Renaissance architecture. Together with nearby Sabbioneta, the city is recognised by UNESCO for its exceptional Renaissance urban planning and court culture. Hero photo: Mantova - Palazzo Ducale.jpg by Blackcat, Wikimedia Commons, GFDL 1.2 or later."
     }
   ],
   "version": 1589
