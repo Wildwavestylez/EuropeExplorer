@@ -1,5 +1,5 @@
 {
-  "registry_version": 1616,
+  "registry_version": 1617,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86266,6 +86266,44 @@
         "nl": "Treviglio"
       },
       "editorial_notes": "Historické město na rovině jižně od Bergama; středověké kořeny, bazilika San Martino s lombardskou renesanční výzdobou a vysokou zvonicí, Palazzo Silva, obchodní centrum a železniční křižovatka. Foto Treviglio Basilica di San Martino Interno Navata Est 2.jpg, Zairon, Wikimedia Commons CC BY-SA 4.0. Editorial source Visit Bergamo. Source note: Visit Bergamo city destination profile confirms 10th–11th century development, Basilica of San Martino, artisan centre and road/rail connections."
+    },
+    {
+      "id": "it-brescia",
+      "name": "Brescia",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/brescia",
+      "source_file": "seo-pages/places/italy/brescia.js",
+      "coordinates": {
+        "lat": 45.5416,
+        "lon": 10.2118
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brescia",
+        "de": "Brescia",
+        "en": "Brescia",
+        "es": "Brescia",
+        "fr": "Brescia",
+        "it": "Brescia",
+        "nl": "Brescia"
+      },
+      "editorial_notes": "Historické lombardské město s římským Brixia, Capitolium z 73 n. l., fórum, divadlo, klášterní komplex San Salvatore–Santa Giulia (UNESCO 2011), Piazza della Loggia, hrad Cidneo a bronzová Vittoria Alata. Foto Brescia Capitolium 01.jpg, Zairon, Wikimedia Commons CC BY-SA 4.0. Editorial source Brescia Musei / Visit Brescia. Editorial source note: Brescia Musei and Visit Brescia describe the Brixia site and Santa Giulia UNESCO listing, Roman Capitolium and Winged Victory."
     }
   ],
   "version": 1589

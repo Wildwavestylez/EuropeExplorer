@@ -1,0 +1,40 @@
+{
+  "cell_id": "135-190",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "it-brescia",
+      "name": "Brescia",
+      "localized_names": {
+        "cs": "Brescia",
+        "de": "Brescia",
+        "en": "Brescia",
+        "es": "Brescia",
+        "fr": "Brescia",
+        "it": "Brescia",
+        "nl": "Brescia"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.5416,
+        "lon": 10.2118
+      },
+      "route": "/places/italy/brescia",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
