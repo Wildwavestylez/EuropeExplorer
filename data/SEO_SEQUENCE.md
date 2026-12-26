@@ -2190,7 +2190,7 @@ První společně potvrzené destinace v pořadí výroby:
 2178. Halberstadt – Kreisstadt Landkreis Harz, historické město s gotickým dómem, kostelem sv. Martina, starým centrem a kulturním dědictvím Harzu — HOTOVO
 2179. Wernigerode – významné město Landkreis Harz s barevným hrázděným centrem, pohádkovým zámkem a přístupem k pohoří Harz a Brocken — HOTOVO
 2180. Bernburg (Saale) – Kreisstadt Salzlandkreis, historické město na Saale s renesančním zámkem, starým centrem a kulturními památkami Anhaltska — HOTOVO
-2181. Aschersleben – významné město Salzlandkreis, jedno z nejstarších měst regionu s dochovaným opevněním, historickým centrem a městskou tradicí
+2181. Aschersleben – významné město Salzlandkreis, jedno z nejstarších měst regionu s dochovaným opevněním, historickým centrem a městskou tradicí — HOTOVO
 2182. Lutherstadt Wittenberg – Kreisstadt Landkreis Wittenberg, město Martina Luthera a reformace s památkami UNESCO, zámeckým kostelem a historickým centrem
 2183. Gräfenhainichen – významné město Landkreis Wittenberg s historickým centrem, regionální tradicí a blízkostí krajiny bývalé těžby i jezera Gremmin
 2184. Sangerhausen – Kreisstadt Landkreis Mansfeld-Südharz, historické město s růžovou zahradou Europa-Rosarium, muzei a tradicí jižního Harzu
