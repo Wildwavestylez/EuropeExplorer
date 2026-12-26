@@ -2274,7 +2274,7 @@ První společně potvrzené destinace v pořadí výroby:
 2258. Eckernförde – významné přímořské město Kreis Rendsburg-Eckernförde s plážemi, rybářským přístavem, promenádou a baltským pobřežím — HOTOVO
 2259. Schleswig – Kreisstadt Kreis Schleswig-Flensburg, historické město u fjordu Schlei s dómem, zámkem Gottorf a vikingským dědictvím Hedeby UNESCO — HOTOVO
 2260. Kappeln – významné přístavní město Kreis Schleswig-Flensburg na fjordu Schlei s rybářskou tradicí, mostem a přímořskou krajinou — HOTOVO
-2261. Bad Segeberg – Kreisstadt Kreis Segeberg, historické město s vápencovou skálou Kalkberg, lázeňskou tradicí a festivalem Karl-May-Spiele
+2261. Bad Segeberg – Kreisstadt Kreis Segeberg, historické město s vápencovou skálou Kalkberg, lázeňskou tradicí a festivalem Karl-May-Spiele — HOTOVO
 2262. Norderstedt – významné město Kreis Segeberg v metropolitní oblasti Hamburku s parky, muzei a moderním městským zázemím
 2263. Itzehoe – Kreisstadt Kreis Steinburg, historické město na Stör s klášterní tradicí, starým centrem a kulturními památkami
 2264. Glückstadt – významné město Kreis Steinburg na Labi s plánovaným historickým centrem, přístavem a tradicí rybolovu i námořní dopravy
