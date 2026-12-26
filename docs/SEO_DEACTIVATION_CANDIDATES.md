@@ -546,9 +546,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 965] Schöllenenschlucht a Teufelsbrücke – dramatická soutěska řeky Reuss a slavný Ďáblův most na historické gotthardské cestě
 - [SEO 966] Gotthardpass a Tremola – historický alpský průsmyk a slavná dlážděná serpentinová silnice
 - [SEO 967] Urnersee a Weg der Schweiz – výrazná jezerní krajina a historická panoramatická pěší trasa kolem jezera
-- [SEO 971] Zermatt – světoznámé horské městečko pod Matterhornem a výchozí bod k ledovcovým oblastem
-- [SEO 972] Martigny – historické město s římským dědictvím, amfiteátrem a kulturním centrem Fondation Pierre Gianadda
-- [SEO 973] Matterhorn – ikonická horská pyramida a jedna z nejznámějších přírodních dominant Alp
 - [SEO 974] Saas-Fee – bezautomobilová alpská obec obklopená čtyřtisícovkami a ledovci
 - [SEO 975] Crans-Montana – významné horské středisko na slunné náhorní plošině s panoramaty Alp a jezery
 - [SEO 976] Grande Dixence – monumentální vysokohorská přehrada a technická památka vodního stavitelství ve Val des Dix
