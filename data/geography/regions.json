@@ -1,5 +1,5 @@
 {
-  "registry_version": 985,
+  "registry_version": 986,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -4511,6 +4511,71 @@
       "indexing_status": "unknown",
       "route": "/places/germany/mecklenburg-vorpommern",
       "source_file": "seo-pages/places/germany/mecklenburg-vorpommern.js"
+    },
+    {
+      "id": "de-schleswig-holstein",
+      "name": "Schleswig-Holstein",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "de-schleswig",
+        "de-kiel",
+        "de-luebeck",
+        "de-flensburg",
+        "de-husum",
+        "de-rendsburg",
+        "de-eutin",
+        "de-heid",
+        "de-itzehoe",
+        "de-neumuenster",
+        "de-ploen",
+        "de-norderstedt",
+        "de-glueckstadt",
+        "de-friedrichstadt",
+        "de-sankt-peter-ording",
+        "de-sylt",
+        "de-fehmarn",
+        "de-schleswig-holstein"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šlesvicko-Holštýnsko",
+        "de": "Schleswig-Holstein",
+        "en": "Schleswig-Holstein",
+        "es": "Schleswig-Holstein",
+        "fr": "Schleswig-Holstein",
+        "it": "Schleswig-Holstein",
+        "nl": "Sleeswijk-Holstein"
+      },
+      "aliases": [
+        "Schleswig-Holstein",
+        "Sleeswijk-Holstein",
+        "Šlesvicko-Holštýnsko"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země na severu Německa mezi Severním a Baltským mořem; stránka propojuje Kiel, Lübeck, Flensburg, Husum, ostrovy Sylt a Fehmarn, wattové pobřeží UNESCO, Haithabu a Danewerk a jezerní Holštýnsko. Mapa je regionální přehled se středem 54.32,10.12 a zoomem 7.5. Hero foto: Wadden Sea Landscape.jpg, Akalanthis, Wikimedia Commons, CC BY-SA 4.0. Zdrojové informace: oficiální SH-Tourismus, státní portál Schleswig-Holstein a UNESCO.",
+      "created_from": "new_regional_landing_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/schleswig-holstein",
+      "source_file": "seo-pages/places/germany/schleswig-holstein.js"
     }
   ]
 }
