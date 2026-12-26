@@ -285,6 +285,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-zeitz",
+      "name": "Zeitz",
+      "route": "/places/germany/zeitz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.0509,
+        "lon": 12.1275
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zeitz",
+        "de": "Zeitz",
+        "en": "Zeitz",
+        "es": "Zeitz",
+        "fr": "Zeitz",
+        "it": "Zeitz",
+        "nl": "Zeitz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
