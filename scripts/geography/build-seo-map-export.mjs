@@ -138,6 +138,70 @@ export function buildSeoMapExport(registry) {
   };
 }
 
+export function buildIncrementalSeoMapExport(registry, destinationId, previousManifest) {
+  const active = registry.destinations.filter(isPublicDestination)
+  const destination = active.find(item => item.id === destinationId)
+  if (!destination) throw new Error("Incremental map destination must be active and public: " + destinationId)
+  if (previousManifest?.source_registry_version !== registry.registry_version - 1
+    || previousManifest.destination_count !== active.length - 1) {
+    throw new Error("Incremental SEO map update requires the immediately preceding single-add manifest.")
+  }
+  if (!destination.id || !destination.route || !destination.name || !destination.country_code
+    || !destination.coordinates || !Number.isFinite(destination.coordinates.lat) || !Number.isFinite(destination.coordinates.lon)
+    || !Array.isArray(destination.supported_languages)
+    || REQUIRED_LOCALES.some(locale => !destination.supported_languages.includes(locale))) {
+    throw new Error("New destination has incomplete SEO map metadata: " + destinationId)
+  }
+  if (!registry.destination_types.includes(destination.type)) throw new Error("Unknown map destination type: " + destination.type)
+  if (active.some(item => item.id !== destinationId && (item.id === destination.id || item.route === destination.route))) {
+    throw new Error("Incremental map destination ID or route is duplicated: " + destinationId)
+  }
+  const localizedNames = Object.fromEntries(REQUIRED_LOCALES.map(locale => {
+    const value = destination.localized_names?.[locale]
+    return [locale, typeof value === "string" && value.trim() ? value : destination.name]
+  }))
+  const record = {
+    id: destination.id,
+    name: destination.name,
+    localized_names: localizedNames,
+    country_code: destination.country_code,
+    type: destination.type,
+    coordinates: destination.coordinates,
+    route: destination.route,
+    supported_languages: [...destination.supported_languages].sort()
+  }
+  const cellId = getSpatialCellId(destination.coordinates)
+  const relativePath = "cells/" + cellId + ".json"
+  const shardPath = path.join(OUTPUT_DIR, relativePath)
+  const shard = fs.existsSync(shardPath)
+    ? JSON.parse(fs.readFileSync(shardPath, "utf8"))
+    : {cell_id: cellId, bounds: getSpatialCellBounds(cellId), destinations: []}
+  if (shard.destinations.some(item => item.id === destinationId)) throw new Error("SEO map destination already exists in shard: " + destinationId)
+  shard.destinations.push(record)
+  shard.destinations.sort((a, b) => a.id.localeCompare(b.id))
+  const localeCounts = {}
+  for (const item of shard.destinations) {
+    for (const locale of item.supported_languages) localeCounts[locale] = (localeCounts[locale] || 0) + 1
+  }
+  const manifestCells = new Map(previousManifest.cells.map(cell => [cell.id, structuredClone(cell)]))
+  manifestCells.set(cellId, {
+    id: cellId,
+    file: "/data/seo-map/" + relativePath,
+    destination_count: shard.destinations.length,
+    locale_counts: Object.fromEntries(Object.entries(localeCounts).sort(([a], [b]) => a.localeCompare(b))),
+    bounds: getSpatialCellBounds(cellId)
+  })
+  const manifest = {
+    ...previousManifest,
+    source_registry_version: registry.registry_version,
+    destination_count: previousManifest.destination_count + 1,
+    cell_count: manifestCells.size,
+    cells: [...manifestCells.values()].sort((a, b) => a.id.localeCompare(b.id))
+  }
+  const countryCodes = [...new Set(active.map(item => item.country_code))].sort()
+  return {countryCodes, manifest, shard, relativePath}
+}
+
 function writeAtomically(file, content) {
   fs.mkdirSync(path.dirname(file), {recursive: true});
   const temporary = file + ".tmp";
@@ -193,16 +257,28 @@ function check(output) {
 }
 
 const registry = readJson("data/geography/registry.json");
-const output = buildSeoMapExport(registry);
-if (process.argv.includes("--check")) {
-  check(output);
+const addIndex = process.argv.indexOf("--add");
+if (addIndex !== -1) {
+  const destinationId = process.argv[addIndex + 1];
+  if (!destinationId || process.argv.length !== addIndex + 2) throw new Error("Usage: node scripts/geography/build-seo-map-export.mjs --add <destination-id>");
+  const previousManifest = readJson("public/data/seo-map/manifest.json");
+  const incremental = buildIncrementalSeoMapExport(registry, destinationId, previousManifest);
+  writeAtomically(path.join(OUTPUT_DIR, incremental.relativePath), stableJson(incremental.shard));
+  writeAtomically(MANIFEST_PATH, stableJson(incremental.manifest));
+  writeAtomically(MAP_COUNTRIES_PATH, stableJson(incremental.countryCodes));
+  console.log("Incremental SEO map export: added " + destinationId + " to cell " + incremental.shard.cell_id + "; updated one cell, manifest and country list.");
 } else {
-  write(output);
+  const output = buildSeoMapExport(registry);
+  if (process.argv.includes("--check")) {
+    check(output);
+  } else {
+    write(output);
+  }
+  console.log(
+    "SEO map export:",
+    output.manifest.destination_count,
+    "active implemented SEO destinations in",
+    output.manifest.cell_count,
+    "cells."
+  );
 }
-console.log(
-  "SEO map export:",
-  output.manifest.destination_count,
-  "active implemented SEO destinations in",
-  output.manifest.cell_count,
-  "cells."
-);
