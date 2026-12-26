@@ -2304,7 +2304,7 @@ První společně potvrzené destinace v pořadí výroby:
 2288. Merate – druhé významné město provincie Lecco, historické centrum v Brianze a zázemí pro výlety do okolní krajiny — HOTOVO
 2289. Lodi – hlavní město provincie Lodi, historické město s renesančním náměstím, katedrálou a řekou Adda — HOTOVO
 2290. Codogno – druhé významné město provincie Lodi, zemědělské a železniční centrum s historickým jádrem — HOTOVO
-2291. Mantova – hlavní město provincie Mantova, renesanční město Gonzagů s paláci, jezery a památkami UNESCO
+2291. Mantova – hlavní město provincie Mantova, renesanční město Gonzagů s paláci, jezery a památkami UNESCO — HOTOVO
 2292. Castiglione delle Stiviere – druhé největší město provincie Mantova, historické centrum a významné kulturní i průmyslové zázemí
 2293. Milano – hlavní město metropolitní oblasti Milano a Lombardie, světová metropole módy, designu, umění a architektury
 2294. Sesto San Giovanni – druhé největší město metropolitní oblasti Milano, významné bývalé průmyslové centrum s moderní městskou proměnou
