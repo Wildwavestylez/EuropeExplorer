@@ -2287,7 +2287,7 @@ První společně potvrzené destinace v pořadí výroby:
 2271. Hamburg – samostatné město a spolková země (Stadtstaat), významná přístavní metropole s historickým centrem, Speicherstadt UNESCO, Elbphilharmonie a živou kulturní scénou — HOTOVO
 2272. Bremen – samostatné město a spolková země (Stadtstaat), hanzovní město s historickým náměstím UNESCO, radnicí, sochou Rolanda a námořní tradicí — HOTOVO
 2273. Bremerhaven – samostatné přístavní město ve spolkové zemi Bremen, významné námořní centrum s Deutsches Schifffahrtsmuseum, Klimahaus, přístavními promenádami a historií emigrace — HOTOVO
-2274. Erlangen — významné univerzitní město ve Frankách s barokním centrem, Schlossgarten a technicko-vědeckou tradicí
+2274. Erlangen — významné univerzitní město ve Frankách s barokním centrem, Schlossgarten a technicko-vědeckou tradicí — HOTOVO
 2275. Kempten — historické město v Allgäu s římskými kořeny, klášterním dědictvím a alpským zázemím
 2276. Waldkraiburg — významné město v Horním Bavorsku s poválečným vznikem, kulturním životem a průmyslovým dědictvím; nová SEO landing page navzdory dřívějšímu PSČ záznamu 1128
 2277. Bogen — historické město v okrese Straubing-Bogen nad Dunajem, s tradicí Gäuboden a poutním Bogenbergem; nová SEO landing page navzdory dřívějšímu PSČ záznamu 1317
