@@ -1,0 +1,42 @@
+{
+  "cell_id": "144-192",
+  "bounds": {
+    "minLat": 54,
+    "maxLat": 55,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "de-mecklenburg-vorpommern",
+      "name": "Mecklenburg-Vorpommern",
+      "route": "/places/germany/mecklenburg-vorpommern",
+      "country_code": "DE",
+      "type": "region",
+      "coordinates": {
+        "lat": 54.15,
+        "lon": 12.45
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mecklenburg-Vorpommern",
+        "de": "Mecklenburg-Vorpommern",
+        "en": "Mecklenburg-Vorpommern",
+        "es": "Mecklemburgo-Pomerania Occidental",
+        "fr": "Mecklembourg-Poméranie-Occidentale",
+        "it": "Meclemburgo-Pomerania Anteriore",
+        "nl": "Mecklenburg-Voor-Pommeren"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
