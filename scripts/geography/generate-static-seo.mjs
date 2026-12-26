@@ -81,6 +81,36 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
   }
 }
 
+let renderTargets = TARGETS
+if (incrementalMode) {
+  const expectedBaselineEntries = TARGETS.length * LOCALES.length
+  if (Object.keys(previousCache.entries || {}).length < expectedBaselineEntries) {
+    throw new Error('Incremental static SEO build refused: cache baseline is incomplete (' + Object.keys(previousCache.entries || {}).length + '/' + expectedBaselineEntries + ' entries). Run an explicit full static SEO rebuild once.')
+  }
+  for (const destination of TARGETS) {
+    for (const lang of LOCALES) {
+      const key = destination.id + '|' + lang
+      const entry = previousCache.entries[key]
+      const cachedPath = entry && path.join(CACHE_ROOT, entry.path)
+      if (!entry || !fs.existsSync(cachedPath)) {
+        throw new Error('Incremental static SEO build refused: baseline HTML missing for ' + key + '. Run an explicit full static SEO rebuild once.')
+      }
+    }
+  }
+  if (!incrementalIds.size) {
+    throw new Error('Incremental static SEO build refused: no destination targets were selected.')
+  }
+  renderTargets = TARGETS.filter(destination => incrementalIds.has(destination.id))
+  const unknownIds = [...incrementalIds].filter(id => !TARGETS.some(destination => destination.id === id))
+  if (unknownIds.length) throw new Error('Incremental static SEO target IDs are not registered static pages: ' + unknownIds.join(', '))
+  // Stage the last complete static site from the restored baseline. This is file
+  // assembly only: no unrelated page is imported, rendered, signature-checked,
+  // or HTML-validated in the incremental run.
+  fs.cpSync(CACHE_PAGES, PUBLIC, { recursive: true })
+  Object.assign(cacheEntries, previousCache.entries)
+  console.log('Incremental static SEO: staged complete cached baseline; rendering only ' + renderTargets.length + ' destinations × ' + LOCALES.length + ' locales (' + [...incrementalIds].join(', ') + ').')
+}
+
 const relationAssets = {
   async fetch(request) {
     const url = new URL(request.url)
@@ -210,7 +240,7 @@ for (const rule of [...routes.include, ...routes.exclude]) {
 let generated = 0
 let reused = 0
 const validationErrors = []
-for (const destination of TARGETS) {
+for (const destination of renderTargets) {
   const file = routeFile(destination)
   if (!fs.existsSync(file)) {
     throw new Error('STATIC SEO: registered page source missing: ' + destination.id + ': ' + destination.source_file)
@@ -231,10 +261,12 @@ for (const destination of TARGETS) {
     const output = path.join(PUBLIC, lang, destination.route.slice(1), 'index.html')
     cacheEntries[cacheKey] = { signature, path: path.relative(CACHE_ROOT, cacheOutput) }
     if (previousCache.entries?.[cacheKey]?.signature === signature && fs.existsSync(cacheOutput)) {
-      const cachedHtml = fs.readFileSync(cacheOutput, 'utf8')
-      for (const error of validateHtml(cachedHtml, destination, lang, destination.route)) validationErrors.push(destination.id + ' [' + lang + ']: cached output: ' + error)
-      fs.mkdirSync(path.dirname(output), { recursive: true })
-      fs.copyFileSync(cacheOutput, output)
+      if (!incrementalMode) {
+        const cachedHtml = fs.readFileSync(cacheOutput, 'utf8')
+        for (const error of validateHtml(cachedHtml, destination, lang, destination.route)) validationErrors.push(destination.id + ' [' + lang + ']: cached output: ' + error)
+        fs.mkdirSync(path.dirname(output), { recursive: true })
+        fs.copyFileSync(cacheOutput, output)
+      }
       reused++
       continue
     }
@@ -313,5 +345,5 @@ if (validationErrors.length) {
   process.exit(1)
 }
 if (validationWarnings.length) console.warn('STATIC SEO warnings: ' + validationWarnings.length + ' (first: ' + validationWarnings[0] + ')')
-console.log('Static SEO build PASS: ' + TARGETS.length + ' destinations × ' + LOCALES.length + ' locales = ' + generated + ' rendered + ' + reused + ' cache-reused HTML files.' + (incrementalMode ? '; incremental target IDs: ' + [...incrementalIds].join(', ') : '; full render mode'))
+console.log('Static SEO build PASS: ' + (incrementalMode ? renderTargets.length : TARGETS.length) + ' destinations × ' + LOCALES.length + ' locales processed = ' + generated + ' rendered + ' + reused + ' cache-reused HTML files.' + (incrementalMode ? '; incremental target IDs: ' + [...incrementalIds].join(', ') : '; full render mode'))
 console.log('Pages Functions exclusion: /*/places* (route manifest uses ' + (routes.include.length + routes.exclude.length) + '/100 rules).')
