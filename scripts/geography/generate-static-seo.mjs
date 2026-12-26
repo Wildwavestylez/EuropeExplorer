@@ -37,13 +37,16 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
   try {
     changedFiles = execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', process.env.EE_BASE_SHA, process.env.EE_HEAD_SHA], {
       cwd: ROOT, encoding: 'utf8'
-    }).split('\\n').filter(Boolean)
+    }).split(String.fromCharCode(10)).filter(Boolean)
   } catch (error) {
     throw new Error('Incremental static SEO build cannot determine changed files: ' + error.message)
   }
   for (const changedFile of changedFiles) {
-    const relation = changedFile.match(/^data\\/geography\\/relations\\/([a-z0-9-]+)\\.json$/)
-    if (relation) incrementalIds.add(relation[1])
+    const relationParts = changedFile.split('/')
+    const relation = relationParts.length === 4 && relationParts[0] === 'data' && relationParts[1] === 'geography' && relationParts[2] === 'relations' && relationParts[3].endsWith('.json')
+      ? relationParts[3].slice(0, -5)
+      : null
+    if (relation) incrementalIds.add(relation)
     for (const destination of TARGETS) {
       if (destination.source_file === changedFile) incrementalIds.add(destination.id)
     }
@@ -221,6 +224,10 @@ for (const destination of TARGETS) {
       reused++
       continue
     }
+    if (incrementalMode && Object.keys(previousCache.entries || {}).length > 0 && !incrementalIds.has(destination.id)) {
+      validationErrors.push(destination.id + ' [' + lang + ']: unrelated page cache miss; run an explicit full static SEO rebuild to refresh the baseline')
+      continue
+    }
     if (!page) {
       try {
         page = await import(pathToFileURL(file).href)
@@ -292,5 +299,5 @@ if (validationErrors.length) {
   process.exit(1)
 }
 if (validationWarnings.length) console.warn('STATIC SEO warnings: ' + validationWarnings.length + ' (first: ' + validationWarnings[0] + ')')
-console.log('Static SEO build PASS: ' + TARGETS.length + ' destinations × ' + LOCALES.length + ' locales = ' + generated + ' rendered + ' + reused + ' cache-reused HTML files.')
+console.log('Static SEO build PASS: ' + TARGETS.length + ' destinations × ' + LOCALES.length + ' locales = ' + generated + ' rendered + ' + reused + ' cache-reused HTML files.' + (incrementalMode ? '; incremental target IDs: ' + [...incrementalIds].join(', ') : '; full render mode'))
 console.log('Pages Functions exclusion: /*/places* (route manifest uses ' + (routes.include.length + routes.exclude.length) + '/100 rules).')
