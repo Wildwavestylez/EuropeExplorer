@@ -2285,7 +2285,7 @@ První společně potvrzené destinace v pořadí výroby:
 2269. Lübeck – samostatné město (kreisfreie Stadt), hanzovní metropole UNESCO s Holstentor, gotickými kostely, historickým centrem a tradicí marcipánu — HOTOVO
 2270. Neumünster – samostatné město (kreisfreie Stadt) s textilní a průmyslovou historií, muzei, kulturními institucemi a centrální polohou v Schleswig-Holstein — HOTOVO
 2271. Hamburg – samostatné město a spolková země (Stadtstaat), významná přístavní metropole s historickým centrem, Speicherstadt UNESCO, Elbphilharmonie a živou kulturní scénou — HOTOVO
-2272. Bremen – samostatné město a spolková země (Stadtstaat), hanzovní město s historickým náměstím UNESCO, radnicí, sochou Rolanda a námořní tradicí
+2272. Bremen – samostatné město a spolková země (Stadtstaat), hanzovní město s historickým náměstím UNESCO, radnicí, sochou Rolanda a námořní tradicí — HOTOVO
 2273. Bremerhaven – samostatné přístavní město ve spolkové zemi Bremen, významné námořní centrum s Deutsches Schifffahrtsmuseum, Klimahaus, přístavními promenádami a historií emigrace
 2274. Erlangen — významné univerzitní město ve Frankách s barokním centrem, Schlossgarten a technicko-vědeckou tradicí
 2275. Kempten — historické město v Allgäu s římskými kořeny, klášterním dědictvím a alpským zázemím
