@@ -201,7 +201,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/geography/registry.json data/geography/pending-destination-additions/ data/geography/relations/ data/geography/spatial/ data/geography/local-relations/ data/geography/destination-photos.json data/geography/map-country-codes.json data/geography/relations.json data/geography/relations-data.js functions/_lib/relations-loader.js seo-pages/_lib/local-relations-loader.js public/sitemap.xml public/data/seo-map/
+          git add -f data/geography/registry.json data/geography/relations/ data/geography/spatial/ data/geography/local-relations/ data/geography/destination-photos.json data/geography/map-country-codes.json data/geography/relations.json data/geography/relations-data.js functions/_lib/relations-loader.js seo-pages/_lib/local-relations-loader.js public/sitemap.xml public/data/seo-map/\n          if [ -d data/geography/pending-destination-additions ]; then\n            git add -f data/geography/pending-destination-additions/\n          fi
           if git diff --cached --quiet; then
             echo "Generated registry outputs already committed."
           else
