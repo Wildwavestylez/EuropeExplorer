@@ -1,7 +1,7 @@
 {
-  "registry_version": 984,
+  "registry_version": 985,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "supported_languages": [
     "cs",
     "de",
@@ -4464,6 +4464,53 @@
         "nl"
       ],
       "created_from": "Existing completed seven-language regional page source"
+    },
+    {
+      "id": "de-mecklenburg-vorpommern",
+      "name": "Mecklenburg-Vorpommern",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mecklenburg-Vorpommern",
+        "de": "Mecklenburg-Vorpommern",
+        "en": "Mecklenburg-Vorpommern",
+        "es": "Mecklemburgo-Pomerania Occidental",
+        "fr": "Mecklembourg-Poméranie-Occidentale",
+        "it": "Meclemburgo-Pomerania Anteriore",
+        "nl": "Mecklenburg-Voor-Pommeren"
+      },
+      "aliases": [
+        "Mecklenburg-Vorpommern",
+        "Mecklenburg-Western Pomerania",
+        "Mecklemburg-Western Pomerania",
+        "Mecklemburgo-Pomerania Occidental"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ]
+      },
+      "editorial_notes": "Německá spolková země na severovýchodě Německa. Pobřeží Baltského moře, hanzovní Rostock a Wismar, Schwerinský zámek, ostrovy Rujána a Usedom a Mecklenburgská jezerní plošina s Müritzí. Regionální landing page s mapovým středem 54.15, 12.45 a zoomem 7. Hero zamýšlena jako Schwerinský zámek; obrazový odkaz je třeba ověřit v publikovaném náhledu.",
+      "created_from": "regional_hub_landing_page; Mecklenburg-Vorpommern seven-language page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/mecklenburg-vorpommern",
+      "source_file": "seo-pages/places/germany/mecklenburg-vorpommern.js"
     }
   ]
 }
