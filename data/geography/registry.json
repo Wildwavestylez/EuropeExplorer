@@ -1,5 +1,5 @@
 {
-  "registry_version": 1630,
+  "registry_version": 1631,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86971,6 +86971,58 @@
         "https://bonifichesiticontaminati.mase.gov.it/sin-16/"
       ],
       "editorial_notes": "Sesto San Giovanni grew from a small settlement on the ancient road north from Milan into one of Lombardy’s most important industrial towns. In the early twentieth century, major firms including Falck, Breda and Ercole Marelli transformed its landscape and attracted generations of workers, earning the city the nickname “Stalingrad of Italy” in labour history. Today, former factory districts are being reshaped into new urban quarters, parks and research spaces, while traces of industrial heritage remain part of the city’s identity. The historic Villa Torretta, a sixteenth-century country residence later used for workers’ housing by Breda, has been restored and now stands as a landmark of this layered past. Sesto’s close connection with Milan, metro links and everyday neighbourhood life make it an interesting example of a city moving from manufacturing to a new metropolitan role. Hero photo: Sesto San Giovanni - Villa Torretta.jpg by Demis Gallisto, Wikimedia Commons CC BY-SA 2.0."
+    },
+    {
+      "id": "it-monza",
+      "name": "Monza",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/monza",
+      "source_file": "seo-pages/places/italy/monza.js",
+      "coordinates": {
+        "lat": 45.5845,
+        "lon": 9.2744
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Monza",
+        "de": "Monza",
+        "en": "Monza",
+        "es": "Monza",
+        "fr": "Monza",
+        "it": "Monza",
+        "nl": "Monza"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Monza%2C%20Duomo.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Monza,_Duomo.jpg",
+        "author": "Giorgio Pallavicini",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1158,
+        "height": 1544
+      },
+      "sources": [
+        "https://www.italia.it/en/lombardy/monza",
+        "https://www.monzacircuit.com/en/",
+        "https://www.museoduomomonza.it/"
+      ],
+      "editorial_notes": "Monza combines royal history, a remarkable medieval cathedral and the world of motorsport. The Duomo of San Giovanni Battista is famous for its striking black-and-white façade and the Chapel of Theodelinda, where the Iron Crown is preserved; the crown has long played a role in the symbolism of European kingship. The city’s royal character continues at the neoclassical Villa Reale, built for the Habsburgs and set within the vast Parco di Monza, one of Europe’s largest enclosed parks. The park also contains the Monza National Autodrome, opened in 1922 and internationally known for Formula One racing. In the historic centre, the 13th-century Arengario recalls the town’s medieval civic life, while the Lambro river and old bridges add a quieter urban landscape. Monza offers a compact mix of heritage, green space and sporting history. Hero photo: Monza, Duomo.jpg by Giorgio Pallavicini, Wikimedia Commons CC BY-SA 4.0."
     }
   ],
   "version": 1589

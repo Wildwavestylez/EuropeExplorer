@@ -318,6 +318,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-monza",
+      "name": "Monza",
+      "route": "/places/italy/monza",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.5845,
+        "lon": 9.2744
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Monza",
+        "de": "Monza",
+        "en": "Monza",
+        "es": "Monza",
+        "fr": "Monza",
+        "it": "Monza",
+        "nl": "Monza"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-sesto-san-giovanni",
       "name": "Sesto San Giovanni",
       "route": "/places/italy/sesto-san-giovanni",
