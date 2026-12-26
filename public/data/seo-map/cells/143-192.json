@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-waren-mueritz",
+      "name": "Waren (Müritz)",
+      "localized_names": {
+        "cs": "Waren (Müritz)",
+        "de": "Waren (Müritz)",
+        "en": "Waren (Müritz)",
+        "es": "Waren (Müritz)",
+        "fr": "Waren (Müritz)",
+        "it": "Waren (Müritz)",
+        "nl": "Waren (Müritz)"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.511,
+        "lon": 12.68795
+      },
+      "route": "/places/germany/waren-mueritz",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-wittstock-dosse",
       "name": "Wittstock/Dosse",
       "localized_names": {
