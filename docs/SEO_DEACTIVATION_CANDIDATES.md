@@ -542,7 +542,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 946] Stoos a Fronalpstock – horská destinace s unikátní lanovou dráhou a panoramatickou hřebenovou trasou
 - [SEO 947] Grosser Mythen – ikonický skalnatý vrchol a výrazná horská dominanta centrálního Švýcarska
 - [SEO 950] Olten – významné město na řece Aare s historickým centrem a krytým dřevěným mostem
-- [SEO 955] Lugano – největší město kantonu u jezera Ceresio s historickým centrem a horskými vyhlídkami
 - [SEO 956] Locarno – historické město na břehu Lago Maggiore se slavnou Piazza Grande a filmovým festivalem
 - [SEO 957] Ascona – známé jezerní letovisko s malebnou promenádou a středomořskou atmosférou
 - [SEO 958] Fortezza di Bellinzona – soustava tří středověkých hradů Castelgrande, Montebello a Sasso Corbaro, světové dědictví UNESCO
@@ -565,7 +564,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 994] Fraumünster – historický kostel v Zürichu proslulý vitrážemi Marca Chagalla a Augusta Giacomettiho; podstránka Zürichu
 - [SEO 995] Kunsthaus Zürich – významné muzeum umění s rozsáhlými sbírkami od starého po moderní umění; podstránka Zürichu
 - [SEO 996] Schweizerisches Nationalmuseum – národní muzeum švýcarských dějin a kultury v historické budově u hlavního nádraží; podstránka Zürichu
-- [SEO 997] Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím
 - [SEO 941] Stein am Rhein – malované hrázděné domy, historické centrum a hrad Hohenklingen na horním Rýnu
 
 
