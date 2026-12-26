@@ -648,7 +648,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 1584] Oberasbach – významné město Landkreis Fürth v norimberské metropolitní oblasti — HOTOVO
 - [SEO 1592] Kaiserburg Nürnberg – mimořádně významný císařský hrad a jedna z nejdůležitějších historických pevností Svaté říše římské, dominantní památka Norimberku — HOTOVO
 - [SEO 1627] Festung Marienberg – monumentální würzburgská pevnost nad Mohanem, historická biskupská rezidence, rozsáhlé opevnění, nádvoří, zahrady a vyhlídky na město — HOTOVO
-- [SEO 1652] Schloss Neuschwanstein – světově proslulý pohádkový zámek u Schwangau, ikonická bavorská památka a hlavní turistický cíl Ostallgäu — HOTOVO
 
 
 ## Baden-Württemberg – doplnění podle SEO_SEQUENCE (ponechat Kreisstädte a druhá největší města okresů)
