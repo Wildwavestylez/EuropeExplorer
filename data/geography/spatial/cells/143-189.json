@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-norderstedt",
+      "name": "Norderstedt",
+      "route": "/places/germany/norderstedt",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.7064,
+        "lon": 9.9928
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Norderstedt",
+        "de": "Norderstedt",
+        "en": "Norderstedt",
+        "es": "Norderstedt",
+        "fr": "Norderstedt",
+        "it": "Norderstedt",
+        "nl": "Norderstedt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-pinneberg",
       "name": "Pinneberg",
       "route": "/places/germany/pinneberg",
