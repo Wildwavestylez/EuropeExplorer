@@ -1,5 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
-const SITE='https://europe-explorer.org',SLUG='/places/italy/como',ID='it-como',CENTER={lat:'45.81175',lon:'9.08362',zoom:'16'}},LOCALES=['cs','de','en','es','fr','it','nl']
+const SITE='https://europe-explorer.org',SLUG='/places/italy/como',ID='it-como',CENTER={lat:'45.81175',lon:'9.08362',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
 const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Como%20Piazza%20del%20Duomo%201.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Como_Piazza_del_Duomo_1.jpg","author":"Zairon","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":4083,"height":3419}
 const COUNTRY={cs:'Itálie',de:'Italia',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
