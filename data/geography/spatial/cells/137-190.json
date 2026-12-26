@@ -372,6 +372,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-kempten",
+      "name": "Kempten",
+      "route": "/places/germany/kempten",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7275,
+        "lon": 10.313
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kempten",
+        "de": "Kempten",
+        "en": "Kempten",
+        "es": "Kempten",
+        "fr": "Kempten",
+        "it": "Kempten",
+        "nl": "Kempten"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-marktoberdorf",
       "name": "Marktoberdorf",
       "route": "/places/germany/marktoberdorf",
