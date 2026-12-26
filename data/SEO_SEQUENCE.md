@@ -2302,7 +2302,7 @@ První společně potvrzené destinace v pořadí výroby:
 2286. Crema – druhé největší město provincie Cremona, historické město s renesančními paláci, náměstími a filmovou atmosférou — HOTOVO
 2287. Lecco – hlavní město provincie Lecco, město u jezera Como obklopené horami a spojené s literárním dílem I Promessi Sposi — HOTOVO
 2288. Merate – druhé významné město provincie Lecco, historické centrum v Brianze a zázemí pro výlety do okolní krajiny — HOTOVO
-2289. Lodi – hlavní město provincie Lodi, historické město s renesančním náměstím, katedrálou a řekou Adda
+2289. Lodi – hlavní město provincie Lodi, historické město s renesančním náměstím, katedrálou a řekou Adda — HOTOVO
 2290. Codogno – druhé významné město provincie Lodi, zemědělské a železniční centrum s historickým jádrem
 2291. Mantova – hlavní město provincie Mantova, renesanční město Gonzagů s paláci, jezery a památkami UNESCO
 2292. Castiglione delle Stiviere – druhé největší město provincie Mantova, historické centrum a významné kulturní i průmyslové zázemí
