@@ -29,3 +29,4 @@ test('Waren (Müritz) registry, nearest-eight shard and seven-locale landing pag
     assert.deepEqual(inspectDestinationHtml(html,{locale,slug:'/places/germany/waren-mueritz',name:'Waren (Müritz)',lat:'53.5110',lon:'12.68795',entityType:'City',storyMinLength:700,storyMaxLength:800}),[],locale+' shared destination contract')
   }
 })
+
