@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-aschersleben",
+      "name": "Aschersleben",
+      "route": "/places/germany/aschersleben",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.7539,
+        "lon": 11.4547
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aschersleben",
+        "de": "Aschersleben",
+        "en": "Aschersleben",
+        "es": "Aschersleben",
+        "fr": "Aschersleben",
+        "it": "Aschersleben",
+        "nl": "Aschersleben"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-bernburg",
       "name": "Bernburg (Saale)",
       "route": "/places/germany/bernburg",
