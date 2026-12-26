@@ -15,7 +15,7 @@ const active = registry.destinations.filter(item =>
 )
 const byId = new Map(active.map(item => [item.id, item]))
 const routes = new Set(active.map(item => item.route))
-const sitemap = new Set([...fs.readFileSync(path.join(root, 'public/sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\\/loc>/g)].map(match => match[1]))
+const sitemap = new Set([...fs.readFileSync(path.join(root, 'public/sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]))
 const mapManifest = read('public/data/seo-map/manifest.json')
 const mapIds = new Set()
 for (const cell of mapManifest.cells || []) {
