@@ -2287,1051 +2287,1055 @@ První společně potvrzené destinace v pořadí výroby:
 2271. Hamburg – samostatné město a spolková země (Stadtstaat), významná přístavní metropole s historickým centrem, Speicherstadt UNESCO, Elbphilharmonie a živou kulturní scénou — HOTOVO
 2272. Bremen – samostatné město a spolková země (Stadtstaat), hanzovní město s historickým náměstím UNESCO, radnicí, sochou Rolanda a námořní tradicí
 2273. Bremerhaven – samostatné přístavní město ve spolkové zemi Bremen, významné námořní centrum s Deutsches Schifffahrtsmuseum, Klimahaus, přístavními promenádami a historií emigrace
-2274. Lombardia – regionální přehled Lombardie, severoitalského regionu s Milánem, jezery, Alpami, historickými městy, uměním a průmyslovou tradicí
-2275. Bergamo – hlavní město provincie Bergamo, historické Città Alta UNESCO a významné kulturní centrum Lombardie
-2276. Treviglio – druhé významné město provincie Bergamo, železniční uzel a historické centrum v rovinaté krajině
-2277. Brescia – hlavní město provincie Brescia, římské památky UNESCO, historické náměstí a kulturní dědictví
-2278. Desenzano del Garda – druhé největší město provincie Brescia, živé letovisko u Gardského jezera s přístavem a historickým centrem
-2279. Como – hlavní město provincie Como, elegantní jezerní město s katedrálou, promenádou a výhledy na Alpy
-2280. Cantù – druhé největší město provincie Como, známé nábytkářskou tradicí, historickým centrem a bazilikou San Vincenzo
-2281. Cremona – hlavní město provincie Cremona, město houslařství s dómem, Torrazzo a hudební tradicí
-2282. Crema – druhé největší město provincie Cremona, historické město s renesančními paláci, náměstími a filmovou atmosférou
-2283. Lecco – hlavní město provincie Lecco, město u jezera Como obklopené horami a spojené s literárním dílem I Promessi Sposi
-2284. Merate – druhé významné město provincie Lecco, historické centrum v Brianze a zázemí pro výlety do okolní krajiny
-2285. Lodi – hlavní město provincie Lodi, historické město s renesančním náměstím, katedrálou a řekou Adda
-2286. Codogno – druhé významné město provincie Lodi, zemědělské a železniční centrum s historickým jádrem
-2287. Mantova – hlavní město provincie Mantova, renesanční město Gonzagů s paláci, jezery a památkami UNESCO
-2288. Castiglione delle Stiviere – druhé největší město provincie Mantova, historické centrum a významné kulturní i průmyslové zázemí
-2289. Milano – hlavní město metropolitní oblasti Milano a Lombardie, světová metropole módy, designu, umění a architektury
-2290. Sesto San Giovanni – druhé největší město metropolitní oblasti Milano, významné bývalé průmyslové centrum s moderní městskou proměnou
-2291. Monza – hlavní město provincie Monza e della Brianza, známé královskou vilou, parkem a závodním okruhem Formula 1
-2292. Lissone – druhé největší město provincie Monza e della Brianza, centrum nábytkářství a designu v oblasti Brianza
-2293. Pavia – hlavní město provincie Pavia, univerzitní město s historickým centrem, klášterem Certosa a krytým mostem přes Ticino
-2294. Vigevano – druhé největší město provincie Pavia, renesanční Piazza Ducale, vévodský zámek a tradice obuvnictví
-2295. Sondrio – hlavní město provincie Sondrio, alpské město v údolí Valtellina s historickým centrem a horskou krajinou
-2296. Morbegno – druhé významné město provincie Sondrio, historické centrum ve Valtellině a brána k alpským údolím
-2297. Varese – hlavní město provincie Varese, zahradní město s vilami, parky a blízkostí jezer i Alp
-2298. Busto Arsizio – druhé největší město provincie Varese, historické textilní centrum s průmyslovým dědictvím a městskou kulturou
-2299. Piemonte – regionální přehled Piemontu, severozápadní Itálie s Alpami, Turínem, historickými městy, vinicemi Langhe a jezery
-2300. Alessandria – hlavní město provincie Alessandria, historické město s citadelou, náměstími a polohou v srdci Monferrata
-2301. Casale Monferrato – druhé největší město provincie Alessandria, historické centrum s dómem, synagogou a vinařskou tradicí
-2302. Asti – hlavní město provincie Asti, středověké město věží a paláců proslulé vínem Asti Spumante
-2303. Canelli – druhé největší město provincie Asti, vinařské centrum s podzemními katedrálami vína a krajinou Monferrata
-2304. Biella – hlavní město provincie Biella, historické město pod Alpami s textilní tradicí a čtvrtí Piazzo
-2305. Cossato – druhé největší město provincie Biella, městské centrum v oblasti Biellese s průmyslovým a obchodním zázemím
-2306. Cuneo – hlavní město provincie Cuneo, alpské město s podloubími, širokými třídami a výhledy na horské masivy
-2307. Alba – druhé největší město provincie Cuneo, historické centrum proslulé bílými lanýži, vínem a krajinou Langhe UNESCO
-2308. Novara – hlavní město provincie Novara, historické město s bazilikou San Gaudenzio, dómem a elegantním centrem
-2309. Borgomanero – druhé největší město provincie Novara, obchodní a dopravní centrum poblíž jezer Maggiore a Orta
-2310. Torino – hlavní město metropolitní oblasti Torino a regionu Piemonte, někdejší první hlavní město sjednocené Itálie s královskými paláci, muzei a architekturou
-2311. Moncalieri – druhé největší město metropolitní oblasti Torino, historické město s savojským zámkem a polohou jižně od Turína
-2312. Verbania – hlavní město provincie Verbano-Cusio-Ossola, jezerní město na Lago Maggiore se zahradami, vilami a promenádami
-2313. Domodossola – druhé největší město provincie Verbano-Cusio-Ossola, historické alpské centrum a dopravní brána do údolí Ossola
-2314. Vercelli – hlavní město provincie Vercelli, historické město s románskými kostely a tradicí pěstování rýže
-2315. Borgosesia – druhé největší město provincie Vercelli, historické a průmyslové centrum v údolí řeky Sesia
-2316. Valle d’Aosta – regionální přehled autonomního údolí Aosta, alpského regionu s Mont Blancem, Matterhornem, hrady, horskými údolími a zimními i letními středisky
-2317. Aosta – hlavní město Valle d’Aosta, římské památky, historické centrum, katedrála a alpská brána s výhledy na okolní hory
-2318. Sarre – druhá největší obec Valle d’Aosta, známá královským zámkem a polohou v údolí nedaleko Aosty
-2319. Liguria – regionální přehled Ligurie, italského pobřežního regionu s Ligurskou riviérou, barevnými přístavy, plážemi, historickými městy a horským zázemím
-2320. Genova – hlavní město metropolitní oblasti Genova a regionu Liguria, významná historická přístavní metropole s paláci UNESCO, starým přístavem a námořní tradicí
-2321. Rapallo – druhé významné město metropolitní oblasti Genova, přímořské letovisko s promenádou, přístavem a výchozím bodem k Portofinu
-2322. Imperia – hlavní město provincie Imperia, pobřežní město s přístavem, historickými čtvrtěmi Porto Maurizio a Oneglia a olivovou tradicí
-2323. Sanremo – největší město provincie Imperia, známé festivalem italské písně, kasinem, květinářstvím a elegantní Ligurskou riviérou
-2324. La Spezia – hlavní město provincie La Spezia, významný přístav a námořní centrum u zálivu Golfo dei Poeti, brána do Cinque Terre
-2325. Sarzana – druhé největší město provincie La Spezia, historické centrum s pevnostmi, středověkými ulicemi a polohou mezi Ligurií a Toskánskem
-2326. Savona – hlavní město provincie Savona, historické přístavní město s pevností Priamar, dómem a pobřežní promenádou
-2327. Albenga – druhé největší město provincie Savona, zachovalé středověké centrum, římské dědictví a přímořská krajina Riviera di Ponente
-2328. Trentino-Alto Adige/Südtirol – regionální přehled autonomního regionu tvořeného provinciemi Trento a Bolzano, alpská oblast s Dolomity UNESCO, horskými údolími, hrady, vinařstvím a německo-italskou kulturou
-2329. Bozen (Bolzano) – hlavní město Jižního Tyrolska, alpské město s historickým centrem, dómem, muzeem Ötziho a soužitím italské a německé kultury
-2330. Meran (Merano) – druhé největší město Jižního Tyrolska, elegantní lázeňské město s promenádami, termálními lázněmi, zahradami a horským panoramatem
-2331. Trento – hlavní město autonomní provincie Trento a regionu Trentino-Alto Adige, historické centrum s dómem, hradem Buonconsiglio a alpskou kulturou
-2332. Rovereto – druhé největší město provincie Trento, kulturní centrum s MART, historickým centrem a památkami první světové války
-2333. Friuli-Venezia Giulia – regionální přehled severovýchodní Itálie, oblast s Jadranským pobřežím, Julskými Alpami, historickými městy, vinicemi a slovinsko-furlanskou kulturou
-2334. Udine – hlavní město správní oblasti Udine, historické centrum s benátským náměstím, hradem a furlanskou kulturou
-2335. Codroipo – druhé největší město oblasti Udine, městské centrum v rovinaté furlanské krajině s historickými památkami a zemědělským zázemím
-2336. Pordenone – hlavní město správní oblasti Pordenone, historické centrum s podloubími, paláci a kulturními festivaly
-2337. Sacile – druhé největší město oblasti Pordenone, malebné historické centrum na řece Livenza s benátskou architekturou
-2338. Gorizia – hlavní město správní oblasti Gorizia, historické pohraniční město s hradem a středoevropským kulturním dědictvím
-2339. Monfalcone – druhé největší město oblasti Gorizia, přístavní a loděnicové centrum u Jadranu s pobřežními přírodními rezervacemi
-2340. Trieste – hlavní město regionu i správní oblasti Trieste, kosmopolitní přístavní město s náměstím Piazza Unità d’Italia, zámky a kavárenskou tradicí
-2341. Muggia – druhé největší město oblasti Trieste, malebné přímořské městečko s benátským historickým centrem a slovinsko-italskou kulturou
-2342. Veneto – regionální přehled Benátska, severovýchodní Itálie s Benátkami, Dolomity, historickými městy, vilami, lagunami a Jaderským pobřežím
-2343. Belluno – hlavní město provincie Belluno, alpské město s historickým centrem, Dolomity v okolí a horskou krajinou
-2344. Feltre – druhé významné město provincie Belluno, zachovalé historické centrum s renesančními paláci a výhledy na Dolomity
-2345. Padova – hlavní město provincie Padova, univerzitní a poutní město s bazilikou sv. Antonína, kaplí Scrovegni UNESCO a historickým centrem
-2346. Albignasego – druhé významné město provincie Padova, rozvíjející se městské centrum na jižním okraji Padovy
-2347. Rovigo – hlavní město provincie Rovigo, historické město v deltě Pádu s věžemi, paláci a kulturním centrem Polesine
-2348. Adria – druhé největší město provincie Rovigo, historické město s archeologickým dědictvím a polohou u delty Pádu
-2349. Treviso – hlavní město provincie Treviso, malebné město s kanály, freskami, hradbami a tradicí prosecca
-2350. Conegliano – druhé největší město provincie Treviso, vinařské centrum Prosecco s historickým hradem a starým městem
-2351. Venezia – hlavní město metropolitní oblasti Venezia a regionu Veneto, jedinečné město laguny s kanály, paláci a památkami UNESCO
-2352. Chioggia – druhé významné město metropolitní oblasti Venezia, rybářské přístavní město s kanály a historickým centrem na jižním okraji laguny
-2353. Verona – hlavní město provincie Verona, město UNESCO s římskou arénou, historickými náměstími a romantickou tradicí Romea a Julie
-2354. Villafranca di Verona – druhé významné město provincie Verona, historické město s hradem Scaligerů a strategickou polohou západně od Verony
-2355. Vicenza – hlavní město provincie Vicenza, město Palladiovy architektury UNESCO, elegantních paláců a historického centra
-2356. Bassano del Grappa – druhé největší město provincie Vicenza, malebné město u řeky Brenta s dřevěným mostem Ponte degli Alpini a tradicí grappy
-2357. Emilia-Romagna – regionální přehled severní Itálie, oblast s historickými městy, jadranským pobřežím, gastronomií, univerzitami a kulturním dědictvím
-2358. Bologna – hlavní město metropolitní oblasti Bologna a regionu Emilia-Romagna, univerzitní město s podloubími, středověkými věžemi a gastronomickou tradicí
-2359. Imola – druhé významné město metropolitní oblasti Bologna, historické město s pevností Rocca Sforzesca a známým závodním okruhem
-2360. Ferrara – hlavní město provincie Ferrara, renesanční město UNESCO s hradem Este, historickými paláci a městskými hradbami
-2361. Cento – druhé největší město provincie Ferrara, historické centrum s uměleckou tradicí a karnevalem
-2362. Forlì – hlavní město provincie Forlì-Cesena, historické město s náměstími, muzei a architekturou různých období
-2363. Cesena – druhé největší město provincie Forlì-Cesena, známé knihovnou Malatestiana UNESCO, pevností a historickým centrem
-2364. Modena – hlavní město provincie Modena, město UNESCO s dómem, románskou věží Ghirlandina a tradicí balzamikového octa i automobilů
-2365. Carpi – druhé největší město provincie Modena, renesanční náměstí, palác Pio a historické centrum
-2366. Parma – hlavní město provincie Parma, kulturní město s dómem, baptisteriem, operou a proslulou gastronomií
-2367. Fidenza – druhé největší město provincie Parma, historické centrum s románským dómem a obchodním zázemím
-2368. Piacenza – hlavní město provincie Piacenza, historické město na Pádu s paláci, náměstími a románskými památkami
-2369. Fiorenzuola d’Arda – druhé největší město provincie Piacenza, historické centrum v údolí řeky Arda a dopravní uzel
-2370. Ravenna – hlavní město provincie Ravenna, město UNESCO s raně křesťanskými mozaikami, bazilikami a historickým dědictvím
-2371. Faenza – druhé největší město provincie Ravenna, proslulé keramickou tradicí, muzeem keramiky a historickým centrem
-2372. Reggio Emilia – hlavní město provincie Reggio Emilia, historické město s náměstími, bazilikami a kulturní tradicí
-2373. Scandiano – druhé největší město provincie Reggio Emilia, historické město s pevností Rocca dei Boiardo a vinařským zázemím
-2374. Rimini – hlavní město provincie Rimini, známé přímořské letovisko s dlouhými plážemi, římskými památkami a živou promenádou
-2375. Riccione – druhé největší město provincie Rimini, oblíbené letovisko s plážemi, nákupními ulicemi a zábavními atrakcemi
-2376. Toscana – regionální přehled Toskánska, středoitalského regionu s renesanční Florencií, středověkými městy, zvlněnou krajinou, vinicemi, pobřežím a ostrovy toskánského souostroví
-2377. Firenze – hlavní město metropolitní oblasti Firenze a regionu Toscana, kolébka renesance s dómem, galerií Uffizi, paláci a historickým centrem UNESCO
-2378. Empoli – druhé nejlidnatější město metropolitní oblasti Firenze, historické centrum v údolí Arna s muzei, kostely a živou obchodní tradicí
-2379. Arezzo – hlavní město provincie Arezzo, historické toskánské město s Piazza Grande, středověkými kostely, freskami a etruským dědictvím
-2380. Montevarchi – druhé největší město provincie Arezzo, živé centrum Valdarno s historickým jádrem, muzei a obchodní tradicí
-2381. Grosseto – hlavní město provincie Grosseto, opevněné historické centrum v Maremma s dómem, náměstími a blízkostí přírodních parků i pobřeží
-2382. Follonica – druhé největší město provincie Grosseto, přímořské letovisko s plážemi, promenádou a průmyslovou historií železářství
-2383. Livorno – hlavní město provincie Livorno, významný přístav s kanály čtvrti Venezia Nuova, pevnostmi, promenádou a námořní kulturou
-2384. Piombino – druhé největší město provincie Livorno, historický přístav na pobřeží Tyrhénského moře s pevnostmi a výhledy na ostrov Elba
-2385. Lucca – hlavní město provincie Lucca, zachovalé historické město s renesančními hradbami, románskými kostely, věžemi a náměstími
-2386. Viareggio – druhé největší město provincie Lucca, elegantní přímořské letovisko s dlouhými plážemi, secesní architekturou a karnevalovou tradicí
-2387. Massa – hlavní město provincie Massa-Carrara, historické město pod Apuánskými Alpami s vévodským palácem a blízkostí pobřeží
-2388. Carrara – druhé největší město provincie Massa-Carrara, světově proslulé mramorem, kamenolomy, historickým centrem a uměleckou tradicí
-2389. Pisa – hlavní město provincie Pisa, historické univerzitní město s Piazza dei Miracoli, šikmou věží, dómem a kulturním dědictvím
-2390. Cascina – druhé největší město provincie Pisa, historické centrum mezi Pisou a Pontederou s kostely, tradičními trhy a městským zázemím
-2391. Pistoia – hlavní město provincie Pistoia, středověké město s dómem, baptisteriem, historickými náměstími a uměleckým dědictvím
-2392. Quarrata – druhé největší město provincie Pistoia, centrum nábytkářství a designu s historickými památkami a vilou La Magia UNESCO
-2393. Montemurlo – druhé největší město provincie Prato, průmyslové a obytné centrum s historickým hradem, textilem a výhledy na toskánskou krajinu
-2394. Siena – hlavní město provincie Siena, středověké město UNESCO s Piazza del Campo, dómem, paláci a tradicí slavného dostihu Palio
-2395. Poggibonsi – druhé největší město provincie Siena, historické a obchodní centrum Val d’Elsa s pevností, archeologickým parkem a vinařským zázemím
-2396. San Marino – přehled samostatného evropského mikrostátu San Marino, horské republiky obklopené Itálií s historickým dědictvím, středověkými věžemi, pevnostmi a panoramaty Apenin
-2397. Città di San Marino – hlavní město republiky San Marino, historické opevněné město na hoře Monte Titano s věžemi Guaita, Cesta a Montale, náměstími a památkami UNESCO
-2398. Marche – regionální přehled středoitalského regionu Marken, s jadranským pobřežím, Apeninami, renesančními městy, historickými vesnicemi a kulturním dědictvím
-2399. Ancona – hlavní město regionu Marche a provincie Ancona, přístavní město s katedrálou San Ciriaco, historickým centrem a výhledy na Jadran
-2400. Jesi – druhé významné město provincie Ancona, historické opevněné centrum s paláci, divadly a vinařskou tradicí Verdicchio
-2401. Ascoli Piceno – hlavní město provincie Ascoli Piceno, město travertinových náměstí, středověkých věží a architektury kolem Piazza del Popolo
-2402. San Benedetto del Tronto – druhé největší město provincie Ascoli Piceno, živé jadranské letovisko s rybářským přístavem, palmami a dlouhou promenádou
-2403. Fermo – hlavní město provincie Fermo, historické město na kopci s katedrálou, římskou cisternou a panoramaty pobřeží
-2404. Porto Sant’Elpidio – významné pobřežní město provincie Fermo, známé plážemi, promenádou a obuvnickou tradicí
-2405. Macerata – hlavní město provincie Macerata, historické univerzitní město s arénou Sferisterio, paláci a kulturními festivaly
-2406. Civitanova Marche – druhé největší město provincie Macerata, přístavní a přímořské centrum s plážemi, rybářskou tradicí a moderní promenádou
-2407. Pesaro – hlavní město provincie Pesaro e Urbino, jadranské město s historickým centrem, hudební tradicí Rossiniho a pobřežními promenádami
-2408. Urbino – historické univerzitní město provincie Pesaro e Urbino, renesanční centrum UNESCO s vévodským palácem a odkazem Rafaela
-2409. Umbria – regionální přehled středoitalského regionu Umbrie, zelené krajiny Apenin, středověkých měst, poutních míst, jezer a historických vesnic
-2410. Perugia – hlavní město regionu Umbria a provincie Perugia, etruské a středověké město na kopci s historickým centrem, univerzitami a kulturními festivaly
-2411. Foligno – druhé významné město provincie Perugia, historické centrum v údolí řeky Topino a důležitý dopravní i kulturní uzel Umbrie
-2412. Terni – hlavní město provincie Terni, průmyslové a historické město v údolí Nery, známé blízkostí vodopádů Cascata delle Marmore
-2413. Orvieto – významné historické město provincie Terni, dramaticky položené na tufové skále s gotickým dómem, podzemními chodbami a etruským dědictvím
-2414. Lazio – regionální přehled středoitalského regionu Lazio, krajiny kolem Říma, Apenin, Tyrhénského pobřeží, historických měst a archeologického dědictví
-2415. Frosinone – hlavní město provincie Frosinone, historické město v jižním Laziu s výhledy do údolí řeky Sacco a blízkostí Apenin
-2416. Cassino – významné město provincie Frosinone, známé opatstvím Montecassino, historickým dědictvím a polohou na jihu regionu
-2417. Latina – hlavní město provincie Latina, moderní město v oblasti Agro Pontino s architekturou 20. století a blízkostí pobřeží
-2418. Aprilia – druhé největší město provincie Latina, rozvíjející se městské a průmyslové centrum nedaleko Říma a pobřeží
-2419. Rieti – hlavní město provincie Rieti, historické město v údolí řeky Velino obklopené Apeninami a známé jako geografické srdce Itálie
-2420. Fara in Sabina – významné město provincie Rieti, historické centrum v Sabinských kopcích s panoramaty a kulturním dědictvím
-2421. Viterbo – hlavní město provincie Viterbo, středověké město s papežským palácem, hradbami, termálními prameny a historickou čtvrtí San Pellegrino
-2422. Tarquinia – významné historické město provincie Viterbo, proslulé etruskými nekropolemi UNESCO, archeologickým muzeem a starým městem
-2423. Abruzzo – regionální přehled středoitalského regionu Abruzzo, horské krajiny Apenin a Gran Sasso, národních parků, historických měst a jadranského pobřeží
-2424. L’Aquila – hlavní město regionu Abruzzo a provincie L’Aquila, historické město v Apeninách s bazilikami, pevností a blízkostí masivu Gran Sasso
-2425. Avezzano – druhé největší město provincie L’Aquila, významné centrum oblasti Marsica u jezera Fucino a podhůří Apenin
-2426. Teramo – hlavní město provincie Teramo, historické město mezi Gran Sasso a Jadranem s římskými památkami a katedrálou
-2427. Giulianova – významné pobřežní město provincie Teramo, přímořské letovisko s historickým centrem, přístavem a dlouhými plážemi
-2428. Pescara – hlavní město provincie Pescara, největší město Abruzza a živá jadranská metropole s plážemi, přístavem a kulturními památkami
-2429. Montesilvano – druhé největší město provincie Pescara, oblíbené pobřežní letovisko s plážemi, promenádou a moderním městským zázemím
-2430. Chieti – hlavní město provincie Chieti, historické město na kopci s římským dědictvím, archeologickým muzeem a výhledy na Jadran
-2431. Lanciano – významné historické město provincie Chieti, známé středověkým centrem, bazilikou eucharistického zázraku a kulturní tradicí
-2432. Molise – regionální přehled jižní Itálie, malého regionu mezi Apeninami a Jaderským mořem s historickými městy, horskými vesnicemi, archeologickými památkami a pobřežím
-2433. Campobasso – hlavní město regionu Molise a provincie Campobasso, historické město na kopci s hradem Monforte, starým centrem a panoramaty Apenin
-2434. Termoli – druhé největší město provincie Campobasso, jadranské přístavní a letoviskové město s opevněným starým městem, hradem a plážemi
-2435. Isernia – hlavní město provincie Isernia, historické město v údolí řeky Sordo s archeologickým dědictvím a blízkostí národních parků
-2436. Venafro – druhé největší město provincie Isernia, historické centrum na úpatí hor s římskými památkami, hradem Pandone a olivovou tradicí
-2437. Campania – regionální přehled jižní Itálie, Neapolského zálivu, Amalfitánského pobřeží, Vesuvu, historických měst, ostrovů a krajiny Apenin
-2438. Napoli – hlavní město metropolitní oblasti Napoli a regionu Campania, živá historická metropole s UNESCO centrem, archeologií, Vesuvem a neapolskou gastronomií
-2439. Giugliano in Campania – druhé nejlidnatější město metropolitní oblasti Napoli, rozsáhlé městské centrum severozápadně od Neapole poblíž pobřeží a archeologických lokalit
-2440. Salerno – hlavní město provincie Salerno, historické přístavní město s dómem, promenádou a branou k Amalfitánskému pobřeží a Cilentu
-2441. Battipaglia – druhé největší město provincie Salerno, významné dopravní a zemědělské centrum v nížině Sele
-2442. Caserta – hlavní město provincie Caserta, známé královským palácem UNESCO, rozlehlými zahradami a historickým centrem
-2443. Aversa – druhé největší město provincie Caserta, historické centrum severně od Neapole s normanským dědictvím a významnou městskou tradicí
-2444. Avellino – hlavní město provincie Avellino, město v Irpinských kopcích s historickým centrem, kulturními památkami a vinařským zázemím
-2445. Ariano Irpino – druhé významné město provincie Avellino, historické město na kopcích s normanským hradem, katedrálou a panoramaty Apenin
-2446. Benevento – hlavní město provincie Benevento, historické město s římským Trajánovým obloukem, divadlem, lombardským dědictvím a kostelem Santa Sofia UNESCO
-2447. Montesarchio – významné město provincie Benevento, historické centrum v údolí Caudina s věží a hradem na kopci a výhledy na Apeniny
+2274. Erlangen — významné univerzitní město ve Frankách s barokním centrem, Schlossgarten a technicko-vědeckou tradicí
+2275. Kempten — historické město v Allgäu s římskými kořeny, klášterním dědictvím a alpským zázemím
+2276. Waldkraiburg — významné město v Horním Bavorsku s poválečným vznikem, kulturním životem a průmyslovým dědictvím; nová SEO landing page navzdory dřívějšímu PSČ záznamu 1128
+2277. Bogen — historické město v okrese Straubing-Bogen nad Dunajem, s tradicí Gäuboden a poutním Bogenbergem; nová SEO landing page navzdory dřívějšímu PSČ záznamu 1317
+2278. Lombardia – regionální přehled Lombardie, severoitalského regionu s Milánem, jezery, Alpami, historickými městy, uměním a průmyslovou tradicí
+2279. Bergamo – hlavní město provincie Bergamo, historické Città Alta UNESCO a významné kulturní centrum Lombardie
+2280. Treviglio – druhé významné město provincie Bergamo, železniční uzel a historické centrum v rovinaté krajině
+2281. Brescia – hlavní město provincie Brescia, římské památky UNESCO, historické náměstí a kulturní dědictví
+2282. Desenzano del Garda – druhé největší město provincie Brescia, živé letovisko u Gardského jezera s přístavem a historickým centrem
+2283. Como – hlavní město provincie Como, elegantní jezerní město s katedrálou, promenádou a výhledy na Alpy
+2284. Cantù – druhé největší město provincie Como, známé nábytkářskou tradicí, historickým centrem a bazilikou San Vincenzo
+2285. Cremona – hlavní město provincie Cremona, město houslařství s dómem, Torrazzo a hudební tradicí
+2286. Crema – druhé největší město provincie Cremona, historické město s renesančními paláci, náměstími a filmovou atmosférou
+2287. Lecco – hlavní město provincie Lecco, město u jezera Como obklopené horami a spojené s literárním dílem I Promessi Sposi
+2288. Merate – druhé významné město provincie Lecco, historické centrum v Brianze a zázemí pro výlety do okolní krajiny
+2289. Lodi – hlavní město provincie Lodi, historické město s renesančním náměstím, katedrálou a řekou Adda
+2290. Codogno – druhé významné město provincie Lodi, zemědělské a železniční centrum s historickým jádrem
+2291. Mantova – hlavní město provincie Mantova, renesanční město Gonzagů s paláci, jezery a památkami UNESCO
+2292. Castiglione delle Stiviere – druhé největší město provincie Mantova, historické centrum a významné kulturní i průmyslové zázemí
+2293. Milano – hlavní město metropolitní oblasti Milano a Lombardie, světová metropole módy, designu, umění a architektury
+2294. Sesto San Giovanni – druhé největší město metropolitní oblasti Milano, významné bývalé průmyslové centrum s moderní městskou proměnou
+2295. Monza – hlavní město provincie Monza e della Brianza, známé královskou vilou, parkem a závodním okruhem Formula 1
+2296. Lissone – druhé největší město provincie Monza e della Brianza, centrum nábytkářství a designu v oblasti Brianza
+2297. Pavia – hlavní město provincie Pavia, univerzitní město s historickým centrem, klášterem Certosa a krytým mostem přes Ticino
+2298. Vigevano – druhé největší město provincie Pavia, renesanční Piazza Ducale, vévodský zámek a tradice obuvnictví
+2299. Sondrio – hlavní město provincie Sondrio, alpské město v údolí Valtellina s historickým centrem a horskou krajinou
+2300. Morbegno – druhé významné město provincie Sondrio, historické centrum ve Valtellině a brána k alpským údolím
+2301. Varese – hlavní město provincie Varese, zahradní město s vilami, parky a blízkostí jezer i Alp
+2302. Busto Arsizio – druhé největší město provincie Varese, historické textilní centrum s průmyslovým dědictvím a městskou kulturou
+2303. Piemonte – regionální přehled Piemontu, severozápadní Itálie s Alpami, Turínem, historickými městy, vinicemi Langhe a jezery
+2304. Alessandria – hlavní město provincie Alessandria, historické město s citadelou, náměstími a polohou v srdci Monferrata
+2305. Casale Monferrato – druhé největší město provincie Alessandria, historické centrum s dómem, synagogou a vinařskou tradicí
+2306. Asti – hlavní město provincie Asti, středověké město věží a paláců proslulé vínem Asti Spumante
+2307. Canelli – druhé největší město provincie Asti, vinařské centrum s podzemními katedrálami vína a krajinou Monferrata
+2308. Biella – hlavní město provincie Biella, historické město pod Alpami s textilní tradicí a čtvrtí Piazzo
+2309. Cossato – druhé největší město provincie Biella, městské centrum v oblasti Biellese s průmyslovým a obchodním zázemím
+2310. Cuneo – hlavní město provincie Cuneo, alpské město s podloubími, širokými třídami a výhledy na horské masivy
+2311. Alba – druhé největší město provincie Cuneo, historické centrum proslulé bílými lanýži, vínem a krajinou Langhe UNESCO
+2312. Novara – hlavní město provincie Novara, historické město s bazilikou San Gaudenzio, dómem a elegantním centrem
+2313. Borgomanero – druhé největší město provincie Novara, obchodní a dopravní centrum poblíž jezer Maggiore a Orta
+2314. Torino – hlavní město metropolitní oblasti Torino a regionu Piemonte, někdejší první hlavní město sjednocené Itálie s královskými paláci, muzei a architekturou
+2315. Moncalieri – druhé největší město metropolitní oblasti Torino, historické město s savojským zámkem a polohou jižně od Turína
+2316. Verbania – hlavní město provincie Verbano-Cusio-Ossola, jezerní město na Lago Maggiore se zahradami, vilami a promenádami
+2317. Domodossola – druhé největší město provincie Verbano-Cusio-Ossola, historické alpské centrum a dopravní brána do údolí Ossola
+2318. Vercelli – hlavní město provincie Vercelli, historické město s románskými kostely a tradicí pěstování rýže
+2319. Borgosesia – druhé největší město provincie Vercelli, historické a průmyslové centrum v údolí řeky Sesia
+2320. Valle d’Aosta – regionální přehled autonomního údolí Aosta, alpského regionu s Mont Blancem, Matterhornem, hrady, horskými údolími a zimními i letními středisky
+2321. Aosta – hlavní město Valle d’Aosta, římské památky, historické centrum, katedrála a alpská brána s výhledy na okolní hory
+2322. Sarre – druhá největší obec Valle d’Aosta, známá královským zámkem a polohou v údolí nedaleko Aosty
+2323. Liguria – regionální přehled Ligurie, italského pobřežního regionu s Ligurskou riviérou, barevnými přístavy, plážemi, historickými městy a horským zázemím
+2324. Genova – hlavní město metropolitní oblasti Genova a regionu Liguria, významná historická přístavní metropole s paláci UNESCO, starým přístavem a námořní tradicí
+2325. Rapallo – druhé významné město metropolitní oblasti Genova, přímořské letovisko s promenádou, přístavem a výchozím bodem k Portofinu
+2326. Imperia – hlavní město provincie Imperia, pobřežní město s přístavem, historickými čtvrtěmi Porto Maurizio a Oneglia a olivovou tradicí
+2327. Sanremo – největší město provincie Imperia, známé festivalem italské písně, kasinem, květinářstvím a elegantní Ligurskou riviérou
+2328. La Spezia – hlavní město provincie La Spezia, významný přístav a námořní centrum u zálivu Golfo dei Poeti, brána do Cinque Terre
+2329. Sarzana – druhé největší město provincie La Spezia, historické centrum s pevnostmi, středověkými ulicemi a polohou mezi Ligurií a Toskánskem
+2330. Savona – hlavní město provincie Savona, historické přístavní město s pevností Priamar, dómem a pobřežní promenádou
+2331. Albenga – druhé největší město provincie Savona, zachovalé středověké centrum, římské dědictví a přímořská krajina Riviera di Ponente
+2332. Trentino-Alto Adige/Südtirol – regionální přehled autonomního regionu tvořeného provinciemi Trento a Bolzano, alpská oblast s Dolomity UNESCO, horskými údolími, hrady, vinařstvím a německo-italskou kulturou
+2333. Bozen (Bolzano) – hlavní město Jižního Tyrolska, alpské město s historickým centrem, dómem, muzeem Ötziho a soužitím italské a německé kultury
+2334. Meran (Merano) – druhé největší město Jižního Tyrolska, elegantní lázeňské město s promenádami, termálními lázněmi, zahradami a horským panoramatem
+2335. Trento – hlavní město autonomní provincie Trento a regionu Trentino-Alto Adige, historické centrum s dómem, hradem Buonconsiglio a alpskou kulturou
+2336. Rovereto – druhé největší město provincie Trento, kulturní centrum s MART, historickým centrem a památkami první světové války
+2337. Friuli-Venezia Giulia – regionální přehled severovýchodní Itálie, oblast s Jadranským pobřežím, Julskými Alpami, historickými městy, vinicemi a slovinsko-furlanskou kulturou
+2338. Udine – hlavní město správní oblasti Udine, historické centrum s benátským náměstím, hradem a furlanskou kulturou
+2339. Codroipo – druhé největší město oblasti Udine, městské centrum v rovinaté furlanské krajině s historickými památkami a zemědělským zázemím
+2340. Pordenone – hlavní město správní oblasti Pordenone, historické centrum s podloubími, paláci a kulturními festivaly
+2341. Sacile – druhé největší město oblasti Pordenone, malebné historické centrum na řece Livenza s benátskou architekturou
+2342. Gorizia – hlavní město správní oblasti Gorizia, historické pohraniční město s hradem a středoevropským kulturním dědictvím
+2343. Monfalcone – druhé největší město oblasti Gorizia, přístavní a loděnicové centrum u Jadranu s pobřežními přírodními rezervacemi
+2344. Trieste – hlavní město regionu i správní oblasti Trieste, kosmopolitní přístavní město s náměstím Piazza Unità d’Italia, zámky a kavárenskou tradicí
+2345. Muggia – druhé největší město oblasti Trieste, malebné přímořské městečko s benátským historickým centrem a slovinsko-italskou kulturou
+2346. Veneto – regionální přehled Benátska, severovýchodní Itálie s Benátkami, Dolomity, historickými městy, vilami, lagunami a Jaderským pobřežím
+2347. Belluno – hlavní město provincie Belluno, alpské město s historickým centrem, Dolomity v okolí a horskou krajinou
+2348. Feltre – druhé významné město provincie Belluno, zachovalé historické centrum s renesančními paláci a výhledy na Dolomity
+2349. Padova – hlavní město provincie Padova, univerzitní a poutní město s bazilikou sv. Antonína, kaplí Scrovegni UNESCO a historickým centrem
+2350. Albignasego – druhé významné město provincie Padova, rozvíjející se městské centrum na jižním okraji Padovy
+2351. Rovigo – hlavní město provincie Rovigo, historické město v deltě Pádu s věžemi, paláci a kulturním centrem Polesine
+2352. Adria – druhé největší město provincie Rovigo, historické město s archeologickým dědictvím a polohou u delty Pádu
+2353. Treviso – hlavní město provincie Treviso, malebné město s kanály, freskami, hradbami a tradicí prosecca
+2354. Conegliano – druhé největší město provincie Treviso, vinařské centrum Prosecco s historickým hradem a starým městem
+2355. Venezia – hlavní město metropolitní oblasti Venezia a regionu Veneto, jedinečné město laguny s kanály, paláci a památkami UNESCO
+2356. Chioggia – druhé významné město metropolitní oblasti Venezia, rybářské přístavní město s kanály a historickým centrem na jižním okraji laguny
+2357. Verona – hlavní město provincie Verona, město UNESCO s římskou arénou, historickými náměstími a romantickou tradicí Romea a Julie
+2358. Villafranca di Verona – druhé významné město provincie Verona, historické město s hradem Scaligerů a strategickou polohou západně od Verony
+2359. Vicenza – hlavní město provincie Vicenza, město Palladiovy architektury UNESCO, elegantních paláců a historického centra
+2360. Bassano del Grappa – druhé největší město provincie Vicenza, malebné město u řeky Brenta s dřevěným mostem Ponte degli Alpini a tradicí grappy
+2361. Emilia-Romagna – regionální přehled severní Itálie, oblast s historickými městy, jadranským pobřežím, gastronomií, univerzitami a kulturním dědictvím
+2362. Bologna – hlavní město metropolitní oblasti Bologna a regionu Emilia-Romagna, univerzitní město s podloubími, středověkými věžemi a gastronomickou tradicí
+2363. Imola – druhé významné město metropolitní oblasti Bologna, historické město s pevností Rocca Sforzesca a známým závodním okruhem
+2364. Ferrara – hlavní město provincie Ferrara, renesanční město UNESCO s hradem Este, historickými paláci a městskými hradbami
+2365. Cento – druhé největší město provincie Ferrara, historické centrum s uměleckou tradicí a karnevalem
+2366. Forlì – hlavní město provincie Forlì-Cesena, historické město s náměstími, muzei a architekturou různých období
+2367. Cesena – druhé největší město provincie Forlì-Cesena, známé knihovnou Malatestiana UNESCO, pevností a historickým centrem
+2368. Modena – hlavní město provincie Modena, město UNESCO s dómem, románskou věží Ghirlandina a tradicí balzamikového octa i automobilů
+2369. Carpi – druhé největší město provincie Modena, renesanční náměstí, palác Pio a historické centrum
+2370. Parma – hlavní město provincie Parma, kulturní město s dómem, baptisteriem, operou a proslulou gastronomií
+2371. Fidenza – druhé největší město provincie Parma, historické centrum s románským dómem a obchodním zázemím
+2372. Piacenza – hlavní město provincie Piacenza, historické město na Pádu s paláci, náměstími a románskými památkami
+2373. Fiorenzuola d’Arda – druhé největší město provincie Piacenza, historické centrum v údolí řeky Arda a dopravní uzel
+2374. Ravenna – hlavní město provincie Ravenna, město UNESCO s raně křesťanskými mozaikami, bazilikami a historickým dědictvím
+2375. Faenza – druhé největší město provincie Ravenna, proslulé keramickou tradicí, muzeem keramiky a historickým centrem
+2376. Reggio Emilia – hlavní město provincie Reggio Emilia, historické město s náměstími, bazilikami a kulturní tradicí
+2377. Scandiano – druhé největší město provincie Reggio Emilia, historické město s pevností Rocca dei Boiardo a vinařským zázemím
+2378. Rimini – hlavní město provincie Rimini, známé přímořské letovisko s dlouhými plážemi, římskými památkami a živou promenádou
+2379. Riccione – druhé největší město provincie Rimini, oblíbené letovisko s plážemi, nákupními ulicemi a zábavními atrakcemi
+2380. Toscana – regionální přehled Toskánska, středoitalského regionu s renesanční Florencií, středověkými městy, zvlněnou krajinou, vinicemi, pobřežím a ostrovy toskánského souostroví
+2381. Firenze – hlavní město metropolitní oblasti Firenze a regionu Toscana, kolébka renesance s dómem, galerií Uffizi, paláci a historickým centrem UNESCO
+2382. Empoli – druhé nejlidnatější město metropolitní oblasti Firenze, historické centrum v údolí Arna s muzei, kostely a živou obchodní tradicí
+2383. Arezzo – hlavní město provincie Arezzo, historické toskánské město s Piazza Grande, středověkými kostely, freskami a etruským dědictvím
+2384. Montevarchi – druhé největší město provincie Arezzo, živé centrum Valdarno s historickým jádrem, muzei a obchodní tradicí
+2385. Grosseto – hlavní město provincie Grosseto, opevněné historické centrum v Maremma s dómem, náměstími a blízkostí přírodních parků i pobřeží
+2386. Follonica – druhé největší město provincie Grosseto, přímořské letovisko s plážemi, promenádou a průmyslovou historií železářství
+2387. Livorno – hlavní město provincie Livorno, významný přístav s kanály čtvrti Venezia Nuova, pevnostmi, promenádou a námořní kulturou
+2388. Piombino – druhé největší město provincie Livorno, historický přístav na pobřeží Tyrhénského moře s pevnostmi a výhledy na ostrov Elba
+2389. Lucca – hlavní město provincie Lucca, zachovalé historické město s renesančními hradbami, románskými kostely, věžemi a náměstími
+2390. Viareggio – druhé největší město provincie Lucca, elegantní přímořské letovisko s dlouhými plážemi, secesní architekturou a karnevalovou tradicí
+2391. Massa – hlavní město provincie Massa-Carrara, historické město pod Apuánskými Alpami s vévodským palácem a blízkostí pobřeží
+2392. Carrara – druhé největší město provincie Massa-Carrara, světově proslulé mramorem, kamenolomy, historickým centrem a uměleckou tradicí
+2393. Pisa – hlavní město provincie Pisa, historické univerzitní město s Piazza dei Miracoli, šikmou věží, dómem a kulturním dědictvím
+2394. Cascina – druhé největší město provincie Pisa, historické centrum mezi Pisou a Pontederou s kostely, tradičními trhy a městským zázemím
+2395. Pistoia – hlavní město provincie Pistoia, středověké město s dómem, baptisteriem, historickými náměstími a uměleckým dědictvím
+2396. Quarrata – druhé největší město provincie Pistoia, centrum nábytkářství a designu s historickými památkami a vilou La Magia UNESCO
+2397. Montemurlo – druhé největší město provincie Prato, průmyslové a obytné centrum s historickým hradem, textilem a výhledy na toskánskou krajinu
+2398. Siena – hlavní město provincie Siena, středověké město UNESCO s Piazza del Campo, dómem, paláci a tradicí slavného dostihu Palio
+2399. Poggibonsi – druhé největší město provincie Siena, historické a obchodní centrum Val d’Elsa s pevností, archeologickým parkem a vinařským zázemím
+2400. San Marino – přehled samostatného evropského mikrostátu San Marino, horské republiky obklopené Itálií s historickým dědictvím, středověkými věžemi, pevnostmi a panoramaty Apenin
+2401. Città di San Marino – hlavní město republiky San Marino, historické opevněné město na hoře Monte Titano s věžemi Guaita, Cesta a Montale, náměstími a památkami UNESCO
+2402. Marche – regionální přehled středoitalského regionu Marken, s jadranským pobřežím, Apeninami, renesančními městy, historickými vesnicemi a kulturním dědictvím
+2403. Ancona – hlavní město regionu Marche a provincie Ancona, přístavní město s katedrálou San Ciriaco, historickým centrem a výhledy na Jadran
+2404. Jesi – druhé významné město provincie Ancona, historické opevněné centrum s paláci, divadly a vinařskou tradicí Verdicchio
+2405. Ascoli Piceno – hlavní město provincie Ascoli Piceno, město travertinových náměstí, středověkých věží a architektury kolem Piazza del Popolo
+2406. San Benedetto del Tronto – druhé největší město provincie Ascoli Piceno, živé jadranské letovisko s rybářským přístavem, palmami a dlouhou promenádou
+2407. Fermo – hlavní město provincie Fermo, historické město na kopci s katedrálou, římskou cisternou a panoramaty pobřeží
+2408. Porto Sant’Elpidio – významné pobřežní město provincie Fermo, známé plážemi, promenádou a obuvnickou tradicí
+2409. Macerata – hlavní město provincie Macerata, historické univerzitní město s arénou Sferisterio, paláci a kulturními festivaly
+2410. Civitanova Marche – druhé největší město provincie Macerata, přístavní a přímořské centrum s plážemi, rybářskou tradicí a moderní promenádou
+2411. Pesaro – hlavní město provincie Pesaro e Urbino, jadranské město s historickým centrem, hudební tradicí Rossiniho a pobřežními promenádami
+2412. Urbino – historické univerzitní město provincie Pesaro e Urbino, renesanční centrum UNESCO s vévodským palácem a odkazem Rafaela
+2413. Umbria – regionální přehled středoitalského regionu Umbrie, zelené krajiny Apenin, středověkých měst, poutních míst, jezer a historických vesnic
+2414. Perugia – hlavní město regionu Umbria a provincie Perugia, etruské a středověké město na kopci s historickým centrem, univerzitami a kulturními festivaly
+2415. Foligno – druhé významné město provincie Perugia, historické centrum v údolí řeky Topino a důležitý dopravní i kulturní uzel Umbrie
+2416. Terni – hlavní město provincie Terni, průmyslové a historické město v údolí Nery, známé blízkostí vodopádů Cascata delle Marmore
+2417. Orvieto – významné historické město provincie Terni, dramaticky položené na tufové skále s gotickým dómem, podzemními chodbami a etruským dědictvím
+2418. Lazio – regionální přehled středoitalského regionu Lazio, krajiny kolem Říma, Apenin, Tyrhénského pobřeží, historických měst a archeologického dědictví
+2419. Frosinone – hlavní město provincie Frosinone, historické město v jižním Laziu s výhledy do údolí řeky Sacco a blízkostí Apenin
+2420. Cassino – významné město provincie Frosinone, známé opatstvím Montecassino, historickým dědictvím a polohou na jihu regionu
+2421. Latina – hlavní město provincie Latina, moderní město v oblasti Agro Pontino s architekturou 20. století a blízkostí pobřeží
+2422. Aprilia – druhé největší město provincie Latina, rozvíjející se městské a průmyslové centrum nedaleko Říma a pobřeží
+2423. Rieti – hlavní město provincie Rieti, historické město v údolí řeky Velino obklopené Apeninami a známé jako geografické srdce Itálie
+2424. Fara in Sabina – významné město provincie Rieti, historické centrum v Sabinských kopcích s panoramaty a kulturním dědictvím
+2425. Viterbo – hlavní město provincie Viterbo, středověké město s papežským palácem, hradbami, termálními prameny a historickou čtvrtí San Pellegrino
+2426. Tarquinia – významné historické město provincie Viterbo, proslulé etruskými nekropolemi UNESCO, archeologickým muzeem a starým městem
+2427. Abruzzo – regionální přehled středoitalského regionu Abruzzo, horské krajiny Apenin a Gran Sasso, národních parků, historických měst a jadranského pobřeží
+2428. L’Aquila – hlavní město regionu Abruzzo a provincie L’Aquila, historické město v Apeninách s bazilikami, pevností a blízkostí masivu Gran Sasso
+2429. Avezzano – druhé největší město provincie L’Aquila, významné centrum oblasti Marsica u jezera Fucino a podhůří Apenin
+2430. Teramo – hlavní město provincie Teramo, historické město mezi Gran Sasso a Jadranem s římskými památkami a katedrálou
+2431. Giulianova – významné pobřežní město provincie Teramo, přímořské letovisko s historickým centrem, přístavem a dlouhými plážemi
+2432. Pescara – hlavní město provincie Pescara, největší město Abruzza a živá jadranská metropole s plážemi, přístavem a kulturními památkami
+2433. Montesilvano – druhé největší město provincie Pescara, oblíbené pobřežní letovisko s plážemi, promenádou a moderním městským zázemím
+2434. Chieti – hlavní město provincie Chieti, historické město na kopci s římským dědictvím, archeologickým muzeem a výhledy na Jadran
+2435. Lanciano – významné historické město provincie Chieti, známé středověkým centrem, bazilikou eucharistického zázraku a kulturní tradicí
+2436. Molise – regionální přehled jižní Itálie, malého regionu mezi Apeninami a Jaderským mořem s historickými městy, horskými vesnicemi, archeologickými památkami a pobřežím
+2437. Campobasso – hlavní město regionu Molise a provincie Campobasso, historické město na kopci s hradem Monforte, starým centrem a panoramaty Apenin
+2438. Termoli – druhé největší město provincie Campobasso, jadranské přístavní a letoviskové město s opevněným starým městem, hradem a plážemi
+2439. Isernia – hlavní město provincie Isernia, historické město v údolí řeky Sordo s archeologickým dědictvím a blízkostí národních parků
+2440. Venafro – druhé největší město provincie Isernia, historické centrum na úpatí hor s římskými památkami, hradem Pandone a olivovou tradicí
+2441. Campania – regionální přehled jižní Itálie, Neapolského zálivu, Amalfitánského pobřeží, Vesuvu, historických měst, ostrovů a krajiny Apenin
+2442. Napoli – hlavní město metropolitní oblasti Napoli a regionu Campania, živá historická metropole s UNESCO centrem, archeologií, Vesuvem a neapolskou gastronomií
+2443. Giugliano in Campania – druhé nejlidnatější město metropolitní oblasti Napoli, rozsáhlé městské centrum severozápadně od Neapole poblíž pobřeží a archeologických lokalit
+2444. Salerno – hlavní město provincie Salerno, historické přístavní město s dómem, promenádou a branou k Amalfitánskému pobřeží a Cilentu
+2445. Battipaglia – druhé největší město provincie Salerno, významné dopravní a zemědělské centrum v nížině Sele
+2446. Caserta – hlavní město provincie Caserta, známé královským palácem UNESCO, rozlehlými zahradami a historickým centrem
+2447. Aversa – druhé největší město provincie Caserta, historické centrum severně od Neapole s normanským dědictvím a významnou městskou tradicí
+2448. Avellino – hlavní město provincie Avellino, město v Irpinských kopcích s historickým centrem, kulturními památkami a vinařským zázemím
+2449. Ariano Irpino – druhé významné město provincie Avellino, historické město na kopcích s normanským hradem, katedrálou a panoramaty Apenin
+2450. Benevento – hlavní město provincie Benevento, historické město s římským Trajánovým obloukem, divadlem, lombardským dědictvím a kostelem Santa Sofia UNESCO
+2451. Montesarchio – významné město provincie Benevento, historické centrum v údolí Caudina s věží a hradem na kopci a výhledy na Apeniny
 
-2448. Puglia (Apulien) – regionální přehled jihovýchodní Itálie, oblasti Salenta, jadranského a Jónského pobřeží, olivových hájů, trulli, historických měst a středomořské kultury
-2449. Bari – hlavní město regionu Puglia a metropolitní oblasti Bari, významné jadranské přístavní město se starým městem, bazilikou sv. Mikuláše a pobřežní promenádou
-2450. Monopoli – významné město metropolitní oblasti Bari, malebný historický přístav s opevněným centrem, rybářskou tradicí a plážemi
-2451. Barletta – jedno ze správních center provincie Barletta-Andria-Trani, historické město s hradem, kolosem a pobřežní promenádou
-2452. Trani – jedno ze správních center provincie Barletta-Andria-Trani, přístavní město s románskou katedrálou u moře a historickým centrem
-2453. Brindisi – hlavní město provincie Brindisi, historický přístav na Jadranu s římskými sloupy, nábřežím a významnou námořní tradicí
-2454. Ostuni – významné město provincie Brindisi, proslulé bíle omítnutým historickým centrem na kopci a panoramaty olivové krajiny
-2455. Foggia – hlavní město provincie Foggia, historické a zemědělské centrum Tavoliere s katedrálou, náměstími a kulturním dědictvím
-2456. Manfredonia – významné pobřežní město provincie Foggia, přístavní centrum u poloostrova Gargano s hradem a přírodními scenériemi
-2457. Lecce – hlavní město provincie Lecce, barokní město Salenta s bohatě zdobenými kostely, římským amfiteátrem a historickým centrem
-2458. Nardò – významné město provincie Lecce, elegantní historické centrum s barokními paláci a blízkostí pobřeží Jónského moře
-2459. Taranto – hlavní město provincie Taranto, historické přístavní město mezi dvěma moři s antickým dědictvím, starým městem a námořní tradicí
-2460. Martina Franca – významné město provincie Taranto, barokní centrum v údolí Itria s paláci, úzkými uličkami a tradiční architekturou
+2452. Puglia (Apulien) – regionální přehled jihovýchodní Itálie, oblasti Salenta, jadranského a Jónského pobřeží, olivových hájů, trulli, historických měst a středomořské kultury
+2453. Bari – hlavní město regionu Puglia a metropolitní oblasti Bari, významné jadranské přístavní město se starým městem, bazilikou sv. Mikuláše a pobřežní promenádou
+2454. Monopoli – významné město metropolitní oblasti Bari, malebný historický přístav s opevněným centrem, rybářskou tradicí a plážemi
+2455. Barletta – jedno ze správních center provincie Barletta-Andria-Trani, historické město s hradem, kolosem a pobřežní promenádou
+2456. Trani – jedno ze správních center provincie Barletta-Andria-Trani, přístavní město s románskou katedrálou u moře a historickým centrem
+2457. Brindisi – hlavní město provincie Brindisi, historický přístav na Jadranu s římskými sloupy, nábřežím a významnou námořní tradicí
+2458. Ostuni – významné město provincie Brindisi, proslulé bíle omítnutým historickým centrem na kopci a panoramaty olivové krajiny
+2459. Foggia – hlavní město provincie Foggia, historické a zemědělské centrum Tavoliere s katedrálou, náměstími a kulturním dědictvím
+2460. Manfredonia – významné pobřežní město provincie Foggia, přístavní centrum u poloostrova Gargano s hradem a přírodními scenériemi
+2461. Lecce – hlavní město provincie Lecce, barokní město Salenta s bohatě zdobenými kostely, římským amfiteátrem a historickým centrem
+2462. Nardò – významné město provincie Lecce, elegantní historické centrum s barokními paláci a blízkostí pobřeží Jónského moře
+2463. Taranto – hlavní město provincie Taranto, historické přístavní město mezi dvěma moři s antickým dědictvím, starým městem a námořní tradicí
+2464. Martina Franca – významné město provincie Taranto, barokní centrum v údolí Itria s paláci, úzkými uličkami a tradiční architekturou
 
-2461. Basilicata – regionální přehled jižní Itálie, hornaté oblasti mezi Apeninami a Jónským mořem s historickými městy, skalními vesnicemi, archeologickým dědictvím a přírodními parky
-2462. Potenza – hlavní město regionu Basilicata a provincie Potenza, horské město s historickým centrem, katedrálou a panoramaty Apenin
-2463. Melfi – významné město provincie Potenza, historické centrum s normanským hradem, katedrálou a archeologickým dědictvím oblasti Vulture
-2464. Matera – hlavní město provincie Matera, světově proslulé skalní čtvrti Sassi UNESCO, jeskynní obydlí, kostely a dramatická krajina
-2465. Policoro – významné město provincie Matera, jónské pobřežní centrum s archeologickým dědictvím antického Herakleia, plážemi a přírodními rezervacemi
+2465. Basilicata – regionální přehled jižní Itálie, hornaté oblasti mezi Apeninami a Jónským mořem s historickými městy, skalními vesnicemi, archeologickým dědictvím a přírodními parky
+2466. Potenza – hlavní město regionu Basilicata a provincie Potenza, horské město s historickým centrem, katedrálou a panoramaty Apenin
+2467. Melfi – významné město provincie Potenza, historické centrum s normanským hradem, katedrálou a archeologickým dědictvím oblasti Vulture
+2468. Matera – hlavní město provincie Matera, světově proslulé skalní čtvrti Sassi UNESCO, jeskynní obydlí, kostely a dramatická krajina
+2469. Policoro – významné město provincie Matera, jónské pobřežní centrum s archeologickým dědictvím antického Herakleia, plážemi a přírodními rezervacemi
 
-2466. Calabria (Kalábrie) – regionální přehled jižní Itálie, hornaté oblasti na špičce italské boty mezi Tyrhénským a Jónským mořem, s plážemi, historickými městy, národními parky a řeckým kulturním dědictvím
-2467. Catanzaro – hlavní město regionu Calabria a provincie Catanzaro, město na kopcích s historickým centrem, mostem Morandi a blízkostí jónského pobřeží
-2468. Lamezia Terme – významné město provincie Catanzaro, dopravní a lázeňské centrum s historickými čtvrtěmi, termálními prameny a polohou mezi dvěma pobřežími
-2469. Cosenza – hlavní město provincie Cosenza, historické město na soutoku řek s významným starým centrem, hradem a kulturní tradicí
-2470. Corigliano-Rossano – významné město provincie Cosenza, rozsáhlé pobřežní město s historickými jádry Corigliano a Rossano, byzantským dědictvím a jónskými plážemi
-2471. Crotone – hlavní město provincie Crotone, jónské přístavní město s antickým řeckým dědictvím, hradem a pobřežními archeologickými lokalitami
-2472. Isola di Capo Rizzuto – významné pobřežní centrum provincie Crotone, známé chráněnou mořskou oblastí, plážemi a přírodní krajinou
-2473. Reggio Calabria – hlavní město metropolitní oblasti Reggio Calabria, přístavní město s archeologickým muzeem bronzů z Riace, promenádou a výhledy na Sicílii
-2474. Gioia Tauro – významné město metropolitní oblasti Reggio Calabria, přístavní a obchodní centrum na pobřeží Tyrhénského moře
-2475. Vibo Valentia – hlavní město provincie Vibo Valentia, historické město na kopci s hradem, archeologickým muzeem a výhledy na pobřeží
-2476. Tropea – významné město provincie Vibo Valentia, ikonické přímořské letovisko s historickým centrem na útesu, plážemi a svatyní Santa Maria dell’Isola
+2470. Calabria (Kalábrie) – regionální přehled jižní Itálie, hornaté oblasti na špičce italské boty mezi Tyrhénským a Jónským mořem, s plážemi, historickými městy, národními parky a řeckým kulturním dědictvím
+2471. Catanzaro – hlavní město regionu Calabria a provincie Catanzaro, město na kopcích s historickým centrem, mostem Morandi a blízkostí jónského pobřeží
+2472. Lamezia Terme – významné město provincie Catanzaro, dopravní a lázeňské centrum s historickými čtvrtěmi, termálními prameny a polohou mezi dvěma pobřežími
+2473. Cosenza – hlavní město provincie Cosenza, historické město na soutoku řek s významným starým centrem, hradem a kulturní tradicí
+2474. Corigliano-Rossano – významné město provincie Cosenza, rozsáhlé pobřežní město s historickými jádry Corigliano a Rossano, byzantským dědictvím a jónskými plážemi
+2475. Crotone – hlavní město provincie Crotone, jónské přístavní město s antickým řeckým dědictvím, hradem a pobřežními archeologickými lokalitami
+2476. Isola di Capo Rizzuto – významné pobřežní centrum provincie Crotone, známé chráněnou mořskou oblastí, plážemi a přírodní krajinou
+2477. Reggio Calabria – hlavní město metropolitní oblasti Reggio Calabria, přístavní město s archeologickým muzeem bronzů z Riace, promenádou a výhledy na Sicílii
+2478. Gioia Tauro – významné město metropolitní oblasti Reggio Calabria, přístavní a obchodní centrum na pobřeží Tyrhénského moře
+2479. Vibo Valentia – hlavní město provincie Vibo Valentia, historické město na kopci s hradem, archeologickým muzeem a výhledy na pobřeží
+2480. Tropea – významné město provincie Vibo Valentia, ikonické přímořské letovisko s historickým centrem na útesu, plážemi a svatyní Santa Maria dell’Isola
 
-2477. Sicilia (Sicílie) – regionální přehled největšího ostrova Středomoří, sopečné krajiny Etny, antických památek, barokních měst, pobřeží a menších ostrovů
-2478. Palermo – hlavní město regionu Sicilia a metropolitní oblasti Palermo, kulturní centrum s arab normanskými památkami, historickými trhy a paláci
-2479. Cefalù – významné město metropolitní oblasti Palermo, přímořské historické centrum s normanskou katedrálou, plážemi a skalním masivem La Rocca
-2480. Catania – hlavní město metropolitní oblasti Catania, barokní město pod Etnou s historickým centrem, tržišti a černým lávovým kamenem
-2481. Acireale – významné město metropolitní oblasti Catania, barokní centrum na pobřeží s kostely, karnevalovou tradicí a výhledy na Etnu
-2482. Messina – hlavní město metropolitní oblasti Messina, přístavní město u průlivu s katedrálou, astronomickými hodinami a výhledy na Kalábrii
-2483. Taormina – významné město metropolitní oblasti Messina, proslulé antickým divadlem, historickými uličkami a panoramaty Etny i moře
-2484. Agrigento – hlavní město provincie Agrigento, historické město u Údolí chrámů UNESCO a jižního pobřeží Sicílie
-2485. Sciacca – významné město provincie Agrigento, přístavní a lázeňské centrum s historickým jádrem, termálními prameny a rybářskou tradicí
-2486. Caltanissetta – hlavní město provincie Caltanissetta, vnitrozemské historické centrum spojené s těžbou síry a sicilskou kulturou
-2487. Gela – významné město provincie Caltanissetta, pobřežní centrum s antickými řeckými kořeny, archeologickými lokalitami a dlouhými plážemi
-2488. Enna – hlavní město provincie Enna, horské město ve středu ostrova s panoramaty, hradem Lombardie a historickým centrem
-2489. Piazza Armerina – významné město provincie Enna, známé římskou vilou Casale UNESCO s mimořádnými antickými mozaikami
-2490. Ragusa – hlavní město provincie Ragusa, barokní město UNESCO s čtvrtí Ragusa Ibla, kostely, paláci a malebnými uličkami
-2491. Modica – významné město provincie Ragusa, barokní město UNESCO proslulé členitým historickým centrem a tradiční čokoládou
-2492. Siracusa (Syracuse) – hlavní město provincie Siracusa, antické město s archeologickým parkem, ostrovem Ortigia a barokními památkami
-2493. Noto – významné město provincie Siracusa, barokní město UNESCO s monumentální katedrálou, paláci a elegantními ulicemi
-2494. Trapani – hlavní město provincie Trapani, přístavní město na západním cípu Sicílie s historickým centrem, solnými pláněmi a blízkými ostrovy
-2495. Marsala – významné město provincie Trapani, známé historickým centrem, vinařstvím Marsala, přístavem a archeologickým dědictvím
+2481. Sicilia (Sicílie) – regionální přehled největšího ostrova Středomoří, sopečné krajiny Etny, antických památek, barokních měst, pobřeží a menších ostrovů
+2482. Palermo – hlavní město regionu Sicilia a metropolitní oblasti Palermo, kulturní centrum s arab normanskými památkami, historickými trhy a paláci
+2483. Cefalù – významné město metropolitní oblasti Palermo, přímořské historické centrum s normanskou katedrálou, plážemi a skalním masivem La Rocca
+2484. Catania – hlavní město metropolitní oblasti Catania, barokní město pod Etnou s historickým centrem, tržišti a černým lávovým kamenem
+2485. Acireale – významné město metropolitní oblasti Catania, barokní centrum na pobřeží s kostely, karnevalovou tradicí a výhledy na Etnu
+2486. Messina – hlavní město metropolitní oblasti Messina, přístavní město u průlivu s katedrálou, astronomickými hodinami a výhledy na Kalábrii
+2487. Taormina – významné město metropolitní oblasti Messina, proslulé antickým divadlem, historickými uličkami a panoramaty Etny i moře
+2488. Agrigento – hlavní město provincie Agrigento, historické město u Údolí chrámů UNESCO a jižního pobřeží Sicílie
+2489. Sciacca – významné město provincie Agrigento, přístavní a lázeňské centrum s historickým jádrem, termálními prameny a rybářskou tradicí
+2490. Caltanissetta – hlavní město provincie Caltanissetta, vnitrozemské historické centrum spojené s těžbou síry a sicilskou kulturou
+2491. Gela – významné město provincie Caltanissetta, pobřežní centrum s antickými řeckými kořeny, archeologickými lokalitami a dlouhými plážemi
+2492. Enna – hlavní město provincie Enna, horské město ve středu ostrova s panoramaty, hradem Lombardie a historickým centrem
+2493. Piazza Armerina – významné město provincie Enna, známé římskou vilou Casale UNESCO s mimořádnými antickými mozaikami
+2494. Ragusa – hlavní město provincie Ragusa, barokní město UNESCO s čtvrtí Ragusa Ibla, kostely, paláci a malebnými uličkami
+2495. Modica – významné město provincie Ragusa, barokní město UNESCO proslulé členitým historickým centrem a tradiční čokoládou
+2496. Siracusa (Syracuse) – hlavní město provincie Siracusa, antické město s archeologickým parkem, ostrovem Ortigia a barokními památkami
+2497. Noto – významné město provincie Siracusa, barokní město UNESCO s monumentální katedrálou, paláci a elegantními ulicemi
+2498. Trapani – hlavní město provincie Trapani, přístavní město na západním cípu Sicílie s historickým centrem, solnými pláněmi a blízkými ostrovy
+2499. Marsala – významné město provincie Trapani, známé historickým centrem, vinařstvím Marsala, přístavem a archeologickým dědictvím
 
-2496. Sardegna (Sardinie) – regionální přehled středomořského ostrova s tyrkysovým pobřežím, nuragickou civilizací, horskou krajinou, tradičními vesnicemi a přírodními rezervacemi
-2497. Cagliari – hlavní město regionu Sardegna a metropolitní oblasti Cagliari, přístavní město s historickou čtvrtí Castello, římskými památkami a plážemi
-2498. Iglesias – významné město provincie Sud Sardegna, historické centrum spojené s hornickou tradicí, kostely a krajinou jihozápadní Sardinie
-2499. Sassari – hlavní město provincie Sassari, historické město na severozápadě ostrova s katedrálou, paláci a kulturním dědictvím
-2500. Alghero – významné město provincie Sassari, katalánsky ovlivněné historické centrum, hradby, přístav a pobřeží s jeskyněmi
-2501. Nuoro – hlavní město provincie Nuoro, kulturní centrum vnitrozemí s tradiční sardinskou kulturou a blízkými horskými oblastmi
-2502. Olbia – významné město provincie Sassari, severovýchodní přístavní a turistické centrum u Costa Smeralda s archeologickými památkami
-2503. Oristano – hlavní město provincie Oristano, historické město na západním pobřeží s tradicemi, lagunami a plážemi Sinis
-2504. Bosa – významné město provincie Oristano, barevné historické město u řeky Temo s hradem Malaspina a pobřežní krajinou
-2505. Carbonia – hlavní město provincie Sud Sardegna, město s modernistickou architekturou a dědictvím uhelného průmyslu
-2506. Porto Torres – významné město provincie Sassari, přístavní centrum s římskými památkami a přístupem k severozápadnímu pobřeží
+2500. Sardegna (Sardinie) – regionální přehled středomořského ostrova s tyrkysovým pobřežím, nuragickou civilizací, horskou krajinou, tradičními vesnicemi a přírodními rezervacemi
+2501. Cagliari – hlavní město regionu Sardegna a metropolitní oblasti Cagliari, přístavní město s historickou čtvrtí Castello, římskými památkami a plážemi
+2502. Iglesias – významné město provincie Sud Sardegna, historické centrum spojené s hornickou tradicí, kostely a krajinou jihozápadní Sardinie
+2503. Sassari – hlavní město provincie Sassari, historické město na severozápadě ostrova s katedrálou, paláci a kulturním dědictvím
+2504. Alghero – významné město provincie Sassari, katalánsky ovlivněné historické centrum, hradby, přístav a pobřeží s jeskyněmi
+2505. Nuoro – hlavní město provincie Nuoro, kulturní centrum vnitrozemí s tradiční sardinskou kulturou a blízkými horskými oblastmi
+2506. Olbia – významné město provincie Sassari, severovýchodní přístavní a turistické centrum u Costa Smeralda s archeologickými památkami
+2507. Oristano – hlavní město provincie Oristano, historické město na západním pobřeží s tradicemi, lagunami a plážemi Sinis
+2508. Bosa – významné město provincie Oristano, barevné historické město u řeky Temo s hradem Malaspina a pobřežní krajinou
+2509. Carbonia – hlavní město provincie Sud Sardegna, město s modernistickou architekturou a dědictvím uhelného průmyslu
+2510. Porto Torres – významné město provincie Sassari, přístavní centrum s římskými památkami a přístupem k severozápadnímu pobřeží
 
-2507. Malta – přehled ostrovního státu ve Středozemním moři, historických měst, megalitických chrámů, pevností, zátok a středomořského pobřeží
-2508. Valletta – hlavní město Malty, opevněné historické centrum UNESCO s barokní architekturou, přístavy a kulturními památkami
-2509. St. Paul’s Bay (San Pawl il-Baħar) – nejlidnatější maltská lokalita, pobřežní oblast s turistickými centry, promenádami a zátokami
-2510. Birkirkara – jedno z největších měst Malty, vnitrozemské městské centrum s historickými kostely a tradičními čtvrtěmi
-2511. Mosta – významné maltské město proslulé monumentální rotundou, historickým centrem a živým městským prostředím
+2511. Malta – přehled ostrovního státu ve Středozemním moři, historických měst, megalitických chrámů, pevností, zátok a středomořského pobřeží
+2512. Valletta – hlavní město Malty, opevněné historické centrum UNESCO s barokní architekturou, přístavy a kulturními památkami
+2513. St. Paul’s Bay (San Pawl il-Baħar) – nejlidnatější maltská lokalita, pobřežní oblast s turistickými centry, promenádami a zátokami
+2514. Birkirkara – jedno z největších měst Malty, vnitrozemské městské centrum s historickými kostely a tradičními čtvrtěmi
+2515. Mosta – významné maltské město proslulé monumentální rotundou, historickým centrem a živým městským prostředím
 
-2512. Slovenija (Slovinsko) – přehled státu ve střední Evropě, Julských Alp, jezer, jeskyní, historických měst, zelené krajiny a krátkého jadranského pobřeží
-2513. Pomurska – statistický region na severovýchodě Slovinska, krajina řeky Mury, termálních lázní, vinic a rovinatého Prekmurje
-2514. Murska Sobota – hlavní městské centrum regionu Pomurska, historické město s hradem, parky a kulturním životem
-2515. Lendava – významné město regionu Pomurska, multikulturní centrum u maďarské hranice s hradem, vinicemi a termálními lázněmi
-2516. Podravska – statistický region kolem řeky Drávy, vinařské oblasti, historických měst a severovýchodního Slovinska
-2517. Maribor – hlavní městské centrum regionu Podravska, město u Drávy s historickým jádrem, nejstarší révou a kulturní scénou
-2518. Ptuj – významné město regionu Podravska, jedno z nejstarších slovinských měst s hradem, římskou historií a tradičním karnevalem
-2519. Koroška – statistický region slovinského Korutan, horské krajiny, lesů, údolí a průmyslových měst
-2520. Slovenj Gradec – hlavní městské centrum regionu Koroška, historické město s kulturní tradicí a starým náměstím
-2521. Ravne na Koroškem – významné město regionu Koroška, centrum ocelářské tradice, sportu a údolní krajiny
-2522. Savinjska – statistický region kolem řeky Savinja, měst, lázní, údolí a horské krajiny
-2523. Celje – hlavní městské centrum regionu Savinjska, historické město s hradem Celje a významným středověkým dědictvím
-2524. Velenje – významné město regionu Savinjska, moderní město s jezerem, hornickou historií a kulturními atrakcemi
-2525. Zasavska – nejmenší slovinský statistický region, údolí řeky Sávy s hornickou a průmyslovou historií
-2526. Trbovlje – hlavní městské centrum regionu Zasavska, bývalé hornické město s průmyslovou krajinou a výraznými kulturními projekty
-2527. Zagorje ob Savi – významné město regionu Zasavska, údolní centrum s hornickou minulostí a okolními kopci
-2528. Posavska – statistický region podél dolního toku Sávy, historických měst, vinic a říční krajiny
-2529. Krško – hlavní městské centrum regionu Posavska, město u Sávy s historickým jádrem a významným energetickým zázemím
-2530. Brežice – významné město regionu Posavska, historické centrum s hradem, termálními lázněmi a blízkostí hranic
-2531. Jugovzhodna Slovenija – jihovýchodní statistický region, krajina Dolenjska a Bílá krajina, řek, lesů a historických sídel
-2532. Novo mesto – hlavní městské centrum regionu Jugovzhodna Slovenija, historické město na řece Krce s významným kulturním a průmyslovým zázemím
-2533. Kočevje – významné město regionu Jugovzhodna Slovenija, centrum rozsáhlých lesů Kočevsko a přírody jižního Slovinska
-2534. Primorsko-notranjska – jihozápadní vnitrozemský statistický region, krasových jezer, jeskyní, lesů a náhorní krajiny
-2535. Postojna – hlavní městské centrum regionu Primorsko-notranjska, známé Postojenskou jeskyní, krasovou krajinou a historickým centrem
-2536. Ilirska Bistrica – významné město regionu Primorsko-notranjska, centrum pod Snežnikem s lesnatou krajinou a trasami do hor
-2537. Osrednjeslovenska – centrální statistický region Slovinska, metropolitní zázemí hlavního města, řeky, kopce a kulturní památky
-2538. Ljubljana – hlavní město Slovinska a regionu Osrednjeslovenska, historické centrum u řeky Ljubljanice s hradem, mosty a živou kulturní scénou
-2539. Domžale – významné město regionu Osrednjeslovenska, severní předměstské centrum Lublaně s průmyslovou tradicí a zeleným okolím
-2540. Gorenjska – severozápadní statistický region Slovinska, Julské Alpy, jezero Bled, horská údolí a alpská města
-2541. Kranj – hlavní městské centrum regionu Gorenjska, historické město na soutoku řek pod Alpami s kulturními památkami
-2542. Jesenice – významné město regionu Gorenjska, alpské průmyslové centrum poblíž hranic s Rakouskem a horských středisek
-2543. Goriška – západní statistický region Slovinska, údolí Soči, vinice, krasová krajina a pohraniční města
-2544. Nova Gorica – hlavní městské centrum regionu Goriška, moderní město u italské hranice s kulturním a vinařským zázemím
-2545. Ajdovščina – významné město regionu Goriška, historické centrum v údolí Vipavy obklopené vinicemi a krasovou krajinou
-2546. Obalno-kraška – jihozápadní statistický region Slovinska, Jadranské pobřeží, přístavy, krasová krajina a historická města
-2547. Koper – hlavní městské centrum regionu Obalno-kraška, slovinský přístav s benátským historickým jádrem a pobřežní promenádou
-2548. Izola – významné pobřežní město regionu Obalno-kraška, bývalé rybářské město s historickým centrem, přístavem a plážemi
+2516. Slovenija (Slovinsko) – přehled státu ve střední Evropě, Julských Alp, jezer, jeskyní, historických měst, zelené krajiny a krátkého jadranského pobřeží
+2517. Pomurska – statistický region na severovýchodě Slovinska, krajina řeky Mury, termálních lázní, vinic a rovinatého Prekmurje
+2518. Murska Sobota – hlavní městské centrum regionu Pomurska, historické město s hradem, parky a kulturním životem
+2519. Lendava – významné město regionu Pomurska, multikulturní centrum u maďarské hranice s hradem, vinicemi a termálními lázněmi
+2520. Podravska – statistický region kolem řeky Drávy, vinařské oblasti, historických měst a severovýchodního Slovinska
+2521. Maribor – hlavní městské centrum regionu Podravska, město u Drávy s historickým jádrem, nejstarší révou a kulturní scénou
+2522. Ptuj – významné město regionu Podravska, jedno z nejstarších slovinských měst s hradem, římskou historií a tradičním karnevalem
+2523. Koroška – statistický region slovinského Korutan, horské krajiny, lesů, údolí a průmyslových měst
+2524. Slovenj Gradec – hlavní městské centrum regionu Koroška, historické město s kulturní tradicí a starým náměstím
+2525. Ravne na Koroškem – významné město regionu Koroška, centrum ocelářské tradice, sportu a údolní krajiny
+2526. Savinjska – statistický region kolem řeky Savinja, měst, lázní, údolí a horské krajiny
+2527. Celje – hlavní městské centrum regionu Savinjska, historické město s hradem Celje a významným středověkým dědictvím
+2528. Velenje – významné město regionu Savinjska, moderní město s jezerem, hornickou historií a kulturními atrakcemi
+2529. Zasavska – nejmenší slovinský statistický region, údolí řeky Sávy s hornickou a průmyslovou historií
+2530. Trbovlje – hlavní městské centrum regionu Zasavska, bývalé hornické město s průmyslovou krajinou a výraznými kulturními projekty
+2531. Zagorje ob Savi – významné město regionu Zasavska, údolní centrum s hornickou minulostí a okolními kopci
+2532. Posavska – statistický region podél dolního toku Sávy, historických měst, vinic a říční krajiny
+2533. Krško – hlavní městské centrum regionu Posavska, město u Sávy s historickým jádrem a významným energetickým zázemím
+2534. Brežice – významné město regionu Posavska, historické centrum s hradem, termálními lázněmi a blízkostí hranic
+2535. Jugovzhodna Slovenija – jihovýchodní statistický region, krajina Dolenjska a Bílá krajina, řek, lesů a historických sídel
+2536. Novo mesto – hlavní městské centrum regionu Jugovzhodna Slovenija, historické město na řece Krce s významným kulturním a průmyslovým zázemím
+2537. Kočevje – významné město regionu Jugovzhodna Slovenija, centrum rozsáhlých lesů Kočevsko a přírody jižního Slovinska
+2538. Primorsko-notranjska – jihozápadní vnitrozemský statistický region, krasových jezer, jeskyní, lesů a náhorní krajiny
+2539. Postojna – hlavní městské centrum regionu Primorsko-notranjska, známé Postojenskou jeskyní, krasovou krajinou a historickým centrem
+2540. Ilirska Bistrica – významné město regionu Primorsko-notranjska, centrum pod Snežnikem s lesnatou krajinou a trasami do hor
+2541. Osrednjeslovenska – centrální statistický region Slovinska, metropolitní zázemí hlavního města, řeky, kopce a kulturní památky
+2542. Ljubljana – hlavní město Slovinska a regionu Osrednjeslovenska, historické centrum u řeky Ljubljanice s hradem, mosty a živou kulturní scénou
+2543. Domžale – významné město regionu Osrednjeslovenska, severní předměstské centrum Lublaně s průmyslovou tradicí a zeleným okolím
+2544. Gorenjska – severozápadní statistický region Slovinska, Julské Alpy, jezero Bled, horská údolí a alpská města
+2545. Kranj – hlavní městské centrum regionu Gorenjska, historické město na soutoku řek pod Alpami s kulturními památkami
+2546. Jesenice – významné město regionu Gorenjska, alpské průmyslové centrum poblíž hranic s Rakouskem a horských středisek
+2547. Goriška – západní statistický region Slovinska, údolí Soči, vinice, krasová krajina a pohraniční města
+2548. Nova Gorica – hlavní městské centrum regionu Goriška, moderní město u italské hranice s kulturním a vinařským zázemím
+2549. Ajdovščina – významné město regionu Goriška, historické centrum v údolí Vipavy obklopené vinicemi a krasovou krajinou
+2550. Obalno-kraška – jihozápadní statistický region Slovinska, Jadranské pobřeží, přístavy, krasová krajina a historická města
+2551. Koper – hlavní městské centrum regionu Obalno-kraška, slovinský přístav s benátským historickým jádrem a pobřežní promenádou
+2552. Izola – významné pobřežní město regionu Obalno-kraška, bývalé rybářské město s historickým centrem, přístavem a plážemi
 
-2549. Hrvatska (Chorvatsko) – přehled státu na Jadranu, historických měst, ostrovů, pobřeží, národních parků a středomořské i středoevropské krajiny
-2550. Zagrebačka županija – župa obklopující hlavní město, zelené kopce, historická sídla a příměstskou krajinu
-2551. Samobor – významné město Zagrebačke županije, historické centrum, náměstí, cukrářská tradice a výletní okolí
-2552. Zaprešić – významné město Zagrebačke županije, příměstské centrum západně od Záhřebu s historickými sídly a parky
-2553. Krapinsko-zagorska županija – župa severně od Záhřebu, zelené pahorky, hrady, lázně a tradiční zagorské vesnice
-2554. Krapina – správní centrum župy, historické město a významné naleziště neandertálců
-2555. Zabok – významné město župy, dopravní a obchodní centrum Zagorje s okolními historickými sídly
-2556. Sisačko-moslavačka županija – župa podél řek Sávy a Kupy, historických měst, lesů a přírodních parků
-2557. Sisak – správní centrum župy, historické říční město s římskými kořeny a pevností
-2558. Kutina – významné město župy, centrum Moslaviny s průmyslovou tradicí a přírodním okolím
-2559. Karlovačka županija – župa řek, lesů, historických pevností a přechodu do horské oblasti
-2560. Karlovac – správní centrum župy, pevnostní město na soutoku čtyř řek
-2561. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra
-2562. Varaždinska županija – župa severního Chorvatska s historickými městy, lázněmi a zelenou krajinou
-2563. Varaždin – správní centrum župy, barokní historické město s hradem a kulturní tradicí
-2564. Ivanec – významné město župy, centrum pod Ivanščicí s průmyslovou historií a turistickými trasami
-2565. Koprivničko-križevačka županija – župa Podráví, zemědělské krajiny, historických měst a kulturních tradic
-2566. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei
-2567. Križevci – významné město župy, historické centrum s kostely a kulturními památkami
-2568. Bjelovarsko-bilogorska županija – župa vnitrozemí s lesy, zemědělskou krajinou, lázněmi a historickými městy
-2569. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi
-2570. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí
-2571. Primorsko-goranska županija – župa Kvarneru, přístavních měst, ostrovů, hor a jadranského pobřeží
-2572. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
-2573. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare
-2574. Ličko-senjska županija – rozlehlá župa hor, lesů, krasu, pobřeží a národních parků
-2575. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
-2576. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
-2577. Virovitičko-podravska županija – župa Podráví s říční krajinou, lesy, zemědělstvím a historickými městy
-2578. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
-2579. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
-2580. Požeško-slavonska županija – župa Slavonie s úrodnými pláněmi, vinicemi a horským pohořím Papuk
-2581. Požega – správní centrum župy, historické město s barokním náměstím a kulturní tradicí
-2582. Pakrac – významné město župy, historické sídlo na úpatí Papuku s kulturním dědictvím
-2583. Brodsko-posavska županija – župa podél Sávy, slavonské roviny, historických měst a přírodních oblastí
-2584. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
-2585. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie
-2586. Zadarska županija – župa severní Dalmácie, ostrovů, pobřeží, historických měst a přírodních parků
-2587. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
-2588. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu
-2589. Osječko-baranjska županija – župa východní Slavonie a Baranji, řek, úrodných rovin a kulturních měst
-2590. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
-2591. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
-2592. Šibensko-kninska županija – župa střední Dalmácie s ostrovy, historickým pobřežím a krasovým vnitrozemím
-2593. Šibenik – správní centrum župy, historické přístavní město s katedrálou UNESCO a pevnostmi
-2594. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
-2595. Vukovarsko-srijemska županija – župa východní Slavonie a Srijemu, řek, historických měst a zemědělské krajiny
-2596. Vukovar – správní centrum župy, historické město na Dunaji s říční promenádou a památníky
-2597. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím
-2598. Splitsko-dalmatinska županija – župa střední Dalmácie, pobřeží, ostrovů, hor a historických měst
-2599. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem
-2600. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi
-2601. Istarska županija – župa Istrie, poloostrova historických měst, vinic, olivových hájů a jadranského pobřeží
-2602. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
-2603. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
-2604. Dubrovačko-neretvanska županija – jižní župa Chorvatska, historického pobřeží, ostrovů a údolí Neretvy
-2605. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
-2606. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
-2607. Međimurska županija – nejsevernější župa Chorvatska mezi řekami Mura a Dráva, zelená krajina a vinařské tradice
-2608. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
-2609. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
-2610. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
+2553. Hrvatska (Chorvatsko) – přehled státu na Jadranu, historických měst, ostrovů, pobřeží, národních parků a středomořské i středoevropské krajiny
+2554. Zagrebačka županija – župa obklopující hlavní město, zelené kopce, historická sídla a příměstskou krajinu
+2555. Samobor – významné město Zagrebačke županije, historické centrum, náměstí, cukrářská tradice a výletní okolí
+2556. Zaprešić – významné město Zagrebačke županije, příměstské centrum západně od Záhřebu s historickými sídly a parky
+2557. Krapinsko-zagorska županija – župa severně od Záhřebu, zelené pahorky, hrady, lázně a tradiční zagorské vesnice
+2558. Krapina – správní centrum župy, historické město a významné naleziště neandertálců
+2559. Zabok – významné město župy, dopravní a obchodní centrum Zagorje s okolními historickými sídly
+2560. Sisačko-moslavačka županija – župa podél řek Sávy a Kupy, historických měst, lesů a přírodních parků
+2561. Sisak – správní centrum župy, historické říční město s římskými kořeny a pevností
+2562. Kutina – významné město župy, centrum Moslaviny s průmyslovou tradicí a přírodním okolím
+2563. Karlovačka županija – župa řek, lesů, historických pevností a přechodu do horské oblasti
+2564. Karlovac – správní centrum župy, pevnostní město na soutoku čtyř řek
+2565. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra
+2566. Varaždinska županija – župa severního Chorvatska s historickými městy, lázněmi a zelenou krajinou
+2567. Varaždin – správní centrum župy, barokní historické město s hradem a kulturní tradicí
+2568. Ivanec – významné město župy, centrum pod Ivanščicí s průmyslovou historií a turistickými trasami
+2569. Koprivničko-križevačka županija – župa Podráví, zemědělské krajiny, historických měst a kulturních tradic
+2570. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei
+2571. Križevci – významné město župy, historické centrum s kostely a kulturními památkami
+2572. Bjelovarsko-bilogorska županija – župa vnitrozemí s lesy, zemědělskou krajinou, lázněmi a historickými městy
+2573. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi
+2574. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí
+2575. Primorsko-goranska županija – župa Kvarneru, přístavních měst, ostrovů, hor a jadranského pobřeží
+2576. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
+2577. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare
+2578. Ličko-senjska županija – rozlehlá župa hor, lesů, krasu, pobřeží a národních parků
+2579. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
+2580. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
+2581. Virovitičko-podravska županija – župa Podráví s říční krajinou, lesy, zemědělstvím a historickými městy
+2582. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
+2583. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
+2584. Požeško-slavonska županija – župa Slavonie s úrodnými pláněmi, vinicemi a horským pohořím Papuk
+2585. Požega – správní centrum župy, historické město s barokním náměstím a kulturní tradicí
+2586. Pakrac – významné město župy, historické sídlo na úpatí Papuku s kulturním dědictvím
+2587. Brodsko-posavska županija – župa podél Sávy, slavonské roviny, historických měst a přírodních oblastí
+2588. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
+2589. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie
+2590. Zadarska županija – župa severní Dalmácie, ostrovů, pobřeží, historických měst a přírodních parků
+2591. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
+2592. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu
+2593. Osječko-baranjska županija – župa východní Slavonie a Baranji, řek, úrodných rovin a kulturních měst
+2594. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
+2595. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
+2596. Šibensko-kninska županija – župa střední Dalmácie s ostrovy, historickým pobřežím a krasovým vnitrozemím
+2597. Šibenik – správní centrum župy, historické přístavní město s katedrálou UNESCO a pevnostmi
+2598. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
+2599. Vukovarsko-srijemska županija – župa východní Slavonie a Srijemu, řek, historických měst a zemědělské krajiny
+2600. Vukovar – správní centrum župy, historické město na Dunaji s říční promenádou a památníky
+2601. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím
+2602. Splitsko-dalmatinska županija – župa střední Dalmácie, pobřeží, ostrovů, hor a historických měst
+2603. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem
+2604. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi
+2605. Istarska županija – župa Istrie, poloostrova historických měst, vinic, olivových hájů a jadranského pobřeží
+2606. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
+2607. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
+2608. Dubrovačko-neretvanska županija – jižní župa Chorvatska, historického pobřeží, ostrovů a údolí Neretvy
+2609. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
+2610. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
+2611. Međimurska županija – nejsevernější župa Chorvatska mezi řekami Mura a Dráva, zelená krajina a vinařské tradice
+2612. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
+2613. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
+2614. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
 
-2611. Rovinj – ikonické istrijské letovisko s benátským starým městem, přístavem, ostrovy a plážemi
-2612. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty
-2613. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem
-2614. Novigrad (Istrie) – malebné pobřežní letovisko s přístavem, starým městem a rodinnými plážemi
-2615. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem
-2616. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou
-2617. Medulin – jižní istrijské letovisko s písečnou pláží Bijeca, zátokami a blízkostí mysu Kamenjak
-2618. Rabac – letovisko na východním pobřeží Istrie s tyrkysovými zátokami, plážemi a výhledy na ostrov Cres
-2619. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací
-2620. Krk – ostrovní turistické centrum s historickým městem, plážemi, přístavy a propojením mostem s pevninou
-2621. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní
-2622. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi
-2623. Novalja – známé letovisko na ostrově Pag s plážemi, zátokami a živou letní scénou
-2624. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem
-2625. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány
-2626. Primošten – dalmatské pobřežní letovisko na poloostrově s historickým jádrem, plážemi a vinicemi
-2627. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy
-2628. Trogir – historické pobřežní město UNESCO u Splitu s marinami, plážemi a ostrovním zázemím
-2629. Omiš – dalmatské letovisko u ústí Cetiny s plážemi, kaňonem, raftingem a horskou krajinou
-2630. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem
-2631. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo
-2632. Hvar – ostrovní město a letovisko s historickým centrem, pevností, přístavem a plážovými zátokami
-2633. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami
-2634. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi
-2635. Orebić – pobřežní letovisko na Pelješaci s plážemi, výhledy na Korčulu a možnostmi výletů na ostrovy
-2636. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
-2637. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií
-2638. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo
+2615. Rovinj – ikonické istrijské letovisko s benátským starým městem, přístavem, ostrovy a plážemi
+2616. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty
+2617. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem
+2618. Novigrad (Istrie) – malebné pobřežní letovisko s přístavem, starým městem a rodinnými plážemi
+2619. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem
+2620. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou
+2621. Medulin – jižní istrijské letovisko s písečnou pláží Bijeca, zátokami a blízkostí mysu Kamenjak
+2622. Rabac – letovisko na východním pobřeží Istrie s tyrkysovými zátokami, plážemi a výhledy na ostrov Cres
+2623. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací
+2624. Krk – ostrovní turistické centrum s historickým městem, plážemi, přístavy a propojením mostem s pevninou
+2625. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní
+2626. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi
+2627. Novalja – známé letovisko na ostrově Pag s plážemi, zátokami a živou letní scénou
+2628. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem
+2629. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány
+2630. Primošten – dalmatské pobřežní letovisko na poloostrově s historickým jádrem, plážemi a vinicemi
+2631. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy
+2632. Trogir – historické pobřežní město UNESCO u Splitu s marinami, plážemi a ostrovním zázemím
+2633. Omiš – dalmatské letovisko u ústí Cetiny s plážemi, kaňonem, raftingem a horskou krajinou
+2634. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem
+2635. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo
+2636. Hvar – ostrovní město a letovisko s historickým centrem, pevností, přístavem a plážovými zátokami
+2637. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami
+2638. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi
+2639. Orebić – pobřežní letovisko na Pelješaci s plážemi, výhledy na Korčulu a možnostmi výletů na ostrovy
+2640. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
+2641. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií
+2642. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo
 
-2639. Francie
-2640. Île-de-France
-2641. Paris
-2642. Melun
-2643. Meaux
-2644. Versailles
-2645. Saint-Germain-en-Laye
-2646. Évry-Courcouronnes
-2647. Massy
-2648. Nanterre
-2649. Boulogne-Billancourt
-2650. Bobigny
-2651. Saint-Denis
-2652. Créteil
-2653. Vitry-sur-Seine
-2654. Cergy
-2655. Argenteuil
-2656. Hauts-de-France
-2657. Lille
-2658. Roubaix
-2659. Valenciennes
-2660. Arras
-2661. Calais
-2662. Boulogne-sur-Mer
-2663. Amiens
-2664. Abbeville
-2665. Beauvais
-2666. Compiègne
-2667. Laon
-2668. Saint-Quentin
+2643. Francie
+2644. Île-de-France
+2645. Paris
+2646. Melun
+2647. Meaux
+2648. Versailles
+2649. Saint-Germain-en-Laye
+2650. Évry-Courcouronnes
+2651. Massy
+2652. Nanterre
+2653. Boulogne-Billancourt
+2654. Bobigny
+2655. Saint-Denis
+2656. Créteil
+2657. Vitry-sur-Seine
+2658. Cergy
+2659. Argenteuil
+2660. Hauts-de-France
+2661. Lille
+2662. Roubaix
+2663. Valenciennes
+2664. Arras
+2665. Calais
+2666. Boulogne-sur-Mer
+2667. Amiens
+2668. Abbeville
+2669. Beauvais
+2670. Compiègne
+2671. Laon
+2672. Saint-Quentin
 
-2669. Normandie
-2670. Rouen
-2671. Le Havre
-2672. Caen
-2673. Lisieux
-2674. Saint-Lô
-2675. Cherbourg-en-Cotentin
-2676. Évreux
-2677. Vernon
-2678. Alençon
-2679. Flers
+2673. Normandie
+2674. Rouen
+2675. Le Havre
+2676. Caen
+2677. Lisieux
+2678. Saint-Lô
+2679. Cherbourg-en-Cotentin
+2680. Évreux
+2681. Vernon
+2682. Alençon
+2683. Flers
 
-2680. Grand Est
-2681. Charleville-Mézières
-2682. Sedan
-2683. Troyes
-2684. Romilly-sur-Seine
-2685. Châlons-en-Champagne
-2686. Reims
-2687. Chaumont — HOTOVO
-2688. Saint-Dizier
-2689. Nancy
-2690. Vandœuvre-lès-Nancy
-2691. Bar-le-Duc
-2692. Verdun
-2693. Metz
-2694. Thionville
-2695. Strasbourg
-2696. Haguenau
-2697. Colmar
-2698. Mulhouse
-2699. Épinal
-2700. Saint-Dié-des-Vosges
+2684. Grand Est
+2685. Charleville-Mézières
+2686. Sedan
+2687. Troyes
+2688. Romilly-sur-Seine
+2689. Châlons-en-Champagne
+2690. Reims
+2691. Chaumont — HOTOVO
+2692. Saint-Dizier
+2693. Nancy
+2694. Vandœuvre-lès-Nancy
+2695. Bar-le-Duc
+2696. Verdun
+2697. Metz
+2698. Thionville
+2699. Strasbourg
+2700. Haguenau
+2701. Colmar
+2702. Mulhouse
+2703. Épinal
+2704. Saint-Dié-des-Vosges
 
-2701. Bourgogne-Franche-Comté
-2702. Dijon
-2703. Beaune
-2704. Besançon
-2705. Montbéliard
-2706. Lons-le-Saunier
-2707. Dole
-2708. Nevers
-2709. Cosne-Cours-sur-Loire
-2710. Vesoul
-2711. Héricourt
-2712. Mâcon
-2713. Chalon-sur-Saône
-2714. Auxerre
-2715. Sens
-2716. Belfort
-2717. Delle
+2705. Bourgogne-Franche-Comté
+2706. Dijon
+2707. Beaune
+2708. Besançon
+2709. Montbéliard
+2710. Lons-le-Saunier
+2711. Dole
+2712. Nevers
+2713. Cosne-Cours-sur-Loire
+2714. Vesoul
+2715. Héricourt
+2716. Mâcon
+2717. Chalon-sur-Saône
+2718. Auxerre
+2719. Sens
+2720. Belfort
+2721. Delle
 
-2718. Centre-Val de Loire
-2719. Bourges
-2720. Vierzon
-2721. Chartres
-2722. Dreux
-2723. Châteauroux
-2724. Issoudun
-2725. Tours
-2726. Joué-lès-Tours
-2727. Blois
-2728. Romorantin-Lanthenay
-2729. Orléans
-2730. Olivet
+2722. Centre-Val de Loire
+2723. Bourges
+2724. Vierzon
+2725. Chartres
+2726. Dreux
+2727. Châteauroux
+2728. Issoudun
+2729. Tours
+2730. Joué-lès-Tours
+2731. Blois
+2732. Romorantin-Lanthenay
+2733. Orléans
+2734. Olivet
 
-2731. Pays de la Loire
-2732. Nantes
-2733. Saint-Nazaire
-2734. Angers
-2735. Cholet
-2736. Laval
-2737. Château-Gontier-sur-Mayenne
-2738. Le Mans
-2739. La Flèche
-2740. La Roche-sur-Yon
-2741. Les Sables-d'Olonne
+2735. Pays de la Loire
+2736. Nantes
+2737. Saint-Nazaire
+2738. Angers
+2739. Cholet
+2740. Laval
+2741. Château-Gontier-sur-Mayenne
+2742. Le Mans
+2743. La Flèche
+2744. La Roche-sur-Yon
+2745. Les Sables-d'Olonne
 
-2742. Bretagne
-2743. Saint-Brieuc
-2744. Lannion
-2745. Quimper
-2746. Brest
-2747. Rennes
-2748. Saint-Malo
-2749. Vannes
-2750. Lorient
+2746. Bretagne
+2747. Saint-Brieuc
+2748. Lannion
+2749. Quimper
+2750. Brest
+2751. Rennes
+2752. Saint-Malo
+2753. Vannes
+2754. Lorient
 
-2751. Nouvelle-Aquitaine
-2752. Angoulême
-2753. Cognac
-2754. La Rochelle
-2755. Rochefort
-2756. Tulle
-2757. Brive-la-Gaillarde
-2758. Guéret
-2759. Aubusson
-2760. Périgueux
-2761. Bergerac
-2762. Bordeaux
-2763. Mérignac
-2764. Mont-de-Marsan
-2765. Dax
-2766. Agen
-2767. Villeneuve-sur-Lot
-2768. Pau
-2769. Bayonne
-2770. Niort
-2771. Bressuire
-2772. Poitiers
-2773. Châtellerault
-2774. Limoges
-2775. Saint-Junien
+2755. Nouvelle-Aquitaine
+2756. Angoulême
+2757. Cognac
+2758. La Rochelle
+2759. Rochefort
+2760. Tulle
+2761. Brive-la-Gaillarde
+2762. Guéret
+2763. Aubusson
+2764. Périgueux
+2765. Bergerac
+2766. Bordeaux
+2767. Mérignac
+2768. Mont-de-Marsan
+2769. Dax
+2770. Agen
+2771. Villeneuve-sur-Lot
+2772. Pau
+2773. Bayonne
+2774. Niort
+2775. Bressuire
+2776. Poitiers
+2777. Châtellerault
+2778. Limoges
+2779. Saint-Junien
 
-2776. Auvergne-Rhône-Alpes
-2777. Bourg-en-Bresse
-2778. Oyonnax
-2779. Moulins
-2780. Montluçon
-2781. Privas
-2782. Annonay
-2783. Aurillac
-2784. Saint-Flour
-2785. Valence
-2786. Montélimar
-2787. Grenoble
-2788. Vienne
-2789. Saint-Étienne
-2790. Roanne
-2791. Le Puy-en-Velay
-2792. Yssingeaux
-2793. Clermont-Ferrand
-2794. Riom
-2795. Lyon
-2796. Villeurbanne
-2797. Chambéry
-2798. Aix-les-Bains
-2799. Annecy
-2800. Thonon-les-Bains
+2780. Auvergne-Rhône-Alpes
+2781. Bourg-en-Bresse
+2782. Oyonnax
+2783. Moulins
+2784. Montluçon
+2785. Privas
+2786. Annonay
+2787. Aurillac
+2788. Saint-Flour
+2789. Valence
+2790. Montélimar
+2791. Grenoble
+2792. Vienne
+2793. Saint-Étienne
+2794. Roanne
+2795. Le Puy-en-Velay
+2796. Yssingeaux
+2797. Clermont-Ferrand
+2798. Riom
+2799. Lyon
+2800. Villeurbanne
+2801. Chambéry
+2802. Aix-les-Bains
+2803. Annecy
+2804. Thonon-les-Bains
 
-2801. Occitanie
-2802. Foix
-2803. Pamiers
-2804. Carcassonne
-2805. Narbonne
-2806. Nîmes
-2807. Alès
-2808. Toulouse
-2809. Colomiers
-2810. Auch
-2811. Condom
-2812. Montpellier
-2813. Béziers
-2814. Cahors
-2815. Figeac
-2816. Mende
-2817. Marvejols
-2818. Perpignan
-2819. Canet-en-Roussillon
-2820. Tarbes
-2821. Lourdes
-2822. Rodez
-2823. Millau
-2824. Montauban
-2825. Castelsarrasin
+2805. Occitanie
+2806. Foix
+2807. Pamiers
+2808. Carcassonne
+2809. Narbonne
+2810. Nîmes
+2811. Alès
+2812. Toulouse
+2813. Colomiers
+2814. Auch
+2815. Condom
+2816. Montpellier
+2817. Béziers
+2818. Cahors
+2819. Figeac
+2820. Mende
+2821. Marvejols
+2822. Perpignan
+2823. Canet-en-Roussillon
+2824. Tarbes
+2825. Lourdes
+2826. Rodez
+2827. Millau
+2828. Montauban
+2829. Castelsarrasin
 
-2826. Provence-Alpes-Côte d'Azur (PACA)
-2827. Digne-les-Bains
-2828. Manosque
-2829. Gap
-2830. Briançon
-2831. Nice
-2832. Cannes
-2833. Marseille
-2834. Aix-en-Provence
-2835. Toulon
-2836. Draguignan
-2837. Avignon
-2838. Orange
+2830. Provence-Alpes-Côte d'Azur (PACA)
+2831. Digne-les-Bains
+2832. Manosque
+2833. Gap
+2834. Briançon
+2835. Nice
+2836. Cannes
+2837. Marseille
+2838. Aix-en-Provence
+2839. Toulon
+2840. Draguignan
+2841. Avignon
+2842. Orange
 
-2839. Corse
-2840. Ajaccio
-2841. Bastia
-2842. Porto-Vecchio
-2843. Corte
+2843. Corse
+2844. Ajaccio
+2845. Bastia
+2846. Porto-Vecchio
+2847. Corte
 
-2844. Saint-Tropez
-2845. Monaco
+2848. Saint-Tropez
+2849. Monaco
 
-2846. Andorra
-2847. Andorra la Vella
+2850. Andorra
+2851. Andorra la Vella
 
-2848. España
+2852. España
 
-2849. Andalucía
-2850. Almería
-2851. El Ejido
-2852. Cádiz
-2853. Jerez de la Frontera
-2854. Córdoba
-2855. Lucena
-2856. Granada
-2857. Motril
-2858. Huelva
-2859. Lepe
-2860. Jaén
-2861. Linares
-2862. Málaga
-2863. Marbella
-2864. Sevilla
-2865. Dos Hermanas
+2853. Andalucía
+2854. Almería
+2855. El Ejido
+2856. Cádiz
+2857. Jerez de la Frontera
+2858. Córdoba
+2859. Lucena
+2860. Granada
+2861. Motril
+2862. Huelva
+2863. Lepe
+2864. Jaén
+2865. Linares
+2866. Málaga
+2867. Marbella
+2868. Sevilla
+2869. Dos Hermanas
 
-2866. Aragón
-2867. Huesca
-2868. Monzón
-2869. Teruel
-2870. Alcañiz
-2871. Zaragoza
-2872. Calatayud
+2870. Aragón
+2871. Huesca
+2872. Monzón
+2873. Teruel
+2874. Alcañiz
+2875. Zaragoza
+2876. Calatayud
 
-2873. Asturias
-2874. Oviedo
-2875. Gijón
+2877. Asturias
+2878. Oviedo
+2879. Gijón
 
-2876. Islas Baleares
-2877. Palma
-2878. Manacor
+2880. Islas Baleares
+2881. Palma
+2882. Manacor
 
-2879. País Vasco
-2880. Bilbao
-2881. Barakaldo
-2882. Vitoria-Gasteiz
-2883. Llodio
-2884. San Sebastián
-2885. Irun
+2883. País Vasco
+2884. Bilbao
+2885. Barakaldo
+2886. Vitoria-Gasteiz
+2887. Llodio
+2888. San Sebastián
+2889. Irun
 
-2886. Extremadura
-2887. Badajoz
-2888. Mérida
-2889. Cáceres
-2890. Plasencia
+2890. Extremadura
+2891. Badajoz
+2892. Mérida
+2893. Cáceres
+2894. Plasencia
 
-2891. Galicia
-2892. A Coruña
-2893. Santiago de Compostela
-2894. Lugo
-2895. Monforte de Lemos
-2896. Ourense
-2897. O Barco de Valdeorras
-2898. Pontevedra
-2899. Vigo
+2895. Galicia
+2896. A Coruña
+2897. Santiago de Compostela
+2898. Lugo
+2899. Monforte de Lemos
+2900. Ourense
+2901. O Barco de Valdeorras
+2902. Pontevedra
+2903. Vigo
 
-2900. Islas Canarias
-2901. Las Palmas de Gran Canaria
-2902. Telde
-2903. Santa Cruz de Tenerife
-2904. San Cristóbal de La Laguna
+2904. Islas Canarias
+2905. Las Palmas de Gran Canaria
+2906. Telde
+2907. Santa Cruz de Tenerife
+2908. San Cristóbal de La Laguna
 
-2905. Cantabria
-2906. Santander
-2907. Torrelavega
+2909. Cantabria
+2910. Santander
+2911. Torrelavega
 
-2908. Castilla-La Mancha
-2909. Albacete
-2910. Hellín
-2911. Ciudad Real
-2912. Puertollano
-2913. Cuenca
-2914. Tarancón
-2915. Guadalajara
-2916. Azuqueca de Henares
-2917. Toledo
-2918. Talavera de la Reina
+2912. Castilla-La Mancha
+2913. Albacete
+2914. Hellín
+2915. Ciudad Real
+2916. Puertollano
+2917. Cuenca
+2918. Tarancón
+2919. Guadalajara
+2920. Azuqueca de Henares
+2921. Toledo
+2922. Talavera de la Reina
 
-2919. Cataluña
-2920. Barcelona
-2921. L'Hospitalet de Llobregat
-2922. Girona
-2923. Figueres
-2924. Lleida
-2925. Tàrrega
-2926. Tarragona
-2927. Reus
+2923. Cataluña
+2924. Barcelona
+2925. L'Hospitalet de Llobregat
+2926. Girona
+2927. Figueres
+2928. Lleida
+2929. Tàrrega
+2930. Tarragona
+2931. Reus
 
-2928. Castilla y León
-2929. Ávila
-2930. Arévalo
-2931. Burgos
-2932. Miranda de Ebro
-2933. León
-2934. Ponferrada
-2935. Palencia
-2936. Aguilar de Campoo
-2937. Salamanca
-2938. Béjar
-2939. Segovia
-2940. Cuéllar
-2941. Soria
-2942. Almazán
-2943. Valladolid
-2944. Medina del Campo
-2945. Zamora
-2946. Benavente
+2932. Castilla y León
+2933. Ávila
+2934. Arévalo
+2935. Burgos
+2936. Miranda de Ebro
+2937. León
+2938. Ponferrada
+2939. Palencia
+2940. Aguilar de Campoo
+2941. Salamanca
+2942. Béjar
+2943. Segovia
+2944. Cuéllar
+2945. Soria
+2946. Almazán
+2947. Valladolid
+2948. Medina del Campo
+2949. Zamora
+2950. Benavente
 
-2947. La Rioja
-2948. Logroño
-2949. Calahorra
+2951. La Rioja
+2952. Logroño
+2953. Calahorra
 
-2950. Comunidad de Madrid
-2951. Madrid
-2952. Alcalá de Henares
+2954. Comunidad de Madrid
+2955. Madrid
+2956. Alcalá de Henares
 
-2953. Región de Murcia
-2954. Murcia
-2955. Cartagena
+2957. Región de Murcia
+2958. Murcia
+2959. Cartagena
 
-2956. Navarra
-2957. Pamplona
-2958. Tudela
+2960. Navarra
+2961. Pamplona
+2962. Tudela
 
-2959. Comunitat Valenciana
-2960. Castellón de la Plana
-2961. Vila-real
-2962. Valencia
-2963. Gandia
-2964. Alicante
-2965. Elche
+2963. Comunitat Valenciana
+2964. Castellón de la Plana
+2965. Vila-real
+2966. Valencia
+2967. Gandia
+2968. Alicante
+2969. Elche
 
-2966. Gibraltar
-2967. Ceuta
-2968. Melilla
+2970. Gibraltar
+2971. Ceuta
+2972. Melilla
 
-2969. Portugal
-2970. Distrito de Aveiro
-2971. Aveiro
-2972. Espinho
-2973. Distrito de Beja
-2974. Beja
-2975. Serpa
-2976. Distrito de Braga
-2977. Braga
-2978. Guimarães
-2979. Distrito de Bragança
-2980. Bragança
-2981. Mirandela
-2982. Distrito de Castelo Branco
-2983. Castelo Branco
-2984. Covilhã
-2985. Distrito de Coimbra
-2986. Coimbra
-2987. Figueira da Foz
-2988. Distrito de Évora
-2989. Évora
-2990. Estremoz
-2991. Distrito de Faro
-2992. Faro
-2993. Portimão
-2994. Distrito da Guarda
-2995. Guarda
-2996. Seia
-2997. Distrito de Leiria
-2998. Leiria
-2999. Caldas da Rainha
-3000. Distrito de Lisboa
-3001. Lisboa
-3002. Sintra
-3003. Distrito de Portalegre
-3004. Portalegre
-3005. Elvas
-3006. Distrito do Porto
-3007. Porto
-3008. Vila Nova de Gaia
-3009. Distrito de Santarém
-3010. Santarém
-3011. Tomar
-3012. Distrito de Setúbal
-3013. Setúbal
-3014. Almada
-3015. Distrito de Viana do Castelo
-3016. Viana do Castelo
-3017. Ponte de Lima
-3018. Distrito de Vila Real
-3019. Vila Real
-3020. Chaves
-3021. Distrito de Viseu
-3022. Viseu
-3023. Lamego
-3024. Região Autónoma dos Açores
-3025. Ponta Delgada
-3026. Angra do Heroísmo
-3027. Horta
-3028. Ilha de São Miguel
-3029. Ilha Terceira
-3030. Ilha do Faial
-3031. Ilha do Pico
-3032. Ilha de São Jorge
-3033. Ilha Graciosa
-3034. Ilha das Flores
-3035. Ilha do Corvo
-3036. Ilha de Santa Maria
-3037. Região Autónoma da Madeira
-3038. Funchal
-3039. Câmara de Lobos
-3040. Porto Santo
+2973. Portugal
+2974. Distrito de Aveiro
+2975. Aveiro
+2976. Espinho
+2977. Distrito de Beja
+2978. Beja
+2979. Serpa
+2980. Distrito de Braga
+2981. Braga
+2982. Guimarães
+2983. Distrito de Bragança
+2984. Bragança
+2985. Mirandela
+2986. Distrito de Castelo Branco
+2987. Castelo Branco
+2988. Covilhã
+2989. Distrito de Coimbra
+2990. Coimbra
+2991. Figueira da Foz
+2992. Distrito de Évora
+2993. Évora
+2994. Estremoz
+2995. Distrito de Faro
+2996. Faro
+2997. Portimão
+2998. Distrito da Guarda
+2999. Guarda
+3000. Seia
+3001. Distrito de Leiria
+3002. Leiria
+3003. Caldas da Rainha
+3004. Distrito de Lisboa
+3005. Lisboa
+3006. Sintra
+3007. Distrito de Portalegre
+3008. Portalegre
+3009. Elvas
+3010. Distrito do Porto
+3011. Porto
+3012. Vila Nova de Gaia
+3013. Distrito de Santarém
+3014. Santarém
+3015. Tomar
+3016. Distrito de Setúbal
+3017. Setúbal
+3018. Almada
+3019. Distrito de Viana do Castelo
+3020. Viana do Castelo
+3021. Ponte de Lima
+3022. Distrito de Vila Real
+3023. Vila Real
+3024. Chaves
+3025. Distrito de Viseu
+3026. Viseu
+3027. Lamego
+3028. Região Autónoma dos Açores
+3029. Ponta Delgada
+3030. Angra do Heroísmo
+3031. Horta
+3032. Ilha de São Miguel
+3033. Ilha Terceira
+3034. Ilha do Faial
+3035. Ilha do Pico
+3036. Ilha de São Jorge
+3037. Ilha Graciosa
+3038. Ilha das Flores
+3039. Ilha do Corvo
+3040. Ilha de Santa Maria
+3041. Região Autónoma da Madeira
+3042. Funchal
+3043. Câmara de Lobos
+3044. Porto Santo
 
-3041. Crna Gora (Černá Hora) – přehled státu, jadranského pobřeží, horských oblastí, historických měst a dovolenkových letovisek
-3042. Podgorica
-3043. Nikšić
-3044. Pljevlja
-3045. Bijelo Polje
-3046. Cetinje
-3047. Bar
-3048. Ulcinj
-3049. Budva
-3050. Kotor
-3051. Herceg Novi
-3052. Tivat
-3053. Berane
-3054. Rožaje
-3055. Plav
-3056. Žabljak
-3057. Kolašin
-3058. Plužine
-3059. Danilovgrad
-3060. Mojkovac
-3061. Petrovac na Moru – pobřežní letovisko s plážemi a historickým centrem
-3062. Sveti Stefan – ikonické ostrovní letovisko a pláže Budvanské riviéry
-3063. Perast – historické pobřežní městečko v Bokě Kotorské s ostrovními kostely
-3064. Ada Bojana – ostrovní plážová oblast a přírodní lokalita u Ulcinje
-3065. Durmitor – horský národní park, jezera, kaňony a turistické trasy
+3045. Crna Gora (Černá Hora) – přehled státu, jadranského pobřeží, horských oblastí, historických měst a dovolenkových letovisek
+3046. Podgorica
+3047. Nikšić
+3048. Pljevlja
+3049. Bijelo Polje
+3050. Cetinje
+3051. Bar
+3052. Ulcinj
+3053. Budva
+3054. Kotor
+3055. Herceg Novi
+3056. Tivat
+3057. Berane
+3058. Rožaje
+3059. Plav
+3060. Žabljak
+3061. Kolašin
+3062. Plužine
+3063. Danilovgrad
+3064. Mojkovac
+3065. Petrovac na Moru – pobřežní letovisko s plážemi a historickým centrem
+3066. Sveti Stefan – ikonické ostrovní letovisko a pláže Budvanské riviéry
+3067. Perast – historické pobřežní městečko v Bokě Kotorské s ostrovními kostely
+3068. Ada Bojana – ostrovní plážová oblast a přírodní lokalita u Ulcinje
+3069. Durmitor – horský národní park, jezera, kaňony a turistické trasy
 
-3066. Shqipëria (Albánie) – přehled státu, jadranského a Jónského pobřeží, historických měst, hor a dovolenkových destinací
-3067. Tiranë
-3068. Durrës
-3069. Shkodër
-3070. Vlorë
-3071. Sarandë
-3072. Berat
-3073. Gjirokastër
-3074. Korçë
-3075. Elbasan
-3076. Fier
-3077. Lezhë
-3078. Krujë
-3079. Pogradec
-3080. Përmet
-3081. Lushnjë
-3082. Kavajë
-3083. Kukës
-3084. Peshkopi
-3085. Burrel
-3086. Tepelenë
-3087. Librazhd
-3088. Gramsh
-3089. Ersekë
-3090. Ksamil – oblíbené letovisko s tyrkysovými plážemi a ostrovy
-3091. Himarë – pobřežní městečko a letovisko Albánské riviéry
-3092. Dhërmi – plážové letovisko podél Jónského pobřeží
-3093. Borsh – dlouhá pobřežní pláž a letovisko na Albánské riviéře
-3094. Qeparo – pobřežní letovisko s historickou vesnicí a plážemi
-3095. Jalë – zátoka a plážová turistická oblast
-3096. Golem – velké přímořské letovisko jižně od Durrës
-3097. Shëngjin – pobřežní letovisko u Lezhë s písečnými plážemi
-3098. Velipojë – plážové letovisko na severu Albánie
-3099. Divjakë – pobřežní přírodní a turistická oblast u laguny
-3100. Spille – klidnější pobřežní letovisko s dlouhou pláží
-3101. Theth – horská vesnice a turistické centrum v Albánských Alpách
-3102. Valbonë – horské údolí a výchozí bod treků v Albánských Alpách
-3103. Tushemisht – turistická obec u Ohridského jezera
-3104. Zvërnec – ostrovní klášter a pobřežní přírodní lokalita u Vlorë
+3070. Shqipëria (Albánie) – přehled státu, jadranského a Jónského pobřeží, historických měst, hor a dovolenkových destinací
+3071. Tiranë
+3072. Durrës
+3073. Shkodër
+3074. Vlorë
+3075. Sarandë
+3076. Berat
+3077. Gjirokastër
+3078. Korçë
+3079. Elbasan
+3080. Fier
+3081. Lezhë
+3082. Krujë
+3083. Pogradec
+3084. Përmet
+3085. Lushnjë
+3086. Kavajë
+3087. Kukës
+3088. Peshkopi
+3089. Burrel
+3090. Tepelenë
+3091. Librazhd
+3092. Gramsh
+3093. Ersekë
+3094. Ksamil – oblíbené letovisko s tyrkysovými plážemi a ostrovy
+3095. Himarë – pobřežní městečko a letovisko Albánské riviéry
+3096. Dhërmi – plážové letovisko podél Jónského pobřeží
+3097. Borsh – dlouhá pobřežní pláž a letovisko na Albánské riviéře
+3098. Qeparo – pobřežní letovisko s historickou vesnicí a plážemi
+3099. Jalë – zátoka a plážová turistická oblast
+3100. Golem – velké přímořské letovisko jižně od Durrës
+3101. Shëngjin – pobřežní letovisko u Lezhë s písečnými plážemi
+3102. Velipojë – plážové letovisko na severu Albánie
+3103. Divjakë – pobřežní přírodní a turistická oblast u laguny
+3104. Spille – klidnější pobřežní letovisko s dlouhou pláží
+3105. Theth – horská vesnice a turistické centrum v Albánských Alpách
+3106. Valbonë – horské údolí a výchozí bod treků v Albánských Alpách
+3107. Tushemisht – turistická obec u Ohridského jezera
+3108. Zvërnec – ostrovní klášter a pobřežní přírodní lokalita u Vlorë
 
 
 
-3105. Ελλάδα (Řecko)
+3109. Ελλάδα (Řecko)
 
-3106. Athény
-3107. Pireus
+3110. Athény
+3111. Pireus
 
-3108. Soluň
-3109. Katerini
-3110. Polygyros
+3112. Soluň
+3113. Katerini
+3114. Polygyros
 
-3111. Kavala
-3112. Alexandroupoli
-3113. Xanthi
+3115. Kavala
+3116. Alexandroupoli
+3117. Xanthi
 
-3114. Kastoria
-3115. Florina
+3118. Kastoria
+3119. Florina
 
-3116. Ioannina
-3117. Parga
-3118. Preveza
+3120. Ioannina
+3121. Parga
+3122. Preveza
 
-3119. Volos
-3120. Larisa
-3121. Kalambaka
-3122. Skiathos
+3123. Volos
+3124. Larisa
+3125. Kalambaka
+3126. Skiathos
 
-3123. Korfu
-3124. Lefkada
-3125. Argostoli
-3126. Zakynthos
+3127. Korfu
+3128. Lefkada
+3129. Argostoli
+3130. Zakynthos
 
-3127. Patras
-3128. Nafpaktos
-3129. Olympia
+3131. Patras
+3132. Nafpaktos
+3133. Olympia
 
-3130. Delphi
-3131. Arachova
-3132. Chalkida
-3133. Karpenisi
-3134. Théby (Thiva)
+3134. Delphi
+3135. Arachova
+3136. Chalkida
+3137. Karpenisi
+3138. Théby (Thiva)
 
-3135. Nafplio
-3136. Kalamata
-3137. Sparta
-3138. Monemvasia
-3139. Pylos
+3139. Nafplio
+3140. Kalamata
+3141. Sparta
+3142. Monemvasia
+3143. Pylos
 
-3140. Mytilene
-3141. Chios
-3142. Samos
+3144. Mytilene
+3145. Chios
+3146. Samos
 
-3143. Rhodos
-3144. Kos
-3145. Santorini
-3146. Mykonos
-3147. Naxos
-3148. Paros
-3149. Syros
+3147. Rhodos
+3148. Kos
+3149. Santorini
+3150. Mykonos
+3151. Naxos
+3152. Paros
+3153. Syros
 
-3150. Heraklion
-3151. Chania
-3152. Rethymno
-3153. Agios Nikolaos
+3154. Heraklion
+3155. Chania
+3156. Rethymno
+3157. Agios Nikolaos
 
 Řecká letoviska
-3154. Vouliagmeni – pobřežní letovisko u Athén s plážemi a přímořskou promenádou
-3155. Neos Marmaras – letovisko na poloostrově Sithonia s přístavem a plážemi
-3156. Sarti – plážové letovisko na Sithonii s výhledy na Athos
-3157. Sivota – přístavní letovisko v Epiru s ostrovy a zátokami
-3158. Tsagarada – horská vesnice v Pelionu s tradiční architekturou a zeleným okolím
-3159. Koukounaries – plážová oblast na Skiathosu s borovicemi a písečným pobřežím
-3160. Paleokastritsa – známé korfské letovisko s členitými zátokami a klášterem
-3161. Sidari – severní letovisko Korfu s plážemi a skalními útvary Canal d’Amour
-3162. Nidri – letovisko na Lefkadě s přístavem a výlety na okolní ostrovy
-3163. Laganas – rušné plážové letovisko na Zakynthosu u zátoky s mořskými želvami
-3164. Tolo – pobřežní letovisko na Argolském poloostrově s písečnou pláží
-3165. Porto Heli – přístavní letovisko na východě Peloponésu s marinou a zátokami
-3166. Faliraki – oblíbené plážové letovisko na Rhodosu s dlouhým pobřežím
-3167. Lindos – historická vesnice a letovisko na Rhodosu s akropolí a plážemi
-3168. Kardamena – přímořské letovisko na Kosu s plážemi a živým centrem
-3169. Oia – ikonická vesnice Santorini s výhledy na kalderu a západy slunce
-3170. Kamari – plážové letovisko Santorini s černým sopečným pískem
-3171. Naoussa – přístavní letovisko na Parosu s tradičními uličkami a plážemi
-3172. Elounda – elegantní pobřežní letovisko na Krétě s výhledy na záliv Mirabello
-3173. Hersonissos – rušné krétské letovisko s plážemi a turistickým zázemím
-3174. Malia – krétské plážové letovisko s historickým palácovým areálem
-3175. Plakias – klidnější letovisko na jižním pobřeží Kréty s širokou pláží
-3176. Matala – pobřežní letovisko na Krétě se známými jeskyněmi a pláží
+3158. Vouliagmeni – pobřežní letovisko u Athén s plážemi a přímořskou promenádou
+3159. Neos Marmaras – letovisko na poloostrově Sithonia s přístavem a plážemi
+3160. Sarti – plážové letovisko na Sithonii s výhledy na Athos
+3161. Sivota – přístavní letovisko v Epiru s ostrovy a zátokami
+3162. Tsagarada – horská vesnice v Pelionu s tradiční architekturou a zeleným okolím
+3163. Koukounaries – plážová oblast na Skiathosu s borovicemi a písečným pobřežím
+3164. Paleokastritsa – známé korfské letovisko s členitými zátokami a klášterem
+3165. Sidari – severní letovisko Korfu s plážemi a skalními útvary Canal d’Amour
+3166. Nidri – letovisko na Lefkadě s přístavem a výlety na okolní ostrovy
+3167. Laganas – rušné plážové letovisko na Zakynthosu u zátoky s mořskými želvami
+3168. Tolo – pobřežní letovisko na Argolském poloostrově s písečnou pláží
+3169. Porto Heli – přístavní letovisko na východě Peloponésu s marinou a zátokami
+3170. Faliraki – oblíbené plážové letovisko na Rhodosu s dlouhým pobřežím
+3171. Lindos – historická vesnice a letovisko na Rhodosu s akropolí a plážemi
+3172. Kardamena – přímořské letovisko na Kosu s plážemi a živým centrem
+3173. Oia – ikonická vesnice Santorini s výhledy na kalderu a západy slunce
+3174. Kamari – plážové letovisko Santorini s černým sopečným pískem
+3175. Naoussa – přístavní letovisko na Parosu s tradičními uličkami a plážemi
+3176. Elounda – elegantní pobřežní letovisko na Krétě s výhledy na záliv Mirabello
+3177. Hersonissos – rušné krétské letovisko s plážemi a turistickým zázemím
+3178. Malia – krétské plážové letovisko s historickým palácovým areálem
+3179. Plakias – klidnější letovisko na jižním pobřeží Kréty s širokou pláží
+3180. Matala – pobřežní letovisko na Krétě se známými jeskyněmi a pláží
 
-3177. България (Bulharsko) – přehled státu, černomořského pobřeží, historických měst, hor a dovolenkových letovisek
+3181. България (Bulharsko) – přehled státu, černomořského pobřeží, historických měst, hor a dovolenkových letovisek
 
-3178. Blagoevgrad – správní centrum bulharské oblasti
-3179. Petrich – další významné město oblasti Blagoevgrad
-3180. Burgas – správní centrum bulharské oblasti
-3181. Aytos – další významné město oblasti Burgas
-3182. Varna – správní centrum bulharské oblasti
-3183. Provadia – další významné město oblasti Varna
-3184. Veliko Tarnovo – správní centrum bulharské oblasti
-3185. Gorna Oryahovitsa – další významné město oblasti Veliko Tarnovo
-3186. Vidin – správní centrum bulharské oblasti
-3187. Belogradchik – další významné město oblasti Vidin
-3188. Vratsa – správní centrum bulharské oblasti
-3189. Kozloduy – další významné město oblasti Vratsa
-3190. Gabrovo – správní centrum bulharské oblasti
-3191. Sevlievo – další významné město oblasti Gabrovo
-3192. Dobrich – správní centrum bulharské oblasti
-3193. Balchik – další významné město oblasti Dobrich
-3194. Kardzhali – správní centrum bulharské oblasti
-3195. Momchilgrad – další významné město oblasti Kardzhali
-3196. Kyustendil – správní centrum bulharské oblasti
-3197. Dupnitsa – další významné město oblasti Kyustendil
-3198. Lovech – správní centrum bulharské oblasti
-3199. Troyan – další významné město oblasti Lovech
-3200. Montana – správní centrum bulharské oblasti
-3201. Lom – další významné město oblasti Montana
-3202. Pazardzhik – správní centrum bulharské oblasti
-3203. Velingrad – další významné město oblasti Pazardzhik
-3204. Pernik – správní centrum bulharské oblasti
-3205. Radomir – další významné město oblasti Pernik
-3206. Pleven – správní centrum bulharské oblasti
-3207. Cherven Bryag – další významné město oblasti Pleven
-3208. Plovdiv – správní centrum bulharské oblasti
-3209. Asenovgrad – další významné město oblasti Plovdiv
-3210. Razgrad – správní centrum bulharské oblasti
-3211. Isperih – další významné město oblasti Razgrad
-3212. Ruse – správní centrum bulharské oblasti
-3213. Byala – další významné město oblasti Ruse
-3214. Silistra – správní centrum bulharské oblasti
-3215. Tutrakan – další významné město oblasti Silistra
-3216. Sliven – správní centrum bulharské oblasti
-3217. Nova Zagora – další významné město oblasti Sliven
-3218. Smolyan – správní centrum bulharské oblasti
-3219. Devin – další významné město oblasti Smolyan
-3220. Sofia (oblast) – správní centrum bulharské oblasti
-3221. Samokov – další významné město oblasti Sofia (oblast)
-3222. Sofia (stolitsa) – správní centrum bulharské oblasti
-3224. Stara Zagora – správní centrum bulharské oblasti
-3225. Kazanlak – další významné město oblasti Stara Zagora
-3226. Targovishte – správní centrum bulharské oblasti
-3227. Popovo – další významné město oblasti Targovishte
-3228. Haskovo – správní centrum bulharské oblasti
-3229. Dimitrovgrad – další významné město oblasti Haskovo
-3230. Shumen – správní centrum bulharské oblasti
-3231. Veliki Preslav – další významné město oblasti Shumen
-3232. Yambol – správní centrum bulharské oblasti
-3233. Elhovo – další významné město oblasti Yambol
+3182. Blagoevgrad – správní centrum bulharské oblasti
+3183. Petrich – další významné město oblasti Blagoevgrad
+3184. Burgas – správní centrum bulharské oblasti
+3185. Aytos – další významné město oblasti Burgas
+3186. Varna – správní centrum bulharské oblasti
+3187. Provadia – další významné město oblasti Varna
+3188. Veliko Tarnovo – správní centrum bulharské oblasti
+3189. Gorna Oryahovitsa – další významné město oblasti Veliko Tarnovo
+3190. Vidin – správní centrum bulharské oblasti
+3191. Belogradchik – další významné město oblasti Vidin
+3192. Vratsa – správní centrum bulharské oblasti
+3193. Kozloduy – další významné město oblasti Vratsa
+3194. Gabrovo – správní centrum bulharské oblasti
+3195. Sevlievo – další významné město oblasti Gabrovo
+3196. Dobrich – správní centrum bulharské oblasti
+3197. Balchik – další významné město oblasti Dobrich
+3198. Kardzhali – správní centrum bulharské oblasti
+3199. Momchilgrad – další významné město oblasti Kardzhali
+3200. Kyustendil – správní centrum bulharské oblasti
+3201. Dupnitsa – další významné město oblasti Kyustendil
+3202. Lovech – správní centrum bulharské oblasti
+3203. Troyan – další významné město oblasti Lovech
+3204. Montana – správní centrum bulharské oblasti
+3205. Lom – další významné město oblasti Montana
+3206. Pazardzhik – správní centrum bulharské oblasti
+3207. Velingrad – další významné město oblasti Pazardzhik
+3208. Pernik – správní centrum bulharské oblasti
+3209. Radomir – další významné město oblasti Pernik
+3210. Pleven – správní centrum bulharské oblasti
+3211. Cherven Bryag – další významné město oblasti Pleven
+3212. Plovdiv – správní centrum bulharské oblasti
+3213. Asenovgrad – další významné město oblasti Plovdiv
+3214. Razgrad – správní centrum bulharské oblasti
+3215. Isperih – další významné město oblasti Razgrad
+3216. Ruse – správní centrum bulharské oblasti
+3217. Byala – další významné město oblasti Ruse
+3218. Silistra – správní centrum bulharské oblasti
+3219. Tutrakan – další významné město oblasti Silistra
+3220. Sliven – správní centrum bulharské oblasti
+3221. Nova Zagora – další významné město oblasti Sliven
+3222. Smolyan – správní centrum bulharské oblasti
+3223. Devin – další významné město oblasti Smolyan
+3224. Sofia (oblast) – správní centrum bulharské oblasti
+3225. Samokov – další významné město oblasti Sofia (oblast)
+3226. Sofia (stolitsa) – správní centrum bulharské oblasti
+3228. Stara Zagora – správní centrum bulharské oblasti
+3229. Kazanlak – další významné město oblasti Stara Zagora
+3230. Targovishte – správní centrum bulharské oblasti
+3231. Popovo – další významné město oblasti Targovishte
+3232. Haskovo – správní centrum bulharské oblasti
+3233. Dimitrovgrad – další významné město oblasti Haskovo
+3234. Shumen – správní centrum bulharské oblasti
+3235. Veliki Preslav – další významné město oblasti Shumen
+3236. Yambol – správní centrum bulharské oblasti
+3237. Elhovo – další významné město oblasti Yambol
 
 
-3234. Kavarna – přímořské město u mysu Kaliakra
-3235. Albena – velké rodinné plážové letovisko
-3236. Zlaté písky (Golden Sands) – významné černomořské turistické centrum
-3237. Kranevo – menší letovisko mezi Albenou a Varnou
-3238. Sveti Konstantin i Elena – lázeňské a pobřežní letovisko
-3239. Byala – přímořské město s plážemi
-3240. Obzor – plážové město mezi Varnou a Burgasem
-3241. Sveti Vlas – moderní letovisko s přístavem
-3242. Slunečné pobřeží (Sunny Beach) – velké bulharské plážové letovisko
-3243. Nesebar – historické pobřežní město UNESCO
-3244. Ravda – turistické letovisko u Nesebaru
-3245. Pomorie – historické město a lázeňská oblast
-3246. Chernomorets – klidnější přímořské městečko
-3247. Sozopol – historické pobřežní město a letovisko
-3248. Duni – resortní letovisko na jižním pobřeží
-3249. Primorsko – oblíbené letovisko s dlouhými plážemi
-3250. Kiten – menší prázdninové město
-3251. Lozenets – pobřežní letovisko na jihu Bulharska
-3252. Tsarevo – přímořské město u pohoří Strandža
-3253. Ahtopol – malé historické pobřežní město
-3254. Sinemorets – jižní letovisko u ústí řeky Veleky
-3255. Rezovo – nejjižnější pobřežní vesnice u turecké hranice
+3238. Kavarna – přímořské město u mysu Kaliakra
+3239. Albena – velké rodinné plážové letovisko
+3240. Zlaté písky (Golden Sands) – významné černomořské turistické centrum
+3241. Kranevo – menší letovisko mezi Albenou a Varnou
+3242. Sveti Konstantin i Elena – lázeňské a pobřežní letovisko
+3243. Byala – přímořské město s plážemi
+3244. Obzor – plážové město mezi Varnou a Burgasem
+3245. Sveti Vlas – moderní letovisko s přístavem
+3246. Slunečné pobřeží (Sunny Beach) – velké bulharské plážové letovisko
+3247. Nesebar – historické pobřežní město UNESCO
+3248. Ravda – turistické letovisko u Nesebaru
+3249. Pomorie – historické město a lázeňská oblast
+3250. Chernomorets – klidnější přímořské městečko
+3251. Sozopol – historické pobřežní město a letovisko
+3252. Duni – resortní letovisko na jižním pobřeží
+3253. Primorsko – oblíbené letovisko s dlouhými plážemi
+3254. Kiten – menší prázdninové město
+3255. Lozenets – pobřežní letovisko na jihu Bulharska
+3256. Tsarevo – přímořské město u pohoří Strandža
+3257. Ahtopol – malé historické pobřežní město
+3258. Sinemorets – jižní letovisko u ústí řeky Veleky
+3259. Rezovo – nejjižnější pobřežní vesnice u turecké hranice
