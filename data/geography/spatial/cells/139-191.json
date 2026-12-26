@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-erlangen",
+      "name": "Erlangen",
+      "route": "/places/germany/erlangen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5965,
+        "lon": 11.0045
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erlangen",
+        "de": "Erlangen",
+        "en": "Erlangen",
+        "es": "Erlangen",
+        "fr": "Erlangen",
+        "it": "Erlangen",
+        "nl": "Erlangen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-forchheim",
       "name": "Forchheim",
       "route": "/places/germany/forchheim",

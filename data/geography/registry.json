@@ -1,5 +1,5 @@
 {
-  "registry_version": 1609,
+  "registry_version": 1610,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86000,6 +86000,44 @@
         "nl": "Bremerhaven"
       },
       "editorial_notes": "Samostatné námořní přístavní město ve spolkové zemi Bremen, založené roku 1827 jako nový přístav Brém u Severního moře. Havenwelten, Klimahaus 8° Ost, Deutsches Schifffahrtsmuseum a Deutsches Auswandererhaus připomínají námořní, klimatické a migrační dějiny. Mapový bod Havenwelten 53.5396, 8.5809."
+    },
+    {
+      "id": "de-erlangen",
+      "name": "Erlangen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/erlangen",
+      "source_file": "seo-pages/places/germany/erlangen.js",
+      "coordinates": {
+        "lat": 49.5965,
+        "lon": 11.0045
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erlangen",
+        "de": "Erlangen",
+        "en": "Erlangen",
+        "es": "Erlangen",
+        "fr": "Erlangen",
+        "it": "Erlangen",
+        "nl": "Erlangen"
+      },
+      "editorial_notes": "Významné univerzitní město ve Frankách, barokní plánované město a hugenotské centrum. Markgrafenschloss postavený 1700–1704 se Schlossgartenem, oranžerií a Konkordienkirche tvoří barokní soubor; Hugenotská fontána 1706, Markgrafentheater 1718, Friedrich-Alexander-Universität založená 1743 a tradiční Bergkirchweih. Reprezentativní bod Schlossplatz 49.5965, 11.0045. Hero foto Schloss Erlangen 01.jpg, H.Helmlechner, Wikimedia Commons CC BY-SA 4.0."
     }
   ],
   "version": 1589
