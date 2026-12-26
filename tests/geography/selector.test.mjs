@@ -7,6 +7,15 @@ import { selectTestPlan } from '../../scripts/testing/select-tests.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
+test('changed registered SEO page source selects its page and Nearest 8 neighbours for static rendering', () => {
+  const plan = selectTestPlan(['seo-pages/places/germany/bremerhaven.js'])
+  assert.ok(plan.staticSeoTargetIds.includes('de-bremerhaven'))
+  assert.ok(plan.staticSeoTargetIds.includes('de-geestland'))
+  assert.ok(plan.staticSeoTargetIds.includes('de-brake-unterweser'))
+  assert.equal(plan.staticSeoTargetIds.length, 9)
+  assert.equal(plan.runFullGeography, false)
+})
+
 test('one Czech destination route selects only its focused tests and shared contract entry', () => {
   const plan = selectTestPlan(['seo-pages/places/czechia/litomysl.js'])
   assert.ok(plan.tests.includes('litomysl.test.mjs'))

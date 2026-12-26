@@ -36,6 +36,18 @@ const GLOBAL_TESTS = new Set([
   'selector.test.mjs',
 ])
 
+function addStaticSeoTargetsForDestinationSource(file, targets) {
+  const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/registry.json'), 'utf8'))
+  const destination = registry.destinations.find(item => item.source_file === file)
+  if (!destination?.id) return
+  targets.add(destination.id)
+  const relationsFile = path.join(ROOT, 'data/geography/relations', destination.id + '.json')
+  if (!fs.existsSync(relationsFile)) return
+  const relations = JSON.parse(fs.readFileSync(relationsFile, 'utf8'))
+  const nearest = relations.locales?.en || relations.locales?.de || []
+  nearest.forEach(item => { if (item?.id) targets.add(item.id) })
+}
+
 function existsTest(name) {
   return fs.existsSync(path.join(TESTS, name))
 }
@@ -80,6 +92,7 @@ function addDestinationChecksForRelationShard(file, add, contractSlugs) {
 export function selectTestPlan(changedFiles, { globalRegistryChanged = true, localRegistryChanged = true } = {}) {
   const tests = new Set()
   const contractSlugs = new Set()
+  const staticSeoTargetIds = new Set()
   let runSpatial = false
   let runSpatialTests = true
   let runLocal = false
@@ -458,6 +471,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     }
 
     if (file.startsWith('seo-pages/places/') && file.endsWith('.js')) {
+      addStaticSeoTargetsForDestinationSource(file, staticSeoTargetIds)
       const route = file.match(/^seo-pages\/places\/([^/]+)\/(.+)\.js$/)
       if (route) {
         const [, country, routeSlug] = route
@@ -504,6 +518,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     runFullGeography,
     runBuild: runBuild || hasApplicationChange,
     skipApplicationChecks: !hasNonDocumentationChange,
+    staticSeoTargetIds: [...staticSeoTargetIds].sort(),
     reasons: [...new Set(reasons)],
   }
 }
@@ -527,6 +542,7 @@ function writeGithubOutput(file, plan) {
     'registry_changed=' + String(plan.registryChanged || false),
     'run_build=' + String(plan.runBuild),
     'skip_application_checks=' + String(plan.skipApplicationChecks),
+    'static_seo_target_ids=' + (plan.staticSeoTargetIds || []).join(','),
     'reasons=' + plan.reasons.join('; '),
   ]
   fs.appendFileSync(file, lines.join('\n') + '\n')
