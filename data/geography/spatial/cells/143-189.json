@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-hamburg",
+      "name": "Hamburg",
+      "route": "/places/germany/hamburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.5503,
+        "lon": 9.992
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hamburk",
+        "de": "Hamburg",
+        "en": "Hamburg",
+        "es": "Hamburgo",
+        "fr": "Hambourg",
+        "it": "Amburgo",
+        "nl": "Hamburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-itzehoe",
       "name": "Itzehoe",
       "route": "/places/germany/itzehoe",
