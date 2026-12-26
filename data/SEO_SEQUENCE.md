@@ -2247,7 +2247,7 @@ První společně potvrzené destinace v pořadí výroby:
 2232. Neubrandenburg – Kreisstadt Landkreis Mecklenburgische Seenplatte, historické město se středověkými branami, cihlovou gotikou a polohou u jezer Meklenburské jezerní oblasti — HOTOVO
 2233. Waren (Müritz) – významné město Landkreis Mecklenburgische Seenplatte u jezera Müritz s přístavem, historickým centrem a turistickým zázemím národního parku — HOTOVO
 2234. Wismar – Kreisstadt Landkreis Nordwestmecklenburg, hanzovní město UNESCO s cihlovou gotikou, historickým přístavem, tržištěm a starým centrem — HOTOVO
-2235. Grevesmühlen – významné město Landkreis Nordwestmecklenburg s historickým centrem, regionální tradicí a polohou mezi Wismarem a Lübeckem
+2235. Grevesmühlen – významné město Landkreis Nordwestmecklenburg s historickým centrem, regionální tradicí a polohou mezi Wismarem a Lübeckem — HOTOVO
 2236. Güstrow – Kreisstadt Landkreis Rostock, historické rezidenční město s renesančním zámkem, dómem, muzei a kulturním dědictvím
 2237. Bad Doberan – významné město Landkreis Rostock s cisterciáckým klášterem, gotickým dómem, lázeňskou tradicí a blízkostí Baltského moře
 2238. Greifswald – Kreisstadt Landkreis Vorpommern-Greifswald, hanzovní a univerzitní město s historickým centrem, přístavem a kulturní tradicí Předního Pomořanska
