@@ -1,5 +1,5 @@
 {
-  "registry_version": 1629,
+  "registry_version": 1630,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86918,6 +86918,59 @@
         "https://whc.unesco.org/en/list/93/"
       ],
       "editorial_notes": "Milano is a city where layers of history meet a modern European capital. Its heart is Piazza del Duomo, dominated by the vast Gothic cathedral whose marble pinnacles and golden Madonnina define the skyline. Nearby, the Galleria Vittorio Emanuele II links the square with Teatro alla Scala through an elegant 19th-century arcade. Castello Sforzesco and Parco Sempione recall the city’s Renaissance rulers, while Santa Maria delle Grazie houses Leonardo da Vinci’s celebrated Last Supper, part of a UNESCO World Heritage site. Beyond monuments, Milano is known for fashion, design, publishing and finance, with lively neighbourhoods such as Brera and Navigli offering galleries, canals and cafés. The city’s mix of historic churches, contemporary architecture and creative energy makes it a compelling destination to explore on foot and through the map. Hero photo: Duomo di Milano 2022-09-28 09.jpg by Leonhard Lenz, Wikimedia Commons, CC0 1.0."
+    },
+    {
+      "id": "it-sesto-san-giovanni",
+      "name": "Sesto San Giovanni",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/sesto-san-giovanni",
+      "source_file": "seo-pages/places/italy/sesto-san-giovanni.js",
+      "coordinates": {
+        "lat": 45.5339,
+        "lon": 9.2362
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sesto San Giovanni",
+        "de": "Sesto San Giovanni",
+        "en": "Sesto San Giovanni",
+        "es": "Sesto San Giovanni",
+        "fr": "Sesto San Giovanni",
+        "it": "Sesto San Giovanni",
+        "nl": "Sesto San Giovanni"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sesto%20San%20Giovanni%20-%20Villa%20Torretta.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sesto_San_Giovanni_-_Villa_Torretta.jpg",
+        "author": "Demis Gallisto",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1600,
+        "height": 1200
+      },
+      "sources": [
+        "https://www.comune.sesto-san-giovanni.mi.it/",
+        "https://comune.sestosangiovanni.mi.it/it/z/771?modelClass=frontend%5Cmodules%5Cassetluoghi%5Cmodels%5CAssetLuoghi&view=detailLuoghi",
+        "https://fondazioneisec.it/en/progetti/celebrazione-dell-80mo-anniversario-della-liberazione/sesto-tra-le-due-guerre",
+        "https://bonifichesiticontaminati.mase.gov.it/sin-16/"
+      ],
+      "editorial_notes": "Sesto San Giovanni grew from a small settlement on the ancient road north from Milan into one of Lombardy’s most important industrial towns. In the early twentieth century, major firms including Falck, Breda and Ercole Marelli transformed its landscape and attracted generations of workers, earning the city the nickname “Stalingrad of Italy” in labour history. Today, former factory districts are being reshaped into new urban quarters, parks and research spaces, while traces of industrial heritage remain part of the city’s identity. The historic Villa Torretta, a sixteenth-century country residence later used for workers’ housing by Breda, has been restored and now stands as a landmark of this layered past. Sesto’s close connection with Milan, metro links and everyday neighbourhood life make it an interesting example of a city moving from manufacturing to a new metropolitan role. Hero photo: Sesto San Giovanni - Villa Torretta.jpg by Demis Gallisto, Wikimedia Commons CC BY-SA 2.0."
     }
   ],
   "version": 1589
