@@ -808,7 +808,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/wittmund.js', slug: '/places/germany/wittmund', name: 'Wittmund', lat: '53.5753', lon: '7.7786', mapLat: '53.5753', mapLon: '7.7786', entityType: 'City', storyMinLength: 600, storyMaxLength: 800 },
   { file: 'germany/wittenberge.js', slug: '/places/germany/wittenberge', name: 'Wittenberge', lat: '53.0000', lon: '11.7500', mapLat: '52.9947', mapLon: '11.7515', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/forst-lausitz.js', slug: '/places/germany/forst-lausitz', name: 'Forst (Lausitz)', lat: '51.7444', lon: '14.6396', mapLat: '51.7444', mapLon: '14.6396', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },,
-  { file: 'germany/sangerhausen.js', slug: '/places/germany/sangerhausen', name: 'Sangerhausen', lat: '51.4728', lon: '11.2957', mapLat: '51.4728', mapLon: '11.2957', entityType: 'City', storyMinLength: 700, storyMaxLength: 1100 }
+  { file: 'germany/sangerhausen.js', slug: '/places/germany/sangerhausen', name: 'Sangerhausen', lat: '51.4728', lon: '11.2957', mapLat: '51.4728', mapLon: '11.2957', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 }
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
