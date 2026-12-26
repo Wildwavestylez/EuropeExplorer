@@ -1,5 +1,5 @@
 {
-  "registry_version": 1619,
+  "registry_version": 1620,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86394,6 +86394,58 @@
         "https://www.italia.it/en/lombardy/things-to-do/one-day-itinerary-on-lake-como-what-to-visit"
       ],
       "editorial_notes": "Historické město na jihozápadním konci jezera Como; římské castrum, středověké hradby a Porta Torre (1192), katedrála Santa Maria Assunta (stavba od 1396), Broletto, románská bazilika San Fedele, hedvábnická tradice, Villa Olmo a muzeum Alessandra Volty. Hero photo Como Piazza del Duomo 1.jpg, Zairon, Wikimedia Commons CC BY-SA 4.0. Editorial source Lake Como Tourism and Italia.it."
+    },
+    {
+      "id": "it-cantu",
+      "name": "Cantù",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/cantu",
+      "source_file": "seo-pages/places/italy/cantu.js",
+      "coordinates": {
+        "lat": 45.7403,
+        "lon": 9.1308
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cantù",
+        "de": "Cantù",
+        "en": "Cantù",
+        "es": "Cantù",
+        "fr": "Cantù",
+        "it": "Cantù",
+        "nl": "Cantù"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Basilica%20di%20San%20Vincenzo%20%28Galliano%29%2C%20esterno%2001.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Vincenzo_(Galliano),_esterno_01.jpg",
+        "author": "Mongolo1984",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5616,
+        "height": 3744
+      },
+      "sources": [
+        "https://www.sanvincenzocantu.it/museobeni-artistici/beni-artistici-galliano/",
+        "https://www.comune.cantu.co.it/",
+        "https://www.in-lombardia.it/"
+      ],
+      "editorial_notes": "Město Brianzy mezi Milánem a Comem s dlouhou nábytkářskou tradicí; bazilika San Vincenzo v Gallianu s raně středověkými kořeny, románskou architekturou a freskami; baptisterium a historické centrum. Hero photo Basilica di San Vincenzo (Galliano), esterno 01.jpg, Mongolo1984, Wikimedia Commons CC BY-SA 4.0. Editorial source San Vincenzo Cantù and regional tourism."
     }
   ],
   "version": 1589
