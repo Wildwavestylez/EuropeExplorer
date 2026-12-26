@@ -2299,7 +2299,7 @@ První společně potvrzené destinace v pořadí výroby:
 2283. Como – hlavní město provincie Como, elegantní jezerní město s katedrálou, promenádou a výhledy na Alpy — HOTOVO
 2284. Cantù – druhé největší město provincie Como, známé nábytkářskou tradicí, historickým centrem a bazilikou San Vincenzo — HOTOVO
 2285. Cremona – hlavní město provincie Cremona, město houslařství s dómem, Torrazzo a hudební tradicí — HOTOVO
-2286. Crema – druhé největší město provincie Cremona, historické město s renesančními paláci, náměstími a filmovou atmosférou
+2286. Crema – druhé největší město provincie Cremona, historické město s renesančními paláci, náměstími a filmovou atmosférou — HOTOVO
 2287. Lecco – hlavní město provincie Lecco, město u jezera Como obklopené horami a spojené s literárním dílem I Promessi Sposi
 2288. Merate – druhé významné město provincie Lecco, historické centrum v Brianze a zázemí pro výlety do okolní krajiny
 2289. Lodi – hlavní město provincie Lodi, historické město s renesančním náměstím, katedrálou a řekou Adda
