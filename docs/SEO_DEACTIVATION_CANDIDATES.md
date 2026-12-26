@@ -618,7 +618,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 1220] Schongau — HOTOVO
 - [SEO 1230] Wieskirche – rokokový poutní kostel ve Steingadenu, památka světového dědictví UNESCO — HOTOVO
 - [SEO 1248] Landau an der Isar – historické vévodské město s výrazným náměstím, kostely a archeologickým dědictvím — HOTOVO
-- [SEO 1254] Grafenau – historické město a důležité centrum turistické oblasti Bavorského lesa — HOTOVO
 - [SEO 1262] Abensberg – historické město s věží Kuchlbauer, KunstHaus a tradicí pivovarnictví — HOTOVO
 - [SEO 1270] Befreiungshalle Kelheim – monumentální památník krále Ludvíka I. na Michelsbergu nad Dunajem — HOTOVO
 - [SEO 1293] Bad Füssing – významné lázeňské město s historií termálních pramenů a charakteristickou architekturou lázeňského centra — HOTOVO
