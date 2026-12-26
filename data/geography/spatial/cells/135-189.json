@@ -287,6 +287,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-milano",
+      "name": "Milano",
+      "route": "/places/italy/milano",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.4642,
+        "lon": 9.19
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Milán",
+        "de": "Mailand",
+        "en": "Milan",
+        "es": "Milán",
+        "fr": "Milan",
+        "it": "Milano",
+        "nl": "Milaan"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-treviglio",
       "name": "Treviglio",
       "route": "/places/italy/treviglio",
