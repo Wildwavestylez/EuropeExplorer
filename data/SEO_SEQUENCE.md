@@ -2263,7 +2263,7 @@ První společně potvrzené destinace v pořadí výroby:
 2247. Ratzeburg – Kreisstadt Kreis Herzogtum Lauenburg, historické ostrovní město s dómem, jezerem a kulturním dědictvím jižního Schleswig-Holsteinu — HOTOVO
 2248. Geesthacht – významné město Kreis Herzogtum Lauenburg na Labi s vodní elektrárnou, říční krajinou a blízkostí Hamburku — HOTOVO
 2249. Husum – Kreisstadt Kreis Nordfriesland, historické přístavní město s hrázděným centrem, muzei, pobřežní atmosférou a tradicí Theodora Storma — HOTOVO
-2250. Niebüll – významné město Kreis Nordfriesland, dopravní brána k ostrovům Föhr, Amrum a Sylt s frískou kulturou a pobřežní krajinou
+2250. Niebüll – významné město Kreis Nordfriesland, dopravní brána k ostrovům Föhr, Amrum a Sylt s frískou kulturou a pobřežní krajinou — HOTOVO
 2251. Eutin – Kreisstadt Kreis Ostholstein, historické rezidenční město s barokním zámkem, zámeckým parkem a jezerní krajinou Holsteinské Švýcarsko
 2252. Neustadt in Holstein – významné přístavní a přímořské město Kreis Ostholstein s historickým centrem, marínou a baltskými plážemi
 2253. Pinneberg – Kreisstadt Kreis Pinneberg, historické město s parkem, muzei, zahradnickou tradicí a polohou v metropolitní oblasti Hamburku
