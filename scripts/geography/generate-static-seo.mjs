@@ -30,7 +30,7 @@ const PUBLIC = path.join(ROOT, 'public')
 const ORIGIN = 'https://europe-explorer.org'
 const RELATIONS = path.join(ROOT, 'data/geography/relations')
 const TARGETS = resolveStaticSeoTargets(registry, regionRegistry)
-const incrementalMode = process.env.EE_STATIC_SEO_INCREMENTAL === 'true'
+let incrementalMode = process.env.EE_STATIC_SEO_INCREMENTAL === 'true'
 const incrementalIds = new Set((process.env.EE_STATIC_SEO_TARGET_IDS || '').split(',').filter(Boolean))
 if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
   let changedFiles = []
@@ -40,6 +40,20 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
     }).split(String.fromCharCode(10)).filter(Boolean)
   } catch (error) {
     throw new Error('Incremental static SEO build cannot determine changed files: ' + error.message)
+  }
+  const sharedRenderDependencies = new Set([
+    'scripts/geography/generate-static-seo.mjs',
+    'scripts/geography/static-seo-targets.mjs',
+    'seo-pages/places/_middleware.js',
+    'functions/_middleware.js',
+    'seo-pages/_lib/destination-discovery.js',
+    'seo-pages/_lib/local-cluster-discovery.js',
+    'seo-pages/_lib/country-guide-renderer.js',
+    'data/geography/regions.json'
+  ])
+  if (changedFiles.some(file => sharedRenderDependencies.has(file))) {
+    console.log('Incremental render disabled: shared HTML dependency changed; refreshing full static SEO baseline.')
+    incrementalMode = false
   }
   for (const changedFile of changedFiles) {
     const relationParts = changedFile.split('/')
