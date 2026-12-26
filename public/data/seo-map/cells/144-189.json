@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-eckernfoerde",
+      "name": "Eckernförde",
+      "localized_names": {
+        "cs": "Eckernförde",
+        "de": "Eckernförde",
+        "en": "Eckernförde",
+        "es": "Eckernförde",
+        "fr": "Eckernförde",
+        "it": "Eckernförde",
+        "nl": "Eckernförde"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.4721,
+        "lon": 9.837
+      },
+      "route": "/places/germany/eckernfoerde",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-heide",
       "name": "Heide",
       "localized_names": {
