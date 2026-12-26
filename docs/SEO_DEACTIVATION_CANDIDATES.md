@@ -621,7 +621,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 1262] Abensberg – historické město s věží Kuchlbauer, KunstHaus a tradicí pivovarnictví — HOTOVO
 - [SEO 1270] Befreiungshalle Kelheim – monumentální památník krále Ludvíka I. na Michelsbergu nad Dunajem — HOTOVO
 - [SEO 1293] Bad Füssing – významné lázeňské město s historií termálních pramenů a charakteristickou architekturou lázeňského centra — HOTOVO
-- [SEO 1310] Zwiesel – historické sklářské město s tradičním centrem a kostelem sv. Mikuláše — HOTOVO
 - [SEO 1312] Bodenmais – horské tržní městečko pod masivem Arberu s hornickou a sklářskou historií — HOTOVO
 - [SEO 1313] Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy — HOTOVO
 - [SEO 1324] Sulzbach-Rosenberg – historické hornické a správní centrum Horní Falce se zachovalým starým městem a výrazným zámeckým areálem — HOTOVO
