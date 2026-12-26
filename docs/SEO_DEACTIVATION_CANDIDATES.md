@@ -257,7 +257,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`; číslo v hranaté závorce o
 - [SEO 410] Zeltweg
 - [SEO 411] Seckau
 - [SEO 412] Red Bull Ring
-- [SEO 413] Bad Radkersburg
 - [SEO 414] Fehring
 - [SEO 415] Mureck
 - [SEO 416] Bad Gleichenberg
@@ -327,7 +326,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`; číslo v hranaté závorce o
 - [SEO 505] Bad Zell
 - [SEO 506] Bad Ischl
 - [SEO 507] Laakirchen
-- [SEO 508] Hallstatt
 - [SEO 509] Bad Goisern am Hallstättersee
 - [SEO 510] Ebensee am Traunsee
 - [SEO 511] St. Wolfgang im Salzkammergut
