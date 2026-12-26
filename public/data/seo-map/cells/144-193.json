@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "de-bergen-auf-ruegen",
+      "name": "Bergen auf Rügen",
+      "localized_names": {
+        "cs": "Bergen auf Rügen",
+        "de": "Bergen auf Rügen",
+        "en": "Bergen auf Rügen",
+        "es": "Bergen auf Rügen",
+        "fr": "Bergen auf Rügen",
+        "it": "Bergen auf Rügen",
+        "nl": "Bergen auf Rügen"
+      },
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.4172,
+        "lon": 13.4326
+      },
+      "route": "/places/germany/bergen-auf-ruegen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "de-greifswald",
       "name": "Greifswald",
       "localized_names": {

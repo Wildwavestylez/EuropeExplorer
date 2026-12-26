@@ -1,0 +1,467 @@
+{
+  "destination_id": "de-bergen-auf-ruegen",
+  "locales": {
+    "cs": [
+      {
+        "id": "de-stralsund",
+        "name": "Stralsund",
+        "route": "/places/germany/stralsund",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-greifswald",
+        "name": "Greifswald",
+        "route": "/places/germany/greifswald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-anklam",
+        "name": "Anklam",
+        "route": "/places/germany/anklam",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "de-mecklenburg-vorpommern",
+        "name": "Mecklenburg-Vorpommern",
+        "route": "/places/germany/mecklenburg-vorpommern",
+        "country_code": "DE",
+        "type": "region",
+        "distance_km": 70
+      },
+      {
+        "id": "de-neubrandenburg",
+        "name": "Neubrandenburg",
+        "route": "/places/germany/neubrandenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-bad-doberan",
+        "name": "Bad Doberan",
+        "route": "/places/germany/bad-doberan",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 107
+      },
+      {
+        "id": "de-waren-mueritz",
+        "name": "Waren (Müritz)",
+        "route": "/places/germany/waren-mueritz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112
+      }
+    ],
+    "de": [
+      {
+        "id": "de-stralsund",
+        "name": "Stralsund",
+        "route": "/places/germany/stralsund",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-greifswald",
+        "name": "Greifswald",
+        "route": "/places/germany/greifswald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-anklam",
+        "name": "Anklam",
+        "route": "/places/germany/anklam",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "de-mecklenburg-vorpommern",
+        "name": "Mecklenburg-Vorpommern",
+        "route": "/places/germany/mecklenburg-vorpommern",
+        "country_code": "DE",
+        "type": "region",
+        "distance_km": 70
+      },
+      {
+        "id": "de-neubrandenburg",
+        "name": "Neubrandenburg",
+        "route": "/places/germany/neubrandenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-bad-doberan",
+        "name": "Bad Doberan",
+        "route": "/places/germany/bad-doberan",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 107
+      },
+      {
+        "id": "de-waren-mueritz",
+        "name": "Waren (Müritz)",
+        "route": "/places/germany/waren-mueritz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112
+      }
+    ],
+    "en": [
+      {
+        "id": "de-stralsund",
+        "name": "Stralsund",
+        "route": "/places/germany/stralsund",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-greifswald",
+        "name": "Greifswald",
+        "route": "/places/germany/greifswald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-anklam",
+        "name": "Anklam",
+        "route": "/places/germany/anklam",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "de-mecklenburg-vorpommern",
+        "name": "Mecklenburg-Vorpommern",
+        "route": "/places/germany/mecklenburg-vorpommern",
+        "country_code": "DE",
+        "type": "region",
+        "distance_km": 70
+      },
+      {
+        "id": "de-neubrandenburg",
+        "name": "Neubrandenburg",
+        "route": "/places/germany/neubrandenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-bad-doberan",
+        "name": "Bad Doberan",
+        "route": "/places/germany/bad-doberan",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 107
+      },
+      {
+        "id": "de-waren-mueritz",
+        "name": "Waren (Müritz)",
+        "route": "/places/germany/waren-mueritz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112
+      }
+    ],
+    "es": [
+      {
+        "id": "de-stralsund",
+        "name": "Stralsund",
+        "route": "/places/germany/stralsund",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-greifswald",
+        "name": "Greifswald",
+        "route": "/places/germany/greifswald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-anklam",
+        "name": "Anklam",
+        "route": "/places/germany/anklam",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "de-mecklenburg-vorpommern",
+        "name": "Mecklemburgo-Pomerania Occidental",
+        "route": "/places/germany/mecklenburg-vorpommern",
+        "country_code": "DE",
+        "type": "region",
+        "distance_km": 70
+      },
+      {
+        "id": "de-neubrandenburg",
+        "name": "Neubrandenburg",
+        "route": "/places/germany/neubrandenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-bad-doberan",
+        "name": "Bad Doberan",
+        "route": "/places/germany/bad-doberan",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 107
+      },
+      {
+        "id": "de-waren-mueritz",
+        "name": "Waren (Müritz)",
+        "route": "/places/germany/waren-mueritz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112
+      }
+    ],
+    "fr": [
+      {
+        "id": "de-stralsund",
+        "name": "Stralsund",
+        "route": "/places/germany/stralsund",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-greifswald",
+        "name": "Greifswald",
+        "route": "/places/germany/greifswald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-anklam",
+        "name": "Anklam",
+        "route": "/places/germany/anklam",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "de-mecklenburg-vorpommern",
+        "name": "Mecklembourg-Poméranie-Occidentale",
+        "route": "/places/germany/mecklenburg-vorpommern",
+        "country_code": "DE",
+        "type": "region",
+        "distance_km": 70
+      },
+      {
+        "id": "de-neubrandenburg",
+        "name": "Neubrandenburg",
+        "route": "/places/germany/neubrandenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-bad-doberan",
+        "name": "Bad Doberan",
+        "route": "/places/germany/bad-doberan",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 107
+      },
+      {
+        "id": "de-waren-mueritz",
+        "name": "Waren (Müritz)",
+        "route": "/places/germany/waren-mueritz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112
+      }
+    ],
+    "it": [
+      {
+        "id": "de-stralsund",
+        "name": "Stralsund",
+        "route": "/places/germany/stralsund",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-greifswald",
+        "name": "Greifswald",
+        "route": "/places/germany/greifswald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-anklam",
+        "name": "Anklam",
+        "route": "/places/germany/anklam",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "de-mecklenburg-vorpommern",
+        "name": "Meclemburgo-Pomerania Anteriore",
+        "route": "/places/germany/mecklenburg-vorpommern",
+        "country_code": "DE",
+        "type": "region",
+        "distance_km": 70
+      },
+      {
+        "id": "de-neubrandenburg",
+        "name": "Neubrandenburg",
+        "route": "/places/germany/neubrandenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-bad-doberan",
+        "name": "Bad Doberan",
+        "route": "/places/germany/bad-doberan",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 107
+      },
+      {
+        "id": "de-waren-mueritz",
+        "name": "Waren (Müritz)",
+        "route": "/places/germany/waren-mueritz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112
+      }
+    ],
+    "nl": [
+      {
+        "id": "de-stralsund",
+        "name": "Stralsund",
+        "route": "/places/germany/stralsund",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "de-greifswald",
+        "name": "Greifswald",
+        "route": "/places/germany/greifswald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-anklam",
+        "name": "Anklam",
+        "route": "/places/germany/anklam",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "de-mecklenburg-vorpommern",
+        "name": "Mecklenburg-Voor-Pommeren",
+        "route": "/places/germany/mecklenburg-vorpommern",
+        "country_code": "DE",
+        "type": "region",
+        "distance_km": 70
+      },
+      {
+        "id": "de-neubrandenburg",
+        "name": "Neubrandenburg",
+        "route": "/places/germany/neubrandenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 96
+      },
+      {
+        "id": "de-bad-doberan",
+        "name": "Bad Doberan",
+        "route": "/places/germany/bad-doberan",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "de-guestrow",
+        "name": "Güstrow",
+        "route": "/places/germany/guestrow",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 107
+      },
+      {
+        "id": "de-waren-mueritz",
+        "name": "Waren (Müritz)",
+        "route": "/places/germany/waren-mueritz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 112
+      }
+    ]
+  }
+}
