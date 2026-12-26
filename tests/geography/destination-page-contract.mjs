@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'germany/anklam.js', slug: '/places/germany/anklam', name: 'Anklam', coordinates: { lat: 53.8555, lon: 13.6890 } },
   { file: 'germany/naumburg-saale.js', slug: '/places/germany/naumburg-saale', name: 'Naumburg (Saale)', lat: '51.15256', lon: '11.80991', mapLat: '51.15256', mapLon: '11.80991', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/burg-bei-magdeburg.js', slug: '/places/germany/burg-bei-magdeburg', name: 'Burg bei Magdeburg', lat: '52.2718', lon: '11.8558', mapLat: '52.2718', mapLon: '11.8558', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
   { file: 'germany/falkensee.js', slug: '/places/germany/falkensee', name: 'Falkensee', lat: '52.5609', lon: '13.0927', mapLat: '52.5609', mapLon: '13.0927', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
