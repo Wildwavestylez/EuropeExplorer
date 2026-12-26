@@ -83,26 +83,27 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
 
 let renderTargets = TARGETS
 if (incrementalMode) {
-  const expectedBaselineEntries = TARGETS.length * LOCALES.length
-  if (Object.keys(previousCache.entries || {}).length < expectedBaselineEntries) {
-    throw new Error('Incremental static SEO build refused: cache baseline is incomplete (' + Object.keys(previousCache.entries || {}).length + '/' + expectedBaselineEntries + ' entries). Run an explicit full static SEO rebuild once.')
-  }
-  for (const destination of TARGETS) {
-    for (const lang of LOCALES) {
-      const key = destination.id + '|' + lang
-      const entry = previousCache.entries[key]
-      const cachedPath = entry && path.join(CACHE_ROOT, entry.path)
-      if (!entry || !fs.existsSync(cachedPath)) {
-        throw new Error('Incremental static SEO build refused: baseline HTML missing for ' + key + '. Run an explicit full static SEO rebuild once.')
-      }
-    }
-  }
   if (!incrementalIds.size) {
     throw new Error('Incremental static SEO build refused: no destination targets were selected.')
   }
   renderTargets = TARGETS.filter(destination => incrementalIds.has(destination.id))
   const unknownIds = [...incrementalIds].filter(id => !TARGETS.some(destination => destination.id === id))
   if (unknownIds.length) throw new Error('Incremental static SEO target IDs are not registered static pages: ' + unknownIds.join(', '))
+  const baselineDestinations = TARGETS.filter(destination => !incrementalIds.has(destination.id))
+  const expectedBaselineEntries = baselineDestinations.length * LOCALES.length
+  if (Object.keys(previousCache.entries || {}).length < expectedBaselineEntries) {
+    throw new Error('Incremental static SEO build refused: cache baseline is incomplete (' + Object.keys(previousCache.entries || {}).length + '/' + expectedBaselineEntries + ' unaffected entries required). Run an explicit full static SEO rebuild once.')
+  }
+  for (const destination of baselineDestinations) {
+    for (const lang of LOCALES) {
+      const key = destination.id + '|' + lang
+      const entry = previousCache.entries[key]
+      const cachedPath = entry && path.join(CACHE_ROOT, entry.path)
+      if (!entry || !fs.existsSync(cachedPath)) {
+        throw new Error('Incremental static SEO build refused: baseline HTML missing for unaffected page ' + key + '. Run an explicit full static SEO rebuild once.')
+      }
+    }
+  }
   // Stage the last complete static site from the restored baseline. This is file
   // assembly only: no unrelated page is imported, rendered, signature-checked,
   // or HTML-validated in the incremental run.
