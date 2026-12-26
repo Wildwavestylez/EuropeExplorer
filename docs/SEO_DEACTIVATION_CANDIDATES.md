@@ -623,7 +623,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 1293] Bad Füssing – významné lázeňské město s historií termálních pramenů a charakteristickou architekturou lázeňského centra — HOTOVO
 - [SEO 1312] Bodenmais – horské tržní městečko pod masivem Arberu s hornickou a sklářskou historií — HOTOVO
 - [SEO 1313] Großer Arber – nejvyšší hora Bavorského lesa s výrazným horským masivem a panoramatickými výhledy — HOTOVO
-- [SEO 1324] Sulzbach-Rosenberg – historické hornické a správní centrum Horní Falce se zachovalým starým městem a výrazným zámeckým areálem — HOTOVO
 - [SEO 1344] Berching – mimořádně zachovalé středověké město s téměř kompletním městským opevněním, věžemi, branami a historickými uličkami — HOTOVO
 - [SEO 1371] KZ-Gedenkstätte Flossenbürg – památník na místě bývalého nacistického koncentračního tábora, významné evropské místo paměti — HOTOVO
 - [SEO 1374] Dom St. Peter – samostatná SEO podstránka Regensburgu — HOTOVO
