@@ -229,7 +229,7 @@ jobs:
           fi
 
       - name: Run focused audit for new destination and changed Nearest 8 pages
-        if: steps.sync.outputs.incremental == 'true' && steps.sync.outputs.incremental_destination_id != '' || steps.registration.outputs.pending_destination_ids != ''
+        if: steps.sync.outputs.incremental == 'true' && steps.sync.outputs.incremental_destination_id != ''
         env:
           INCREMENTAL_DESTINATION_ID: ${{ steps.sync.outputs.incremental_destination_id }}
           INCREMENTAL_AFFECTED_IDS: ${{ steps.sync.outputs.incremental_affected_ids }}
