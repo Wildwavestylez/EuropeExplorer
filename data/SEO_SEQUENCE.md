@@ -2243,7 +2243,7 @@ První společně potvrzené destinace v pořadí výroby:
 
 2229. Mecklenburg-Vorpommern – severovýchodní spolková země na pobřeží Baltského moře s historickými hanzovními městy, ostrovy Rügen a Usedom, jezery, přímořskými letovisky a přírodou — HOTOVO
 2230. Parchim – Kreisstadt Landkreis Ludwigslust-Parchim, historické město s gotickými kostely, starým centrem, městskými branami a jezerní krajinou jižního Meklenburska — HOTOVO
-2231. Ludwigslust – významné město Landkreis Ludwigslust-Parchim s barokním zámkem, rozsáhlým parkem, historickým centrem a kulturním dědictvím
+2231. Ludwigslust – významné město Landkreis Ludwigslust-Parchim s barokním zámkem, rozsáhlým parkem, historickým centrem a kulturním dědictvím — HOTOVO
 2232. Neubrandenburg – Kreisstadt Landkreis Mecklenburgische Seenplatte, historické město se středověkými branami, cihlovou gotikou a polohou u jezer Meklenburské jezerní oblasti
 2233. Waren (Müritz) – významné město Landkreis Mecklenburgische Seenplatte u jezera Müritz s přístavem, historickým centrem a turistickým zázemím národního parku
 2234. Wismar – Kreisstadt Landkreis Nordwestmecklenburg, hanzovní město UNESCO s cihlovou gotikou, historickým přístavem, tržištěm a starým centrem
