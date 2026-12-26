@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-parchim",
+      "name": "Parchim",
+      "route": "/places/germany/parchim",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.4278,
+        "lon": 11.8473
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Parchim",
+        "de": "Parchim",
+        "en": "Parchim",
+        "es": "Parchim",
+        "fr": "Parchim",
+        "it": "Parchim",
+        "nl": "Parchim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-perleberg",
       "name": "Perleberg",
       "route": "/places/germany/perleberg",
