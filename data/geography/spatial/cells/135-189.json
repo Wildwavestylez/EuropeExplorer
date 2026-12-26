@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-codogno",
+      "name": "Codogno",
+      "route": "/places/italy/codogno",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.16,
+        "lon": 9.702
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Codogno",
+        "de": "Codogno",
+        "en": "Codogno",
+        "es": "Codogno",
+        "fr": "Codogno",
+        "it": "Codogno",
+        "nl": "Codogno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-como",
       "name": "Como",
       "route": "/places/italy/como",
