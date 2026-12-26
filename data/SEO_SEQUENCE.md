@@ -2196,7 +2196,7 @@ První společně potvrzené destinace v pořadí výroby:
 2184. Sangerhausen – Kreisstadt Landkreis Mansfeld-Südharz, historické město s růžovou zahradou Europa-Rosarium, muzei a tradicí jižního Harzu — HOTOVO
 2185. Lutherstadt Eisleben – významné město Landkreis Mansfeld-Südharz, rodiště a místo úmrtí Martina Luthera s památkami UNESCO a hornickou historií — HOTOVO
 2186. Merseburg – Kreisstadt Saalekreis, historické město na Saale s dómem, zámkem, muzei a významným dědictvím středověkého arcibiskupství — HOTOVO
-2187. Querfurt – významné město Saalekreis s mohutným středověkým hradem, historickým centrem a krajinou jižního Saska-Anhaltska
+2187. Querfurt – významné město Saalekreis s mohutným středověkým hradem, historickým centrem a krajinou jižního Saska-Anhaltska — HOTOVO
 2188. Naumburg (Saale) – Kreisstadt Burgenlandkreis, historické město s dómem UNESCO, středověkým centrem, vinařskou tradicí a okolím údolí Saale a Unstrut
 2189. Zeitz – významné město Burgenlandkreis s barokním zámkem Moritzburg, historickým centrem a průmyslovým dědictvím jižního regionu
 2190. Stendal – Kreisstadt Landkreis Stendal, historické město Altmark s gotickými kostely, hrázděným centrem a tradicí cihlové gotiky — HOTOVO
