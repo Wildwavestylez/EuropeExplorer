@@ -2289,7 +2289,7 @@ První společně potvrzené destinace v pořadí výroby:
 2273. Bremerhaven – samostatné přístavní město ve spolkové zemi Bremen, významné námořní centrum s Deutsches Schifffahrtsmuseum, Klimahaus, přístavními promenádami a historií emigrace — HOTOVO
 2274. Erlangen — významné univerzitní město ve Frankách s barokním centrem, Schlossgarten a technicko-vědeckou tradicí — HOTOVO
 2275. Kempten — historické město v Allgäu s římskými kořeny, klášterním dědictvím a alpským zázemím — HOTOVO
-2276. Waldkraiburg — významné město v Horním Bavorsku s poválečným vznikem, kulturním životem a průmyslovým dědictvím; nová SEO landing page navzdory dřívějšímu PSČ záznamu 1128
+2276. Waldkraiburg — významné město v Horním Bavorsku s poválečným vznikem, kulturním životem a průmyslovým dědictvím; nová SEO landing page navzdory dřívějšímu PSČ záznamu 1128 — HOTOVO
 2277. Bogen — historické město v okrese Straubing-Bogen nad Dunajem, s tradicí Gäuboden a poutním Bogenbergem; nová SEO landing page navzdory dřívějšímu PSČ záznamu 1317
 2278. Lombardia – regionální přehled Lombardie, severoitalského regionu s Milánem, jezery, Alpami, historickými městy, uměním a průmyslovou tradicí
 2279. Bergamo – hlavní město provincie Bergamo, historické Città Alta UNESCO a významné kulturní centrum Lombardie
