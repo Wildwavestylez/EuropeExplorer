@@ -67,7 +67,7 @@ if(addIndex!==-1){
  current.photos=current.photos||{};
  if(isReusablePhoto(photo))current.photos[destinationId]=photo;
  else delete current.photos[destinationId];
- fs.writeFileSync(OUTPUT_PATH,JSON.stringify(current,null,2)+"\\n");
+ fs.writeFileSync(OUTPUT_PATH,JSON.stringify(current,null,2)+"\n");
  console.log("Incremental destination photo index updated: "+destinationId);
  process.exit(0);
 }
