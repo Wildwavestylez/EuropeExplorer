@@ -2295,7 +2295,7 @@ První společně potvrzené destinace v pořadí výroby:
 2279. Bergamo – hlavní město provincie Bergamo, historické Città Alta UNESCO a významné kulturní centrum Lombardie — HOTOVO
 2280. Treviglio – druhé významné město provincie Bergamo, železniční uzel a historické centrum v rovinaté krajině — HOTOVO
 2281. Brescia – hlavní město provincie Brescia, římské památky UNESCO, historické náměstí a kulturní dědictví — HOTOVO
-2282. Desenzano del Garda – druhé největší město provincie Brescia, živé letovisko u Gardského jezera s přístavem a historickým centrem
+2282. Desenzano del Garda – druhé největší město provincie Brescia, živé letovisko u Gardského jezera s přístavem a historickým centrem — HOTOVO
 2283. Como – hlavní město provincie Como, elegantní jezerní město s katedrálou, promenádou a výhledy na Alpy
 2284. Cantù – druhé největší město provincie Como, známé nábytkářskou tradicí, historickým centrem a bazilikou San Vincenzo
 2285. Cremona – hlavní město provincie Cremona, město houslařství s dómem, Torrazzo a hudební tradicí
