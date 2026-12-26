@@ -550,8 +550,6 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 - [SEO 975] Crans-Montana – významné horské středisko na slunné náhorní plošině s panoramaty Alp a jezery
 - [SEO 976] Grande Dixence – monumentální vysokohorská přehrada a technická památka vodního stavitelství ve Val des Dix
 - [SEO 979] Montreux – slavné město na břehu Ženevského jezera, proslulé jazzovým festivalem a jezerní promenádou
-- [SEO 980] Vevey – historické město na Ženevském jezeře spojené s Charliem Chaplinem a vinařskou krajinou
-- [SEO 983] Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO
 - [SEO 984] Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera
 - [SEO 993] Grossmünster – významný kostel s dvojvěžím, symbol Zürichu a místo spojené se švýcarskou reformací; podstránka Zürichu
 - [SEO 994] Fraumünster – historický kostel v Zürichu proslulý vitrážemi Marca Chagalla a Augusta Giacomettiho; podstránka Zürichu
