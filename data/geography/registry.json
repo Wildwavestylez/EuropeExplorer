@@ -1,5 +1,5 @@
 {
-  "registry_version": 1612,
+  "registry_version": 1613,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86114,6 +86114,44 @@
         "nl": "Waldkraiburg"
       },
       "editorial_notes": "Mladé město Horního Bavorska založené 1. 4. 1950 na bývalém areálu práškové továrny v Mühldorfer Hart; v roce 1960 povýšeno na město. Poválečná obec vznikla příchodem uprchlíků a vysídlenců z východní a jihovýchodní Evropy. Bunker 29, Stadtmuseum, Glasmuseum, Haus der Kultur a 18zastávkový Weg der Geschichte. Hero foto Waldkraiburg.JPG, Neustädtler, Wikimedia Commons CC BY-SA 3.0."
+    },
+    {
+      "id": "de-bogen",
+      "name": "Bogen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bogen",
+      "source_file": "seo-pages/places/germany/bogen.js",
+      "coordinates": {
+        "lat": 48.9105,
+        "lon": 12.689
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bogen",
+        "de": "Bogen",
+        "en": "Bogen",
+        "es": "Bogen",
+        "fr": "Bogen",
+        "it": "Bogen",
+        "nl": "Bogen"
+      },
+      "editorial_notes": "Historické město na Dunaji v Dolním Bavorsku, market rights 1341, city status 1952, Stadtplatz a gotická Stadtpfarrkirche St. Florian (1486), poutní Bogenberg s Mariä Himmelfahrt a poutní tradicí od 1104, former Benedictine abbey Oberalteich, origin of Bavarian lozenge emblem tradition, Danube cycling path. Hero Stadtplatz in Bogen.JPG, Rosa-Maria Rinkl, Wikimedia Commons CC BY-SA 4.0."
     }
   ],
   "version": 1589

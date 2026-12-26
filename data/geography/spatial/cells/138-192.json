@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bogen",
+      "name": "Bogen",
+      "route": "/places/germany/bogen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.9105,
+        "lon": 12.689
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bogen",
+        "de": "Bogen",
+        "en": "Bogen",
+        "es": "Bogen",
+        "fr": "Bogen",
+        "it": "Bogen",
+        "nl": "Bogen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-burghausen",
       "name": "Burghausen",
       "route": "/places/germany/burghausen",
