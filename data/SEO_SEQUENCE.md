@@ -2293,7 +2293,7 @@ První společně potvrzené destinace v pořadí výroby:
 2277. Bogen — historické město v okrese Straubing-Bogen nad Dunajem, s tradicí Gäuboden a poutním Bogenbergem; nová SEO landing page navzdory dřívějšímu PSČ záznamu 1317 — HOTOVO
 2278. Lombardia – regionální přehled Lombardie, severoitalského regionu s Milánem, jezery, Alpami, historickými městy, uměním a průmyslovou tradicí — HOTOVO
 2279. Bergamo – hlavní město provincie Bergamo, historické Città Alta UNESCO a významné kulturní centrum Lombardie — HOTOVO
-2280. Treviglio – druhé významné město provincie Bergamo, železniční uzel a historické centrum v rovinaté krajině
+2280. Treviglio – druhé významné město provincie Bergamo, železniční uzel a historické centrum v rovinaté krajině — HOTOVO
 2281. Brescia – hlavní město provincie Brescia, římské památky UNESCO, historické náměstí a kulturní dědictví
 2282. Desenzano del Garda – druhé největší město provincie Brescia, živé letovisko u Gardského jezera s přístavem a historickým centrem
 2283. Como – hlavní město provincie Como, elegantní jezerní město s katedrálou, promenádou a výhledy na Alpy
