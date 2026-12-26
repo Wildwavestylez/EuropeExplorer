@@ -6,7 +6,10 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..')
 const REGISTRY=path.join(ROOT,'data/geography/registry.json')
 const PENDING=path.join(ROOT,'data/geography/pending-destination-additions')
 const files=fs.existsSync(PENDING)?fs.readdirSync(PENDING).filter(name=>name.endsWith('.json')).sort():[]
-if(!files.length){console.log('No pending destination registrations.');process.exit(0)}
+if(!files.length){
+ if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids=\\n')
+ console.log('No pending destination registrations.');process.exit(0)
+}
 const registry=JSON.parse(fs.readFileSync(REGISTRY,'utf8'))
 const ids=new Set(registry.destinations.map(item=>item.id))
 const routes=new Set(registry.destinations.map(item=>item.route))
@@ -30,4 +33,5 @@ for(const file of files){
 registry.registry_version+=added.length
 registry.updated_at=new Date().toISOString().slice(0,10)
 fs.writeFileSync(REGISTRY,JSON.stringify(registry,null,2)+'\n')
+if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids='+added.join(',')+'\\n')
 console.log('Registered pending destination(s): '+added.join(', ')+'; registry version '+registry.registry_version)
