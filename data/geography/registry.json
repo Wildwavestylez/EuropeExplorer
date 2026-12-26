@@ -1,5 +1,5 @@
 {
-  "registry_version": 1608,
+  "registry_version": 1609,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -85962,6 +85962,44 @@
         "nl": "Bremen"
       },
       "editorial_notes": "Samostatné město a spolková země, historické hanzovní centrum na Weseru. Marktplatz s goticko-renesanční radnicí a Rolandovou sochou (UNESCO 2004), katedrála sv. Petra, Schnoor, Böttcherstraße a nábřeží Schlachte. Hero: Bremen Rathaus und Roland.jpg, Wikimedia Commons; ověřit konkrétní autora/licenci před publikací."
+    },
+    {
+      "id": "de-bremerhaven",
+      "name": "Bremerhaven",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bremerhaven",
+      "source_file": "seo-pages/places/germany/bremerhaven.js",
+      "coordinates": {
+        "lat": 53.5396,
+        "lon": 8.5809
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bremerhaven",
+        "de": "Bremerhaven",
+        "en": "Bremerhaven",
+        "es": "Bremerhaven",
+        "fr": "Bremerhaven",
+        "it": "Bremerhaven",
+        "nl": "Bremerhaven"
+      },
+      "editorial_notes": "Samostatné námořní přístavní město ve spolkové zemi Bremen, založené roku 1827 jako nový přístav Brém u Severního moře. Havenwelten, Klimahaus 8° Ost, Deutsches Schifffahrtsmuseum a Deutsches Auswandererhaus připomínají námořní, klimatické a migrační dějiny. Mapový bod Havenwelten 53.5396, 8.5809."
     }
   ],
   "version": 1589

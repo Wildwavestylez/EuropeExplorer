@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bremerhaven",
+      "name": "Bremerhaven",
+      "route": "/places/germany/bremerhaven",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.5396,
+        "lon": 8.5809
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bremerhaven",
+        "de": "Bremerhaven",
+        "en": "Bremerhaven",
+        "es": "Bremerhaven",
+        "fr": "Bremerhaven",
+        "it": "Bremerhaven",
+        "nl": "Bremerhaven"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-cuxhaven",
       "name": "Cuxhaven",
       "route": "/places/germany/cuxhaven",
