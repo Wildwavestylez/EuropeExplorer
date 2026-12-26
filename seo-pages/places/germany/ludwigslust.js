@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/ludwigslust', DESTINATION_ID='de-ludwigslust'
 const CENTER={lat:'53.3248',lon:'11.4883',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Ludwigslust_mit_Teich.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Schloss_Ludwigslust_mit_Teich.jpg',author:'LutzKelch',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',width:1600,height:1067}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ludwigslust_Palace%2C_Germany.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Schloss_Ludwigslust_mit_Teich.jpg',author:'CivArmy',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',width:1600,height:1200}
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const LANGS={
