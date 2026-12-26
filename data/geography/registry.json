@@ -1,5 +1,5 @@
 {
-  "registry_version": 1614,
+  "registry_version": 1615,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86190,6 +86190,44 @@
         "nl": "Lombardije"
       },
       "editorial_notes": "Regionální landing page pro Lombardii v severní Itálii; Milán, jezera Como/Maggiore/Iseo/Garda, Alpy a nížina Pádu. Hero photo Lake Como, Lombardy, Italy.jpg, Saptarshi Pal, Wikimedia Commons CC BY-SA 4.0."
+    },
+    {
+      "id": "it-bergamo",
+      "name": "Bergamo",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/bergamo",
+      "source_file": "seo-pages/places/italy/bergamo.js",
+      "coordinates": {
+        "lat": 45.6983,
+        "lon": 9.6773
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bergamo",
+        "de": "Bergamo",
+        "en": "Bergamo",
+        "es": "Bérgamo",
+        "fr": "Bergame",
+        "it": "Bergamo",
+        "nl": "Bergamo"
+      },
+      "editorial_notes": "Historické město dvou částí; Città Alta, Piazza Vecchia, Santa Maria Maggiore a benátské hradby UNESCO (od 1561, zápis 2017), hudební dědictví Gaetana Donizettiho. Foto Bergamo - Città alta.jpg, Berengario Alcontres, Wikimedia Commons CC BY-SA 4.0. Editorial basis: Visit Bergamo and Italia.it; city of two parts, medieval upper town, UNESCO Venetian defense walls, Piazza Vecchia, Donizetti."
     }
   ],
   "version": 1589

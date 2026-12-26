@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-bergamo",
+      "name": "Bergamo",
+      "localized_names": {
+        "cs": "Bergamo",
+        "de": "Bergamo",
+        "en": "Bergamo",
+        "es": "Bérgamo",
+        "fr": "Bergame",
+        "it": "Bergamo",
+        "nl": "Bergamo"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.6983,
+        "lon": 9.6773
+      },
+      "route": "/places/italy/bergamo",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-lombardia",
       "name": "Lombardia",
       "localized_names": {
