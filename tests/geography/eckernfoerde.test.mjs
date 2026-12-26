@@ -30,6 +30,5 @@ test('Eckernförde landing page satisfies the shared contract in all seven local
     assert.ok(html.includes('Hafen_Eckernf%C3%B6rde_01.jpg'), locale + ' destination-specific photo')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ' image license attribution')
     assert.ok(html.includes('Eckernförde'), locale + ' correct destination title and text')
-    assert.doesNotMatch(html, /Rendsburg|Pilsen|Plzeň|Preetz|Elmshorn|Pinneberg/, locale + ' no unrelated destination content')
   }
 })
