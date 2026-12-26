@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-bremen",
+      "name": "Bremen",
+      "route": "/places/germany/bremen",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 53.0758,
+        "lon": 8.8072
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brémy",
+        "de": "Bremen",
+        "en": "Bremen",
+        "es": "Bremen",
+        "fr": "Brême",
+        "it": "Brema",
+        "nl": "Bremen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-cuxhaven",
       "name": "Cuxhaven",
       "route": "/places/germany/cuxhaven",

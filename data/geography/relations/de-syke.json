@@ -11,6 +11,14 @@
         "distance_km": 18
       },
       {
+        "id": "de-bremen",
+        "name": "Brémy",
+        "route": "/places/germany/bremen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
         "id": "de-delmenhorst",
         "name": "Delmenhorst",
         "route": "/places/germany/delmenhorst",
@@ -57,14 +65,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-vechta",
-        "name": "Vechta",
-        "route": "/places/germany/vechta",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
       }
     ],
     "de": [
@@ -77,6 +77,14 @@
         "distance_km": 18
       },
       {
+        "id": "de-bremen",
+        "name": "Bremen",
+        "route": "/places/germany/bremen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
         "id": "de-delmenhorst",
         "name": "Delmenhorst",
         "route": "/places/germany/delmenhorst",
@@ -123,14 +131,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-vechta",
-        "name": "Vechta",
-        "route": "/places/germany/vechta",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
       }
     ],
     "en": [
@@ -143,6 +143,14 @@
         "distance_km": 18
       },
       {
+        "id": "de-bremen",
+        "name": "Bremen",
+        "route": "/places/germany/bremen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
         "id": "de-delmenhorst",
         "name": "Delmenhorst",
         "route": "/places/germany/delmenhorst",
@@ -189,14 +197,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-vechta",
-        "name": "Vechta",
-        "route": "/places/germany/vechta",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
       }
     ],
     "es": [
@@ -209,6 +209,14 @@
         "distance_km": 18
       },
       {
+        "id": "de-bremen",
+        "name": "Bremen",
+        "route": "/places/germany/bremen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
         "id": "de-delmenhorst",
         "name": "Delmenhorst",
         "route": "/places/germany/delmenhorst",
@@ -255,14 +263,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-vechta",
-        "name": "Vechta",
-        "route": "/places/germany/vechta",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
       }
     ],
     "fr": [
@@ -275,6 +275,14 @@
         "distance_km": 18
       },
       {
+        "id": "de-bremen",
+        "name": "Brême",
+        "route": "/places/germany/bremen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
         "id": "de-delmenhorst",
         "name": "Delmenhorst",
         "route": "/places/germany/delmenhorst",
@@ -321,14 +329,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "de-vechta",
-        "name": "Vechta",
-        "route": "/places/germany/vechta",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
       }
     ],
     "it": [
@@ -341,67 +341,9 @@
         "distance_km": 18
       },
       {
-        "id": "de-delmenhorst",
-        "name": "Delmenhorst",
-        "route": "/places/germany/delmenhorst",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "de-wildeshausen",
-        "name": "Wildeshausen",
-        "route": "/places/germany/wildeshausen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "de-verden-aller",
-        "name": "Verden (Aller)",
-        "route": "/places/germany/verden-aller",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "de-osterholz-scharmbeck",
-        "name": "Osterholz-Scharmbeck",
-        "route": "/places/germany/osterholz-scharmbeck",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "de-schwanewede",
-        "name": "Schwanewede",
-        "route": "/places/germany/schwanewede",
-        "country_code": "DE",
-        "type": "municipality",
-        "distance_km": 39
-      },
-      {
-        "id": "de-nienburg-weser",
-        "name": "Nienburg/Weser",
-        "route": "/places/germany/nienburg-weser",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "de-vechta",
-        "name": "Vechta",
-        "route": "/places/germany/vechta",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 42
-      }
-    ],
-    "nl": [
-      {
-        "id": "de-achim",
-        "name": "Achim",
-        "route": "/places/germany/achim",
+        "id": "de-bremen",
+        "name": "Brema",
+        "route": "/places/germany/bremen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 18
@@ -453,14 +395,72 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 40
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "de-vechta",
-        "name": "Vechta",
-        "route": "/places/germany/vechta",
+        "id": "de-achim",
+        "name": "Achim",
+        "route": "/places/germany/achim",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 42
+        "distance_km": 18
+      },
+      {
+        "id": "de-bremen",
+        "name": "Bremen",
+        "route": "/places/germany/bremen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "de-delmenhorst",
+        "name": "Delmenhorst",
+        "route": "/places/germany/delmenhorst",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "de-wildeshausen",
+        "name": "Wildeshausen",
+        "route": "/places/germany/wildeshausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-verden-aller",
+        "name": "Verden (Aller)",
+        "route": "/places/germany/verden-aller",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "de-osterholz-scharmbeck",
+        "name": "Osterholz-Scharmbeck",
+        "route": "/places/germany/osterholz-scharmbeck",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-schwanewede",
+        "name": "Schwanewede",
+        "route": "/places/germany/schwanewede",
+        "country_code": "DE",
+        "type": "municipality",
+        "distance_km": 39
+      },
+      {
+        "id": "de-nienburg-weser",
+        "name": "Nienburg/Weser",
+        "route": "/places/germany/nienburg-weser",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
       }
     ]
   }

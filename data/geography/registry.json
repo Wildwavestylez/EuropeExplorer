@@ -1,5 +1,5 @@
 {
-  "registry_version": 1607,
+  "registry_version": 1608,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -85924,6 +85924,44 @@
         "https://whc.unesco.org/en/list/1467"
       ],
       "editorial_notes": "Hamburg port city-state on Elbe; Speicherstadt and Kontorhausviertel including Chilehaus UNESCO 2015; Elbphilharmonie; Michel and Alster; harbor and maritime urban identity."
+    },
+    {
+      "id": "de-bremen",
+      "name": "Bremen",
+      "country_code": "DE",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/germany/bremen",
+      "source_file": "seo-pages/places/germany/bremen.js",
+      "coordinates": {
+        "lat": 53.0758,
+        "lon": 8.8072
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brémy",
+        "de": "Bremen",
+        "en": "Bremen",
+        "es": "Bremen",
+        "fr": "Brême",
+        "it": "Brema",
+        "nl": "Bremen"
+      },
+      "editorial_notes": "Samostatné město a spolková země, historické hanzovní centrum na Weseru. Marktplatz s goticko-renesanční radnicí a Rolandovou sochou (UNESCO 2004), katedrála sv. Petra, Schnoor, Böttcherstraße a nábřeží Schlachte. Hero: Bremen Rathaus und Roland.jpg, Wikimedia Commons; ověřit konkrétní autora/licenci před publikací."
     }
   ],
   "version": 1589
