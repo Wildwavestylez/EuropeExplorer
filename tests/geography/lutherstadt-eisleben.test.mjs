@@ -60,7 +60,7 @@ test('Eisleben is present in generated relations, photo index, source index, SEO
     assert.equal(relations.locales[lang].length, 8, lang)
   }
   const photos = readJson('data/geography/destination-photos.json')
-  assert.ok(photos.destinations?.some(item => item.id === id) || photos[id], 'photo index contains destination')
+  assert.ok(photos.photos?.[id], 'photo index contains destination')
   const registry = readJson('data/geography/registry.json')
   const spatial = readJson('data/geography/spatial/manifest.json')
   const sourceIndex = readJson('data/geography/spatial/source-index/manifest.json')
