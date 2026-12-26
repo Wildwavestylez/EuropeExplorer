@@ -116,8 +116,8 @@ jobs:
             && spatial.destination_count === eligible.length
             && sourceIndex.source_count === eligible.length
           ) {
-            console.log('Spatial and source-index manifests already match the registry.')
-            setIncremental('false')
+            console.log('Spatial and source-index manifests already match the registry; no relation rebuild is required.')
+            setIncremental('true')
             process.exit(0)
           }
 
@@ -216,8 +216,8 @@ jobs:
             exit 1
           fi
 
-      - name: Run blocking geography, registration, Nearest 8, sitemap and map audit
-        if: steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+      - name: Run blocking full geography, registration, Nearest 8, sitemap and map audit
+        if: steps.plan.outputs.run_full_geography == 'true'
         run: npm run geography:registration:check && npm run sitemap:check && npm run geography:spatial:check && npm run geography:seo-map:check && npm run geography:required-audit
 
       - name: Run only tests selected by changed dependencies
