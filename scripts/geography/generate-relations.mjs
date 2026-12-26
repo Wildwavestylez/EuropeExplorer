@@ -140,7 +140,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       fs.appendFileSync(process.env.GITHUB_OUTPUT, [
         "incremental_destination_id=" + destinationId,
         "incremental_affected_ids=" + plan.affected_source_ids.join(",")
-      ].join("\\n") + "\\n");
+      ].join("\n") + "\n");
     }
     console.log(
       "Incrementally updated " + destinationId
