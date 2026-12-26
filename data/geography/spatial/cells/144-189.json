@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-schleswig",
+      "name": "Schleswig",
+      "route": "/places/germany/schleswig",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.5147,
+        "lon": 9.57
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schleswig",
+        "de": "Schleswig",
+        "en": "Schleswig",
+        "es": "Schleswig",
+        "fr": "Schleswig",
+        "it": "Schleswig",
+        "nl": "Schleswig"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
