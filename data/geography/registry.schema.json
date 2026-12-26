@@ -231,6 +231,14 @@
               "licenseUrl": {
                 "type": "string",
                 "format": "uri"
+              },
+              "width": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1
               }
             }
           },
