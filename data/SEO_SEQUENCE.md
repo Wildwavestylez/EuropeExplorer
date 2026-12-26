@@ -2252,7 +2252,7 @@ První společně potvrzené destinace v pořadí výroby:
 2237. Bad Doberan – významné město Landkreis Rostock s cisterciáckým klášterem, gotickým dómem, lázeňskou tradicí a blízkostí Baltského moře — HOTOVO
 2238. Greifswald – Kreisstadt Landkreis Vorpommern-Greifswald, hanzovní a univerzitní město s historickým centrem, přístavem a kulturní tradicí Předního Pomořanska — HOTOVO
 2239. Anklam – významné město Landkreis Vorpommern-Greifswald s historickým centrem, muzei, říčním přístavem a polohou u řeky Peene — HOTOVO
-2240. Stralsund – Kreisstadt Landkreis Vorpommern-Rügen, hanzovní město UNESCO s cihlovou gotikou, historickým přístavem, oceánáriem a branou na ostrov Rügen
+2240. Stralsund – Kreisstadt Landkreis Vorpommern-Rügen, hanzovní město UNESCO s cihlovou gotikou, historickým přístavem, oceánáriem a branou na ostrov Rügen — HOTOVO
 2241. Bergen auf Rügen – významné město Landkreis Vorpommern-Rügen v centru ostrova Rügen s historickým kostelem, městským centrem a přístupem k pobřežní krajině
 2242. Rostock – samostatné město (kreisfreie Stadt), největší město země a významný hanzovní přístav s historickým centrem, univerzitou, Warnemünde a baltským pobřežím
 2243. Schwerin – samostatné město (kreisfreie Stadt) a hlavní město Mecklenburg-Vorpommern s pohádkovým zámkem na jezeře, historickým centrem, muzei a parky
