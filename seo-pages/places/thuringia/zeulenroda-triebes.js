@@ -122,6 +122,71 @@ const LANGS = {
     "imageAlt": "Neoklassiek stadhuis in Zeulenroda, Thüringen"
   }
 }
+const FAQ = {
+  "cs": {
+    "faqTitle": "Časté otázky",
+    "faq": [
+      "Čím je Zeulenroda-Triebes známá?",
+      "Město je známé klasicistní radnicí, řemeslnou a punčochářskou tradicí i přehradou Zeulenroda, která nabízí koupání a pěší výlety.",
+      "Co stojí za návštěvu v Triebes?",
+      "Winkelmannův dům z roku 1617 připomíná historickou zástavbu Triebes; další místní historii představuje městské muzeum."
+    ]
+  },
+  "de": {
+    "faqTitle": "Häufige Fragen",
+    "faq": [
+      "Wofür ist Zeulenroda-Triebes bekannt?",
+      "Die Stadt ist für ihr klassizistisches Rathaus, ihre Handwerks- und Strumpfwirkereitradition sowie die Talsperre Zeulenroda mit Bade- und Wandermöglichkeiten bekannt.",
+      "Was lohnt sich in Triebes?",
+      "Das Winkelmannsche Haus von 1617 vermittelt einen Eindruck vom historischen Triebes; weitere lokale Geschichte zeigt das Stadtmuseum."
+    ]
+  },
+  "en": {
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      "What is Zeulenroda-Triebes known for?",
+      "The town is known for its neoclassical town hall, craft and hosiery heritage, and the Zeulenroda Reservoir with swimming and walking opportunities.",
+      "What is worth seeing in Triebes?",
+      "The 1617 Winkelmann House offers a glimpse of historic Triebes, while the town museum presents more of the area’s local history."
+    ]
+  },
+  "es": {
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      "¿Por qué es conocida Zeulenroda-Triebes?",
+      "La ciudad destaca por su ayuntamiento neoclásico, su tradición artesanal y textil, y el embalse de Zeulenroda, ideal para bañarse y caminar.",
+      "¿Qué merece la pena visitar en Triebes?",
+      "La casa Winkelmann de 1617 conserva el recuerdo del Triebes histórico; el museo municipal muestra más historia local."
+    ]
+  },
+  "fr": {
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      "Pourquoi Zeulenroda-Triebes est-elle connue ?",
+      "La ville est réputée pour son hôtel de ville néoclassique, ses traditions artisanales et textiles, ainsi que le réservoir de Zeulenroda propice à la baignade et aux promenades.",
+      "Que voir à Triebes ?",
+      "La maison Winkelmann de 1617 témoigne du Triebes historique ; le musée municipal présente d’autres aspects de l’histoire locale."
+    ]
+  },
+  "it": {
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      "Per cosa è nota Zeulenroda-Triebes?",
+      "La città è nota per il municipio neoclassico, la tradizione artigiana e della maglieria e il bacino di Zeulenroda, ideale per nuotare e camminare.",
+      "Cosa vale la pena vedere a Triebes?",
+      "La casa Winkelmann del 1617 racconta la Triebes storica; il museo cittadino approfondisce la storia locale."
+    ]
+  },
+  "nl": {
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      "Waar staat Zeulenroda-Triebes om bekend?",
+      "De stad staat bekend om het neoklassieke stadhuis, de ambachtelijke en kousenmakerstraditie en het stuwmeer van Zeulenroda met zwem- en wandelmogelijkheden.",
+      "Wat is er te zien in Triebes?",
+      "Het Winkelmann-huis uit 1617 geeft een beeld van het historische Triebes; het stadsmuseum vertelt meer over de lokale geschiedenis."
+    ]
+  }
+}
 const PHOTO = {
   src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Rathaus_Zeulenroda.JPG/1280px-Rathaus_Zeulenroda.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:Rathaus_Zeulenroda.JPG',
@@ -176,7 +241,7 @@ export async function onRequestGet({ params }) {
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:#101c2b}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}
 .hero{padding:58px clamp(24px,8vw,130px) 48px;background:radial-gradient(ellipse at 75% 35%,#20394d 0,transparent 45%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.crumb{margin-bottom:26px}.eyebrow,.kicker,.visual-label,.footer{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a}.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.eyebrow [aria-current=page]{color:#aab7c0}.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:clamp(34px,5vw,76px);align-items:center}.copy{max-width:760px}.kicker{color:#9aabb7;margin:0 0 18px}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:0 0 20px}.lead{color:#e6edf0;font-size:clamp(17px,1.8vw,20px);line-height:1.7;margin:0 0 18px}.hook{color:#b9c6cf;font-size:15px;line-height:1.85;margin:0}.map-support{color:#e3ad72;font-size:14px;line-height:1.65;margin:18px 0 0}.hero-action{margin-top:25px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:220px}.cta span{font-size:19px}.photo-wrap{min-width:0}.hero-photo{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #40576a;background:#142437}.photo-credit{margin:10px 0 0;color:#91a2ae;font-size:11px;line-height:1.6}.photo-credit a{color:#d8b080;text-decoration:none}.photo-credit a:hover{text-decoration:underline}
-.story{max-width:1180px;margin:0 auto;padding:58px 28px 66px}.story-grid{display:block}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}
+.story{max-width:1180px;margin:0 auto;padding:58px 28px 66px}.story-grid{display:block}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.faq dl{margin:0}.faq dt{font:600 16px Manrope,sans-serif;color:#e8c69f;margin:24px 0 8px}.faq dd{margin:0;color:#b9c6cf;font-size:15px;line-height:1.8}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}
 .explore{padding:0 0 12px}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding-top:42px}.story{padding:42px 24px 48px}}
 @media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:35px 22px 38px}.hero h1{letter-spacing:-1.8px}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}
@@ -191,6 +256,7 @@ export async function onRequestGet({ params }) {
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.kicker)}</h2><p>${escapeHtml(t.hook)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${relatedHtml}
+<section class="story faq" aria-labelledby="faq-title"><h2 id="faq-title">${escapeHtml(FAQ[lang].faqTitle)}</h2><dl><dt>${escapeHtml(FAQ[lang].faq[0])}</dt><dd>${escapeHtml(FAQ[lang].faq[1])}</dd><dt>${escapeHtml(FAQ[lang].faq[2])}</dt><dd>${escapeHtml(FAQ[lang].faq[3])}</dd></dl></section>
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
