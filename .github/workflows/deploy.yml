@@ -86,7 +86,7 @@ jobs:
 
       - name: Synchronize spatial shards with destination registry
         id: sync
-        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || steps.registration.outputs.pending_destination_ids != '' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs'
