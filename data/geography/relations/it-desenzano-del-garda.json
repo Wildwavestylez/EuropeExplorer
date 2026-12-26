@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-desenzano-del-garda",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardie",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 61
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee a Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 124
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhétská železnice UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Švýcarský národní park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "de": [
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardei",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 61
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee und Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 124
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Schweizerischer Nationalpark",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "en": [
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardy",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 61
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Lake Sils and Lake Silvaplana",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 124
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhaetian Railway UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Swiss National Park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "es": [
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardía",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 61
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bérgamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee y Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 124
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrocarril rético UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parque Nacional Suizo",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardie",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 61
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergame",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee et Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 124
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Chemin de fer rhétique UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parc national suisse",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "it": [
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardia",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 61
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee e Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 124
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Ferrovia Retica UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parco Nazionale Svizzero",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-lombardia",
+        "name": "Lombardije",
+        "route": "/places/italy/lombardia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 61
+      },
+      {
+        "id": "it-bergamo",
+        "name": "Bergamo",
+        "route": "/places/italy/bergamo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "ch-silsersee-silvaplanersee",
+        "name": "Silsersee en Silvaplanersee",
+        "route": "/places/switzerland/silsersee-silvaplanersee",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 124
+      },
+      {
+        "id": "ch-st-moritz",
+        "name": "St. Moritz",
+        "route": "/places/switzerland/st-moritz",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-rhaetian-railway-unesco",
+        "name": "Rhätische Bahn UNESCO",
+        "route": "/places/switzerland/rhaetian-railway-unesco",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 126
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Zwitsers Nationaal Park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 135
+      }
+    ]
+  }
+}
