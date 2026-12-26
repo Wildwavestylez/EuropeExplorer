@@ -2198,7 +2198,7 @@ První společně potvrzené destinace v pořadí výroby:
 2186. Merseburg – Kreisstadt Saalekreis, historické město na Saale s dómem, zámkem, muzei a významným dědictvím středověkého arcibiskupství — HOTOVO
 2187. Querfurt – významné město Saalekreis s mohutným středověkým hradem, historickým centrem a krajinou jižního Saska-Anhaltska — HOTOVO
 2188. Naumburg (Saale) – Kreisstadt Burgenlandkreis, historické město s dómem UNESCO, středověkým centrem, vinařskou tradicí a okolím údolí Saale a Unstrut — HOTOVO
-2189. Zeitz – významné město Burgenlandkreis s barokním zámkem Moritzburg, historickým centrem a průmyslovým dědictvím jižního regionu
+2189. Zeitz – významné město Burgenlandkreis s barokním zámkem Moritzburg, historickým centrem a průmyslovým dědictvím jižního regionu — HOTOVO
 2190. Stendal – Kreisstadt Landkreis Stendal, historické město Altmark s gotickými kostely, hrázděným centrem a tradicí cihlové gotiky — HOTOVO
 2191. Tangermünde – významné město Landkreis Stendal s mimořádně zachovalým středověkým centrem, městskými hradbami a polohou na soutoku Labe a Tangeru — HOTOVO
 2192. Dessau-Roßlau – samostatné město (kreisfreie Stadt) v Anhaltsku, kulturní centrum Bauhausu UNESCO s historickými zámky, parky a dědictvím moderní architektury — HOTOVO
