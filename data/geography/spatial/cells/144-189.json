@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-husum",
+      "name": "Husum",
+      "route": "/places/germany/husum",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.4792,
+        "lon": 9.052
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Husum",
+        "de": "Husum",
+        "en": "Husum",
+        "es": "Husum",
+        "fr": "Husum",
+        "it": "Husum",
+        "nl": "Husum"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
