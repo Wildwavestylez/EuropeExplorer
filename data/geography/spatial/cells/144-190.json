@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "de-preetz",
+      "name": "Preetz",
+      "route": "/places/germany/preetz",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.2405,
+        "lon": 10.2838
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Preetz",
+        "de": "Preetz",
+        "en": "Preetz",
+        "es": "Preetz",
+        "fr": "Preetz",
+        "it": "Preetz",
+        "nl": "Preetz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "de-schleswig-holstein",
       "name": "Schleswig-Holstein",
       "route": "/places/germany/schleswig-holstein",
