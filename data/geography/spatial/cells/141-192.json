@@ -254,6 +254,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-merseburg",
+      "name": "Merseburg",
+      "route": "/places/germany/merseburg",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 51.3589,
+        "lon": 12.0009
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Merseburg",
+        "de": "Merseburg",
+        "en": "Merseburg",
+        "es": "Merseburgo",
+        "fr": "Mersebourg",
+        "it": "Merseburgo",
+        "nl": "Merseburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
