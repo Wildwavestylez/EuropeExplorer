@@ -2278,7 +2278,7 @@ První společně potvrzené destinace v pořadí výroby:
 2262. Norderstedt – významné město Kreis Segeberg v metropolitní oblasti Hamburku s parky, muzei a moderním městským zázemím — HOTOVO
 2263. Itzehoe – Kreisstadt Kreis Steinburg, historické město na Stör s klášterní tradicí, starým centrem a kulturními památkami — HOTOVO
 2264. Glückstadt – významné město Kreis Steinburg na Labi s plánovaným historickým centrem, přístavem a tradicí rybolovu i námořní dopravy — HOTOVO
-2265. Bad Oldesloe – Kreisstadt Kreis Stormarn, historické město na Trave s lázeňskou minulostí, centrem a polohou mezi Hamburkem a Lübeckem
+2265. Bad Oldesloe – Kreisstadt Kreis Stormarn, historické město na Trave s lázeňskou minulostí, centrem a polohou mezi Hamburkem a Lübeckem — HOTOVO
 2266. Ahrensburg – významné město Kreis Stormarn s renesančním vodním zámkem, historickým dědictvím a příměstským zázemím Hamburku
 2267. Flensburg – samostatné město (kreisfreie Stadt) na fjordu Flensburg u dánské hranice, historické přístavní centrum s námořní tradicí a dánsko-německou kulturou
 2268. Kiel – samostatné město (kreisfreie Stadt) a hlavní město Schleswig-Holstein, baltský přístav s Kielským týdnem, námořní historií, univerzitou a promenádami
