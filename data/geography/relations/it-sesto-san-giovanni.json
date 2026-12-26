@@ -19,6 +19,14 @@
         "distance_km": 9
       },
       {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "it-merate",
         "name": "Merate",
         "route": "/places/italy/merate",
@@ -57,14 +65,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "it-lecco",
-        "name": "Lecco",
-        "route": "/places/italy/lecco",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "de": [
@@ -85,6 +85,14 @@
         "distance_km": 9
       },
       {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "it-merate",
         "name": "Merate",
         "route": "/places/italy/merate",
@@ -123,14 +131,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "it-lecco",
-        "name": "Lecco",
-        "route": "/places/italy/lecco",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "en": [
@@ -151,67 +151,9 @@
         "distance_km": 9
       },
       {
-        "id": "it-merate",
-        "name": "Merate",
-        "route": "/places/italy/merate",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "it-cantu",
-        "name": "Cantù",
-        "route": "/places/italy/cantu",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "it-treviglio",
-        "name": "Treviglio",
-        "route": "/places/italy/treviglio",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "it-lodi",
-        "name": "Lodi",
-        "route": "/places/italy/lodi",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "it-como",
-        "name": "Como",
-        "route": "/places/italy/como",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "it-lecco",
-        "name": "Lecco",
-        "route": "/places/italy/lecco",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 38
-      }
-    ],
-    "es": [
-      {
-        "id": "it-monza",
-        "name": "Monza",
-        "route": "/places/italy/monza",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "it-milano",
-        "name": "Milán",
-        "route": "/places/italy/milano",
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
         "country_code": "IT",
         "type": "city",
         "distance_km": 9
@@ -255,14 +197,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 33
-      },
+      }
+    ],
+    "es": [
       {
-        "id": "it-lecco",
-        "name": "Lecco",
-        "route": "/places/italy/lecco",
+        "id": "it-monza",
+        "name": "Monza",
+        "route": "/places/italy/monza",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 38
+        "distance_km": 6
+      },
+      {
+        "id": "it-milano",
+        "name": "Milán",
+        "route": "/places/italy/milano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "it-merate",
+        "name": "Merate",
+        "route": "/places/italy/merate",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-lodi",
+        "name": "Lodi",
+        "route": "/places/italy/lodi",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "fr": [
@@ -278,6 +278,14 @@
         "id": "it-milano",
         "name": "Milan",
         "route": "/places/italy/milano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
         "country_code": "IT",
         "type": "city",
         "distance_km": 9
@@ -321,14 +329,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "it-lecco",
-        "name": "Lecco",
-        "route": "/places/italy/lecco",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "it": [
@@ -349,67 +349,9 @@
         "distance_km": 9
       },
       {
-        "id": "it-merate",
-        "name": "Merate",
-        "route": "/places/italy/merate",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "it-cantu",
-        "name": "Cantù",
-        "route": "/places/italy/cantu",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "it-treviglio",
-        "name": "Treviglio",
-        "route": "/places/italy/treviglio",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "it-lodi",
-        "name": "Lodi",
-        "route": "/places/italy/lodi",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "it-como",
-        "name": "Como",
-        "route": "/places/italy/como",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "it-lecco",
-        "name": "Lecco",
-        "route": "/places/italy/lecco",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 38
-      }
-    ],
-    "nl": [
-      {
-        "id": "it-monza",
-        "name": "Monza",
-        "route": "/places/italy/monza",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "it-milano",
-        "name": "Milaan",
-        "route": "/places/italy/milano",
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
         "country_code": "IT",
         "type": "city",
         "distance_km": 9
@@ -453,14 +395,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 33
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "it-lecco",
-        "name": "Lecco",
-        "route": "/places/italy/lecco",
+        "id": "it-monza",
+        "name": "Monza",
+        "route": "/places/italy/monza",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 38
+        "distance_km": 6
+      },
+      {
+        "id": "it-milano",
+        "name": "Milaan",
+        "route": "/places/italy/milano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "it-merate",
+        "name": "Merate",
+        "route": "/places/italy/merate",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-treviglio",
+        "name": "Treviglio",
+        "route": "/places/italy/treviglio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-lodi",
+        "name": "Lodi",
+        "route": "/places/italy/lodi",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 33
       }
     ]
   }
