@@ -246,6 +246,11 @@ jobs:
 
       - name: Build production application
         if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        env:
+          EE_STATIC_SEO_INCREMENTAL: ${{ steps.plan.outputs.run_full_geography != 'true' && (steps.plan.outputs.run_spatial != 'true' || steps.sync.outputs.incremental == 'true') }}
+          EE_STATIC_SEO_TARGET_IDS: ${{ steps.sync.outputs.incremental_destination_id }},${{ steps.sync.outputs.incremental_affected_ids }}
+          EE_BASE_SHA: ${{ github.event.before || github.event.pull_request.base.sha }}
+          EE_HEAD_SHA: ${{ github.sha }}
         run: npm run build:ci
 
       - name: Upload production build artifact
