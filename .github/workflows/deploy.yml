@@ -228,6 +228,15 @@ jobs:
         run: |
           node --test $SELECTED_TEST_FILES
 
+      - name: Restore static SEO render cache
+        if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        uses: actions/cache@v4
+        with:
+          path: .cache/static-seo
+          key: static-seo-${{ github.ref_name }}-${{ github.sha }}
+          restore-keys: |
+            static-seo-${{ github.ref_name }}-
+
       - name: Build production application
         if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: npm run build:ci
