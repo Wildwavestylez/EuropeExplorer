@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import crypto from 'node:crypto'
+import { execFileSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
 const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
 const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
@@ -29,6 +30,39 @@ const PUBLIC = path.join(ROOT, 'public')
 const ORIGIN = 'https://europe-explorer.org'
 const RELATIONS = path.join(ROOT, 'data/geography/relations')
 const TARGETS = resolveStaticSeoTargets(registry, regionRegistry)
+const incrementalMode = process.env.EE_STATIC_SEO_INCREMENTAL === 'true'
+const incrementalIds = new Set((process.env.EE_STATIC_SEO_TARGET_IDS || '').split(',').filter(Boolean))
+if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
+  let changedFiles = []
+  try {
+    changedFiles = execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', process.env.EE_BASE_SHA, process.env.EE_HEAD_SHA], {
+      cwd: ROOT, encoding: 'utf8'
+    }).split('\\n').filter(Boolean)
+  } catch (error) {
+    throw new Error('Incremental static SEO build cannot determine changed files: ' + error.message)
+  }
+  for (const changedFile of changedFiles) {
+    const relation = changedFile.match(/^data\\/geography\\/relations\\/([a-z0-9-]+)\\.json$/)
+    if (relation) incrementalIds.add(relation[1])
+    for (const destination of TARGETS) {
+      if (destination.source_file === changedFile) incrementalIds.add(destination.id)
+    }
+  }
+  if (changedFiles.includes('data/geography/registry.json')) {
+    try {
+      const previousRegistry = JSON.parse(execFileSync('git', ['show', process.env.EE_BASE_SHA + ':data/geography/registry.json'], {
+        cwd: ROOT, encoding: 'utf8'
+      }))
+      const previousById = new Map(previousRegistry.destinations.map(destination => [destination.id, destination]))
+      for (const destination of registry.destinations) {
+        if (destination.record_status === 'active' && ['source_implemented', 'published'].includes(destination.publication_status)
+          && JSON.stringify(previousById.get(destination.id)) !== JSON.stringify(destination)) incrementalIds.add(destination.id)
+      }
+    } catch (error) {
+      throw new Error('Incremental static SEO build cannot compare destination registry: ' + error.message)
+    }
+  }
+}
 
 const relationAssets = {
   async fetch(request) {
