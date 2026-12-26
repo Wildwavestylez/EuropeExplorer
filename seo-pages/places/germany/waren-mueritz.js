@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/waren-mueritz', DESTINATION_ID='de-waren-mueritz'
 const CENTER={lat:'53.5110',lon:'12.68795',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/3/3f/Waren_%28M%C%C3%BCritz%29_%28September_2024%29_1.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Waren_(M%C3%BCritz)_(September_2024)_1.jpg',author:'Romzig',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',width:3840,height:2560}
+const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/3/3f/Waren_%28M%C3%BCritz%29_%28September_2024%29_1.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Waren_(M%C3%BCritz)_(September_2024)_1.jpg',author:'Romzig',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',width:3840,height:2560}
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const LANGS={
