@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-crema",
+      "name": "Crema",
+      "route": "/places/italy/crema",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.3629,
+        "lon": 9.6869
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Crema",
+        "de": "Crema",
+        "en": "Crema",
+        "es": "Crema",
+        "fr": "Crema",
+        "it": "Crema",
+        "nl": "Crema"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-lombardia",
       "name": "Lombardia",
       "route": "/places/italy/lombardia",
