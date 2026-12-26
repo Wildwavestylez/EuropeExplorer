@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "de-rostock",
+      "name": "Rostock",
+      "route": "/places/germany/rostock",
+      "country_code": "DE",
+      "type": "city",
+      "coordinates": {
+        "lat": 54.0924,
+        "lon": 12.0991
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rostock",
+        "de": "Rostock",
+        "en": "Rostock",
+        "es": "Rostock",
+        "fr": "Rostock",
+        "it": "Rostock",
+        "nl": "Rostock"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
