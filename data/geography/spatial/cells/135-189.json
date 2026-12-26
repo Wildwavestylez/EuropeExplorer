@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-treviglio",
+      "name": "Treviglio",
+      "route": "/places/italy/treviglio",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.5206,
+        "lon": 9.5918
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Treviglio",
+        "de": "Treviglio",
+        "en": "Treviglio",
+        "es": "Treviglio",
+        "fr": "Treviglio",
+        "it": "Treviglio",
+        "nl": "Treviglio"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

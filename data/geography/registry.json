@@ -1,5 +1,5 @@
 {
-  "registry_version": 1615,
+  "registry_version": 1616,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-26",
   "supported_languages": [
@@ -86228,6 +86228,44 @@
         "nl": "Bergamo"
       },
       "editorial_notes": "Historické město dvou částí; Città Alta, Piazza Vecchia, Santa Maria Maggiore a benátské hradby UNESCO (od 1561, zápis 2017), hudební dědictví Gaetana Donizettiho. Foto Bergamo - Città alta.jpg, Berengario Alcontres, Wikimedia Commons CC BY-SA 4.0. Editorial basis: Visit Bergamo and Italia.it; city of two parts, medieval upper town, UNESCO Venetian defense walls, Piazza Vecchia, Donizetti."
+    },
+    {
+      "id": "it-treviglio",
+      "name": "Treviglio",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/treviglio",
+      "source_file": "seo-pages/places/italy/treviglio.js",
+      "coordinates": {
+        "lat": 45.5206,
+        "lon": 9.5918
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Treviglio",
+        "de": "Treviglio",
+        "en": "Treviglio",
+        "es": "Treviglio",
+        "fr": "Treviglio",
+        "it": "Treviglio",
+        "nl": "Treviglio"
+      },
+      "editorial_notes": "Historické město na rovině jižně od Bergama; středověké kořeny, bazilika San Martino s lombardskou renesanční výzdobou a vysokou zvonicí, Palazzo Silva, obchodní centrum a železniční křižovatka. Foto Treviglio Basilica di San Martino Interno Navata Est 2.jpg, Zairon, Wikimedia Commons CC BY-SA 4.0. Editorial source Visit Bergamo. Source note: Visit Bergamo city destination profile confirms 10th–11th century development, Basilica of San Martino, artisan centre and road/rail connections."
     }
   ],
   "version": 1589
