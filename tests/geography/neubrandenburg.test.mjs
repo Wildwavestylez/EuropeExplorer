@@ -16,6 +16,6 @@ test('Neubrandenburg destination page has city-specific content and a working ma
     assert.match(html, /QCA7/)
     assert.match(html, /CC BY-SA 4\.0/)
     assert.doesNotMatch(html, /Ludwigslust|Plzeň|Pilsen/)
-    assert.deepEqual(inspectDestinationHtml(html, { locale, slug: '/places/germany/neubrandenburg', name: 'Neubrandenburg', lat: '53.5569', lon: '13.2606', entityType: 'City', storyMinLength: 700, storyMaxLength: 900 }), [], locale + ' shared destination contract')
+    assert.deepEqual(inspectDestinationHtml(html, { locale, slug: '/places/germany/neubrandenburg', name: 'Neubrandenburg', lat: '53.5569', lon: '13.2606', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 }), [], locale + ' shared destination contract')
   }
 })
