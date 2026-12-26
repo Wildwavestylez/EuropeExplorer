@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/germany/bad-oldesloe',ID='de-bad-oldesloe',CENTER={lat:'53.81002',lon:'10.37304',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Bad%20Oldesloe_Marktplatz_Rathaus_975.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Bad%20Oldesloe_Marktplatz_Rathaus_975.jpg',author:'Clemensfranz',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',width:3872,height:2592}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Rathaus_Bad_Oldesloe.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Rathaus_Bad_Oldesloe.jpg',author:'Clemensfranz',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/',width:3872,height:2592}
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const T={
