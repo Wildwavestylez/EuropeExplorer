@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-belluno",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Furlansko-Julské Benátsko",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 76
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 79
+      },
+      {
+        "id": "it-veneto",
+        "name": "Benátsko",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 82
+      }
+    ],
+    "de": [
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friaul-Julisch Venetien",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 76
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bozen",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 79
+      },
+      {
+        "id": "it-veneto",
+        "name": "Venetien",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 82
+      }
+    ],
+    "en": [
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 76
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 79
+      },
+      {
+        "id": "it-veneto",
+        "name": "Veneto",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 82
+      }
+    ],
+    "es": [
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venecia Julia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 76
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 79
+      },
+      {
+        "id": "it-veneto",
+        "name": "Véneto",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 82
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Frioul-Vénétie Julienne",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 76
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 79
+      },
+      {
+        "id": "it-veneto",
+        "name": "Vénétie",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 82
+      }
+    ],
+    "it": [
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 76
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 79
+      },
+      {
+        "id": "it-veneto",
+        "name": "Veneto",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 82
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Julisch Venetië",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 76
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bozen",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 79
+      },
+      {
+        "id": "it-veneto",
+        "name": "Veneto",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 82
+      }
+    ]
+  }
+}

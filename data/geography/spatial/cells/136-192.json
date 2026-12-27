@@ -60,6 +60,37 @@
       "localized_names": {},
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-belluno",
+      "name": "Belluno",
+      "route": "/places/italy/belluno",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1382,
+        "lon": 12.2173
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Belluno",
+        "de": "Belluno",
+        "en": "Belluno",
+        "es": "Belluno",
+        "fr": "Belluno",
+        "it": "Belluno",
+        "nl": "Belluno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
