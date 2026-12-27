@@ -2311,7 +2311,7 @@ První společně potvrzené destinace v pořadí výroby:
 2295. Monza – hlavní město provincie Monza e della Brianza, známé královskou vilou, parkem a závodním okruhem Formula 1 — HOTOVO
 2296. Lissone – druhé největší město provincie Monza e della Brianza, centrum nábytkářství a designu v oblasti Brianza — HOTOVO
 2297. Pavia – hlavní město provincie Pavia, univerzitní město s historickým centrem, klášterem Certosa a krytým mostem přes Ticino — HOTOVO
-2298. Vigevano – druhé největší město provincie Pavia, renesanční Piazza Ducale, vévodský zámek a tradice obuvnictví
+2298. Vigevano – druhé největší město provincie Pavia, renesanční Piazza Ducale, vévodský zámek a tradice obuvnictví — HOTOVO
 2299. Sondrio – hlavní město provincie Sondrio, alpské město v údolí Valtellina s historickým centrem a horskou krajinou
 2300. Morbegno – druhé významné město provincie Sondrio, historické centrum ve Valtellině a brána k alpským údolím
 2301. Varese – hlavní město provincie Varese, zahradní město s vilami, parky a blízkostí jezer i Alp
