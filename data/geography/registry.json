@@ -1,5 +1,5 @@
 {
-  "registry_version": 1720,
+  "registry_version": 1721,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -91641,6 +91641,54 @@
       ],
       "editorial_notes": "Montevarchi city landing page: historic Valdarno town, Piazza Varchi and collegiate church of San Lorenzo, Il Cassero contemporary sculpture museum in former medieval fortification, Paleontological Museum with Upper Valdarno fossil collection, local market and trade tradition, Arno valley landscape. Seven-locale SSR, localized canonical/hreflang, one localized name H1, title SEO, proper active Toscana parent, params.lang and actual request URL locale handler.",
       "created_by": "Europe Explorer destination page workflow"
+    },
+    {
+      "id": "it-grosseto",
+      "name": "Grosseto",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/grosseto",
+      "source_file": "seo-pages/places/italy/grosseto.js",
+      "coordinates": {
+        "lat": 42.7635,
+        "lon": 11.1124
+      },
+      "parent_id": "it-toscana",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grosseto",
+        "de": "Grosseto",
+        "en": "Grosseto",
+        "es": "Grosseto",
+        "fr": "Grosseto",
+        "it": "Grosseto",
+        "nl": "Grosseto"
+      },
+      "aliases": [
+        "Grosseto",
+        "Grosseto, Tuscany",
+        "Grosseto, Italy",
+        "Grosseto, Maremma"
+      ],
+      "sources": [
+        "https://www.comune.grosseto.it/",
+        "https://www.visittuscany.com/en/towns-and-villages/grosseto/"
+      ],
+      "editorial_notes": "Grosseto city destination: Maremma's provincial capital and historic core inside the sixteenth-century Medici bastions, Piazza Dante and Cathedral of San Lorenzo, administrative/trading centre shaped by reclamation of southern Tuscan marshlands and nearby coastal nature parks. Seven-locale SSR landing page, params.lang and request URL language support, localized canonical/hreflang, one localized H1 and one H2, current breadcrumb aria-current, no active language aria-current, active parent Toscana."
     }
   ],
   "version": 1589
