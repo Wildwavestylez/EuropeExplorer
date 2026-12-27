@@ -1,0 +1,42 @@
+{
+  "cell_id": "133-190",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "it-empoli",
+      "name": "Empoli",
+      "route": "/places/italy/empoli",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.7176,
+        "lon": 10.9477
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Empoli",
+        "de": "Empoli",
+        "en": "Empoli",
+        "es": "Empoli",
+        "fr": "Empoli",
+        "it": "Empoli",
+        "nl": "Empoli"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

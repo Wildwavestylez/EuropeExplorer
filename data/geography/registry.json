@@ -1,5 +1,5 @@
 {
-  "registry_version": 1717,
+  "registry_version": 1718,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -91483,6 +91483,62 @@
       ],
       "editorial_notes": "Firenze, capital city of Tuscany and Florence metropolitan area, is a tier-1 independent city landing page and the Renaissance art/civic centre. Distinct from regional Toscana hub; page story covers Roman Florentia, medieval mercantile rise, Medici/Renaissance, Duomo and Brunelleschi dome, Baptistery/Giotto bell tower, Uffizi, Palazzo Vecchio, Palazzo Pitti, Ponte Vecchio and Oltrarno. Historic Centre UNESCO listing 1982. Coordinate representative of central Florence. Sources UNESCO WHC, Italian Ministry of Culture UNESCO site, Visit Tuscany and Italia.it.",
       "created_from": "seo_sequence_2381"
+    },
+    {
+      "id": "it-empoli",
+      "name": "Empoli",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/empoli",
+      "source_file": "seo-pages/places/italy/empoli.js",
+      "coordinates": {
+        "lat": 43.7176,
+        "lon": 10.9477
+      },
+      "parent_id": "it-toscana",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Empoli",
+        "de": "Empoli",
+        "en": "Empoli",
+        "es": "Empoli",
+        "fr": "Empoli",
+        "it": "Empoli",
+        "nl": "Empoli"
+      },
+      "aliases": [
+        "Empoli",
+        "Empoli, Tuscany",
+        "Empoli, Italy",
+        "Empoli, Florence metropolitan area",
+        "Empoli, Valdelsa"
+      ],
+      "sources": [
+        "https://www.visittuscany.com/en/towns-and-villages/empoli/",
+        "https://www.visittuscany.com/en/ideas/discovering-empolis-historic-centre/",
+        "https://www.visittuscany.com/en/attractions/glass-museum-in-empoli/",
+        "https://www.visittuscany.com/en/attractions/museum-of-the-collegiate-church-of-santandrea-in-empoli/",
+        "https://www.visittuscany.com/en/crafts/empoli-glass/",
+        "https://www.comune.empoli.fi.it/Vivere-il-comune/Luoghi/Piazza-Farinata-degli-Uberti",
+        "https://www.comune.empoli.fi.it/Vivere-il-comune/Luoghi/Collegiata-di-Sant-Andrea2",
+        "https://www.mu-dev.it/en/citta/empoli/"
+      ],
+      "editorial_notes": "Empoli city landing page: medieval centre around Piazza Farinata degli Uberti (Piazza dei Leoni), Collegiata di Sant'Andrea with white-green Romanesque marble façade, Palazzo Ghibellino and Palazzo Pretorio, Collegiate Museum, MUVE Glass Museum in former salt warehouse and local glassmaking tradition, Pontorme as Pontormo birthplace, Arno north/Elsa west setting and Valdelsa commercial crossroads. Localized destination-name H1 only; SEO title remains in title; SSR supports audit params.lang and actual request URL lang; canonical and hreflang for cs/de/en/es/fr/it/nl. Sources reviewed from Visit Tuscany, Comune di Empoli and MUDEV.",
+      "created_by": "Europe Explorer destination page workflow"
     }
   ],
   "version": 1589
