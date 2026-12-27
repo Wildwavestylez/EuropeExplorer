@@ -1,0 +1,61 @@
+{
+  "id": "it-macerata",
+  "name": "Macerata",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/macerata",
+  "source_file": "seo-pages/places/italy/macerata.js",
+  "coordinates": {
+    "lat": 43.2993,
+    "lon": 13.4531
+  },
+  "parent_id": "it-marche",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Macerata",
+    "de": "Macerata",
+    "en": "Macerata",
+    "es": "Macerata",
+    "fr": "Macerata",
+    "it": "Macerata",
+    "nl": "Macerata"
+  },
+  "aliases": [
+    "Macerata",
+    "Macerata Italy",
+    "Macerata Marche",
+    "Macerata province",
+    "Macerata historical centre"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Macerata_-_Sferisterio.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Macerata_-_Sferisterio.jpg",
+    "author": "Paulacastelli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sources": [
+    "https://www.comune.macerata.it/vivere-il-comune/luoghi/lo-sferisterio/",
+    "https://www.comune.macerata.it/vivere-il-comune/luoghi/torre-civica/",
+    "https://musei.macerata.it/",
+    "https://www.italia.it/en/marche/macerata",
+    "https://www.macerataturismo.it/curiosita-cms/macerata/",
+    "https://www.sferisterio.it/en/sferisterio-macerata",
+    "https://commons.wikimedia.org/wiki/File:Macerata_-_Sferisterio.jpg"
+  ],
+  "editorial_notes": "Macerata is a distinct historic provincial capital and university city in Marche, Italy, not the Marche regional overview. Route /places/italy/macerata, stable ID it-macerata, center coordinates 43.2993,13.4531, parent it-marche. Story focuses on hilltop brick historic centre, 15th/16th-century walls, Piazza della Libertà, 64m Torre Civica and restored astronomical automata clock, Palazzo Buonaccorsi museums and Aeneid fresco hall, Sferisterio neoclassical arena completed 1829 for pallone col bracciale and now opera/open-air music venue, university roots in medieval Studium Legum and the city's cultural festivals. Seven-language SSR page with localized title/description/lead/support/CTA, canonical H1 identity, one sequential H2 story, City structured data, breadcrumbs, map deep link, and attributed Wikimedia Commons Sferisterio photo."
+}
