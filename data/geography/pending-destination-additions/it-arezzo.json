@@ -1,0 +1,52 @@
+{
+  "id": "it-arezzo",
+  "name": "Arezzo",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/arezzo",
+  "source_file": "seo-pages/places/italy/arezzo.js",
+  "coordinates": {
+    "lat": 43.4633,
+    "lon": 11.8796
+  },
+  "parent_id": "it-toscana",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Arezzo",
+    "de": "Arezzo",
+    "en": "Arezzo",
+    "es": "Arezzo",
+    "fr": "Arezzo",
+    "it": "Arezzo",
+    "nl": "Arezzo"
+  },
+  "aliases": [
+    "Arezzo",
+    "Arezzo, Tuscany",
+    "Arezzo, Italy",
+    "Arezzo, Province of Arezzo"
+  ],
+  "sources": [
+    "https://www.visittuscany.com/en/towns-and-villages/arezzo/",
+    "https://www.discoverarezzo.com/en/discover-arezzo/piazza-grande/",
+    "https://www.discoverarezzo.com/en/information/frequently-asked-questions/",
+    "https://www.visitarezzo.com/en/cultural-facilities/piazza-grande-or-piazza-vasari-arezzo",
+    "https://commons.wikimedia.org/wiki/File:Arezzo_-_Piazza_Grande.jpg"
+  ],
+  "editorial_notes": "Arezzo city destination page. Verified story focuses on Etruscan and Roman Arretium roots, sloping trapezoidal Piazza Grande, Santa Maria della Pieve, Vasari's Logge, San Francesco fresco cycle by Piero della Francesca (Legend of the True Cross), Giorgio Vasari's house, Roman amphitheatre and Giostra del Saracino. Representative historic-centre coordinates 43.4633, 11.8796 zoom 16. Main image Piazza Grande by Luca Aless, Wikimedia Commons CC BY-SA 4.0, license/source page linked in page credit. Seven locale SSR page, locale canonical and hreflang, localized destination H1, title in document title, one editorial H2; handler reads URL lang and audit params.lang.",
+  "created_by": "Europe Explorer destination page workflow"
+}
