@@ -180,6 +180,35 @@
         "it",
         "nl"
       ]
+    },
+    {
+      "id": "it-venezia",
+      "name": "Venezia",
+      "localized_names": {
+        "cs": "Benátky",
+        "de": "Venedig",
+        "en": "Venice",
+        "es": "Venecia",
+        "fr": "Venise",
+        "it": "Venezia",
+        "nl": "Venetië"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.4372,
+        "lon": 12.3346
+      },
+      "route": "/places/italy/venezia",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
     }
   ]
 }
