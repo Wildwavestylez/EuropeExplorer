@@ -1,5 +1,5 @@
 {
-  "registry_version": 1640,
+  "registry_version": 1641,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -87499,6 +87499,59 @@
         "https://www.fondazionecralessandria.it/wp-content/uploads/2020/01/Cittadella.pdf"
       ],
       "editorial_notes": "Alessandria was founded in 1168 as a strategic city of the Lombard communes, intended to stand against Emperor Frederick Barbarossa. Its name refers to Pope Alexander III, and its position on the Tanaro plain made it an important link between routes to Liguria and northern Italy. The most striking landmark is the Cittadella, a large eighteenth-century fortress on the river’s left bank. Its star-shaped plan, bastions and preserved defensive setting are a remarkable example of military architecture. In the centre, squares, arcaded streets and the Cathedral of Santi Pietro e Paolo define the historic townscape, while the modern Ponte Meier bridge crosses the Tanaro. Alessandria is also associated with Borsalino hatmaking, an industry that became part of its civic story. The city offers a quieter Piedmont stop among fortification heritage, trading traditions and the landscapes of Monferrato."
+    },
+    {
+      "id": "it-casale-monferrato",
+      "name": "Casale Monferrato",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/casale-monferrato",
+      "source_file": "seo-pages/places/italy/casale-monferrato.js",
+      "coordinates": {
+        "lat": 45.1333,
+        "lon": 8.45
+      },
+      "parent_id": "it-piemonte",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Casale Monferrato",
+        "de": "Casale Monferrato",
+        "en": "Casale Monferrato",
+        "es": "Casale Monferrato",
+        "fr": "Casale Monferrato",
+        "it": "Casale Monferrato",
+        "nl": "Casale Monferrato"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Casale%20Monferrato%20-%20la%20synagogue%20-%20exterieur.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Casale_Monferrato_-_la_synagogue_-_exterieur.jpg",
+        "author": "FLLL",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1856,
+        "height": 2592
+      },
+      "sources": [
+        "https://www.italia.it/en/piedmont/guide-history-facts",
+        "https://commons.wikimedia.org/wiki/Category:Synagogue_(Casale_Monferrato)",
+        "https://comune.casale-monferrato.al.it/vivere-il-comune/luoghi/sinagoga/",
+        "https://www.visitpiemonte.com/en/the-unesco-of-langhe-roero-and-monferrato"
+      ],
+      "editorial_notes": "Casale Monferrato lies in northern Monferrato near the Po and has been an important trading and cultural centre for centuries. Its historic core retains a medieval pattern of squares and streets, crowned by the Civic Tower and Sant’Evasio Cathedral, whose origins are Romanesque. The town is especially known for its synagogue, established in 1595 in the former Jewish quarter. Its interior features rich Baroque decoration, while the adjoining museum preserves valuable objects of Jewish art and religious tradition. A castle near the centre recalls Casale’s strategic role in Monferrato. The town is also associated with local food culture and Krumiri biscuits, whose story forms part of Piedmont’s confectionery heritage. Beyond the streets, vineyards, villages and wine cellars spread across a region whose cultural landscape is a UNESCO World Heritage site. Casale Monferrato offers a compact cultural visit with a distinctive historic character."
     }
   ],
   "version": 1589
