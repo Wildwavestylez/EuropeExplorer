@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-merano",
+      "name": "Merano",
+      "route": "/places/italy/merano",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6705,
+        "lon": 11.1594
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Merano",
+        "de": "Meran",
+        "en": "Merano",
+        "es": "Merano",
+        "fr": "Mérano",
+        "it": "Merano",
+        "nl": "Meran"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-trentino-alto-adige",
       "name": "Trentino-Alto Adige/Südtirol",
       "route": "/places/italy/trentino-alto-adige",

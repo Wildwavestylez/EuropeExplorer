@@ -1,5 +1,5 @@
 {
-  "registry_version": 1669,
+  "registry_version": 1670,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -89027,6 +89027,58 @@
         "https://www.iceman.it/en/"
       ],
       "editorial_notes": "Seven-language destination page for Bolzano/Bozen, South Tyrol capital; medieval arcades, Walther Square, cathedral, Ötzi museum, vineyards and Dolomite gateway."
+    },
+    {
+      "id": "it-merano",
+      "name": "Merano",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/merano",
+      "source_file": "seo-pages/places/italy/merano.js",
+      "coordinates": {
+        "lat": 46.6705,
+        "lon": 11.1594
+      },
+      "parent_id": "it-trentino-alto-adige",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Merano",
+        "de": "Meran",
+        "en": "Merano",
+        "es": "Merano",
+        "fr": "Mérano",
+        "it": "Merano",
+        "nl": "Meran"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Merano%20Meran%20Passerpromenade.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Merano",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Merano",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.comune.merano.bz.it/",
+        "https://www.meran.eu/en/",
+        "https://www.trauttmansdorff.it/en/"
+      ],
+      "editorial_notes": "Seven-language destination page for Merano/Meran, South Tyrol spa town with riverside promenades, thermal baths, Trauttmansdorff gardens and alpine trails."
     }
   ],
   "version": 1589

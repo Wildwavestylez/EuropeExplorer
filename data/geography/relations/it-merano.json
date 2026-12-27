@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-merano",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal a Pitztalský ledovec",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal a Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall a Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 53
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "de": [
+      {
+        "id": "it-bolzano",
+        "name": "Bozen",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal und Pitztaler Gletscher",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal und Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall und Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 53
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "en": [
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal and Pitztal Glacier",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal and Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall and Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 53
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubai Valley",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "es": [
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal y glaciar de Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal y Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall y Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 53
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Valle de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal et glacier de Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal et Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall et Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 53
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Vallée de Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "it": [
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal e ghiacciaio del Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal e Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall e Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 53
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Valle dello Stubai",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-bolzano",
+        "name": "Bozen",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal en de Pitztalgletsjer",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal en Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 39
+      },
+      {
+        "id": "at-stuibenfall-umhausen",
+        "name": "Stuibenfall en Umhausen",
+        "route": "/places/austria/stuibenfall-umhausen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 53
+      },
+      {
+        "id": "at-stubaital",
+        "name": "Stubaital",
+        "route": "/places/austria/stubaital",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-maria-waldrast",
+        "name": "Maria Waldrast",
+        "route": "/places/austria/maria-waldrast",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 54
+      },
+      {
+        "id": "at-nauders",
+        "name": "Nauders",
+        "route": "/places/austria/nauders",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
+      }
+    ]
+  }
+}
