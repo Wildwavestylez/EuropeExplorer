@@ -4,6 +4,7 @@ import {getSpatialCellLowerBoundKm} from "./spatial-shards.mjs";
 const eligible = destination =>
   destination.record_status === "active"
   && ["source_implemented", "published"].includes(destination.publication_status)
+  && destination.type !== "region"
   && destination.discovery_scope !== "local_cluster";
 
 const compareCandidate = (a, b) =>
