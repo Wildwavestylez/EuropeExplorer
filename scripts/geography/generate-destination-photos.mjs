@@ -65,8 +65,13 @@ if(addIndex!==-1){
  if(!sourcePath.startsWith(ROOT+path.sep)||!fs.existsSync(sourcePath))throw new Error("Missing page source for photo update: "+destinationId);
  const photo=photoObject(fs.readFileSync(sourcePath,"utf8"),sourcePath);
  current.photos=current.photos||{};
- if(isReusablePhoto(photo))current.photos[destinationId]=photo;
+ // Keep incremental updates byte-for-byte compatible with the full index schema.
+ const canonical=photo?{src:photo.src,filePage:photo.filePage,author:photo.author,license:photo.license,licenseUrl:photo.licenseUrl}:null;
+ if(isReusablePhoto(canonical))current.photos[destinationId]=canonical;
  else delete current.photos[destinationId];
+ for(const [id,entry] of Object.entries(current.photos)){
+  current.photos[id]={src:entry.src,filePage:entry.filePage,author:entry.author,license:entry.license,licenseUrl:entry.licenseUrl};
+ }
  fs.writeFileSync(OUTPUT_PATH,JSON.stringify(current,null,2)+"\n");
  console.log("Incremental destination photo index updated: "+destinationId);
  process.exit(0);
