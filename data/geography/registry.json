@@ -1,5 +1,5 @@
 {
-  "registry_version": 1645,
+  "registry_version": 1646,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -87763,6 +87763,58 @@
         "https://commons.wikimedia.org/wiki/File:Cossato_-_Chiesa_di_Santa_Maria_Assunta.jpg"
       ],
       "editorial_notes": "Cossato is the second-largest town in Biella province and grew along routes linking Biella, the plain and the Strona di Mosso valley. Its centre gathers around the parish church of Santa Maria Assunta and Piazza Croce Rossa, where a traditional weekly market takes place. The church has a long history: an earlier building is documented before 1000 and was rebuilt in 1614 after a collapse; today’s façade is more recent and retains a historic wooden portal. Beyond the centre, characteristic borgate—small groups of homes around courtyards and narrow lanes—preserve the rural character of the area. In the surrounding landscape stands medieval Castello di Castellengo, alongside the church of Santi Pietro e Paolo with surviving frescoes. The Baragge area offers unusual open grassland and heath landscapes. Cossato presents a lively small town, its trading traditions and the cultural countryside of the Biellese."
+    },
+    {
+      "id": "it-cuneo",
+      "name": "Cuneo",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/cuneo",
+      "source_file": "seo-pages/places/italy/cuneo.js",
+      "coordinates": {
+        "lat": 44.3844,
+        "lon": 7.5426
+      },
+      "parent_id": "it-piemonte",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cuneo",
+        "de": "Cuneo",
+        "en": "Cuneo",
+        "es": "Cuneo",
+        "fr": "Cuneo",
+        "it": "Cuneo",
+        "nl": "Cuneo"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cuneo%20PiazzaGalimberti%20panorama.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Cuneo_PiazzaGalimberti_panorama.jpg",
+        "author": "Alessandro Vecchi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1350,
+        "height": 500
+      },
+      "sources": [
+        "https://www.visitcuneese.it/",
+        "https://www.visitcuneese.it/documents/1331017/7105605/01_UFFICIALE_Cartina%2BCUNEO.pdf",
+        "https://commons.wikimedia.org/wiki/File:Cuneo_PiazzaGalimberti_panorama.jpg"
+      ],
+      "editorial_notes": "Cuneo grew in the Middle Ages on a strategic plateau between the Stura and Gesso rivers, guarding routes toward Alpine passes for centuries. Its historic centre has a regular street plan and long arcades that shelter pedestrians from sun and weather, giving the city a distinctive rhythm. The heart of Cuneo is spacious Piazza Galimberti, laid out in the first half of the nineteenth century. A statue of jurist Giuseppe Barbaroux stands at its centre, while elegant town houses frame the square. From here, Via Roma runs beneath arcades and past historic façades toward Torre Civica. Santa Maria del Bosco Cathedral and nearby churches reflect the city’s religious and civic history. Cuneo is also a gateway to the Stura and Gesso valleys and other Alpine areas, where urban streets give way to mountain paths and natural scenery. The city combines architectural grace, everyday Piedmontese life and easy access to the mountains."
     }
   ],
   "version": 1589

@@ -1,0 +1,42 @@
+{
+  "cell_id": "134-187",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "it-cuneo",
+      "name": "Cuneo",
+      "route": "/places/italy/cuneo",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.3844,
+        "lon": 7.5426
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cuneo",
+        "de": "Cuneo",
+        "en": "Cuneo",
+        "es": "Cuneo",
+        "fr": "Cuneo",
+        "it": "Cuneo",
+        "nl": "Cuneo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
