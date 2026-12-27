@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-trentino-alto-adige",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal a Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal a Pitztalský ledovec",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Švýcarský národní park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 98
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 100
+      }
+    ],
+    "de": [
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal und Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal und Pitztaler Gletscher",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Schweizerischer Nationalpark",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 98
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 100
+      }
+    ],
+    "en": [
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal and Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal and Pitztal Glacier",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Swiss National Park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 98
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 100
+      }
+    ],
+    "es": [
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal y Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal y glaciar de Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parque Nacional Suizo",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 98
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 100
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal et Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal et glacier de Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parc national suisse",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 98
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 100
+      }
+    ],
+    "it": [
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal e Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal e ghiacciaio del Pitztal",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Parco Nazionale Svizzero",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 98
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 100
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal en Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      },
+      {
+        "id": "at-pitztal-pitztaler-gletscher",
+        "name": "Pitztal en de Pitztalgletsjer",
+        "route": "/places/austria/pitztal-pitztaler-gletscher",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "ch-schweizerischer-nationalpark",
+        "name": "Zwitsers Nationaal Park",
+        "route": "/places/switzerland/schweizerischer-nationalpark",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 98
+      },
+      {
+        "id": "at-soelden",
+        "name": "Sölden",
+        "route": "/places/austria/soelden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 100
+      }
+    ]
+  }
+}

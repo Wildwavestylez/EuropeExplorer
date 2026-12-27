@@ -1,5 +1,5 @@
 {
-  "registry_version": 1667,
+  "registry_version": 1668,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -88923,6 +88923,58 @@
         "https://www.italia.it/en/liguria"
       ],
       "editorial_notes": "Albenga sits on the Riviera di Ponente beside a broad agricultural plain. Its historic core is known for brick towers, narrow lanes and medieval palaces, while Roman remains and the early Christian baptistery reveal a much older urban history. The surrounding coastline, river landscape and local produce give the town a distinct character beyond its beaches."
+    },
+    {
+      "id": "it-trentino-alto-adige",
+      "name": "Trentino-Alto Adige/Südtirol",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/trentino-alto-adige",
+      "source_file": "seo-pages/places/italy/trentino-alto-adige.js",
+      "coordinates": {
+        "lat": 46.0679,
+        "lon": 11.1211
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tridentsko-Horní Adiže",
+        "de": "Trentino-Südtirol",
+        "en": "Trentino-Alto Adige / South Tyrol",
+        "es": "Trentino-Alto Adigio",
+        "fr": "Trentin-Haut-Adige",
+        "it": "Trentino-Alto Adige",
+        "nl": "Trentino-Zuid-Tirol"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolomites%20Alpine%20landscape.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Dolomites",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Dolomites",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.visittrentino.info/en",
+        "https://www.suedtirol.info/en",
+        "https://whc.unesco.org/en/list/1237"
+      ],
+      "editorial_notes": "Regionální landing page pro Trentino-Alto Adige/Südtirol, autonomní region tvořený provinciemi Trento a Bolzano; Dolomity UNESCO, alpská údolí, hrady, vinařství a německo-italská kultura."
     }
   ],
   "version": 1589
