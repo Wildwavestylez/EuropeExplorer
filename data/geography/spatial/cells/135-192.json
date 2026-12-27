@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-chioggia",
+      "name": "Chioggia",
+      "route": "/places/italy/chioggia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.2213,
+        "lon": 12.2804
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chioggia",
+        "de": "Chioggia",
+        "en": "Chioggia",
+        "es": "Chioggia",
+        "fr": "Chioggia",
+        "it": "Chioggia",
+        "nl": "Chioggia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-codroipo",
       "name": "Codroipo",
       "route": "/places/italy/codroipo",
