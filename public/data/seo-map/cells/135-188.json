@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-varese",
+      "name": "Varese",
+      "localized_names": {
+        "cs": "Varese",
+        "de": "Varese",
+        "en": "Varese",
+        "es": "Varese",
+        "fr": "Varèse",
+        "it": "Varese",
+        "nl": "Varese"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.8173,
+        "lon": 8.8239
+      },
+      "route": "/places/italy/varese",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-vigevano",
       "name": "Vigevano",
       "localized_names": {

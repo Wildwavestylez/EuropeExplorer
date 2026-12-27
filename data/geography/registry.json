@@ -1,5 +1,5 @@
 {
-  "registry_version": 1636,
+  "registry_version": 1637,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -87288,6 +87288,59 @@
         "https://www.italia.it/en/lombardy/sondrio/things-to-do/valtellina-itinerary-landscapes-and-art"
       ],
       "editorial_notes": "Morbegno grew at a strategic point where Val Gerola opens onto the valley floor, along routes crossing the San Marco Pass toward Bergamo and Venetian territories. The opening of the Via Priula in the late sixteenth century strengthened trade and left a legacy of substantial historic houses and palaces. Piazza San Giovanni is dominated by the monumental Collegiate Church of St John the Baptist, whose Baroque construction began in 1680 and whose façade was completed in 1780. In the upper old town, Palazzo Malacrida is an aristocratic residence with Rococo rooms, frescoes, stucco decoration and a terraced Italian garden. Morbegno is also associated with Bitto cheese from nearby Alpine pastures, local wine cellars and walking routes along the Bitto stream that lead into the landscapes of Valtellina."
+    },
+    {
+      "id": "it-varese",
+      "name": "Varese",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/varese",
+      "source_file": "seo-pages/places/italy/varese.js",
+      "coordinates": {
+        "lat": 45.8173,
+        "lon": 8.8239
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Varese",
+        "de": "Varese",
+        "en": "Varese",
+        "es": "Varese",
+        "fr": "Varèse",
+        "it": "Varese",
+        "nl": "Varese"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/357VaresePalEstense.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:357VaresePalEstense.jpg",
+        "author": "Geobia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 800,
+        "height": 600
+      },
+      "sources": [
+        "https://www.vareseturismo.it/en/node/486",
+        "https://www.vareseturismo.it/en/itinerari/tour/garden-town-and-its-sacro-monte-green-and-culture",
+        "https://www.vareseturismo.it/en/leisure-experience/our-cultural-heritage",
+        "https://www.italia.it/en/lombardy/varese"
+      ],
+      "editorial_notes": "Varese lies at the foot of the Campo dei Fiori massif in north-western Lombardy, a landscape of lakes, woods and pre-Alpine hills. The city is often called a garden town thanks to its parks and historic villas. Palazzo Estense was built in the second half of the eighteenth century as the summer and autumn residence of Francesco III d’Este and now serves as the town hall. Behind it stretch the Giardini Estensi, an Italian-style public garden completed in 1787 and inspired by Vienna’s Schönbrunn. Above the city, Sacro Monte di Varese follows a devotional route through fourteen chapels to the sanctuary of Santa Maria del Monte, forming part of a UNESCO World Heritage site. Varese offers a meeting of architecture, art, green spaces and views over the surrounding lakes."
     }
   ],
   "version": 1589

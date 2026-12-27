@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-varese",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-monza",
+        "name": "Monza",
+        "route": "/places/italy/monza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 45
+      }
+    ],
+    "de": [
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-monza",
+        "name": "Monza",
+        "route": "/places/italy/monza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 45
+      }
+    ],
+    "en": [
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-monza",
+        "name": "Monza",
+        "route": "/places/italy/monza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton of Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 45
+      }
+    ],
+    "es": [
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-monza",
+        "name": "Monza",
+        "route": "/places/italy/monza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantón del Tesino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 45
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-como",
+        "name": "Côme",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-monza",
+        "name": "Monza",
+        "route": "/places/italy/monza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Canton du Tessin",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 45
+      }
+    ],
+    "it": [
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-monza",
+        "name": "Monza",
+        "route": "/places/italy/monza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Cantone Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 45
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-como",
+        "name": "Como",
+        "route": "/places/italy/como",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "ch-lugano",
+        "name": "Lugano",
+        "route": "/places/switzerland/lugano",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-cantu",
+        "name": "Cantù",
+        "route": "/places/italy/cantu",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-lissone",
+        "name": "Lissone",
+        "route": "/places/italy/lissone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "it-monza",
+        "name": "Monza",
+        "route": "/places/italy/monza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-kanton-ticino",
+        "name": "Kanton Ticino",
+        "route": "/places/switzerland/kanton-ticino",
+        "country_code": "CH",
+        "type": "region",
+        "distance_km": 45
+      }
+    ]
+  }
+}
