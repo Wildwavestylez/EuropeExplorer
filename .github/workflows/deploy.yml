@@ -639,3 +639,5 @@ jobs:
         run: npm run indexnow:submit
 
 # Trigger a queued incremental destination registration on push when pending records remain.
+
+# Trigger next queued incremental destination registration after successful CI 14616.
