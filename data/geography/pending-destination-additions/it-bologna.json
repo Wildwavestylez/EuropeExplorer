@@ -1,0 +1,49 @@
+{
+  "id": "it-bologna",
+  "name": "Bologna",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/bologna",
+  "source_file": "seo-pages/places/italy/bologna.js",
+  "coordinates": {
+    "lat": 44.4938,
+    "lon": 11.3426
+  },
+  "parent_id": "it-emilia-romagna",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Bologna",
+    "de": "Bologna",
+    "en": "Bologna",
+    "es": "Bolonia",
+    "fr": "Bologne",
+    "it": "Bologna",
+    "nl": "Bologna"
+  },
+  "aliases": [
+    "Bologna",
+    "Bologna Italy",
+    "Bolonia",
+    "Bologne"
+  ],
+  "sources": [
+    "https://www.bolognawelcome.com/en/",
+    "https://www.italia.it/en/emilia-romagna/bologna",
+    "https://whc.unesco.org/en/list/1650/"
+  ],
+  "editorial_notes": "Bologna, capoluogo dell'Emilia-Romagna, città universitaria fondata nel 1088 (traditional oldest Western university), famed for porticoes network around 62km; twelve component portico ensembles UNESCO 2021. Piazza Maggiore, Basilica San Petronio, Asinelli and Garisenda towers. Coordinates Piazza Maggiore 44.4938,11.3426 zoom 16. Commons photo Bologna, Piazza Maggiore.jpg by Alessandro Siani, CC BY-SA 4.0."
+}
