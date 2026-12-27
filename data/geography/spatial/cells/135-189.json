@@ -380,6 +380,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-pavia",
+      "name": "Pavia",
+      "route": "/places/italy/pavia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.1847,
+        "lon": 9.1582
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pavia",
+        "de": "Pavia",
+        "en": "Pavia",
+        "es": "Pavía",
+        "fr": "Pavie",
+        "it": "Pavia",
+        "nl": "Pavia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-sesto-san-giovanni",
       "name": "Sesto San Giovanni",
       "route": "/places/italy/sesto-san-giovanni",

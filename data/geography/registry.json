@@ -1,7 +1,7 @@
 {
-  "registry_version": 1632,
+  "registry_version": 1633,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "supported_languages": [
     "cs",
     "de",
@@ -87076,6 +87076,59 @@
         "https://artsandculture.google.com/story/the-furniture-of-the-brianza-district/WAVhQNXyiwAA8A?hl=en"
       ],
       "editorial_notes": "Lissone, in the Brianza area north of Milan, is widely associated with furniture making and design. Its craft tradition developed from older textile work and grew during the eighteenth and nineteenth centuries as local artisans began producing furniture and building a wider commercial network. By the mid-1800s, the town had become one of Italy’s leading furniture centres; the railway station opened in 1882 and helped connect workshops and markets. The city’s creative story is also reflected in the historic Premio Lissone, an art competition launched in 1946 that attracted modern artists and helped bring an international cultural dimension to the town. Today, the Museo d’Arte Contemporanea, located in a redeveloped station area, preserves works from the prize’s historic collection and hosts exhibitions connecting art with design. Lissone offers a distinctive blend of craftsmanship, contemporary culture and Brianza’s urban landscape. Hero photo: Lissone museo arte contemporanea.JPG by Arbalete, Wikimedia Commons, author release into public domain."
+    },
+    {
+      "id": "it-pavia",
+      "name": "Pavia",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/pavia",
+      "source_file": "seo-pages/places/italy/pavia.js",
+      "coordinates": {
+        "lat": 45.1847,
+        "lon": 9.1582
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pavia",
+        "de": "Pavia",
+        "en": "Pavia",
+        "es": "Pavía",
+        "fr": "Pavie",
+        "it": "Pavia",
+        "nl": "Pavia"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ponte%20coperto%2C%20Pavia.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ponte_coperto,_Pavia.jpg",
+        "author": "Goldmund100 (Luca Volpi)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1024,
+        "height": 680
+      },
+      "sources": [
+        "https://www.visitpavia.com/en/tourist-infopoint-pavia",
+        "https://www.comune.pavia.it/vivere-comune/luoghi/ponte-coperto",
+        "https://www.visitpavia.com/en/certosa-di-pavia",
+        "https://www.paviatourism.com/en/pavia?lang=en"
+      ],
+      "editorial_notes": "Pavia’s historic centre sits beside the Ticino River and reflects its long role as a Lombard royal capital, medieval university town and centre of religious art. The University of Pavia, founded in 1361, has welcomed generations of scholars and scientists, including Alessandro Volta and Ugo Foscolo. Its streets hold Romanesque churches such as San Michele Maggiore, where medieval coronation traditions are remembered, and San Pietro in Ciel d’Oro, associated with the tomb of Saint Augustine. The city’s emblematic Ponte Coperto crosses the Ticino toward the old Borgo, with its roofed passage and small chapel; the present bridge was rebuilt after wartime destruction, following the earlier medieval crossing. A short journey outside the centre leads to the Certosa di Pavia, a monumental Carthusian monastery begun in 1396 by Gian Galeazzo Visconti, famous for its richly sculpted façade and cloisters. Pavia brings together university life, river scenery and layered history in a walkable city. Hero photo: Ponte coperto, Pavia.jpg by Goldmund100 (Luca Volpi), Wikimedia Commons CC BY-SA 3.0."
     }
   ],
   "version": 1589
