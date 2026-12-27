@@ -2401,11 +2401,11 @@ První společně potvrzené destinace v pořadí výroby:
 2385. Grosseto – hlavní město provincie Grosseto, opevněné historické centrum v Maremma s dómem, náměstími a blízkostí přírodních parků i pobřeží — HOTOVO
 2386. Follonica – druhé největší město provincie Grosseto, přímořské letovisko s plážemi, promenádou a průmyslovou historií železářství — HOTOVO
 2387. Livorno – hlavní město provincie Livorno, významný přístav s kanály čtvrti Venezia Nuova, pevnostmi, promenádou a námořní kulturou — HOTOVO
-2388. Piombino – druhé největší město provincie Livorno, historický přístav na pobřeží Tyrhénského moře s pevnostmi a výhledy na ostrov Elba
-2389. Lucca – hlavní město provincie Lucca, zachovalé historické město s renesančními hradbami, románskými kostely, věžemi a náměstími
-2390. Viareggio – druhé největší město provincie Lucca, elegantní přímořské letovisko s dlouhými plážemi, secesní architekturou a karnevalovou tradicí
-2391. Massa – hlavní město provincie Massa-Carrara, historické město pod Apuánskými Alpami s vévodským palácem a blízkostí pobřeží
-2392. Carrara – druhé největší město provincie Massa-Carrara, světově proslulé mramorem, kamenolomy, historickým centrem a uměleckou tradicí
+2388. Piombino – druhé největší město provincie Livorno, historický přístav na pobřeží Tyrhénského moře s pevnostmi a výhledy na ostrov Elba — HOTOVO
+2389. Lucca – hlavní město provincie Lucca, zachovalé historické město s renesančními hradbami, románskými kostely, věžemi a náměstími — HOTOVO
+2390. Viareggio – druhé největší město provincie Lucca, elegantní přímořské letovisko s dlouhými plážemi, secesní architekturou a karnevalovou tradicí — HOTOVO
+2391. Massa – hlavní město provincie Massa-Carrara, historické město pod Apuánskými Alpami s vévodským palácem a blízkostí pobřeží — HOTOVO
+2392. Carrara – druhé největší město provincie Massa-Carrara, světově proslulé mramorem, kamenolomy, historickým centrem a uměleckou tradicí — HOTOVO
 2393. Pisa – hlavní město provincie Pisa, historické univerzitní město s Piazza dei Miracoli, šikmou věží, dómem a kulturním dědictvím
 2394. Cascina – druhé největší město provincie Pisa, historické centrum mezi Pisou a Pontederou s kostely, tradičními trhy a městským zázemím
 2395. Pistoia – hlavní město provincie Pistoia, středověké město s dómem, baptisteriem, historickými náměstími a uměleckým dědictvím
