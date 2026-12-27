@@ -27,6 +27,14 @@
         "distance_km": 77
       },
       {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
         "id": "it-asti",
         "name": "Asti",
         "route": "/places/italy/asti",
@@ -57,14 +65,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 138
-      },
-      {
-        "id": "it-cossato",
-        "name": "Cossato",
-        "route": "/places/italy/cossato",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 140
       }
     ],
     "de": [
@@ -93,6 +93,14 @@
         "distance_km": 77
       },
       {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
         "id": "it-asti",
         "name": "Asti",
         "route": "/places/italy/asti",
@@ -123,14 +131,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 138
-      },
-      {
-        "id": "it-cossato",
-        "name": "Cossato",
-        "route": "/places/italy/cossato",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 140
       }
     ],
     "en": [
@@ -159,69 +159,11 @@
         "distance_km": 77
       },
       {
-        "id": "it-asti",
-        "name": "Asti",
-        "route": "/places/italy/asti",
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 78
-      },
-      {
-        "id": "it-alessandria",
-        "name": "Alessandria",
-        "route": "/places/italy/alessandria",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 103
-      },
-      {
-        "id": "it-casale-monferrato",
-        "name": "Casale Monferrato",
-        "route": "/places/italy/casale-monferrato",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 110
-      },
-      {
-        "id": "it-biella",
-        "name": "Biella",
-        "route": "/places/italy/biella",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 138
-      },
-      {
-        "id": "it-cossato",
-        "name": "Cossato",
-        "route": "/places/italy/cossato",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 140
-      }
-    ],
-    "es": [
-      {
-        "id": "it-alba",
-        "name": "Alba",
-        "route": "/places/italy/alba",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 53
-      },
-      {
-        "id": "it-canelli",
-        "name": "Canelli",
-        "route": "/places/italy/canelli",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "it-piemonte",
-        "name": "Piamonte",
-        "route": "/places/italy/piemonte",
-        "country_code": "IT",
-        "type": "region",
         "distance_km": 77
       },
       {
@@ -255,14 +197,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 138
-      },
+      }
+    ],
+    "es": [
       {
-        "id": "it-cossato",
-        "name": "Cossato",
-        "route": "/places/italy/cossato",
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 140
+        "distance_km": 53
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piamonte",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 77
+      },
+      {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 78
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 103
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 138
       }
     ],
     "fr": [
@@ -288,6 +288,14 @@
         "route": "/places/italy/piemonte",
         "country_code": "IT",
         "type": "region",
+        "distance_km": 77
+      },
+      {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
         "distance_km": 77
       },
       {
@@ -321,14 +329,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 138
-      },
-      {
-        "id": "it-cossato",
-        "name": "Cossato",
-        "route": "/places/italy/cossato",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 140
       }
     ],
     "it": [
@@ -357,69 +357,11 @@
         "distance_km": 77
       },
       {
-        "id": "it-asti",
-        "name": "Asti",
-        "route": "/places/italy/asti",
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 78
-      },
-      {
-        "id": "it-alessandria",
-        "name": "Alessandria",
-        "route": "/places/italy/alessandria",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 103
-      },
-      {
-        "id": "it-casale-monferrato",
-        "name": "Casale Monferrato",
-        "route": "/places/italy/casale-monferrato",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 110
-      },
-      {
-        "id": "it-biella",
-        "name": "Biella",
-        "route": "/places/italy/biella",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 138
-      },
-      {
-        "id": "it-cossato",
-        "name": "Cossato",
-        "route": "/places/italy/cossato",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 140
-      }
-    ],
-    "nl": [
-      {
-        "id": "it-alba",
-        "name": "Alba",
-        "route": "/places/italy/alba",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 53
-      },
-      {
-        "id": "it-canelli",
-        "name": "Canelli",
-        "route": "/places/italy/canelli",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 70
-      },
-      {
-        "id": "it-piemonte",
-        "name": "Piemonte",
-        "route": "/places/italy/piemonte",
-        "country_code": "IT",
-        "type": "region",
         "distance_km": 77
       },
       {
@@ -453,14 +395,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 138
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "it-cossato",
-        "name": "Cossato",
-        "route": "/places/italy/cossato",
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 140
+        "distance_km": 53
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piemonte",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 77
+      },
+      {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 78
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 103
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 110
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 138
       }
     ]
   }

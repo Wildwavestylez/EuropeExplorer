@@ -27,6 +27,14 @@
         "distance_km": 49
       },
       {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
         "id": "it-alessandria",
         "name": "Alessandria",
         "route": "/places/italy/alessandria",
@@ -57,14 +65,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 94
-      },
-      {
-        "id": "it-novara",
-        "name": "Novara",
-        "route": "/places/italy/novara",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 95
       }
     ],
     "de": [
@@ -93,6 +93,14 @@
         "distance_km": 49
       },
       {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
         "id": "it-alessandria",
         "name": "Alessandria",
         "route": "/places/italy/alessandria",
@@ -123,14 +131,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 94
-      },
-      {
-        "id": "it-novara",
-        "name": "Novara",
-        "route": "/places/italy/novara",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 95
       }
     ],
     "en": [
@@ -159,69 +159,11 @@
         "distance_km": 49
       },
       {
-        "id": "it-alessandria",
-        "name": "Alessandria",
-        "route": "/places/italy/alessandria",
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 51
-      },
-      {
-        "id": "it-cuneo",
-        "name": "Cuneo",
-        "route": "/places/italy/cuneo",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 53
-      },
-      {
-        "id": "it-casale-monferrato",
-        "name": "Casale Monferrato",
-        "route": "/places/italy/casale-monferrato",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "it-vigevano",
-        "name": "Vigevano",
-        "route": "/places/italy/vigevano",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 94
-      },
-      {
-        "id": "it-novara",
-        "name": "Novara",
-        "route": "/places/italy/novara",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 95
-      }
-    ],
-    "es": [
-      {
-        "id": "it-canelli",
-        "name": "Canelli",
-        "route": "/places/italy/canelli",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "it-asti",
-        "name": "Asti",
-        "route": "/places/italy/asti",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "it-piemonte",
-        "name": "Piamonte",
-        "route": "/places/italy/piemonte",
-        "country_code": "IT",
-        "type": "region",
         "distance_km": 49
       },
       {
@@ -255,14 +197,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 94
-      },
+      }
+    ],
+    "es": [
       {
-        "id": "it-novara",
-        "name": "Novara",
-        "route": "/places/italy/novara",
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 95
+        "distance_km": 20
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piamonte",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 49
+      },
+      {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "it-cuneo",
+        "name": "Cuneo",
+        "route": "/places/italy/cuneo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "it-vigevano",
+        "name": "Vigevano",
+        "route": "/places/italy/vigevano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 94
       }
     ],
     "fr": [
@@ -288,6 +288,14 @@
         "route": "/places/italy/piemonte",
         "country_code": "IT",
         "type": "region",
+        "distance_km": 49
+      },
+      {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
         "distance_km": 49
       },
       {
@@ -321,14 +329,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 94
-      },
-      {
-        "id": "it-novara",
-        "name": "Novara",
-        "route": "/places/italy/novara",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 95
       }
     ],
     "it": [
@@ -357,69 +357,11 @@
         "distance_km": 49
       },
       {
-        "id": "it-alessandria",
-        "name": "Alessandria",
-        "route": "/places/italy/alessandria",
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 51
-      },
-      {
-        "id": "it-cuneo",
-        "name": "Cuneo",
-        "route": "/places/italy/cuneo",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 53
-      },
-      {
-        "id": "it-casale-monferrato",
-        "name": "Casale Monferrato",
-        "route": "/places/italy/casale-monferrato",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 58
-      },
-      {
-        "id": "it-vigevano",
-        "name": "Vigevano",
-        "route": "/places/italy/vigevano",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 94
-      },
-      {
-        "id": "it-novara",
-        "name": "Novara",
-        "route": "/places/italy/novara",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 95
-      }
-    ],
-    "nl": [
-      {
-        "id": "it-canelli",
-        "name": "Canelli",
-        "route": "/places/italy/canelli",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "it-asti",
-        "name": "Asti",
-        "route": "/places/italy/asti",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "it-piemonte",
-        "name": "Piemonte",
-        "route": "/places/italy/piemonte",
-        "country_code": "IT",
-        "type": "region",
         "distance_km": 49
       },
       {
@@ -453,14 +395,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 94
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "it-novara",
-        "name": "Novara",
-        "route": "/places/italy/novara",
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 95
+        "distance_km": 20
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piemonte",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 49
+      },
+      {
+        "id": "it-torino",
+        "name": "Torino",
+        "route": "/places/italy/torino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "it-cuneo",
+        "name": "Cuneo",
+        "route": "/places/italy/cuneo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "it-vigevano",
+        "name": "Vigevano",
+        "route": "/places/italy/vigevano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 94
       }
     ]
   }
