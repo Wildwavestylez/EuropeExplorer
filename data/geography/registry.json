@@ -1,5 +1,5 @@
 {
-  "registry_version": 1701,
+  "registry_version": 1702,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90665,6 +90665,53 @@
         "https://whc.unesco.org/en/list/1650/"
       ],
       "editorial_notes": "Regional landing page for Emilia-Romagna in northern Italy. Bologna is capital; features Via Emilia, Bologna porticoes UNESCO inscribed 2021, Ravenna mosaics, Ferrara Renaissance heritage, Parma, Modena and Adriatic Riviera. Representative regional center 44.6,10.9 zoom 8. Photo Commons Landscape in Emilia-Romagna.jpg by Julian Lupyan, CC0 1.0."
+    },
+    {
+      "id": "it-imola",
+      "name": "Imola",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/imola",
+      "source_file": "seo-pages/places/italy/imola.js",
+      "coordinates": {
+        "lat": 44.3559,
+        "lon": 11.716
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Imola",
+        "de": "Imola",
+        "en": "Imola",
+        "es": "Imola",
+        "fr": "Imola",
+        "it": "Imola",
+        "nl": "Imola"
+      },
+      "aliases": [
+        "Imola",
+        "Imola Italy",
+        "Imola Emilia-Romagna"
+      ],
+      "sources": [
+        "https://www.comune.imola.bo.it/",
+        "https://www.autodromoimola.it/"
+      ],
+      "editorial_notes": "Imola, città storica a est di Bologna nella valle del Santerno. Rocca Sforzesca, cattedrale di San Cassiano e centro storico; Autodromo Enzo e Dino Ferrari è il celebre circuito internazionale. Punto rappresentativo: 44.3559,11.7160 zoom 15. Foto Wikimedia Commons: verificare pagina file, autore e licenza. Landing page sette lingue."
     }
   ],
   "version": 1589

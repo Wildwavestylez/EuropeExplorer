@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-imola",
+      "name": "Imola",
+      "route": "/places/italy/imola",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.3559,
+        "lon": 11.716
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Imola",
+        "de": "Imola",
+        "en": "Imola",
+        "es": "Imola",
+        "fr": "Imola",
+        "it": "Imola",
+        "nl": "Imola"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
