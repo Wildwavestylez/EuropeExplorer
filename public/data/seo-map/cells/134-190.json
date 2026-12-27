@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-carpi",
+      "name": "Carpi",
+      "localized_names": {
+        "cs": "Carpi",
+        "de": "Carpi",
+        "en": "Carpi",
+        "es": "Carpi",
+        "fr": "Carpi",
+        "it": "Carpi",
+        "nl": "Carpi"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.7833,
+        "lon": 10.8833
+      },
+      "route": "/places/italy/carpi",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-emilia-romagna",
       "name": "Emilia-Romagna",
       "localized_names": {
