@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-cascina",
+      "name": "Cascina",
+      "route": "/places/italy/cascina",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.6765,
+        "lon": 10.548
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cascina",
+        "de": "Cascina",
+        "en": "Cascina",
+        "es": "Cascina",
+        "fr": "Cascina",
+        "it": "Cascina",
+        "nl": "Cascina"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-empoli",
       "name": "Empoli",
       "route": "/places/italy/empoli",
