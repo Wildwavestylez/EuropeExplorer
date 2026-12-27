@@ -1,5 +1,5 @@
 {
-  "registry_version": 1700,
+  "registry_version": 1701,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90615,6 +90615,56 @@
         "https://www.comune.forli.it/"
       ],
       "editorial_notes": "Forlì: Forlì is the principal city of the province of Forlì-Cesena in Emilia-Romagna. Its historic centre gathers Piazza Aurelio Saffi, the abbey of San Mercuriale and civic buildings around a broad urban square. The city’s architecture spans medieval, Renaissance and modern periods, while museums and cultural venues connect local history with the region’s artistic life. Forlì also serves as a gateway to the Romagna countryside and nearby Adriatic coast. Map centre 44.2227,12.0407, zoom 15. Editorial landing page in seven locales."
+    },
+    {
+      "id": "it-emilia-romagna",
+      "name": "Emilia-Romagna",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/emilia-romagna",
+      "source_file": "seo-pages/places/italy/emilia-romagna.js",
+      "coordinates": {
+        "lat": 44.6,
+        "lon": 10.9
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Emilia-Romagna",
+        "de": "Emilia-Romagna",
+        "en": "Emilia-Romagna",
+        "es": "Emilia-Romaña",
+        "fr": "Émilie-Romagne",
+        "it": "Emilia-Romagna",
+        "nl": "Emilia-Romagna"
+      },
+      "aliases": [
+        "Emilia-Romagna",
+        "Emilia Romagna",
+        "Emilia-Romaña",
+        "Émilie-Romagne",
+        "Emilia-Romagna Italy"
+      ],
+      "sources": [
+        "https://www.regione.emilia-romagna.it/",
+        "https://www.italia.it/en/emilia-romagna",
+        "https://whc.unesco.org/en/list/1650/"
+      ],
+      "editorial_notes": "Regional landing page for Emilia-Romagna in northern Italy. Bologna is capital; features Via Emilia, Bologna porticoes UNESCO inscribed 2021, Ravenna mosaics, Ferrara Renaissance heritage, Parma, Modena and Adriatic Riviera. Representative regional center 44.6,10.9 zoom 8. Photo Commons Landscape in Emilia-Romagna.jpg by Julian Lupyan, CC0 1.0."
     }
   ],
   "version": 1589
