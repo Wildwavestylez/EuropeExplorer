@@ -1,0 +1,52 @@
+{
+  "id": "it-trento",
+  "name": "Trento",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/trento",
+  "source_file": "seo-pages/places/italy/trento.js",
+  "coordinates": {
+    "lat": 46.0667,
+    "lon": 11.1211
+  },
+  "parent_id": "it-trentino-alto-adige",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Trento",
+    "de": "Trient",
+    "en": "Trento",
+    "es": "Trento",
+    "fr": "Trente",
+    "it": "Trento",
+    "nl": "Trento"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trento%20Piazza%20Duomo.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Trento",
+    "author": "Wikimedia Commons contributors",
+    "license": "See file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Trento",
+    "width": 1600,
+    "height": 1000
+  },
+  "sources": [
+    "https://www.comune.trento.it/",
+    "https://www.visittrentino.info/en",
+    "https://www.buonconsiglio.it/en/"
+  ],
+  "editorial_notes": "Seven-language destination page for Trento, regional/provincial capital with Piazza Duomo, San Vigilio Cathedral, Buonconsiglio Castle, Council of Trent legacy, vineyards and Dolomites access."
+}
