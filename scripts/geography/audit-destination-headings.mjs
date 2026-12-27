@@ -12,7 +12,7 @@ if (args[0] === '--changed') {
   const base = process.env.EE_BASE_SHA || 'HEAD^'
   const head = process.env.EE_HEAD_SHA || 'HEAD'
   files = execFileSync('git', ['diff', '--name-only', base, head], { cwd: root, encoding: 'utf8' })
-    .split(/\\r?\\n/).filter(Boolean)
+    .split(/\r?\n/).filter(Boolean)
 } else if (args[0] === '--files') {
   files = args.slice(1)
 } else {
@@ -21,7 +21,7 @@ if (args[0] === '--changed') {
 }
 
 const pageFiles = [...new Set(files)].filter(file =>
-  /^seo-pages\\/places\\/.test(file) && file.endsWith('.js') && !file.endsWith('/_middleware.js')
+  /^seo-pages\/places\//.test(file) && file.endsWith('.js') && !file.endsWith('/_middleware.js')
 )
 if (pageFiles.length === 0) {
   console.log('Destination heading audit: no destination page source changed; skipped.')
@@ -38,7 +38,7 @@ function one(html, pattern, label, file, locale) {
   return decode(match[1].trim())
 }
 function identity(text, label, file, locale) {
-  const match = text.match(/^(.+?)\\s+[–—|:]\\s+/)
+  const match = text.match(/^(.+?)\s+[–—|:]\s+/)
   if (!match) throw new Error(file + ' [' + locale + '] ' + label + ' has no destination identity prefix: ' + text)
   return match[1].trim()
 }
@@ -55,17 +55,17 @@ for (const file of pageFiles) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       if (response.status !== 200) throw new Error(file + ' [' + locale + '] returned HTTP ' + response.status)
       const html = await response.text()
-      const h1 = one(html, /<h1[^>]*>([\\s\\S]*?)<\\/h1>/i, 'H1', file, locale).replace(/<[^>]+>/g, '')
-      const title = one(html, /<title[^>]*>([\\s\\S]*?)<\\/title>/i, 'SEO title', file, locale)
+      const h1 = one(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i, 'H1', file, locale).replace(/<[^>]+>/g, '')
+      const title = one(html, /<title[^>]*>([\s\S]*?)<\/title>/i, 'SEO title', file, locale)
       const og = one(html, /<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["'][^>]*>/i, 'Open Graph title', file, locale)
-      const breadcrumb = one(html, /aria-current=["']page["'][^>]*>([\\s\\S]*?)<\\/[^>]+>/i, 'current breadcrumb', file, locale).replace(/<[^>]+>/g, '')
+      const breadcrumb = one(html, /aria-current=["']page["'][^>]*>([\s\S]*?)<\/[^>]+>/i, 'current breadcrumb', file, locale).replace(/<[^>]+>/g, '')
       const h1Identity = h1.trim()
       const titleIdentity = identity(title, 'SEO title', file, locale)
       const ogIdentity = identity(og, 'OG title', file, locale)
       if (h1Identity !== titleIdentity) throw new Error(file + ' [' + locale + '] H1/title mismatch: ' + h1Identity + ' vs ' + titleIdentity)
       if (h1Identity !== ogIdentity) throw new Error(file + ' [' + locale + '] H1/OG title mismatch: ' + h1Identity + ' vs ' + ogIdentity)
       if (h1Identity !== breadcrumb.trim()) throw new Error(file + ' [' + locale + '] H1/current breadcrumb mismatch: ' + h1Identity + ' vs ' + breadcrumb.trim())
-      const jsonLdMatches = [...html.matchAll(/<script[^>]+type=["']application\\/ld\\+json["'][^>]*>([\\s\\S]*?)<\\/script>/gi)]
+      const jsonLdMatches = [...html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)]
       const cityNames = []
       for (const match of jsonLdMatches) {
         try {
@@ -80,7 +80,7 @@ for (const file of pageFiles) {
   } catch (error) { failures.push(error.message) }
 }
 if (failures.length) {
-  console.error('Destination heading identity audit FAILED:\\n' + failures.join('\\n'))
+  console.error('Destination heading identity audit FAILED:\n' + failures.join('\n'))
   process.exit(1)
 }
 console.log('Destination heading identity audit PASS: ' + pageFiles.length + ' changed destinations × 7 locales = ' + tested + ' SSR HTML variants; H1/title/OG/breadcrumb/structured identity checked.')
