@@ -1,0 +1,42 @@
+{
+  "cell_id": "135-187",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 7,
+    "maxLon": 8
+  },
+  "destinations": [
+    {
+      "id": "it-piemonte",
+      "name": "Piemonte",
+      "route": "/places/italy/piemonte",
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 45.0703,
+        "lon": 7.6869
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Piemonte",
+        "de": "Piemont",
+        "en": "Piedmont",
+        "es": "Piamonte",
+        "fr": "Piémont",
+        "it": "Piemonte",
+        "nl": "Piemonte"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
