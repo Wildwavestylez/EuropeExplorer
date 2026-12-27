@@ -2408,7 +2408,7 @@ První společně potvrzené destinace v pořadí výroby:
 2392. Carrara – druhé největší město provincie Massa-Carrara, světově proslulé mramorem, kamenolomy, historickým centrem a uměleckou tradicí — HOTOVO
 2393. Pisa – hlavní město provincie Pisa, historické univerzitní město s Piazza dei Miracoli, šikmou věží, dómem a kulturním dědictvím — HOTOVO
 2394. Cascina – druhé největší město provincie Pisa, historické centrum mezi Pisou a Pontederou s kostely, tradičními trhy a městským zázemím — HOTOVO
-2395. Pistoia – hlavní město provincie Pistoia, středověké město s dómem, baptisteriem, historickými náměstími a uměleckým dědictvím
+2395. Pistoia – hlavní město provincie Pistoia, středověké město s dómem, baptisteriem, historickými náměstími a uměleckým dědictvím — HOTOVO
 2396. Quarrata – druhé největší město provincie Pistoia, centrum nábytkářství a designu s historickými památkami a vilou La Magia UNESCO
 2397. Montemurlo – druhé největší město provincie Prato, průmyslové a obytné centrum s historickým hradem, textilem a výhledy na toskánskou krajinu
 2398. Siena – hlavní město provincie Siena, středověké město UNESCO s Piazza del Campo, dómem, paláci a tradicí slavného dostihu Palio
