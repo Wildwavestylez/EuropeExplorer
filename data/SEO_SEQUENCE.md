@@ -2313,7 +2313,7 @@ První společně potvrzené destinace v pořadí výroby:
 2297. Pavia – hlavní město provincie Pavia, univerzitní město s historickým centrem, klášterem Certosa a krytým mostem přes Ticino — HOTOVO
 2298. Vigevano – druhé největší město provincie Pavia, renesanční Piazza Ducale, vévodský zámek a tradice obuvnictví — HOTOVO
 2299. Sondrio – hlavní město provincie Sondrio, alpské město v údolí Valtellina s historickým centrem a horskou krajinou — HOTOVO
-2300. Morbegno – druhé významné město provincie Sondrio, historické centrum ve Valtellině a brána k alpským údolím
+2300. Morbegno – druhé významné město provincie Sondrio, historické centrum ve Valtellině a brána k alpským údolím — HOTOVO
 2301. Varese – hlavní město provincie Varese, zahradní město s vilami, parky a blízkostí jezer i Alp
 2302. Busto Arsizio – druhé největší město provincie Varese, historické textilní centrum s průmyslovým dědictvím a městskou kulturou
 2303. Piemonte – regionální přehled Piemontu, severozápadní Itálie s Alpami, Turínem, historickými městy, vinicemi Langhe a jezery
