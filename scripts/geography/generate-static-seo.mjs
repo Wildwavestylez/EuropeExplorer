@@ -83,7 +83,7 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
 
 let renderTargets = TARGETS
 if (incrementalMode) {
-  if (!incrementalIds.size) {
+  if (!incrementalIds.size && process.env.EE_STATIC_SEO_ALLOW_EMPTY_TARGETS !== 'true') {
     throw new Error('Incremental static SEO build refused: no destination targets were selected.')
   }
   renderTargets = TARGETS.filter(destination => incrementalIds.has(destination.id))

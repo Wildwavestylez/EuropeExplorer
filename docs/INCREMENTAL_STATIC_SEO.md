@@ -111,3 +111,8 @@ When changing this contract:
 3. Verify unaffected HTML is restored from baseline and not rendered/validated.
 4. Verify a missing/incomplete baseline fails safely and shared render dependency changes trigger full refresh.
 5. Run the relevant CI workflow and confirm the build and live deployment before declaring the change complete.
+
+
+## Zero-target incremental CI builds
+
+A workflow/documentation/test-only change can require the production build and deployment checks while selecting no destination HTML for rerender. In that case CI may set `EE_STATIC_SEO_ALLOW_EMPTY_TARGETS=true`: the generator must still require and verify a complete restored cache baseline, stage every unaffected cached HTML file into the full artifact, render exactly zero destination pages, and report zero rendered / all cached. This exception is not allowed for an ordinary destination addition, pending registration, or page-source change; those must select at least one valid target. Without the explicit flag, an empty incremental target set remains a hard failure.
