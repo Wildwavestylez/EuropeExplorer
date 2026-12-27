@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-busto-arsizio",
+      "name": "Busto Arsizio",
+      "localized_names": {
+        "cs": "Busto Arsizio",
+        "de": "Busto Arsizio",
+        "en": "Busto Arsizio",
+        "es": "Busto Arsizio",
+        "fr": "Busto Arsizio",
+        "it": "Busto Arsizio",
+        "nl": "Busto Arsizio"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.6119,
+        "lon": 8.8519
+      },
+      "route": "/places/italy/busto-arsizio",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-varese",
       "name": "Varese",
       "localized_names": {
