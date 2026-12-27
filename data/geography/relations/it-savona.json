@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-savona",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-genova",
+        "name": "Genova",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-liguria",
+        "name": "Ligurie",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 59
+      },
+      {
+        "id": "it-rapallo",
+        "name": "Rapallo",
+        "route": "/places/italy/rapallo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 60
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      }
+    ],
+    "de": [
+      {
+        "id": "it-genova",
+        "name": "Genua",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-liguria",
+        "name": "Ligurien",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 59
+      },
+      {
+        "id": "it-rapallo",
+        "name": "Rapallo",
+        "route": "/places/italy/rapallo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 60
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      }
+    ],
+    "en": [
+      {
+        "id": "it-genova",
+        "name": "Genoa",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-liguria",
+        "name": "Liguria",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 59
+      },
+      {
+        "id": "it-rapallo",
+        "name": "Rapallo",
+        "route": "/places/italy/rapallo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 60
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      }
+    ],
+    "es": [
+      {
+        "id": "it-genova",
+        "name": "Génova",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-liguria",
+        "name": "Liguria",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 59
+      },
+      {
+        "id": "it-rapallo",
+        "name": "Rapallo",
+        "route": "/places/italy/rapallo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 60
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-genova",
+        "name": "Gênes",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-liguria",
+        "name": "Ligurie",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 59
+      },
+      {
+        "id": "it-rapallo",
+        "name": "Rapallo",
+        "route": "/places/italy/rapallo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 60
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alexandrie",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      }
+    ],
+    "it": [
+      {
+        "id": "it-genova",
+        "name": "Genova",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-liguria",
+        "name": "Liguria",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 59
+      },
+      {
+        "id": "it-rapallo",
+        "name": "Rapallo",
+        "route": "/places/italy/rapallo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 60
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-genova",
+        "name": "Genua",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "it-liguria",
+        "name": "Ligurië",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 59
+      },
+      {
+        "id": "it-rapallo",
+        "name": "Rapallo",
+        "route": "/places/italy/rapallo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 60
+      },
+      {
+        "id": "it-alessandria",
+        "name": "Alessandria",
+        "route": "/places/italy/alessandria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      }
+    ]
+  }
+}

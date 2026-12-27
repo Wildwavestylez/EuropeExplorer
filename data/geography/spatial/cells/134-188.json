@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-savona",
+      "name": "Savona",
+      "route": "/places/italy/savona",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.3072,
+        "lon": 8.4811
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Savona",
+        "de": "Savona",
+        "en": "Savona",
+        "es": "Savona",
+        "fr": "Savone",
+        "it": "Savona",
+        "nl": "Savona"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
