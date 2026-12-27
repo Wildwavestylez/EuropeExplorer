@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-borgomanero",
+      "name": "Borgomanero",
+      "route": "/places/italy/borgomanero",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.6984,
+        "lon": 8.4669
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Borgomanero",
+        "de": "Borgomanero",
+        "en": "Borgomanero",
+        "es": "Borgomanero",
+        "fr": "Borgomanero",
+        "it": "Borgomanero",
+        "nl": "Borgomanero"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-busto-arsizio",
       "name": "Busto Arsizio",
       "route": "/places/italy/busto-arsizio",
