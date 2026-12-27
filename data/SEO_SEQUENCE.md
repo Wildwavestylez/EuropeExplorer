@@ -2391,11 +2391,11 @@ První společně potvrzené destinace v pořadí výroby:
 2375. Faenza – druhé největší město provincie Ravenna, proslulé keramickou tradicí, muzeem keramiky a historickým centrem — HOTOVO
 2376. Reggio Emilia – hlavní město provincie Reggio Emilia, historické město s náměstími, bazilikami a kulturní tradicí — HOTOVO
 2377. Scandiano – druhé největší město provincie Reggio Emilia, historické město s pevností Rocca dei Boiardo a vinařským zázemím — HOTOVO
-2378. Rimini – hlavní město provincie Rimini, známé přímořské letovisko s dlouhými plážemi, římskými památkami a živou promenádou — HOTOVO
-2379. Riccione – druhé největší město provincie Rimini, oblíbené letovisko s plážemi, nákupními ulicemi a zábavními atrakcemi — HOTOVO
-2380. Toscana – regionální přehled Toskánska, středoitalského regionu s renesanční Florencií, středověkými městy, zvlněnou krajinou, vinicemi, pobřežím a ostrovy toskánského souostroví — HOTOVO
-2381. Firenze – hlavní město metropolitní oblasti Firenze a regionu Toscana, kolébka renesance s dómem, galerií Uffizi, paláci a historickým centrem UNESCO — HOTOVO
-2382. Empoli – druhé nejlidnatější město metropolitní oblasti Firenze, historické centrum v údolí Arna s muzei, kostely a živou obchodní tradicí — HOTOVO
+2378. Rimini – hlavní město provincie Rimini, známé přímořské letovisko s dlouhými plážemi, římskými památkami a živou promenádou
+2379. Riccione – druhé největší město provincie Rimini, oblíbené letovisko s plážemi, nákupními ulicemi a zábavními atrakcemi
+2380. Toscana – regionální přehled Toskánska, středoitalského regionu s renesanční Florencií, středověkými městy, zvlněnou krajinou, vinicemi, pobřežím a ostrovy toskánského souostroví
+2381. Firenze – hlavní město metropolitní oblasti Firenze a regionu Toscana, kolébka renesance s dómem, galerií Uffizi, paláci a historickým centrem UNESCO
+2382. Empoli – druhé nejlidnatější město metropolitní oblasti Firenze, historické centrum v údolí Arna s muzei, kostely a živou obchodní tradicí
 2383. Arezzo – hlavní město provincie Arezzo, historické toskánské město s Piazza Grande, středověkými kostely, freskami a etruským dědictvím
 2384. Montevarchi – druhé největší město provincie Arezzo, živé centrum Valdarno s historickým jádrem, muzei a obchodní tradicí
 2385. Grosseto – hlavní město provincie Grosseto, opevněné historické centrum v Maremma s dómem, náměstími a blízkostí přírodních parků i pobřeží
