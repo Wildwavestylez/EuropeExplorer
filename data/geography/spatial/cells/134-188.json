@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-genova",
+      "name": "Genova",
+      "route": "/places/italy/genova",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.4056,
+        "lon": 8.9463
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Genova",
+        "de": "Genua",
+        "en": "Genoa",
+        "es": "Génova",
+        "fr": "Gênes",
+        "it": "Genova",
+        "nl": "Genua"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-liguria",
       "name": "Liguria",
       "route": "/places/italy/liguria",
