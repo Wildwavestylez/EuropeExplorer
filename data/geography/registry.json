@@ -1,5 +1,5 @@
 {
-  "registry_version": 1740,
+  "registry_version": 1741,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -92669,6 +92669,63 @@
         "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo,_Ascoli_Piceno_I.jpg"
       ],
       "editorial_notes": "Ascoli Piceno city landing page in Marche, capital of the namesake province and historic travertine-built city between Tronto and Castellano. Distinct from regional Marche guide and from coastal San Benedetto del Tronto. Route /places/italy/ascoli-piceno, ID it-ascoli-piceno, coordinates 42.8540,13.5750, parent it-marche. Highlights Piazza del Popolo and its Renaissance arcades, Palazzo dei Capitani del Popolo, San Francesco, Piazza Arringo, Sant'Emidio cathedral and medieval towers. Seven-language SSR, localized SEO title/description, one H1 destination name and one H2 editorial story, City schema, hreflang, map deep link, localized CTA and CC0 image credit."
+    },
+    {
+      "id": "it-san-benedetto-del-tronto",
+      "name": "San Benedetto del Tronto",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/san-benedetto-del-tronto",
+      "source_file": "seo-pages/places/italy/san-benedetto-del-tronto.js",
+      "coordinates": {
+        "lat": 42.9492,
+        "lon": 13.8866
+      },
+      "parent_id": "it-marche",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "San Benedetto del Tronto",
+        "de": "San Benedetto del Tronto",
+        "en": "San Benedetto del Tronto",
+        "es": "San Benedetto del Tronto",
+        "fr": "San Benedetto del Tronto",
+        "it": "San Benedetto del Tronto",
+        "nl": "San Benedetto del Tronto"
+      },
+      "aliases": [
+        "San Benedetto del Tronto",
+        "San Benedetto",
+        "San Benedetto del Tronto Italy",
+        "Riviera delle Palme"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/V.le_Secondo_Moretti_sbt.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:V.le_Secondo_Moretti_sbt.jpg",
+        "author": "Luigi936",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sources": [
+        "https://www.comune.san-benedetto-del-tronto.ap.it/",
+        "https://www.visit-sanbenedettodeltronto.it/images/guida-rivieradellepalme.pdf",
+        "https://www.wikidata.org/wiki/Q13360",
+        "https://commons.wikimedia.org/wiki/File:V.le_Secondo_Moretti_sbt.jpg"
+      ],
+      "editorial_notes": "San Benedetto del Tronto city landing page in Marche, Adriatic coastal resort and fishing port known as the Riviera delle Palme. Distinct from inland Ascoli Piceno and provincial capital Fermo. Route /places/italy/san-benedetto-del-tronto, ID it-san-benedetto-del-tronto, coordinates 42.9492,13.8866, parent it-marche. Highlights sandy Adriatic beach, palm-lined Lungomare, Viale Secondo Moretti, Rotonda Giorgini, lighthouse, fishing harbour and pedestrian centre. Seven-language SSR, localized SEO title/description, one H1 destination name and one H2 editorial story, City schema, hreflang, map deep link, localized CTA and CC BY-SA 4.0 photo credit."
     }
   ],
   "version": 1589

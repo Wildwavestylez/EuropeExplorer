@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-san-benedetto-del-tronto",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-ascoli-piceno",
+        "name": "Ascoli Piceno",
+        "route": "/places/italy/ascoli-piceno",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-ancona",
+        "name": "Ancona",
+        "route": "/places/italy/ancona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-jesi",
+        "name": "Jesi",
+        "route": "/places/italy/jesi",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "it-marche",
+        "name": "Marche",
+        "route": "/places/italy/marche",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 83
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 141
+      },
+      {
+        "id": "it-palestrina",
+        "name": "Palestrina",
+        "route": "/places/italy/palestrina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "it-riccione",
+        "name": "Riccione",
+        "route": "/places/italy/riccione",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "sm-citta-di-san-marino",
+        "name": "Città di San Marino",
+        "route": "/places/san-marino/citta-di-san-marino",
+        "country_code": "SM",
+        "type": "city",
+        "distance_km": 160
+      }
+    ],
+    "de": [
+      {
+        "id": "it-ascoli-piceno",
+        "name": "Ascoli Piceno",
+        "route": "/places/italy/ascoli-piceno",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-ancona",
+        "name": "Ancona",
+        "route": "/places/italy/ancona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-jesi",
+        "name": "Jesi",
+        "route": "/places/italy/jesi",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "it-marche",
+        "name": "Marken",
+        "route": "/places/italy/marche",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 83
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 141
+      },
+      {
+        "id": "it-palestrina",
+        "name": "Palestrina",
+        "route": "/places/italy/palestrina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "it-riccione",
+        "name": "Riccione",
+        "route": "/places/italy/riccione",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "sm-citta-di-san-marino",
+        "name": "Città di San Marino",
+        "route": "/places/san-marino/citta-di-san-marino",
+        "country_code": "SM",
+        "type": "city",
+        "distance_km": 160
+      }
+    ],
+    "en": [
+      {
+        "id": "it-ascoli-piceno",
+        "name": "Ascoli Piceno",
+        "route": "/places/italy/ascoli-piceno",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-ancona",
+        "name": "Ancona",
+        "route": "/places/italy/ancona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-jesi",
+        "name": "Jesi",
+        "route": "/places/italy/jesi",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "it-marche",
+        "name": "Marche",
+        "route": "/places/italy/marche",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 83
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 141
+      },
+      {
+        "id": "it-palestrina",
+        "name": "Palestrina",
+        "route": "/places/italy/palestrina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "it-riccione",
+        "name": "Riccione",
+        "route": "/places/italy/riccione",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "sm-citta-di-san-marino",
+        "name": "Città di San Marino",
+        "route": "/places/san-marino/citta-di-san-marino",
+        "country_code": "SM",
+        "type": "city",
+        "distance_km": 160
+      }
+    ],
+    "es": [
+      {
+        "id": "it-ascoli-piceno",
+        "name": "Ascoli Piceno",
+        "route": "/places/italy/ascoli-piceno",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-ancona",
+        "name": "Ancona",
+        "route": "/places/italy/ancona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-jesi",
+        "name": "Jesi",
+        "route": "/places/italy/jesi",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "it-marche",
+        "name": "Marcas",
+        "route": "/places/italy/marche",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 83
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tívoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 141
+      },
+      {
+        "id": "it-palestrina",
+        "name": "Palestrina",
+        "route": "/places/italy/palestrina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "it-riccione",
+        "name": "Riccione",
+        "route": "/places/italy/riccione",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "sm-citta-di-san-marino",
+        "name": "Città di San Marino",
+        "route": "/places/san-marino/citta-di-san-marino",
+        "country_code": "SM",
+        "type": "city",
+        "distance_km": 160
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-ascoli-piceno",
+        "name": "Ascoli Piceno",
+        "route": "/places/italy/ascoli-piceno",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-ancona",
+        "name": "Ancône",
+        "route": "/places/italy/ancona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-jesi",
+        "name": "Jesi",
+        "route": "/places/italy/jesi",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "it-marche",
+        "name": "Marches",
+        "route": "/places/italy/marche",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 83
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 141
+      },
+      {
+        "id": "it-palestrina",
+        "name": "Palestrina",
+        "route": "/places/italy/palestrina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "it-riccione",
+        "name": "Riccione",
+        "route": "/places/italy/riccione",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "sm-citta-di-san-marino",
+        "name": "Cité de Saint-Marin",
+        "route": "/places/san-marino/citta-di-san-marino",
+        "country_code": "SM",
+        "type": "city",
+        "distance_km": 160
+      }
+    ],
+    "it": [
+      {
+        "id": "it-ascoli-piceno",
+        "name": "Ascoli Piceno",
+        "route": "/places/italy/ascoli-piceno",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-ancona",
+        "name": "Ancona",
+        "route": "/places/italy/ancona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-jesi",
+        "name": "Jesi",
+        "route": "/places/italy/jesi",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "it-marche",
+        "name": "Marche",
+        "route": "/places/italy/marche",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 83
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 141
+      },
+      {
+        "id": "it-palestrina",
+        "name": "Palestrina",
+        "route": "/places/italy/palestrina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "it-riccione",
+        "name": "Riccione",
+        "route": "/places/italy/riccione",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "sm-citta-di-san-marino",
+        "name": "Città di San Marino",
+        "route": "/places/san-marino/citta-di-san-marino",
+        "country_code": "SM",
+        "type": "city",
+        "distance_km": 160
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-ascoli-piceno",
+        "name": "Ascoli Piceno",
+        "route": "/places/italy/ascoli-piceno",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-ancona",
+        "name": "Ancona",
+        "route": "/places/italy/ancona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-jesi",
+        "name": "Jesi",
+        "route": "/places/italy/jesi",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "it-marche",
+        "name": "De Marken",
+        "route": "/places/italy/marche",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 83
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 141
+      },
+      {
+        "id": "it-palestrina",
+        "name": "Palestrina",
+        "route": "/places/italy/palestrina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "it-riccione",
+        "name": "Riccione",
+        "route": "/places/italy/riccione",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "sm-citta-di-san-marino",
+        "name": "Città di San Marino",
+        "route": "/places/san-marino/citta-di-san-marino",
+        "country_code": "SM",
+        "type": "city",
+        "distance_km": 160
+      }
+    ]
+  }
+}
