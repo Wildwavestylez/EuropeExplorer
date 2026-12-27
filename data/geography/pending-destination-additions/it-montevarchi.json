@@ -1,0 +1,50 @@
+{
+  "id": "it-montevarchi",
+  "name": "Montevarchi",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/montevarchi",
+  "source_file": "seo-pages/places/italy/montevarchi.js",
+  "coordinates": {
+    "lat": 43.5256,
+    "lon": 11.5728
+  },
+  "parent_id": "it-toscana",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Montevarchi",
+    "de": "Montevarchi",
+    "en": "Montevarchi",
+    "es": "Montevarchi",
+    "fr": "Montevarchi",
+    "it": "Montevarchi",
+    "nl": "Montevarchi"
+  },
+  "aliases": [
+    "Montevarchi",
+    "Montevarchi, Tuscany",
+    "Montevarchi, Italy",
+    "Montevarchi, Valdarno"
+  ],
+  "sources": [
+    "https://www.visittuscany.com/en/towns-and-villages/montevarchi/",
+    "https://www.comune.montevarchi.ar.it/",
+    "https://www.museoilcassero.it/"
+  ],
+  "editorial_notes": "Montevarchi city landing page: historic Valdarno town, Piazza Varchi and collegiate church of San Lorenzo, Il Cassero contemporary sculpture museum in former medieval fortification, Paleontological Museum with Upper Valdarno fossil collection, local market and trade tradition, Arno valley landscape. Seven-locale SSR, localized canonical/hreflang, one localized name H1, title SEO, proper active Toscana parent, params.lang and actual request URL locale handler.",
+  "created_by": "Europe Explorer destination page workflow"
+}
