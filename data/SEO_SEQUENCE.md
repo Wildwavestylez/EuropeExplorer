@@ -2328,7 +2328,7 @@ První společně potvrzené destinace v pořadí výroby:
 2312. Novara – hlavní město provincie Novara, historické město s bazilikou San Gaudenzio, dómem a elegantním centrem — HOTOVO
 2313. Borgomanero – druhé největší město provincie Novara, obchodní a dopravní centrum poblíž jezer Maggiore a Orta — HOTOVO
 2314. Torino – hlavní město metropolitní oblasti Torino a regionu Piemonte, někdejší první hlavní město sjednocené Itálie s královskými paláci, muzei a architekturou — HOTOVO
-2315. Moncalieri – druhé největší město metropolitní oblasti Torino, historické město s savojským zámkem a polohou jižně od Turína
+2315. Moncalieri – druhé největší město metropolitní oblasti Torino, historické město s savojským zámkem a polohou jižně od Turína — HOTOVO
 2316. Verbania – hlavní město provincie Verbano-Cusio-Ossola, jezerní město na Lago Maggiore se zahradami, vilami a promenádami
 2317. Domodossola – druhé největší město provincie Verbano-Cusio-Ossola, historické alpské centrum a dopravní brána do údolí Ossola
 2318. Vercelli – hlavní město provincie Vercelli, historické město s románskými kostely a tradicí pěstování rýže
