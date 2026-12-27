@@ -2369,7 +2369,7 @@ První společně potvrzené destinace v pořadí výroby:
 2353. Treviso – hlavní město provincie Treviso, malebné město s kanály, freskami, hradbami a tradicí prosecca — HOTOVO
 2354. Conegliano – druhé největší město provincie Treviso, vinařské centrum Prosecco s historickým hradem a starým městem — HOTOVO
 2355. Venezia – hlavní město metropolitní oblasti Venezia a regionu Veneto, jedinečné město laguny s kanály, paláci a památkami UNESCO — HOTOVO
-2356. Chioggia – druhé významné město metropolitní oblasti Venezia, rybářské přístavní město s kanály a historickým centrem na jižním okraji laguny
+2356. Chioggia – druhé významné město metropolitní oblasti Venezia, rybářské přístavní město s kanály a historickým centrem na jižním okraji laguny — HOTOVO
 2357. Verona – hlavní město provincie Verona, město UNESCO s římskou arénou, historickými náměstími a romantickou tradicí Romea a Julie
 2358. Villafranca di Verona – druhé významné město provincie Verona, historické město s hradem Scaligerů a strategickou polohou západně od Verony
 2359. Vicenza – hlavní město provincie Vicenza, město Palladiovy architektury UNESCO, elegantních paláců a historického centra
