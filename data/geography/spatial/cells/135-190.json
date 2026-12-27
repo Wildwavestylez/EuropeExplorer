@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-verona",
+      "name": "Verona",
+      "route": "/places/italy/verona",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.4387,
+        "lon": 10.9935
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Verona",
+        "de": "Verona",
+        "en": "Verona",
+        "es": "Verona",
+        "fr": "Vérone",
+        "it": "Verona",
+        "nl": "Verona"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

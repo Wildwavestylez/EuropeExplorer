@@ -1,5 +1,5 @@
 {
-  "registry_version": 1692,
+  "registry_version": 1693,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90215,6 +90215,59 @@
         "https://commons.wikimedia.org/wiki/File:Chioggia_-_Canal_Vena.jpg"
       ],
       "editorial_notes": "Seven-language destination page for Chioggia's Canal Vena and Canal Lombardo, Ponte Vigo, fish market, Santa Maria Assunta cathedral, fishing port and Sottomarina beach."
+    },
+    {
+      "id": "it-verona",
+      "name": "Verona",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/verona",
+      "source_file": "seo-pages/places/italy/verona.js",
+      "coordinates": {
+        "lat": 45.4387,
+        "lon": 10.9935
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Verona",
+        "de": "Verona",
+        "en": "Verona",
+        "es": "Verona",
+        "fr": "Vérone",
+        "it": "Verona",
+        "nl": "Verona"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Verona%20Piazza%20Bra.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Verona_Piazza_Bra.JPG",
+        "author": "Angela Huster",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 3648,
+        "height": 2736
+      },
+      "sources": [
+        "https://www.visitverona.it/en",
+        "https://whc.unesco.org/en/list/797/",
+        "https://www.visitverona.it/en/poi/juliet-s-house-and-museum",
+        "https://commons.wikimedia.org/wiki/File:Verona_Piazza_Bra.JPG"
+      ],
+      "editorial_notes": "Seven-language Verona destination landing page focused on Roman Arena and Piazza Bra, UNESCO historic urban fabric, Piazza delle Erbe, Castelvecchio and Ponte Pietra; local history and Romeo/Juliet connection grounded in official tourism and UNESCO sources."
     }
   ],
   "version": 1589
