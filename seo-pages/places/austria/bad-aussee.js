@@ -9,7 +9,7 @@ const CENTER = { lat: '47.61124', lon: '13.78598', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Bad Aussee, historic centre of the Ausseerland: seven localized SSR variants and map deep link.
 const PHOTO = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bad_Aussee_-_Ortszentrum.JPG/960px-Bad_Aussee_-_Ortszentrum.JPG",
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Aussee_-_Ortszentrum.JPG?width=1600",
   "filePage": "https://commons.wikimedia.org/wiki/File:Bad_Aussee_-_Ortszentrum.JPG",
   "author": "C.Stadler/Bwag",
   "license": "CC BY-SA 4.0",
