@@ -35,6 +35,7 @@ test("Belvedere SSR landing page renders its researched story and photo credit i
 const eligible = registry.destinations.filter(destination =>
   destination.record_status === "active"
   && ["source_implemented", "published"].includes(destination.publication_status)
+  && destination.type !== "region"
   && destination.discovery_scope !== "local_cluster"
 );
 
