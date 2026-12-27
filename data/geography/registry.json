@@ -1,5 +1,5 @@
 {
-  "registry_version": 1641,
+  "registry_version": 1642,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -87552,6 +87552,58 @@
         "https://www.visitpiemonte.com/en/the-unesco-of-langhe-roero-and-monferrato"
       ],
       "editorial_notes": "Casale Monferrato lies in northern Monferrato near the Po and has been an important trading and cultural centre for centuries. Its historic core retains a medieval pattern of squares and streets, crowned by the Civic Tower and Sant’Evasio Cathedral, whose origins are Romanesque. The town is especially known for its synagogue, established in 1595 in the former Jewish quarter. Its interior features rich Baroque decoration, while the adjoining museum preserves valuable objects of Jewish art and religious tradition. A castle near the centre recalls Casale’s strategic role in Monferrato. The town is also associated with local food culture and Krumiri biscuits, whose story forms part of Piedmont’s confectionery heritage. Beyond the streets, vineyards, villages and wine cellars spread across a region whose cultural landscape is a UNESCO World Heritage site. Casale Monferrato offers a compact cultural visit with a distinctive historic character."
+    },
+    {
+      "id": "it-asti",
+      "name": "Asti",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/asti",
+      "source_file": "seo-pages/places/italy/asti.js",
+      "coordinates": {
+        "lat": 44.9009,
+        "lon": 8.2042
+      },
+      "parent_id": "it-piemonte",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Asti",
+        "de": "Asti",
+        "en": "Asti",
+        "es": "Asti",
+        "fr": "Asti",
+        "it": "Asti",
+        "nl": "Asti"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20Troyana%20%28Asti%29%2001.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Torre_Troyana_(Asti)_01.jpg",
+        "author": "Mongolo1984",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 6000
+      },
+      "sources": [
+        "https://www.italia.it/en/piedmont/asti",
+        "https://commons.wikimedia.org/wiki/File:Torre_Troyana_(Asti)_01.jpg",
+        "https://www.monumentivivi.it/wp-content/uploads/2021/03/SchedaASTI.pdf"
+      ],
+      "editorial_notes": "Asti lies along the historic Via Francigena and was one of Piedmont’s important medieval towns. Its old centre still recalls a time when towers expressed the power and status of local families; several survive, with Torre Troyana the most striking. This twelfth-century tower rises about 44 metres and is a symbol of the city. On Piazza San Secondo stands the collegiate church dedicated to Asti’s patron saint, whose Gothic architecture and brick façade form one of the town’s major landmarks. Nearby are Palazzo Alfieri, birthplace of playwright Vittorio Alfieri, and Palazzo Mazzetti, now a civic museum. Asti is also the heart of the Monferrato wine district, known for Barbera d’Asti and sparkling Asti Spumante. Its historic Palio and wine festivals connect local heritage with a lively contemporary city. Asti brings medieval architecture, cultural stories and rolling vineyard landscapes together."
     }
   ],
   "version": 1589

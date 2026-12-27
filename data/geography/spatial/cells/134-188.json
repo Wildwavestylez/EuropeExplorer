@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-asti",
+      "name": "Asti",
+      "route": "/places/italy/asti",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.9009,
+        "lon": 8.2042
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Asti",
+        "de": "Asti",
+        "en": "Asti",
+        "es": "Asti",
+        "fr": "Asti",
+        "it": "Asti",
+        "nl": "Asti"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
