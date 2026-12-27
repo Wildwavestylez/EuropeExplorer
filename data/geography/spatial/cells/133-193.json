@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-civitanova-marche",
+      "name": "Civitanova Marche",
+      "route": "/places/italy/civitanova-marche",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.3043,
+        "lon": 13.7204
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Civitanova Marche",
+        "de": "Civitanova Marche",
+        "en": "Civitanova Marche",
+        "es": "Civitanova Marche",
+        "fr": "Civitanova Marche",
+        "it": "Civitanova Marche",
+        "nl": "Civitanova Marche"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-fermo",
       "name": "Fermo",
       "route": "/places/italy/fermo",
