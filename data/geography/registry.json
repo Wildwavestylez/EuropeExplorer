@@ -1,5 +1,5 @@
 {
-  "registry_version": 1642,
+  "registry_version": 1643,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -87604,6 +87604,59 @@
         "https://www.monumentivivi.it/wp-content/uploads/2021/03/SchedaASTI.pdf"
       ],
       "editorial_notes": "Asti lies along the historic Via Francigena and was one of Piedmont’s important medieval towns. Its old centre still recalls a time when towers expressed the power and status of local families; several survive, with Torre Troyana the most striking. This twelfth-century tower rises about 44 metres and is a symbol of the city. On Piazza San Secondo stands the collegiate church dedicated to Asti’s patron saint, whose Gothic architecture and brick façade form one of the town’s major landmarks. Nearby are Palazzo Alfieri, birthplace of playwright Vittorio Alfieri, and Palazzo Mazzetti, now a civic museum. Asti is also the heart of the Monferrato wine district, known for Barbera d’Asti and sparkling Asti Spumante. Its historic Palio and wine festivals connect local heritage with a lively contemporary city. Asti brings medieval architecture, cultural stories and rolling vineyard landscapes together."
+    },
+    {
+      "id": "it-canelli",
+      "name": "Canelli",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/canelli",
+      "source_file": "seo-pages/places/italy/canelli.js",
+      "coordinates": {
+        "lat": 44.7219,
+        "lon": 8.2909
+      },
+      "parent_id": "it-piemonte",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Canelli",
+        "de": "Canelli",
+        "en": "Canelli",
+        "es": "Canelli",
+        "fr": "Canelli",
+        "it": "Canelli",
+        "nl": "Canelli"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Canelli-panorama.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Canelli-panorama.jpg",
+        "author": "Davide Papalini",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3264,
+        "height": 2448
+      },
+      "sources": [
+        "https://www.visitlmr.it/en/pois/cultural-heritage/the-underground-cathedrals-of-canelli",
+        "https://www.coppo.com/en/unesco-cathedrals/",
+        "https://www.visitlmr.it/en/itineraries/urban/city-to-discover/canelli-the-gateway-to-the-world",
+        "https://commons.wikimedia.org/wiki/File:Canelli-panorama.jpg"
+      ],
+      "editorial_notes": "Canelli lies in the rolling Monferrato between the Langhe and Asti and is known for Moscato and Metodo Classico sparkling wines. Its underground “cathedrals” are extensive tunnels carved into tufa, where steady temperature and humidity provide ideal conditions for wine ageing. The historic cellars of Bosca, Coppo, Contratto and Gancia have been part of the UNESCO World Heritage vineyard landscape of Langhe-Roero and Monferrato since 2014. Above the town stands Castello Gancia, while the old Villanuova quarter is climbed by the steep cobbled Stërnia, linking churches, narrow lanes and panoramic viewpoints. Canelli is also associated with Cesare Pavese’s literary image of a “gateway to the world”. A visit combines wine heritage, historic village architecture and a hilly landscape shaped by generations of growers."
     }
   ],
   "version": 1589
