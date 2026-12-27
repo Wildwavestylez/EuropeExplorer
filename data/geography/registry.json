@@ -1,5 +1,5 @@
 {
-  "registry_version": 1719,
+  "registry_version": 1720,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -91590,6 +91590,56 @@
         "https://commons.wikimedia.org/wiki/File:Arezzo_-_Piazza_Grande.jpg"
       ],
       "editorial_notes": "Arezzo city destination page. Verified story focuses on Etruscan and Roman Arretium roots, sloping trapezoidal Piazza Grande, Santa Maria della Pieve, Vasari's Logge, San Francesco fresco cycle by Piero della Francesca (Legend of the True Cross), Giorgio Vasari's house, Roman amphitheatre and Giostra del Saracino. Representative historic-centre coordinates 43.4633, 11.8796 zoom 16. Main image Piazza Grande by Luca Aless, Wikimedia Commons CC BY-SA 4.0, license/source page linked in page credit. Seven locale SSR page, locale canonical and hreflang, localized destination H1, title in document title, one editorial H2; handler reads URL lang and audit params.lang.",
+      "created_by": "Europe Explorer destination page workflow"
+    },
+    {
+      "id": "it-montevarchi",
+      "name": "Montevarchi",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/montevarchi",
+      "source_file": "seo-pages/places/italy/montevarchi.js",
+      "coordinates": {
+        "lat": 43.5256,
+        "lon": 11.5728
+      },
+      "parent_id": "it-toscana",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montevarchi",
+        "de": "Montevarchi",
+        "en": "Montevarchi",
+        "es": "Montevarchi",
+        "fr": "Montevarchi",
+        "it": "Montevarchi",
+        "nl": "Montevarchi"
+      },
+      "aliases": [
+        "Montevarchi",
+        "Montevarchi, Tuscany",
+        "Montevarchi, Italy",
+        "Montevarchi, Valdarno"
+      ],
+      "sources": [
+        "https://www.visittuscany.com/en/towns-and-villages/montevarchi/",
+        "https://www.comune.montevarchi.ar.it/",
+        "https://www.museoilcassero.it/"
+      ],
+      "editorial_notes": "Montevarchi city landing page: historic Valdarno town, Piazza Varchi and collegiate church of San Lorenzo, Il Cassero contemporary sculpture museum in former medieval fortification, Paleontological Museum with Upper Valdarno fossil collection, local market and trade tradition, Arno valley landscape. Seven-locale SSR, localized canonical/hreflang, one localized name H1, title SEO, proper active Toscana parent, params.lang and actual request URL locale handler.",
       "created_by": "Europe Explorer destination page workflow"
     }
   ],
