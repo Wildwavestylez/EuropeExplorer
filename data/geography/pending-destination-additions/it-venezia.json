@@ -1,0 +1,53 @@
+{
+  "id": "it-venezia",
+  "name": "Venezia",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/venezia",
+  "source_file": "seo-pages/places/italy/venezia.js",
+  "coordinates": {
+    "lat": 45.4372,
+    "lon": 12.3346
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Benátky",
+    "de": "Venedig",
+    "en": "Venice",
+    "es": "Venecia",
+    "fr": "Venise",
+    "it": "Venezia",
+    "nl": "Venetië"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand%20Canal-Venice.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Grand_Canal-Venice.jpg",
+    "author": "Yair Haklai",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 2560,
+    "height": 1920
+  },
+  "sources": [
+    "https://www.comune.venezia.it/",
+    "https://www.veneziaunica.it/",
+    "https://whc.unesco.org/en/list/394/",
+    "https://commons.wikimedia.org/wiki/File:Grand_Canal-Venice.jpg"
+  ],
+  "editorial_notes": "Seven-language destination page for Venice's St Mark's Square and Basilica, Doge's Palace, Grand Canal, Rialto Bridge, historic sestieri and the UNESCO-listed Venice and its lagoon."
+}
