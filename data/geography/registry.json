@@ -1,5 +1,5 @@
 {
-  "registry_version": 1697,
+  "registry_version": 1698,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90476,6 +90476,52 @@
         "https://www.comune.cesena.it/"
       ],
       "editorial_notes": "Cesena, città storica in Romagna, nota per la Biblioteca Malatestiana UNESCO Memory of the World, Rocca Malatestiana e centro storico."
+    },
+    {
+      "id": "it-ferrara",
+      "name": "Ferrara",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/ferrara",
+      "source_file": "seo-pages/places/italy/ferrara.js",
+      "coordinates": {
+        "lat": 44.8381,
+        "lon": 11.6198
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ferrara",
+        "de": "Ferrara",
+        "en": "Ferrara",
+        "es": "Ferrara",
+        "fr": "Ferrara",
+        "it": "Ferrara",
+        "nl": "Ferrara"
+      },
+      "aliases": [
+        "Ferrara",
+        "Ferrara, Italy",
+        "Ferrara, Emilia-Romagna"
+      ],
+      "sources": [
+        "https://www.comune.ferrara.it/"
+      ],
+      "editorial_notes": "Ferrara: Ferrara is a celebrated Renaissance city in Emilia-Romagna, shaped by the Este dynasty. Its monumental Castello Estense, broad streets, palaces and exceptionally preserved historic walls create a distinctive urban landscape. The city’s Renaissance character and urban planning earned it UNESCO World Heritage recognition, while its lively centre, museums and cycling culture make the heritage part of everyday life. Map centre 44.8381,11.6198, zoom 15. Editorial landing page in seven locales."
     }
   ],
   "version": 1589

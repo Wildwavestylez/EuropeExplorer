@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-ferrara",
+      "name": "Ferrara",
+      "route": "/places/italy/ferrara",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.8381,
+        "lon": 11.6198
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ferrara",
+        "de": "Ferrara",
+        "en": "Ferrara",
+        "es": "Ferrara",
+        "fr": "Ferrara",
+        "it": "Ferrara",
+        "nl": "Ferrara"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
