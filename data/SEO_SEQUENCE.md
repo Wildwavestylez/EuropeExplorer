@@ -2381,11 +2381,11 @@ První společně potvrzené destinace v pořadí výroby:
 2365. Cento – druhé největší město provincie Ferrara, historické centrum s uměleckou tradicí a karnevalem — HOTOVO
 2366. Forlì – hlavní město provincie Forlì-Cesena, historické město s náměstími, muzei a architekturou různých období — HOTOVO
 2367. Cesena – druhé největší město provincie Forlì-Cesena, známé knihovnou Malatestiana UNESCO, pevností a historickým centrem — HOTOVO
-2368. Modena – hlavní město provincie Modena, město UNESCO s dómem, románskou věží Ghirlandina a tradicí balzamikového octa i automobilů
-2369. Carpi – druhé největší město provincie Modena, renesanční náměstí, palác Pio a historické centrum
-2370. Parma – hlavní město provincie Parma, kulturní město s dómem, baptisteriem, operou a proslulou gastronomií
-2371. Fidenza – druhé největší město provincie Parma, historické centrum s románským dómem a obchodním zázemím
-2372. Piacenza – hlavní město provincie Piacenza, historické město na Pádu s paláci, náměstími a románskými památkami
+2368. Modena – hlavní město provincie Modena, město UNESCO s dómem, románskou věží Ghirlandina a tradicí balzamikového octa i automobilů — HOTOVO
+2369. Carpi – druhé největší město provincie Modena, renesanční náměstí, palác Pio a historické centrum — HOTOVO
+2370. Parma – hlavní město provincie Parma, kulturní město s dómem, baptisteriem, operou a proslulou gastronomií — HOTOVO
+2371. Fidenza – druhé největší město provincie Parma, historické centrum s románským dómem a obchodním zázemím — HOTOVO
+2372. Piacenza – hlavní město provincie Piacenza, historické město na Pádu s paláci, náměstími a románskými památkami — HOTOVO
 2373. Fiorenzuola d’Arda – druhé největší město provincie Piacenza, historické centrum v údolí řeky Arda a dopravní uzel
 2374. Ravenna – hlavní město provincie Ravenna, město UNESCO s raně křesťanskými mozaikami, bazilikami a historickým dědictvím
 2375. Faenza – druhé největší město provincie Ravenna, proslulé keramickou tradicí, muzeem keramiky a historickým centrem
