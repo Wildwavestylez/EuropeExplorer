@@ -1,0 +1,40 @@
+{
+  "cell_id": "134-192",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "it-cesena",
+      "name": "Cesena",
+      "localized_names": {
+        "cs": "Cesena",
+        "de": "Cesena",
+        "en": "Cesena",
+        "es": "Cesena",
+        "fr": "Cesena",
+        "it": "Cesena",
+        "nl": "Cesena"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.1391,
+        "lon": 12.2431
+      },
+      "route": "/places/italy/cesena",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "registry_version": 1696,
+  "registry_version": 1697,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90430,6 +90430,52 @@
         "https://www.comune.cento.it/"
       ],
       "editorial_notes": "Cento: Cento is a historic town in the province of Ferrara, known for its artistic tradition and lively carnival. The centre’s porticoes, civic buildings and churches reflect the town’s long commercial and cultural history. Cento is associated with the painter Giovanni Francesco Barbieri, known as Guercino, whose legacy is celebrated in local collections and cultural life. Its annual carnival adds a colourful contemporary tradition to the historic streets. Map centre 44.7272,11.2901, zoom 15. Editorial landing page in seven locales."
+    },
+    {
+      "id": "it-cesena",
+      "name": "Cesena",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/cesena",
+      "source_file": "seo-pages/places/italy/cesena.js",
+      "coordinates": {
+        "lat": 44.1391,
+        "lon": 12.2431
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cesena",
+        "de": "Cesena",
+        "en": "Cesena",
+        "es": "Cesena",
+        "fr": "Cesena",
+        "it": "Cesena",
+        "nl": "Cesena"
+      },
+      "aliases": [
+        "Cesena",
+        "Cesena, Italy",
+        "Cesena, Emilia-Romagna"
+      ],
+      "sources": [
+        "https://www.comune.cesena.it/"
+      ],
+      "editorial_notes": "Cesena, città storica in Romagna, nota per la Biblioteca Malatestiana UNESCO Memory of the World, Rocca Malatestiana e centro storico."
     }
   ],
   "version": 1589
