@@ -2411,7 +2411,7 @@ První společně potvrzené destinace v pořadí výroby:
 2395. Pistoia – hlavní město provincie Pistoia, středověké město s dómem, baptisteriem, historickými náměstími a uměleckým dědictvím — HOTOVO
 2396. Quarrata – druhé největší město provincie Pistoia, centrum nábytkářství a designu s historickými památkami a vilou La Magia UNESCO — HOTOVO
 2397. Montemurlo – druhé největší město provincie Prato, průmyslové a obytné centrum s historickým hradem, textilem a výhledy na toskánskou krajinu — HOTOVO
-2398. Siena – hlavní město provincie Siena, středověké město UNESCO s Piazza del Campo, dómem, paláci a tradicí slavného dostihu Palio
+2398. Siena – hlavní město provincie Siena, středověké město UNESCO s Piazza del Campo, dómem, paláci a tradicí slavného dostihu Palio — HOTOVO
 2399. Poggibonsi – druhé největší město provincie Siena, historické a obchodní centrum Val d’Elsa s pevností, archeologickým parkem a vinařským zázemím
 2400. San Marino – přehled samostatného evropského mikrostátu San Marino, horské republiky obklopené Itálií s historickým dědictvím, středověkými věžemi, pevnostmi a panoramaty Apenin
 2401. Città di San Marino – hlavní město republiky San Marino, historické opevněné město na hoře Monte Titano s věžemi Guaita, Cesta a Montale, náměstími a památkami UNESCO
