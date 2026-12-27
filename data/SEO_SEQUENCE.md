@@ -2386,11 +2386,11 @@ První společně potvrzené destinace v pořadí výroby:
 2370. Parma – hlavní město provincie Parma, kulturní město s dómem, baptisteriem, operou a proslulou gastronomií — HOTOVO
 2371. Fidenza – druhé největší město provincie Parma, historické centrum s románským dómem a obchodním zázemím — HOTOVO
 2372. Piacenza – hlavní město provincie Piacenza, historické město na Pádu s paláci, náměstími a románskými památkami — HOTOVO
-2373. Fiorenzuola d’Arda – druhé největší město provincie Piacenza, historické centrum v údolí řeky Arda a dopravní uzel
-2374. Ravenna – hlavní město provincie Ravenna, město UNESCO s raně křesťanskými mozaikami, bazilikami a historickým dědictvím
-2375. Faenza – druhé největší město provincie Ravenna, proslulé keramickou tradicí, muzeem keramiky a historickým centrem
-2376. Reggio Emilia – hlavní město provincie Reggio Emilia, historické město s náměstími, bazilikami a kulturní tradicí
-2377. Scandiano – druhé největší město provincie Reggio Emilia, historické město s pevností Rocca dei Boiardo a vinařským zázemím
+2373. Fiorenzuola d’Arda – druhé největší město provincie Piacenza, historické centrum v údolí řeky Arda a dopravní uzel — HOTOVO
+2374. Ravenna – hlavní město provincie Ravenna, město UNESCO s raně křesťanskými mozaikami, bazilikami a historickým dědictvím — HOTOVO
+2375. Faenza – druhé největší město provincie Ravenna, proslulé keramickou tradicí, muzeem keramiky a historickým centrem — HOTOVO
+2376. Reggio Emilia – hlavní město provincie Reggio Emilia, historické město s náměstími, bazilikami a kulturní tradicí — HOTOVO
+2377. Scandiano – druhé největší město provincie Reggio Emilia, historické město s pevností Rocca dei Boiardo a vinařským zázemím — HOTOVO
 2378. Rimini – hlavní město provincie Rimini, známé přímořské letovisko s dlouhými plážemi, římskými památkami a živou promenádou
 2379. Riccione – druhé největší město provincie Rimini, oblíbené letovisko s plážemi, nákupními ulicemi a zábavními atrakcemi
 2380. Toscana – regionální přehled Toskánska, středoitalského regionu s renesanční Florencií, středověkými městy, zvlněnou krajinou, vinicemi, pobřežím a ostrovy toskánského souostroví
