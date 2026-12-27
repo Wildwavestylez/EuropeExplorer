@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-trieste",
+      "name": "Trieste",
+      "route": "/places/italy/trieste",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.6501,
+        "lon": 13.7684
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Terst",
+        "de": "Triest",
+        "en": "Trieste",
+        "es": "Trieste",
+        "fr": "Trieste",
+        "it": "Trieste",
+        "nl": "Triest"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

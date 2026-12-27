@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-trieste",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Furlansko-Julské Benátsko",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 64
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Dreiländereck",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental a Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 98
+      }
+    ],
+    "de": [
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friaul-Julisch Venetien",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 64
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Dreiländereck",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental und Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 98
+      }
+    ],
+    "en": [
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 64
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Three-Country Point",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental and the Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 98
+      }
+    ],
+    "es": [
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venecia Julia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 64
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Punto de las Tres Fronteras",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental y Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 98
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Frioul-Vénétie Julienne",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 64
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Point des Trois Frontières",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental et Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 98
+      }
+    ],
+    "it": [
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 64
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Punto dei Tre Confini",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental e Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 98
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Julisch Venetië",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 64
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Drielandenpunt",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 97
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental en het Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 98
+      }
+    ]
+  }
+}

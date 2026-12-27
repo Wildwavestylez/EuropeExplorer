@@ -1,5 +1,5 @@
 {
-  "registry_version": 1679,
+  "registry_version": 1680,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -89542,6 +89542,58 @@
         "https://www.isontinoinmovimento.it/"
       ],
       "editorial_notes": "Seven-language landing page on Monfalcone's Rocca fortress, Adriatic port and shipbuilding, historic centre, Isonzo mouth wetlands and coastal reserves."
+    },
+    {
+      "id": "it-trieste",
+      "name": "Trieste",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/trieste",
+      "source_file": "seo-pages/places/italy/trieste.js",
+      "coordinates": {
+        "lat": 45.6501,
+        "lon": 13.7684
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Terst",
+        "de": "Triest",
+        "en": "Trieste",
+        "es": "Trieste",
+        "fr": "Trieste",
+        "it": "Trieste",
+        "nl": "Triest"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trieste%20-%20Piazza%20Unit%C3%A0%20d%27Italia%20%2838700446721%29.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Trieste_-_Piazza_Unit%C3%A0_d%27Italia_(38700446721).jpg",
+        "author": "Fred Romero",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1600,
+        "height": 1067
+      },
+      "sources": [
+        "https://www.turismofvg.it/en/trieste",
+        "https://www.italia.it/en/friuli-venezia-giulia/trieste",
+        "https://www.comune.trieste.it/"
+      ],
+      "editorial_notes": "Seven-language destination page for Trieste's seafront Piazza Unità d'Italia, Molo Audace, free-port history, Grand Canal, literary cafés and Miramare Castle."
     }
   ],
   "version": 1589
