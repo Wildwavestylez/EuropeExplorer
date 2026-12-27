@@ -202,7 +202,7 @@ function validateHtml(html, destination, lang, route) {
     } else {
       errors.push('Local Nearest 8 shard missing; local relation regeneration required: ' + destination.id)
     }
-  } else if (destination.discovery_scope === 'global' || !destination.discovery_scope) {
+  } else if (destination.type !== 'region' && (destination.discovery_scope === 'global' || !destination.discovery_scope)) {
     // Local-cluster pages intentionally render their local discovery cards only;
     // don't require the global nearest-eight section for their unrelated shard.
     const relationFile = path.join(RELATIONS, destination.id + '.json')
