@@ -2417,7 +2417,7 @@ První společně potvrzené destinace v pořadí výroby:
 2401. Città di San Marino – hlavní město republiky San Marino, historické opevněné město na hoře Monte Titano s věžemi Guaita, Cesta a Montale, náměstími a památkami UNESCO — HOTOVO
 2402. Marche – regionální přehled středoitalského regionu Marken, s jadranským pobřežím, Apeninami, renesančními městy, historickými vesnicemi a kulturním dědictvím — HOTOVO
 2403. Ancona – hlavní město regionu Marche a provincie Ancona, přístavní město s katedrálou San Ciriaco, historickým centrem a výhledy na Jadran — HOTOVO
-2404. Jesi – druhé významné město provincie Ancona, historické opevněné centrum s paláci, divadly a vinařskou tradicí Verdicchio
+2404. Jesi – druhé významné město provincie Ancona, historické opevněné centrum s paláci, divadly a vinařskou tradicí Verdicchio — HOTOVO
 2405. Ascoli Piceno – hlavní město provincie Ascoli Piceno, město travertinových náměstí, středověkých věží a architektury kolem Piazza del Popolo
 2406. San Benedetto del Tronto – druhé největší město provincie Ascoli Piceno, živé jadranské letovisko s rybářským přístavem, palmami a dlouhou promenádou
 2407. Fermo – hlavní město provincie Fermo, historické město na kopci s katedrálou, římskou cisternou a panoramaty pobřeží
