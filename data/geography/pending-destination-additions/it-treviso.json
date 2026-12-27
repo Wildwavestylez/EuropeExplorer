@@ -1,0 +1,52 @@
+{
+  "id": "it-treviso",
+  "name": "Treviso",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/treviso",
+  "source_file": "seo-pages/places/italy/treviso.js",
+  "coordinates": {
+    "lat": 45.6669,
+    "lon": 12.243
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Treviso",
+    "de": "Treviso",
+    "en": "Treviso",
+    "es": "Treviso",
+    "fr": "Trévise",
+    "it": "Treviso",
+    "nl": "Treviso"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/TrevisoPiazzaSignori.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:TrevisoPiazzaSignori.jpg",
+    "author": "Maddalena Addeo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1600,
+    "height": 1067
+  },
+  "sources": [
+    "https://www.comune.treviso.it/",
+    "https://www.visittreviso.it/",
+    "https://commons.wikimedia.org/wiki/File:TrevisoPiazzaSignori.jpg"
+  ],
+  "editorial_notes": "Seven-language destination page for Treviso's Piazza dei Signori, Palazzo dei Trecento, historic canals and Sile waterways, cathedral art, Venetian-era walls and nearby Prosecco landscape."
+}
