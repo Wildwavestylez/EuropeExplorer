@@ -1,0 +1,52 @@
+{
+  "id": "it-chioggia",
+  "name": "Chioggia",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/chioggia",
+  "source_file": "seo-pages/places/italy/chioggia.js",
+  "coordinates": {
+    "lat": 45.2213,
+    "lon": 12.2804
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Chioggia",
+    "de": "Chioggia",
+    "en": "Chioggia",
+    "es": "Chioggia",
+    "fr": "Chioggia",
+    "it": "Chioggia",
+    "nl": "Chioggia"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chioggia%20-%20Canal%20Vena.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Chioggia_-_Canal_Vena.jpg",
+    "author": "Miha Peče",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 3840,
+    "height": 2160
+  },
+  "sources": [
+    "https://www.comune.chioggia.ve.it/",
+    "https://www.chioggia.org/",
+    "https://commons.wikimedia.org/wiki/File:Chioggia_-_Canal_Vena.jpg"
+  ],
+  "editorial_notes": "Seven-language destination page for Chioggia's Canal Vena and Canal Lombardo, Ponte Vigo, fish market, Santa Maria Assunta cathedral, fishing port and Sottomarina beach."
+}
