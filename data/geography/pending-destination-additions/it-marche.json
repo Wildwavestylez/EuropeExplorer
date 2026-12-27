@@ -1,0 +1,62 @@
+{
+  "id": "it-marche",
+  "name": "Marche",
+  "country_code": "IT",
+  "type": "region",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/marche",
+  "source_file": "seo-pages/places/italy/marche.js",
+  "coordinates": {
+    "lat": 43.5,
+    "lon": 13.2
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Marche",
+    "de": "Marken",
+    "en": "Marche",
+    "es": "Marcas",
+    "fr": "Marches",
+    "it": "Marche",
+    "nl": "De Marken"
+  },
+  "aliases": [
+    "Marche",
+    "Le Marche",
+    "Le Marche region",
+    "Marken",
+    "Marches",
+    "Marcas",
+    "Marche, Italy"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape%20in%20Marche%2C%20Italy.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Landscape_in_Marche,_Italy.jpg",
+    "author": "Julian Lupyan",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "width": 4776,
+    "height": 6958
+  },
+  "sources": [
+    "https://www.regione.marche.it/",
+    "https://www.italia.it/en/marche",
+    "https://whc.unesco.org/en/list/828/",
+    "https://commons.wikimedia.org/wiki/File:Landscape_in_Marche,_Italy.jpg"
+  ],
+  "editorial_notes": "Regionální landing page pro Marche (Marky), středovýchodní Itálii mezi Jaderským mořem a Apeninami; nejde o město. Typ region, route /places/italy/marche, ID it-marche, country IT, regionální střed 43.5,13.2 zoom 7. Hlavní město Ancona a přístav u Monte Conero; Urbino renesanční UNESCO centrum od 1998; jeskyně Frasassi, Sibillini, opevněné historické vesnice, kopcovitá zemědělská krajina a Adriatické pláže. Seven-language region page with AdminArea schema, Italy breadcrumb, one H1 and one H2, SSR SEO canonical/hreflang, map deep link, mobile-first CTA, image CC0 attribution, Europe-wide discovery."
+}
