@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
 
 const SITE="https://europe-explorer.org",SLUG="/places/italy/perugia",ID="it-perugia",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"43.1121",lon:"12.3888",zoom:"16"};
 const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Perugia%2C_2009_-_Fontana_Maggiore.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Perugia,_2009_-_Fontana_Maggiore.jpg","author":"Daniele Costantini","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":3072,"height":2048};
-const N={cs:"Macerata",de:"Macerata",en:"Macerata",es:"Macerata",fr:"Macerata",it:"Macerata",nl:"Macerata"};
+const N={cs:"Perugia",de:"Perugia",en:"Perugia",es:"Perugia",fr:"Pérouse",it:"Perugia",nl:"Perugia"};
 const COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"};
 const REGION={cs:"Umbrie",de:"Umbrien",en:"Umbria",es:"Umbría",fr:"Ombrie",it:"Umbria",nl:"Umbrië"};
 const T={
