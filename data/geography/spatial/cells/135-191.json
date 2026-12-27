@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-albignasego",
+      "name": "Albignasego",
+      "route": "/places/italy/albignasego",
+      "country_code": "IT",
+      "type": "municipality",
+      "coordinates": {
+        "lat": 45.3492,
+        "lon": 11.8648
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Albignasego",
+        "de": "Albignasego",
+        "en": "Albignasego",
+        "es": "Albignasego",
+        "fr": "Albignasego",
+        "it": "Albignasego",
+        "nl": "Albignasego"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-padova",
       "name": "Padova",
       "route": "/places/italy/padova",
