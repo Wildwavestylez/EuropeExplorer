@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-pesaro",
+      "name": "Pesaro",
+      "route": "/places/italy/pesaro",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.9097,
+        "lon": 12.9129
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pesaro",
+        "de": "Pesaro",
+        "en": "Pesaro",
+        "es": "Pesaro",
+        "fr": "Pesaro",
+        "it": "Pesaro",
+        "nl": "Pesaro"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-riccione",
       "name": "Riccione",
       "route": "/places/italy/riccione",

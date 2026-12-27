@@ -1,5 +1,5 @@
 {
-  "registry_version": 1745,
+  "registry_version": 1746,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -92970,6 +92970,67 @@
         "https://commons.wikimedia.org/wiki/File:Porto_Civitanova_Marche.jpg"
       ],
       "editorial_notes": "Civitanova Marche is a distinct coastal city in the Province of Macerata, Marche, Italy, with a split coastal/hill identity: Porto Civitanova by the Adriatic and Civitanova Alta about six kilometres inland. Route /places/italy/civitanova-marche, stable ID it-civitanova-marche, city-center coordinates 43.3043,13.7204, parent it-marche. Story covers Roman Cluana near the Chienti mouth, Cluentensis Vicus on the hill, medieval walls in Civitanova Alta, fishing and marina harbour, beaches and promenade, Piazza XX Settembre (historical core dating back to 15th c.), 46m lighthouse in Cristo Re church tower, Annibal Caro Theatre, Moretti Municipal Art Gallery, Liberty-style Villa Conti, and Fiera del Mare. Seven-language SSR page with localized SEO, H1 identity, single editorial H2, City schema, breadcrumbs, map deep link, mobile-first CTA and Wikimedia Commons port photo credited Claudia profeta under CC BY-SA 4.0."
+    },
+    {
+      "id": "it-pesaro",
+      "name": "Pesaro",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/pesaro",
+      "source_file": "seo-pages/places/italy/pesaro.js",
+      "coordinates": {
+        "lat": 43.9097,
+        "lon": 12.9129
+      },
+      "parent_id": "it-marche",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pesaro",
+        "de": "Pesaro",
+        "en": "Pesaro",
+        "es": "Pesaro",
+        "fr": "Pesaro",
+        "it": "Pesaro",
+        "nl": "Pesaro"
+      },
+      "aliases": [
+        "Pesaro",
+        "Pesaro Italy",
+        "Pesaro Marche",
+        "Pisaurum"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Piazza_del_Popolo%2C_Pesaro_-_Prefettura.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo,_Pesaro_-_Prefettura.jpg",
+        "author": "Giacomo Alessandroni",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 3000
+      },
+      "sources": [
+        "https://www.comune.pesaro.pu.it/cultura/da-vedere/luoghi-da-vedere/altro-da-vedere/altri-luoghi/piazza-del-popolo/",
+        "https://www.comune.pesaro.pu.it/cultura/da-vedere/luoghi-da-vedere/edifici-storici-e-monumenti/edifici/palazzo-ducale/",
+        "https://www.comune.pesaro.pu.it/turismo/da-vedere-in-citta/",
+        "https://www.italia.it/en/italy/things-to-do/pesaro-italian-capital-of-culture",
+        "https://www.rossinioperafestival.it/en/places/piazza-del-popolo/",
+        "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo,_Pesaro_-_Prefettura.jpg"
+      ],
+      "editorial_notes": "Pesaro city landing page in Marche, provincial co-capital of Pesaro e Urbino, Adriatic city with Roman roots, Renaissance civic core and Rossini music identity. Route /places/italy/pesaro, stable ID it-pesaro, center coordinates 43.9097,12.9129, parent it-marche. Story covers Roman Pisaurum founded 184 BC and its cardo/decumanus forum at Piazza del Popolo; Palazzo Ducale started by Alessandro Sforza and expanded by Della Rovere; Rossini birthplace in 1792, annual Rossini Opera Festival and UNESCO Creative City of Music since 2017; Rocca Costanza, Bellini art/museums, Sfera Grande on waterfront, seven kilometres of sandy beach and Monte San Bartolo. Seven-language SSR page with localized SEO, one H1 destination identity and one editorial H2, City schema, breadcrumbs, map deep link, mobile-first CTA and licensed Wikimedia photo of Piazza del Popolo by Giacomo Alessandroni CC BY-SA 4.0."
     }
   ],
   "version": 1589
