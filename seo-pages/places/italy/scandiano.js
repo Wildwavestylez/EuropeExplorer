@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/scandiano',ID='it-scandiano',CENTER={lat:'44.5982',lon:'10.6914',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Scandiano_-_Rocca_dei_Boiardo.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Scandiano_-_Rocca_dei_Boiardo.jpg","author":"Sailko","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":1280,"height":853}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/La_Rocca_di_Scandiano.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:La_Rocca_di_Scandiano.jpg","author":"PhotoVim","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":1280,"height":856}
 const COUNTRY={cs:'Itálie',de:'Italien',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const T={
@@ -13,7 +13,7 @@ const T={
     "support": "Na mapě najděte Rocca dei Boiardo, historické centrum a kostel Santa Maria.",
     "cta": "Prozkoumat Scandiano na mapě",
     "storyTitle": "Pevnost Boiardů a město renesančního básníka",
-    "story": "Scandiano se rozvíjelo kolem Rocca dei Boiardo, pevnosti spojené s rodem Boiardů a básníkem Matteem Mariou Boiardem, autorem renesančního eposu Orlando innamorato. Její nádvoří, věže a historické místnosti připomínají šlechtické i kulturní dějiny oblasti. Město leží na úpatí Apenin v krajině zemědělství a vinařství; kompaktní centrum si uchovává tradiční ulice a kostely. Scandiano nabízí spojení hradu, literární historie a regionálního života nedaleko Reggio Emilia.",
+    "story": "Scandiano se rozvíjelo kolem Rocca dei Boiardo, pevnosti spojené s rodem Boiardů a básníkem Matteem Mariou Boiardem, autorem renesančního eposu Orlando innamorato. Její nádvoří, věže a historické místnosti připomínají šlechtické i kulturní dějiny oblasti. Město leží na úpatí Apenin v krajině zemědělství a vinařství; kompaktní centrum si uchovává tradiční ulice a kostely. Scandiano nabízí spojení hradu, literární historie a regionálního života nedaleko Reggio Emilia. Rocca je v současnosti uzavřena kvůli restaurátorským pracím; její interiéry a architektonické vrstvy však zůstávají významným svědectvím dějin města.",
     "factLabel": "Věděli jste?",
     "fact": "Rocca dei Boiardo je spojena s Matteem Mariou Boiardem, jehož Orlando innamorato patří k významným dílům italské renesanční literatury.",
     "imageAlt": "Rocca dei Boiardo, historická pevnost ve Scandianu",
@@ -28,7 +28,7 @@ const T={
     "support": "Finden Sie auf der Karte die Rocca dei Boiardo, die Altstadt und die Kirche Santa Maria.",
     "cta": "Scandiano auf der Karte entdecken",
     "storyTitle": "Die Boiardo-Festung und die Stadt des Renaissance-Dichters",
-    "story": "Scandiano entwickelte sich rund um die Rocca dei Boiardo, die mit der Familie Boiardo und dem Renaissance-Dichter Matteo Maria Boiardo, Autor von Orlando innamorato, verbunden ist. Höfe, Türme und historische Räume erzählen von der adeligen und kulturellen Geschichte der Gegend. Am Apenninrand in einer landwirtschaftlich und vom Weinbau geprägten Landschaft bewahrt der kompakte Ortskern traditionelle Straßen und Kirchen. Scandiano verbindet Burg, Literaturgeschichte und regionales Leben unweit von Reggio Emilia.",
+    "story": "Scandiano entwickelte sich rund um die Rocca dei Boiardo, die mit der Familie Boiardo und dem Renaissance-Dichter Matteo Maria Boiardo, Autor von Orlando innamorato, verbunden ist. Höfe, Türme und historische Räume erzählen von der adeligen und kulturellen Geschichte der Gegend. Am Apenninrand in einer landwirtschaftlich und vom Weinbau geprägten Landschaft bewahrt der kompakte Ortskern traditionelle Straßen und Kirchen. Scandiano verbindet Burg, Literaturgeschichte und regionales Leben unweit von Reggio Emilia. Die Rocca ist derzeit wegen Restaurierungsarbeiten geschlossen; ihre Räume und Architekturphasen bleiben ein wichtiges Zeugnis der Stadtgeschichte.",
     "factLabel": "Schon gewusst?",
     "fact": "Die Rocca dei Boiardo ist mit Matteo Maria Boiardo verbunden, dessen Orlando innamorato zu den bedeutenden Werken der italienischen Renaissance gehört.",
     "imageAlt": "Rocca dei Boiardo, historische Festung in Scandiano",
@@ -43,7 +43,7 @@ const T={
     "support": "Find the Rocca dei Boiardo, historic centre and Santa Maria church on the map.",
     "cta": "Explore Scandiano on the map",
     "storyTitle": "The Boiardo fortress and the Renaissance poet’s town",
-    "story": "Scandiano grew around the Rocca dei Boiardo, linked to the Boiardo family and Renaissance poet Matteo Maria Boiardo, author of Orlando innamorato. Its courtyards, towers and historic rooms evoke the area’s noble and cultural past. Set at the Apennine foothills in a landscape shaped by farming and wine production, the town retains a compact centre with traditional streets and churches. Scandiano brings together a castle, literary history and regional life near Reggio Emilia.",
+    "story": "Scandiano grew around the Rocca dei Boiardo, linked to the Boiardo family and Renaissance poet Matteo Maria Boiardo, author of Orlando innamorato. Its courtyards, towers and historic rooms evoke the area’s noble and cultural past. Set at the Apennine foothills in a landscape shaped by farming and wine production, the town retains a compact centre with traditional streets and churches. Scandiano brings together a castle, literary history and regional life near Reggio Emilia. The Rocca is currently closed for restoration, but its architecture and historic layers remain a significant record of the town’s past.",
     "factLabel": "Did you know?",
     "fact": "The Rocca dei Boiardo is associated with Matteo Maria Boiardo, whose Orlando innamorato is a landmark of Italian Renaissance literature.",
     "imageAlt": "Rocca dei Boiardo, historic fortress in Scandiano",
@@ -58,7 +58,7 @@ const T={
     "support": "Localiza en el mapa la Rocca dei Boiardo, el centro histórico y la iglesia de Santa Maria.",
     "cta": "Explorar Scandiano en el mapa",
     "storyTitle": "La fortaleza de los Boiardo y la ciudad del poeta",
-    "story": "Scandiano creció alrededor de la Rocca dei Boiardo, vinculada a la familia Boiardo y al poeta renacentista Matteo Maria Boiardo, autor de Orlando innamorato. Sus patios, torres y salas históricas evocan el pasado nobiliario y cultural de la zona. Al pie de los Apeninos, en un paisaje agrícola y vitícola, la ciudad conserva un centro compacto con calles tradicionales e iglesias. Scandiano reúne castillo, historia literaria y vida regional cerca de Reggio Emilia.",
+    "story": "Scandiano creció alrededor de la Rocca dei Boiardo, vinculada a la familia Boiardo y al poeta renacentista Matteo Maria Boiardo, autor de Orlando innamorato. Sus patios, torres y salas históricas evocan el pasado nobiliario y cultural de la zona. Al pie de los Apeninos, en un paisaje agrícola y vitícola, la ciudad conserva un centro compacto con calles tradicionales e iglesias. Scandiano reúne castillo, historia literaria y vida regional cerca de Reggio Emilia. La Rocca está actualmente cerrada por restauración, aunque sus espacios y fases arquitectónicas siguen siendo un importante testimonio de la historia local.",
     "factLabel": "¿Sabías que…?",
     "fact": "La Rocca dei Boiardo está ligada a Matteo Maria Boiardo, cuyo Orlando innamorato es una obra destacada de la literatura renacentista italiana.",
     "imageAlt": "Rocca dei Boiardo, fortaleza histórica de Scandiano",
@@ -73,7 +73,7 @@ const T={
     "support": "Repérez sur la carte la Rocca dei Boiardo, le centre historique et l’église Santa Maria.",
     "cta": "Explorer Scandiano sur la carte",
     "storyTitle": "La forteresse des Boiardo et la ville du poète",
-    "story": "Scandiano s’est développée autour de la Rocca dei Boiardo, liée à la famille Boiardo et au poète de la Renaissance Matteo Maria Boiardo, auteur d’Orlando innamorato. Ses cours, tours et salles historiques évoquent l’histoire seigneuriale et culturelle du territoire. Au pied des Apennins, dans un paysage agricole et viticole, la ville conserve un centre compact aux rues traditionnelles et aux églises. Scandiano réunit château, histoire littéraire et vie régionale près de Reggio Emilia.",
+    "story": "Scandiano s’est développée autour de la Rocca dei Boiardo, liée à la famille Boiardo et au poète de la Renaissance Matteo Maria Boiardo, auteur d’Orlando innamorato. Ses cours, tours et salles historiques évoquent l’histoire seigneuriale et culturelle du territoire. Au pied des Apennins, dans un paysage agricole et viticole, la ville conserve un centre compact aux rues traditionnelles et aux églises. Scandiano réunit château, histoire littéraire et vie régionale près de Reggio Emilia. La Rocca est actuellement fermée pour restauration, mais ses espaces et ses phases architecturales restent un témoignage important de l’histoire locale.",
     "factLabel": "Le saviez-vous ?",
     "fact": "La Rocca dei Boiardo est liée à Matteo Maria Boiardo, dont Orlando innamorato est une œuvre majeure de la littérature italienne de la Renaissance.",
     "imageAlt": "Rocca dei Boiardo, forteresse historique de Scandiano",
@@ -88,7 +88,7 @@ const T={
     "support": "Sulla mappa trova la Rocca dei Boiardo, il centro storico e la chiesa di Santa Maria.",
     "cta": "Esplora Scandiano sulla mappa",
     "storyTitle": "La rocca dei Boiardo e la città del poeta",
-    "story": "Scandiano si è sviluppata attorno alla Rocca dei Boiardo, legata alla famiglia Boiardo e al poeta rinascimentale Matteo Maria Boiardo, autore dell’Orlando innamorato. Cortili, torri e sale storiche raccontano il passato nobiliare e culturale del territorio. Ai piedi dell’Appennino, in un paesaggio agricolo e viticolo, il paese conserva un centro compatto con strade tradizionali e chiese. Scandiano unisce castello, storia letteraria e vita regionale vicino a Reggio Emilia.",
+    "story": "Scandiano si è sviluppata attorno alla Rocca dei Boiardo, legata alla famiglia Boiardo e al poeta rinascimentale Matteo Maria Boiardo, autore dell’Orlando innamorato. Cortili, torri e sale storiche raccontano il passato nobiliare e culturale del territorio. Ai piedi dell’Appennino, in un paesaggio agricolo e viticolo, il paese conserva un centro compatto con strade tradizionali e chiese. Scandiano unisce castello, storia letteraria e vita regionale vicino a Reggio Emilia. La Rocca è attualmente chiusa per restauri, ma i suoi ambienti e le stratificazioni architettoniche restano una testimonianza importante della storia locale.",
     "factLabel": "Lo sapevi?",
     "fact": "La Rocca dei Boiardo è legata a Matteo Maria Boiardo, il cui Orlando innamorato è un’opera importante della letteratura rinascimentale italiana.",
     "imageAlt": "Rocca dei Boiardo, rocca storica di Scandiano",
@@ -103,7 +103,7 @@ const T={
     "support": "Vind op de kaart de Rocca dei Boiardo, het historische centrum en de kerk Santa Maria.",
     "cta": "Ontdek Scandiano op de kaart",
     "storyTitle": "De burcht van de Boiardo’s en de stad van de dichter",
-    "story": "Scandiano groeide rond de Rocca dei Boiardo, verbonden met de familie Boiardo en renaissancedichter Matteo Maria Boiardo, auteur van Orlando innamorato. Binnenplaatsen, torens en historische zalen vertellen over de adellijke en culturele geschiedenis van de streek. Aan de voet van de Apennijnen, in een agrarisch en wijnbouwlandschap, behoudt het stadje een compact centrum met traditionele straten en kerken. Scandiano brengt kasteel, literatuurgeschiedenis en regionaal leven samen, vlak bij Reggio Emilia.",
+    "story": "Scandiano groeide rond de Rocca dei Boiardo, verbonden met de familie Boiardo en renaissancedichter Matteo Maria Boiardo, auteur van Orlando innamorato. Binnenplaatsen, torens en historische zalen vertellen over de adellijke en culturele geschiedenis van de streek. Aan de voet van de Apennijnen, in een agrarisch en wijnbouwlandschap, behoudt het stadje een compact centrum met traditionele straten en kerken. Scandiano brengt kasteel, literatuurgeschiedenis en regionaal leven samen, vlak bij Reggio Emilia. De Rocca is momenteel gesloten voor restauratie, maar haar ruimtes en bouwfasen blijven een belangrijk getuigenis van de lokale geschiedenis.",
     "factLabel": "Wist je dat?",
     "fact": "De Rocca dei Boiardo is verbonden met Matteo Maria Boiardo, wiens Orlando innamorato een belangrijk werk van de Italiaanse renaissance is.",
     "imageAlt": "Rocca dei Boiardo, historische burcht in Scandiano",
