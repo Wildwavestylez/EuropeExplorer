@@ -2341,7 +2341,7 @@ První společně potvrzené destinace v pořadí výroby:
 2325. Rapallo – druhé významné město metropolitní oblasti Genova, přímořské letovisko s promenádou, přístavem a výchozím bodem k Portofinu — HOTOVO
 2326. Imperia – hlavní město provincie Imperia, pobřežní město s přístavem, historickými čtvrtěmi Porto Maurizio a Oneglia a olivovou tradicí — HOTOVO
 2327. Sanremo – největší město provincie Imperia, známé festivalem italské písně, kasinem, květinářstvím a elegantní Ligurskou riviérou — HOTOVO
-2328. La Spezia – hlavní město provincie La Spezia, významný přístav a námořní centrum u zálivu Golfo dei Poeti, brána do Cinque Terre
+2328. La Spezia – hlavní město provincie La Spezia, významný přístav a námořní centrum u zálivu Golfo dei Poeti, brána do Cinque Terre — HOTOVO
 2329. Sarzana – druhé největší město provincie La Spezia, historické centrum s pevnostmi, středověkými ulicemi a polohou mezi Ligurií a Toskánskem
 2330. Savona – hlavní město provincie Savona, historické přístavní město s pevností Priamar, dómem a pobřežní promenádou
 2331. Albenga – druhé největší město provincie Savona, zachovalé středověké centrum, římské dědictví a přímořská krajina Riviera di Ponente
