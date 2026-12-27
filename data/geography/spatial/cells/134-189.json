@@ -1,0 +1,42 @@
+{
+  "cell_id": "134-189",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "it-rapallo",
+      "name": "Rapallo",
+      "route": "/places/italy/rapallo",
+      "country_code": "IT",
+      "type": "municipality",
+      "coordinates": {
+        "lat": 44.3495,
+        "lon": 9.23
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rapallo",
+        "de": "Rapallo",
+        "en": "Rapallo",
+        "es": "Rapallo",
+        "fr": "Rapallo",
+        "it": "Rapallo",
+        "nl": "Rapallo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

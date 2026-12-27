@@ -1,5 +1,5 @@
 {
-  "registry_version": 1660,
+  "registry_version": 1661,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -88553,6 +88553,61 @@
         "https://whc.unesco.org/en/list/1211/"
       ],
       "editorial_notes": "Genoa grew into a powerful maritime republic, and its historic centre is among the largest in the Mediterranean. The Palazzi dei Rolli, a group of grand residences built for noble families, are part of UNESCO World Heritage. The old town is a dense maze of caruggi lanes, churches and squares; the Porto Antico harbourfront has been transformed into a lively cultural and visitor district with an aquarium. Genoa is also a gateway to the Ligurian Riviera and nearby coastal towns. Europe Explorer links heritage sights, waterfront and regional destinations on one map."
+    },
+    {
+      "id": "it-rapallo",
+      "name": "Rapallo",
+      "country_code": "IT",
+      "type": "municipality",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rapallo",
+      "source_file": "seo-pages/places/italy/rapallo.js",
+      "coordinates": {
+        "lat": 44.3495,
+        "lon": 9.23
+      },
+      "parent_id": "it-liguria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rapallo",
+        "de": "Rapallo",
+        "en": "Rapallo",
+        "es": "Rapallo",
+        "fr": "Rapallo",
+        "it": "Rapallo",
+        "nl": "Rapallo"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rapallo%20lungomare.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Rapallo",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Rapallo",
+        "width": 1600,
+        "height": 1000
+      },
+      "aliases": [
+        "Rapallo",
+        "Rapallo, Liguria"
+      ],
+      "sources": [
+        "https://www.italia.it/en/liguria",
+        "https://www.comune.rapallo.ge.it/"
+      ],
+      "editorial_notes": "Rapallo sits on the Gulf of Tigullio between Chiavari and Portofino and is a popular resort on the Ligurian Riviera. The town has a harbour, a long waterfront promenade, historic lanes and a medieval seaside castle recalling its former defence against pirate raids. A cable railway climbs to the sanctuary of Nostra Signora di Montallegro above town. Boats and coastal routes connect Rapallo with Portofino and Santa Margherita Ligure. Europe Explorer links beaches, harbours and nearby cultural sights on a map."
     }
   ],
   "version": 1589
