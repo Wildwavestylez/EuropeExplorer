@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-rovereto",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Tridentsko-Horní Adiže",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      },
+      {
+        "id": "it-mantova",
+        "name": "Mantova",
+        "route": "/places/italy/mantova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "it-merano",
+        "name": "Merano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 88
+      }
+    ],
+    "de": [
+      {
+        "id": "it-trento",
+        "name": "Trient",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Südtirol",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bozen",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      },
+      {
+        "id": "it-mantova",
+        "name": "Mantua",
+        "route": "/places/italy/mantova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "it-merano",
+        "name": "Meran",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 88
+      }
+    ],
+    "en": [
+      {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Alto Adige / South Tyrol",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      },
+      {
+        "id": "it-mantova",
+        "name": "Mantua",
+        "route": "/places/italy/mantova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "it-merano",
+        "name": "Merano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 88
+      }
+    ],
+    "es": [
+      {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Alto Adigio",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      },
+      {
+        "id": "it-mantova",
+        "name": "Mantua",
+        "route": "/places/italy/mantova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "it-merano",
+        "name": "Merano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 88
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-trento",
+        "name": "Trente",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentin-Haut-Adige",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      },
+      {
+        "id": "it-mantova",
+        "name": "Mantoue",
+        "route": "/places/italy/mantova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "it-merano",
+        "name": "Mérano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 88
+      }
+    ],
+    "it": [
+      {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Alto Adige",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      },
+      {
+        "id": "it-mantova",
+        "name": "Mantova",
+        "route": "/places/italy/mantova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "it-merano",
+        "name": "Merano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 88
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Zuid-Tirol",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bozen",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      },
+      {
+        "id": "it-mantova",
+        "name": "Mantua",
+        "route": "/places/italy/mantova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 83
+      },
+      {
+        "id": "it-merano",
+        "name": "Meran",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 88
+      }
+    ]
+  }
+}

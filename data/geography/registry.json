@@ -1,5 +1,5 @@
 {
-  "registry_version": 1671,
+  "registry_version": 1672,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -89131,6 +89131,58 @@
         "https://www.buonconsiglio.it/en/"
       ],
       "editorial_notes": "Seven-language destination page for Trento, regional/provincial capital with Piazza Duomo, San Vigilio Cathedral, Buonconsiglio Castle, Council of Trent legacy, vineyards and Dolomites access."
+    },
+    {
+      "id": "it-rovereto",
+      "name": "Rovereto",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rovereto",
+      "source_file": "seo-pages/places/italy/rovereto.js",
+      "coordinates": {
+        "lat": 45.8875,
+        "lon": 11.0455
+      },
+      "parent_id": "it-trentino-alto-adige",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rovereto",
+        "de": "Rovereto",
+        "en": "Rovereto",
+        "es": "Rovereto",
+        "fr": "Rovereto",
+        "it": "Rovereto",
+        "nl": "Rovereto"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rovereto%20MART%20museum.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Rovereto",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Rovereto",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.comune.rovereto.tn.it/",
+        "https://www.mart.tn.it/en",
+        "https://www.campanadeicaduti.org/en/"
+      ],
+      "editorial_notes": "Seven-language destination page for Rovereto, Vallagarina town with MART contemporary art museum, historic centre, Maria Dolens peace bell, Adige cycling routes and WWI remembrance."
     }
   ],
   "version": 1589
