@@ -91,7 +91,7 @@ jobs:
           EE_HEAD_SHA: ${{ github.sha }}
         run: |
           node scripts/geography/audit-destination-headings.mjs --changed
-          if git diff --name-only "$EE_BASE_SHA" "$EE_HEAD_SHA" | grep -q '^scripts/geography/audit-destination-headings.mjs
+          if git diff --name-only "$EE_BASE_SHA" "$EE_HEAD_SHA" | grep -q '^scripts/geography/audit-destination-headings.mjs          node scripts/geography/audit-destination-headings.mjs --files seo-pages/places/italy/belluno.js seo-pages/places/italy/muggia.js seo-pages/places/italy/monfalcone.js seo-pages/places/italy/feltre.js seo-pages/places/italy/padova.js seo-pages/places/italy/albignasego.js seo-pages/places/italy/rovigo.js
 
       - name: Synchronize spatial shards with destination registry
         id: sync
