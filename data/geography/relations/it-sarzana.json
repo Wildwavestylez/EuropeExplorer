@@ -11,6 +11,14 @@
         "distance_km": 11
       },
       {
+        "id": "it-carrara",
+        "name": "Carrara",
+        "route": "/places/italy/carrara",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
         "id": "it-massa",
         "name": "Massa",
         "route": "/places/italy/massa",
@@ -57,14 +65,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 79
-      },
-      {
-        "id": "it-parma",
-        "name": "Parma",
-        "route": "/places/italy/parma",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 82
       }
     ],
     "de": [
@@ -77,6 +77,14 @@
         "distance_km": 11
       },
       {
+        "id": "it-carrara",
+        "name": "Carrara",
+        "route": "/places/italy/carrara",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
         "id": "it-massa",
         "name": "Massa",
         "route": "/places/italy/massa",
@@ -123,14 +131,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 79
-      },
-      {
-        "id": "it-parma",
-        "name": "Parma",
-        "route": "/places/italy/parma",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 82
       }
     ],
     "en": [
@@ -143,67 +143,9 @@
         "distance_km": 11
       },
       {
-        "id": "it-massa",
-        "name": "Massa",
-        "route": "/places/italy/massa",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "it-viareggio",
-        "name": "Viareggio",
-        "route": "/places/italy/viareggio",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "it-lucca",
-        "name": "Lucca",
-        "route": "/places/italy/lucca",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 53
-      },
-      {
-        "id": "it-rapallo",
-        "name": "Rapallo",
-        "route": "/places/italy/rapallo",
-        "country_code": "IT",
-        "type": "municipality",
-        "distance_km": 64
-      },
-      {
-        "id": "it-livorno",
-        "name": "Livorno",
-        "route": "/places/italy/livorno",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 69
-      },
-      {
-        "id": "it-scandiano",
-        "name": "Scandiano",
-        "route": "/places/italy/scandiano",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 79
-      },
-      {
-        "id": "it-parma",
-        "name": "Parma",
-        "route": "/places/italy/parma",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 82
-      }
-    ],
-    "es": [
-      {
-        "id": "it-la-spezia",
-        "name": "La Spezia",
-        "route": "/places/italy/la-spezia",
+        "id": "it-carrara",
+        "name": "Carrara",
+        "route": "/places/italy/carrara",
         "country_code": "IT",
         "type": "city",
         "distance_km": 11
@@ -255,14 +197,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 79
-      },
+      }
+    ],
+    "es": [
       {
-        "id": "it-parma",
-        "name": "Parma",
-        "route": "/places/italy/parma",
+        "id": "it-la-spezia",
+        "name": "La Spezia",
+        "route": "/places/italy/la-spezia",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 82
+        "distance_km": 11
+      },
+      {
+        "id": "it-carrara",
+        "name": "Carrara",
+        "route": "/places/italy/carrara",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-massa",
+        "name": "Massa",
+        "route": "/places/italy/massa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "it-viareggio",
+        "name": "Viareggio",
+        "route": "/places/italy/viareggio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-lucca",
+        "name": "Lucca",
+        "route": "/places/italy/lucca",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-rapallo",
+        "name": "Rapallo",
+        "route": "/places/italy/rapallo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 64
+      },
+      {
+        "id": "it-livorno",
+        "name": "Livorno",
+        "route": "/places/italy/livorno",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "it-scandiano",
+        "name": "Scandiano",
+        "route": "/places/italy/scandiano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 79
       }
     ],
     "fr": [
@@ -270,6 +270,14 @@
         "id": "it-la-spezia",
         "name": "La Spezia",
         "route": "/places/italy/la-spezia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-carrara",
+        "name": "Carrare",
+        "route": "/places/italy/carrara",
         "country_code": "IT",
         "type": "city",
         "distance_km": 11
@@ -321,14 +329,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 79
-      },
-      {
-        "id": "it-parma",
-        "name": "Parme",
-        "route": "/places/italy/parma",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 82
       }
     ],
     "it": [
@@ -341,67 +341,9 @@
         "distance_km": 11
       },
       {
-        "id": "it-massa",
-        "name": "Massa",
-        "route": "/places/italy/massa",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "it-viareggio",
-        "name": "Viareggio",
-        "route": "/places/italy/viareggio",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "it-lucca",
-        "name": "Lucca",
-        "route": "/places/italy/lucca",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 53
-      },
-      {
-        "id": "it-rapallo",
-        "name": "Rapallo",
-        "route": "/places/italy/rapallo",
-        "country_code": "IT",
-        "type": "municipality",
-        "distance_km": 64
-      },
-      {
-        "id": "it-livorno",
-        "name": "Livorno",
-        "route": "/places/italy/livorno",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 69
-      },
-      {
-        "id": "it-scandiano",
-        "name": "Scandiano",
-        "route": "/places/italy/scandiano",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 79
-      },
-      {
-        "id": "it-parma",
-        "name": "Parma",
-        "route": "/places/italy/parma",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 82
-      }
-    ],
-    "nl": [
-      {
-        "id": "it-la-spezia",
-        "name": "La Spezia",
-        "route": "/places/italy/la-spezia",
+        "id": "it-carrara",
+        "name": "Carrara",
+        "route": "/places/italy/carrara",
         "country_code": "IT",
         "type": "city",
         "distance_km": 11
@@ -453,14 +395,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 79
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "it-parma",
-        "name": "Parma",
-        "route": "/places/italy/parma",
+        "id": "it-la-spezia",
+        "name": "La Spezia",
+        "route": "/places/italy/la-spezia",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 82
+        "distance_km": 11
+      },
+      {
+        "id": "it-carrara",
+        "name": "Carrara",
+        "route": "/places/italy/carrara",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-massa",
+        "name": "Massa",
+        "route": "/places/italy/massa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "it-viareggio",
+        "name": "Viareggio",
+        "route": "/places/italy/viareggio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-lucca",
+        "name": "Lucca",
+        "route": "/places/italy/lucca",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-rapallo",
+        "name": "Rapallo",
+        "route": "/places/italy/rapallo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 64
+      },
+      {
+        "id": "it-livorno",
+        "name": "Livorno",
+        "route": "/places/italy/livorno",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "it-scandiano",
+        "name": "Scandiano",
+        "route": "/places/italy/scandiano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 79
       }
     ]
   }
