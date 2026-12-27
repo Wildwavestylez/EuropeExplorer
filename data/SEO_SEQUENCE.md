@@ -2359,7 +2359,7 @@ První společně potvrzené destinace v pořadí výroby:
 2343. Monfalcone – druhé největší město oblasti Gorizia, přístavní a loděnicové centrum u Jadranu s pobřežními přírodními rezervacemi — HOTOVO
 2344. Trieste – hlavní město regionu i správní oblasti Trieste, kosmopolitní přístavní město s náměstím Piazza Unità d’Italia, zámky a kavárenskou tradicí — HOTOVO
 2345. Muggia – druhé největší město oblasti Trieste, malebné přímořské městečko s benátským historickým centrem a slovinsko-italskou kulturou — HOTOVO
-2346. Veneto – regionální přehled Benátska, severovýchodní Itálie s Benátkami, Dolomity, historickými městy, vilami, lagunami a Jaderským pobřežím
+2346. Veneto – regionální přehled Benátska, severovýchodní Itálie s Benátkami, Dolomity, historickými městy, vilami, lagunami a Jaderským pobřežím — HOTOVO
 2347. Belluno – hlavní město provincie Belluno, alpské město s historickým centrem, Dolomity v okolí a horskou krajinou
 2348. Feltre – druhé významné město provincie Belluno, zachovalé historické centrum s renesančními paláci a výhledy na Dolomity
 2349. Padova – hlavní město provincie Padova, univerzitní a poutní město s bazilikou sv. Antonína, kaplí Scrovegni UNESCO a historickým centrem
