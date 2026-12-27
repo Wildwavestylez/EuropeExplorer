@@ -1,5 +1,5 @@
 {
-  "registry_version": 1646,
+  "registry_version": 1647,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -87815,6 +87815,60 @@
         "https://commons.wikimedia.org/wiki/File:Cuneo_PiazzaGalimberti_panorama.jpg"
       ],
       "editorial_notes": "Cuneo grew in the Middle Ages on a strategic plateau between the Stura and Gesso rivers, guarding routes toward Alpine passes for centuries. Its historic centre has a regular street plan and long arcades that shelter pedestrians from sun and weather, giving the city a distinctive rhythm. The heart of Cuneo is spacious Piazza Galimberti, laid out in the first half of the nineteenth century. A statue of jurist Giuseppe Barbaroux stands at its centre, while elegant town houses frame the square. From here, Via Roma runs beneath arcades and past historic façades toward Torre Civica. Santa Maria del Bosco Cathedral and nearby churches reflect the city’s religious and civic history. Cuneo is also a gateway to the Stura and Gesso valleys and other Alpine areas, where urban streets give way to mountain paths and natural scenery. The city combines architectural grace, everyday Piedmontese life and easy access to the mountains."
+    },
+    {
+      "id": "it-alba",
+      "name": "Alba",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/alba",
+      "source_file": "seo-pages/places/italy/alba.js",
+      "coordinates": {
+        "lat": 44.7009,
+        "lon": 8.0357
+      },
+      "parent_id": "it-piemonte",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alba",
+        "de": "Alba",
+        "en": "Alba",
+        "es": "Alba",
+        "fr": "Alba",
+        "it": "Alba",
+        "nl": "Alba"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Duomo%20di%20San%20Lorenzo%20ad%20Alba.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Duomo_di_San_Lorenzo_ad_Alba.JPG",
+        "author": "AlessioMela",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5912,
+        "height": 3856
+      },
+      "sources": [
+        "https://www.unesco.org/en/creative-cities/alba",
+        "https://www.visitlmr.it/en/itineraries/urban/alba/a-stroll-through-alba",
+        "https://www.italia.it/it/piemonte/alba-langhe",
+        "https://www.fieradeltartufo.org/en/visitors-info",
+        "https://commons.wikimedia.org/wiki/File:Duomo_di_San_Lorenzo_ad_Alba.JPG"
+      ],
+      "editorial_notes": "Alba lies on the right bank of the Tanaro and its historic centre follows the plan of the Roman town Alba Pompeia. Via Cavour and Via Vittorio Emanuele form the main axes of the old core, where medieval towers, arcades and town palaces survive. Piazza Risorgimento is dominated by the Cathedral of San Lorenzo, whose Gothic appearance dates from a fifteenth-century rebuilding. Alba is internationally known for the white truffle Tuber magnatum Pico and its autumn fair, which brings growers, hunters, chefs and visitors into the town. Gastronomy here is more than a seasonal attraction: in 2017 Alba was named a UNESCO Creative City of Gastronomy, celebrating traditions shared across Langhe, Roero and Monferrato, also famous for wine. Cortile della Maddalena houses a truffle museum and cultural venue. Alba combines an ancient urban plan, local history and contemporary culinary creativity."
     }
   ],
   "version": 1589

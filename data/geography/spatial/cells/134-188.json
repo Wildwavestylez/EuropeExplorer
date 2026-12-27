@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-alba",
+      "name": "Alba",
+      "route": "/places/italy/alba",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.7009,
+        "lon": 8.0357
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alba",
+        "de": "Alba",
+        "en": "Alba",
+        "es": "Alba",
+        "fr": "Alba",
+        "it": "Alba",
+        "nl": "Alba"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-alessandria",
       "name": "Alessandria",
       "route": "/places/italy/alessandria",
