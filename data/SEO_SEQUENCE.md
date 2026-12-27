@@ -2344,7 +2344,7 @@ První společně potvrzené destinace v pořadí výroby:
 2328. La Spezia – hlavní město provincie La Spezia, významný přístav a námořní centrum u zálivu Golfo dei Poeti, brána do Cinque Terre — HOTOVO
 2329. Sarzana – druhé největší město provincie La Spezia, historické centrum s pevnostmi, středověkými ulicemi a polohou mezi Ligurií a Toskánskem — HOTOVO
 2330. Savona – hlavní město provincie Savona, historické přístavní město s pevností Priamar, dómem a pobřežní promenádou — HOTOVO
-2331. Albenga – druhé největší město provincie Savona, zachovalé středověké centrum, římské dědictví a přímořská krajina Riviera di Ponente
+2331. Albenga – druhé největší město provincie Savona, zachovalé středověké centrum, římské dědictví a přímořská krajina Riviera di Ponente — HOTOVO
 2332. Trentino-Alto Adige/Südtirol – regionální přehled autonomního regionu tvořeného provinciemi Trento a Bolzano, alpská oblast s Dolomity UNESCO, horskými údolími, hrady, vinařstvím a německo-italskou kulturou
 2333. Bozen (Bolzano) – hlavní město Jižního Tyrolska, alpské město s historickým centrem, dómem, muzeem Ötziho a soužitím italské a německé kultury
 2334. Meran (Merano) – druhé největší město Jižního Tyrolska, elegantní lázeňské město s promenádami, termálními lázněmi, zahradami a horským panoramatem
