@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-viareggio",
+      "name": "Viareggio",
+      "route": "/places/italy/viareggio",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.8669,
+        "lon": 10.2485
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Viareggio",
+        "de": "Viareggio",
+        "en": "Viareggio",
+        "es": "Viareggio",
+        "fr": "Viareggio",
+        "it": "Viareggio",
+        "nl": "Viareggio"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
