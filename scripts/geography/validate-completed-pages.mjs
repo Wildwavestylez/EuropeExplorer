@@ -4,6 +4,8 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/registry.json'), 'utf8'))
+const pendingRoot = path.join(ROOT, 'data/geography/pending-destination-additions')
+const pendingSources = new Set(fs.existsSync(pendingRoot) ? fs.readdirSync(pendingRoot).filter(file => file.endsWith('.json')).flatMap(file => { const parsed = JSON.parse(fs.readFileSync(path.join(pendingRoot, file), 'utf8')); return (Array.isArray(parsed) ? parsed : [parsed]).map(item => item.source_file).filter(Boolean) }) : [])
 const routes = new Set(registry.destinations.map(item => item.route))
 const sources = new Set(registry.destinations.map(item => item.source_file).filter(Boolean))
 const base = path.join(ROOT, 'seo-pages/places/germany')
@@ -65,7 +67,7 @@ function walkCountryPages(directory) {
     if (entry.isDirectory()) { walkCountryPages(absolute); continue }
     if (!entry.isFile() || !entry.name.endsWith('.js')) continue
     const source = path.relative(ROOT, absolute).split(path.sep).join('/')
-    if (registeredPageSources.has(source)) continue
+    if (registeredPageSources.has(source) || pendingSources.has(source)) continue
     const text = fs.readFileSync(absolute, 'utf8')
     const completedPage = (!/Response\.redirect\s*\(/.test(text) && /export\s+(?:async\s+)?function\s+onRequest(?:Get|Post)?\b/.test(text))
       || (/export\s+default\s*\{/.test(text) && /\bid\s*:\s*['"](?:at|ch|cz|de|fr|it|li|sk|va)-[a-z0-9-]+['"]/.test(text) && /coordinates\s*:/.test(text))
