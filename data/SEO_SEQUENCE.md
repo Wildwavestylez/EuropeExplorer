@@ -2415,7 +2415,7 @@ První společně potvrzené destinace v pořadí výroby:
 2399. Poggibonsi – druhé největší město provincie Siena, historické a obchodní centrum Val d’Elsa s pevností, archeologickým parkem a vinařským zázemím — HOTOVO
 2400. San Marino – přehled samostatného evropského mikrostátu San Marino, horské republiky obklopené Itálií s historickým dědictvím, středověkými věžemi, pevnostmi a panoramaty Apenin — HOTOVO
 2401. Città di San Marino – hlavní město republiky San Marino, historické opevněné město na hoře Monte Titano s věžemi Guaita, Cesta a Montale, náměstími a památkami UNESCO — HOTOVO
-2402. Marche – regionální přehled středoitalského regionu Marken, s jadranským pobřežím, Apeninami, renesančními městy, historickými vesnicemi a kulturním dědictvím
+2402. Marche – regionální přehled středoitalského regionu Marken, s jadranským pobřežím, Apeninami, renesančními městy, historickými vesnicemi a kulturním dědictvím — HOTOVO
 2403. Ancona – hlavní město regionu Marche a provincie Ancona, přístavní město s katedrálou San Ciriaco, historickým centrem a výhledy na Jadran
 2404. Jesi – druhé významné město provincie Ancona, historické opevněné centrum s paláci, divadly a vinařskou tradicí Verdicchio
 2405. Ascoli Piceno – hlavní město provincie Ascoli Piceno, město travertinových náměstí, středověkých věží a architektury kolem Piazza del Popolo
