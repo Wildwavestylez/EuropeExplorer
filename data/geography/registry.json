@@ -1,5 +1,5 @@
 {
-  "registry_version": 1677,
+  "registry_version": 1678,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -89439,6 +89439,57 @@
         "https://www.comune.sacile.pn.it/"
       ],
       "editorial_notes": "Seven-language destination landing page for Sacile: historic centre on the Livenza, Piazza del Popolo, Venetian architecture and its traditional Garden of the Serenissima identity."
+    },
+    {
+      "id": "it-gorizia",
+      "name": "Gorizia",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/gorizia",
+      "source_file": "seo-pages/places/italy/gorizia.js",
+      "coordinates": {
+        "lat": 45.9413,
+        "lon": 13.6217
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gorizia",
+        "de": "Gorizia",
+        "en": "Gorizia",
+        "es": "Gorizia",
+        "fr": "Gorizia",
+        "it": "Gorizia",
+        "nl": "Gorizia"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gorizia%20Castle.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Castle_of_Gorizia",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Castle_of_Gorizia",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.turismofvg.it/en/places/gorizia",
+        "https://www.comune.gorizia.it/"
+      ],
+      "editorial_notes": "Seven-language destination landing page for Gorizia: castle and Borgo Castello, Piazza della Vittoria, cross-border history with Nova Gorica and Collio wine heritage."
     }
   ],
   "version": 1589
