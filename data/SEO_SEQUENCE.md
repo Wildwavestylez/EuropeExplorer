@@ -2353,7 +2353,7 @@ První společně potvrzené destinace v pořadí výroby:
 2337. Friuli-Venezia Giulia – regionální přehled severovýchodní Itálie, oblast s Jadranským pobřežím, Julskými Alpami, historickými městy, vinicemi a slovinsko-furlanskou kulturou — HOTOVO
 2338. Udine – hlavní město správní oblasti Udine, historické centrum s benátským náměstím, hradem a furlanskou kulturou — HOTOVO
 2339. Codroipo – druhé největší město oblasti Udine, městské centrum v rovinaté furlanské krajině s historickými památkami a zemědělským zázemím — HOTOVO
-2340. Pordenone – hlavní město správní oblasti Pordenone, historické centrum s podloubími, paláci a kulturními festivaly
+2340. Pordenone – hlavní město správní oblasti Pordenone, historické centrum s podloubími, paláci a kulturními festivaly — HOTOVO
 2341. Sacile – druhé největší město oblasti Pordenone, malebné historické centrum na řece Livenza s benátskou architekturou
 2342. Gorizia – hlavní město správní oblasti Gorizia, historické pohraniční město s hradem a středoevropským kulturním dědictvím
 2343. Monfalcone – druhé největší město oblasti Gorizia, přístavní a loděnicové centrum u Jadranu s pobřežními přírodními rezervacemi
