@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-ravenna",
+      "name": "Ravenna",
+      "route": "/places/italy/ravenna",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.4184,
+        "lon": 12.2035
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ravenna",
+        "de": "Ravenna",
+        "en": "Ravenna",
+        "es": "Rávena",
+        "fr": "Ravenne",
+        "it": "Ravenna",
+        "nl": "Ravenna"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

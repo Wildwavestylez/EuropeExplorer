@@ -1,5 +1,5 @@
 {
-  "registry_version": 1709,
+  "registry_version": 1710,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -91059,6 +91059,56 @@
         "https://commons.wikimedia.org/wiki/Category:Collegiata_di_San_Fiorenzo_(Fiorenzuola_d%27Arda)"
       ],
       "editorial_notes": "Fiorenzuola d’Arda, historické město v provincii Piacenza v údolí řeky Arda. Hlavním historickým bodem je kolegiátní kostel San Fiorenzo a město je spojeno s poutnickou Via Francigena. Centrum 44.9214,9.9112 zoom 16. Hero obrazový zdroj uvádí Wikimedia Commons kategorii; ověřit konkrétní soubor a licenci před veřejným vydáním."
+    },
+    {
+      "id": "it-ravenna",
+      "name": "Ravenna",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/ravenna",
+      "source_file": "seo-pages/places/italy/ravenna.js",
+      "coordinates": {
+        "lat": 44.4184,
+        "lon": 12.2035
+      },
+      "parent_id": "it-emilia-romagna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ravenna",
+        "de": "Ravenna",
+        "en": "Ravenna",
+        "es": "Rávena",
+        "fr": "Ravenne",
+        "it": "Ravenna",
+        "nl": "Ravenna"
+      },
+      "aliases": [
+        "Ravenna",
+        "Rávena",
+        "Ravenne",
+        "Ravenna Italy"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/788/",
+        "https://www.turismo.ra.it/en/follow-your-way/unesco-monuments-ravenna/",
+        "https://www.italia.it/en/emilia-romagna/ravenna/basilica-di-san-vitale",
+        "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Vitale_001.jpg"
+      ],
+      "editorial_notes": "Ravenna, hlavní město stejnojmenné provincie v Emilia-Romagna, významné jako hlavní město Západořímské říše od roku 402 a pozdější ostrogótské a byzantské centrum. Osm raně křesťanských památek z 5.–6. století tvoří soubor UNESCO; reprezentativní mapový bod 44.4184,12.2035, zoom 16, historické centrum a San Vitale. Hero fotografie: Basilica di San Vitale 001.jpg, Daniele Marzocchi, Wikimedia Commons, CC BY-SA 4.0; ověřený konkrétní soubor a licence. Zdroje UNESCO, Ravenna Turismo, Italia.it."
     }
   ],
   "version": 1589
