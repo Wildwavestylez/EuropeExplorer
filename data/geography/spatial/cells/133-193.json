@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-fermo",
+      "name": "Fermo",
+      "route": "/places/italy/fermo",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.1608,
+        "lon": 13.7184
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fermo",
+        "de": "Fermo",
+        "en": "Fermo",
+        "es": "Fermo",
+        "fr": "Fermo",
+        "it": "Fermo",
+        "nl": "Fermo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-jesi",
       "name": "Jesi",
       "route": "/places/italy/jesi",
