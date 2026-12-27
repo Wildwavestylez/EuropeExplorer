@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-sarzana",
+      "name": "Sarzana",
+      "route": "/places/italy/sarzana",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.1118,
+        "lon": 9.9627
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sarzana",
+        "de": "Sarzana",
+        "en": "Sarzana",
+        "es": "Sarzana",
+        "fr": "Sarzana",
+        "it": "Sarzana",
+        "nl": "Sarzana"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

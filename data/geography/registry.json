@@ -1,5 +1,5 @@
 {
-  "registry_version": 1664,
+  "registry_version": 1665,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -88770,6 +88770,57 @@
         "https://www.italia.it/en/liguria"
       ],
       "editorial_notes": "La Spezia lies at the eastern edge of Liguria around the sheltered Gulf of Poets. Its waterfront and naval history shape the city, while the nearby villages of Cinque Terre, Portovenere and Lerici make it a natural base for exploring the coast. The historic centre, gardens and maritime museums offer an urban counterpoint to the cliffs, coves and walking paths nearby."
+    },
+    {
+      "id": "it-sarzana",
+      "name": "Sarzana",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/sarzana",
+      "source_file": "seo-pages/places/italy/sarzana.js",
+      "coordinates": {
+        "lat": 44.1118,
+        "lon": 9.9627
+      },
+      "parent_id": "it-liguria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sarzana",
+        "de": "Sarzana",
+        "en": "Sarzana",
+        "es": "Sarzana",
+        "fr": "Sarzana",
+        "it": "Sarzana",
+        "nl": "Sarzana"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarzana%20Fortezza%20Firmafede.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Sarzana",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Sarzana",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.comunesarzana.gov.it/",
+        "https://www.italia.it/en/liguria"
+      ],
+      "editorial_notes": "Sarzana stands in the Magra valley near the Ligurian-Tuscan border. Its old centre preserves medieval and Renaissance architecture, including the imposing Fortezza Firmafede and Fortezza di Sarzanello. The town's lively squares, churches and traditional markets connect the coast with the inland routes toward the Apuan Alps and Lunigiana."
     }
   ],
   "version": 1589
