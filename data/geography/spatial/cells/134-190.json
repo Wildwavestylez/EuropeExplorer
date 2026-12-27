@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-parma",
+      "name": "Parma",
+      "route": "/places/italy/parma",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.8015,
+        "lon": 10.3279
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Parma",
+        "de": "Parma",
+        "en": "Parma",
+        "es": "Parma",
+        "fr": "Parme",
+        "it": "Parma",
+        "nl": "Parma"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

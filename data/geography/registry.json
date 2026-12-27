@@ -1,5 +1,5 @@
 {
-  "registry_version": 1705,
+  "registry_version": 1706,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90862,6 +90862,56 @@
         "https://commons.wikimedia.org/wiki/File:Piazza_dei_Martiri_Carpi.jpg"
       ],
       "editorial_notes": "Carpi, secondo centro della provincia di Modena, centro storico rinascimentale con Piazza dei Martiri (oltre 16.000 m²), Palazzo dei Pio, Portico Lungo con 52 arcate, Duomo e Piazza Re Astolfo con La Sagra. Tradizione tessile e memoria della deportazione legata a Fossoli; musei civici nel Palazzo dei Pio. Centro 44.7833,10.8833 zoom 16. Foto Piazza dei Martiri, verificare autore e licenza su Commons."
+    },
+    {
+      "id": "it-parma",
+      "name": "Parma",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/parma",
+      "source_file": "seo-pages/places/italy/parma.js",
+      "coordinates": {
+        "lat": 44.8015,
+        "lon": 10.3279
+      },
+      "parent_id": "it-emilia-romagna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Parma",
+        "de": "Parma",
+        "en": "Parma",
+        "es": "Parma",
+        "fr": "Parme",
+        "it": "Parma",
+        "nl": "Parma"
+      },
+      "aliases": [
+        "Parma",
+        "Parma Italy",
+        "Parma Emilia-Romagna"
+      ],
+      "sources": [
+        "https://emiliaromagnaturismo.it/en/towns/parma",
+        "https://www.visitemiliaromagna.com/en/destinations/parma",
+        "https://www.italia.it/en/emilia-romagna/parma/guide-history-facts",
+        "https://www.unesco.org/sites/default/files/medias/fichiers/2025/02/Parma_Monitoring_Report_2019.pdf",
+        "https://commons.wikimedia.org/wiki/File:Parma_Dom_und_Baptisterium4.jpg"
+      ],
+      "editorial_notes": "Parma, historické centrum s románskou katedrálou vysvěcenou 1106, růžovým osmibokým baptisteriem (1196–1307), Palazzo della Pilotta s Farneseho divadlem, Národní galerií a knihovnou Palatina; město hudby Verdiho a Toscaniniho, UNESCO Creative City of Gastronomy od 2015. Centrum 44.8015,10.3279 zoom 16. Hlavní foto Duomo a baptisterium; před publikací ověřit Commons autora a přesnou licenci."
     }
   ],
   "version": 1589
