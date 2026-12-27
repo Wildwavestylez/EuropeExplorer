@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-urbino",
+      "name": "Urbino",
+      "route": "/places/italy/urbino",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.7251,
+        "lon": 12.6366
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Urbino",
+        "de": "Urbino",
+        "en": "Urbino",
+        "es": "Urbino",
+        "fr": "Urbino",
+        "it": "Urbino",
+        "nl": "Urbino"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sm-citta-di-san-marino",
       "name": "Città di San Marino",
       "route": "/places/san-marino/citta-di-san-marino",

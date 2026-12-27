@@ -27,6 +27,14 @@
         "distance_km": 28
       },
       {
+        "id": "it-urbino",
+        "name": "Urbino",
+        "route": "/places/italy/urbino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
         "id": "it-pesaro",
         "name": "Pesaro",
         "route": "/places/italy/pesaro",
@@ -57,14 +65,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
-      },
-      {
-        "id": "it-arezzo",
-        "name": "Arezzo",
-        "route": "/places/italy/arezzo",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 70
       }
     ],
     "de": [
@@ -93,67 +93,9 @@
         "distance_km": 28
       },
       {
-        "id": "it-pesaro",
-        "name": "Pesaro",
-        "route": "/places/italy/pesaro",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 37
-      },
-      {
-        "id": "it-forli",
-        "name": "Forlì",
-        "route": "/places/italy/forli",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "it-ravenna",
-        "name": "Ravenna",
-        "route": "/places/italy/ravenna",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "it-faenza",
-        "name": "Faenza",
-        "route": "/places/italy/faenza",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "it-arezzo",
-        "name": "Arezzo",
-        "route": "/places/italy/arezzo",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 70
-      }
-    ],
-    "en": [
-      {
-        "id": "it-rimini",
-        "name": "Rimini",
-        "route": "/places/italy/rimini",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "it-riccione",
-        "name": "Riccione",
-        "route": "/places/italy/riccione",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "it-cesena",
-        "name": "Cesena",
-        "route": "/places/italy/cesena",
+        "id": "it-urbino",
+        "name": "Urbino",
+        "route": "/places/italy/urbino",
         "country_code": "IT",
         "type": "city",
         "distance_km": 28
@@ -189,14 +131,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
-      },
+      }
+    ],
+    "en": [
       {
-        "id": "it-arezzo",
-        "name": "Arezzo",
-        "route": "/places/italy/arezzo",
+        "id": "it-rimini",
+        "name": "Rimini",
+        "route": "/places/italy/rimini",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 70
+        "distance_km": 17
+      },
+      {
+        "id": "it-riccione",
+        "name": "Riccione",
+        "route": "/places/italy/riccione",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-cesena",
+        "name": "Cesena",
+        "route": "/places/italy/cesena",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-urbino",
+        "name": "Urbino",
+        "route": "/places/italy/urbino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-pesaro",
+        "name": "Pesaro",
+        "route": "/places/italy/pesaro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-forli",
+        "name": "Forlì",
+        "route": "/places/italy/forli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "it-ravenna",
+        "name": "Ravenna",
+        "route": "/places/italy/ravenna",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "it-faenza",
+        "name": "Faenza",
+        "route": "/places/italy/faenza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 59
       }
     ],
     "es": [
@@ -220,6 +220,14 @@
         "id": "it-cesena",
         "name": "Cesena",
         "route": "/places/italy/cesena",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-urbino",
+        "name": "Urbino",
+        "route": "/places/italy/urbino",
         "country_code": "IT",
         "type": "city",
         "distance_km": 28
@@ -255,14 +263,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
-      },
-      {
-        "id": "it-arezzo",
-        "name": "Arezzo",
-        "route": "/places/italy/arezzo",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 70
       }
     ],
     "fr": [
@@ -286,6 +286,14 @@
         "id": "it-cesena",
         "name": "Cesena",
         "route": "/places/italy/cesena",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-urbino",
+        "name": "Urbino",
+        "route": "/places/italy/urbino",
         "country_code": "IT",
         "type": "city",
         "distance_km": 28
@@ -321,14 +329,6 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
-      },
-      {
-        "id": "it-arezzo",
-        "name": "Arezzo",
-        "route": "/places/italy/arezzo",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 70
       }
     ],
     "it": [
@@ -357,67 +357,9 @@
         "distance_km": 28
       },
       {
-        "id": "it-pesaro",
-        "name": "Pesaro",
-        "route": "/places/italy/pesaro",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 37
-      },
-      {
-        "id": "it-forli",
-        "name": "Forlì",
-        "route": "/places/italy/forli",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 45
-      },
-      {
-        "id": "it-ravenna",
-        "name": "Ravenna",
-        "route": "/places/italy/ravenna",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 57
-      },
-      {
-        "id": "it-faenza",
-        "name": "Faenza",
-        "route": "/places/italy/faenza",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "it-arezzo",
-        "name": "Arezzo",
-        "route": "/places/italy/arezzo",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 70
-      }
-    ],
-    "nl": [
-      {
-        "id": "it-rimini",
-        "name": "Rimini",
-        "route": "/places/italy/rimini",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "it-riccione",
-        "name": "Riccione",
-        "route": "/places/italy/riccione",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "it-cesena",
-        "name": "Cesena",
-        "route": "/places/italy/cesena",
+        "id": "it-urbino",
+        "name": "Urbino",
+        "route": "/places/italy/urbino",
         "country_code": "IT",
         "type": "city",
         "distance_km": 28
@@ -453,14 +395,72 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "it-arezzo",
-        "name": "Arezzo",
-        "route": "/places/italy/arezzo",
+        "id": "it-rimini",
+        "name": "Rimini",
+        "route": "/places/italy/rimini",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 70
+        "distance_km": 17
+      },
+      {
+        "id": "it-riccione",
+        "name": "Riccione",
+        "route": "/places/italy/riccione",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-cesena",
+        "name": "Cesena",
+        "route": "/places/italy/cesena",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-urbino",
+        "name": "Urbino",
+        "route": "/places/italy/urbino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-pesaro",
+        "name": "Pesaro",
+        "route": "/places/italy/pesaro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-forli",
+        "name": "Forlì",
+        "route": "/places/italy/forli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "it-ravenna",
+        "name": "Ravenna",
+        "route": "/places/italy/ravenna",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "it-faenza",
+        "name": "Faenza",
+        "route": "/places/italy/faenza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 59
       }
     ]
   }
