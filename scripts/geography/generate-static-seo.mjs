@@ -125,6 +125,7 @@ const relationAssets = {
       const origin = registry.destinations.find(item => item.id === match[1]
         && item.record_status === 'active'
         && ['source_implemented', 'published'].includes(item.publication_status)
+        && item.type !== 'region'
         && item.discovery_scope !== 'local_cluster')
       if (!origin?.coordinates) return new Response('Not found', { status: 404 })
       const radians = value => value * Math.PI / 180
