@@ -2396,11 +2396,11 @@ První společně potvrzené destinace v pořadí výroby:
 2380. Toscana – regionální přehled Toskánska, středoitalského regionu s renesanční Florencií, středověkými městy, zvlněnou krajinou, vinicemi, pobřežím a ostrovy toskánského souostroví — HOTOVO
 2381. Firenze – hlavní město metropolitní oblasti Firenze a regionu Toscana, kolébka renesance s dómem, galerií Uffizi, paláci a historickým centrem UNESCO — HOTOVO
 2382. Empoli – druhé nejlidnatější město metropolitní oblasti Firenze, historické centrum v údolí Arna s muzei, kostely a živou obchodní tradicí — HOTOVO
-2383. Arezzo – hlavní město provincie Arezzo, historické toskánské město s Piazza Grande, středověkými kostely, freskami a etruským dědictvím
-2384. Montevarchi – druhé největší město provincie Arezzo, živé centrum Valdarno s historickým jádrem, muzei a obchodní tradicí
-2385. Grosseto – hlavní město provincie Grosseto, opevněné historické centrum v Maremma s dómem, náměstími a blízkostí přírodních parků i pobřeží
-2386. Follonica – druhé největší město provincie Grosseto, přímořské letovisko s plážemi, promenádou a průmyslovou historií železářství
-2387. Livorno – hlavní město provincie Livorno, významný přístav s kanály čtvrti Venezia Nuova, pevnostmi, promenádou a námořní kulturou
+2383. Arezzo – hlavní město provincie Arezzo, historické toskánské město s Piazza Grande, středověkými kostely, freskami a etruským dědictvím — HOTOVO
+2384. Montevarchi – druhé největší město provincie Arezzo, živé centrum Valdarno s historickým jádrem, muzei a obchodní tradicí — HOTOVO
+2385. Grosseto – hlavní město provincie Grosseto, opevněné historické centrum v Maremma s dómem, náměstími a blízkostí přírodních parků i pobřeží — HOTOVO
+2386. Follonica – druhé největší město provincie Grosseto, přímořské letovisko s plážemi, promenádou a průmyslovou historií železářství — HOTOVO
+2387. Livorno – hlavní město provincie Livorno, významný přístav s kanály čtvrti Venezia Nuova, pevnostmi, promenádou a námořní kulturou — HOTOVO
 2388. Piombino – druhé největší město provincie Livorno, historický přístav na pobřeží Tyrhénského moře s pevnostmi a výhledy na ostrov Elba
 2389. Lucca – hlavní město provincie Lucca, zachovalé historické město s renesančními hradbami, románskými kostely, věžemi a náměstími
 2390. Viareggio – druhé největší město provincie Lucca, elegantní přímořské letovisko s dlouhými plážemi, secesní architekturou a karnevalovou tradicí
