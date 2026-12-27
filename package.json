@@ -12,7 +12,7 @@
     "geography:generate": "node scripts/geography/generate-relations.mjs",
     "geography:generate:spatial": "node scripts/geography/generate-relations.mjs --spatial",
     "test:geography": "npm run sitemap:check && npm run geography:photos:check && npm run geography:seo-map:build && npm run geography:seo-map:check && node --test tests/geography/*.test.mjs",
-    "test:city": "node scripts/geography/test-city.mjs",
+    "test:city": "node scripts/geography/test-city.mjs",\n    "seo:headings:check": "node scripts/geography/audit-destination-headings.mjs --changed",
     "test:changed-cities": "node scripts/geography/test-city.mjs --changed",
     "geography:spatial:build": "node scripts/geography/build-spatial-shards.mjs",
     "geography:spatial:check": "node scripts/geography/build-spatial-shards.mjs --check",

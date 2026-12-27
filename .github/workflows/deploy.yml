@@ -84,6 +84,13 @@ jobs:
             npm install --before=2026-12-10T00:00:00Z
           fi
 
+      - name: Audit destination heading identity in all seven SSR locales
+        if: steps.plan.outputs.test_files != '' || steps.plan.outputs.run_build == 'true'
+        env:
+          EE_BASE_SHA: ${{ github.event.before || github.event.pull_request.base.sha }}
+          EE_HEAD_SHA: ${{ github.sha }}
+        run: node scripts/geography/audit-destination-headings.mjs --changed
+
       - name: Synchronize spatial shards with destination registry
         id: sync
         if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || steps.registration.outputs.pending_destination_ids != '' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
