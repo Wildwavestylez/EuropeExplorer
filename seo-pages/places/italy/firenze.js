@@ -1,5 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/firenze',ID='it-firenze',CENTER={lat:'43.7696',lon:'11.2558',zoom:'14'},LOCALES=['cs','de','en','es','fr','it','nl']
+const localizedPath=lang=>'/'+lang+SLUG
+const hreflangHtml=lang=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+localizedPath(l)+'">').join('')
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Florence%20Cathedral%20-%20Santa%20Maria%20del%20Fiore.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/Category:Florence_Cathedral',author:'Wikimedia Commons contributors',license:'See individual file page',licenseUrl:'https://commons.wikimedia.org/wiki/Category:Florence_Cathedral',width:1600,height:900}
 const COUNTRY={cs:'Itálie',de:'Italien',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'}
 const T={
