@@ -411,6 +411,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-piacenza",
+      "name": "Piacenza",
+      "route": "/places/italy/piacenza",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.0522,
+        "lon": 9.6929
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Piacenza",
+        "de": "Piacenza",
+        "en": "Piacenza",
+        "es": "Piacenza",
+        "fr": "Plaisance",
+        "it": "Piacenza",
+        "nl": "Piacenza"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-sesto-san-giovanni",
       "name": "Sesto San Giovanni",
       "route": "/places/italy/sesto-san-giovanni",

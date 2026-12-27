@@ -1,5 +1,5 @@
 {
-  "registry_version": 1707,
+  "registry_version": 1708,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90962,6 +90962,55 @@
         "https://commons.wikimedia.org/wiki/File:Duomo_(Fidenza)_-_facciata_1_2022-07-18.jpg"
       ],
       "editorial_notes": "Fidenza, druhé největší město provincie Parma, historické centrum s románskou katedrálou San Donnino budovanou od 12. století, výraznou sochařskou fasádou spojenou s Benedettem Antelimim a tradicí Via Francigena. Okolí Piazza Duomo zahrnuje archeologické pozůstatky římského mostu přes Stirone a středověkou věž bývalé brány San Donnino. Město se do roku 1927 nazývalo Borgo San Donnino. Centrum 44.8665,10.0575 zoom 16. Hero fotografie: Duomo (Fidenza) - facciata 1 2022-07-18.jpg, Parma1983, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "it-piacenza",
+      "name": "Piacenza",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/piacenza",
+      "source_file": "seo-pages/places/italy/piacenza.js",
+      "coordinates": {
+        "lat": 45.0522,
+        "lon": 9.6929
+      },
+      "parent_id": "it-emilia-romagna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Piacenza",
+        "de": "Piacenza",
+        "en": "Piacenza",
+        "es": "Piacenza",
+        "fr": "Plaisance",
+        "it": "Piacenza",
+        "nl": "Piacenza"
+      },
+      "aliases": [
+        "Piacenza",
+        "Piacenza Italy",
+        "Piacenza Emilia-Romagna"
+      ],
+      "sources": [
+        "https://visitpiacenza.it/en/art-and-culture/piazza-dei-cavalli-2/",
+        "https://visitpiacenza.it/en/art-and-culture/cathedral/",
+        "https://www.comune.piacenza.it/",
+        "https://commons.wikimedia.org/wiki/File:Palazzo_Gotico_-_Piacenza.jpg"
+      ],
+      "editorial_notes": "Piacenza, historické město na pravém břehu Pádu s významnou románskou katedrálou Santa Maria Assunta e Santa Giustina, jejíž stavba začala 1122. Piazza Cavalli tvoří historické městské centrum s Palazzo Gotico z konce 13. století a jezdeckými sochami Alessandra Farnese a Ranuccia I. Centrum 45.0522,9.6929 zoom 16. Hero fotografie Palazzo Gotico, Wikimedia Commons; před publikací ověřit autora a přesnou licenci."
     }
   ],
   "version": 1589
