@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-massa",
+      "name": "Massa",
+      "route": "/places/italy/massa",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.0354,
+        "lon": 10.1394
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Massa",
+        "de": "Massa",
+        "en": "Massa",
+        "es": "Massa",
+        "fr": "Massa",
+        "it": "Massa",
+        "nl": "Massa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-modena",
       "name": "Modena",
       "route": "/places/italy/modena",
