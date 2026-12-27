@@ -15,7 +15,7 @@ const T={
     "cta": "Prozkoumat Perugii na mapě",
     "h2": "Etruské základy, středověká náměstí a město studentů",
     "story": "Perugia se zvedá nad údolím Tibery v srdci Umbrie a její historie sahá k etruskému městu, jehož hradby a brány dodnes určují podobu starého centra. Na Piazza IV Novembre se setkávají Palazzo dei Priori, katedrála San Lorenzo a Fontana Maggiore, mistrovské dílo Nicoly a Giovanniho Pisana dokončené ve 13. století. Pod ulicemi se skrývají vrstvy římského a středověkého města, zatímco strmé uličky, schodiště a vyhlídky odhalují kopcovitou krajinu. Perugia je také univerzitním centrem s tradicí sahající do roku 1308 a městem umění, festivalů i čokolády. Historické jádro si zachovává každodenní život a poloha nabízí výpravy do Assisi, Trasimena i dalších umbrijských měst. Výhledy z hradeb připomínají, jak pevně je město spojené s okolní krajinou.",
-    "alt": "Fontana Maggiore na Piazza IV Novembre v historickém centru Perugie"
+    "alt": "Fontana Maggiore a Palazzo dei Priori na náměstí Piazza IV Novembre v Perugii"
   },
   "de": {
     "title": "Perugia – Fontana Maggiore, etruskisches Erbe und Universitätsstadt Umbrien | Europe Explorer",
@@ -26,7 +26,7 @@ const T={
     "cta": "Perugia auf der Karte entdecken",
     "h2": "Etruskische Ursprünge, mittelalterliche Plätze und studentisches Leben",
     "story": "Perugia erhebt sich über dem Tibertal im Herzen Umbriens. Ihre Geschichte reicht bis zu einer etruskischen Stadt zurück, deren Mauern und Tore noch heute das historische Zentrum prägen. Auf der Piazza IV Novembre stehen der Palazzo dei Priori, die Kathedrale San Lorenzo und die Fontana Maggiore, ein Meisterwerk von Nicola und Giovanni Pisano aus dem 13. Jahrhundert. Unter den Straßen liegen Schichten der römischen und mittelalterlichen Stadt; steile Gassen, Treppen und Aussichtspunkte öffnen den Blick auf die hügelige Landschaft. Perugia ist ein Universitätszentrum mit Tradition seit 1308 und eine Stadt der Kunst, Festivals und Schokolade. Die Altstadt bleibt lebendig, keine bloße Kulisse. Ihre Lage macht Ausflüge nach Assisi, zum Trasimenischen See und in andere umbrische Städte leicht.",
-    "alt": "Fontana Maggiore auf der Piazza IV Novembre in Perugias historischem Zentrum"
+    "alt": "Fontana Maggiore und Palazzo dei Priori auf der Piazza IV Novembre in Perugia"
   },
   "en": {
     "title": "Perugia – Fontana Maggiore, Etruscan heritage and Umbria’s university city | Europe Explorer",
@@ -37,7 +37,7 @@ const T={
     "cta": "Explore Perugia on the map",
     "h2": "Etruscan foundations, medieval squares and a city of students",
     "story": "Perugia rises above the Tiber valley in the heart of Umbria, with a history reaching back to an Etruscan settlement whose walls and gates still shape the old centre. Piazza IV Novembre brings together Palazzo dei Priori, San Lorenzo Cathedral and Fontana Maggiore, the celebrated 13th-century fountain sculpted by Nicola and Giovanni Pisano. Beneath the streets lie layers of Roman and medieval city, while steep lanes, stairways and viewpoints reveal the surrounding hill country. Perugia is a university centre with a tradition dating to 1308, as well as a city of art, festivals and chocolate. Its historic core remains a place of everyday life, not just a backdrop of monuments. The hilltop setting makes it a base for Assisi, Lake Trasimeno and other Umbrian towns.",
-    "alt": "Fontana Maggiore on Piazza IV Novembre in Perugia’s historic centre"
+    "alt": "Fontana Maggiore and Palazzo dei Priori on Piazza IV Novembre in Perugia"
   },
   "es": {
     "title": "Perugia – Fontana Maggiore, herencia etrusca y ciudad universitaria de Umbría | Europe Explorer",
@@ -48,7 +48,7 @@ const T={
     "cta": "Explorar Perugia en el mapa",
     "h2": "Raíces etruscas, plazas medievales y una ciudad de estudiantes",
     "story": "Perugia se eleva sobre el valle del Tíber, en el corazón de Umbría, y su historia se remonta a una ciudad etrusca cuyas murallas y puertas aún definen el centro antiguo. En Piazza IV Novembre se encuentran el Palazzo dei Priori, la catedral de San Lorenzo y la Fontana Maggiore, obra maestra del siglo XIII de Nicola y Giovanni Pisano. Bajo las calles permanecen capas de la ciudad romana y medieval, mientras callejones empinados, escaleras y miradores abren vistas sobre las colinas. Perugia es un centro universitario con tradición desde 1308 y una ciudad de arte, festivales y chocolate. Su núcleo histórico sigue siendo un lugar de vida cotidiana, no solo un escenario monumental. Desde aquí se llega a Asís, al lago Trasimeno y a otras localidades de Umbría.",
-    "alt": "Fontana Maggiore en Piazza IV Novembre, en el centro histórico de Perugia"
+    "alt": "Fontana Maggiore y Palazzo dei Priori en Piazza IV Novembre, Perugia"
   },
   "fr": {
     "title": "Pérouse – Fontana Maggiore, héritage étrusque et ville universitaire d’Ombrie | Europe Explorer",
@@ -59,7 +59,7 @@ const T={
     "cta": "Explorer Pérouse sur la carte",
     "h2": "Origines étrusques, places médiévales et ville étudiante",
     "story": "Pérouse domine la vallée du Tibre au cœur de l’Ombrie. Son histoire remonte à une cité étrusque dont les remparts et les portes dessinent encore le centre ancien. Sur la Piazza IV Novembre se trouvent le Palazzo dei Priori, la cathédrale San Lorenzo et la Fontana Maggiore, chef-d’œuvre du XIIIe siècle sculpté par Nicola et Giovanni Pisano. Sous les rues subsistent des strates romaines et médiévales ; ruelles escarpées, escaliers et belvédères ouvrent des vues sur les collines. Pérouse est une ville universitaire dont la tradition remonte à 1308, ainsi qu’un centre d’art, de festivals et de chocolat. Son cœur historique reste un lieu de vie quotidienne, non un décor de monuments. Sa position en hauteur en fait un point de départ vers Assise, le lac Trasimène et les autres villes d’Ombrie.",
-    "alt": "Fontana Maggiore sur la Piazza IV Novembre dans le centre historique de Pérouse"
+    "alt": "Fontana Maggiore et Palazzo dei Priori sur la Piazza IV Novembre à Pérouse"
   },
   "it": {
     "title": "Perugia – Fontana Maggiore, eredità etrusca e città universitaria umbra | Europe Explorer",
@@ -70,7 +70,7 @@ const T={
     "cta": "Esplora Perugia sulla mappa",
     "h2": "Radici etrusche, piazze medievali e una città di studenti",
     "story": "Perugia domina la valle del Tevere nel cuore dell’Umbria e la sua storia risale a una città etrusca, le cui mura e porte ancora disegnano il centro antico. In Piazza IV Novembre si affacciano Palazzo dei Priori, la cattedrale di San Lorenzo e la Fontana Maggiore, capolavoro del XIII secolo scolpito da Nicola e Giovanni Pisano. Sotto le strade si conservano strati della città romana e medievale, mentre vicoli ripidi, scalinate e belvedere aprono scorci sulle colline. Perugia è un centro universitario con tradizione dal 1308, oltre che una città d’arte, festival e cioccolato. Il nucleo storico resta un luogo di vita quotidiana. La posizione sul colle la rende una base ideale per Assisi, il lago Trasimeno e gli altri centri umbri.",
-    "alt": "Fontana Maggiore in Piazza IV Novembre nel centro storico di Perugia"
+    "alt": "Fontana Maggiore e Palazzo dei Priori in Piazza IV Novembre a Perugia"
   },
   "nl": {
     "title": "Perugia – Fontana Maggiore, Etruskisch erfgoed en universiteitsstad in Umbrië | Europe Explorer",
@@ -81,7 +81,7 @@ const T={
     "cta": "Ontdek Perugia op de kaart",
     "h2": "Etruskische oorsprong, middeleeuwse pleinen en een studentenstad",
     "story": "Perugia ligt hoog boven de Tiber-vallei in het hart van Umbrië. De geschiedenis gaat terug tot een Etruskische stad waarvan muren en poorten nog steeds het oude centrum bepalen. Op Piazza IV Novembre staan Palazzo dei Priori, de kathedraal San Lorenzo en Fontana Maggiore, een meesterwerk uit de dertiende eeuw van Nicola en Giovanni Pisano. Onder de straten liggen lagen van de Romeinse en middeleeuwse stad; steile steegjes, trappen en uitzichtpunten openen panorama’s over het heuvelland. Perugia is een universiteitsstad met traditie sinds 1308 en een centrum voor kunst, festivals en chocolade. De historische kern is een plek van dagelijks leven, niet alleen een decor. De heuvelstad is een goede uitvalsbasis voor Assisi, het Trasimeense Meer en Umbrië.",
-    "alt": "Fontana Maggiore op Piazza IV Novembre in het historische centrum van Perugia"
+    "alt": "Fontana Maggiore en Palazzo dei Priori op Piazza IV Novembre in Perugia"
   }
 }
 const path=l=>"/"+l+SLUG,hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join("");
