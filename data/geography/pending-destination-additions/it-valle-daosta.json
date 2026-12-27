@@ -1,0 +1,51 @@
+{
+  "id": "it-valle-daosta",
+  "name": "Valle d’Aosta",
+  "country_code": "IT",
+  "type": "region",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/valle-daosta",
+  "source_file": "seo-pages/places/italy/valle-daosta.js",
+  "coordinates": {
+    "lat": 45.737,
+    "lon": 7.32
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Údolí Aosta",
+    "de": "Aostatal",
+    "en": "Aosta Valley",
+    "es": "Valle de Aosta",
+    "fr": "Vallée d’Aoste",
+    "it": "Valle d’Aosta",
+    "nl": "Aostadal"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Valle%20d%27Aosta%20mountains.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Valle_d%27Aosta",
+    "author": "Wikimedia Commons contributors",
+    "license": "See file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Valle_d%27Aosta",
+    "width": 1600,
+    "height": 1000
+  },
+  "sources": [
+    "https://www.lovevda.it/en",
+    "https://www.regione.vda.it/"
+  ],
+  "editorial_notes": "Valle d’Aosta is an autonomous mountain region in north-west Italy, surrounded by the highest Alpine ranges. Mont Blanc, the Matterhorn, Monte Rosa and Gran Paradiso define its scenery of deep valleys, glaciers and mountain trails. Regional capital Aosta preserves Roman landmarks, while castles and traditional villages reflect the area’s historic role along Alpine passes. The region offers skiing, summer hiking, high-mountain views and a distinctive Franco-Provençal cultural heritage. Europe Explorer brings valleys, towns and mountain destinations together in one map view."
+}
