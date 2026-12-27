@@ -1,5 +1,5 @@
 {
-  "registry_version": 1672,
+  "registry_version": 1673,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -89183,6 +89183,58 @@
         "https://www.campanadeicaduti.org/en/"
       ],
       "editorial_notes": "Seven-language destination page for Rovereto, Vallagarina town with MART contemporary art museum, historic centre, Maria Dolens peace bell, Adige cycling routes and WWI remembrance."
+    },
+    {
+      "id": "it-friuli-venezia-giulia",
+      "name": "Friuli-Venezia Giulia",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/friuli-venezia-giulia",
+      "source_file": "seo-pages/places/italy/friuli-venezia-giulia.js",
+      "coordinates": {
+        "lat": 46.07,
+        "lon": 13.2
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Furlansko-Julské Benátsko",
+        "de": "Friaul-Julisch Venetien",
+        "en": "Friuli Venezia Giulia",
+        "es": "Friuli-Venecia Julia",
+        "fr": "Frioul-Vénétie Julienne",
+        "it": "Friuli-Venezia Giulia",
+        "nl": "Friuli-Julisch Venetië"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trieste%20Miramare%20Castle%20sea.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Friuli-Venezia_Giulia",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Friuli-Venezia_Giulia",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.regione.fvg.it/",
+        "https://www.turismofvg.it/en",
+        "https://whc.unesco.org/en/list/1318"
+      ],
+      "editorial_notes": "Seven-language regional landing page for Friuli-Venezia Giulia: Trieste, Udine, Cividale, Aquileia, Adriatic beaches and lagoons, vineyards, Julian Alps, multilingual regional culture."
     }
   ],
   "version": 1589
