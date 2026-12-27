@@ -8,7 +8,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/upper-austria'
 const PHOTO = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg/960px-Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg/960px-Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt,_Austria.jpg",
   "author": "Gopavasanth",
   "license": "CC BY 4.0",
@@ -23,6 +23,8 @@ function escapeHtml(value = '') {
 
 const LANGS = {
   "cs": {
+    "country": "Rakousko",
+    "region": "Horní Rakousko",
     "locale": "cs_AT",
     "title": "Hallstatt – pravěké solné dědictví a vesnice nad jezerem | Europe Explorer",
     "description": "Objevte Hallstatt v Horním Rakousku: historické náměstí, evangelický kostel, pravěké solné doly a dědictví UNESCO.",
@@ -38,6 +40,8 @@ const LANGS = {
     "story": "Hallstatt leží mezi svahy Dachsteinu a hladinou Hallstätter See. Jeho jméno se stalo označením celé starší doby železné: nálezy z pohřebiště a sídliště, zejména z období 800–400 př. n. l., daly vzniknout pojmu hallstattská kultura. Bohatství obce po tisíciletí vyrůstalo ze soli ukryté v hoře. Těžba je doložena už v době bronzové, kolem roku 1500 př. n. l.; archeologové zde objevili také mimořádně zachované dřevěné schodiště v pravěkém dole. Historické centrum se vine v úzkém pásu mezi jezerem a skalní stěnou. Barevné domy obklopují náměstí a věž evangelického kostela vytváří známou siluetu nad vodou. Po požáru roku 1750 získala obec pozdně barokní podobu. Hallstatt je součástí kulturní krajiny Hallstatt-Dachstein / Salzkammergut, zapsané na seznam UNESCO v roce 1997."
   },
   "de": {
+    "country": "Österreich",
+    "region": "Oberösterreich",
     "locale": "de_AT",
     "title": "Hallstatt – prähistorisches Salzerbe am Hallstätter See | Europe Explorer",
     "description": "Entdecken Sie Hallstatt in Oberösterreich: den historischen Marktplatz, die evangelische Kirche, prähistorischen Salzbergbau und das UNESCO-Erbe.",
@@ -53,6 +57,8 @@ const LANGS = {
     "story": "Hallstatt liegt zwischen Dachstein und Hallstätter See. Sein Name wurde zur Bezeichnung einer Epoche der älteren Eisenzeit: Funde aus Gräberfeld und Siedlung, besonders aus 800 bis 400 v. Chr., prägten den Begriff Hallstattkultur. Der Wohlstand des Ortes beruhte über Jahrtausende auf Salz im Berg. Bergbau ist um 1500 v. Chr. belegt; Archäologen fanden eine gut erhaltene hölzerne Stiege im prähistorischen Bergwerk. Der Ortskern zieht sich schmal zwischen See und Felswand entlang. Häuser umgeben den Marktplatz, der Turm der evangelischen Kirche prägt die Silhouette am Wasser. Nach einem Brand 1750 erhielt Hallstatt sein spätbarockes Erscheinungsbild. Der Ort gehört zur UNESCO-Welterbestätte Hallstatt-Dachstein / Salzkammergut, die 1997 eingetragen wurde."
   },
   "en": {
+    "country": "Austria",
+    "region": "Upper Austria",
     "locale": "en_AT",
     "title": "Hallstatt – prehistoric salt heritage on Lake Hallstatt | Europe Explorer",
     "description": "Discover Hallstatt in Upper Austria: its historic market square, lakeside church, prehistoric salt mines and UNESCO World Heritage setting.",
@@ -68,6 +74,8 @@ const LANGS = {
     "story": "Hallstatt stands between the Dachstein slopes and Lake Hallstatt. Its name became attached to a phase of early European history: finds from the cemetery, especially those dating from 800 to 400 BC, gave the Hallstatt culture its name. For millennia, local prosperity depended on salt in the mountain. Mining is documented around 1500 BC; archaeologists uncovered a well-preserved prehistoric wooden staircase. The historic centre occupies a narrow strip between lake and rock face. Colourful houses cluster around the market square, while the Evangelical Church’s tower forms the lakeside silhouette. A fire in 1750 led to rebuilding in a late Baroque style. Hallstatt belongs to the Hallstatt-Dachstein / Salzkammergut Cultural Landscape, inscribed on the UNESCO World Heritage List in 1997."
   },
   "es": {
+    "country": "Austria",
+    "region": "Alta Austria",
     "locale": "es_AT",
     "title": "Hallstatt – legado prehistórico de la sal junto al lago | Europe Explorer",
     "description": "Descubre Hallstatt, en Alta Austria: su plaza histórica, la iglesia evangélica, las antiguas minas de sal y el patrimonio de la UNESCO.",
@@ -83,6 +91,8 @@ const LANGS = {
     "story": "Hallstatt se encuentra entre el Dachstein y el lago Hallstätter See. Su nombre quedó ligado a una etapa de la historia europea: los hallazgos del cementerio, fechados entre 800 y 400 a. C., dieron nombre a la cultura de Hallstatt. Durante milenios, la prosperidad local dependió de la sal de la montaña. La minería está documentada hacia 1500 a. C.; los arqueólogos descubrieron una escalera de madera bien conservada. El casco histórico ocupa una franja entre el lago y la pared rocosa. Las casas rodean la plaza del mercado y la torre de la iglesia evangélica dibuja la silueta junto al agua. Tras un incendio en 1750, el pueblo fue reconstruido en estilo barroco tardío. Hallstatt forma parte del paisaje cultural Hallstatt-Dachstein / Salzkammergut, inscrito por la UNESCO en 1997."
   },
   "fr": {
+    "country": "Autriche",
+    "region": "Haute-Autriche",
     "locale": "fr_AT",
     "title": "Hallstatt – héritage préhistorique du sel au bord du lac | Europe Explorer",
     "description": "Découvrez Hallstatt en Haute-Autriche : sa place historique, son église évangélique, ses mines de sel préhistoriques et son patrimoine UNESCO.",
@@ -98,6 +108,8 @@ const LANGS = {
     "story": "Hallstatt se niche entre le Dachstein et le lac Hallstätter See. Son nom désigne aussi une période européenne : les découvertes de la nécropole, datées de 800 à 400 av. J.-C., ont fait connaître la culture de Hallstatt. La prospérité locale a longtemps reposé sur le sel de la montagne. L’exploitation minière est attestée vers 1500 av. J.-C. ; les archéologues y ont découvert un escalier en bois bien conservé. Le centre historique occupe une bande entre le lac et la paroi rocheuse. Des maisons entourent la place du marché ; la flèche de l’église évangélique dessine la silhouette au bord de l’eau. Après un incendie en 1750, Hallstatt fut reconstruit dans un style baroque tardif. Le village appartient au paysage culturel Hallstatt-Dachstein / Salzkammergut, inscrit à l’UNESCO en 1997."
   },
   "it": {
+    "country": "Austria",
+    "region": "Alta Austria",
     "locale": "it_AT",
     "title": "Hallstatt – l’eredità preistorica del sale sul lago | Europe Explorer",
     "description": "Scopri Hallstatt nell’Alta Austria: la piazza storica, la chiesa evangelica, le miniere preistoriche di sale e il patrimonio UNESCO.",
@@ -113,6 +125,8 @@ const LANGS = {
     "story": "Hallstatt sorge tra il Dachstein e il lago Hallstätter See. Il suo nome è diventato quello di una fase della storia europea: i ritrovamenti della necropoli, datati tra l’800 e il 400 a.C., hanno dato il nome alla cultura di Hallstatt. Per millenni la prosperità locale è dipesa dal sale nella montagna. L’attività mineraria è attestata intorno al 1500 a.C.; gli archeologi hanno rinvenuto una scala lignea ben conservata. Il centro storico occupa una fascia tra il lago e la parete rocciosa. Case circondano la piazza del mercato e la torre della chiesa evangelica disegna il profilo del borgo sull’acqua. Dopo un incendio nel 1750, Hallstatt fu ricostruita in stile tardo barocco. Il paese fa parte del paesaggio culturale Hallstatt-Dachstein / Salzkammergut, inserito nella lista UNESCO nel 1997."
   },
   "nl": {
+    "country": "Oostenrijk",
+    "region": "Opper-Oostenrijk",
     "locale": "nl_AT",
     "title": "Hallstatt – prehistorisch zouterfgoed aan het meer | Europe Explorer",
     "description": "Ontdek Hallstatt in Opper-Oostenrijk: het historische marktplein, de evangelische kerk, prehistorische zoutmijnen en UNESCO-erfgoed.",
