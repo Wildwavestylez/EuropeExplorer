@@ -1,5 +1,5 @@
 {
-  "registry_version": 1734,
+  "registry_version": 1735,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -92331,6 +92331,61 @@
         "https://commons.wikimedia.org/wiki/File:Siena-piazza-campo.jpeg"
       ],
       "editorial_notes": "Siena, Tuscan provincial capital and UNESCO World Heritage historic centre. The city preserves a medieval urban fabric largely formed between the 12th and 15th centuries across three hills, with historic walls and winding streets. Piazza del Campo is shell-shaped, divided into nine sections associated with the Government of the Nine; landmarks include Palazzo Pubblico, Torre del Mangia and Fonte Gaia. Nearby Cathedral of Santa Maria Assunta has black-and-white marble, sculptures and exceptional floor. Siena's 17 contrade retain distinctive symbols, colours and community identity; Palio horse races are held twice yearly on 2 July and 16 August in Piazza del Campo. Santa Maria della Scala was a medieval hospital and pilgrimage/welfare complex along Via Francigena, now a museum complex. Center map at Campo 43.3186,11.3306 zoom 16. Representative photo of Piazza del Campo by YoungNerd from Wikimedia Commons, CC0 1.0, use credited file page and license. Complete localized SSR SEO in cs/de/en/es/fr/it/nl, canonicals/hreflang, schema City, one canonical H1 and one unique localized H2, map deep link, Tuscany breadcrumb, registry-backed Europe-wide discovery."
+    },
+    {
+      "id": "it-poggibonsi",
+      "name": "Poggibonsi",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/poggibonsi",
+      "source_file": "seo-pages/places/italy/poggibonsi.js",
+      "coordinates": {
+        "lat": 43.461519,
+        "lon": 11.1478
+      },
+      "parent_id": "it-toscana",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poggibonsi",
+        "de": "Poggibonsi",
+        "en": "Poggibonsi",
+        "es": "Poggibonsi",
+        "fr": "Poggibonsi",
+        "it": "Poggibonsi",
+        "nl": "Poggibonsi"
+      },
+      "aliases": [
+        "Poggibonsi",
+        "Poggibonsi, Tuscany",
+        "Poggibonsi, Siena",
+        "Poggibonsi, Italy",
+        "Val d’Elsa"
+      ],
+      "sources": [
+        "https://www.comune.poggibonsi.si.it/it/vivere/fortezza-medicea-di-poggio-imperiale",
+        "https://www.comune.poggibonsi.si.it/it/vivere/il-cassero-della-fortezza-medicea-di-poggio-imperiale",
+        "https://www.comune.poggibonsi.si.it/it/vivere/il-parco-della-fortezza-medicea-di-poggio-imperiale",
+        "https://www.comune.poggibonsi.si.it/it/vivere/743356",
+        "https://www.visittuscany.com/en/towns-and-villages/poggibonsi/",
+        "https://www.museisenesi.org/en/museo/archaeodrome-of-poggibonsi/",
+        "https://cultura.toscana.it/en/luogo/-/dettaglio/parco-archeologico-e-tecnologico-di-poggio-imperiale/a41929d9-d879-40b9-b890-5ce65aed4f4f",
+        "https://commons.wikimedia.org/wiki/File:PoggibonsiFortezzaMediceaDiPoggioImperialeBastione1.jpg"
+      ],
+      "editorial_notes": "Poggibonsi, city in the upper Val d’Elsa in the Province of Siena, Tuscany, on historic routes between Florence and Siena and along the Via Francigena. Borgo Marturi and the fortified settlement of Poggio Bonizio are linked to medieval pilgrim routes and Florence–Siena rivalry; Poggio Bonizio was destroyed in 1270. Archaeological excavations on Poggio Imperiale since 1993 uncovered settlement layers from late antiquity and the early Middle Ages and remains of the castle. Lorenzo de’ Medici commissioned Giuliano da Sangallo to design a major fortress in the late 15th century; its ring walls and pentagonal Cassero survive, while the planned town was never completed. The archaeological park includes a documentation centre and the Archeodromo, a reconstructed Carolingian village demonstrating early medieval life and crafts. The Gothic Basilica of San Lucchese, built around 1252, is dedicated to the city's patron saint and includes works by Cennino Cennini. Poggibonsi is a contemporary commercial and industrial centre, known for furniture-making and local wine and olive oil trade, framed by the Tuscan hills of Val d’Elsa. Representative map/photo location: Medici Fortress bastion, 43.461519,11.147800, zoom 15. Hero photo: PoggibonsiFortezzaMediceaDiPoggioImperialeBastione1.jpg by LigaDue, Wikimedia Commons, CC BY-SA 4.0. Seven-language SSR page cs/de/en/es/fr/it/nl with canonical/hreflang, schema City, one localized H1 and one H2, map deep link, Tuscany breadcrumb, registry-backed Europe-wide discovery."
     }
   ],
   "version": 1589
