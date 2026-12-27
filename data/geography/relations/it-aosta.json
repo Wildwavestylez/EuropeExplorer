@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "it-valle-daosta",
-        "name": "Údolí Aosta",
-        "route": "/places/italy/valle-daosta",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 0
-      },
-      {
         "id": "it-sarre",
         "name": "Sarre",
         "route": "/places/italy/sarre",
@@ -65,17 +57,17 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
       }
     ],
     "de": [
-      {
-        "id": "it-valle-daosta",
-        "name": "Aostatal",
-        "route": "/places/italy/valle-daosta",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "it-sarre",
         "name": "Sarre",
@@ -131,18 +123,18 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
       }
     ],
     "en": [
       {
-        "id": "it-valle-daosta",
-        "name": "Aosta Valley",
-        "route": "/places/italy/valle-daosta",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 0
-      },
-      {
         "id": "it-sarre",
         "name": "Sarre",
         "route": "/places/italy/sarre",
@@ -197,18 +189,18 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
       }
     ],
     "es": [
       {
-        "id": "it-valle-daosta",
-        "name": "Valle de Aosta",
-        "route": "/places/italy/valle-daosta",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 0
-      },
-      {
         "id": "it-sarre",
         "name": "Sarre",
         "route": "/places/italy/sarre",
@@ -263,18 +255,18 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
       }
     ],
     "fr": [
       {
-        "id": "it-valle-daosta",
-        "name": "Vallée d’Aoste",
-        "route": "/places/italy/valle-daosta",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 0
-      },
-      {
         "id": "it-sarre",
         "name": "Sarre",
         "route": "/places/italy/sarre",
@@ -329,18 +321,18 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
       }
     ],
     "it": [
       {
-        "id": "it-valle-daosta",
-        "name": "Valle d’Aosta",
-        "route": "/places/italy/valle-daosta",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 0
-      },
-      {
         "id": "it-sarre",
         "name": "Sarre",
         "route": "/places/italy/sarre",
@@ -395,18 +387,18 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
       }
     ],
     "nl": [
       {
-        "id": "it-valle-daosta",
-        "name": "Aostadal",
-        "route": "/places/italy/valle-daosta",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 0
-      },
-      {
         "id": "it-sarre",
         "name": "Sarre",
         "route": "/places/italy/sarre",
@@ -461,6 +453,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
       }
     ]
   }

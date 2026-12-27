@@ -3,28 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-kanton-geneve",
-        "name": "Kanton Genève",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
-      {
         "id": "ch-lausanne",
         "name": "Lausanne",
         "route": "/places/switzerland/lausanne",
         "country_code": "CH",
         "type": "city",
         "distance_km": 52
-      },
-      {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 55
       },
       {
         "id": "ch-vevey",
@@ -59,23 +43,31 @@
         "distance_km": 83
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Jezero Neuchâtel a vinařská krajina",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
         "country_code": "CH",
-        "type": "region",
-        "distance_km": 88
+        "type": "natural_place",
+        "distance_km": 92
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion (Sitten)",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 97
       }
     ],
     "de": [
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Kanton Genf",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausanne",
@@ -83,14 +75,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 52
-      },
-      {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 55
       },
       {
         "id": "ch-vevey",
@@ -125,23 +109,31 @@
         "distance_km": 83
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Neuenburgersee und Weinlandschaft",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
         "country_code": "CH",
-        "type": "region",
-        "distance_km": 88
+        "type": "natural_place",
+        "distance_km": 92
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sitten",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Areuse-Schlucht",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 97
       }
     ],
     "en": [
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Canton of Geneva",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausanne",
@@ -149,14 +141,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 52
-      },
-      {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 55
       },
       {
         "id": "ch-vevey",
@@ -191,23 +175,31 @@
         "distance_km": 83
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Lake Neuchâtel and wine country",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
         "country_code": "CH",
-        "type": "region",
-        "distance_km": 88
+        "type": "natural_place",
+        "distance_km": 92
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 97
       }
     ],
     "es": [
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Cantón de Ginebra",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausana",
@@ -217,14 +209,6 @@
         "distance_km": 52
       },
       {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 55
-      },
-      {
         "id": "ch-vevey",
         "name": "Vevey",
         "route": "/places/switzerland/vevey",
@@ -257,23 +241,31 @@
         "distance_km": 83
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Lago de Neuchâtel y paisaje vitícola",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
         "country_code": "CH",
-        "type": "region",
-        "distance_km": 88
+        "type": "natural_place",
+        "distance_km": 92
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gargantas del Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 97
       }
     ],
     "fr": [
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Canton de Genève",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausanne",
@@ -283,14 +275,6 @@
         "distance_km": 52
       },
       {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 55
-      },
-      {
         "id": "ch-vevey",
         "name": "Vevey",
         "route": "/places/switzerland/vevey",
@@ -323,23 +307,31 @@
         "distance_km": 83
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Lac de Neuchâtel et paysage viticole",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
         "country_code": "CH",
-        "type": "region",
-        "distance_km": 88
+        "type": "natural_place",
+        "distance_km": 92
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 97
       }
     ],
     "it": [
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Canton Ginevra",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-lausanne",
         "name": "Losanna",
@@ -349,14 +341,6 @@
         "distance_km": 52
       },
       {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 55
-      },
-      {
         "id": "ch-vevey",
         "name": "Vevey",
         "route": "/places/switzerland/vevey",
@@ -389,23 +373,31 @@
         "distance_km": 83
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Lago di Neuchâtel e paesaggio viticolo",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
         "country_code": "CH",
-        "type": "region",
-        "distance_km": 88
+        "type": "natural_place",
+        "distance_km": 92
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 97
       }
     ],
     "nl": [
-      {
-        "id": "ch-kanton-geneve",
-        "name": "Kanton Genève",
-        "route": "/places/switzerland/kanton-geneve",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausanne",
@@ -415,14 +407,6 @@
         "distance_km": 52
       },
       {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 55
-      },
-      {
         "id": "ch-vevey",
         "name": "Vevey",
         "route": "/places/switzerland/vevey",
@@ -455,12 +439,28 @@
         "distance_km": 83
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Meer van Neuchâtel en wijnlandschap",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
+        "id": "ch-creux-du-van",
+        "name": "Creux du Van",
+        "route": "/places/switzerland/creux-du-van",
         "country_code": "CH",
-        "type": "region",
-        "distance_km": 88
+        "type": "natural_place",
+        "distance_km": 92
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 94
+      },
+      {
+        "id": "ch-gorges-de-l-areuse",
+        "name": "Gorges de l’Areuse",
+        "route": "/places/switzerland/gorges-de-l-areuse",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 97
       }
     ]
   }

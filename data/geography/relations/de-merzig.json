@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "de-saarland",
-        "name": "Saarland",
-        "route": "/places/germany/saarland",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 10
-      },
-      {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
         "route": "/places/germany/losheim-am-see",
@@ -62,6 +54,14 @@
         "id": "de-tholey",
         "name": "Tholey",
         "route": "/places/germany/tholey",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -69,14 +69,6 @@
     ],
     "de": [
       {
-        "id": "de-saarland",
-        "name": "Saarland",
-        "route": "/places/germany/saarland",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 10
-      },
-      {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
         "route": "/places/germany/losheim-am-see",
@@ -128,6 +120,14 @@
         "id": "de-tholey",
         "name": "Tholey",
         "route": "/places/germany/tholey",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -135,14 +135,6 @@
     ],
     "en": [
       {
-        "id": "de-saarland",
-        "name": "Saarland",
-        "route": "/places/germany/saarland",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 10
-      },
-      {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
         "route": "/places/germany/losheim-am-see",
@@ -194,6 +186,14 @@
         "id": "de-tholey",
         "name": "Tholey",
         "route": "/places/germany/tholey",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -201,14 +201,6 @@
     ],
     "es": [
       {
-        "id": "de-saarland",
-        "name": "Sarre",
-        "route": "/places/germany/saarland",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 10
-      },
-      {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
         "route": "/places/germany/losheim-am-see",
@@ -260,6 +252,14 @@
         "id": "de-tholey",
         "name": "Tholey",
         "route": "/places/germany/tholey",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -267,14 +267,6 @@
     ],
     "fr": [
       {
-        "id": "de-saarland",
-        "name": "Sarre",
-        "route": "/places/germany/saarland",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 10
-      },
-      {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
         "route": "/places/germany/losheim-am-see",
@@ -326,6 +318,14 @@
         "id": "de-tholey",
         "name": "Tholey",
         "route": "/places/germany/tholey",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
@@ -333,13 +333,71 @@
     ],
     "it": [
       {
-        "id": "de-saarland",
-        "name": "Saarland",
-        "route": "/places/germany/saarland",
+        "id": "de-losheim-am-see",
+        "name": "Losheim am See",
+        "route": "/places/germany/losheim-am-see",
         "country_code": "DE",
-        "type": "region",
-        "distance_km": 10
+        "type": "city",
+        "distance_km": 11
       },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "de-wadern",
+        "name": "Wadern",
+        "route": "/places/germany/wadern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-eppelborn",
+        "name": "Eppelborn",
+        "route": "/places/germany/eppelborn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "de-voelklingen",
+        "name": "Völklingen",
+        "route": "/places/germany/voelklingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-tholey",
+        "name": "Tholey",
+        "route": "/places/germany/tholey",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
       {
         "id": "de-losheim-am-see",
         "name": "Losheim am See",
@@ -395,69 +453,11 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
-      }
-    ],
-    "nl": [
-      {
-        "id": "de-saarland",
-        "name": "Saarland",
-        "route": "/places/germany/saarland",
-        "country_code": "DE",
-        "type": "region",
-        "distance_km": 10
       },
       {
-        "id": "de-losheim-am-see",
-        "name": "Losheim am See",
-        "route": "/places/germany/losheim-am-see",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "de-dillingen-saar",
-        "name": "Dillingen/Saar",
-        "route": "/places/germany/dillingen-saar",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "de-saarlouis",
-        "name": "Saarlouis",
-        "route": "/places/germany/saarlouis",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-wadern",
-        "name": "Wadern",
-        "route": "/places/germany/wadern",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "de-eppelborn",
-        "name": "Eppelborn",
-        "route": "/places/germany/eppelborn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "de-voelklingen",
-        "name": "Völklingen",
-        "route": "/places/germany/voelklingen",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "de-tholey",
-        "name": "Tholey",
-        "route": "/places/germany/tholey",
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29

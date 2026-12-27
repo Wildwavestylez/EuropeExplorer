@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-kanton-ticino",
-        "name": "Kanton Ticino",
-        "route": "/places/switzerland/kanton-ticino",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
-      {
         "id": "ch-valle-verzasca",
         "name": "Valle Verzasca",
         "route": "/places/switzerland/valle-verzasca",
@@ -65,17 +57,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "de": [
-      {
-        "id": "ch-kanton-ticino",
-        "name": "Kanton Tessin",
-        "route": "/places/switzerland/kanton-ticino",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-valle-verzasca",
         "name": "Verzascatal",
@@ -131,17 +123,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "en": [
-      {
-        "id": "ch-kanton-ticino",
-        "name": "Canton of Ticino",
-        "route": "/places/switzerland/kanton-ticino",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-valle-verzasca",
         "name": "Verzasca Valley",
@@ -197,17 +189,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "es": [
-      {
-        "id": "ch-kanton-ticino",
-        "name": "Cantón del Tesino",
-        "route": "/places/switzerland/kanton-ticino",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-valle-verzasca",
         "name": "Valle Verzasca",
@@ -263,17 +255,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "fr": [
-      {
-        "id": "ch-kanton-ticino",
-        "name": "Canton du Tessin",
-        "route": "/places/switzerland/kanton-ticino",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-valle-verzasca",
         "name": "Vallée de la Verzasca",
@@ -329,17 +321,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "it": [
-      {
-        "id": "ch-kanton-ticino",
-        "name": "Cantone Ticino",
-        "route": "/places/switzerland/kanton-ticino",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-valle-verzasca",
         "name": "Valle Verzasca",
@@ -395,17 +387,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "nl": [
-      {
-        "id": "ch-kanton-ticino",
-        "name": "Kanton Ticino",
-        "route": "/places/switzerland/kanton-ticino",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 0
-      },
       {
         "id": "ch-valle-verzasca",
         "name": "Verzasca-dal",
@@ -461,6 +453,14 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 45
+      },
+      {
+        "id": "it-lecco",
+        "name": "Lecco",
+        "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ]
   }

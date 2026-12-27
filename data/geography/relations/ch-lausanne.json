@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 7
-      },
-      {
         "id": "ch-vevey",
         "name": "Vevey",
         "route": "/places/switzerland/vevey",
@@ -35,14 +27,6 @@
         "distance_km": 35
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Jezero Neuchâtel a vinařská krajina",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 39
-      },
-      {
         "id": "ch-creux-du-van",
         "name": "Creux du Van",
         "route": "/places/switzerland/creux-du-van",
@@ -65,17 +49,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 51
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
       }
     ],
     "de": [
-      {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 7
-      },
       {
         "id": "ch-vevey",
         "name": "Vevey",
@@ -101,14 +93,6 @@
         "distance_km": 35
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Neuenburgersee und Weinlandschaft",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 39
-      },
-      {
         "id": "ch-creux-du-van",
         "name": "Creux du Van",
         "route": "/places/switzerland/creux-du-van",
@@ -131,17 +115,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 51
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genf",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuenburg",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
       }
     ],
     "en": [
-      {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 7
-      },
       {
         "id": "ch-vevey",
         "name": "Vevey",
@@ -165,14 +157,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Lake Neuchâtel and wine country",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 39
       },
       {
         "id": "ch-creux-du-van",
@@ -197,17 +181,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 51
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Geneva",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
       }
     ],
     "es": [
-      {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 7
-      },
       {
         "id": "ch-vevey",
         "name": "Vevey",
@@ -231,14 +223,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Lago de Neuchâtel y paisaje vitícola",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 39
       },
       {
         "id": "ch-creux-du-van",
@@ -263,17 +247,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 51
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginebra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
       }
     ],
     "fr": [
-      {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 7
-      },
       {
         "id": "ch-vevey",
         "name": "Vevey",
@@ -297,14 +289,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Lac de Neuchâtel et paysage viticole",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 39
       },
       {
         "id": "ch-creux-du-van",
@@ -329,17 +313,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 51
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
       }
     ],
     "it": [
-      {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 7
-      },
       {
         "id": "ch-vevey",
         "name": "Vevey",
@@ -363,14 +355,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Lago di Neuchâtel e paesaggio viticolo",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 39
       },
       {
         "id": "ch-creux-du-van",
@@ -395,17 +379,25 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 51
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginevra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
       }
     ],
     "nl": [
-      {
-        "id": "ch-lavaux",
-        "name": "Lavaux",
-        "route": "/places/switzerland/lavaux",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 7
-      },
       {
         "id": "ch-vevey",
         "name": "Vevey",
@@ -431,14 +423,6 @@
         "distance_km": 35
       },
       {
-        "id": "ch-lac-neuchatel-vineyards",
-        "name": "Meer van Neuchâtel en wijnlandschap",
-        "route": "/places/switzerland/lac-neuchatel-vineyards",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 39
-      },
-      {
         "id": "ch-creux-du-van",
         "name": "Creux du Van",
         "route": "/places/switzerland/creux-du-van",
@@ -461,6 +445,22 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 51
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
       }
     ]
   }

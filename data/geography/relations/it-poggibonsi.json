@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "it-toscana",
-        "name": "Toskánsko",
-        "route": "/places/italy/toscana",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 14
-      },
-      {
         "id": "it-siena",
         "name": "Siena",
         "route": "/places/italy/siena",
@@ -65,17 +57,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "it-cascina",
+        "name": "Cascina",
+        "route": "/places/italy/cascina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "de": [
-      {
-        "id": "it-toscana",
-        "name": "Toskana",
-        "route": "/places/italy/toscana",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 14
-      },
       {
         "id": "it-siena",
         "name": "Siena",
@@ -131,17 +123,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "it-cascina",
+        "name": "Cascina",
+        "route": "/places/italy/cascina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "en": [
-      {
-        "id": "it-toscana",
-        "name": "Tuscany",
-        "route": "/places/italy/toscana",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 14
-      },
       {
         "id": "it-siena",
         "name": "Siena",
@@ -197,17 +189,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "it-cascina",
+        "name": "Cascina",
+        "route": "/places/italy/cascina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "es": [
-      {
-        "id": "it-toscana",
-        "name": "Toscana",
-        "route": "/places/italy/toscana",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 14
-      },
       {
         "id": "it-siena",
         "name": "Siena",
@@ -263,17 +255,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "it-cascina",
+        "name": "Cascina",
+        "route": "/places/italy/cascina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "fr": [
-      {
-        "id": "it-toscana",
-        "name": "Toscane",
-        "route": "/places/italy/toscana",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 14
-      },
       {
         "id": "it-siena",
         "name": "Sienne",
@@ -329,17 +321,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "it-cascina",
+        "name": "Cascina",
+        "route": "/places/italy/cascina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "it": [
-      {
-        "id": "it-toscana",
-        "name": "Toscana",
-        "route": "/places/italy/toscana",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 14
-      },
       {
         "id": "it-siena",
         "name": "Siena",
@@ -395,17 +387,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "it-cascina",
+        "name": "Cascina",
+        "route": "/places/italy/cascina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "nl": [
-      {
-        "id": "it-toscana",
-        "name": "Toscane",
-        "route": "/places/italy/toscana",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 14
-      },
       {
         "id": "it-siena",
         "name": "Siena",
@@ -461,6 +453,14 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "it-cascina",
+        "name": "Cascina",
+        "route": "/places/italy/cascina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
       }
     ]
   }

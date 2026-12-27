@@ -27,14 +27,6 @@
         "distance_km": 36
       },
       {
-        "id": "it-veneto",
-        "name": "Benátsko",
-        "route": "/places/italy/veneto",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 38
-      },
-      {
         "id": "it-albignasego",
         "name": "Albignasego",
         "route": "/places/italy/albignasego",
@@ -62,6 +54,14 @@
         "id": "it-rovigo",
         "name": "Rovigo",
         "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
@@ -93,14 +93,6 @@
         "distance_km": 36
       },
       {
-        "id": "it-veneto",
-        "name": "Venetien",
-        "route": "/places/italy/veneto",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 38
-      },
-      {
         "id": "it-albignasego",
         "name": "Albignasego",
         "route": "/places/italy/albignasego",
@@ -128,6 +120,14 @@
         "id": "it-rovigo",
         "name": "Rovigo",
         "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
@@ -159,14 +159,6 @@
         "distance_km": 36
       },
       {
-        "id": "it-veneto",
-        "name": "Veneto",
-        "route": "/places/italy/veneto",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 38
-      },
-      {
         "id": "it-albignasego",
         "name": "Albignasego",
         "route": "/places/italy/albignasego",
@@ -194,6 +186,14 @@
         "id": "it-rovigo",
         "name": "Rovigo",
         "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
@@ -225,14 +225,6 @@
         "distance_km": 36
       },
       {
-        "id": "it-veneto",
-        "name": "Véneto",
-        "route": "/places/italy/veneto",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 38
-      },
-      {
         "id": "it-albignasego",
         "name": "Albignasego",
         "route": "/places/italy/albignasego",
@@ -260,6 +252,14 @@
         "id": "it-rovigo",
         "name": "Rovigo",
         "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
@@ -291,14 +291,6 @@
         "distance_km": 36
       },
       {
-        "id": "it-veneto",
-        "name": "Vénétie",
-        "route": "/places/italy/veneto",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 38
-      },
-      {
         "id": "it-albignasego",
         "name": "Albignasego",
         "route": "/places/italy/albignasego",
@@ -326,6 +318,14 @@
         "id": "it-rovigo",
         "name": "Rovigo",
         "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
@@ -357,12 +357,70 @@
         "distance_km": 36
       },
       {
-        "id": "it-veneto",
-        "name": "Veneto",
-        "route": "/places/italy/veneto",
+        "id": "it-albignasego",
+        "name": "Albignasego",
+        "route": "/places/italy/albignasego",
         "country_code": "IT",
-        "type": "region",
+        "type": "municipality",
         "distance_km": 38
+      },
+      {
+        "id": "it-adria",
+        "name": "Adria",
+        "route": "/places/italy/adria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "it-conegliano",
+        "name": "Conegliano",
+        "route": "/places/italy/conegliano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "it-rovigo",
+        "name": "Rovigo",
+        "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 59
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-chioggia",
+        "name": "Chioggia",
+        "route": "/places/italy/chioggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "it-treviso",
+        "name": "Treviso",
+        "route": "/places/italy/treviso",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
       },
       {
         "id": "it-albignasego",
@@ -395,69 +453,11 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 59
-      }
-    ],
-    "nl": [
-      {
-        "id": "it-chioggia",
-        "name": "Chioggia",
-        "route": "/places/italy/chioggia",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 24
       },
       {
-        "id": "it-treviso",
-        "name": "Treviso",
-        "route": "/places/italy/treviso",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "it-padova",
-        "name": "Padova",
-        "route": "/places/italy/padova",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "it-veneto",
-        "name": "Veneto",
-        "route": "/places/italy/veneto",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 38
-      },
-      {
-        "id": "it-albignasego",
-        "name": "Albignasego",
-        "route": "/places/italy/albignasego",
-        "country_code": "IT",
-        "type": "municipality",
-        "distance_km": 38
-      },
-      {
-        "id": "it-adria",
-        "name": "Adria",
-        "route": "/places/italy/adria",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 47
-      },
-      {
-        "id": "it-conegliano",
-        "name": "Conegliano",
-        "route": "/places/italy/conegliano",
-        "country_code": "IT",
-        "type": "city",
-        "distance_km": 50
-      },
-      {
-        "id": "it-rovigo",
-        "name": "Rovigo",
-        "route": "/places/italy/rovigo",
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
         "country_code": "IT",
         "type": "city",
         "distance_km": 59

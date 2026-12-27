@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-perugia",
+      "name": "Perugia",
+      "localized_names": {
+        "cs": "Perugia",
+        "de": "Perugia",
+        "en": "Perugia",
+        "es": "Perugia",
+        "fr": "Pérouse",
+        "it": "Perugia",
+        "nl": "Perugia"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.1121,
+        "lon": 12.3888
+      },
+      "route": "/places/italy/perugia",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-pesaro",
       "name": "Pesaro",
       "localized_names": {

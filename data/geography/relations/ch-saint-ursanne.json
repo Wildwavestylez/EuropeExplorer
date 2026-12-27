@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-kanton-jura",
-        "name": "Kanton Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 2
-      },
-      {
         "id": "ch-porrentruy",
         "name": "Porrentruy",
         "route": "/places/switzerland/porrentruy",
@@ -65,17 +57,17 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "de": [
-      {
-        "id": "ch-kanton-jura",
-        "name": "Kanton Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 2
-      },
       {
         "id": "ch-porrentruy",
         "name": "Porrentruy (Pruntrut)",
@@ -131,17 +123,17 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "en": [
-      {
-        "id": "ch-kanton-jura",
-        "name": "Canton of Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 2
-      },
       {
         "id": "ch-porrentruy",
         "name": "Porrentruy",
@@ -197,17 +189,17 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "es": [
-      {
-        "id": "ch-kanton-jura",
-        "name": "Cantón del Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 2
-      },
       {
         "id": "ch-porrentruy",
         "name": "Porrentruy",
@@ -263,17 +255,17 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "fr": [
-      {
-        "id": "ch-kanton-jura",
-        "name": "Canton du Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 2
-      },
       {
         "id": "ch-porrentruy",
         "name": "Porrentruy",
@@ -329,17 +321,17 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "it": [
-      {
-        "id": "ch-kanton-jura",
-        "name": "Canton Giura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 2
-      },
       {
         "id": "ch-porrentruy",
         "name": "Porrentruy",
@@ -395,17 +387,17 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "nl": [
-      {
-        "id": "ch-kanton-jura",
-        "name": "Kanton Jura",
-        "route": "/places/switzerland/kanton-jura",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 2
-      },
       {
         "id": "ch-porrentruy",
         "name": "Porrentruy",
@@ -461,6 +453,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
       }
     ]
   }

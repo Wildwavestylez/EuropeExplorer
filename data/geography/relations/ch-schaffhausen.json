@@ -27,14 +27,6 @@
         "distance_km": 23
       },
       {
-        "id": "ch-kanton-thurgau",
-        "name": "Kanton Thurgau",
-        "route": "/places/switzerland/kanton-thurgau",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 25
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -63,6 +55,14 @@
         "name": "Baden (Aargau)",
         "route": "/places/switzerland/baden-aargau",
         "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
         "type": "city",
         "distance_km": 35
       }
@@ -93,14 +93,6 @@
         "distance_km": 23
       },
       {
-        "id": "ch-kanton-thurgau",
-        "name": "Kanton Thurgau",
-        "route": "/places/switzerland/kanton-thurgau",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 25
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -129,6 +121,14 @@
         "name": "Baden (Aargau)",
         "route": "/places/switzerland/baden-aargau",
         "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
         "type": "city",
         "distance_km": 35
       }
@@ -159,14 +159,6 @@
         "distance_km": 23
       },
       {
-        "id": "ch-kanton-thurgau",
-        "name": "Canton of Thurgau",
-        "route": "/places/switzerland/kanton-thurgau",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 25
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -197,6 +189,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
       }
     ],
     "es": [
@@ -223,14 +223,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "ch-kanton-thurgau",
-        "name": "Cantón de Turgovia",
-        "route": "/places/switzerland/kanton-thurgau",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 25
       },
       {
         "id": "de-radolfzell-am-bodensee",
@@ -263,6 +255,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
       }
     ],
     "fr": [
@@ -289,14 +289,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "ch-kanton-thurgau",
-        "name": "Canton de Thurgovie",
-        "route": "/places/switzerland/kanton-thurgau",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 25
       },
       {
         "id": "de-radolfzell-am-bodensee",
@@ -329,6 +321,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
       }
     ],
     "it": [
@@ -355,14 +355,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "ch-kanton-thurgau",
-        "name": "Cantone di Turgovia",
-        "route": "/places/switzerland/kanton-thurgau",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 25
       },
       {
         "id": "de-radolfzell-am-bodensee",
@@ -395,6 +387,14 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
       }
     ],
     "nl": [
@@ -421,14 +421,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "ch-kanton-thurgau",
-        "name": "Kanton Thurgau",
-        "route": "/places/switzerland/kanton-thurgau",
-        "country_code": "CH",
-        "type": "region",
-        "distance_km": 25
       },
       {
         "id": "de-radolfzell-am-bodensee",
@@ -459,6 +451,14 @@
         "name": "Baden (Aargau)",
         "route": "/places/switzerland/baden-aargau",
         "country_code": "CH",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-tuttlingen",
+        "name": "Tuttlingen",
+        "route": "/places/germany/tuttlingen",
+        "country_code": "DE",
         "type": "city",
         "distance_km": 35
       }
