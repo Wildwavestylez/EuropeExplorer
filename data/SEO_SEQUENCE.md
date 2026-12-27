@@ -2320,7 +2320,7 @@ První společně potvrzené destinace v pořadí výroby:
 2304. Alessandria – hlavní město provincie Alessandria, historické město s citadelou, náměstími a polohou v srdci Monferrata — HOTOVO
 2305. Casale Monferrato – druhé největší město provincie Alessandria, historické centrum s dómem, synagogou a vinařskou tradicí — HOTOVO
 2306. Asti – hlavní město provincie Asti, středověké město věží a paláců proslulé vínem Asti Spumante — HOTOVO
-2307. Canelli – druhé největší město provincie Asti, vinařské centrum s podzemními katedrálami vína a krajinou Monferrata
+2307. Canelli – druhé největší město provincie Asti, vinařské centrum s podzemními katedrálami vína a krajinou Monferrata — HOTOVO
 2308. Biella – hlavní město provincie Biella, historické město pod Alpami s textilní tradicí a čtvrtí Piazzo
 2309. Cossato – druhé největší město provincie Biella, městské centrum v oblasti Biellese s průmyslovým a obchodním zázemím
 2310. Cuneo – hlavní město provincie Cuneo, alpské město s podloubími, širokými třídami a výhledy na horské masivy
