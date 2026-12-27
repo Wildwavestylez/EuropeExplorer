@@ -1,5 +1,5 @@
 {
-  "registry_version": 1663,
+  "registry_version": 1664,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -88719,6 +88719,57 @@
         "https://www.comune.sanremo.im.it/"
       ],
       "editorial_notes": "Sanremo is one of the best-known resorts on the Riviera di Ponente and is famous for flower and palm cultivation thanks to its mild climate. It hosts the Festival della Canzone Italiana, one of the country’s major music events, and its casino occupies a historic Art Nouveau building. The old quarter of La Pigna is a steep maze of lanes and stairways above the coast, while the modern town offers a promenade, beaches and harbour. Sanremo is also part of the Milan–Sanremo cycling route and a gateway to western Liguria. Europe Explorer connects waterfront sights, neighbourhoods and regional destinations on a map."
+    },
+    {
+      "id": "it-la-spezia",
+      "name": "La Spezia",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/la-spezia",
+      "source_file": "seo-pages/places/italy/la-spezia.js",
+      "coordinates": {
+        "lat": 44.1024,
+        "lon": 9.8241
+      },
+      "parent_id": "it-liguria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "La Spezia",
+        "de": "La Spezia",
+        "en": "La Spezia",
+        "es": "La Spezia",
+        "fr": "La Spezia",
+        "it": "La Spezia",
+        "nl": "La Spezia"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Spezia%20waterfront.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:La_Spezia",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:La_Spezia",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.visitspezia.it/",
+        "https://www.italia.it/en/liguria"
+      ],
+      "editorial_notes": "La Spezia lies at the eastern edge of Liguria around the sheltered Gulf of Poets. Its waterfront and naval history shape the city, while the nearby villages of Cinque Terre, Portovenere and Lerici make it a natural base for exploring the coast. The historic centre, gardens and maritime museums offer an urban counterpoint to the cliffs, coves and walking paths nearby."
     }
   ],
   "version": 1589

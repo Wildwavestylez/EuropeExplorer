@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-la-spezia",
+      "name": "La Spezia",
+      "route": "/places/italy/la-spezia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.1024,
+        "lon": 9.8241
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "La Spezia",
+        "de": "La Spezia",
+        "en": "La Spezia",
+        "es": "La Spezia",
+        "fr": "La Spezia",
+        "it": "La Spezia",
+        "nl": "La Spezia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-rapallo",
       "name": "Rapallo",
       "route": "/places/italy/rapallo",
