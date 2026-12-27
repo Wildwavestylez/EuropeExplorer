@@ -2322,7 +2322,7 @@ První společně potvrzené destinace v pořadí výroby:
 2306. Asti – hlavní město provincie Asti, středověké město věží a paláců proslulé vínem Asti Spumante — HOTOVO
 2307. Canelli – druhé největší město provincie Asti, vinařské centrum s podzemními katedrálami vína a krajinou Monferrata — HOTOVO
 2308. Biella – hlavní město provincie Biella, historické město pod Alpami s textilní tradicí a čtvrtí Piazzo — HOTOVO
-2309. Cossato – druhé největší město provincie Biella, městské centrum v oblasti Biellese s průmyslovým a obchodním zázemím
+2309. Cossato – druhé největší město provincie Biella, městské centrum v oblasti Biellese s průmyslovým a obchodním zázemím — HOTOVO
 2310. Cuneo – hlavní město provincie Cuneo, alpské město s podloubími, širokými třídami a výhledy na horské masivy
 2311. Alba – druhé největší město provincie Cuneo, historické centrum proslulé bílými lanýži, vínem a krajinou Langhe UNESCO
 2312. Novara – hlavní město provincie Novara, historické město s bazilikou San Gaudenzio, dómem a elegantním centrem
