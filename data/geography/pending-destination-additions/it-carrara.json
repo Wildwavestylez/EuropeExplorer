@@ -1,0 +1,49 @@
+{
+  "id": "it-carrara",
+  "name": "Carrara",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/carrara",
+  "source_file": "seo-pages/places/italy/carrara.js",
+  "coordinates": {
+    "lat": 44.0793,
+    "lon": 10.0979
+  },
+  "parent_id": "it-toscana",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Carrara",
+    "de": "Carrara",
+    "en": "Carrara",
+    "es": "Carrara",
+    "fr": "Carrare",
+    "it": "Carrara",
+    "nl": "Carrara"
+  },
+  "aliases": [
+    "Carrara",
+    "Carrare",
+    "Carrara, Tuscany",
+    "Carrara, Italy",
+    "Carrara marble"
+  ],
+  "sources": [
+    "https://www.comune.carrara.ms.it/",
+    "https://www.visittuscany.com/en/towns-and-villages/carrara/"
+  ],
+  "editorial_notes": "Carrara marble city beneath Apuan Alps; ancient quarrying and Roman use, Piazza Alberica, Sant’Andrea cathedral, local workshops, marble quarries and sculptural tradition. SSR request URL and params.lang; seven locale canonical/hreflang, one localized H1/H2, current breadcrumb aria-current, no aria-current in language selector."
+}
