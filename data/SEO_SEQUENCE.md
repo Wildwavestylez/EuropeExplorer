@@ -2355,7 +2355,7 @@ První společně potvrzené destinace v pořadí výroby:
 2339. Codroipo – druhé největší město oblasti Udine, městské centrum v rovinaté furlanské krajině s historickými památkami a zemědělským zázemím — HOTOVO
 2340. Pordenone – hlavní město správní oblasti Pordenone, historické centrum s podloubími, paláci a kulturními festivaly — HOTOVO
 2341. Sacile – druhé největší město oblasti Pordenone, malebné historické centrum na řece Livenza s benátskou architekturou — HOTOVO
-2342. Gorizia – hlavní město správní oblasti Gorizia, historické pohraniční město s hradem a středoevropským kulturním dědictvím
+2342. Gorizia – hlavní město správní oblasti Gorizia, historické pohraniční město s hradem a středoevropským kulturním dědictvím — HOTOVO
 2343. Monfalcone – druhé největší město oblasti Gorizia, přístavní a loděnicové centrum u Jadranu s pobřežními přírodními rezervacemi
 2344. Trieste – hlavní město regionu i správní oblasti Trieste, kosmopolitní přístavní město s náměstím Piazza Unità d’Italia, zámky a kavárenskou tradicí
 2345. Muggia – druhé největší město oblasti Trieste, malebné přímořské městečko s benátským historickým centrem a slovinsko-italskou kulturou
