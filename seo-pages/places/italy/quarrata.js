@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org',SLUG='/places/italy/quarrata',ID='it-quarrata',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'43.8475',lon:'10.9833',zoom:'15'}
 // Villa La Magia garden and residence, Quarrata; Sailko, Wikimedia Commons, CC BY-SA 3.0.
-const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/3/3b/Villa_la_magia%2C_giardino_12_veduta_su_quarrata.JPG',filePage:'https://commons.wikimedia.org/wiki/File:Villa_la_magia,_giardino_12_veduta_su_quarrata.JPG',author:'Sailko',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
+const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/e/eb/Villa_la_magia%2C_giardino_12_veduta_su_quarrata.JPG',filePage:'https://commons.wikimedia.org/wiki/File:Villa_la_magia,_giardino_12_veduta_su_quarrata.JPG',author:'Sailko',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')
 const N={cs:'Quarrata',de:'Quarrata',en:'Quarrata',es:'Quarrata',fr:'Quarrata',it:'Quarrata',nl:'Quarrata'}
