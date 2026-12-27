@@ -1,0 +1,51 @@
+{
+  "id": "it-sacile",
+  "name": "Sacile",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_3",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/sacile",
+  "source_file": "seo-pages/places/italy/sacile.js",
+  "coordinates": {
+    "lat": 45.9549,
+    "lon": 12.5028
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Sacile",
+    "de": "Sacile",
+    "en": "Sacile",
+    "es": "Sacile",
+    "fr": "Sacile",
+    "it": "Sacile",
+    "nl": "Sacile"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sacile%20Piazza%20del%20Popolo.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Sacile",
+    "author": "Wikimedia Commons contributors",
+    "license": "See file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Sacile",
+    "width": 1600,
+    "height": 1000
+  },
+  "sources": [
+    "https://www.turismofvg.it/en/places/sacile",
+    "https://www.comune.sacile.pn.it/"
+  ],
+  "editorial_notes": "Seven-language destination landing page for Sacile: historic centre on the Livenza, Piazza del Popolo, Venetian architecture and its traditional Garden of the Serenissima identity."
+}
