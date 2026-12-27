@@ -15,6 +15,13 @@ if (args[0] === '--changed') {
     .split(/\r?\n/).filter(Boolean)
 } else if (args[0] === '--files') {
   files = args.slice(1)
+} else if (args[0] === '--all') {
+  const walk = directory => fs.readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
+    const absolute = path.join(directory, entry.name)
+    if (entry.isDirectory()) return walk(absolute)
+    return entry.isFile() && entry.name.endsWith('.js') && !entry.name.endsWith('/_middleware.js') ? [path.relative(root, absolute).split(path.sep).join('/')] : []
+  })
+  files = walk(path.join(root, 'seo-pages/places'))
 } else {
   console.error('Usage: node scripts/geography/audit-destination-headings.mjs --changed | --files <page.js...>')
   process.exit(2)
