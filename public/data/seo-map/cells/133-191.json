@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-firenze",
+      "name": "Firenze",
+      "localized_names": {
+        "cs": "Florencie",
+        "de": "Florenz",
+        "en": "Florence",
+        "es": "Florencia",
+        "fr": "Florence",
+        "it": "Firenze",
+        "nl": "Florence"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "route": "/places/italy/firenze",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-prato",
       "name": "Prato",
       "localized_names": {

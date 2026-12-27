@@ -1,5 +1,5 @@
 {
-  "registry_version": 1716,
+  "registry_version": 1717,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -91428,6 +91428,61 @@
         "width": 1600,
         "height": 900
       }
+    },
+    {
+      "id": "it-firenze",
+      "name": "Firenze",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/firenze",
+      "source_file": "seo-pages/places/italy/firenze.js",
+      "coordinates": {
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "parent_id": "it-toscana",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Florencie",
+        "de": "Florenz",
+        "en": "Florence",
+        "es": "Florencia",
+        "fr": "Florence",
+        "it": "Firenze",
+        "nl": "Florence"
+      },
+      "aliases": [
+        "Firenze",
+        "Florence",
+        "Florenz",
+        "Florencia",
+        "Florencie",
+        "Florence, Tuscany",
+        "Florence, Italy"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/0174",
+        "https://unesco.cultura.gov.it/en/projects/centro-storico-di-firenze/",
+        "https://www.visittuscany.com/en/ideas/discovering-florence-historic-centre/",
+        "https://www.italia.it/en/tuscany/florence",
+        "https://www.italia.it/en/tuscany/florence/guide-history-facts"
+      ],
+      "editorial_notes": "Firenze, capital city of Tuscany and Florence metropolitan area, is a tier-1 independent city landing page and the Renaissance art/civic centre. Distinct from regional Toscana hub; page story covers Roman Florentia, medieval mercantile rise, Medici/Renaissance, Duomo and Brunelleschi dome, Baptistery/Giotto bell tower, Uffizi, Palazzo Vecchio, Palazzo Pitti, Ponte Vecchio and Oltrarno. Historic Centre UNESCO listing 1982. Coordinate representative of central Florence. Sources UNESCO WHC, Italian Ministry of Culture UNESCO site, Visit Tuscany and Italia.it.",
+      "created_from": "seo_sequence_2381"
     }
   ],
   "version": 1589
