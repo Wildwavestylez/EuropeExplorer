@@ -1,5 +1,5 @@
 {
-  "registry_version": 1715,
+  "registry_version": 1716,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -91370,6 +91370,64 @@
       "editorial_notes": "Samostatná městská destinace na romagnolské jadranské riviéře jižně od Rimini. Viale Ceccarini pojmenována 1912 po místní dobrodince Marii Boorman Ceccarini, propojuje nádraží s mořem a je centrem městského života. Pobřeží zdobí vily z konce 19. a počátku 20. století; Villa Mussolini byla postavena kolem 1890, rodinou využívána 1934–1943 a od 2005 je kulturním prostorem. Riccione Paese, Museo del Territorio a Castello degli Agolanti dokládají historické a archeologické vrstvy. Pláže, promenáda, parky a tematické atrakce tvoří hlavní současný turistický charakter. Reprezentativní mapový bod centrum u Viale Ceccarini 43.9992,12.6556 zoom 16. Hero image source Wikimedia Commons category Riccione; before publication verify exact individual file, author and license. Sources: Riviera di Rimini/Visit Romagna, official Comune di Riccione, Italia.it.",
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-toscana",
+      "name": "Toscana",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "A",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/toscana",
+      "source_file": "seo-pages/places/italy/toscana.js",
+      "coordinates": {
+        "lat": 43.4,
+        "lon": 11
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Toskánsko",
+        "de": "Toskana",
+        "en": "Tuscany",
+        "es": "Toscana",
+        "fr": "Toscane",
+        "it": "Toscana",
+        "nl": "Toscane"
+      },
+      "aliases": [
+        "Tuscany",
+        "Toscana",
+        "Toskánsko",
+        "Toskana",
+        "Toscane"
+      ],
+      "editorial_notes": "Regional overview of Tuscany, central Italy. Covers Renaissance Florence and UNESCO historic centers, Siena, Pisa, Lucca, Chianti hills, UNESCO Val d’Orcia, Etruscan Coast, Maremma, Apennines and Tuscan Archipelago. Distinct from city pages; regional hub identity and AdministrativeArea structured data. Research: Visit Tuscany official region geography and tourism pages; Italia.it official Tuscany guide; UNESCO Val d’Orcia listing.",
+      "sources": [
+        "https://www.visittuscany.com/en/ideas/where-is-tuscany/",
+        "https://www.visittuscany.com/en/interests/unesco-sites/",
+        "https://www.italia.it/en/tuscany/guide-history-facts",
+        "https://whc.unesco.org/en/list/1026"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuscany%20landscape.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Landscapes_of_Tuscany",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Landscapes_of_Tuscany",
+        "width": 1600,
+        "height": 900
+      }
     }
   ],
   "version": 1589
