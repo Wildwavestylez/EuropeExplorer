@@ -1,0 +1,48 @@
+{
+  "id": "it-lucca",
+  "name": "Lucca",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/lucca",
+  "source_file": "seo-pages/places/italy/lucca.js",
+  "coordinates": {
+    "lat": 43.843,
+    "lon": 10.5079
+  },
+  "parent_id": "it-toscana",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Lucca",
+    "de": "Lucca",
+    "en": "Lucca",
+    "es": "Lucca",
+    "fr": "Lucques",
+    "it": "Lucca",
+    "nl": "Lucca"
+  },
+  "aliases": [
+    "Lucca",
+    "Lucques",
+    "Lucca, Tuscany",
+    "Lucca, Italy"
+  ],
+  "sources": [
+    "https://www.comune.lucca.it/",
+    "https://www.visittuscany.com/en/towns-and-villages/lucca/"
+  ],
+  "editorial_notes": "Lucca historic Tuscan city: intact Renaissance walls now green promenade, Piazza dell'Anfiteatro over Roman amphitheatre, San Martino cathedral, San Michele in Foro, Torre Guinigi and Torre delle Ore, silk/trade history. SSR params.lang and request URL, seven locale canonical/hreflang, one localized H1/H2, current breadcrumb aria-current, no aria-current in language selector."
+}
