@@ -2422,7 +2422,7 @@ První společně potvrzené destinace v pořadí výroby:
 2406. San Benedetto del Tronto – druhé největší město provincie Ascoli Piceno, živé jadranské letovisko s rybářským přístavem, palmami a dlouhou promenádou — HOTOVO
 2407. Fermo – hlavní město provincie Fermo, historické město na kopci s katedrálou, římskou cisternou a panoramaty pobřeží — HOTOVO
 2408. Porto Sant’Elpidio – významné pobřežní město provincie Fermo, známé plážemi, promenádou a obuvnickou tradicí — HOTOVO
-2409. Macerata – hlavní město provincie Macerata, historické univerzitní město s arénou Sferisterio, paláci a kulturními festivaly
+2409. Macerata – hlavní město provincie Macerata, historické univerzitní město s arénou Sferisterio, paláci a kulturními festivaly — HOTOVO
 2410. Civitanova Marche – druhé největší město provincie Macerata, přístavní a přímořské centrum s plážemi, rybářskou tradicí a moderní promenádou
 2411. Pesaro – hlavní město provincie Pesaro e Urbino, jadranské město s historickým centrem, hudební tradicí Rossiniho a pobřežními promenádami
 2412. Urbino – historické univerzitní město provincie Pesaro e Urbino, renesanční centrum UNESCO s vévodským palácem a odkazem Rafaela
