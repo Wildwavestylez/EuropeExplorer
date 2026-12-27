@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-arezzo",
+      "name": "Arezzo",
+      "route": "/places/italy/arezzo",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.4633,
+        "lon": 11.8796
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Arezzo",
+        "de": "Arezzo",
+        "en": "Arezzo",
+        "es": "Arezzo",
+        "fr": "Arezzo",
+        "it": "Arezzo",
+        "nl": "Arezzo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-firenze",
       "name": "Firenze",
       "route": "/places/italy/firenze",
