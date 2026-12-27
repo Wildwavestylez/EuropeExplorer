@@ -1,0 +1,42 @@
+{
+  "cell_id": "132-190",
+  "bounds": {
+    "minLat": 42,
+    "maxLat": 43,
+    "minLon": 10,
+    "maxLon": 11
+  },
+  "destinations": [
+    {
+      "id": "it-follonica",
+      "name": "Follonica",
+      "route": "/places/italy/follonica",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.9236,
+        "lon": 10.7603
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Follonica",
+        "de": "Follonica",
+        "en": "Follonica",
+        "es": "Follonica",
+        "fr": "Follonica",
+        "it": "Follonica",
+        "nl": "Follonica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
