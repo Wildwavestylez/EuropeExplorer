@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-bologna",
+      "name": "Bologna",
+      "localized_names": {
+        "cs": "Bologna",
+        "de": "Bologna",
+        "en": "Bologna",
+        "es": "Bolonia",
+        "fr": "Bologne",
+        "it": "Bologna",
+        "nl": "Bologna"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.4938,
+        "lon": 11.3426
+      },
+      "route": "/places/italy/bologna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-cento",
       "name": "Cento",
       "localized_names": {
