@@ -1,5 +1,5 @@
 {
-  "registry_version": 1703,
+  "registry_version": 1704,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90761,6 +90761,56 @@
         "https://whc.unesco.org/en/list/1650/"
       ],
       "editorial_notes": "Bologna, capoluogo dell'Emilia-Romagna, città universitaria fondata nel 1088 (traditional oldest Western university), famed for porticoes network around 62km; twelve component portico ensembles UNESCO 2021. Piazza Maggiore, Basilica San Petronio, Asinelli and Garisenda towers. Coordinates Piazza Maggiore 44.4938,11.3426 zoom 16. Commons photo Bologna, Piazza Maggiore.jpg by Alessandro Siani, CC BY-SA 4.0."
+    },
+    {
+      "id": "it-modena",
+      "name": "Modena",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/modena",
+      "source_file": "seo-pages/places/italy/modena.js",
+      "coordinates": {
+        "lat": 44.6458,
+        "lon": 10.9257
+      },
+      "parent_id": "it-emilia-romagna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Modena",
+        "de": "Modena",
+        "en": "Modena",
+        "es": "Módena",
+        "fr": "Modène",
+        "it": "Modena",
+        "nl": "Modena"
+      },
+      "aliases": [
+        "Modena",
+        "Modena Italy",
+        "Módena",
+        "Modène"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/827/",
+        "https://turismo.emilia-romagna.it/en/modena/",
+        "https://www.visitmodena.it/en/discover-modena/itineraries-and-routes/between-modena-and-the-castles-land/prima-giornata-mattino",
+        "https://commons.wikimedia.org/wiki/File:Piazza_Grande_a_Modena.jpg"
+      ],
+      "editorial_notes": "Modena, capoluogo della provincia, Piazza Grande con Duomo romanico, Torre Civica Ghirlandina e Palazzo Comunale UNESCO dal 1997. Tradizionale aceto balsamico di Modena DOP e storia automotive Ferrari/Maserati. Centro 44.6458,10.9257 zoom 16. Foto Piazza Grande a Modena, Albypino, CC BY-SA 4.0."
     }
   ],
   "version": 1589

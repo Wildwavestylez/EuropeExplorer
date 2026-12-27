@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-modena",
+      "name": "Modena",
+      "route": "/places/italy/modena",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.6458,
+        "lon": 10.9257
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Modena",
+        "de": "Modena",
+        "en": "Modena",
+        "es": "Módena",
+        "fr": "Modène",
+        "it": "Modena",
+        "nl": "Modena"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
