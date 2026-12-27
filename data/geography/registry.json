@@ -1,5 +1,5 @@
 {
-  "registry_version": 1728,
+  "registry_version": 1729,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -92026,6 +92026,56 @@
         "https://www.visittuscany.com/en/towns-and-villages/carrara/"
       ],
       "editorial_notes": "Carrara marble city beneath Apuan Alps; ancient quarrying and Roman use, Piazza Alberica, Sant’Andrea cathedral, local workshops, marble quarries and sculptural tradition. SSR request URL and params.lang; seven locale canonical/hreflang, one localized H1/H2, current breadcrumb aria-current, no aria-current in language selector."
+    },
+    {
+      "id": "it-pisa",
+      "name": "Pisa",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/pisa",
+      "source_file": "seo-pages/places/italy/pisa.js",
+      "coordinates": {
+        "lat": 43.723,
+        "lon": 10.3932
+      },
+      "parent_id": "it-toscana",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pisa",
+        "de": "Pisa",
+        "en": "Pisa",
+        "es": "Pisa",
+        "fr": "Pise",
+        "it": "Pisa",
+        "nl": "Pisa"
+      },
+      "aliases": [
+        "Pisa",
+        "Pise",
+        "Pisa, Tuscany",
+        "Pisa, Italy",
+        "Leaning Tower of Pisa"
+      ],
+      "sources": [
+        "https://www.turismo.pisa.it/en/world-heritage/piazza-del-duomo/presentation",
+        "https://www.visittuscany.com/en/towns-and-villages/pisa/",
+        "https://www.italia.it/en/tuscany/pisa/guide-history-facts"
+      ],
+      "editorial_notes": "Pisa historic Tuscan university city and former maritime republic; UNESCO Piazza dei Miracoli complex of Cathedral, Baptistery, Camposanto and Leaning Tower, plus Arno riverfront, Piazza dei Cavalieri, University of Pisa and Scuola Normale Superiore. Hero photo Piazza dei Miracoli by Julian Lupyan, Wikimedia Commons CC0 1.0. SSR request URL/params.lang, 7 locale canonical/hreflang, one localized H1 and one H2, current breadcrumb aria-current, no aria-current in language selector, active Toscana parent."
     }
   ],
   "version": 1589

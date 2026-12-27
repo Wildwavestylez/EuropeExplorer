@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-pisa",
+      "name": "Pisa",
+      "route": "/places/italy/pisa",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.723,
+        "lon": 10.3932
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pisa",
+        "de": "Pisa",
+        "en": "Pisa",
+        "es": "Pisa",
+        "fr": "Pise",
+        "it": "Pisa",
+        "nl": "Pisa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-viareggio",
       "name": "Viareggio",
       "route": "/places/italy/viareggio",
