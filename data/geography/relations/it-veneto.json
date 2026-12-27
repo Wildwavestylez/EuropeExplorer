@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
         "id": "it-feltre",
         "name": "Feltre",
         "route": "/places/italy/feltre",
@@ -57,17 +65,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "it-trentino-alto-adige",
-        "name": "Tridentsko-Horní Adiže",
-        "route": "/places/italy/trentino-alto-adige",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 89
       }
     ],
     "de": [
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
       {
         "id": "it-feltre",
         "name": "Feltre",
@@ -123,17 +131,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "it-trentino-alto-adige",
-        "name": "Trentino-Südtirol",
-        "route": "/places/italy/trentino-alto-adige",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 89
       }
     ],
     "en": [
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
       {
         "id": "it-feltre",
         "name": "Feltre",
@@ -188,19 +196,19 @@
         "route": "/places/italy/trento",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 89
-      },
-      {
-        "id": "it-trentino-alto-adige",
-        "name": "Trentino-Alto Adige / South Tyrol",
-        "route": "/places/italy/trentino-alto-adige",
-        "country_code": "IT",
-        "type": "region",
         "distance_km": 89
       }
     ],
     "es": [
       {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
         "id": "it-feltre",
         "name": "Feltre",
         "route": "/places/italy/feltre",
@@ -255,17 +263,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "it-trentino-alto-adige",
-        "name": "Trentino-Alto Adigio",
-        "route": "/places/italy/trentino-alto-adige",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 89
       }
     ],
     "fr": [
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
       {
         "id": "it-feltre",
         "name": "Feltre",
@@ -321,17 +329,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "it-trentino-alto-adige",
-        "name": "Trentin-Haut-Adige",
-        "route": "/places/italy/trentino-alto-adige",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 89
       }
     ],
     "it": [
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
       {
         "id": "it-feltre",
         "name": "Feltre",
@@ -387,17 +395,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 89
-      },
-      {
-        "id": "it-trentino-alto-adige",
-        "name": "Trentino-Alto Adige",
-        "route": "/places/italy/trentino-alto-adige",
-        "country_code": "IT",
-        "type": "region",
-        "distance_km": 89
       }
     ],
     "nl": [
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
       {
         "id": "it-feltre",
         "name": "Feltre",
@@ -452,14 +460,6 @@
         "route": "/places/italy/trento",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 89
-      },
-      {
-        "id": "it-trentino-alto-adige",
-        "name": "Trentino-Zuid-Tirol",
-        "route": "/places/italy/trentino-alto-adige",
-        "country_code": "IT",
-        "type": "region",
         "distance_km": 89
       }
     ]

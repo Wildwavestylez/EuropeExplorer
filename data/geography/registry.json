@@ -1,5 +1,5 @@
 {
-  "registry_version": 1684,
+  "registry_version": 1685,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -89801,6 +89801,58 @@
         "https://www.visitdolomitibellunesi.com/"
       ],
       "editorial_notes": "Feltre's historic Piazza Maggiore, Renaissance rebuilding after 1509, Roman origins, city walls and Dolomiti Bellunesi setting."
+    },
+    {
+      "id": "it-padova",
+      "name": "Padova",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/padova",
+      "source_file": "seo-pages/places/italy/padova.js",
+      "coordinates": {
+        "lat": 45.4064,
+        "lon": 11.8768
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Padova",
+        "de": "Padova",
+        "en": "Padova",
+        "es": "Padova",
+        "fr": "Padova",
+        "it": "Padova",
+        "nl": "Padova"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Padova%20Prato%20della%20Valle.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Padova_Prato_della_Valle.jpg",
+        "author": "Gianfranco Vitolo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1600,
+        "height": 1067
+      },
+      "sources": [
+        "https://www.padova.it/",
+        "https://www.turismopadova.it/",
+        "https://whc.unesco.org/en/list/1623/"
+      ],
+      "editorial_notes": "Padova university founded 1222, Giotto's Scrovegni Chapel UNESCO, Basilica of Saint Anthony, Prato della Valle, Palazzo della Ragione."
     }
   ],
   "version": 1589

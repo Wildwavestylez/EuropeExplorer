@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-padova",
+      "name": "Padova",
+      "route": "/places/italy/padova",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.4064,
+        "lon": 11.8768
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Padova",
+        "de": "Padova",
+        "en": "Padova",
+        "es": "Padova",
+        "fr": "Padova",
+        "it": "Padova",
+        "nl": "Padova"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-rovereto",
       "name": "Rovereto",
       "route": "/places/italy/rovereto",
