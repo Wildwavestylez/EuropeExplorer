@@ -1,0 +1,42 @@
+{
+  "cell_id": "133-192",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "it-riccione",
+      "name": "Riccione",
+      "route": "/places/italy/riccione",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.9992,
+        "lon": 12.6556
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Riccione",
+        "de": "Riccione",
+        "en": "Riccione",
+        "es": "Riccione",
+        "fr": "Riccione",
+        "it": "Riccione",
+        "nl": "Riccione"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
