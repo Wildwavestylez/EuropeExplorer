@@ -1,5 +1,5 @@
 {
-  "registry_version": 1731,
+  "registry_version": 1732,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -92177,6 +92177,57 @@
         "https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo_Pistoia.jpg"
       ],
       "editorial_notes": "Pistoia, Tuscany, historic city at the foot of the Apennines. Piazza del Duomo ensemble includes Romanesque San Zeno Cathedral, 67m bell tower, Baptistery of San Giovanni in Corte, Palazzo dei Vescovi and Palazzo Comunale. Cathedral has the silver altar of San Jacopo; Baptistery is octagonal Tuscan Gothic in white/green marble and baptismal font bears 1226. Piazza della Sala has traditional market and lively cafes. Named Italian Capital of Culture 2017. Coordinates historic core Piazza del Duomo 43.9333,10.9167 zoom 16. Hero photo Piazza del Duomo Pistoia.jpg by TuscanyFirenze01, Wikimedia Commons CC BY-SA 4.0. Page uses localized SSR title/meta/OG, canonical/hreflang 7 locales, localized H1 and H2, Tuscany parent breadcrumb and registry-based global Nearest 8 discovery. Sources Visit Pistoia and Visit Tuscany official tourism pages."
+    },
+    {
+      "id": "it-quarrata",
+      "name": "Quarrata",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/quarrata",
+      "source_file": "seo-pages/places/italy/quarrata.js",
+      "coordinates": {
+        "lat": 43.8475,
+        "lon": 10.9833
+      },
+      "parent_id": "it-toscana",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Quarrata",
+        "de": "Quarrata",
+        "en": "Quarrata",
+        "es": "Quarrata",
+        "fr": "Quarrata",
+        "it": "Quarrata",
+        "nl": "Quarrata"
+      },
+      "aliases": [
+        "Quarrata",
+        "Quarrata, Tuscany",
+        "Quarrata, Italy",
+        "Quarrata, Pistoia"
+      ],
+      "sources": [
+        "https://www.visitpistoia.eu/en/Places/quarrata/",
+        "https://www.visittuscany.com/en/towns-and-villages/quarrata/",
+        "https://www.visittuscany.com/en/attractions/villa-la-magia/",
+        "https://www.regione.toscana.it/-/villa-la-magia",
+        "https://commons.wikimedia.org/wiki/File:Villa_la_magia,_giardino_12_veduta_su_quarrata.JPG"
+      ],
+      "editorial_notes": "Quarrata is a city in the province of Pistoia, Tuscany, with Piazza Risorgimento at its modern centre and a historic landscape around Montalbano. Villa La Magia began as a 14th-century tower-house of the Panciatichi family, was acquired by Francesco I de’ Medici in 1583 and remodelled by court architect Bernardo Buontalenti. It is part of the UNESCO serial World Heritage site Medici Villas and Gardens in Tuscany (2013). Later owners developed formal gardens, limonaia, frescoed rooms and a romantic park; the municipality owns it today and opens it for visits and cultural events. Quarrata is known for furniture manufacturing, home design and upholstery. Other regional highlights include medieval Tizzana, the Museum of Sacred Art at La Ferruccia and Santa Maria church at Colle di Tizzana, altered by Giovanni Michelucci. City-centre map coordinates 43.8475,10.9833 zoom 15. Hero photo Villa La Magia garden and residence, Sailko, Wikimedia Commons CC BY-SA 3.0. Page uses localized SSR title/meta/OG, canonical/hreflang 7 locales, localized H1 and H2, Tuscany parent breadcrumb and registry-based global Nearest 8 discovery. Sources Visit Pistoia, Visit Tuscany, Regione Toscana, official Villa La Magia and Wikimedia Commons."
     }
   ],
   "version": 1589
