@@ -1,5 +1,5 @@
 {
-  "registry_version": 1673,
+  "registry_version": 1674,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -89235,6 +89235,57 @@
         "https://whc.unesco.org/en/list/1318"
       ],
       "editorial_notes": "Seven-language regional landing page for Friuli-Venezia Giulia: Trieste, Udine, Cividale, Aquileia, Adriatic beaches and lagoons, vineyards, Julian Alps, multilingual regional culture."
+    },
+    {
+      "id": "it-udine",
+      "name": "Udine",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/udine",
+      "source_file": "seo-pages/places/italy/udine.js",
+      "coordinates": {
+        "lat": 46.062,
+        "lon": 13.2346
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Udine",
+        "de": "Udine",
+        "en": "Udine",
+        "es": "Udine",
+        "fr": "Udine",
+        "it": "Udine",
+        "nl": "Udine"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Udine%20Piazza%20Libert%C3%A0.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Udine",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Udine",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.turismofvg.it/en/places/udine",
+        "https://www.comune.udine.it/"
+      ],
+      "editorial_notes": "Seven-language destination landing page for Udine: Piazza Libertà and its Venetian arcades, the castle hill, historic centre, Friulian culture and Udine as a gateway to the Friuli plain."
     }
   ],
   "version": 1589
