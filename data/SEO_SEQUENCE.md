@@ -2427,7 +2427,7 @@ První společně potvrzené destinace v pořadí výroby:
 2411. Pesaro – hlavní město provincie Pesaro e Urbino, jadranské město s historickým centrem, hudební tradicí Rossiniho a pobřežními promenádami — HOTOVO
 2412. Urbino – historické univerzitní město provincie Pesaro e Urbino, renesanční centrum UNESCO s vévodským palácem a odkazem Rafaela — HOTOVO
 2413. Umbria – regionální přehled středoitalského regionu Umbrie, zelené krajiny Apenin, středověkých měst, poutních míst, jezer a historických vesnic — HOTOVO
-2414. Perugia – hlavní město regionu Umbria a provincie Perugia, etruské a středověké město na kopci s historickým centrem, univerzitami a kulturními festivaly
+2414. Perugia – hlavní město regionu Umbria a provincie Perugia, etruské a středověké město na kopci s historickým centrem, univerzitami a kulturními festivaly — HOTOVO
 2415. Foligno – druhé významné město provincie Perugia, historické centrum v údolí řeky Topino a důležitý dopravní i kulturní uzel Umbrie
 2416. Terni – hlavní město provincie Terni, průmyslové a historické město v údolí Nery, známé blízkostí vodopádů Cascata delle Marmore
 2417. Orvieto – významné historické město provincie Terni, dramaticky položené na tufové skále s gotickým dómem, podzemními chodbami a etruským dědictvím
