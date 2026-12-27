@@ -2375,7 +2375,7 @@ První společně potvrzené destinace v pořadí výroby:
 2359. Vicenza – hlavní město provincie Vicenza, město Palladiovy architektury UNESCO, elegantních paláců a historického centra — HOTOVO
 2360. Bassano del Grappa – druhé největší město provincie Vicenza, malebné město u řeky Brenta s dřevěným mostem Ponte degli Alpini a tradicí grappy — HOTOVO
 2361. Emilia-Romagna – regionální přehled severní Itálie, oblast s historickými městy, jadranským pobřežím, gastronomií, univerzitami a kulturním dědictvím — HOTOVO
-2362. Bologna – hlavní město metropolitní oblasti Bologna a regionu Emilia-Romagna, univerzitní město s podloubími, středověkými věžemi a gastronomickou tradicí
+2362. Bologna – hlavní město metropolitní oblasti Bologna a regionu Emilia-Romagna, univerzitní město s podloubími, středověkými věžemi a gastronomickou tradicí — HOTOVO
 2363. Imola – druhé významné město metropolitní oblasti Bologna, historické město s pevností Rocca Sforzesca a známým závodním okruhem — HOTOVO
 2364. Ferrara – hlavní město provincie Ferrara, renesanční město UNESCO s hradem Este, historickými paláci a městskými hradbami — HOTOVO
 2365. Cento – druhé největší město provincie Ferrara, historické centrum s uměleckou tradicí a karnevalem — HOTOVO
