@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-forli",
+      "name": "Forlì",
+      "route": "/places/italy/forli",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.2227,
+        "lon": 12.0407
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Forlì",
+        "de": "Forlì",
+        "en": "Forlì",
+        "es": "Forlì",
+        "fr": "Forlì",
+        "it": "Forlì",
+        "nl": "Forlì"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
