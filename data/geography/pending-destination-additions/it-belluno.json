@@ -1,0 +1,53 @@
+{
+  "id": "it-belluno",
+  "name": "Belluno",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/belluno",
+  "source_file": "seo-pages/places/italy/belluno.js",
+  "coordinates": {
+    "lat": 46.1382,
+    "lon": 12.2173
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Belluno",
+    "de": "Belluno",
+    "en": "Belluno",
+    "es": "Belluno",
+    "fr": "Belluno",
+    "it": "Belluno",
+    "nl": "Belluno"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Belluno%20Piazza%20Duomo.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Belluno_Piazza_Duomo.jpg",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1600,
+    "height": 1067
+  },
+  "sources": [
+    "https://www.comune.belluno.it/",
+    "https://www.dolomitibelluno.it/en/the-country/belluno/",
+    "https://www.dolomitipark.it/en/nature-and-history/mankind/architectures/bellunos-old-town-center/",
+    "https://www.veneto.eu/en/destinations/belluno"
+  ],
+  "editorial_notes": "Seven-language destination page for Belluno's Piazza Duomo, San Martino Cathedral, Palazzo dei Rettori, Renaissance and Venetian legacy, Piave-Ardo setting and Dolomiti Bellunesi National Park access."
+}
