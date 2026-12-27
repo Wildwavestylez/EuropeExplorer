@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-rovigo",
+      "name": "Rovigo",
+      "route": "/places/italy/rovigo",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.0705,
+        "lon": 11.7903
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rovigo",
+        "de": "Rovigo",
+        "en": "Rovigo",
+        "es": "Rovigo",
+        "fr": "Rovigo",
+        "it": "Rovigo",
+        "nl": "Rovigo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-veneto",
       "name": "Veneto",
       "route": "/places/italy/veneto",
