@@ -1,5 +1,5 @@
 {
-  "registry_version": 1656,
+  "registry_version": 1657,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -88339,6 +88339,57 @@
         "https://www.regione.vda.it/"
       ],
       "editorial_notes": "Valle d’Aosta is an autonomous mountain region in north-west Italy, surrounded by the highest Alpine ranges. Mont Blanc, the Matterhorn, Monte Rosa and Gran Paradiso define its scenery of deep valleys, glaciers and mountain trails. Regional capital Aosta preserves Roman landmarks, while castles and traditional villages reflect the area’s historic role along Alpine passes. The region offers skiing, summer hiking, high-mountain views and a distinctive Franco-Provençal cultural heritage. Europe Explorer brings valleys, towns and mountain destinations together in one map view."
+    },
+    {
+      "id": "it-aosta",
+      "name": "Aosta",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/aosta",
+      "source_file": "seo-pages/places/italy/aosta.js",
+      "coordinates": {
+        "lat": 45.7372,
+        "lon": 7.3206
+      },
+      "parent_id": "it-valle-daosta",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aosta",
+        "de": "Aosta",
+        "en": "Aosta",
+        "es": "Aosta",
+        "fr": "Aosta",
+        "it": "Aosta",
+        "nl": "Aosta"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Teatro%20romano%20di%20Aosta.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Roman_theatre_of_Aosta",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Roman_theatre_of_Aosta",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.lovevda.it/en",
+        "https://www.comune.aosta.it/"
+      ],
+      "editorial_notes": "Aosta sits in a broad Alpine valley and its historic core preserves remarkably clear remains of the Roman town Augusta Praetoria. Key landmarks include the monumental Arch of Augustus, Roman theatre, ancient gates and sections of the walls; medieval streets and the cathedral add later layers of heritage. Set beneath high mountain ranges, Aosta is a natural base for exploring the valleys, castles, hiking routes and ski resorts of Valle d’Aosta. Europe Explorer connects the central sights with the wider Alpine landscape on one map."
     }
   ],
   "version": 1589
