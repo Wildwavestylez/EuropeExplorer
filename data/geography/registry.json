@@ -1,5 +1,5 @@
 {
-  "registry_version": 1650,
+  "registry_version": 1651,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -88026,6 +88026,59 @@
         "https://commons.wikimedia.org/wiki/Category:Piazza_Castello_(Turin)"
       ],
       "editorial_notes": "Turin stands where the Po and Dora Riparia meet, and its historic centre reflects its long role as a residence of the House of Savoy. Piazza Castello anchors the royal quarter, with Palazzo Reale, Palazzo Madama and San Lorenzo; arcades and orderly streets follow Baroque urban design. After Italian unification, Turin served as the new kingdom’s first capital from 1861 to 1865. The Mole Antonelliana, now home to the National Museum of Cinema, is one of the city’s most recognisable landmarks. Turin is also celebrated for its Egyptian Museum, automotive heritage and café culture. Europe Explorer brings royal sights, museums and neighbourhoods together in a personal map itinerary."
+    },
+    {
+      "id": "it-moncalieri",
+      "name": "Moncalieri",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/moncalieri",
+      "source_file": "seo-pages/places/italy/moncalieri.js",
+      "coordinates": {
+        "lat": 45.0002,
+        "lon": 7.6824
+      },
+      "parent_id": "it-torino",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moncalieri",
+        "de": "Moncalieri",
+        "en": "Moncalieri",
+        "es": "Moncalieri",
+        "fr": "Moncalieri",
+        "it": "Moncalieri",
+        "nl": "Moncalieri"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Castello%20di%20Moncalieri%20-%20panoramio.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Castello_di_Moncalieri",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Castello_di_Moncalieri",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.comune.moncalieri.to.it/",
+        "https://www.residenzesabaude.com/",
+        "https://whc.unesco.org/en/list/823/",
+        "https://commons.wikimedia.org/wiki/Category:Castello_di_Moncalieri"
+      ],
+      "editorial_notes": "Moncalieri lies south of Turin on the River Po, and its historic centre grew around a fortified hill and royal castle. Castello Reale di Moncalieri is one of the residences of the House of Savoy and part of the UNESCO-listed Savoy Residences. The castle, courtyards and gardens trace the town’s shift from strategic stronghold to residential centre in metropolitan Turin. Below the hill, the old town gathers around Piazza Vittorio Emanuele II, churches and streets that retain a local character. The nearby Po and Parco delle Vallere provide a green contrast to the urban fabric. Europe Explorer brings the castle, historic core and surrounding landscape together on one map."
     }
   ],
   "version": 1589
