@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-rimini",
+      "name": "Rimini",
+      "route": "/places/italy/rimini",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.0609,
+        "lon": 12.5655
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rimini",
+        "de": "Rimini",
+        "en": "Rimini",
+        "es": "Rímini",
+        "fr": "Rimini",
+        "it": "Rimini",
+        "nl": "Rimini"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
