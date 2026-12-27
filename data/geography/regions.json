@@ -1,7 +1,7 @@
 {
-  "registry_version": 986,
+  "registry_version": 987,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-28",
   "supported_languages": [
     "cs",
     "de",
@@ -4521,7 +4521,16 @@
       "type": "administrative",
       "record_status": "active",
       "publication_status": "source_implemented",
-      "destination_ids": [],
+      "destination_ids": [
+        "de-kiel",
+        "de-luebeck",
+        "de-flensburg",
+        "de-schleswig",
+        "de-husum",
+        "de-eckernfoerde",
+        "de-ploen",
+        "de-eutin"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
