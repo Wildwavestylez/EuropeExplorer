@@ -2376,11 +2376,11 @@ První společně potvrzené destinace v pořadí výroby:
 2360. Bassano del Grappa – druhé největší město provincie Vicenza, malebné město u řeky Brenta s dřevěným mostem Ponte degli Alpini a tradicí grappy
 2361. Emilia-Romagna – regionální přehled severní Itálie, oblast s historickými městy, jadranským pobřežím, gastronomií, univerzitami a kulturním dědictvím
 2362. Bologna – hlavní město metropolitní oblasti Bologna a regionu Emilia-Romagna, univerzitní město s podloubími, středověkými věžemi a gastronomickou tradicí
-2363. Imola – druhé významné město metropolitní oblasti Bologna, historické město s pevností Rocca Sforzesca a známým závodním okruhem
-2364. Ferrara – hlavní město provincie Ferrara, renesanční město UNESCO s hradem Este, historickými paláci a městskými hradbami
-2365. Cento – druhé největší město provincie Ferrara, historické centrum s uměleckou tradicí a karnevalem
-2366. Forlì – hlavní město provincie Forlì-Cesena, historické město s náměstími, muzei a architekturou různých období
-2367. Cesena – druhé největší město provincie Forlì-Cesena, známé knihovnou Malatestiana UNESCO, pevností a historickým centrem
+2363. Imola – druhé významné město metropolitní oblasti Bologna, historické město s pevností Rocca Sforzesca a známým závodním okruhem — HOTOVO
+2364. Ferrara – hlavní město provincie Ferrara, renesanční město UNESCO s hradem Este, historickými paláci a městskými hradbami — HOTOVO
+2365. Cento – druhé největší město provincie Ferrara, historické centrum s uměleckou tradicí a karnevalem — HOTOVO
+2366. Forlì – hlavní město provincie Forlì-Cesena, historické město s náměstími, muzei a architekturou různých období — HOTOVO
+2367. Cesena – druhé největší město provincie Forlì-Cesena, známé knihovnou Malatestiana UNESCO, pevností a historickým centrem — HOTOVO
 2368. Modena – hlavní město provincie Modena, město UNESCO s dómem, románskou věží Ghirlandina a tradicí balzamikového octa i automobilů
 2369. Carpi – druhé největší město provincie Modena, renesanční náměstí, palác Pio a historické centrum
 2370. Parma – hlavní město provincie Parma, kulturní město s dómem, baptisteriem, operou a proslulou gastronomií
