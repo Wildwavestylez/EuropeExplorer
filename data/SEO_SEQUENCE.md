@@ -2373,7 +2373,7 @@ První společně potvrzené destinace v pořadí výroby:
 2357. Verona – hlavní město provincie Verona, město UNESCO s římskou arénou, historickými náměstími a romantickou tradicí Romea a Julie — HOTOVO
 2358. Villafranca di Verona – druhé významné město provincie Verona, historické město s hradem Scaligerů a strategickou polohou západně od Verony — HOTOVO
 2359. Vicenza – hlavní město provincie Vicenza, město Palladiovy architektury UNESCO, elegantních paláců a historického centra — HOTOVO
-2360. Bassano del Grappa – druhé největší město provincie Vicenza, malebné město u řeky Brenta s dřevěným mostem Ponte degli Alpini a tradicí grappy
+2360. Bassano del Grappa – druhé největší město provincie Vicenza, malebné město u řeky Brenta s dřevěným mostem Ponte degli Alpini a tradicí grappy — HOTOVO
 2361. Emilia-Romagna – regionální přehled severní Itálie, oblast s historickými městy, jadranským pobřežím, gastronomií, univerzitami a kulturním dědictvím
 2362. Bologna – hlavní město metropolitní oblasti Bologna a regionu Emilia-Romagna, univerzitní město s podloubími, středověkými věžemi a gastronomickou tradicí
 2363. Imola – druhé významné město metropolitní oblasti Bologna, historické město s pevností Rocca Sforzesca a známým závodním okruhem
