@@ -2336,7 +2336,7 @@ První společně potvrzené destinace v pořadí výroby:
 2320. Valle d’Aosta – regionální přehled autonomního údolí Aosta, alpského regionu s Mont Blancem, Matterhornem, hrady, horskými údolími a zimními i letními středisky — HOTOVO
 2321. Aosta – hlavní město Valle d’Aosta, římské památky, historické centrum, katedrála a alpská brána s výhledy na okolní hory — HOTOVO
 2322. Sarre – druhá největší obec Valle d’Aosta, známá královským zámkem a polohou v údolí nedaleko Aosty — HOTOVO
-2323. Liguria – regionální přehled Ligurie, italského pobřežního regionu s Ligurskou riviérou, barevnými přístavy, plážemi, historickými městy a horským zázemím
+2323. Liguria – regionální přehled Ligurie, italského pobřežního regionu s Ligurskou riviérou, barevnými přístavy, plážemi, historickými městy a horským zázemím — HOTOVO
 2324. Genova – hlavní město metropolitní oblasti Genova a regionu Liguria, významná historická přístavní metropole s paláci UNESCO, starým přístavem a námořní tradicí
 2325. Rapallo – druhé významné město metropolitní oblasti Genova, přímořské letovisko s promenádou, přístavem a výchozím bodem k Portofinu
 2326. Imperia – hlavní město provincie Imperia, pobřežní město s přístavem, historickými čtvrtěmi Porto Maurizio a Oneglia a olivovou tradicí
