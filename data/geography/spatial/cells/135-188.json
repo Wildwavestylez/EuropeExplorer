@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-biella",
+      "name": "Biella",
+      "route": "/places/italy/biella",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.567,
+        "lon": 8.067
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Biella",
+        "de": "Biella",
+        "en": "Biella",
+        "es": "Biella",
+        "fr": "Biella",
+        "it": "Biella",
+        "nl": "Biella"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-busto-arsizio",
       "name": "Busto Arsizio",
       "route": "/places/italy/busto-arsizio",

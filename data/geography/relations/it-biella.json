@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-biella",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-busto-arsizio",
+        "name": "Busto Arsizio",
+        "route": "/places/italy/busto-arsizio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piemonte",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 63
+      },
+      {
+        "id": "it-varese",
+        "name": "Varese",
+        "route": "/places/italy/varese",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-vigevano",
+        "name": "Vigevano",
+        "route": "/places/italy/vigevano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-busto-arsizio",
+        "name": "Busto Arsizio",
+        "route": "/places/italy/busto-arsizio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piemont",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 63
+      },
+      {
+        "id": "it-varese",
+        "name": "Varese",
+        "route": "/places/italy/varese",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-vigevano",
+        "name": "Vigevano",
+        "route": "/places/italy/vigevano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-busto-arsizio",
+        "name": "Busto Arsizio",
+        "route": "/places/italy/busto-arsizio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piedmont",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 63
+      },
+      {
+        "id": "it-varese",
+        "name": "Varese",
+        "route": "/places/italy/varese",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-vigevano",
+        "name": "Vigevano",
+        "route": "/places/italy/vigevano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-busto-arsizio",
+        "name": "Busto Arsizio",
+        "route": "/places/italy/busto-arsizio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piamonte",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 63
+      },
+      {
+        "id": "it-varese",
+        "name": "Varese",
+        "route": "/places/italy/varese",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-vigevano",
+        "name": "Vigevano",
+        "route": "/places/italy/vigevano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-busto-arsizio",
+        "name": "Busto Arsizio",
+        "route": "/places/italy/busto-arsizio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piémont",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 63
+      },
+      {
+        "id": "it-varese",
+        "name": "Varèse",
+        "route": "/places/italy/varese",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-vigevano",
+        "name": "Vigevano",
+        "route": "/places/italy/vigevano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-busto-arsizio",
+        "name": "Busto Arsizio",
+        "route": "/places/italy/busto-arsizio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piemonte",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 63
+      },
+      {
+        "id": "it-varese",
+        "name": "Varese",
+        "route": "/places/italy/varese",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-vigevano",
+        "name": "Vigevano",
+        "route": "/places/italy/vigevano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-casale-monferrato",
+        "name": "Casale Monferrato",
+        "route": "/places/italy/casale-monferrato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-busto-arsizio",
+        "name": "Busto Arsizio",
+        "route": "/places/italy/busto-arsizio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-piemonte",
+        "name": "Piemonte",
+        "route": "/places/italy/piemonte",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 63
+      },
+      {
+        "id": "it-varese",
+        "name": "Varese",
+        "route": "/places/italy/varese",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-vigevano",
+        "name": "Vigevano",
+        "route": "/places/italy/vigevano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "it-asti",
+        "name": "Asti",
+        "route": "/places/italy/asti",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ]
+  }
+}
