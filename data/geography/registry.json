@@ -1,5 +1,5 @@
 {
-  "registry_version": 1706,
+  "registry_version": 1707,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90912,6 +90912,56 @@
         "https://commons.wikimedia.org/wiki/File:Parma_Dom_und_Baptisterium4.jpg"
       ],
       "editorial_notes": "Parma, historické centrum s románskou katedrálou vysvěcenou 1106, růžovým osmibokým baptisteriem (1196–1307), Palazzo della Pilotta s Farneseho divadlem, Národní galerií a knihovnou Palatina; město hudby Verdiho a Toscaniniho, UNESCO Creative City of Gastronomy od 2015. Centrum 44.8015,10.3279 zoom 16. Hlavní foto Duomo a baptisterium; před publikací ověřit Commons autora a přesnou licenci."
+    },
+    {
+      "id": "it-fidenza",
+      "name": "Fidenza",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/fidenza",
+      "source_file": "seo-pages/places/italy/fidenza.js",
+      "coordinates": {
+        "lat": 44.8665,
+        "lon": 10.0575
+      },
+      "parent_id": "it-emilia-romagna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fidenza",
+        "de": "Fidenza",
+        "en": "Fidenza",
+        "es": "Fidenza",
+        "fr": "Fidenza",
+        "it": "Fidenza",
+        "nl": "Fidenza"
+      },
+      "aliases": [
+        "Fidenza",
+        "Fidenza Italy",
+        "Fidenza Parma"
+      ],
+      "sources": [
+        "https://visitfidenza.it/en/fidenza/",
+        "https://www.comune.fidenza.pr.it/luogo/cattedrale-di-fidenza/",
+        "https://www.italia.it/en/emilia-romagna/parma/duomo-fidenza",
+        "https://www.comune.fidenza.pr.it/amministrazione/uffici/centro-storico-e-turismo/turismo/",
+        "https://commons.wikimedia.org/wiki/File:Duomo_(Fidenza)_-_facciata_1_2022-07-18.jpg"
+      ],
+      "editorial_notes": "Fidenza, druhé největší město provincie Parma, historické centrum s románskou katedrálou San Donnino budovanou od 12. století, výraznou sochařskou fasádou spojenou s Benedettem Antelimim a tradicí Via Francigena. Okolí Piazza Duomo zahrnuje archeologické pozůstatky římského mostu přes Stirone a středověkou věž bývalé brány San Donnino. Město se do roku 1927 nazývalo Borgo San Donnino. Centrum 44.8665,10.0575 zoom 16. Hero fotografie: Duomo (Fidenza) - facciata 1 2022-07-18.jpg, Parma1983, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 1589
