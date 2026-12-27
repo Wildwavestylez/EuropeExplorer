@@ -1,5 +1,5 @@
 {
-  "registry_version": 1698,
+  "registry_version": 1699,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -90522,6 +90522,53 @@
         "https://www.comune.ferrara.it/"
       ],
       "editorial_notes": "Ferrara: Ferrara is a celebrated Renaissance city in Emilia-Romagna, shaped by the Este dynasty. Its monumental Castello Estense, broad streets, palaces and exceptionally preserved historic walls create a distinctive urban landscape. The city’s Renaissance character and urban planning earned it UNESCO World Heritage recognition, while its lively centre, museums and cycling culture make the heritage part of everyday life. Map centre 44.8381,11.6198, zoom 15. Editorial landing page in seven locales."
+    },
+    {
+      "id": "it-bassano-del-grappa",
+      "name": "Bassano del Grappa",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/bassano-del-grappa",
+      "source_file": "seo-pages/places/italy/bassano-del-grappa.js",
+      "coordinates": {
+        "lat": 45.7675,
+        "lon": 11.7311
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bassano del Grappa",
+        "de": "Bassano del Grappa",
+        "en": "Bassano del Grappa",
+        "es": "Bassano del Grappa",
+        "fr": "Bassano del Grappa",
+        "it": "Bassano del Grappa",
+        "nl": "Bassano del Grappa"
+      },
+      "aliases": [
+        "Bassano del Grappa",
+        "Bassano del Grappa Italy",
+        "Bassano del Grappa Vicenza"
+      ],
+      "sources": [
+        "https://www.italia.it/en/veneto/vicenza/bassano-del-grappa",
+        "https://www.comune.bassano.vi.it/"
+      ],
+      "editorial_notes": "Bassano del Grappa, città storica sul Brenta sotto il Monte Grappa. Ponte Vecchio/Ponte degli Alpini, ponte coperto in legno con origini medievali, restaurato in relazione al progetto di Andrea Palladio e riconosciuto monumento nazionale nel 2019. Piazza Libertà, Piazza Garibaldi e cultura della grappa. Coordinates 45.7675,11.7311 zoom 16. Photo Commons file Ponte degli alpini. Bassano del Grappa.jpg, author Wikimaruz, CC BY-SA 4.0."
     }
   ],
   "version": 1589
