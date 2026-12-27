@@ -2316,7 +2316,7 @@ První společně potvrzené destinace v pořadí výroby:
 2300. Morbegno – druhé významné město provincie Sondrio, historické centrum ve Valtellině a brána k alpským údolím — HOTOVO
 2301. Varese – hlavní město provincie Varese, zahradní město s vilami, parky a blízkostí jezer i Alp — HOTOVO
 2302. Busto Arsizio – druhé největší město provincie Varese, historické textilní centrum s průmyslovým dědictvím a městskou kulturou — HOTOVO
-2303. Piemonte – regionální přehled Piemontu, severozápadní Itálie s Alpami, Turínem, historickými městy, vinicemi Langhe a jezery
+2303. Piemonte – regionální přehled Piemontu, severozápadní Itálie s Alpami, Turínem, historickými městy, vinicemi Langhe a jezery — HOTOVO
 2304. Alessandria – hlavní město provincie Alessandria, historické město s citadelou, náměstími a polohou v srdci Monferrata
 2305. Casale Monferrato – druhé největší město provincie Alessandria, historické centrum s dómem, synagogou a vinařskou tradicí
 2306. Asti – hlavní město provincie Asti, středověké město věží a paláců proslulé vínem Asti Spumante
