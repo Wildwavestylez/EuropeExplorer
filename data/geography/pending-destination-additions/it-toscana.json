@@ -1,0 +1,59 @@
+{
+  "id": "it-toscana",
+  "name": "Toscana",
+  "country_code": "IT",
+  "type": "region",
+  "significance_tier": "A",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/toscana",
+  "source_file": "seo-pages/places/italy/toscana.js",
+  "coordinates": {
+    "lat": 43.4,
+    "lon": 11
+  },
+  "parent_id": "it-italy",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Toskánsko",
+    "de": "Toskana",
+    "en": "Tuscany",
+    "es": "Toscana",
+    "fr": "Toscane",
+    "it": "Toscana",
+    "nl": "Toscane"
+  },
+  "aliases": [
+    "Tuscany",
+    "Toscana",
+    "Toskánsko",
+    "Toskana",
+    "Toscane"
+  ],
+  "editorial_notes": "Regional overview of Tuscany, central Italy. Covers Renaissance Florence and UNESCO historic centers, Siena, Pisa, Lucca, Chianti hills, UNESCO Val d’Orcia, Etruscan Coast, Maremma, Apennines and Tuscan Archipelago. Distinct from city pages; regional hub identity and AdministrativeArea structured data. Research: Visit Tuscany official region geography and tourism pages; Italia.it official Tuscany guide; UNESCO Val d’Orcia listing.",
+  "sources": [
+    "https://www.visittuscany.com/en/ideas/where-is-tuscany/",
+    "https://www.visittuscany.com/en/interests/unesco-sites/",
+    "https://www.italia.it/en/tuscany/guide-history-facts",
+    "https://whc.unesco.org/en/list/1026"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuscany%20landscape.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Landscapes_of_Tuscany",
+    "author": "Wikimedia Commons contributors",
+    "license": "See file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Landscapes_of_Tuscany",
+    "width": 1600,
+    "height": 900
+  }
+}
