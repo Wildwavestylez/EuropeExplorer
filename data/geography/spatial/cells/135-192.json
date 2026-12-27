@@ -1,0 +1,42 @@
+{
+  "cell_id": "135-192",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "it-codroipo",
+      "name": "Codroipo",
+      "route": "/places/italy/codroipo",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.9635,
+        "lon": 12.9797
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Codroipo",
+        "de": "Codroipo",
+        "en": "Codroipo",
+        "es": "Codroipo",
+        "fr": "Codroipo",
+        "it": "Codroipo",
+        "nl": "Codroipo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

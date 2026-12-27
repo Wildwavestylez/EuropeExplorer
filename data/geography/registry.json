@@ -1,5 +1,5 @@
 {
-  "registry_version": 1674,
+  "registry_version": 1675,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -89286,6 +89286,57 @@
         "https://www.comune.udine.it/"
       ],
       "editorial_notes": "Seven-language destination landing page for Udine: Piazza Libertà and its Venetian arcades, the castle hill, historic centre, Friulian culture and Udine as a gateway to the Friuli plain."
+    },
+    {
+      "id": "it-codroipo",
+      "name": "Codroipo",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/codroipo",
+      "source_file": "seo-pages/places/italy/codroipo.js",
+      "coordinates": {
+        "lat": 45.9635,
+        "lon": 12.9797
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Codroipo",
+        "de": "Codroipo",
+        "en": "Codroipo",
+        "es": "Codroipo",
+        "fr": "Codroipo",
+        "it": "Codroipo",
+        "nl": "Codroipo"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Codroipo%20Piazza%20Garibaldi.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Codroipo",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Codroipo",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.turismofvg.it/en/places/codroipo",
+        "https://www.villamanin.it/"
+      ],
+      "editorial_notes": "Seven-language destination landing page for Codroipo: Friulian lowland town, local historic centre, agricultural setting and nearby Villa Manin at Passariano with its Napoleonic and cultural history."
     }
   ],
   "version": 1589

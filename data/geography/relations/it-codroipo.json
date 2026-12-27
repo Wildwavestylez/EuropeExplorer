@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-codroipo",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Furlansko-Julské Benátsko",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnské Alpy",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 78
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Dreiländereck",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 84
+      }
+    ],
+    "de": [
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friaul-Julisch Venetien",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnische Alpen",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 78
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Dreiländereck",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 84
+      }
+    ],
+    "en": [
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Carnic Alps Geopark",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 78
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Three-Country Point",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 84
+      }
+    ],
+    "es": [
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venecia Julia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geoparque de los Alpes Cárnicos",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 78
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Punto de las Tres Fronteras",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 84
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Frioul-Vénétie Julienne",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Géoparc des Alpes carniques",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 78
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Point des Trois Frontières",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 84
+      }
+    ],
+    "it": [
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geoparco delle Alpi Carniche",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 78
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Punto dei Tre Confini",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 84
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Julisch Venetië",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 21
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 73
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnische Alpen",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 78
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-hermagor-pressegger-see",
+        "name": "Hermagor-Pressegger See",
+        "route": "/places/austria/hermagor-pressegger-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 82
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Drielandenpunt",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 84
+      }
+    ]
+  }
+}
