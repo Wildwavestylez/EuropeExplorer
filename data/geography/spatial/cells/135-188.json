@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-novara",
+      "name": "Novara",
+      "route": "/places/italy/novara",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.4469,
+        "lon": 8.6212
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Novara",
+        "de": "Novara",
+        "en": "Novara",
+        "es": "Novara",
+        "fr": "Novara",
+        "it": "Novara",
+        "nl": "Novara"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-varese",
       "name": "Varese",
       "route": "/places/italy/varese",

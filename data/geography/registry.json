@@ -1,5 +1,5 @@
 {
-  "registry_version": 1647,
+  "registry_version": 1648,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -87869,6 +87869,58 @@
         "https://commons.wikimedia.org/wiki/File:Duomo_di_San_Lorenzo_ad_Alba.JPG"
       ],
       "editorial_notes": "Alba lies on the right bank of the Tanaro and its historic centre follows the plan of the Roman town Alba Pompeia. Via Cavour and Via Vittorio Emanuele form the main axes of the old core, where medieval towers, arcades and town palaces survive. Piazza Risorgimento is dominated by the Cathedral of San Lorenzo, whose Gothic appearance dates from a fifteenth-century rebuilding. Alba is internationally known for the white truffle Tuber magnatum Pico and its autumn fair, which brings growers, hunters, chefs and visitors into the town. Gastronomy here is more than a seasonal attraction: in 2017 Alba was named a UNESCO Creative City of Gastronomy, celebrating traditions shared across Langhe, Roero and Monferrato, also famous for wine. Cortile della Maddalena houses a truffle museum and cultural venue. Alba combines an ancient urban plan, local history and contemporary culinary creativity."
+    },
+    {
+      "id": "it-novara",
+      "name": "Novara",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/novara",
+      "source_file": "seo-pages/places/italy/novara.js",
+      "coordinates": {
+        "lat": 45.4469,
+        "lon": 8.6212
+      },
+      "parent_id": "it-piemonte",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Novara",
+        "de": "Novara",
+        "en": "Novara",
+        "es": "Novara",
+        "fr": "Novara",
+        "it": "Novara",
+        "nl": "Novara"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Novara%20Basilica%20di%20San%20Gaudenzio%20Esterno%20Cupola%201.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Novara_Basilica_di_San_Gaudenzio_Esterno_Cupola_1.jpg",
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3239,
+        "height": 4471
+      },
+      "sources": [
+        "https://www.comune.novara.it/",
+        "https://turismonovara.it/",
+        "https://commons.wikimedia.org/wiki/File:Novara_Basilica_di_San_Gaudenzio_Esterno_Cupola_1.jpg"
+      ],
+      "editorial_notes": "Novara is the historic capital of its province in northern Piedmont, between the Ticino and Sesia rivers. Its skyline is shaped by the dome of San Gaudenzio Basilica, a monumental structure with a tall tower designed by Alessandro Antonelli and completed in the nineteenth century. The surrounding centre retains medieval lanes, fifteenth-century palaces and neoclassical façades, creating a varied architectural setting. Piazza della Repubblica holds the Cathedral of Santa Maria Assunta and a separate Romanesque baptistery, among the city’s oldest sacred buildings. Nearby stands the Broletto, a group of historic civic buildings arranged around a courtyard and now linked with the city museum and cultural life. Novara also has a strong agricultural tradition, with rice fields across the surrounding plain; the province’s northern reaches transition into hills and lake country. The city offers a peaceful historic centre anchored by a memorable landmark and a useful base for exploring northern Piedmont."
     }
   ],
   "version": 1589
