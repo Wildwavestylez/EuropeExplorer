@@ -2351,7 +2351,7 @@ První společně potvrzené destinace v pořadí výroby:
 2335. Trento – hlavní město autonomní provincie Trento a regionu Trentino-Alto Adige, historické centrum s dómem, hradem Buonconsiglio a alpskou kulturou — HOTOVO
 2336. Rovereto – druhé největší město provincie Trento, kulturní centrum s MART, historickým centrem a památkami první světové války — HOTOVO
 2337. Friuli-Venezia Giulia – regionální přehled severovýchodní Itálie, oblast s Jadranským pobřežím, Julskými Alpami, historickými městy, vinicemi a slovinsko-furlanskou kulturou — HOTOVO
-2338. Udine – hlavní město správní oblasti Udine, historické centrum s benátským náměstím, hradem a furlanskou kulturou
+2338. Udine – hlavní město správní oblasti Udine, historické centrum s benátským náměstím, hradem a furlanskou kulturou — HOTOVO
 2339. Codroipo – druhé největší město oblasti Udine, městské centrum v rovinaté furlanské krajině s historickými památkami a zemědělským zázemím
 2340. Pordenone – hlavní město správní oblasti Pordenone, historické centrum s podloubími, paláci a kulturními festivaly
 2341. Sacile – druhé největší město oblasti Pordenone, malebné historické centrum na řece Livenza s benátskou architekturou
