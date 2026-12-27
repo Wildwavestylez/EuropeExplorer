@@ -26,6 +26,9 @@ Disallow: /
 User-agent: Epochal
 Disallow: /
 
+User-agent: Reflectionbot
+Disallow: /
+
 # Slow down BLEXBot
 User-agent: BLEXBot
 Crawl-delay: 10
