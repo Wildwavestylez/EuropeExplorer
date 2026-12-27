@@ -2330,7 +2330,7 @@ První společně potvrzené destinace v pořadí výroby:
 2314. Torino – hlavní město metropolitní oblasti Torino a regionu Piemonte, někdejší první hlavní město sjednocené Itálie s královskými paláci, muzei a architekturou — HOTOVO
 2315. Moncalieri – druhé největší město metropolitní oblasti Torino, historické město s savojským zámkem a polohou jižně od Turína — HOTOVO
 2316. Verbania – hlavní město provincie Verbano-Cusio-Ossola, jezerní město na Lago Maggiore se zahradami, vilami a promenádami — HOTOVO
-2317. Domodossola – druhé největší město provincie Verbano-Cusio-Ossola, historické alpské centrum a dopravní brána do údolí Ossola
+2317. Domodossola – druhé největší město provincie Verbano-Cusio-Ossola, historické alpské centrum a dopravní brána do údolí Ossola — HOTOVO
 2318. Vercelli – hlavní město provincie Vercelli, historické město s románskými kostely a tradicí pěstování rýže
 2319. Borgosesia – druhé největší město provincie Vercelli, historické a průmyslové centrum v údolí řeky Sesia
 2320. Valle d’Aosta – regionální přehled autonomního údolí Aosta, alpského regionu s Mont Blancem, Matterhornem, hrady, horskými údolími a zimními i letními středisky
