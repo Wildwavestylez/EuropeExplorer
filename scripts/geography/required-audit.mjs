@@ -5,7 +5,7 @@ const locales = ['cs','de','en','es','fr','it','nl']
 const root = process.cwd()
 const read = file => JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))
 const registry = read('data/geography/registry.json')
-const eligible = registry.destinations.filter(d => d.record_status === 'active' && ['source_implemented','published'].includes(d.publication_status))
+const eligible = registry.destinations.filter(d => d.type !== 'region' && d.record_status === 'active' && ['source_implemented','published'].includes(d.publication_status))
 const ids = new Set(eligible.map(d => d.id))
 const routes = new Set(eligible.map(d => d.route))
 const errors = []
