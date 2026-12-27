@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-faenza",
+      "name": "Faenza",
+      "route": "/places/italy/faenza",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.2857,
+        "lon": 11.8833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Faenza",
+        "de": "Faenza",
+        "en": "Faenza",
+        "es": "Faenza",
+        "fr": "Faenza",
+        "it": "Faenza",
+        "nl": "Faenza"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-ferrara",
       "name": "Ferrara",
       "route": "/places/italy/ferrara",
