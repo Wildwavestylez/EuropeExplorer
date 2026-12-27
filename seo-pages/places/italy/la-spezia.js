@@ -1,5 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
-const SITE='https://europe-explorer.org',SLUG='/places/italy/genova',ID='it-genova',CENTER={lat:'44.40560',lon:'8.94630',zoom:'15'},LOCALES=['cs','de','en','es','fr','it','nl']
+const SITE='https://europe-explorer.org',SLUG='/places/italy/la-spezia',ID='it-la-spezia',CENTER={lat:'44.10240',lon:'9.82410',zoom:'13'},LOCALES=['cs','de','en','es','fr','it','nl']
 const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/La%20Spezia%20waterfront.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/Category:La_Spezia","author":"Wikimedia Commons contributors","license":"See file page","licenseUrl":"https://commons.wikimedia.org/wiki/Category:La_Spezia","width":1600,"height":1000}
 const COUNTRY={cs:'Itálie',de:'Italia',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
