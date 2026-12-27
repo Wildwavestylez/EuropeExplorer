@@ -2406,7 +2406,7 @@ První společně potvrzené destinace v pořadí výroby:
 2390. Viareggio – druhé největší město provincie Lucca, elegantní přímořské letovisko s dlouhými plážemi, secesní architekturou a karnevalovou tradicí — HOTOVO
 2391. Massa – hlavní město provincie Massa-Carrara, historické město pod Apuánskými Alpami s vévodským palácem a blízkostí pobřeží — HOTOVO
 2392. Carrara – druhé největší město provincie Massa-Carrara, světově proslulé mramorem, kamenolomy, historickým centrem a uměleckou tradicí — HOTOVO
-2393. Pisa – hlavní město provincie Pisa, historické univerzitní město s Piazza dei Miracoli, šikmou věží, dómem a kulturním dědictvím
+2393. Pisa – hlavní město provincie Pisa, historické univerzitní město s Piazza dei Miracoli, šikmou věží, dómem a kulturním dědictvím — HOTOVO
 2394. Cascina – druhé největší město provincie Pisa, historické centrum mezi Pisou a Pontederou s kostely, tradičními trhy a městským zázemím
 2395. Pistoia – hlavní město provincie Pistoia, středověké město s dómem, baptisteriem, historickými náměstími a uměleckým dědictvím
 2396. Quarrata – druhé největší město provincie Pistoia, centrum nábytkářství a designu s historickými památkami a vilou La Magia UNESCO
