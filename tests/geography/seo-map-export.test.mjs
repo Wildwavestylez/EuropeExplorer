@@ -98,3 +98,13 @@ test("SEO map export rejects a noncanonical route", () => {
     route: "/example"
   })])), /Invalid canonical destination route/);
 });
+
+test("SEO map export excludes regional guide hubs while retaining normal destination pages", () => {
+  const city = destination({id: "de-kiel", name: "Kiel", country_code: "DE", route: "/places/germany/kiel"});
+  const region = destination({id: "de-schleswig-holstein", name: "Schleswig-Holstein", country_code: "DE", type: "region", route: "/places/germany/schleswig-holstein"});
+  const output = buildSeoMapExport(registry([city, region]));
+  const exported = Object.values(output.shards).flatMap(shard => shard.destinations);
+  assert.deepEqual(exported.map(item => item.id), ["de-kiel"]);
+  assert.equal(output.manifest.destination_count, 1);
+  assert.deepEqual(output.countryCodes, ["DE"]);
+});
