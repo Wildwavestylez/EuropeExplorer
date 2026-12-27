@@ -1,0 +1,52 @@
+{
+  "id": "it-bolzano",
+  "name": "Bolzano",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/bolzano",
+  "source_file": "seo-pages/places/italy/bolzano.js",
+  "coordinates": {
+    "lat": 46.4983,
+    "lon": 11.3548
+  },
+  "parent_id": "it-trentino-alto-adige",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Bolzano",
+    "de": "Bozen",
+    "en": "Bolzano",
+    "es": "Bolzano",
+    "fr": "Bolzano",
+    "it": "Bolzano",
+    "nl": "Bozen"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bolzano%20Bozen%20panorama.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Bolzano",
+    "author": "Wikimedia Commons contributors",
+    "license": "See file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Bolzano",
+    "width": 1600,
+    "height": 1000
+  },
+  "sources": [
+    "https://www.comune.bolzano.it/",
+    "https://www.bolzano-bozen.it/en/",
+    "https://www.iceman.it/en/"
+  ],
+  "editorial_notes": "Seven-language destination page for Bolzano/Bozen, South Tyrol capital; medieval arcades, Walther Square, cathedral, Ötzi museum, vineyards and Dolomite gateway."
+}
