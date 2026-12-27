@@ -2367,7 +2367,7 @@ První společně potvrzené destinace v pořadí výroby:
 2351. Rovigo – hlavní město provincie Rovigo, historické město v deltě Pádu s věžemi, paláci a kulturním centrem Polesine — HOTOVO
 2352. Adria – druhé největší město provincie Rovigo, historické město s archeologickým dědictvím a polohou u delty Pádu — HOTOVO
 2353. Treviso – hlavní město provincie Treviso, malebné město s kanály, freskami, hradbami a tradicí prosecca — HOTOVO
-2354. Conegliano – druhé největší město provincie Treviso, vinařské centrum Prosecco s historickým hradem a starým městem
+2354. Conegliano – druhé největší město provincie Treviso, vinařské centrum Prosecco s historickým hradem a starým městem — HOTOVO
 2355. Venezia – hlavní město metropolitní oblasti Venezia a regionu Veneto, jedinečné město laguny s kanály, paláci a památkami UNESCO
 2356. Chioggia – druhé významné město metropolitní oblasti Venezia, rybářské přístavní město s kanály a historickým centrem na jižním okraji laguny
 2357. Verona – hlavní město provincie Verona, město UNESCO s římskou arénou, historickými náměstími a romantickou tradicí Romea a Julie
