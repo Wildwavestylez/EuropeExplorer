@@ -1,0 +1,52 @@
+{
+  "id": "it-conegliano",
+  "name": "Conegliano",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/conegliano",
+  "source_file": "seo-pages/places/italy/conegliano.js",
+  "coordinates": {
+    "lat": 45.8893,
+    "lon": 12.2945
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Conegliano",
+    "de": "Conegliano",
+    "en": "Conegliano",
+    "es": "Conegliano",
+    "fr": "Conegliano",
+    "it": "Conegliano",
+    "nl": "Conegliano"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Castello%20Conegliano.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Castello_Conegliano.jpg",
+    "author": "CFP Enaip Conegliano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 3000,
+    "height": 4000
+  },
+  "sources": [
+    "https://www.comune.conegliano.tv/",
+    "https://www.visitconegliano.it/",
+    "https://commons.wikimedia.org/wiki/File:Castello_Conegliano.jpg"
+  ],
+  "editorial_notes": "Seven-language destination page for Conegliano Castle and tower, arcaded Via XX Settembre, cathedral art by Cima da Conegliano and the UNESCO-listed Conegliano–Valdobbiadene Prosecco cultural landscape."
+}
