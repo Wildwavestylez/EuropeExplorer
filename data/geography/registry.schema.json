@@ -220,7 +220,8 @@
               },
               "filePage": {
                 "type": "string",
-                "format": "uri"
+                "pattern": "^https?://",
+                "description": "HTTP(S) source page URL; Wikimedia titles may contain Unicode characters and must not be rejected solely for URI encoding."
               },
               "author": {
                 "type": "string"
@@ -230,7 +231,15 @@
               },
               "licenseUrl": {
                 "type": "string",
-                "format": "uri"
+                "anyOf": [
+                  {
+                    "const": ""
+                  },
+                  {
+                    "format": "uri"
+                  }
+                ],
+                "description": "License URL when known; an empty legacy value is tolerated until metadata is researched."
               },
               "width": {
                 "type": "integer",
