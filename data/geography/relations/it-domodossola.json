@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-domodossola",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Valle Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "it-borgomanero",
+        "name": "Borgomanero",
+        "route": "/places/italy/borgomanero",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletscher",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Verzascatal",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "it-borgomanero",
+        "name": "Borgomanero",
+        "route": "/places/italy/borgomanero",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletsch Glacier",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Verzasca Valley",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "it-borgomanero",
+        "name": "Borgomanero",
+        "route": "/places/italy/borgomanero",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glaciar Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Valle Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "it-borgomanero",
+        "name": "Borgomanero",
+        "route": "/places/italy/borgomanero",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Glacier d’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Vallée de la Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "it-borgomanero",
+        "name": "Borgomanero",
+        "route": "/places/italy/borgomanero",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Ghiacciaio dell’Aletsch",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Valle Verzasca",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "it-borgomanero",
+        "name": "Borgomanero",
+        "route": "/places/italy/borgomanero",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "ch-aletschgletscher",
+        "name": "Aletschgletsjer",
+        "route": "/places/switzerland/aletschgletscher",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-ascona",
+        "name": "Ascona",
+        "route": "/places/switzerland/ascona",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "ch-locarno",
+        "name": "Locarno",
+        "route": "/places/switzerland/locarno",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "ch-valle-verzasca",
+        "name": "Verzasca-dal",
+        "route": "/places/switzerland/valle-verzasca",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "it-borgomanero",
+        "name": "Borgomanero",
+        "route": "/places/italy/borgomanero",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      }
+    ]
+  }
+}

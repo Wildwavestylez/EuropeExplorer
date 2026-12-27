@@ -1,5 +1,5 @@
 {
-  "registry_version": 1652,
+  "registry_version": 1653,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -88132,6 +88132,59 @@
         "https://commons.wikimedia.org/wiki/Category:Verbania"
       ],
       "editorial_notes": "Verbania sits on the western shore of Lake Maggiore and its urban fabric brings together several historic settlements, especially Pallanza and Intra. Pallanza offers a relaxed waterfront, squares and villas overlooking the lake, while Intra retains a lively commercial centre and harbour character. The best-known attraction is the botanical garden of Villa Taranto, created by Captain Neil McEacharn in the 1930s and celebrated for its plant collections and carefully landscaped scenes. The lake setting brings a mild climate and views towards the Borromean Islands and Alpine slopes. Verbania is the capital of the province of Verbano-Cusio-Ossola and a natural base for exploring Lake Maggiore. Europe Explorer connects promenades, gardens and harbours into a map-based visit."
+    },
+    {
+      "id": "it-domodossola",
+      "name": "Domodossola",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/domodossola",
+      "source_file": "seo-pages/places/italy/domodossola.js",
+      "coordinates": {
+        "lat": 46.1165,
+        "lon": 8.2919
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Domodossola",
+        "de": "Domodossola",
+        "en": "Domodossola",
+        "es": "Domodossola",
+        "fr": "Domodossola",
+        "it": "Domodossola",
+        "nl": "Domodossola"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Domodossola%20Piazza%20Mercato.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Domodossola",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Domodossola",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.comune.domodossola.vb.it/",
+        "https://www.visitossola.it/",
+        "https://www.simplon.com/",
+        "https://commons.wikimedia.org/wiki/Category:Domodossola"
+      ],
+      "editorial_notes": "Domodossola lies in the Ossola Valley near the Swiss border and has long served as a trading and transport centre between Alpine passes. Its historic core is known for Piazza Mercato, framed by arcades and traditional façades, and the collegiate church of Saints Gervasius and Protasius. Old lanes and market streets retain the medieval atmosphere of a town that connected mountain communities with long-distance commerce. Domodossola is also a major rail junction on the Simplon route linking Italy with Switzerland and northern Europe. The surrounding valley opens onto Alpine trails, mountain villages and nature parks. Europe Explorer brings the historic centre and Ossola landscapes together on a map for planning a visit."
     }
   ],
   "version": 1589
