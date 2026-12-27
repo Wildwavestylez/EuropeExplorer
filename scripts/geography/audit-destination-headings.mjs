@@ -58,7 +58,9 @@ for (const file of pageFiles) {
       const h1 = one(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i, 'H1', file, locale).replace(/<[^>]+>/g, '')
       const title = one(html, /<title[^>]*>([\s\S]*?)<\/title>/i, 'SEO title', file, locale)
       const og = one(html, /<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["'][^>]*>/i, 'Open Graph title', file, locale)
-      const breadcrumb = one(html, /aria-current=["']page["'][^>]*>([\s\S]*?)<\/[^>]+>/i, 'current breadcrumb', file, locale).replace(/<[^>]+>/g, '')
+      const breadcrumbMatches = [...html.matchAll(/aria-current=["']page["'][^>]*>([\s\S]*?)<\/[^>]+>/gi)]
+      if (!breadcrumbMatches.length) throw new Error(file + ' [' + locale + '] missing current breadcrumb')
+      const breadcrumb = decode(breadcrumbMatches[breadcrumbMatches.length - 1][1].trim()).replace(/<[^>]+>/g, '')
       const h1Identity = h1.trim()
       const titleIdentity = identity(title, 'SEO title', file, locale)
       const ogIdentity = identity(og, 'OG title', file, locale)
