@@ -155,6 +155,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-siena",
+      "name": "Siena",
+      "route": "/places/italy/siena",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.3186,
+        "lon": 11.3306
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Siena",
+        "de": "Siena",
+        "en": "Siena",
+        "es": "Siena",
+        "fr": "Sienne",
+        "it": "Siena",
+        "nl": "Siena"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-toscana",
       "name": "Toscana",
       "route": "/places/italy/toscana",
