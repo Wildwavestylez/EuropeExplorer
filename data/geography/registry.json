@@ -1,5 +1,5 @@
 {
-  "registry_version": 1722,
+  "registry_version": 1723,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -91737,6 +91737,54 @@
         "https://www.visittuscany.com/en/towns-and-villages/follonica/"
       ],
       "editorial_notes": "Follonica city landing: Tuscan coast/Maremma seaside destination with sandy beaches, promenade, pine woods, Gulf of Follonica and historic ironworks/foundry linked to Elba iron ore, now coastal leisure town. Seven-locale SSR, request URL and params.lang language, localized canonical/hreflang, one localized H1 plus one H2, current breadcrumb aria-current, no aria-current on language selector, active Toscana parent."
+    },
+    {
+      "id": "it-livorno",
+      "name": "Livorno",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/livorno",
+      "source_file": "seo-pages/places/italy/livorno.js",
+      "coordinates": {
+        "lat": 43.5485,
+        "lon": 10.3106
+      },
+      "parent_id": "it-toscana",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Livorno",
+        "de": "Livorno",
+        "en": "Livorno",
+        "es": "Livorno",
+        "fr": "Livorno",
+        "it": "Livorno",
+        "nl": "Livorno"
+      },
+      "aliases": [
+        "Livorno",
+        "Leghorn",
+        "Livorno, Tuscany",
+        "Livorno, Italy"
+      ],
+      "sources": [
+        "https://www.comune.livorno.it/",
+        "https://www.visittuscany.com/en/towns-and-villages/livorno/"
+      ],
+      "editorial_notes": "Livorno city landing: major Tuscan maritime port, Medici planned port and trade city, Venezia Nuova canal district, Old and New Fortresses, historic multicultural merchant/seafaring identity, Terrazza Mascagni seafront promenade. Seven locale SSR request URL/params.lang, canonical and hreflang, one localized H1/H2, current breadcrumb aria-current, no aria-current in language selector, active Toscana parent."
     }
   ],
   "version": 1589

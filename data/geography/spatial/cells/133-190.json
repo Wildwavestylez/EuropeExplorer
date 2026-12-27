@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-livorno",
+      "name": "Livorno",
+      "route": "/places/italy/livorno",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.5485,
+        "lon": 10.3106
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Livorno",
+        "de": "Livorno",
+        "en": "Livorno",
+        "es": "Livorno",
+        "fr": "Livorno",
+        "it": "Livorno",
+        "nl": "Livorno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
