@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-veneto",
+      "name": "Veneto",
+      "route": "/places/italy/veneto",
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 45.45,
+        "lon": 11.85
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Benátsko",
+        "de": "Venetien",
+        "en": "Veneto",
+        "es": "Véneto",
+        "fr": "Vénétie",
+        "it": "Veneto",
+        "nl": "Veneto"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

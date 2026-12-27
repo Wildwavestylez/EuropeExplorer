@@ -1,5 +1,5 @@
 {
-  "registry_version": 1681,
+  "registry_version": 1682,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -89645,6 +89645,58 @@
         "https://www.turismofvg.it/en/places/muggia"
       ],
       "editorial_notes": "Seven-language destination page for Muggia's Venetian-style old town, Piazza Marconi, harbour, waterfront, bilingual Italian-Slovenian border culture and coastal setting."
+    },
+    {
+      "id": "it-veneto",
+      "name": "Veneto",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/veneto",
+      "source_file": "seo-pages/places/italy/veneto.js",
+      "coordinates": {
+        "lat": 45.45,
+        "lon": 11.85
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Benátsko",
+        "de": "Venetien",
+        "en": "Veneto",
+        "es": "Véneto",
+        "fr": "Vénétie",
+        "it": "Veneto",
+        "nl": "Veneto"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Veneto%20Passo%20Giau%2020.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Veneto_Passo_Giau_20.jpg",
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1600,
+        "height": 994
+      },
+      "sources": [
+        "https://www.regione.veneto.it/",
+        "https://www.italia.it/en/veneto",
+        "https://whc.unesco.org/en/list/394/"
+      ],
+      "editorial_notes": "Seven-language regional landing page for Veneto: Venice and lagoon UNESCO heritage, Verona, Padua, Vicenza and Palladian villas, Dolomites, Lake Garda, Adriatic coast, thermal towns, vineyards and regional culture."
     }
   ],
   "version": 1589
