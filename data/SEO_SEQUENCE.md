@@ -2326,7 +2326,7 @@ První společně potvrzené destinace v pořadí výroby:
 2310. Cuneo – hlavní město provincie Cuneo, alpské město s podloubími, širokými třídami a výhledy na horské masivy — HOTOVO
 2311. Alba – druhé největší město provincie Cuneo, historické centrum proslulé bílými lanýži, vínem a krajinou Langhe UNESCO — HOTOVO
 2312. Novara – hlavní město provincie Novara, historické město s bazilikou San Gaudenzio, dómem a elegantním centrem — HOTOVO
-2313. Borgomanero – druhé největší město provincie Novara, obchodní a dopravní centrum poblíž jezer Maggiore a Orta
+2313. Borgomanero – druhé největší město provincie Novara, obchodní a dopravní centrum poblíž jezer Maggiore a Orta — HOTOVO
 2314. Torino – hlavní město metropolitní oblasti Torino a regionu Piemonte, někdejší první hlavní město sjednocené Itálie s královskými paláci, muzei a architekturou
 2315. Moncalieri – druhé největší město metropolitní oblasti Torino, historické město s savojským zámkem a polohou jižně od Turína
 2316. Verbania – hlavní město provincie Verbano-Cusio-Ossola, jezerní město na Lago Maggiore se zahradami, vilami a promenádami
