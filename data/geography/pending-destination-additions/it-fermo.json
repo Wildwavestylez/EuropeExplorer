@@ -1,0 +1,58 @@
+{
+  "id": "it-fermo",
+  "name": "Fermo",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/fermo",
+  "source_file": "seo-pages/places/italy/fermo.js",
+  "coordinates": {
+    "lat": 43.1608,
+    "lon": 13.7184
+  },
+  "parent_id": "it-marche",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Fermo",
+    "de": "Fermo",
+    "en": "Fermo",
+    "es": "Fermo",
+    "fr": "Fermo",
+    "it": "Fermo",
+    "nl": "Fermo"
+  },
+  "aliases": [
+    "Fermo",
+    "Fermo Italy",
+    "Fermo Marche",
+    "Firmum Picenum"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Piazza%20Del%20Popolo%20-%20Fermo.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Piazza_Del_Popolo_-_Fermo.jpg",
+    "author": "Ian Parkes",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "sources": [
+    "https://www.visitfermo.it/en/the-city-of-fermo",
+    "https://www.visitfermo.it/en/poi/piazza-del-popolo",
+    "https://www.italia.it/en/marche/fermo",
+    "https://www.wikidata.org/wiki/Q13340",
+    "https://commons.wikimedia.org/wiki/File:Piazza_Del_Popolo_-_Fermo.jpg"
+  ],
+  "editorial_notes": "Fermo city landing page in Marche, capital of the namesake province and historic hilltop city near the Adriatic. Distinct from regional Marche guide and coastal Porto Sant’Elpidio / San Benedetto del Tronto. Route /places/italy/fermo, ID it-fermo, coordinates 43.1608,13.7184, parent it-marche. Highlights Renaissance Piazza del Popolo and its brick arcades, Palazzo dei Priori and Palazzo degli Studi, Roman-Gothic cathedral on Girfalco, ancient Roman cistern complex, Sala del Mappamondo and Teatro dell’Aquila, plus panoramas from Sibillini to Adriatic. Seven-language SSR, localized SEO title/description, one H1 destination name and one H2 editorial story, City schema, hreflang, map deep link, localized CTA and CC BY 2.0 image attribution."
+}
