@@ -155,3 +155,8 @@ This change does not:
 - add manual distance overrides or editorial ranking boosts;
 - automatically create new pages for Tivoli, Frascati, Civitavecchia, Ostia, or other nearby places;
 - claim that Rome pages are deployed or indexed without live verification.
+
+
+## Regional hubs
+
+Destination records with `type: region` are regional landing-page hubs, not independent destination nodes. They are excluded from the global nearest-eight source and candidate graph, the source-impact index, and global relation shards. Regional hubs remain available through their own guide page and explicit navigation from country guides and curated destination directories. A regional landing page must provide a curated directory of destinations rather than global nearest-eight links. The global spatial generator and selectors filter `type: region` in addition to `discovery_scope: local_cluster`.
