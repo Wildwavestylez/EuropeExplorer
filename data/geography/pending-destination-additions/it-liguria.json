@@ -1,0 +1,56 @@
+{
+  "id": "it-liguria",
+  "name": "Liguria",
+  "country_code": "IT",
+  "type": "region",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/liguria",
+  "source_file": "seo-pages/places/italy/liguria.js",
+  "coordinates": {
+    "lat": 44.4056,
+    "lon": 8.9463
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Ligurie",
+    "de": "Ligurien",
+    "en": "Liguria",
+    "es": "Liguria",
+    "fr": "Ligurie",
+    "it": "Liguria",
+    "nl": "Ligurië"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Liguria%20coastline.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Liguria",
+    "author": "Wikimedia Commons contributors",
+    "license": "See file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Liguria",
+    "width": 1600,
+    "height": 1000
+  },
+  "aliases": [
+    "Liguria",
+    "Ligurian Riviera",
+    "Italian Riviera"
+  ],
+  "sources": [
+    "https://www.regione.liguria.it/",
+    "https://www.italia.it/en/liguria"
+  ],
+  "editorial_notes": "Liguria forms a narrow coastal strip between France and Tuscany, framed by the Ligurian Sea and the Apennines. Genoa, the historic maritime republic, preserves its UNESCO-listed Rolli palaces, winding old-town lanes and major harbour. To the east are bays and villages around Portofino and the Cinque Terre; to the west, the Riviera di Ponente with resort towns and flower-growing Sanremo. The hinterland offers stone villages, hiking routes and cuisine built around olive oil, basil and seafood. Europe Explorer links coastal towns and mountain destinations in one map itinerary."
+}
