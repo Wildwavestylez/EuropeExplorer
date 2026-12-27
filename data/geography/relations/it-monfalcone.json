@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-monfalcone",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Furlansko-Julské Benátsko",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Dreiländereck",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 81
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 82
+      }
+    ],
+    "de": [
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friaul-Julisch Venetien",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Dreiländereck",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 81
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 82
+      }
+    ],
+    "en": [
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Three-Country Point",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 81
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 82
+      }
+    ],
+    "es": [
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venecia Julia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Punto de las Tres Fronteras",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 81
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 82
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Frioul-Vénétie Julienne",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Point des Trois Frontières",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 81
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 82
+      }
+    ],
+    "it": [
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Punto dei Tre Confini",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 81
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 82
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Julisch Venetië",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 39
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "at-dreilaendereck",
+        "name": "Drielandenpunt",
+        "route": "/places/austria/dreilaendereck",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 81
+      },
+      {
+        "id": "it-sacile",
+        "name": "Sacile",
+        "route": "/places/italy/sacile",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      },
+      {
+        "id": "at-bunkermuseum-wurzenpass",
+        "name": "Bunkermuseum Wurzenpass",
+        "route": "/places/austria/bunkermuseum-wurzenpass",
+        "country_code": "AT",
+        "type": "museum",
+        "distance_km": 82
+      }
+    ]
+  }
+}

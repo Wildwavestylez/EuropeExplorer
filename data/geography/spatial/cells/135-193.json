@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-monfalcone",
+      "name": "Monfalcone",
+      "route": "/places/italy/monfalcone",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.8099,
+        "lon": 13.5333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Monfalcone",
+        "de": "Monfalcone",
+        "en": "Monfalcone",
+        "es": "Monfalcone",
+        "fr": "Monfalcone",
+        "it": "Monfalcone",
+        "nl": "Monfalcone"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
