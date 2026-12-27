@@ -1,0 +1,42 @@
+{
+  "cell_id": "134-188",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "it-alessandria",
+      "name": "Alessandria",
+      "route": "/places/italy/alessandria",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.9125,
+        "lon": 8.6154
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alessandria",
+        "de": "Alessandria",
+        "en": "Alessandria",
+        "es": "Alessandria",
+        "fr": "Alexandrie",
+        "it": "Alessandria",
+        "nl": "Alessandria"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
