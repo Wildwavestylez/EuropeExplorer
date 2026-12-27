@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/faenza',ID='it-faenza',CENTER={lat:'44.2857',lon:'11.8833',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Piazza_del_Popolo_Faenza.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/Category:Piazza_del_Popolo_(Faenza)","author":"Commons contributors","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":1280,"height":853}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Faenza_-_Piazza_del_Popolo.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Faenza_-_Piazza_del_Popolo.jpg","author":"Frenky9659","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":1280,"height":853}
 const COUNTRY={cs:'Itálie',de:'Italien',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const T={
