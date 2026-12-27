@@ -19,7 +19,7 @@ const cerveteriRoute=await import("../../seo-pages/places/italy/cerveteri.js");
 const pragueRoute=await import("../../seo-pages/places/czechia/prague.js");
 const bratislavaRoute=await import("../../seo-pages/places/slovakia/bratislava.js");
 const kremnicaRoute=await import("../../seo-pages/places/slovakia/kremnica.js");
-const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status);
+const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status)&&d.type!=="region";
 const global=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope!=="local_cluster");
 const local=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster");
 const localAreas=local.filter(d=>Boolean(d.parent_id)&&(d.local_discovery_mode||"all_members")==="all_members");
