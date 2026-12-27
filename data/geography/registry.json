@@ -1,5 +1,5 @@
 {
-  "registry_version": 1743,
+  "registry_version": 1744,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -92846,6 +92846,67 @@
         "https://commons.wikimedia.org/wiki/File:Pinewood_in_Porto_Sant%27Elpidio_and_sea.JPG"
       ],
       "editorial_notes": "Porto Sant’Elpidio is a distinct coastal city in Fermo province, Marche, Italy, not the nearby inland town Sant’Elpidio a Mare. Route /places/italy/porto-sant-elpidio, stable ID it-porto-sant-elpidio, focal coordinates 43.258987,13.758662 near Piazza Garibaldi / city center and waterfront, parent region it-marche. Highlights its nearly seven-kilometre Adriatic shore and beach, pinewood, cycle promenade, historic Torre dell’Orologio, Villa Murri and botanical Villa Baruchello, modern Piazza Garibaldi with Beniamino Gigli auditorium, local footwear district, ancient Picene/Roman roots and municipality independence in 1952. Seven-locale SSR content, localized SEO title/meta, canonical H1 identity, one sequential H2 story, City structured data, breadcrumbs, map deep link, one attributed Commons photo."
+    },
+    {
+      "id": "it-macerata",
+      "name": "Macerata",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/macerata",
+      "source_file": "seo-pages/places/italy/macerata.js",
+      "coordinates": {
+        "lat": 43.2993,
+        "lon": 13.4531
+      },
+      "parent_id": "it-marche",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Macerata",
+        "de": "Macerata",
+        "en": "Macerata",
+        "es": "Macerata",
+        "fr": "Macerata",
+        "it": "Macerata",
+        "nl": "Macerata"
+      },
+      "aliases": [
+        "Macerata",
+        "Macerata Italy",
+        "Macerata Marche",
+        "Macerata province",
+        "Macerata historical centre"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Macerata_-_Sferisterio.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Macerata_-_Sferisterio.jpg",
+        "author": "Paulacastelli",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sources": [
+        "https://www.comune.macerata.it/vivere-il-comune/luoghi/lo-sferisterio/",
+        "https://www.comune.macerata.it/vivere-il-comune/luoghi/torre-civica/",
+        "https://musei.macerata.it/",
+        "https://www.italia.it/en/marche/macerata",
+        "https://www.macerataturismo.it/curiosita-cms/macerata/",
+        "https://www.sferisterio.it/en/sferisterio-macerata",
+        "https://commons.wikimedia.org/wiki/File:Macerata_-_Sferisterio.jpg"
+      ],
+      "editorial_notes": "Macerata is a distinct historic provincial capital and university city in Marche, Italy, not the Marche regional overview. Route /places/italy/macerata, stable ID it-macerata, center coordinates 43.2993,13.4531, parent it-marche. Story focuses on hilltop brick historic centre, 15th/16th-century walls, Piazza della Libertà, 64m Torre Civica and restored astronomical automata clock, Palazzo Buonaccorsi museums and Aeneid fresco hall, Sferisterio neoclassical arena completed 1829 for pallone col bracciale and now opera/open-air music venue, university roots in medieval Studium Legum and the city's cultural festivals. Seven-language SSR page with localized title/description/lead/support/CTA, canonical H1 identity, one sequential H2 story, City structured data, breadcrumbs, map deep link, and attributed Wikimedia Commons Sferisterio photo."
     }
   ],
   "version": 1589
