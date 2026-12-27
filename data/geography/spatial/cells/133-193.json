@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-jesi",
+      "name": "Jesi",
+      "route": "/places/italy/jesi",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.5219,
+        "lon": 13.2437
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jesi",
+        "de": "Jesi",
+        "en": "Jesi",
+        "es": "Jesi",
+        "fr": "Jesi",
+        "it": "Jesi",
+        "nl": "Jesi"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-marche",
       "name": "Marche",
       "route": "/places/italy/marche",
