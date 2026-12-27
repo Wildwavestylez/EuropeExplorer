@@ -1,5 +1,5 @@
 {
-  "registry_version": 1634,
+  "registry_version": 1635,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -87182,6 +87182,59 @@
         "https://www.vigevanoapp.it/esercenti/piazza-ducale"
       ],
       "editorial_notes": "Vigevano reached its golden age in the late fifteenth century under Ludovico il Moro of the Sforza family. Piazza Ducale, built between 1492 and 1494, is a remarkable example of Renaissance urban design: regular arcades frame the square, with the cathedral closing one side. Above it stands an extensive castle complex with the Bramante Tower and an elevated covered passage once linking the ducal residence with older fortifications. Vigevano is also famed for shoemaking. The International Footwear Museum inside the castle traces the local craft from medieval beginnings through industrial production to fashion and design. The town lies in the Lomellina countryside, not far from the Ticino River and its regional nature park, so its architectural heritage sits alongside a greener landscape. Visitors can explore the square, castle courtyards and old streets at an easy walking pace."
+    },
+    {
+      "id": "it-sondrio",
+      "name": "Sondrio",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/sondrio",
+      "source_file": "seo-pages/places/italy/sondrio.js",
+      "coordinates": {
+        "lat": 46.1707,
+        "lon": 9.8695
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sondrio",
+        "de": "Sondrio",
+        "en": "Sondrio",
+        "es": "Sondrio",
+        "fr": "Sondrio",
+        "it": "Sondrio",
+        "nl": "Sondrio"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/5661SondrioPzaGaribaldi.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:5661SondrioPzaGaribaldi.jpg",
+        "author": "Geobia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 960
+      },
+      "sources": [
+        "https://www.italia.it/en/lombardy/sondrio",
+        "https://www.comune.sondrio.it/vivere-il-comune/la-citta/storia-della-citta/",
+        "https://www.sondrioevalmalenco.it/en/museo-di-castello-masegra",
+        "https://www.visitasondrio.it/esperienza/castello-masegra/"
+      ],
+      "editorial_notes": "Sondrio stands in the heart of Valtellina, a valley corridor between the northern and southern Alps, close to the entrance of Valmalenco. Its medieval settlement grew around Masegra hill, where the feudal Capitanei family built a castle that still dominates the town. Over seven centuries Castel Masegra changed from a defensive stronghold to an elegant residence and later an agricultural estate; today it houses CAST, a museum telling stories of mountain life. In the centre, Piazza Garibaldi is framed by nineteenth-century neoclassical palaces, while the Collegiate Church of Saints Gervasius and Protasius preserves the town’s religious heritage. The surrounding slopes reveal Valtellina’s long tradition of terraced vineyards, and routes lead toward the Bernina range and other dramatic Alpine landscapes."
     }
   ],
   "version": 1589

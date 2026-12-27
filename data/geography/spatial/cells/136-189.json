@@ -409,6 +409,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-sondrio",
+      "name": "Sondrio",
+      "route": "/places/italy/sondrio",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1707,
+        "lon": 9.8695
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sondrio",
+        "de": "Sondrio",
+        "en": "Sondrio",
+        "es": "Sondrio",
+        "fr": "Sondrio",
+        "it": "Sondrio",
+        "nl": "Sondrio"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
