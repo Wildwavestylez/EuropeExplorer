@@ -1,0 +1,51 @@
+{
+  "id": "it-feltre",
+  "name": "Feltre",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/feltre",
+  "source_file": "seo-pages/places/italy/feltre.js",
+  "coordinates": {
+    "lat": 46.0176,
+    "lon": 11.9068
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Feltre",
+    "de": "Feltre",
+    "en": "Feltre",
+    "es": "Feltre",
+    "fr": "Feltre",
+    "it": "Feltre",
+    "nl": "Feltre"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Feltre%20Piazza%20Maggiore.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Feltre_Piazza_Maggiore.jpg",
+    "author": "Gianluca B",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1600,
+    "height": 1067
+  },
+  "sources": [
+    "https://www.comune.feltre.bl.it/",
+    "https://www.visitdolomitibellunesi.com/"
+  ],
+  "editorial_notes": "Feltre's historic Piazza Maggiore, Renaissance rebuilding after 1509, Roman origins, city walls and Dolomiti Bellunesi setting."
+}
