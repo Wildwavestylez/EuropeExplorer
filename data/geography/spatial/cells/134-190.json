@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-reggio-emilia",
+      "name": "Reggio Emilia",
+      "route": "/places/italy/reggio-emilia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.6978,
+        "lon": 10.6305
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Reggio Emilia",
+        "de": "Reggio Emilia",
+        "en": "Reggio Emilia",
+        "es": "Reggio Emilia",
+        "fr": "Reggio Emilia",
+        "it": "Reggio Emilia",
+        "nl": "Reggio Emilia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

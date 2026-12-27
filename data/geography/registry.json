@@ -1,5 +1,5 @@
 {
-  "registry_version": 1711,
+  "registry_version": 1712,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -91158,6 +91158,58 @@
         "https://commons.wikimedia.org/wiki/File:Faenza_-_Piazza_del_Popolo.jpg"
       ],
       "editorial_notes": "Faenza v provincii Ravenna, známá majolikou a keramickou tradicí; hlavní historické body Piazza del Popolo, Piazza della Libertà, katedrála San Pietro Apostolo, Palazzo del Podestà a Museo Internazionale delle Ceramiche. Souřadnice historického centra 44.2857,11.8833, zoom 16. Oficiální Italia.it, turistický portál Unione della Romagna Faentina, Visit Romagna a regionální turistický portál ověřují keramiku, MIC a historické náměstí. Hero foto Faenza - Piazza del Popolo.jpg na Wikimedia Commons, autor Frenky9659, CC BY-SA 4.0, konkrétní file page a license url."
+    },
+    {
+      "id": "it-reggio-emilia",
+      "name": "Reggio Emilia",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/reggio-emilia",
+      "source_file": "seo-pages/places/italy/reggio-emilia.js",
+      "coordinates": {
+        "lat": 44.6978,
+        "lon": 10.6305
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Reggio Emilia",
+        "de": "Reggio Emilia",
+        "en": "Reggio Emilia",
+        "es": "Reggio Emilia",
+        "fr": "Reggio Emilia",
+        "it": "Reggio Emilia",
+        "nl": "Reggio Emilia"
+      },
+      "aliases": [
+        "Reggio Emilia",
+        "Reggio nell'Emilia",
+        "Regium Lepidi"
+      ],
+      "sources": [
+        "https://www.reggioemiliawelcome.it/en/discover-reggio-emilia/the-region-and-landscape/reggio-emilia",
+        "https://www.reggioemiliawelcome.it/en/discover-reggio-emilia/art-and-culture/squares/piazza-prampolini",
+        "https://www.comune.reggioemilia.it/vivere-reggio-emilia/luoghi/eventi/piazza-prampolini",
+        "https://www.comune.reggioemilia.it/argomenti/cultura/reggio-emilia-citta-del-tricolore",
+        "https://www.musei.re.it/en/collections/tricolour-flag-museum/",
+        "https://www.comune.reggioemilia.it/vivere-reggio-emilia/luoghi/eventi/piazza-san-prospero",
+        "https://commons.wikimedia.org/wiki/File:Piazza_Prampolini-La_piazza_principale_di_Reggio_Emilia.jpg"
+      ],
+      "editorial_notes": "Reggio Emilia, capoluogo della provincia omonima in Emilia-Romagna, con radici romane nel sito di Regium Lepidi lungo la Via Emilia. Piazza Prampolini/Piazza Grande è il centro civico e religioso: Municipio, cattedrale, battistero, Palazzo del Podestà con torre dell'orologio e Fontana del Crostolo; Vicolo Broletto collega la piazza a San Prospero dal 1488. Il 7 gennaio 1797 i delegati di Reggio Emilia, Modena, Bologna e Ferrara adottarono il verde-bianco-rosso come bandiera della Repubblica Cispadana; la Sala e il Museo del Tricolore raccontano l'evento. Altri punti culturali: Basilica di San Prospero e Basilica della Ghiara. Coordinate Piazza Prampolini 44.6978,10.6305, zoom 16. Fonti ufficiali comunali, Musei Civici, Reggio Emilia Welcome e MiC regionale. Hero foto Piazza Prampolini-La piazza principale di Reggio Emilia.jpg, autore Caba2011, Wikimedia Commons, CC BY-SA 4.0, link file page e licenza."
     }
   ],
   "version": 1589
