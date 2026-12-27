@@ -1,0 +1,53 @@
+{
+  "id": "it-torino",
+  "name": "Torino",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/torino",
+  "source_file": "seo-pages/places/italy/torino.js",
+  "coordinates": {
+    "lat": 45.0703,
+    "lon": 7.6869
+  },
+  "parent_id": "it-piemonte",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Torino",
+    "de": "Torino",
+    "en": "Torino",
+    "es": "Torino",
+    "fr": "Torino",
+    "it": "Torino",
+    "nl": "Torino"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Piazza%20Castello%20Torino%20-%20panoramio.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Piazza_Castello_(Turin)",
+    "author": "Wikimedia Commons contributors",
+    "license": "See file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Piazza_Castello_(Turin)",
+    "width": 1600,
+    "height": 1000
+  },
+  "sources": [
+    "https://www.turismotorino.org/",
+    "https://www.comune.torino.it/",
+    "https://www.museoegizio.it/",
+    "https://commons.wikimedia.org/wiki/Category:Piazza_Castello_(Turin)"
+  ],
+  "editorial_notes": "Turin stands where the Po and Dora Riparia meet, and its historic centre reflects its long role as a residence of the House of Savoy. Piazza Castello anchors the royal quarter, with Palazzo Reale, Palazzo Madama and San Lorenzo; arcades and orderly streets follow Baroque urban design. After Italian unification, Turin served as the new kingdom’s first capital from 1861 to 1865. The Mole Antonelliana, now home to the National Museum of Cinema, is one of the city’s most recognisable landmarks. Turin is also celebrated for its Egyptian Museum, automotive heritage and café culture. Europe Explorer brings royal sights, museums and neighbourhoods together in a personal map itinerary."
+}
