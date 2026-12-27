@@ -1,5 +1,5 @@
 {
-  "registry_version": 1739,
+  "registry_version": 1740,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -92612,6 +92612,63 @@
         "https://commons.wikimedia.org/wiki/File:Jesi,_Palazzo_della_Signoria_01.jpg"
       ],
       "editorial_notes": "Jesi city landing page in Marche, historic walled town in Ancona province. Route /places/italy/jesi, ID it-jesi, coordinates 43.5219,13.2437, parent it-ancona, city page distinct from Ancona city and Marche region guide. Highlights medieval walls and towers, Piazza Federico II, Renaissance Palazzo della Signoria designed by Francesco di Giorgio Martini, birthplace of Baroque composer Giovanni Battista Pergolesi, and Verdicchio dei Castelli di Jesi wine landscape. Seven-language SSR, localized SEO title/description, H1 destination name, one H2 editorial story, City schema, hreflang, map deep link, localized CTA and CC BY-SA 4.0 photo credit."
+    },
+    {
+      "id": "it-ascoli-piceno",
+      "name": "Ascoli Piceno",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/ascoli-piceno",
+      "source_file": "seo-pages/places/italy/ascoli-piceno.js",
+      "coordinates": {
+        "lat": 42.854,
+        "lon": 13.575
+      },
+      "parent_id": "it-marche",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ascoli Piceno",
+        "de": "Ascoli Piceno",
+        "en": "Ascoli Piceno",
+        "es": "Ascoli Piceno",
+        "fr": "Ascoli Piceno",
+        "it": "Ascoli Piceno",
+        "nl": "Ascoli Piceno"
+      },
+      "aliases": [
+        "Ascoli Piceno",
+        "Ascoli",
+        "Ascoli Piceno Italy",
+        "Ascoli Piceno Marche"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Piazza_del_Popolo%2C_Ascoli_Piceno_I.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo,_Ascoli_Piceno_I.jpg",
+        "author": "Stefano Vigorelli",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sources": [
+        "https://www.comune.ap.it/",
+        "https://visitascoli.it/en/attractions/among-the-must-see-places-of-ascolipiceno-the-most-important-one-is-undoubtedly-piazza-de-popolo/",
+        "https://www.wikidata.org/wiki/Q6624",
+        "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo,_Ascoli_Piceno_I.jpg"
+      ],
+      "editorial_notes": "Ascoli Piceno city landing page in Marche, capital of the namesake province and historic travertine-built city between Tronto and Castellano. Distinct from regional Marche guide and from coastal San Benedetto del Tronto. Route /places/italy/ascoli-piceno, ID it-ascoli-piceno, coordinates 42.8540,13.5750, parent it-marche. Highlights Piazza del Popolo and its Renaissance arcades, Palazzo dei Capitani del Popolo, San Francesco, Piazza Arringo, Sant'Emidio cathedral and medieval towers. Seven-language SSR, localized SEO title/description, one H1 destination name and one H2 editorial story, City schema, hreflang, map deep link, localized CTA and CC0 image credit."
     }
   ],
   "version": 1589
