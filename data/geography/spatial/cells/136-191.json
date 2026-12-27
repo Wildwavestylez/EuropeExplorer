@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-bolzano",
+      "name": "Bolzano",
+      "route": "/places/italy/bolzano",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.4983,
+        "lon": 11.3548
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bolzano",
+        "de": "Bozen",
+        "en": "Bolzano",
+        "es": "Bolzano",
+        "fr": "Bolzano",
+        "it": "Bolzano",
+        "nl": "Bozen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-trentino-alto-adige",
       "name": "Trentino-Alto Adige/Südtirol",
       "route": "/places/italy/trentino-alto-adige",
