@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-scandiano",
+      "name": "Scandiano",
+      "route": "/places/italy/scandiano",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.5982,
+        "lon": 10.6914
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Scandiano",
+        "de": "Scandiano",
+        "en": "Scandiano",
+        "es": "Scandiano",
+        "fr": "Scandiano",
+        "it": "Scandiano",
+        "nl": "Scandiano"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "registry_version": 1712,
+  "registry_version": 1713,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -91210,6 +91210,57 @@
         "https://commons.wikimedia.org/wiki/File:Piazza_Prampolini-La_piazza_principale_di_Reggio_Emilia.jpg"
       ],
       "editorial_notes": "Reggio Emilia, capoluogo della provincia omonima in Emilia-Romagna, con radici romane nel sito di Regium Lepidi lungo la Via Emilia. Piazza Prampolini/Piazza Grande è il centro civico e religioso: Municipio, cattedrale, battistero, Palazzo del Podestà con torre dell'orologio e Fontana del Crostolo; Vicolo Broletto collega la piazza a San Prospero dal 1488. Il 7 gennaio 1797 i delegati di Reggio Emilia, Modena, Bologna e Ferrara adottarono il verde-bianco-rosso come bandiera della Repubblica Cispadana; la Sala e il Museo del Tricolore raccontano l'evento. Altri punti culturali: Basilica di San Prospero e Basilica della Ghiara. Coordinate Piazza Prampolini 44.6978,10.6305, zoom 16. Fonti ufficiali comunali, Musei Civici, Reggio Emilia Welcome e MiC regionale. Hero foto Piazza Prampolini-La piazza principale di Reggio Emilia.jpg, autore Caba2011, Wikimedia Commons, CC BY-SA 4.0, link file page e licenza."
+    },
+    {
+      "id": "it-scandiano",
+      "name": "Scandiano",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/scandiano",
+      "source_file": "seo-pages/places/italy/scandiano.js",
+      "coordinates": {
+        "lat": 44.5982,
+        "lon": 10.6914
+      },
+      "parent_id": "it-reggio-emilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Scandiano",
+        "de": "Scandiano",
+        "en": "Scandiano",
+        "es": "Scandiano",
+        "fr": "Scandiano",
+        "it": "Scandiano",
+        "nl": "Scandiano"
+      },
+      "aliases": [
+        "Scandiano",
+        "Scandiano Italy"
+      ],
+      "sources": [
+        "https://www.italia.it/en/emilia-romagna/scandian",
+        "https://www.visitemiliaromagna.com/en/destinations/scandiano",
+        "https://www.visitemiliaromagna.com/en/things-to-do/castles/rocca-dei-boiardo",
+        "https://www.reggioemiliawelcome.it/en/tours-and-itineraries/historical-and-cultural-itineraries/through-the-streets-of-scandianos-historic-centre-between-history-science-and-legend",
+        "https://www.reggioemiliawelcome.it/it/scopri-reggio-emilia/arte-e-cultura/castelli-e-torri/rocca-dei-boiardo",
+        "https://www.italia.it/it/emilia-romagna/scandiano",
+        "https://commons.wikimedia.org/wiki/File:La_Rocca_di_Scandiano.jpg"
+      ],
+      "editorial_notes": "Scandiano, comune in provincia di Reggio Emilia, Emilia-Romagna, ai piedi degli Appennini e lungo il Tresinaro. Rocca dei Boiardo: origine difensiva medievale nel XII secolo, passaggio ai Boiardo nel 1423, successive trasformazioni rinascimentali e barocche; collegata al poeta Matteo Maria Boiardo e all'Orlando innamorato. La Rocca è temporaneamente chiusa al pubblico per restauri: pagina descrive il monumento senza invito a visitare interni. Piazza Boiardo, centro storico, chiesa Santa Maria; territorio viticolo con Lambrusco Reggiano DOC e Spergola. Fonti Italia.it, Visit Emilia Romagna/Visit Emilia, Reggio Emilia Welcome (turismo ufficiale provinciale) e Commons. Coordinate centro/Rocca 44.5982,10.6914 zoom 16. Hero photo La Rocca di Scandiano.jpg, autore PhotoVim, Wikimedia Commons, CC BY-SA 4.0, link file page e licenza."
     }
   ],
   "version": 1589
