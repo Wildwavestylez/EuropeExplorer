@@ -637,3 +637,5 @@ jobs:
         env:
           INDEXNOW_BASE_SHA: ${{ github.event.before }}
         run: npm run indexnow:submit
+
+# Trigger a queued incremental destination registration on push when pending records remain.
