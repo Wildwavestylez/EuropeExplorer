@@ -113,6 +113,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const target = registry.destinations.find(d => d.id === destinationId);
     if (!target?.source_file) throw Error("Missing source_file for " + destinationId);
     if (!eligible(target)) throw Error("Destination is not active and source-implemented/published: " + destinationId);
+    if (target.type === "region") throw Error("Regional hubs are excluded from the global nearest-eight network: " + destinationId);
     if (target.discovery_scope === "local_cluster") throw Error("Local-cluster destinations are not added to the global nearest-eight network: " + destinationId);
     const targetFile = path.resolve(ROOT, target.source_file);
     if (!targetFile.startsWith(ROOT + path.sep) || !fs.existsSync(targetFile)) throw Error("Missing landing-page source file for " + destinationId);
