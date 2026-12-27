@@ -244,9 +244,9 @@ export default function App() {
   const [query, setQuery] = useState('')
   const [lang, setLang] = useState(() => initialMapLink?.lang || getInitialLanguage())
   const dailyHighlight = {
-    route: '/places/czechia/prague/castle',
-    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg',
-    names: { cs: 'Pražský hrad', de: 'Prager Burg', en: 'Prague Castle', es: 'Castillo de Praga', fr: 'Château de Prague', it: 'Castello di Praga', nl: 'Praagse Burcht' }
+    route: '/places/austria/hallstatt',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hallstatt_at_Lake_Hallstatt_-_1.jpg?width=960',
+    names: { cs: 'Hallstatt', de: 'Hallstatt', en: 'Hallstatt', es: 'Hallstatt', fr: 'Hallstatt', it: 'Hallstatt', nl: 'Hallstatt' }
   }
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const [selected, setSelected] = useState(null)
