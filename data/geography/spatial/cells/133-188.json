@@ -1,0 +1,42 @@
+{
+  "cell_id": "133-188",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "it-imperia",
+      "name": "Imperia",
+      "route": "/places/italy/imperia",
+      "country_code": "IT",
+      "type": "municipality",
+      "coordinates": {
+        "lat": 43.887,
+        "lon": 8.03
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Imperia",
+        "de": "Imperia",
+        "en": "Imperia",
+        "es": "Imperia",
+        "fr": "Imperia",
+        "it": "Imperia",
+        "nl": "Imperia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
