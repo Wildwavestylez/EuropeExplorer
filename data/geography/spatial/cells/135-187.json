@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-sarre",
+      "name": "Sarre",
+      "route": "/places/italy/sarre",
+      "country_code": "IT",
+      "type": "municipality",
+      "coordinates": {
+        "lat": 45.7409,
+        "lon": 7.2574
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sarre",
+        "de": "Sarre",
+        "en": "Sarre",
+        "es": "Sarre",
+        "fr": "Sarre",
+        "it": "Sarre",
+        "nl": "Sarre"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-torino",
       "name": "Torino",
       "route": "/places/italy/torino",
