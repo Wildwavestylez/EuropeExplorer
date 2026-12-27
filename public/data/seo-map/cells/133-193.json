@@ -1,0 +1,40 @@
+{
+  "cell_id": "133-193",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 13,
+    "maxLon": 14
+  },
+  "destinations": [
+    {
+      "id": "it-marche",
+      "name": "Marche",
+      "localized_names": {
+        "cs": "Marche",
+        "de": "Marken",
+        "en": "Marche",
+        "es": "Marcas",
+        "fr": "Marches",
+        "it": "Marche",
+        "nl": "De Marken"
+      },
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 43.5,
+        "lon": 13.2
+      },
+      "route": "/places/italy/marche",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
