@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-adria",
+      "name": "Adria",
+      "localized_names": {
+        "cs": "Adria",
+        "de": "Adria",
+        "en": "Adria",
+        "es": "Adria",
+        "fr": "Adria",
+        "it": "Adria",
+        "nl": "Adria"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.0588,
+        "lon": 12.0565
+      },
+      "route": "/places/italy/adria",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-codroipo",
       "name": "Codroipo",
       "localized_names": {
