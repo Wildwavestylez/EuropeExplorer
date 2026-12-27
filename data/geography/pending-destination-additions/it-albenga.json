@@ -1,0 +1,51 @@
+{
+  "id": "it-albenga",
+  "name": "Albenga",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/albenga",
+  "source_file": "seo-pages/places/italy/albenga.js",
+  "coordinates": {
+    "lat": 44.0499,
+    "lon": 8.2137
+  },
+  "parent_id": "it-liguria",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Albenga",
+    "de": "Albenga",
+    "en": "Albenga",
+    "es": "Albenga",
+    "fr": "Albenga",
+    "it": "Albenga",
+    "nl": "Albenga"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Albenga%20medieval%20towers.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Albenga",
+    "author": "Wikimedia Commons contributors",
+    "license": "See file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Albenga",
+    "width": 1600,
+    "height": 1000
+  },
+  "sources": [
+    "https://www.comune.albenga.sv.it/",
+    "https://www.italia.it/en/liguria"
+  ],
+  "editorial_notes": "Albenga sits on the Riviera di Ponente beside a broad agricultural plain. Its historic core is known for brick towers, narrow lanes and medieval palaces, while Roman remains and the early Christian baptistery reveal a much older urban history. The surrounding coastline, river landscape and local produce give the town a distinct character beyond its beaches."
+}
