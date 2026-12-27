@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-albenga",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 23
+      },
+      {
+        "id": "it-savona",
+        "name": "Savona",
+        "route": "/places/italy/savona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-sanremo",
+        "name": "Sanremo",
+        "route": "/places/italy/sanremo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 44
+      },
+      {
+        "id": "it-cuneo",
+        "name": "Cuneo",
+        "route": "/places/italy/cuneo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-genova",
+        "name": "Genova",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "it-liguria",
+        "name": "Ligurie",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 71
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "de": [
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 23
+      },
+      {
+        "id": "it-savona",
+        "name": "Savona",
+        "route": "/places/italy/savona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-sanremo",
+        "name": "Sanremo",
+        "route": "/places/italy/sanremo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 44
+      },
+      {
+        "id": "it-cuneo",
+        "name": "Cuneo",
+        "route": "/places/italy/cuneo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-genova",
+        "name": "Genua",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "it-liguria",
+        "name": "Ligurien",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 71
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "en": [
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 23
+      },
+      {
+        "id": "it-savona",
+        "name": "Savona",
+        "route": "/places/italy/savona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-sanremo",
+        "name": "Sanremo",
+        "route": "/places/italy/sanremo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 44
+      },
+      {
+        "id": "it-cuneo",
+        "name": "Cuneo",
+        "route": "/places/italy/cuneo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-genova",
+        "name": "Genoa",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "it-liguria",
+        "name": "Liguria",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 71
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "es": [
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 23
+      },
+      {
+        "id": "it-savona",
+        "name": "Savona",
+        "route": "/places/italy/savona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-sanremo",
+        "name": "Sanremo",
+        "route": "/places/italy/sanremo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 44
+      },
+      {
+        "id": "it-cuneo",
+        "name": "Cuneo",
+        "route": "/places/italy/cuneo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-genova",
+        "name": "Génova",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "it-liguria",
+        "name": "Liguria",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 71
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 23
+      },
+      {
+        "id": "it-savona",
+        "name": "Savone",
+        "route": "/places/italy/savona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-sanremo",
+        "name": "Sanremo",
+        "route": "/places/italy/sanremo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 44
+      },
+      {
+        "id": "it-cuneo",
+        "name": "Cuneo",
+        "route": "/places/italy/cuneo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-genova",
+        "name": "Gênes",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "it-liguria",
+        "name": "Ligurie",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 71
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "it": [
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 23
+      },
+      {
+        "id": "it-savona",
+        "name": "Savona",
+        "route": "/places/italy/savona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-sanremo",
+        "name": "Sanremo",
+        "route": "/places/italy/sanremo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 44
+      },
+      {
+        "id": "it-cuneo",
+        "name": "Cuneo",
+        "route": "/places/italy/cuneo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-genova",
+        "name": "Genova",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "it-liguria",
+        "name": "Liguria",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 71
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-imperia",
+        "name": "Imperia",
+        "route": "/places/italy/imperia",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 23
+      },
+      {
+        "id": "it-savona",
+        "name": "Savona",
+        "route": "/places/italy/savona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "it-sanremo",
+        "name": "Sanremo",
+        "route": "/places/italy/sanremo",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 44
+      },
+      {
+        "id": "it-cuneo",
+        "name": "Cuneo",
+        "route": "/places/italy/cuneo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "it-genova",
+        "name": "Genua",
+        "route": "/places/italy/genova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "it-liguria",
+        "name": "Ligurië",
+        "route": "/places/italy/liguria",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 71
+      },
+      {
+        "id": "it-alba",
+        "name": "Alba",
+        "route": "/places/italy/alba",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 74
+      },
+      {
+        "id": "it-canelli",
+        "name": "Canelli",
+        "route": "/places/italy/canelli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 75
+      }
+    ]
+  }
+}
