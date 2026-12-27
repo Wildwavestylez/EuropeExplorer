@@ -18,7 +18,7 @@ const T={
     "story": "Umbrie leží v srdci Apeninského poloostrova a jako jediný region střední Itálie nemá mořské pobřeží. Její krajinu tvoří zalesněné hory, zelené kopce, údolí Tibery a Nery, jezera i města nad úrodnou krajinou. Perugia uchovává etruské hradby, středověké paláce a univerzitní tradici sahající do roku 1308. Assisi je spojené se svatým Františkem a bazilikami, jejichž fresky patří k zásadním dílům evropského umění. Spoleto propojuje římské památky s pevností Rocca Albornoziana, Orvieto stojí na tufové skále nad podzemním labyrintem a jezeru Trasimeno vévodí historické vesnice. Krajinu doplňují vodopády Marmore, vinice Montefalco, olivové háje a horská planina Castelluccio, která v létě rozkvétá barvami.",
     "factLabel": "Věděli jste?",
     "fact": "Umbrie je jediným regionem na Apeninském poloostrově, který nemá mořské pobřeží.",
-    "imageAlt": "Zelená venkovská krajina Umbrie mezi Perugií a Assisi",
+    "imageAlt": "Zelené údolí Umbrie mezi Perugií a Assisi",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -34,7 +34,7 @@ const T={
     "story": "Umbrien liegt im Herzen der Apenninenhalbinsel und ist die einzige Region Mittelitaliens ohne Meeresküste. Die Landschaft besteht aus bewaldeten Bergen, grünen Hügeln, den Tälern von Tiber und Nera, Seen und Städten über fruchtbarem Land. Perugia bewahrt etruskische Mauern, mittelalterliche Paläste und eine Universitätstradition seit 1308. Assisi ist mit dem heiligen Franziskus und seinen Basiliken verbunden, deren Fresken zu den bedeutenden Werken europäischer Kunst zählen. Spoleto verbindet römische Zeugnisse mit der Festung Rocca Albornoziana, Orvieto thront auf einem Tufffelsen über einem unterirdischen Labyrinth, und am Trasimenischen See liegen historische Orte. Dazu kommen die Marmore-Wasserfälle, Weinberge von Montefalco und Olivenhaine.",
     "factLabel": "Schon gewusst?",
     "fact": "Umbrien ist die einzige Region der italienischen Halbinsel ohne Meeresküste.",
-    "imageAlt": "Grüne Landschaft Umbriens zwischen Perugia und Assisi",
+    "imageAlt": "Grünes umbrisches Tal zwischen Perugia und Assisi",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -50,7 +50,7 @@ const T={
     "story": "Umbria lies at the heart of the Italian peninsula and is the only region in peninsular Italy without a coastline. Its landscape ranges from wooded mountains and green hills to the valleys of the Tiber and Nera, lakes and towns above fertile countryside. Perugia preserves Etruscan walls, medieval palaces and a university tradition dating to 1308. Assisi is linked with Saint Francis and its basilicas, whose frescoes rank among defining works of European art. Spoleto brings Roman remains together with the Rocca Albornoziana fortress, while Orvieto stands on a tufa cliff above underground passages; historic villages ring Lake Trasimeno. The region also includes the Marmore Falls, Montefalco vineyards, olive groves and the high plain of Castelluccio, famous for summer flowers.",
     "factLabel": "Did you know?",
     "fact": "Umbria is the only region in peninsular Italy without a coastline.",
-    "imageAlt": "Green Umbrian countryside between Perugia and Assisi",
+    "imageAlt": "Green Umbrian valley between Perugia and Assisi",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -66,7 +66,7 @@ const T={
     "story": "Umbría se encuentra en el corazón de la península italiana y es la única región de Italia peninsular sin costa. Su paisaje combina montañas boscosas, colinas verdes, los valles del Tíber y del Nera, lagos y ciudades sobre campos fértiles. Perugia conserva murallas etruscas, palacios medievales y una tradición universitaria que se remonta a 1308. Asís está ligada a san Francisco y a sus basílicas, cuyos frescos figuran entre las grandes obras del arte europeo. Spoleto reúne vestigios romanos y la fortaleza Rocca Albornoziana; Orvieto se alza sobre un acantilado de toba junto a un laberinto subterráneo, y pueblos históricos rodean el lago Trasimeno. La región ofrece también las cascadas de Marmore, viñedos de Montefalco, olivares y la meseta de Castelluccio, célebre por sus flores estivales.",
     "factLabel": "¿Sabías que…?",
     "fact": "Umbría es la única región de la península italiana que no tiene costa marítima.",
-    "imageAlt": "Paisaje verde de Umbría entre Perugia y Asís",
+    "imageAlt": "Valle verde de Umbría entre Perugia y Asís",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -82,7 +82,7 @@ const T={
     "story": "L’Ombrie se trouve au cœur de la péninsule italienne et constitue la seule région de l’Italie péninsulaire sans littoral. Son paysage mêle montagnes boisées, collines verdoyantes, vallées du Tibre et de la Néra, lacs et villes au-dessus de campagnes fertiles. Pérouse conserve des remparts étrusques, des palais médiévaux et une tradition universitaire remontant à 1308. Assise est liée à saint François et à ses basiliques, dont les fresques comptent parmi les grandes œuvres de l’art européen. Spolète associe vestiges romains et forteresse Rocca Albornoziana, tandis qu’Orvieto domine une falaise de tuf et un labyrinthe souterrain ; des villages historiques entourent le lac Trasimène. La région offre aussi les cascades des Marmore, les vignobles de Montefalco et les oliveraies.",
     "factLabel": "Le saviez-vous ?",
     "fact": "L’Ombrie est la seule région de la péninsule italienne sans littoral maritime.",
-    "imageAlt": "Campagne verdoyante d’Ombrie entre Pérouse et Assise",
+    "imageAlt": "Vallée verdoyante d’Ombrie entre Pérouse et Assise",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -98,7 +98,7 @@ const T={
     "story": "L’Umbria si trova nel cuore della penisola italiana ed è l’unica regione dell’Italia peninsulare senza costa. Il paesaggio alterna montagne boscose, colline verdi, le valli del Tevere e del Nera, laghi e città sopra campagne fertili. Perugia conserva mura etrusche, palazzi medievali e una tradizione universitaria che risale al 1308. Assisi è legata a San Francesco e alle sue basiliche, i cui affreschi sono tra le opere fondamentali dell’arte europea. Spoleto unisce testimonianze romane alla Rocca Albornoziana, Orvieto sorge su una rupe di tufo sopra un labirinto sotterraneo e borghi storici circondano il lago Trasimeno. La regione comprende anche la Cascata delle Marmore, i vigneti di Montefalco, gli oliveti e l’altopiano di Castelluccio, famoso per le fioriture estive.",
     "factLabel": "Lo sapevi?",
     "fact": "L’Umbria è l’unica regione della penisola italiana senza costa marittima.",
-    "imageAlt": "Campagna verde umbra tra Perugia e Assisi",
+    "imageAlt": "Valle verde umbra tra Perugia e Assisi",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -114,7 +114,7 @@ const T={
     "story": "Umbrië ligt in het hart van het Italiaanse schiereiland en is de enige regio van het vasteland van Italië zonder zeekust. Het landschap bestaat uit beboste bergen, groene heuvels, de valleien van de Tiber en de Nera, meren en steden boven vruchtbare velden. Perugia bewaart Etruskische muren, middeleeuwse paleizen en een universiteitstraditie die teruggaat tot 1308. Assisi is verbonden met Franciscus en zijn basilieken, waarvan de fresco’s tot de grote werken van de Europese kunst behoren. Spoleto verenigt Romeinse overblijfselen met de vesting Rocca Albornoziana; Orvieto staat op een tufstenen klif boven een ondergronds gangenstelsel en historische dorpen liggen rond het Trasimeense Meer. Verder zijn er de Marmore-watervallen, wijngaarden bij Montefalco en olijfgaarden.",
     "factLabel": "Wist je dat?",
     "fact": "Umbrië is de enige regio op het Italiaanse schiereiland zonder zeekust.",
-    "imageAlt": "Groene Umbrische natuur tussen Perugia en Assisi",
+    "imageAlt": "Groene Umbrische vallei tussen Perugia en Assisi",
     "back": "Terug naar Europe Explorer"
   }
 }
