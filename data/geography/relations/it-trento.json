@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-trento",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Tridentsko-Horní Adiže",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "it-merano",
+        "name": "Merano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal a Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      }
+    ],
+    "de": [
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Südtirol",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bozen",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "it-merano",
+        "name": "Meran",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal und Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      }
+    ],
+    "en": [
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Alto Adige / South Tyrol",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "it-merano",
+        "name": "Merano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal and Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      }
+    ],
+    "es": [
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Alto Adigio",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "it-merano",
+        "name": "Merano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal y Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentin-Haut-Adige",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "it-merano",
+        "name": "Mérano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal et Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      }
+    ],
+    "it": [
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Alto Adige",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bolzano",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "it-merano",
+        "name": "Merano",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal e Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-trentino-alto-adige",
+        "name": "Trentino-Zuid-Tirol",
+        "route": "/places/italy/trentino-alto-adige",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 0
+      },
+      {
+        "id": "it-bolzano",
+        "name": "Bozen",
+        "route": "/places/italy/bolzano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "it-merano",
+        "name": "Meran",
+        "route": "/places/italy/merano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-desenzano-del-garda",
+        "name": "Desenzano del Garda",
+        "route": "/places/italy/desenzano-del-garda",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 80
+      },
+      {
+        "id": "it-castiglione-delle-stiviere",
+        "name": "Castiglione delle Stiviere",
+        "route": "/places/italy/castiglione-delle-stiviere",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 90
+      },
+      {
+        "id": "it-brescia",
+        "name": "Brescia",
+        "route": "/places/italy/brescia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "at-kaunertal-gepatschferner",
+        "name": "Kaunertal en Gepatschferner",
+        "route": "/places/austria/kaunertal-gepatschferner",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 94
+      },
+      {
+        "id": "it-sondrio",
+        "name": "Sondrio",
+        "route": "/places/italy/sondrio",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 97
+      }
+    ]
+  }
+}

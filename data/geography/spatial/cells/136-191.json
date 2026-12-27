@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-trento",
+      "name": "Trento",
+      "route": "/places/italy/trento",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.0667,
+        "lon": 11.1211
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trento",
+        "de": "Trient",
+        "en": "Trento",
+        "es": "Trento",
+        "fr": "Trente",
+        "it": "Trento",
+        "nl": "Trento"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
         "id": "it-bolzano",
         "name": "Bolzano",
         "route": "/places/italy/bolzano",
@@ -57,17 +65,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 97
-      },
-      {
-        "id": "at-pitztal-pitztaler-gletscher",
-        "name": "Pitztal a Pitztalský ledovec",
-        "route": "/places/austria/pitztal-pitztaler-gletscher",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 97
       }
     ],
     "de": [
+      {
+        "id": "it-trento",
+        "name": "Trient",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 0
+      },
       {
         "id": "it-bolzano",
         "name": "Bozen",
@@ -123,17 +131,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 97
-      },
-      {
-        "id": "at-pitztal-pitztaler-gletscher",
-        "name": "Pitztal und Pitztaler Gletscher",
-        "route": "/places/austria/pitztal-pitztaler-gletscher",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 97
       }
     ],
     "en": [
+      {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 0
+      },
       {
         "id": "it-bolzano",
         "name": "Bolzano",
@@ -189,17 +197,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 97
-      },
-      {
-        "id": "at-pitztal-pitztaler-gletscher",
-        "name": "Pitztal and Pitztal Glacier",
-        "route": "/places/austria/pitztal-pitztaler-gletscher",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 97
       }
     ],
     "es": [
+      {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 0
+      },
       {
         "id": "it-bolzano",
         "name": "Bolzano",
@@ -255,17 +263,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 97
-      },
-      {
-        "id": "at-pitztal-pitztaler-gletscher",
-        "name": "Pitztal y glaciar de Pitztal",
-        "route": "/places/austria/pitztal-pitztaler-gletscher",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 97
       }
     ],
     "fr": [
+      {
+        "id": "it-trento",
+        "name": "Trente",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 0
+      },
       {
         "id": "it-bolzano",
         "name": "Bolzano",
@@ -321,17 +329,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 97
-      },
-      {
-        "id": "at-pitztal-pitztaler-gletscher",
-        "name": "Pitztal et glacier de Pitztal",
-        "route": "/places/austria/pitztal-pitztaler-gletscher",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 97
       }
     ],
     "it": [
+      {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 0
+      },
       {
         "id": "it-bolzano",
         "name": "Bolzano",
@@ -387,17 +395,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 97
-      },
-      {
-        "id": "at-pitztal-pitztaler-gletscher",
-        "name": "Pitztal e ghiacciaio del Pitztal",
-        "route": "/places/austria/pitztal-pitztaler-gletscher",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 97
       }
     ],
     "nl": [
+      {
+        "id": "it-trento",
+        "name": "Trento",
+        "route": "/places/italy/trento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 0
+      },
       {
         "id": "it-bolzano",
         "name": "Bozen",
@@ -452,14 +460,6 @@
         "route": "/places/italy/sondrio",
         "country_code": "IT",
         "type": "city",
-        "distance_km": 97
-      },
-      {
-        "id": "at-pitztal-pitztaler-gletscher",
-        "name": "Pitztal en de Pitztalgletsjer",
-        "route": "/places/austria/pitztal-pitztaler-gletscher",
-        "country_code": "AT",
-        "type": "natural_place",
         "distance_km": 97
       }
     ]
