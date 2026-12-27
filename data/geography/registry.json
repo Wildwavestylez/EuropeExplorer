@@ -1,5 +1,5 @@
 {
-  "registry_version": 1732,
+  "registry_version": 1733,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -92228,6 +92228,57 @@
         "https://commons.wikimedia.org/wiki/File:Villa_la_magia,_giardino_12_veduta_su_quarrata.JPG"
       ],
       "editorial_notes": "Quarrata is a city in the province of Pistoia, Tuscany, with Piazza Risorgimento at its modern centre and a historic landscape around Montalbano. Villa La Magia began as a 14th-century tower-house of the Panciatichi family, was acquired by Francesco I de’ Medici in 1583 and remodelled by court architect Bernardo Buontalenti. It is part of the UNESCO serial World Heritage site Medici Villas and Gardens in Tuscany (2013). Later owners developed formal gardens, limonaia, frescoed rooms and a romantic park; the municipality owns it today and opens it for visits and cultural events. Quarrata is known for furniture manufacturing, home design and upholstery. Other regional highlights include medieval Tizzana, the Museum of Sacred Art at La Ferruccia and Santa Maria church at Colle di Tizzana, altered by Giovanni Michelucci. City-centre map coordinates 43.8475,10.9833 zoom 15. Hero photo Villa La Magia garden and residence, Sailko, Wikimedia Commons CC BY-SA 3.0. Page uses localized SSR title/meta/OG, canonical/hreflang 7 locales, localized H1 and H2, Tuscany parent breadcrumb and registry-based global Nearest 8 discovery. Sources Visit Pistoia, Visit Tuscany, Regione Toscana, official Villa La Magia and Wikimedia Commons."
+    },
+    {
+      "id": "it-montemurlo",
+      "name": "Montemurlo",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/montemurlo",
+      "source_file": "seo-pages/places/italy/montemurlo.js",
+      "coordinates": {
+        "lat": 43.9278,
+        "lon": 11.0372
+      },
+      "parent_id": "it-toscana",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montemurlo",
+        "de": "Montemurlo",
+        "en": "Montemurlo",
+        "es": "Montemurlo",
+        "fr": "Montemurlo",
+        "it": "Montemurlo",
+        "nl": "Montemurlo"
+      },
+      "aliases": [
+        "Montemurlo",
+        "Montemurlo, Tuscany",
+        "Montemurlo, Italy",
+        "Montemurlo, Prato"
+      ],
+      "sources": [
+        "https://www.visittuscany.com/en/towns-and-villages/montemurlo/",
+        "https://www.visittuscany.com/en/attractions/montemurlo-castle/",
+        "https://www.pratoturismo.it/en/where/the-territory/montemurlo/",
+        "https://www.pratoturismo.it/en/what/places-to-see/Fortresses/fortress-of-montemurlo/",
+        "https://www.fondoambiente.it/luoghi/rocca-di-montemurlo"
+      ],
+      "editorial_notes": "Montemurlo, town between Prato and Pistoia in Tuscany, part of Prato's textile district, includes Bagnolo and Oste. Hilltop old village and 14th-century Rocca linked to the Guidi family; fortified complex had four gates, walls, parish church and civic buildings. Battle/siege of 1537 was decisive; the Rocca lost military role and became noble residence. Drawbridge replaced by double staircase designed by Giorgio Vasari the Younger, modified in 19th century under Gherardi family. Romanesque Pieve San Giovanni Decollato, origins referenced in 998; nearby villas include Villa Pazzi al Parugiano, Villa Strozzi and Villa del Barone. Monteferrato protected natural area, hills and olive groves; local textile manufacturing and reuse/recycling. Coordinates historic Rocca hill 43.9278,11.0372. Photo Rocca di Montemurlo from Prato Turismo official destination portal with source attribution. Seven localized SSR versions, canonical/hreflang, localized H1/H2, map deep link, Tuscany breadcrumb, registry-backed Europe-wide discovery."
     }
   ],
   "version": 1589
