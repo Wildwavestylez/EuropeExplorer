@@ -161,6 +161,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-vicenza",
+      "name": "Vicenza",
+      "route": "/places/italy/vicenza",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.5455,
+        "lon": 11.5354
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vicenza",
+        "de": "Vicenza",
+        "en": "Vicenza",
+        "es": "Vicenza",
+        "fr": "Vicenza",
+        "it": "Vicenza",
+        "nl": "Vicenza"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

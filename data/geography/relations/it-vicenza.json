@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-vicenza",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-veneto",
+        "name": "Benátsko",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 27
+      },
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "it-albignasego",
+        "name": "Albignasego",
+        "route": "/places/italy/albignasego",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 34
+      },
+      {
+        "id": "it-verona",
+        "name": "Verona",
+        "route": "/places/italy/verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-rovereto",
+        "name": "Rovereto",
+        "route": "/places/italy/rovereto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-rovigo",
+        "name": "Rovigo",
+        "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-treviso",
+        "name": "Treviso",
+        "route": "/places/italy/treviso",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "it-villafranca-di-verona",
+        "name": "Villafranca di Verona",
+        "route": "/places/italy/villafranca-di-verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "de": [
+      {
+        "id": "it-veneto",
+        "name": "Venetien",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 27
+      },
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "it-albignasego",
+        "name": "Albignasego",
+        "route": "/places/italy/albignasego",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 34
+      },
+      {
+        "id": "it-verona",
+        "name": "Verona",
+        "route": "/places/italy/verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-rovereto",
+        "name": "Rovereto",
+        "route": "/places/italy/rovereto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-rovigo",
+        "name": "Rovigo",
+        "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-treviso",
+        "name": "Treviso",
+        "route": "/places/italy/treviso",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "it-villafranca-di-verona",
+        "name": "Villafranca di Verona",
+        "route": "/places/italy/villafranca-di-verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "en": [
+      {
+        "id": "it-veneto",
+        "name": "Veneto",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 27
+      },
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "it-albignasego",
+        "name": "Albignasego",
+        "route": "/places/italy/albignasego",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 34
+      },
+      {
+        "id": "it-verona",
+        "name": "Verona",
+        "route": "/places/italy/verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-rovereto",
+        "name": "Rovereto",
+        "route": "/places/italy/rovereto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-rovigo",
+        "name": "Rovigo",
+        "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-treviso",
+        "name": "Treviso",
+        "route": "/places/italy/treviso",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "it-villafranca-di-verona",
+        "name": "Villafranca di Verona",
+        "route": "/places/italy/villafranca-di-verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "es": [
+      {
+        "id": "it-veneto",
+        "name": "Véneto",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 27
+      },
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "it-albignasego",
+        "name": "Albignasego",
+        "route": "/places/italy/albignasego",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 34
+      },
+      {
+        "id": "it-verona",
+        "name": "Verona",
+        "route": "/places/italy/verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-rovereto",
+        "name": "Rovereto",
+        "route": "/places/italy/rovereto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-rovigo",
+        "name": "Rovigo",
+        "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-treviso",
+        "name": "Treviso",
+        "route": "/places/italy/treviso",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "it-villafranca-di-verona",
+        "name": "Villafranca di Verona",
+        "route": "/places/italy/villafranca-di-verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-veneto",
+        "name": "Vénétie",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 27
+      },
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "it-albignasego",
+        "name": "Albignasego",
+        "route": "/places/italy/albignasego",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 34
+      },
+      {
+        "id": "it-verona",
+        "name": "Vérone",
+        "route": "/places/italy/verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-rovereto",
+        "name": "Rovereto",
+        "route": "/places/italy/rovereto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-rovigo",
+        "name": "Rovigo",
+        "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-treviso",
+        "name": "Trévise",
+        "route": "/places/italy/treviso",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "it-villafranca-di-verona",
+        "name": "Villafranca di Verona",
+        "route": "/places/italy/villafranca-di-verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "it": [
+      {
+        "id": "it-veneto",
+        "name": "Veneto",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 27
+      },
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "it-albignasego",
+        "name": "Albignasego",
+        "route": "/places/italy/albignasego",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 34
+      },
+      {
+        "id": "it-verona",
+        "name": "Verona",
+        "route": "/places/italy/verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-rovereto",
+        "name": "Rovereto",
+        "route": "/places/italy/rovereto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-rovigo",
+        "name": "Rovigo",
+        "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-treviso",
+        "name": "Treviso",
+        "route": "/places/italy/treviso",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "it-villafranca-di-verona",
+        "name": "Villafranca di Verona",
+        "route": "/places/italy/villafranca-di-verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-veneto",
+        "name": "Veneto",
+        "route": "/places/italy/veneto",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 27
+      },
+      {
+        "id": "it-padova",
+        "name": "Padova",
+        "route": "/places/italy/padova",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "it-albignasego",
+        "name": "Albignasego",
+        "route": "/places/italy/albignasego",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 34
+      },
+      {
+        "id": "it-verona",
+        "name": "Verona",
+        "route": "/places/italy/verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-rovereto",
+        "name": "Rovereto",
+        "route": "/places/italy/rovereto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-rovigo",
+        "name": "Rovigo",
+        "route": "/places/italy/rovigo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-treviso",
+        "name": "Treviso",
+        "route": "/places/italy/treviso",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "it-villafranca-di-verona",
+        "name": "Villafranca di Verona",
+        "route": "/places/italy/villafranca-di-verona",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      }
+    ]
+  }
+}
