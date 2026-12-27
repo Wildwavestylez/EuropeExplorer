@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-sacile",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Furlansko-Julské Benátsko",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnské Alpy",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 90
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 92
+      }
+    ],
+    "de": [
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friaul-Julisch Venetien",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnische Alpen",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 90
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 92
+      }
+    ],
+    "en": [
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Carnic Alps Geopark",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 90
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 92
+      }
+    ],
+    "es": [
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venecia Julia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geoparque de los Alpes Cárnicos",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 90
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 92
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Frioul-Vénétie Julienne",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Géoparc des Alpes carniques",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 90
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 92
+      }
+    ],
+    "it": [
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Venezia Giulia",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geoparco delle Alpi Carniche",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 90
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 92
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-pordenone",
+        "name": "Pordenone",
+        "route": "/places/italy/pordenone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "it-codroipo",
+        "name": "Codroipo",
+        "route": "/places/italy/codroipo",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-friuli-venezia-giulia",
+        "name": "Friuli-Julisch Venetië",
+        "route": "/places/italy/friuli-venezia-giulia",
+        "country_code": "IT",
+        "type": "region",
+        "distance_km": 55
+      },
+      {
+        "id": "it-udine",
+        "name": "Udine",
+        "route": "/places/italy/udine",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "at-lesachtal",
+        "name": "Lesachtal",
+        "route": "/places/austria/lesachtal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 85
+      },
+      {
+        "id": "at-koetschach-mauthen",
+        "name": "Kötschach-Mauthen",
+        "route": "/places/austria/koetschach-mauthen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "at-geopark-karnische-alpen",
+        "name": "Geopark Karnische Alpen",
+        "route": "/places/austria/geopark-karnische-alpen",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 90
+      },
+      {
+        "id": "at-nassfeld",
+        "name": "Nassfeld",
+        "route": "/places/austria/nassfeld",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 92
+      }
+    ]
+  }
+}
