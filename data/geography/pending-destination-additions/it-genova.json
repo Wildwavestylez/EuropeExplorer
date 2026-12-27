@@ -1,0 +1,56 @@
+{
+  "id": "it-genova",
+  "name": "Genova",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/genova",
+  "source_file": "seo-pages/places/italy/genova.js",
+  "coordinates": {
+    "lat": 44.4056,
+    "lon": 8.9463
+  },
+  "parent_id": "it-liguria",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Genova",
+    "de": "Genua",
+    "en": "Genoa",
+    "es": "Génova",
+    "fr": "Gênes",
+    "it": "Genova",
+    "nl": "Genua"
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Genova%20porto%20antico.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Genoa",
+    "author": "Wikimedia Commons contributors",
+    "license": "See file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Genoa",
+    "width": 1600,
+    "height": 1000
+  },
+  "aliases": [
+    "Genova",
+    "Genoa",
+    "Genua"
+  ],
+  "sources": [
+    "https://www.visitgenoa.it/en",
+    "https://whc.unesco.org/en/list/1211/"
+  ],
+  "editorial_notes": "Genoa grew into a powerful maritime republic, and its historic centre is among the largest in the Mediterranean. The Palazzi dei Rolli, a group of grand residences built for noble families, are part of UNESCO World Heritage. The old town is a dense maze of caruggi lanes, churches and squares; the Porto Antico harbourfront has been transformed into a lively cultural and visitor district with an aquarium. Genoa is also a gateway to the Ligurian Riviera and nearby coastal towns. Europe Explorer links heritage sights, waterfront and regional destinations on one map."
+}
