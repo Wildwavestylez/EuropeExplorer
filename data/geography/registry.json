@@ -1,5 +1,5 @@
 {
-  "registry_version": 1653,
+  "registry_version": 1654,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -88185,6 +88185,58 @@
         "https://commons.wikimedia.org/wiki/Category:Domodossola"
       ],
       "editorial_notes": "Domodossola lies in the Ossola Valley near the Swiss border and has long served as a trading and transport centre between Alpine passes. Its historic core is known for Piazza Mercato, framed by arcades and traditional façades, and the collegiate church of Saints Gervasius and Protasius. Old lanes and market streets retain the medieval atmosphere of a town that connected mountain communities with long-distance commerce. Domodossola is also a major rail junction on the Simplon route linking Italy with Switzerland and northern Europe. The surrounding valley opens onto Alpine trails, mountain villages and nature parks. Europe Explorer brings the historic centre and Ossola landscapes together on a map for planning a visit."
+    },
+    {
+      "id": "it-vercelli",
+      "name": "Vercelli",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/vercelli",
+      "source_file": "seo-pages/places/italy/vercelli.js",
+      "coordinates": {
+        "lat": 45.3231,
+        "lon": 8.4233
+      },
+      "parent_id": "it-piemonte",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vercelli",
+        "de": "Vercelli",
+        "en": "Vercelli",
+        "es": "Vercelli",
+        "fr": "Vercelli",
+        "it": "Vercelli",
+        "nl": "Vercelli"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vercelli%20Basilica%20di%20Sant%27Andrea.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Vercelli",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Vercelli",
+        "width": 1600,
+        "height": 1000
+      },
+      "sources": [
+        "https://www.comune.vercelli.it/",
+        "https://www.visitpiemonte.com/",
+        "https://commons.wikimedia.org/wiki/Category:Vercelli"
+      ],
+      "editorial_notes": "Vercelli lies in the western Po Plain and is the capital of its namesake province. Its most important landmark is the Basilica of Sant’Andrea, an outstanding transition from Romanesque to Gothic architecture, with a brick façade, towers and monastic complex. The historic centre preserves the cathedral, squares and civic palaces, reflecting Vercelli’s long role as a religious, commercial and cultural hub. The surrounding plain is one of Italy’s major rice-growing areas; irrigated fields, canals and seasonal sheets of water shape the landscape. The town offers medieval heritage alongside broad rural views and traditional Piedmontese food. Europe Explorer brings the historic centre and its agricultural surroundings together on one map."
     }
   ],
   "version": 1589
