@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-umbria",
+      "name": "Umbria",
+      "route": "/places/italy/umbria",
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 42.9,
+        "lon": 12.5
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Umbrie",
+        "de": "Umbrien",
+        "en": "Umbria",
+        "es": "Umbría",
+        "fr": "Ombrie",
+        "it": "Umbria",
+        "nl": "Umbrië"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
