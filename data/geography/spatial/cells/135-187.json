@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-valle-daosta",
+      "name": "Valle d’Aosta",
+      "route": "/places/italy/valle-daosta",
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 45.737,
+        "lon": 7.32
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Údolí Aosta",
+        "de": "Aostatal",
+        "en": "Aosta Valley",
+        "es": "Valle de Aosta",
+        "fr": "Vallée d’Aoste",
+        "it": "Valle d’Aosta",
+        "nl": "Aostadal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

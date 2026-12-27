@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-valle-daosta",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion (Sitten)",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sitten",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-grande-dixence",
+        "name": "Grande Dixence",
+        "route": "/places/switzerland/grande-dixence",
+        "country_code": "CH",
+        "type": "landmark",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "ch-sion",
+        "name": "Sion",
+        "route": "/places/switzerland/sion-sitten",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-saas-fee",
+        "name": "Saas-Fee",
+        "route": "/places/switzerland/saas-fee",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-crans-montana",
+        "name": "Crans-Montana",
+        "route": "/places/switzerland/crans-montana",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 68
+      }
+    ]
+  }
+}
