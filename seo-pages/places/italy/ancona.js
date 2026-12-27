@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
 
 const SITE="https://europe-explorer.org",SLUG="/places/italy/ancona",ID="it-ancona",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"43.6158",lon:"13.5189",zoom:"14"};
-const PHOTO={src:"https://commons.wikimedia.org/wiki/Special:FilePath/Ancona%20Cathedral%20of%20San%20Ciriaco.jpg?width=1600",filePage:"https://commons.wikimedia.org/wiki/File:Ancona_Cathedral_of_San_Ciriaco.jpg",author:"",license:"",licenseUrl:""};
+const PHOTO={src:"https://commons.wikimedia.org/wiki/Special:FilePath/Ancona_S.Ciriaco_%2843%29.JPG?width=1600",filePage:"https://commons.wikimedia.org/wiki/File:Ancona_S.Ciriaco_(43).JPG",author:"Claudio.stanco",license:"CC0 1.0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"};
 const N={cs:"Ancona",de:"Ancona",en:"Ancona",es:"Ancona",fr:"Ancône",it:"Ancona",nl:"Ancona"};
 const COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"};
 const REGION={cs:"Marche",de:"Marken",en:"Marche",es:"Marcas",fr:"Marches",it:"Marche",nl:"De Marken"};
