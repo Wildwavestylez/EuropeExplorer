@@ -1,5 +1,5 @@
 {
-  "registry_version": 1737,
+  "registry_version": 1738,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-27",
   "supported_languages": [
@@ -92498,6 +92498,63 @@
         "https://commons.wikimedia.org/wiki/File:Landscape_in_Marche,_Italy.jpg"
       ],
       "editorial_notes": "Regionální landing page pro Marche (Marky), středovýchodní Itálii mezi Jaderským mořem a Apeninami; nejde o město. Typ region, route /places/italy/marche, ID it-marche, country IT, regionální střed 43.5,13.2 zoom 7. Hlavní město Ancona a přístav u Monte Conero; Urbino renesanční UNESCO centrum od 1998; jeskyně Frasassi, Sibillini, opevněné historické vesnice, kopcovitá zemědělská krajina a Adriatické pláže. Seven-language region page with AdminArea schema, Italy breadcrumb, one H1 and one H2, SSR SEO canonical/hreflang, map deep link, mobile-first CTA, image CC0 attribution, Europe-wide discovery."
+    },
+    {
+      "id": "it-ancona",
+      "name": "Ancona",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/ancona",
+      "source_file": "seo-pages/places/italy/ancona.js",
+      "coordinates": {
+        "lat": 43.6158,
+        "lon": 13.5189
+      },
+      "parent_id": "it-marche",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ancona",
+        "de": "Ancona",
+        "en": "Ancona",
+        "es": "Ancona",
+        "fr": "Ancône",
+        "it": "Ancona",
+        "nl": "Ancona"
+      },
+      "aliases": [
+        "Ancona",
+        "Ancône",
+        "Ancona Italy",
+        "Ancona Marche"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancona_S.Ciriaco_%2843%29.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ancona_S.Ciriaco_(43).JPG",
+        "author": "Claudio.stanco",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sources": [
+        "https://www.comune.ancona.it/",
+        "https://www.italia.it/en/marche/ancona",
+        "https://www.wikidata.org/wiki/Q3415",
+        "https://commons.wikimedia.org/wiki/File:Ancona_S.Ciriaco_(43).JPG"
+      ],
+      "editorial_notes": "Ancona city landing page: capital of Marche and Ancona province, Adriatic port on a natural harbour and coastal promontory. Distinct from Marche region guide. City ID it-ancona, route /places/italy/ancona, country IT, parent region it-marche, coordinates 43.6158,13.5189 zoom 14. Highlights San Ciriaco Cathedral on Monte Guasco, Trajan's Arch by port, Roman amphitheatre traces, Greek foundation and port history, Riviera del Conero gateway. Seven-language SSR page with City schema, country/region breadcrumb, canonical/hreflang, map deep link, localized CTA and story, CC0 image with credit."
     }
   ],
   "version": 1589

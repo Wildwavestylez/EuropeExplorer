@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-ancona",
+      "name": "Ancona",
+      "localized_names": {
+        "cs": "Ancona",
+        "de": "Ancona",
+        "en": "Ancona",
+        "es": "Ancona",
+        "fr": "Ancône",
+        "it": "Ancona",
+        "nl": "Ancona"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.6158,
+        "lon": 13.5189
+      },
+      "route": "/places/italy/ancona",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-marche",
       "name": "Marche",
       "localized_names": {
