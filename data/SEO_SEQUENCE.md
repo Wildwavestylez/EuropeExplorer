@@ -2364,7 +2364,7 @@ První společně potvrzené destinace v pořadí výroby:
 2348. Feltre – druhé významné město provincie Belluno, zachovalé historické centrum s renesančními paláci a výhledy na Dolomity — HOTOVO
 2349. Padova – hlavní město provincie Padova, univerzitní a poutní město s bazilikou sv. Antonína, kaplí Scrovegni UNESCO a historickým centrem — HOTOVO
 2350. Albignasego – druhé významné město provincie Padova, rozvíjející se městské centrum na jižním okraji Padovy — HOTOVO
-2351. Rovigo – hlavní město provincie Rovigo, historické město v deltě Pádu s věžemi, paláci a kulturním centrem Polesine
+2351. Rovigo – hlavní město provincie Rovigo, historické město v deltě Pádu s věžemi, paláci a kulturním centrem Polesine — HOTOVO
 2352. Adria – druhé největší město provincie Rovigo, historické město s archeologickým dědictvím a polohou u delty Pádu
 2353. Treviso – hlavní město provincie Treviso, malebné město s kanály, freskami, hradbami a tradicí prosecca
 2354. Conegliano – druhé největší město provincie Treviso, vinařské centrum Prosecco s historickým hradem a starým městem
