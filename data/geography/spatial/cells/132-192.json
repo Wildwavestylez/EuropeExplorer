@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-rieti",
+      "name": "Rieti",
+      "route": "/places/italy/rieti",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.40235,
+        "lon": 12.86212
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rieti",
+        "de": "Rieti",
+        "en": "Rieti",
+        "es": "Rieti",
+        "fr": "Rieti",
+        "it": "Rieti",
+        "nl": "Rieti"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-terni",
       "name": "Terni",
       "route": "/places/italy/terni",
