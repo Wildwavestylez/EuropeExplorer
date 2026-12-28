@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-viterbo",
+      "name": "Viterbo",
+      "route": "/places/italy/viterbo",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.4175,
+        "lon": 12.1047
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Viterbo",
+        "de": "Viterbo",
+        "en": "Viterbo",
+        "es": "Viterbo",
+        "fr": "Viterbe",
+        "it": "Viterbo",
+        "nl": "Viterbo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
