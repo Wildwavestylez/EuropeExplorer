@@ -1,5 +1,5 @@
 {
-  "registry_version": 1769,
+  "registry_version": 1770,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94341,6 +94341,46 @@
       },
       "aliases": [
         "Teate"
+      ]
+    },
+    {
+      "id": "it-lanciano",
+      "name": "Lanciano",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/lanciano",
+      "source_file": "seo-pages/places/italy/lanciano.js",
+      "coordinates": {
+        "lat": 42.2278,
+        "lon": 14.3908
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lanciano",
+        "de": "Lanciano",
+        "en": "Lanciano",
+        "es": "Lanciano",
+        "fr": "Lanciano",
+        "it": "Lanciano",
+        "nl": "Lanciano"
+      },
+      "aliases": [
+        "Anxanum"
       ]
     }
   ],
