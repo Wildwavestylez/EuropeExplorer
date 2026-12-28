@@ -1,5 +1,5 @@
 {
-  "registry_version": 1764,
+  "registry_version": 1765,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94104,6 +94104,38 @@
         "https://www.italia.it/en/abruzzo/avezzano"
       ],
       "editorial_notes": "Avezzano is the second-largest town in the Province of L’Aquila and principal centre of Marsica, in the Fucino basin. Stable ID it-avezzano, route /places/italy/avezzano, country IT, city tier_2, center 42.0283,13.4264, zoom 14, parent it-abruzzo, global discovery. Seven-language page cs/de/en/es/fr/it/nl covers former Lake Fucino and its 19th-century drainage, Marsica, San Bartolomeo Cathedral, Piazza Risorgimento, Orsini castle remnants, 1915 earthquake and rebuilding, nearby Roman Alba Fucens and Abruzzo/Sirente-Velino parks. One destination H1 and one editorial H2 per locale; localized SEO, Italy/Abruzzo breadcrumbs, City JSON-LD, map deep link, one primary CTA and responsive hero. Photo of Piazza Risorgimento, Avezzano, by Marica Massaro, Wikimedia Commons CC BY-SA 4.0, 4000×3000; correct attribution and license linked on page."
+    },
+    {
+      "id": "it-teramo",
+      "name": "Teramo",
+      "route": "/places/italy/teramo",
+      "country_code": "IT",
+      "type": "city",
+      "tier": "tier_2",
+      "coordinates": {
+        "lat": 42.6612,
+        "lon": 13.698
+      },
+      "zoom": 13,
+      "parent_id": "it-abruzzo",
+      "discovery_scope": "global",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "source_file": "seo-pages/places/italy/teramo.js",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "aliases": [
+        "Teramo",
+        "Interamna Praetuttiorum"
+      ],
+      "description": "Provincial capital in Abruzzo between Gran Sasso and the Adriatic, with Roman remains, cathedral and historic centre."
     }
   ],
   "version": 1751
