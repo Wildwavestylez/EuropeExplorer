@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-avezzano",
+      "name": "Avezzano",
+      "route": "/places/italy/avezzano",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.0283,
+        "lon": 13.4264
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Avezzano",
+        "de": "Avezzano",
+        "en": "Avezzano",
+        "es": "Avezzano",
+        "fr": "Avezzano",
+        "it": "Avezzano",
+        "nl": "Avezzano"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-laquila",
       "name": "L’Aquila",
       "route": "/places/italy/laquila",

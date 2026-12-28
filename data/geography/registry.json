@@ -1,5 +1,5 @@
 {
-  "registry_version": 1763,
+  "registry_version": 1764,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94039,6 +94039,71 @@
         "https://www.gransassolagapark.it/paesi_dettaglio.php?id=66049"
       ],
       "editorial_notes": "L’Aquila is a distinct historic city destination, capital of Abruzzo and the Province of L’Aquila, at about 721 m in the Aterno basin between Gran Sasso, Sirente and Velino. Stable ID it-laquila, route /places/italy/laquila, country IT, city tier_2, center 42.3498,13.3995 zoom 15, parent it-abruzzo, global discovery. Seven-language page cs/de/en/es/fr/it/nl covers medieval historic core and the 99-castles founding legend, Basilica Santa Maria di Collemaggio and Pope Celestine V, annual Perdonanza Celestiniana (Holy Door/indulgence tradition), Fontana delle 99 Cannelle, 16th-century Spanish Fort, Quattro Cantoni, earthquake recovery, Italy’s 2026 Capital of Culture status and access to Campo Imperatore / Gran Sasso e Monti della Laga. One destination H1 and one editorial H2 per locale; localized SEO, Italy/Abruzzo breadcrumbs, City JSON-LD, map deep link, one primary CTA, responsive hero image. Photo of Collemaggio Basilica by Syrio, Wikimedia Commons CC BY-SA 4.0, 4438×3328. Sources Italia.it, Abruzzo tourism portal, Gran Sasso e Monti della Laga National Park and Commons."
+    },
+    {
+      "id": "it-avezzano",
+      "name": "Avezzano",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/avezzano",
+      "source_file": "seo-pages/places/italy/avezzano.js",
+      "coordinates": {
+        "lat": 42.0283,
+        "lon": 13.4264
+      },
+      "parent_id": "it-abruzzo",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Avezzano",
+        "de": "Avezzano",
+        "en": "Avezzano",
+        "es": "Avezzano",
+        "fr": "Avezzano",
+        "it": "Avezzano",
+        "nl": "Avezzano"
+      },
+      "aliases": [
+        "Avezzano",
+        "Avezzano Abruzzo",
+        "Avezzano Italy",
+        "Avezzano Marsica",
+        "Avezzano Fucino",
+        "Avezzano historic centre",
+        "Avezzano San Bartolomeo"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Piazza%20Risorgimento%20ad%20Avezzano.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Piazza_Risorgimento_ad_Avezzano.jpg",
+        "author": "Marica Massaro",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 3000
+      },
+      "sources": [
+        "https://www.italia.it/en/abruzzo/avezzano",
+        "https://www.comune.avezzano.aq.it/",
+        "https://commons.wikimedia.org/wiki/File:Piazza_Risorgimento_ad_Avezzano.jpg"
+      ],
+      "official_sources": [
+        "https://www.comune.avezzano.aq.it/",
+        "https://www.italia.it/en/abruzzo/avezzano"
+      ],
+      "editorial_notes": "Avezzano is the second-largest town in the Province of L’Aquila and principal centre of Marsica, in the Fucino basin. Stable ID it-avezzano, route /places/italy/avezzano, country IT, city tier_2, center 42.0283,13.4264, zoom 14, parent it-abruzzo, global discovery. Seven-language page cs/de/en/es/fr/it/nl covers former Lake Fucino and its 19th-century drainage, Marsica, San Bartolomeo Cathedral, Piazza Risorgimento, Orsini castle remnants, 1915 earthquake and rebuilding, nearby Roman Alba Fucens and Abruzzo/Sirente-Velino parks. One destination H1 and one editorial H2 per locale; localized SEO, Italy/Abruzzo breadcrumbs, City JSON-LD, map deep link, one primary CTA and responsive hero. Photo of Piazza Risorgimento, Avezzano, by Marica Massaro, Wikimedia Commons CC BY-SA 4.0, 4000×3000; correct attribution and license linked on page."
     }
   ],
   "version": 1751
