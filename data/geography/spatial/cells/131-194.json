@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-caserta",
+      "name": "Caserta",
+      "route": "/places/italy/caserta",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.0732,
+        "lon": 14.3324
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Caserta",
+        "de": "Caserta",
+        "en": "Caserta",
+        "es": "Caserta",
+        "fr": "Caser­te",
+        "it": "Caserta",
+        "nl": "Caserta"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-isernia",
       "name": "Isernia",
       "route": "/places/italy/isernia",
