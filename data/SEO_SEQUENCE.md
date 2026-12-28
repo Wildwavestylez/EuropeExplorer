@@ -2466,7 +2466,7 @@ První společně potvrzené destinace v pořadí výroby:
 2450. Benevento – hlavní město provincie Benevento, historické město s římským Trajánovým obloukem, divadlem, lombardským dědictvím a kostelem Santa Sofia UNESCO — HOTOVO
 2451. Montesarchio – významné město provincie Benevento, historické centrum v údolí Caudina s věží a hradem na kopci a výhledy na Apeniny — HOTOVO
 
-2452. Puglia (Apulien) – regionální přehled jihovýchodní Itálie, oblasti Salenta, jadranského a Jónského pobřeží, olivových hájů, trulli, historických měst a středomořské kultury
+2452. Puglia (Apulien) – regionální přehled jihovýchodní Itálie, oblasti Salenta, jadranského a Jónského pobřeží, olivových hájů, trulli, historických měst a středomořské kultury — HOTOVO
 2453. Bari – hlavní město regionu Puglia a metropolitní oblasti Bari, významné jadranské přístavní město se starým městem, bazilikou sv. Mikuláše a pobřežní promenádou
 2454. Monopoli – významné město metropolitní oblasti Bari, malebný historický přístav s opevněným centrem, rybářskou tradicí a plážemi
 2455. Barletta – jedno ze správních center provincie Barletta-Andria-Trani, historické město s hradem, kolosem a pobřežní promenádou
