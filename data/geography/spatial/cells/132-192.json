@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-orvieto",
+      "name": "Orvieto",
+      "route": "/places/italy/orvieto",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.7186,
+        "lon": 12.1107
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Orvieto",
+        "de": "Orvieto",
+        "en": "Orvieto",
+        "es": "Orvieto",
+        "fr": "Orvieto",
+        "it": "Orvieto",
+        "nl": "Orvieto"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-terni",
       "name": "Terni",
       "route": "/places/italy/terni",
