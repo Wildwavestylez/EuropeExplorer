@@ -1,5 +1,5 @@
 {
-  "registry_version": 1762,
+  "registry_version": 1763,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -93972,6 +93972,73 @@
         "https://commons.wikimedia.org/wiki/File:Gran_Sasso_Abruzzo.jpg"
       ],
       "editorial_notes": "Regional overview landing page for Abruzzo, central Italy, not a city or provincial page. Stable ID it-abruzzo, route /places/italy/abruzzo, country IT, region type, tier_1, representative map center 42.3,13.8 zoom 7, no parent, global discovery. Covers Gran Sasso and Corno Grande, Campo Imperatore, national parks Gran Sasso e Monti della Laga, Majella and Abruzzo Lazio e Molise, L’Aquila, Sulmona, Chieti, Pescara and Adriatic coast. Seven-language SSR page cs/de/en/es/fr/it/nl with AdministrativeArea schema, Italy breadcrumb, one canonical H1 and one editorial H2, localized SEO, map deep link, responsive/mobile-first CTA, attributed Wikimedia Commons image by Mariarosa Palumbo CC BY-SA 4.0. Sources Regione Abruzzo, Italia.it, Parks.it and Commons."
+    },
+    {
+      "id": "it-laquila",
+      "name": "L’Aquila",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/laquila",
+      "source_file": "seo-pages/places/italy/laquila.js",
+      "coordinates": {
+        "lat": 42.3498,
+        "lon": 13.3995
+      },
+      "parent_id": "it-abruzzo",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "L’Aquila",
+        "de": "L’Aquila",
+        "en": "L’Aquila",
+        "es": "L’Aquila",
+        "fr": "L’Aquila",
+        "it": "L’Aquila",
+        "nl": "L’Aquila"
+      },
+      "aliases": [
+        "L’Aquila",
+        "L'Aquila",
+        "L’Aquila Abruzzo",
+        "L’Aquila Italy",
+        "L’Aquila historic centre",
+        "L’Aquila Collemaggio",
+        "L’Aquila Gran Sasso"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Aquila%2C%20basilica%20di%20Santa%20Maria%20di%20Collemaggio.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:L%27Aquila,_basilica_di_Santa_Maria_di_Collemaggio.jpg",
+        "author": "Syrio",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4438,
+        "height": 3328
+      },
+      "sources": [
+        "https://www.italia.it/en/abruzzo/l-aquila",
+        "https://turismo.abruzzo.it/en/laquila/",
+        "https://www.gransassolagapark.it/paesi_dettaglio.php?id=66049",
+        "https://commons.wikimedia.org/wiki/File:L%27Aquila,_basilica_di_Santa_Maria_di_Collemaggio.jpg"
+      ],
+      "official_sources": [
+        "https://www.italia.it/en/abruzzo/l-aquila",
+        "https://turismo.abruzzo.it/en/laquila/",
+        "https://www.gransassolagapark.it/paesi_dettaglio.php?id=66049"
+      ],
+      "editorial_notes": "L’Aquila is a distinct historic city destination, capital of Abruzzo and the Province of L’Aquila, at about 721 m in the Aterno basin between Gran Sasso, Sirente and Velino. Stable ID it-laquila, route /places/italy/laquila, country IT, city tier_2, center 42.3498,13.3995 zoom 15, parent it-abruzzo, global discovery. Seven-language page cs/de/en/es/fr/it/nl covers medieval historic core and the 99-castles founding legend, Basilica Santa Maria di Collemaggio and Pope Celestine V, annual Perdonanza Celestiniana (Holy Door/indulgence tradition), Fontana delle 99 Cannelle, 16th-century Spanish Fort, Quattro Cantoni, earthquake recovery, Italy’s 2026 Capital of Culture status and access to Campo Imperatore / Gran Sasso e Monti della Laga. One destination H1 and one editorial H2 per locale; localized SEO, Italy/Abruzzo breadcrumbs, City JSON-LD, map deep link, one primary CTA, responsive hero image. Photo of Collemaggio Basilica by Syrio, Wikimedia Commons CC BY-SA 4.0, 4438×3328. Sources Italia.it, Abruzzo tourism portal, Gran Sasso e Monti della Laga National Park and Commons."
     }
   ],
   "version": 1751

@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-laquila",
+      "name": "L’Aquila",
+      "route": "/places/italy/laquila",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.3498,
+        "lon": 13.3995
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "L’Aquila",
+        "de": "L’Aquila",
+        "en": "L’Aquila",
+        "es": "L’Aquila",
+        "fr": "L’Aquila",
+        "it": "L’Aquila",
+        "nl": "L’Aquila"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-san-benedetto-del-tronto",
       "name": "San Benedetto del Tronto",
       "route": "/places/italy/san-benedetto-del-tronto",
