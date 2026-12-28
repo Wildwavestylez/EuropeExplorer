@@ -540,6 +540,7 @@ function writeGithubOutput(file, plan) {
     'run_local=' + String(plan.runLocal),
     'run_full_geography=' + String(plan.runFullGeography),
     'registry_changed=' + String(plan.registryChanged || false),
+    'pending_registration_changed=' + String(plan.pendingRegistrationChanged || false),
     'run_build=' + String(plan.runBuild),
     'skip_application_checks=' + String(plan.skipApplicationChecks),
     'static_seo_target_ids=' + (plan.staticSeoTargetIds || []).join(','),
@@ -580,6 +581,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   const plan = selectTestPlan(changed, { globalRegistryChanged, localRegistryChanged })
   plan.registryChanged = changed.includes('data/geography/registry.json')
+  plan.pendingRegistrationChanged = changed.some(file => file.startsWith('data/geography/pending-destination-additions/') && file.endsWith('.json'))
   if (outputFlag === '--github-output' && outputPath) writeGithubOutput(outputPath, plan)
   console.log(JSON.stringify({ changed, ...plan }, null, 2))
 }
