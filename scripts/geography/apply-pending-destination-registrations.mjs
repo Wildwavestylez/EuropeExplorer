@@ -5,7 +5,12 @@ import { fileURLToPath } from 'node:url'
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..')
 const REGISTRY=path.join(ROOT,'data/geography/registry.json')
 const PENDING=path.join(ROOT,'data/geography/pending-destination-additions')
-const targetIds=(process.env.EE_PENDING_DESTINATION_IDS||'').split(',').map(value=>value.trim()).filter(Boolean)\nconst targetFiles=new Set(targetIds.map(id=>'it-'+id.replace(/^it-/,'')+'.json'))\nconst files=fs.existsSync(PENDING)?fs.readdirSync(PENDING).filter(name=>name.endsWith('.json')&&(!targetFiles.size||targetFiles.has(name))).sort():[]
+const targetIds=(process.env.EE_PENDING_DESTINATION_IDS||'').split(',').map(value=>value.trim()).filter(Boolean)
+const targetFiles=new Set(targetIds.map(id=>'it-'+id.replace(/^it-/,'')+'.json'))
+const files=fs.existsSync(PENDING)?fs.readdirSync(PENDING).filter(name=>name.endsWith('.json')&&(!targetFiles.size||targetFiles.has(name))).sort():[]
+// Register one destination per CI pass so spatial and relation artifacts can
+// use the supported one-version incremental path instead of a full rebuild.
+if(files.length>1)files.splice(1)
 if(!files.length){
  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids=\n')
  console.log('No pending destination registrations.');process.exit(0)
