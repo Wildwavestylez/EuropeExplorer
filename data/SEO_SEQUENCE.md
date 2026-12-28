@@ -2480,7 +2480,7 @@ První společně potvrzené destinace v pořadí výroby:
 2463. Taranto – hlavní město provincie Taranto, historické přístavní město mezi dvěma moři s antickým dědictvím, starým městem a námořní tradicí — HOTOVO
 2464. Martina Franca – významné město provincie Taranto, barokní centrum v údolí Itria s paláci, úzkými uličkami a tradiční architekturou — HOTOVO
 
-2465. Basilicata – regionální přehled jižní Itálie, hornaté oblasti mezi Apeninami a Jónským mořem s historickými městy, skalními vesnicemi, archeologickým dědictvím a přírodními parky
+2465. Basilicata – regionální přehled jižní Itálie, hornaté oblasti mezi Apeninami a Jónským mořem s historickými městy, skalními vesnicemi, archeologickým dědictvím a přírodními parky — HOTOVO
 2466. Potenza – hlavní město regionu Basilicata a provincie Potenza, horské město s historickým centrem, katedrálou a panoramaty Apenin
 2467. Melfi – významné město provincie Potenza, historické centrum s normanským hradem, katedrálou a archeologickým dědictvím oblasti Vulture
 2468. Matera – hlavní město provincie Matera, světově proslulé skalní čtvrti Sassi UNESCO, jeskynní obydlí, kostely a dramatická krajina
