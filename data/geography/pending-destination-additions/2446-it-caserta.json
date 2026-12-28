@@ -1,0 +1,65 @@
+{
+  "id": "it-caserta",
+  "name": "Caserta",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/caserta",
+  "source_file": "seo-pages/places/italy/caserta.js",
+  "coordinates": {
+    "lat": 41.0732,
+    "lon": 14.3324
+  },
+  "parent_id": "it-campania",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Caserta",
+    "de": "Caserta",
+    "en": "Caserta",
+    "es": "Caserta",
+    "fr": "Caser­te",
+    "it": "Caserta",
+    "nl": "Caserta"
+  },
+  "aliases": [
+    "Caserta",
+    "Caserta Italy",
+    "Caserta Campania",
+    "Royal Palace of Caserta",
+    "Reggia di Caserta"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Reggia_di_Caserta_-_facciata.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Royal_Palace_of_Caserta",
+    "author": "Wikimedia Commons contributors",
+    "license": "See individual file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Royal_Palace_of_Caserta",
+    "width": 1600,
+    "height": 900
+  },
+  "sources": [
+    "https://reggiadicaserta.cultura.gov.it/",
+    "https://whc.unesco.org/en/list/549/",
+    "https://www.comune.caserta.it/",
+    "https://www.geonames.org/"
+  ],
+  "official_sources": [
+    "https://reggiadicaserta.cultura.gov.it/",
+    "https://whc.unesco.org/en/list/549/",
+    "https://www.comune.caserta.it/"
+  ],
+  "editorial_notes": "Seven-language city landing page focused on UNESCO-listed Royal Palace of Caserta, eighteenth-century Bourbon palace designed by Luigi Vanvitelli, state rooms, monumental staircase, park fountains and cascades, historic centre and Caserta Vecchia. Map center 41.0732,14.3324 zoom 14, parent Campania, global discovery. Each locale has localized H1/title/OG title/breadcrumb/City schema identity, one editorial H2, map CTA and destination discovery. Photo link is a Wikimedia Commons category source; individual file and license need validation."
+}
