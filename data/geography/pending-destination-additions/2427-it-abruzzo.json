@@ -1,0 +1,61 @@
+{
+  "id": "it-abruzzo",
+  "name": "Abruzzo",
+  "country_code": "IT",
+  "type": "region",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/abruzzo",
+  "source_file": "seo-pages/places/italy/abruzzo.js",
+  "coordinates": {
+    "lat": 42.3,
+    "lon": 13.8
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Abruzzo",
+    "de": "Abruzzen",
+    "en": "Abruzzo",
+    "es": "Abruzos",
+    "fr": "Abruzzes",
+    "it": "Abruzzo",
+    "nl": "Abruzzo"
+  },
+  "aliases": [
+    "Abruzzo",
+    "Abruzzen",
+    "Abruzos",
+    "Abruzzes",
+    "Abruzzo region",
+    "Regione Abruzzo"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gran_Sasso_Abruzzo.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Gran_Sasso_Abruzzo.jpg",
+    "author": "Mariarosa Palumbo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 3072,
+    "height": 1728
+  },
+  "sources": [
+    "https://www.regione.abruzzo.it/",
+    "https://www.italia.it/en/abruzzo",
+    "https://www.parks.it/region/abruzzo/",
+    "https://commons.wikimedia.org/wiki/File:Gran_Sasso_Abruzzo.jpg"
+  ],
+  "editorial_notes": "Regional overview landing page for Abruzzo, central Italy, not a city or provincial page. Stable ID it-abruzzo, route /places/italy/abruzzo, country IT, region type, tier_1, representative map center 42.3,13.8 zoom 7, no parent, global discovery. Covers Gran Sasso and Corno Grande, Campo Imperatore, national parks Gran Sasso e Monti della Laga, Majella and Abruzzo Lazio e Molise, L’Aquila, Sulmona, Chieti, Pescara and Adriatic coast. Seven-language SSR page cs/de/en/es/fr/it/nl with AdministrativeArea schema, Italy breadcrumb, one canonical H1 and one editorial H2, localized SEO, map deep link, responsive/mobile-first CTA, attributed Wikimedia Commons image by Mariarosa Palumbo CC BY-SA 4.0. Sources Regione Abruzzo, Italia.it, Parks.it and Commons."
+}
