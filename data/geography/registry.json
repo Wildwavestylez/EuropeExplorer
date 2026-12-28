@@ -1,5 +1,5 @@
 {
-  "registry_version": 1778,
+  "registry_version": 1779,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94893,6 +94893,69 @@
         "https://catalogo.beniculturali.it/detail/ArchitecturalOrLandscapeHeritage/1500916487"
       ],
       "editorial_notes": "Seven-language city landing page; historic centre, Corso Campano, Ave Gratia Plena church and Baroque art, Lago di Patria and nearby ancient Liternum. Map center 40.9285,14.2020 zoom 15, parent Campania, global discovery. Each locale has localized H1/title/OG title/breadcrumb/City schema identity, one editorial H2, map CTA and destination discovery. Sources municipal technical report, Italian national cultural heritage catalogue, sanctuary registry, Pro Loco and GeoNames."
+    },
+    {
+      "id": "it-salerno",
+      "name": "Salerno",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/salerno",
+      "source_file": "seo-pages/places/italy/salerno.js",
+      "coordinates": {
+        "lat": 40.6824,
+        "lon": 14.7681
+      },
+      "parent_id": "it-campania",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salerno",
+        "de": "Salerno",
+        "en": "Salerno",
+        "es": "Salerno",
+        "fr": "Salerne",
+        "it": "Salerno",
+        "nl": "Salerno"
+      },
+      "aliases": [
+        "Salerno",
+        "Salerno Italy",
+        "Salerno Campania",
+        "Salerne"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Salerno_Cattedrale.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Salerno_Cathedral",
+        "author": "Wikimedia Commons contributors",
+        "license": "See individual file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Salerno_Cathedral",
+        "width": 1600,
+        "height": 900
+      },
+      "sources": [
+        "https://www.comune.salerno.it/",
+        "https://www.cattedraledisalerno.it/",
+        "https://www.salernoturismo.it/",
+        "https://www.geonames.org/3168673/salerno.html"
+      ],
+      "official_sources": [
+        "https://www.comune.salerno.it/",
+        "https://www.cattedraledisalerno.it/"
+      ],
+      "editorial_notes": "Seven-language city landing page on Salerno: medieval Cathedral of Saint Matthew, historic lanes, Salerno Medical School, Arechi Castle, Minerva botanical garden, harbour and waterfront, gateways to Amalfi Coast and Cilento. Map center 40.6824,14.7681 zoom 14, parent Campania, global discovery. Each locale has localized H1/title/description, one editorial H2, City and BreadcrumbList JSON-LD, map CTA and destination discovery. Wikimedia Commons image category used pending exact individual file/license verification."
     }
   ],
   "version": 1751
