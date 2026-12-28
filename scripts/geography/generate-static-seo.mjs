@@ -7,6 +7,8 @@ const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geogr
 const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
 import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, LOCALES } from './static-seo-targets.mjs'
 
+// CACHE BASELINE REPAIR: this shared generator change intentionally disables incremental mode once,
+// causing CI to rebuild and validate the complete static SEO cache baseline.
 // All SEO pages are rendered through the existing page and discovery middleware
 // at build time; page sources live in seo-pages/, outside the Functions bundle.
 const ROOT = process.cwd()
