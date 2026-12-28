@@ -1,0 +1,64 @@
+{
+  "id": "it-battipaglia",
+  "name": "Battipaglia",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/battipaglia",
+  "source_file": "seo-pages/places/italy/battipaglia.js",
+  "coordinates": {
+    "lat": 40.6088,
+    "lon": 14.9824
+  },
+  "parent_id": "it-campania",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Battipaglia",
+    "de": "Battipaglia",
+    "en": "Battipaglia",
+    "es": "Battipaglia",
+    "fr": "Battipaglia",
+    "it": "Battipaglia",
+    "nl": "Battipaglia"
+  },
+  "aliases": [
+    "Battipaglia",
+    "Battipaglia Italy",
+    "Battipaglia Campania",
+    "Battipaglia Salerno"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiesa_di_Santa_Maria_della_Speranza_a_Battipaglia.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Maria_della_Speranza_a_Battipaglia.jpg",
+    "author": "Pasquale2606",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 830,
+    "height": 618
+  },
+  "sources": [
+    "https://www.comune.battipaglia.sa.it/",
+    "https://piao.dfp.gov.it/data/documents/62949/PIAO_2023_2025.pdf",
+    "https://www.santuaritaliani.it/santuario/s-maria-della-speranza/",
+    "https://cultura.regione.campania.it/documents/20124/0/catalogo_ipic_web_2026.pdf",
+    "https://www.geonames.org/"
+  ],
+  "official_sources": [
+    "https://www.comune.battipaglia.sa.it/",
+    "https://piao.dfp.gov.it/data/documents/62949/PIAO_2023_2025.pdf"
+  ],
+  "editorial_notes": "Seven-language city landing page: Santa Maria della Speranza sanctuary and patronal feast, Santa Lucia chapel cited in 1140, early medieval San Mattia complex, historical estates and towers, agricultural Sele Plain. Map center 40.6088,14.9824 zoom 14, parent Campania, global discovery. Each locale has localized H1/title/OG title/breadcrumb/City schema identity, one editorial H2, map CTA and destination discovery. Photo: Pasquale2606, Wikimedia Commons, CC BY-SA 4.0. Sources municipal PIAO, Campania cultural heritage catalogue, sanctuary directory and GeoNames."
+}
