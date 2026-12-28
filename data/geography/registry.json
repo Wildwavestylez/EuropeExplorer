@@ -1,5 +1,5 @@
 {
-  "registry_version": 1768,
+  "registry_version": 1769,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94302,6 +94302,46 @@
         "https://www.italia.it/en/abruzzo/pescara/montesilvano"
       ],
       "editorial_notes": "Montesilvano, just north of Pescara on the Adriatic coast, comprises the historic hill settlement Montesilvano Colle and the newer seaside district Montesilvano Marina. Colle's medieval lanes, old houses and remnants of walls overlook the Saline valley; coastal growth accelerated after the Adriatic railway arrived in the 19th century. The broad sandy beaches, promenade and Santa Filomena pinewood form a popular resort setting. The former Stella Maris holiday colony, designed by Francesco Leoni in 1936 and built in 1938–39 in rationalist style with an aeroplane-like plan, is a notable 20th-century architectural landmark and protected cultural asset. The Adriatica cycle route connects the shoreline with Pescara. Representative map centre 42.5085,14.1475, zoom 14. Seven localized editorial versions in cs,de,en,es,fr,it,nl; one destination H1 and one main editorial H2 per locale; City JSON-LD, SEO title/description, canonical/hreflang, map deep link and discovery integration. Sources: IAT Visit Montesilvano, Italia.it, Abruzzo tourism portal."
+    },
+    {
+      "id": "it-chieti",
+      "name": "Chieti",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/chieti",
+      "source_file": "seo-pages/places/italy/chieti.js",
+      "coordinates": {
+        "lat": 42.3516,
+        "lon": 14.1673
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chieti",
+        "de": "Chieti",
+        "en": "Chieti",
+        "es": "Chieti",
+        "fr": "Chieti",
+        "it": "Chieti",
+        "nl": "Chieti"
+      },
+      "aliases": [
+        "Teate"
+      ]
     }
   ],
   "version": 1751

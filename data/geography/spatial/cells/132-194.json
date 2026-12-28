@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-chieti",
+      "name": "Chieti",
+      "route": "/places/italy/chieti",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.3516,
+        "lon": 14.1673
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chieti",
+        "de": "Chieti",
+        "en": "Chieti",
+        "es": "Chieti",
+        "fr": "Chieti",
+        "it": "Chieti",
+        "nl": "Chieti"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-montesilvano",
       "name": "Montesilvano",
       "route": "/places/italy/montesilvano",
