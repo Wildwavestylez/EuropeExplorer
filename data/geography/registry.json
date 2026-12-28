@@ -1,5 +1,5 @@
 {
-  "registry_version": 1755,
+  "registry_version": 1756,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -93557,6 +93557,62 @@
         "https://www.turismocassino.com/",
         "https://www.comune.cassino.fr.it/",
         "https://commons.wikimedia.org/wiki/File:Abbazia_di_Monte_Cassino.jpg"
+      ]
+    },
+    {
+      "id": "it-latina",
+      "name": "Latina",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/latina",
+      "source_file": "seo-pages/places/italy/latina.js",
+      "coordinates": {
+        "lat": 41.4676,
+        "lon": 12.9037
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Latina",
+        "de": "Latina",
+        "en": "Latina",
+        "es": "Latina",
+        "fr": "Latina",
+        "it": "Latina",
+        "nl": "Latina"
+      },
+      "aliases": [
+        "Latina",
+        "Latina, Lazio, Italy",
+        "Latina, Provincia di Latina",
+        "Littoria"
+      ],
+      "editorial_notes": "Samostatná městská destinace Latina v jižním Laziu a centru Agro Pontino. Založena jako Littoria a slavnostně otevřena 18. 12. 1932 během odvodnění a kolonizace Pontinských bažin; plán architekta Oriola Frezzottiho, radiální urbanistická struktura, Piazza del Popolo s radnicí a 32m věží, fontána se sférickou travertinovou plastikou, racionalistická architektura (Palazzo M, Casa del Combattente, Piazza San Marco, katedrála San Marco, muzeum Duilia Cambellottiho). Přejmenována na Latinu v roce 1945. V okolí pobřežní duny, jezero Fogliano, Borgo Fogliano a národní park Circeo. Mapa: centrum 41.4676,12.9037, zoom 16. Hero fotografie: Latina Palazzo Comunale.jpg, Formkurve92, Wikimedia Commons, CC BY-SA 3.0 Germany; file page https://commons.wikimedia.org/wiki/File:Latina_Palazzo_Comunale.jpg. Zdroje: Comune di Latina, VisitLazio, Italia.it, Latina Turismo, Parco Nazionale del Circeo, Wikimedia Commons.",
+      "sources": [
+        "https://www.comune.latina.it/notizie/Latina-citt--del-Novecento.html",
+        "https://www.visitlazio.com/en/latina/",
+        "https://www.italia.it/en/lazio/latina",
+        "https://latinaturismo.it/destinazioni/latina",
+        "https://www.parcocirceo.it/com_dettaglio.php?id=59011",
+        "https://commons.wikimedia.org/wiki/File:Latina_Palazzo_Comunale.jpg"
+      ],
+      "official_sources": [
+        "https://www.comune.latina.it/",
+        "https://www.parcocirceo.it/"
       ]
     }
   ],
