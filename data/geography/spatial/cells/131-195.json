@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-manfredonia",
+      "name": "Manfredonia",
+      "route": "/places/italy/manfredonia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.6304,
+        "lon": 15.9225
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Manfredonia",
+        "de": "Manfredonia",
+        "en": "Manfredonia",
+        "es": "Manfredonia",
+        "fr": "Manfredonia",
+        "it": "Manfredonia",
+        "nl": "Manfredonia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

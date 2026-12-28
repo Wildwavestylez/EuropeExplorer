@@ -1,5 +1,5 @@
 {
-  "registry_version": 1794,
+  "registry_version": 1795,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95729,6 +95729,62 @@
         "https://commons.wikimedia.org/wiki/File:Foggia_-_Cattedrale_di_Foggia.jpg"
       ],
       "editorial_notes": "Foggia is Puglia provincial capital and center of Tavoliere delle Puglie agricultural plain. Cathedral of Assumption founded in 12th century Apulian Romanesque; medieval arches and details, Baroque upper facade and bell tower; ancient icon Madonna dei Sette Veli with local annual devotions. Piazza Umberto Giordano, old town and commercial streets, regional transport hub, access to Gargano and Daunian Mountains. Coordinates 41.4622,15.5446 zoom 14. Seven-language SSR, one H1, one editorial H2, Puglia breadcrumb, map CTA. Hero cathedral photo by Nick Borisenko, CC BY-SA 4.0."
+    },
+    {
+      "id": "it-manfredonia",
+      "name": "Manfredonia",
+      "country_code": "IT",
+      "region": "Puglia",
+      "route": "/places/italy/manfredonia",
+      "source_file": "seo-pages/places/italy/manfredonia.js",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "coordinates": {
+        "lat": 41.6304,
+        "lon": 15.9225
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "type": "city",
+      "sequence": 2460,
+      "significance_tier": "tier_2",
+      "parent_id": "it-puglia",
+      "discovery_scope": "global",
+      "localized_names": {
+        "cs": "Manfredonia",
+        "de": "Manfredonia",
+        "en": "Manfredonia",
+        "es": "Manfredonia",
+        "fr": "Manfredonia",
+        "it": "Manfredonia",
+        "nl": "Manfredonia"
+      },
+      "aliases": [
+        "Manfredonia",
+        "Manfredonia, Puglia",
+        "Manfredonia, Italy",
+        "Swabian Castle Manfredonia"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Castellomanfredonia.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Castellomanfredonia.jpg",
+        "author": "Manfredonia at Italian Wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Castellomanfredonia.jpg"
+      },
+      "sources": [
+        "https://www.comune.manfredonia.fg.it/",
+        "https://www.italia.it/en/puglia",
+        "https://commons.wikimedia.org/wiki/File:Castellomanfredonia.jpg"
+      ],
+      "editorial_notes": "Manfredonia is a coastal port town in Puglia at the southern edge of Gargano where Tavoliere meets Adriatic. Founded 1256 by Manfred of Hohenstaufen. Swabian/Angevin castle near harbour now archaeological museum, old town cathedral and squares, fishing harbour/waterfront, nearby Siponto archaeological site and early Christian basilica mesh artwork; beaches, lagoons, forests and hill villages of Gargano. Coordinates 41.6304,15.9225 zoom14. Seven-language SSR, one H1, one editorial H2, Puglia breadcrumb, map CTA. Hero photo Castellomanfredonia.jpg public domain by Manfredonia at Italian Wikipedia."
     }
   ],
   "version": 1751
