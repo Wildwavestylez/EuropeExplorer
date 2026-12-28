@@ -2458,7 +2458,7 @@ První společně potvrzené destinace v pořadí výroby:
 2442. Napoli – hlavní město metropolitní oblasti Napoli a regionu Campania, živá historická metropole s UNESCO centrem, archeologií, Vesuvem a neapolskou gastronomií — HOTOVO
 2443. Giugliano in Campania – druhé nejlidnatější město metropolitní oblasti Napoli, rozsáhlé městské centrum severozápadně od Neapole poblíž pobřeží a archeologických lokalit — HOTOVO
 2444. Salerno – hlavní město provincie Salerno, historické přístavní město s dómem, promenádou a branou k Amalfitánskému pobřeží a Cilentu — HOTOVO
-2445. Battipaglia – druhé největší město provincie Salerno, významné dopravní a zemědělské centrum v nížině Sele
+2445. Battipaglia – druhé největší město provincie Salerno, významné dopravní a zemědělské centrum v nížině Sele — HOTOVO
 2446. Caserta – hlavní město provincie Caserta, známé královským palácem UNESCO, rozlehlými zahradami a historickým centrem
 2447. Aversa – druhé největší město provincie Caserta, historické centrum severně od Neapole s normanským dědictvím a významnou městskou tradicí
 2448. Avellino – hlavní město provincie Avellino, město v Irpinských kopcích s historickým centrem, kulturními památkami a vinařským zázemím
