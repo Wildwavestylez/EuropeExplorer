@@ -2470,7 +2470,7 @@ První společně potvrzené destinace v pořadí výroby:
 2453. Bari – hlavní město regionu Puglia a metropolitní oblasti Bari, významné jadranské přístavní město se starým městem, bazilikou sv. Mikuláše a pobřežní promenádou — HOTOVO
 2454. Monopoli – významné město metropolitní oblasti Bari, malebný historický přístav s opevněným centrem, rybářskou tradicí a plážemi — HOTOVO
 2455. Barletta – jedno ze správních center provincie Barletta-Andria-Trani, historické město s hradem, kolosem a pobřežní promenádou — HOTOVO
-2456. Trani – jedno ze správních center provincie Barletta-Andria-Trani, přístavní město s románskou katedrálou u moře a historickým centrem
+2456. Trani – jedno ze správních center provincie Barletta-Andria-Trani, přístavní město s románskou katedrálou u moře a historickým centrem — HOTOVO
 2457. Brindisi – hlavní město provincie Brindisi, historický přístav na Jadranu s římskými sloupy, nábřežím a významnou námořní tradicí
 2458. Ostuni – významné město provincie Brindisi, proslulé bíle omítnutým historickým centrem na kopci a panoramaty olivové krajiny
 2459. Foggia – hlavní město provincie Foggia, historické a zemědělské centrum Tavoliere s katedrálou, náměstími a kulturním dědictvím
