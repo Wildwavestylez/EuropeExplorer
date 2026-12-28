@@ -1,5 +1,5 @@
 {
-  "registry_version": 1767,
+  "registry_version": 1768,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94249,6 +94249,59 @@
         "https://www.comune.pescara.it/"
       ],
       "editorial_notes": "Pescara is the capital of its namesake province and the largest city in Abruzzo, located at the mouth of the Pescara river on the Adriatic. The modern city formed from historic Pescara and Castellammare Adriatico. Highlights include Ponte del Mare pedestrian/cycle bridge, seafront promenade, urban sandy beaches, fishing port, old quarters and the birthplace museum of Gabriele D’Annunzio. Map centre 42.4643,14.2142, zoom 13. Seven localized editorial versions in cs,de,en,es,fr,it,nl; one destination H1 and one main editorial H2 per locale; City JSON-LD, SEO title/description, canonical/hreflang, map deep link and discovery integration. Hero photo Ponte del Mare by Luca Aless, Wikimedia Commons, CC BY-SA 4.0, with linked attribution and license. Sources: Italia.it, Abruzzo tourism portal, Comune di Pescara and Commons."
+    },
+    {
+      "id": "it-montesilvano",
+      "name": "Montesilvano",
+      "route": "/places/italy/montesilvano",
+      "country_code": "IT",
+      "type": "city",
+      "tier": "tier_3",
+      "coordinates": {
+        "lat": 42.5085,
+        "lon": 14.1475
+      },
+      "zoom": 14,
+      "parent_id": "it-abruzzo",
+      "discovery_scope": "global",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "source_file": "seo-pages/places/italy/montesilvano.js",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "aliases": [
+        "Montesilvano",
+        "Montesilvano Marina",
+        "Montesilvano Colle",
+        "Montesilvano Abruzzo",
+        "Montesilvano Adriatic coast"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Montesilvano%20Spiaggia.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Montesilvano",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page for individual license",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Montesilvano"
+      },
+      "description": "Seven-language destination page for Montesilvano, Abruzzo: Adriatic seaside resort with long sandy beaches, promenade, Santa Filomena pinewood, modernist Stella Maris former holiday colony and medieval Montesilvano Colle.",
+      "sources": [
+        "https://www.visitmontesilvano.it/storia-cultura/?lang=en",
+        "https://www.italia.it/en/abruzzo/pescara/montesilvano",
+        "https://turismo.abruzzo.it/en/pescara/montesilvano/",
+        "https://www.visitmontesilvano.it/totem/storia-cultura/?lang=en"
+      ],
+      "official_sources": [
+        "https://www.visitmontesilvano.it/storia-cultura/?lang=en",
+        "https://www.italia.it/en/abruzzo/pescara/montesilvano"
+      ],
+      "editorial_notes": "Montesilvano, just north of Pescara on the Adriatic coast, comprises the historic hill settlement Montesilvano Colle and the newer seaside district Montesilvano Marina. Colle's medieval lanes, old houses and remnants of walls overlook the Saline valley; coastal growth accelerated after the Adriatic railway arrived in the 19th century. The broad sandy beaches, promenade and Santa Filomena pinewood form a popular resort setting. The former Stella Maris holiday colony, designed by Francesco Leoni in 1936 and built in 1938–39 in rationalist style with an aeroplane-like plan, is a notable 20th-century architectural landmark and protected cultural asset. The Adriatica cycle route connects the shoreline with Pescara. Representative map centre 42.5085,14.1475, zoom 14. Seven localized editorial versions in cs,de,en,es,fr,it,nl; one destination H1 and one main editorial H2 per locale; City JSON-LD, SEO title/description, canonical/hreflang, map deep link and discovery integration. Sources: IAT Visit Montesilvano, Italia.it, Abruzzo tourism portal."
     }
   ],
   "version": 1751

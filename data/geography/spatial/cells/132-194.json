@@ -8,6 +8,29 @@
   },
   "destinations": [
     {
+      "id": "it-montesilvano",
+      "name": "Montesilvano",
+      "route": "/places/italy/montesilvano",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.5085,
+        "lon": 14.1475
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-pescara",
       "name": "Pescara",
       "route": "/places/italy/pescara",

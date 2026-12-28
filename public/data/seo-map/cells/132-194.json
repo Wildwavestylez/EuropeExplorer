@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-montesilvano",
+      "name": "Montesilvano",
+      "localized_names": {
+        "cs": "Montesilvano",
+        "de": "Montesilvano",
+        "en": "Montesilvano",
+        "es": "Montesilvano",
+        "fr": "Montesilvano",
+        "it": "Montesilvano",
+        "nl": "Montesilvano"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.5085,
+        "lon": 14.1475
+      },
+      "route": "/places/italy/montesilvano",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-pescara",
       "name": "Pescara",
       "localized_names": {
