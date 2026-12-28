@@ -2451,7 +2451,7 @@ První společně potvrzené destinace v pořadí výroby:
 2435. Lanciano – významné historické město provincie Chieti, známé středověkým centrem, bazilikou eucharistického zázraku a kulturní tradicí — HOTOVO
 2436. Molise – regionální přehled jižní Itálie, malého regionu mezi Apeninami a Jaderským mořem s historickými městy, horskými vesnicemi, archeologickými památkami a pobřežím — HOTOVO
 2437. Campobasso – hlavní město regionu Molise a provincie Campobasso, historické město na kopci s hradem Monforte, starým centrem a panoramaty Apenin — HOTOVO
-2438. Termoli – druhé největší město provincie Campobasso, jadranské přístavní a letoviskové město s opevněným starým městem, hradem a plážemi
+2438. Termoli – druhé největší město provincie Campobasso, jadranské přístavní a letoviskové město s opevněným starým městem, hradem a plážemi — HOTOVO
 2439. Isernia – hlavní město provincie Isernia, historické město v údolí řeky Sordo s archeologickým dědictvím a blízkostí národních parků
 2440. Venafro – druhé největší město provincie Isernia, historické centrum na úpatí hor s římskými památkami, hradem Pandone a olivovou tradicí
 2441. Campania – regionální přehled jižní Itálie, Neapolského zálivu, Amalfitánského pobřeží, Vesuvu, historických měst, ostrovů a krajiny Apenin
