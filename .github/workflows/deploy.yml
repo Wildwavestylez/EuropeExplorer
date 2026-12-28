@@ -142,6 +142,23 @@ jobs:
             return !shard.destinations.some(item => item.id === destination.id)
           })
 
+          // A registry-only regional hub is not part of the spatial network.
+          // Keep the existing relation/spatial shards and advance only manifest
+          // versions when the eligible destination set is unchanged.
+          if (
+            missing.length === 0
+            && spatial.destination_count === eligible.length
+            && sourceIndex.source_count === eligible.length
+          ) {
+            spatial.source_registry_version = registry.registry_version
+            sourceIndex.source_registry_version = registry.registry_version
+            fs.writeFileSync('data/geography/spatial/manifest.json', JSON.stringify(spatial, null, 2) + '\\n')
+            fs.writeFileSync('data/geography/spatial/source-index/manifest.json', JSON.stringify(sourceIndex, null, 2) + '\\n')
+            console.log('Registry changed without adding eligible destinations; advanced spatial/source-index manifest versions only. No relation rebuild.')
+            setIncremental('true')
+            process.exit(0)
+          }
+
           const isSingleAdd = missing.length === 1
             && spatial.source_registry_version === registry.registry_version - 1
             && sourceIndex.source_registry_version === registry.registry_version - 1
