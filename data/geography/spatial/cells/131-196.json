@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-trani",
+      "name": "Trani",
+      "route": "/places/italy/trani",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.2771,
+        "lon": 16.4172
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trani",
+        "de": "Trani",
+        "en": "Trani",
+        "es": "Trani",
+        "fr": "Trani",
+        "it": "Trani",
+        "nl": "Trani"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
