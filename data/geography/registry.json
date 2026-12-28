@@ -1,5 +1,5 @@
 {
-  "registry_version": 1795,
+  "registry_version": 1796,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95785,6 +95785,51 @@
         "https://commons.wikimedia.org/wiki/File:Castellomanfredonia.jpg"
       ],
       "editorial_notes": "Manfredonia is a coastal port town in Puglia at the southern edge of Gargano where Tavoliere meets Adriatic. Founded 1256 by Manfred of Hohenstaufen. Swabian/Angevin castle near harbour now archaeological museum, old town cathedral and squares, fishing harbour/waterfront, nearby Siponto archaeological site and early Christian basilica mesh artwork; beaches, lagoons, forests and hill villages of Gargano. Coordinates 41.6304,15.9225 zoom14. Seven-language SSR, one H1, one editorial H2, Puglia breadcrumb, map CTA. Hero photo Castellomanfredonia.jpg public domain by Manfredonia at Italian Wikipedia."
+    },
+    {
+      "id": "it-lecce",
+      "name": "Lecce",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/lecce",
+      "source_file": "seo-pages/places/italy/lecce.js",
+      "coordinates": {
+        "lat": 40.353,
+        "lon": 18.1729
+      },
+      "parent_id": "it-puglia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lecce",
+        "de": "Lecce",
+        "en": "Lecce",
+        "es": "Lecce",
+        "fr": "Lecce",
+        "it": "Lecce",
+        "nl": "Lecce"
+      },
+      "aliases": [
+        "Lecce",
+        "Lecce, Salento",
+        "Lecce, Apulia",
+        "Lecce, Puglia",
+        "Lecce, Italy"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace, hlavní město provincie Lecce a kulturní centrum poloostrova Salento v Apulii. Historické centrum je proslulé lecceským barokem, jehož bohaté fasády, portály a ornamenty vznikaly z měkkého místního vápence. Klíčové památky: bazilika Santa Croce, Piazza del Duomo s katedrálou a zvonicí, Piazza Sant'Oronzo s částečně odkrytým římským amfiteátrem, římské divadlo, Porta Napoli, Porta Rudiae, Porta San Biagio a hrad Karla V. Reprezentativní mapový bod 40.353,18.1729, zoom 15, historické centrum. Hero fotografie Lecce - Basilica di Santa Croce.jpg, Graziano Cannoletta, Wikimedia Commons, CC BY-SA 4.0; přímý thumbnail Wikimedia Commons. Zdroje: https://visit.puglia.it/en/lecce ; https://www.italia.it/en/puglia/lecce/guide-history-facts ; https://museipuglia.cultura.gov.it/musei-puglia/anfiteatro-e-teatro-romano-di-lecce/ ; https://commons.wikimedia.org/wiki/File:Lecce_-_Basilica_di_Santa_Croce.jpg. SEO_SEQUENCE.md položka 2461."
     }
   ],
   "version": 1751
