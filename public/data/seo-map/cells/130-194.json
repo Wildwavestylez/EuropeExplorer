@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-avellino",
+      "name": "Avellino",
+      "localized_names": {
+        "cs": "Avellino",
+        "de": "Avellino",
+        "en": "Avellino",
+        "es": "Avellino",
+        "fr": "Avellino",
+        "it": "Avellino",
+        "nl": "Avellino"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.9143,
+        "lon": 14.7908
+      },
+      "route": "/places/italy/avellino",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-aversa",
       "name": "Aversa",
       "localized_names": {

@@ -1,5 +1,5 @@
 {
-  "registry_version": 1782,
+  "registry_version": 1783,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95136,6 +95136,49 @@
         "https://www.comune.aversa.ce.it/"
       ],
       "editorial_notes": "Seven-language city landing page focused on Aversa's Norman origins, medieval historic centre, Cathedral of Saint Paul and local urban culture. Map center 40.9733,14.2074 zoom 14, parent Campania, global discovery. Each locale has localized H1/title/description, one editorial H2, map CTA and destination discovery."
+    },
+    {
+      "id": "it-avellino",
+      "name": "Avellino",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/avellino",
+      "source_file": "seo-pages/places/italy/avellino.js",
+      "coordinates": {
+        "lat": 40.9143,
+        "lon": 14.7908
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Avellino",
+        "de": "Avellino",
+        "en": "Avellino",
+        "es": "Avellino",
+        "fr": "Avellino",
+        "it": "Avellino",
+        "nl": "Avellino"
+      },
+      "aliases": [
+        "Avellino",
+        "Avellino, Campania",
+        "Avellino, Italy"
+      ],
+      "editorial_notes": "Samostatná městská destinace, hlavní město provincie Avellino a historické i kulturní centrum Irpinie ve vnitrozemské Kampánii. Reprezentativní bod historického centra 40.9143,14.7908, zoom 14. Irpinie je známá kopcovitou krajinou, vinicemi a místními odrůdami. Hero foto Centro storico di Avellino.jpg, Wikimedia Commons; autora a licenci ověřit na file page před publikací. Zdroje: https://commons.wikimedia.org/wiki/File:Centro_storico_di_Avellino.jpg."
     }
   ],
   "version": 1751
