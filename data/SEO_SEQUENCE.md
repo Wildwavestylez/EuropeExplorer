@@ -2486,7 +2486,7 @@ První společně potvrzené destinace v pořadí výroby:
 2468. Matera – hlavní město provincie Matera, světově proslulé skalní čtvrti Sassi UNESCO, jeskynní obydlí, kostely a dramatická krajina
 2469. Policoro – významné město provincie Matera, jónské pobřežní centrum s archeologickým dědictvím antického Herakleia, plážemi a přírodními rezervacemi
 
-2470. Calabria (Kalábrie) – regionální přehled jižní Itálie, hornaté oblasti na špičce italské boty mezi Tyrhénským a Jónským mořem, s plážemi, historickými městy, národními parky a řeckým kulturním dědictvím
+2470. Calabria (Kalábrie) – regionální přehled jižní Itálie mezi Tyrhénským a Jónským mořem, s pobřežím Costa degli Dei, Tropeou a Scillou, bronzy z Riace, dědictvím Magna Graecia, horskými oblastmi Sila, Pollino a Aspromonte a národními parky
 2471. Catanzaro – hlavní město regionu Calabria a provincie Catanzaro, město na kopcích s historickým centrem, mostem Morandi a blízkostí jónského pobřeží
 2472. Lamezia Terme – významné město provincie Catanzaro, dopravní a lázeňské centrum s historickými čtvrtěmi, termálními prameny a polohou mezi dvěma pobřežími
 2473. Cosenza – hlavní město provincie Cosenza, historické město na soutoku řek s významným starým centrem, hradem a kulturní tradicí
