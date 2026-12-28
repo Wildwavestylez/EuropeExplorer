@@ -70,6 +70,37 @@
       "publication_status": "published"
     },
     {
+      "id": "it-aprilia",
+      "name": "Aprilia",
+      "route": "/places/italy/aprilia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.5908,
+        "lon": 12.6542
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aprilia",
+        "de": "Aprilia",
+        "en": "Aprilia",
+        "es": "Aprilia",
+        "fr": "Aprilia",
+        "it": "Aprilia",
+        "nl": "Aprilia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-castel-gandolfo",
       "name": "Castel Gandolfo",
       "route": "/places/italy/castel-gandolfo",
