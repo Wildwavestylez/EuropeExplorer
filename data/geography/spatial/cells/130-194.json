@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-giugliano-in-campania",
+      "name": "Giugliano in Campania",
+      "route": "/places/italy/giugliano-in-campania",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.9285,
+        "lon": 14.202
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Giugliano in Campania",
+        "de": "Giugliano in Campania",
+        "en": "Giugliano in Campania",
+        "es": "Giugliano in Campania",
+        "fr": "Giugliano in Campania",
+        "it": "Giugliano in Campania",
+        "nl": "Giugliano in Campania"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-napoli",
       "name": "Napoli",
       "route": "/places/italy/napoli",
