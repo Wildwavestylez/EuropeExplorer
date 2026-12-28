@@ -2436,7 +2436,7 @@ První společně potvrzené destinace v pořadí výroby:
 2420. Cassino – významné město provincie Frosinone, známé opatstvím Montecassino, historickým dědictvím a polohou na jihu regionu — HOTOVO
 2421. Latina – hlavní město provincie Latina, moderní město v oblasti Agro Pontino s architekturou 20. století a blízkostí pobřeží — HOTOVO
 2422. Aprilia — HOTOVO
-2423. Rieti – hlavní město provincie Rieti, historické město v údolí řeky Velino obklopené Apeninami a známé jako geografické srdce Itálie
+2423. Rieti — HOTOVO
 2424. Fara in Sabina – významné město provincie Rieti, historické centrum v Sabinských kopcích s panoramaty a kulturním dědictvím
 2425. Viterbo – hlavní město provincie Viterbo, středověké město s papežským palácem, hradbami, termálními prameny a historickou čtvrtí San Pellegrino
 2426. Tarquinia – významné historické město provincie Viterbo, proslulé etruskými nekropolemi UNESCO, archeologickým muzeem a starým městem
