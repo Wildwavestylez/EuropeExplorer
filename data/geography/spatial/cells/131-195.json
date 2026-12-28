@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-foggia",
+      "name": "Foggia",
+      "route": "/places/italy/foggia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.4622,
+        "lon": 15.5446
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Foggia",
+        "de": "Foggia",
+        "en": "Foggia",
+        "es": "Foggia",
+        "fr": "Foggia",
+        "it": "Foggia",
+        "nl": "Foggia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
