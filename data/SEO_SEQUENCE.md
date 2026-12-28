@@ -2437,7 +2437,7 @@ První společně potvrzené destinace v pořadí výroby:
 2421. Latina – hlavní město provincie Latina, moderní město v oblasti Agro Pontino s architekturou 20. století a blízkostí pobřeží — HOTOVO
 2422. Aprilia — HOTOVO
 2423. Rieti — HOTOVO
-2424. Fara in Sabina – významné město provincie Rieti, historické centrum v Sabinských kopcích s panoramaty a kulturním dědictvím
+2424. Fara in Sabina — HOTOVO
 2425. Viterbo – hlavní město provincie Viterbo, středověké město s papežským palácem, hradbami, termálními prameny a historickou čtvrtí San Pellegrino
 2426. Tarquinia – významné historické město provincie Viterbo, proslulé etruskými nekropolemi UNESCO, archeologickým muzeem a starým městem
 2427. Abruzzo – regionální přehled středoitalského regionu Abruzzo, horské krajiny Apenin a Gran Sasso, národních parků, historických měst a jadranského pobřeží
