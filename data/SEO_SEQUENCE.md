@@ -2483,10 +2483,10 @@ První společně potvrzené destinace v pořadí výroby:
 2465. Basilicata – regionální přehled jižní Itálie, hornaté oblasti mezi Apeninami a Jónským mořem s historickými městy, skalními vesnicemi, archeologickým dědictvím a přírodními parky — HOTOVO
 2466. Potenza – hlavní město regionu Basilicata a provincie Potenza, horské město s historickým centrem, katedrálou a panoramaty Apenin — HOTOVO
 2467. Melfi – významné město provincie Potenza, historické centrum s normanským hradem, katedrálou a archeologickým dědictvím oblasti Vulture — HOTOVO
-2468. Matera – hlavní město provincie Matera, světově proslulé skalní čtvrti Sassi UNESCO, jeskynní obydlí, kostely a dramatická krajina
-2469. Policoro – významné město provincie Matera, jónské pobřežní centrum s archeologickým dědictvím antického Herakleia, plážemi a přírodními rezervacemi
+2468. Matera – hlavní město provincie Matera, světově proslulé skalní čtvrti Sassi UNESCO, jeskynní obydlí, kostely a dramatická krajina — HOTOVO
+2469. Policoro – významné město provincie Matera, jónské pobřežní centrum s archeologickým dědictvím antického Herakleia, plážemi a přírodními rezervacemi — HOTOVO
 
-2470. Calabria (Kalábrie) – regionální přehled jižní Itálie mezi Tyrhénským a Jónským mořem, s pobřežím Costa degli Dei, Tropeou a Scillou, bronzy z Riace, dědictvím Magna Graecia, horskými oblastmi Sila, Pollino a Aspromonte a národními parky
+2470. Calabria (Kalábrie) – regionální přehled jižní Itálie mezi Tyrhénským a Jónským mořem, s pobřežím Costa degli Dei, Tropeou a Scillou, bronzy z Riace, dědictvím Magna Graecia, horskými oblastmi Sila, Pollino a Aspromonte a národními parky — HOTOVO
 2471. Catanzaro – hlavní město regionu Calabria a provincie Catanzaro, město na kopcích s historickým centrem, mostem Morandi a blízkostí jónského pobřeží
 2472. Lamezia Terme – významné město provincie Catanzaro, dopravní a lázeňské centrum s historickými čtvrtěmi, termálními prameny a polohou mezi dvěma pobřežími
 2473. Cosenza – hlavní město provincie Cosenza, historické město na soutoku řek s významným starým centrem, hradem a kulturní tradicí
