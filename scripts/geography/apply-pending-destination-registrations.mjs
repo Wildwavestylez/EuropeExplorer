@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..')
 const REGISTRY=path.join(ROOT,'data/geography/registry.json')
 const PENDING=path.join(ROOT,'data/geography/pending-destination-additions')
-const files=fs.existsSync(PENDING)?fs.readdirSync(PENDING).filter(name=>name.endsWith('.json')).sort().slice(0,1):[]
+const targetIds=(process.env.EE_PENDING_DESTINATION_IDS||'').split(',').map(value=>value.trim()).filter(Boolean)\nconst targetFiles=new Set(targetIds.map(id=>'it-'+id.replace(/^it-/,'')+'.json'))\nconst files=fs.existsSync(PENDING)?fs.readdirSync(PENDING).filter(name=>name.endsWith('.json')&&(!targetFiles.size||targetFiles.has(name))).sort():[]
 if(!files.length){
  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids=\n')
  console.log('No pending destination registrations.');process.exit(0)
