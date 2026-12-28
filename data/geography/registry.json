@@ -1,5 +1,5 @@
 {
-  "registry_version": 1797,
+  "registry_version": 1798,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95876,6 +95876,51 @@
         "Nardò, Italy"
       ],
       "editorial_notes": "Samostatná historická městská destinace v provincii Lecce, Salento, Apulie; kořeny v messapské civilizaci. Historické centrum kolem Piazza Salandra: barokní paláce, Sedile, Fontana del Toro, Guglia dell'Immacolata. Katedrála Santa Maria Assunta založená dle místního oficiálního turistického portálu normanským hrabětem Goffredem roku 1080; uchovává fresky a dřevěný krucifix ze 13. století zvaný Cristo Nero. Kostel San Domenico s bohatou carparo fasádou, hrad Acquaviva d'Aragona (vývoj od 15. století), historická botanická zahrada. Území zahrnuje jónské pobřeží a letoviska Santa Maria al Bagno, Santa Caterina, Sant'Isidoro, chráněný park Porto Selvaggio a Palude del Capitano. Reprezentativní mapový bod Piazza Salandra 40.1765,18.0327, zoom 15. Hero photo Nardò piazza Salandra.JPG, Freddyballo, Wikimedia Commons, CC BY-SA 3.0; přímý thumbnail. Zdroje: https://www.visitnardo.it/en/beauty/points-of-interest/old-town ; https://www.visitnardo.it/en/nardo ; https://tour.puglia.it/en/things-to-see/province-of-lecce/municipality/nardo/coastal-destinations/nardo ; https://commons.wikimedia.org/wiki/File:Nard%C3%B2_piazza_Salandra.JPG. SEO_SEQUENCE.md položka 2462."
+    },
+    {
+      "id": "it-taranto",
+      "name": "Taranto",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/taranto",
+      "source_file": "seo-pages/places/italy/taranto.js",
+      "coordinates": {
+        "lat": 40.4765,
+        "lon": 17.2297
+      },
+      "parent_id": "it-puglia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Taranto",
+        "de": "Taranto",
+        "en": "Taranto",
+        "es": "Taranto",
+        "fr": "Taranto",
+        "it": "Taranto",
+        "nl": "Taranto"
+      },
+      "aliases": [
+        "Taranto",
+        "Tarent",
+        "Taranto, Apulia",
+        "Taranto, Puglia",
+        "Taranto, Italy"
+      ],
+      "editorial_notes": "Významná historická městská destinace na jónském pobřeží Apulie, přezdívaná město dvou moří díky Mar Grande a Mar Piccolo. Antické Taras bylo důležitou řeckou kolonií Magna Graecia. Staré město Città Vecchia na ostrově mezi zálivy uchovává uličky, paláce, kostely a byzantské urbanistické vrstvy. Klíčové památky: Castello Aragonese (aragonský hrad u kanálu), Ponte Girevole, katedrála San Cataldo, antické sloupy a Národní archeologické muzeum MArTA. Taranto je také námořní, průmyslové a rybářské centrum. Reprezentativní mapový bod 40.4765,17.2297, zoom 14. Hero foto Taranto Aragonese Castle 12-10-2015.jpg, Jeanne Griffin, Wikimedia Commons, CC BY-SA 4.0, přímý thumbnail. Zdroje: https://museotaranto.cultura.gov.it/en/what-to-see-in-taranto/ ; https://commons.wikimedia.org/wiki/File:Taranto_Aragonese_Castle_12-10-2015.jpg. SEO_SEQUENCE.md položka 2463."
     }
   ],
   "version": 1751
