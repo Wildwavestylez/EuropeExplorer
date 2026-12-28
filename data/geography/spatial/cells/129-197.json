@@ -1,0 +1,42 @@
+{
+  "cell_id": "129-197",
+  "bounds": {
+    "minLat": 39,
+    "maxLat": 40,
+    "minLon": 17,
+    "maxLon": 18
+  },
+  "destinations": [
+    {
+      "id": "it-it-crotone",
+      "name": "Crotone",
+      "localized_names": {
+        "cs": "Crotone",
+        "de": "Crotone",
+        "en": "Crotone",
+        "es": "Crotone",
+        "fr": "Crotone",
+        "it": "Crotone",
+        "nl": "Crotone"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 39.0808,
+        "lon": 17.1275
+      },
+      "route": "/places/italy/it-crotone",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
