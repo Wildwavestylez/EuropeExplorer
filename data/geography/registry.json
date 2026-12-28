@@ -1,5 +1,5 @@
 {
-  "registry_version": 1804,
+  "registry_version": 1805,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -96187,6 +96187,53 @@
         "Bosco Pantano di Policoro"
       ],
       "editorial_notes": "Sedmijazyčná městská SEO landing page, jónské pobřežní centrum provincie Matera. Antické Herakleia, archeologický park Siris–Herakleia, Museo Archeologico Nazionale della Siritide, pláže a promenáda, přírodní rezervace Bosco Pantano di Policoro a WWF oáza. Center 40.212,16.675 zoom 14. Photo Policoro Oasi WWF (10).jpg, Ragioidmen, Wikimedia Commons, CC BY-SA 3.0. SEO_SEQUENCE.md položka 2469."
+    },
+    {
+      "id": "it-calabria",
+      "name": "Calabria",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/calabria",
+      "source_file": "seo-pages/places/italy/calabria.js",
+      "coordinates": {
+        "lat": 38.9,
+        "lon": 16.5
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kalábrie",
+        "de": "Kalabrien",
+        "en": "Calabria",
+        "es": "Calabria",
+        "fr": "Calabre",
+        "it": "Calabria",
+        "nl": "Calabrië"
+      },
+      "aliases": [
+        "Calabria",
+        "Calabrian region",
+        "Calabrien",
+        "Kalábrie",
+        "Calabrië",
+        "Calabre",
+        "Calabria Italy"
+      ],
+      "editorial_notes": "Sedmijazyčná regionální SEO landing page; Calabria is region, not city. Southern tip of mainland Italy between Tyrrhenian and Ionian seas; varied beaches, cliffs, Tropea, Scilla, Reggio Calabria, Riace Bronzes, Magna Graecia, Sila, Pollino, Aspromonte, lakes, national parks and mountain trails. Regional center 38.9,16.5 zoom 7. Photo Ciminà.jpg, Nicoletta Ielasi, Wikimedia Commons, CC BY-SA 4.0; countryside of Ciminà in Aspromonte National Park. SEO_SEQUENCE.md item 2470."
     }
   ],
   "version": 1751
