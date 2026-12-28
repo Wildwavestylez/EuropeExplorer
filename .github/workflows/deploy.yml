@@ -152,8 +152,8 @@ jobs:
           ) {
             spatial.source_registry_version = registry.registry_version
             sourceIndex.source_registry_version = registry.registry_version
-            fs.writeFileSync('data/geography/spatial/manifest.json', JSON.stringify(spatial, null, 2) + '\\n')
-            fs.writeFileSync('data/geography/spatial/source-index/manifest.json', JSON.stringify(sourceIndex, null, 2) + '\\n')
+            fs.writeFileSync('data/geography/spatial/manifest.json', JSON.stringify(spatial, null, 2) + '\n')
+            fs.writeFileSync('data/geography/spatial/source-index/manifest.json', JSON.stringify(sourceIndex, null, 2) + '\n')
             console.log('Registry changed without adding eligible destinations; advanced spatial/source-index manifest versions only. No relation rebuild.')
             setIncremental('true')
             process.exit(0)
