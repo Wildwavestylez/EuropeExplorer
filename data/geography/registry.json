@@ -1,5 +1,5 @@
 {
-  "registry_version": 1760,
+  "registry_version": 1761,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -93837,6 +93837,80 @@
         "https://www.visitlazio.com/en/viterbo/",
         "https://www.italia.it/en/lazio/viterbo"
       ]
+    },
+    {
+      "id": "it-tarquinia",
+      "name": "Tarquinia",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/tarquinia",
+      "source_file": "seo-pages/places/italy/tarquinia.js",
+      "coordinates": {
+        "lat": 42.2542,
+        "lon": 11.7569
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tarquinia",
+        "de": "Tarquinia",
+        "en": "Tarquinia",
+        "es": "Tarquinia",
+        "fr": "Tarquinia",
+        "it": "Tarquinia",
+        "nl": "Tarquinia"
+      },
+      "aliases": [
+        "Tarquinia",
+        "Corneto",
+        "Tarquinia Lazio",
+        "Tarquinia Viterbo",
+        "Tarquinia Italy"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarquinia%20Necropolis.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Monterozzi_necropolis",
+        "author": "Wikimedia Commons contributors",
+        "license": "Check individual file license on Commons category",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Monterozzi_necropolis",
+        "width": 1600,
+        "height": 1000
+      },
+      "created_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "version": 1,
+      "description": "Seven-language destination page for Tarquinia, Lazio, with Etruscan Monterozzi necropolis, UNESCO heritage, National Archaeological Museum in Palazzo Vitelleschi, medieval Corneto old town and nearby Tyrrhenian coast.",
+      "sources": [
+        "https://whc.unesco.org/en/list/1158/",
+        "https://whc.unesco.org/en/list/1158/",
+        "https://www.comune.tarquinia.vt.it/",
+        "https://www.museotarquinia.beniculturali.it/",
+        "https://www.turismotarquinia.it/"
+      ],
+      "official_sources": [
+        "https://whc.unesco.org/en/list/1158/",
+        "https://www.comune.tarquinia.vt.it/",
+        "https://www.museotarquinia.beniculturali.it/"
+      ],
+      "editorial_notes": "Tarquinia is a major Etruscan heritage town in the Province of Viterbo, northern Lazio. Monterozzi necropolis contains extensive painted tombs and is UNESCO World Heritage with Cerveteri as Etruscan Necropolises of Cerveteri and Tarquinia. Key editorial features: Tomb of the Leopards, Tomb of Hunting and Fishing, Tomb of the Augurs; National Archaeological Museum in Palazzo Vitelleschi with sarcophagi, ceramics, bronzes and winged terracotta horses; medieval Corneto/Tarquinia historic centre with lanes, churches and towers; Maremma countryside and Lido di Tarquinia coastal outing. City centre map point 42.2542, 11.7569, zoom 14. Hero image source currently links Commons category for Monterozzi necropolis; confirm the selected image's individual author/license before public publication.",
+      "editorial_summary": "Etruscan UNESCO necropolis, painted tombs, archaeological museum, medieval town and Tyrrhenian coast.",
+      "source_notes": "Page implemented in all seven required locales cs/de/en/es/fr/it/nl with one H1 and one editorial H2 per localized view. Verify image asset metadata/individual Commons license before publication.",
+      "created_from": "SEO_SEQUENCE.md item 2426; seven-language historical city landing page",
+      "created_by": "ChatGPT via GitHub connector"
     }
   ],
   "version": 1751

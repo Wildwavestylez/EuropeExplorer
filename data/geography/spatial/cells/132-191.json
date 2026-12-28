@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-tarquinia",
+      "name": "Tarquinia",
+      "route": "/places/italy/tarquinia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.2542,
+        "lon": 11.7569
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tarquinia",
+        "de": "Tarquinia",
+        "en": "Tarquinia",
+        "es": "Tarquinia",
+        "fr": "Tarquinia",
+        "it": "Tarquinia",
+        "nl": "Tarquinia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
