@@ -2455,7 +2455,7 @@ První společně potvrzené destinace v pořadí výroby:
 2439. Isernia – hlavní město provincie Isernia, historické město v údolí řeky Sordo s archeologickým dědictvím a blízkostí národních parků — HOTOVO
 2440. Venafro — HOTOVO
 2441. Campania — HOTOVO
-2442. Napoli – hlavní město metropolitní oblasti Napoli a regionu Campania, živá historická metropole s UNESCO centrem, archeologií, Vesuvem a neapolskou gastronomií
+2442. Napoli – hlavní město metropolitní oblasti Napoli a regionu Campania, živá historická metropole s UNESCO centrem, archeologií, Vesuvem a neapolskou gastronomií — HOTOVO
 2443. Giugliano in Campania – druhé nejlidnatější město metropolitní oblasti Napoli, rozsáhlé městské centrum severozápadně od Neapole poblíž pobřeží a archeologických lokalit
 2444. Salerno – hlavní město provincie Salerno, historické přístavní město s dómem, promenádou a branou k Amalfitánskému pobřeží a Cilentu
 2445. Battipaglia – druhé největší město provincie Salerno, významné dopravní a zemědělské centrum v nížině Sele
