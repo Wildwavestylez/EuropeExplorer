@@ -2453,7 +2453,7 @@ První společně potvrzené destinace v pořadí výroby:
 2437. Campobasso – hlavní město regionu Molise a provincie Campobasso, historické město na kopci s hradem Monforte, starým centrem a panoramaty Apenin — HOTOVO
 2438. Termoli – druhé největší město provincie Campobasso, jadranské přístavní a letoviskové město s opevněným starým městem, hradem a plážemi — HOTOVO
 2439. Isernia – hlavní město provincie Isernia, historické město v údolí řeky Sordo s archeologickým dědictvím a blízkostí národních parků — HOTOVO
-2440. Venafro – druhé největší město provincie Isernia, historické centrum na úpatí hor s římskými památkami, hradem Pandone a olivovou tradicí
+2440. Venafro — HOTOVO
 2441. Campania – regionální přehled jižní Itálie, Neapolského zálivu, Amalfitánského pobřeží, Vesuvu, historických měst, ostrovů a krajiny Apenin
 2442. Napoli – hlavní město metropolitní oblasti Napoli a regionu Campania, živá historická metropole s UNESCO centrem, archeologií, Vesuvem a neapolskou gastronomií
 2443. Giugliano in Campania – druhé nejlidnatější město metropolitní oblasti Napoli, rozsáhlé městské centrum severozápadně od Neapole poblíž pobřeží a archeologických lokalit
