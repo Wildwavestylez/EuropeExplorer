@@ -1,7 +1,7 @@
 {
-  "registry_version": 1749,
+  "registry_version": 1750,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "supported_languages": [
     "cs",
     "de",
@@ -93215,6 +93215,66 @@
         "https://commons.wikimedia.org/wiki/File:Perugia,_2009_-_Fontana_Maggiore.jpg"
       ],
       "editorial_notes": "Perugia is Umbria's regional capital and a distinct city landing page, not the regional guide. Stable ID it-perugia, route /places/italy/perugia, country IT, type city, tier_1, center 43.1121,12.3888 zoom 16, parent it-umbria. Content in seven SSR locales includes Etruscan walls and gates, Piazza IV Novembre, Palazzo dei Priori, San Lorenzo Cathedral, Fontana Maggiore sculpted by Nicola and Giovanni Pisano in the 13th century, layers of Roman/medieval urban history, University of Perugia founded 1308, art, festivals and chocolate. Exactly one H1 destination name and one subsequent editorial H2 per locale; breadcrumb country and real Umbria region page, map deep link, City JSON-LD, one mobile-first CTA and responsive landmark image credited Daniele Costantini CC BY-SA 4.0."
+    },
+    {
+      "id": "it-foligno",
+      "name": "Foligno",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/foligno",
+      "source_file": "seo-pages/places/italy/foligno.js",
+      "coordinates": {
+        "lat": 42.9562,
+        "lon": 12.7034
+      },
+      "parent_id": "it-umbria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Foligno",
+        "de": "Foligno",
+        "en": "Foligno",
+        "es": "Foligno",
+        "fr": "Foligno",
+        "it": "Foligno",
+        "nl": "Foligno"
+      },
+      "aliases": [
+        "Foligno",
+        "Foligno Italy",
+        "Foligno Umbria",
+        "Foligno historic centre",
+        "Foligno province",
+        "Foligno Topino valley"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Piazza_della_Repubblica,_Foligno,_Province_of_Perugia,_Umbria,_Italy_-_panoramio.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Piazza della Repubblica, Foligno, Province of Perugia, Umbria, Italy - panoramio.jpg",
+        "author": "trolvag",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sources": [
+        "https://comune.foligno.pg.it/vivere-il-comune/luoghi/piazza-della-repubblica/",
+        "https://comune.foligno.pg.it/vivere-il-comune/luoghi/palazzo-trinci-museo-della-citta/",
+        "https://comune.foligno.pg.it/wp-content/uploads/2025/09/01_EN_FOLIGNO-INSIDE.pdf",
+        "https://comune.foligno.pg.it/wp-content/uploads/2025/09/03_EN_MUSEUM.pdf",
+        "https://commons.wikimedia.org/wiki/File:Piazza della Repubblica, Foligno, Province of Perugia, Umbria, Italy - panoramio.jpg"
+      ],
+      "editorial_notes": "Foligno is a distinct city landing page in Umbria, not the regional guide. Stable ID it-foligno, route /places/italy/foligno, country IT, type city, tier_2, center 42.9562,12.7034 zoom 16, parent it-umbria. Seven-language SSR page cs/de/en/es/fr/it/nl introduces Piazza della Repubblica, San Feliciano Cathedral, Palazzo Trinci (Trinci family ruled 1305–1439; city museum and frescoed halls), Palazzo Orfini and first movable-type edition of Dante’s Divine Comedy in 1472, local tradition of Saint Francis renouncing possessions here in 1206, and the Topino valley setting. Exactly one destination H1 and one editorial H2 per locale; localized metadata, Umbria breadcrumb, map deep link, City JSON-LD, one primary map CTA, responsive hero image with Wikimedia Commons attribution CC BY-SA 3.0."
     }
   ],
   "version": 1589

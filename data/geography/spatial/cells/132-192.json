@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-foligno",
+      "name": "Foligno",
+      "route": "/places/italy/foligno",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.9562,
+        "lon": 12.7034
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Foligno",
+        "de": "Foligno",
+        "en": "Foligno",
+        "es": "Foligno",
+        "fr": "Foligno",
+        "it": "Foligno",
+        "nl": "Foligno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
