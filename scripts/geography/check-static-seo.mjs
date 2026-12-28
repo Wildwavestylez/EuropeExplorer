@@ -103,7 +103,7 @@ for (const cell of mapManifest.cells || []) {
   if (!fs.existsSync(cellPath)) throw new Error('SEO map cell missing: ' + cell.file)
   for (const item of JSON.parse(fs.readFileSync(cellPath, 'utf8')).destinations || []) mapIds.add(item.id)
 }
-const publicIds = registry.destinations.filter(item => item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status)).map(item => item.id)
+const publicIds = registry.destinations.filter(item => item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status) && item.type !== 'region').map(item => item.id)
 for (const id of publicIds) if (!mapIds.has(id)) throw new Error('Active destination missing from SEO map export: ' + id)
 if (mapIds.size !== publicIds.length) throw new Error('SEO map export contains unregistered or duplicate active destination records: map=' + mapIds.size + ' registry=' + publicIds.length)
 
