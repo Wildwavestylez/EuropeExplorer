@@ -1,0 +1,64 @@
+{
+  "id": "it-isernia",
+  "name": "Isernia",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/isernia",
+  "source_file": "seo-pages/places/italy/isernia.js",
+  "coordinates": {
+    "lat": 41.596,
+    "lon": 14.233
+  },
+  "parent_id": "it-molise",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Isernia",
+    "de": "Isernia",
+    "en": "Isernia",
+    "es": "Isernia",
+    "fr": "Isernia",
+    "it": "Isernia",
+    "nl": "Isernia"
+  },
+  "aliases": [
+    "Isernia",
+    "Isernia Molise",
+    "Isernia Italy",
+    "Aesernia"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fontana%20Fraterna%20%28Isernia%29.JPG?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Fontana_Fraterna",
+    "author": "Wikimedia Commons contributors",
+    "license": "See individual file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Fontana_Fraterna",
+    "width": 3648,
+    "height": 2736
+  },
+  "sources": [
+    "https://comune.isernia.it/vivere-il-comune/luoghi/fontana-fraterna/",
+    "https://comune.isernia.it/vivere-il-comune/luoghi/complesso-di-santa-maria-delle-monache/",
+    "https://www.visitmolise.eu/en/scheda-localita/-/d/dms/1489394/isernia",
+    "https://www.prolocoisernia.com/cosa-visitare",
+    "https://commons.wikimedia.org/wiki/Category:Fontana_Fraterna"
+  ],
+  "official_sources": [
+    "https://comune.isernia.it/",
+    "https://www.visitmolise.eu/en/scheda-localita/-/d/dms/1489394/isernia"
+  ],
+  "editorial_notes": "Seven-language Isernia city destination in Molise. Stable ID it-isernia, route /places/italy/isernia, country IT, type city tier_2, map center 41.5960,14.2330 zoom 15, parent region it-molise, global discovery. Story highlights Isernia as provincial capital; early human presence and Paleolithic Isernia La Pineta with National Paleolithic Museum; Cathedral of Saint Peter built over an ancient Italic temple; former monastery Santa Maria delle Monache and archaeological collections; emblematic Fontana Fraterna six-spout stone loggia fountain assembled from historic fragments; city history including 1943 bombing and inland Molise as a base for Samnite sites, mountain villages and protected landscapes. Seven localized SSR versions cs,de,en,es,fr,it,nl with one destination H1 and one principal editorial H2 per locale, localized SEO title/description, canonical/hreflang, City and BreadcrumbList JSON-LD, map deep link, mobile-first CTA and destination discovery. Photo of Fontana Fraterna via Wikimedia Commons category; check individual file page for author and license before definitive attribution. Sources Comune di Isernia, Visit Molise, Pro Loco Isernia and Commons."
+}
