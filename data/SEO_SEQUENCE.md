@@ -2464,7 +2464,7 @@ První společně potvrzené destinace v pořadí výroby:
 2448. Avellino – hlavní město provincie Avellino, město v Irpinských kopcích s historickým centrem, kulturními památkami a vinařským zázemím — HOTOVO
 2449. Ariano Irpino – druhé významné město provincie Avellino, historické město na kopcích s normanským hradem, katedrálou a panoramaty Apenin — HOTOVO
 2450. Benevento – hlavní město provincie Benevento, historické město s římským Trajánovým obloukem, divadlem, lombardským dědictvím a kostelem Santa Sofia UNESCO — HOTOVO
-2451. Montesarchio – významné město provincie Benevento, historické centrum v údolí Caudina s věží a hradem na kopci a výhledy na Apeniny
+2451. Montesarchio – významné město provincie Benevento, historické centrum v údolí Caudina s věží a hradem na kopci a výhledy na Apeniny — HOTOVO
 
 2452. Puglia (Apulien) – regionální přehled jihovýchodní Itálie, oblasti Salenta, jadranského a Jónského pobřeží, olivových hájů, trulli, historických měst a středomořské kultury
 2453. Bari – hlavní město regionu Puglia a metropolitní oblasti Bari, významné jadranské přístavní město se starým městem, bazilikou sv. Mikuláše a pobřežní promenádou
