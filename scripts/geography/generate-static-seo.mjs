@@ -68,7 +68,7 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
   if (changedFiles.includes('data/geography/registry.json')) {
     try {
       const previousRegistry = JSON.parse(execFileSync('git', ['show', process.env.EE_BASE_SHA + ':data/geography/registry.json'], {
-        cwd: ROOT, encoding: 'utf8'
+        cwd: ROOT, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024
       }))
       const previousById = new Map(previousRegistry.destinations.map(destination => [destination.id, destination]))
       for (const destination of registry.destinations) {
