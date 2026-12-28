@@ -1,5 +1,5 @@
 {
-  "registry_version": 1770,
+  "registry_version": 1771,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94382,6 +94382,67 @@
       "aliases": [
         "Anxanum"
       ]
+    },
+    {
+      "id": "it-molise",
+      "name": "Molise",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/molise",
+      "source_file": "seo-pages/places/italy/molise.js",
+      "coordinates": {
+        "lat": 41.7,
+        "lon": 14.6
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Molise",
+        "de": "Molise",
+        "en": "Molise",
+        "es": "Molise",
+        "fr": "Molise",
+        "it": "Molise",
+        "nl": "Molise"
+      },
+      "aliases": [
+        "Molise",
+        "Molise region",
+        "Regione Molise",
+        "Molise Italy"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Morgia-Quadra-Frosolone-Molise-Rock-Road.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Morgia-Quadra-Frosolone-Molise-Rock-Road.jpg",
+        "author": "Accolturato",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5312,
+        "height": 2988
+      },
+      "sources": [
+        "https://www.regione.molise.it/",
+        "https://www.italia.it/en/molise",
+        "https://www.italia.it/en/molise/guide-history-facts",
+        "https://www.italia.it/en/molise/things-to-do/landscapes-of-molise",
+        "https://www.visitmolise.eu/en/entroterra",
+        "https://commons.wikimedia.org/wiki/File:Morgia-Quadra-Frosolone-Molise-Rock-Road.jpg"
+      ],
+      "editorial_notes": "Regional overview for Molise in central-southern Italy, not a city page. Stable ID it-molise, route /places/italy/molise, country IT, type region, tier_1, representative map center 41.7,14.6 zoom 7, no parent, global discovery. Covers Campobasso and Monforte Castle, Isernia and Fontana Fraterna, Palaeolithic Isernia La Pineta, Termoli old town/Swabian castle/cathedral/Adriatic beaches, Samnite sanctuary at Pietrabbondante, Roman Sepino/Altilia, Agnone Marinelli bell foundry, Matese and Mainarde mountains, San Vincenzo al Volturno Abbey, Lake Castel San Vincenzo, transhumance tratturi and local pastoral traditions. Seven-language SSR regional overview cs/de/en/es/fr/it/nl with AdministrativeArea schema, Italy breadcrumb, one canonical H1 and one editorial H2 per language, localized SEO, map deep link, mobile-first CTA, credited Wikimedia Commons photo by Accolturato CC BY-SA 4.0. Sources Regione Molise, Italia.it, Visit Molise and Commons."
     }
   ],
   "version": 1751
