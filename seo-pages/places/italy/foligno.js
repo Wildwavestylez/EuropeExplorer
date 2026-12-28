@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
 
 const SITE="https://europe-explorer.org",SLUG="/places/italy/foligno",ID="it-foligno",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"42.9562",lon:"12.7034",zoom:"16"};
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Piazza_della_Repubblica,_Foligno,_Province_of_Perugia,_Umbria,_Italy_-_panoramio.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Piazza della Repubblica, Foligno, Province of Perugia, Umbria, Italy - panoramio.jpg","author":"trolvag","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","width":3072,"height":2048};
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Piazza_della_Repubblica,_Foligno,_Province_of_Perugia,_Umbria,_Italy_-_panoramio.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Piazza_della_Repubblica,_Foligno,_Province_of_Perugia,_Umbria,_Italy_-_panoramio.jpg","author":"trolvag","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","width":3072,"height":2048};
 const N={cs:"Foligno",de:"Foligno",en:"Foligno",es:"Foligno",fr:"Foligno",it:"Foligno",nl:"Foligno"};
 const COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"};
 const REGION={cs:"Umbrie",de:"Umbrien",en:"Umbria",es:"Umbría",fr:"Ombrie",it:"Umbria",nl:"Umbrië"};
