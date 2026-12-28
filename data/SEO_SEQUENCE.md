@@ -2460,7 +2460,7 @@ První společně potvrzené destinace v pořadí výroby:
 2444. Salerno – hlavní město provincie Salerno, historické přístavní město s dómem, promenádou a branou k Amalfitánskému pobřeží a Cilentu — HOTOVO
 2445. Battipaglia – druhé největší město provincie Salerno, významné dopravní a zemědělské centrum v nížině Sele — HOTOVO
 2446. Caserta – hlavní město provincie Caserta, známé královským palácem UNESCO, rozlehlými zahradami a historickým centrem — HOTOVO
-2447. Aversa – druhé největší město provincie Caserta, historické centrum severně od Neapole s normanským dědictvím a významnou městskou tradicí
+2447. Aversa – druhé největší město provincie Caserta, historické centrum severně od Neapole s normanským dědictvím a významnou městskou tradicí — HOTOVO
 2448. Avellino – hlavní město provincie Avellino, město v Irpinských kopcích s historickým centrem, kulturními památkami a vinařským zázemím
 2449. Ariano Irpino – druhé významné město provincie Avellino, historické město na kopcích s normanským hradem, katedrálou a panoramaty Apenin
 2450. Benevento – hlavní město provincie Benevento, historické město s římským Trajánovým obloukem, divadlem, lombardským dědictvím a kostelem Santa Sofia UNESCO
