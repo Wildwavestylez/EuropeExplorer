@@ -1,5 +1,5 @@
 {
-  "registry_version": 1787,
+  "registry_version": 1788,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95331,6 +95331,64 @@
       ],
       "editorial_notes": "Regional overview of Puglia in southeastern Italy, not a city page. Covers Gargano, Bari and Bari Vecchia, Basilica of Saint Nicholas, Polignano a Mare, Monopoli, Alberobello trulli UNESCO, Ostuni, Lecce/Salento, Otranto and Gallipoli, olive groves, Adriatic and Ionian coasts. Representative center 40.8,17.2 zoom 7. Seven-language SSR cs/de/en/es/fr/it/nl, localized SEO, one H1, one editorial H2, map CTA and credited hero photo. Photo Alberobello_trulli.JPG by Pizzaemandolino, CC0 1.0. Sequence entry 2452 in data/SEO_SEQUENCE.md.",
       "sequence": 2452
+    },
+    {
+      "id": "it-bari",
+      "name": "Bari",
+      "country_code": "IT",
+      "region": "Puglia",
+      "route": "/places/italy/bari",
+      "source_file": "seo-pages/places/italy/bari.js",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "coordinates": {
+        "lat": 41.1255,
+        "lon": 16.8674
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "type": "city",
+      "sequence": 2453,
+      "significance_tier": "tier_1",
+      "parent_id": null,
+      "discovery_scope": "global",
+      "localized_names": {
+        "cs": "Bari",
+        "de": "Bari",
+        "en": "Bari",
+        "es": "Bari",
+        "fr": "Bari",
+        "it": "Bari",
+        "nl": "Bari"
+      },
+      "aliases": [
+        "Bari",
+        "Bari Vecchia",
+        "Bari, Puglia",
+        "Bari, Italy"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_di_San_Nicola_-_Bari.jpeg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Nicola_-_Bari.jpeg",
+        "author": "Nicpar90",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 2816,
+        "height": 3605
+      },
+      "sources": [
+        "https://www.comune.bari.it/",
+        "https://www.italia.it/en/puglia/bari",
+        "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Nicola_-_Bari.jpeg"
+      ],
+      "editorial_notes": "Bari, capital of Puglia and major Adriatic port city. Historical Bari Vecchia, Basilica of Saint Nicholas (11th-century Romanesque, pilgrimage site), San Sabino Cathedral, Norman-Swabian castle, Lungomare waterfront, orecchiette and focaccia barese. Coordinates 41.1255,16.8674, zoom 14. Seven-language SSR page cs/de/en/es/fr/it/nl with one H1, one editorial H2, map CTA and hero image. Photo Basilica di San Nicola - Bari.jpeg by Nicpar90, CC BY-SA 4.0."
     }
   ],
   "version": 1751
