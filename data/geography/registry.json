@@ -1,5 +1,5 @@
 {
-  "registry_version": 1785,
+  "registry_version": 1786,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95243,6 +95243,32 @@
       "publication_status": "source_implemented",
       "type": "city",
       "sequence": 2450,
+      "country_code": "IT"
+    },
+    {
+      "id": "it-montesarchio",
+      "name": "Montesarchio",
+      "country": "IT",
+      "region": "Campania",
+      "route": "/places/italy/montesarchio",
+      "source_file": "seo-pages/places/italy/montesarchio.js",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "coordinates": {
+        "lat": 41.0637,
+        "lon": 14.6418
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "type": "city",
+      "sequence": 2451,
       "country_code": "IT"
     }
   ],
