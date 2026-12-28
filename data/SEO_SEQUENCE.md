@@ -2441,7 +2441,7 @@ První společně potvrzené destinace v pořadí výroby:
 2425. Viterbo – hlavní město provincie Viterbo, středověké město s papežským palácem, hradbami, termálními prameny a historickou čtvrtí San Pellegrino — HOTOVO
 2426. Tarquinia — HOTOVO
 2427. Abruzzo — HOTOVO
-2428. L’Aquila – hlavní město regionu Abruzzo a provincie L’Aquila, historické město v Apeninách s bazilikami, pevností a blízkostí masivu Gran Sasso
+2428. L’Aquila — HOTOVO
 2429. Avezzano – druhé největší město provincie L’Aquila, významné centrum oblasti Marsica u jezera Fucino a podhůří Apenin
 2430. Teramo – hlavní město provincie Teramo, historické město mezi Gran Sasso a Jadranem s římskými památkami a katedrálou
 2431. Giulianova – významné pobřežní město provincie Teramo, přímořské letovisko s historickým centrem, přístavem a dlouhými plážemi
