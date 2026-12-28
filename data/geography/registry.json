@@ -1,5 +1,5 @@
 {
-  "registry_version": 1772,
+  "registry_version": 1773,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94501,6 +94501,71 @@
         "https://commons.wikimedia.org/wiki/Category:Castello_Monforte_(Campobasso)"
       ],
       "editorial_notes": "Seven-language Campobasso city destination in Molise. City page with localized SSR cs/de/en/es/fr/it/nl, one H1 and one principal editorial H2 per locale, canonical and hreflang, City/BreadcrumbList schema, map CTA and discovery content. Highlights Monforte Castle, historic hilltop lanes, Cathedral of the Holy Trinity, San Bartolomeo, Museo Sannitico and Campobasso as a base for Molise mountain interior. Parent region it-molise, route /places/italy/campobasso, coordinates 41.5600,14.6620, global discovery, tier_2. Image credits/source link to Commons category; verify selected file-specific license before production image attribution."
+    },
+    {
+      "id": "it-termoli",
+      "name": "Termoli",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/termoli",
+      "source_file": "seo-pages/places/italy/termoli.js",
+      "coordinates": {
+        "lat": 42.0025,
+        "lon": 14.9966
+      },
+      "parent_id": "it-molise",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Termoli",
+        "de": "Termoli",
+        "en": "Termoli",
+        "es": "Termoli",
+        "fr": "Termoli",
+        "it": "Termoli",
+        "nl": "Termoli"
+      },
+      "aliases": [
+        "Termoli",
+        "Termoli Molise",
+        "Termoli Italy",
+        "Termoli Adriatic coast",
+        "Borgo Vecchio Termoli"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Termoli%20-%20centro%20storico%20e%20castello.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Termoli_-_centro_storico_e_castello.jpg",
+        "author": "Luca Aless",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4608,
+        "height": 3072
+      },
+      "sources": [
+        "https://www.italia.it/en/molise/termoli",
+        "https://www.italia.it/en/molise/termoli/torre-castello",
+        "https://turismo.abruzzo.it/en/termoli/",
+        "https://borghipiubelliditalia.it/en/borgo/borgo-vecchio/",
+        "https://commons.wikimedia.org/wiki/File:Termoli_-_centro_storico_e_castello.jpg"
+      ],
+      "official_sources": [
+        "https://www.italia.it/en/molise/termoli",
+        "https://www.comune.termoli.cb.it/"
+      ],
+      "editorial_notes": "Seven-language Termoli city destination in Molise. Stable ID it-termoli, route /places/italy/termoli, country IT, type city tier_2, map center 42.0025,14.9966 zoom 16, parent region it-molise, global discovery. Story covers the fortified Borgo Vecchio on the rocky Adriatic promontory, A’ Rejecelle alley, Swabian Castle and Frederick II’s coastal defence, Romanesque Cathedral Santa Maria della Purificazione, patron saints San Basso and Saint Timothy, fishing harbour and ferry links to the Tremiti Islands, historic trabucchi, Sant’Antonio and Rio Vivo beaches. Seven localized SSR versions cs/de/en/es/fr/it/nl with one destination H1 and one principal editorial H2 per locale, localized SEO title/description, canonical/hreflang, City and BreadcrumbList JSON-LD, map deep link, mobile-first CTA and destination discovery. Hero photo Termoli historic centre and castle by Luca Aless, Wikimedia Commons CC BY-SA 4.0 with linked author attribution, source and license. Sources Italia.it, Molise tourism, I Borghi più Belli d’Italia and Wikimedia Commons."
     }
   ],
   "version": 1751
