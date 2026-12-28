@@ -1,0 +1,64 @@
+{
+  "id": "it-orvieto",
+  "name": "Orvieto",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/orvieto",
+  "source_file": "seo-pages/places/italy/orvieto.js",
+  "coordinates": {
+    "lat": 42.7186,
+    "lon": 12.1107
+  },
+  "parent_id": "it-umbria",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Orvieto",
+    "de": "Orvieto",
+    "en": "Orvieto",
+    "es": "Orvieto",
+    "fr": "Orvieto",
+    "it": "Orvieto",
+    "nl": "Orvieto"
+  },
+  "aliases": [
+    "Orvieto",
+    "Orvieto Italy",
+    "Orvieto Umbria",
+    "Orvieto historic centre",
+    "Orvieto Cathedral",
+    "Orvieto underground",
+    "Orvieto tufa cliff",
+    "Velzna"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Orvieto_Duomo.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Orvieto_Duomo.jpg",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "width": 4000,
+    "height": 2667
+  },
+  "sources": [
+    "https://www.umbriatourism.it/en/orvieto",
+    "https://www.italia.it/en/umbria/orvieto",
+    "https://www.duomoorvieto.it/",
+    "https://www.orvietoviva.com/en/orvieto-underground/",
+    "https://commons.wikimedia.org/wiki/File:Orvieto_Duomo.jpg"
+  ],
+  "editorial_notes": "Orvieto is a distinct historic city landing page in Umbria. Stable ID it-orvieto, route /places/italy/orvieto, country IT, city tier_2, center 42.7186,12.1107 zoom 16, parent it-umbria, global discovery. Seven-language page cs/de/en/es/fr/it/nl: medieval city perched on volcanic tufa, Etruscan Velzna and necropolis, Cathedral Santa Maria Assunta begun in 1290 with Gothic mosaic and sculpted facade, caves and tunnels of Orvieto Underground, Renaissance Pozzo di San Patrizio with two spiral staircases, Paglia valley and Umbrian vineyards. Exactly one destination H1 and one editorial H2 per locale; localized SEO metadata, Italy/Umbria breadcrumb, City JSON-LD, map deep link, one mobile-first CTA, responsive cathedral hero photo credited Sailko, Wikimedia Commons CC BY 3.0."
+}
