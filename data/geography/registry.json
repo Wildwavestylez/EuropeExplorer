@@ -1,5 +1,5 @@
 {
-  "registry_version": 1775,
+  "registry_version": 1776,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94694,6 +94694,72 @@
         "https://museimolise.cultura.gov.it/en/luoghi/national-archaeological-museum-of-venafro/"
       ],
       "editorial_notes": "Seven-language Venafro city destination in Molise. Stable ID it-venafro, route /places/italy/venafro, country IT, type city tier_2, map center 41.4830,14.0450 zoom 15, parent region it-molise, global discovery. Story covers Venafro as western gateway to Molise at foot of Monte Santa Croce; Samnite settlement and Roman Venafrum with theatre and Verlasce amphitheatre; Pandone Castle, medieval fortress transformed to noble residence and Enrico Pandone’s 1522–1527 life-size horse frescoes, today National Museum; National Archaeological Museum in former Santa Chiara monastery with Roman mosaics/statues and medieval finds; olive groves and celebrated local olive oil. Seven localized SSR versions cs,de,en,es,fr,it,nl with one destination H1 and one principal editorial H2 per locale, localized SEO title/description, canonical/hreflang, City and BreadcrumbList JSON-LD, map deep link, mobile-first CTA and destination discovery. Hero image source institutional Musei Molise page; confirm exact reuse license before definitive image deployment. Sources Direzione regionale Musei nazionali Molise, Antonello, Molise Italia and Viaggio Molise."
+    },
+    {
+      "id": "it-campania",
+      "name": "Campania",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/campania",
+      "source_file": "seo-pages/places/italy/campania.js",
+      "coordinates": {
+        "lat": 40.7,
+        "lon": 14.8
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Campania",
+        "de": "Kampanien",
+        "en": "Campania",
+        "es": "Campania",
+        "fr": "Campanie",
+        "it": "Campania",
+        "nl": "Campania"
+      },
+      "aliases": [
+        "Campania",
+        "Kampanien",
+        "Campanie",
+        "Campania region",
+        "Regione Campania",
+        "Campania Italy"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vesuvius_from_Naples.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Mount_Vesuvius",
+        "author": "Wikimedia Commons contributors",
+        "license": "See individual file page",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Mount_Vesuvius",
+        "width": 1600,
+        "height": 900
+      },
+      "sources": [
+        "https://www.regione.campania.it/",
+        "https://www.italia.it/en/campania",
+        "https://whc.unesco.org/en/list/829/",
+        "https://whc.unesco.org/en/list/842/",
+        "https://www.parks.it/parco.cilento/"
+      ],
+      "official_sources": [
+        "https://www.regione.campania.it/",
+        "https://www.italia.it/en/campania"
+      ],
+      "editorial_notes": "Regional overview of Campania in southern Italy, not a city page. Stable ID it-campania, route /places/italy/campania, type region tier_1, map center 40.7,14.8 zoom 7, no parent, global discovery. Covers Naples and Bay, Vesuvius, Pompeii/Herculaneum/Torre Annunziata UNESCO archaeological sites, Amalfi Coast, Salerno, Cilento and Paestum, Caserta Royal Palace, Apennine interior, Capri/Ischia/Procida. Seven-language SSR cs/de/en/es/fr/it/nl with one H1 and one main editorial H2 per locale, AdministrativeArea and BreadcrumbList JSON-LD, localized SEO, map deep link, mobile-first CTA, credited Wikimedia image source and discovery integration."
     }
   ],
   "version": 1751
