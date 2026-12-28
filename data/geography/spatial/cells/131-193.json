@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-cassino",
+      "name": "Cassino",
+      "route": "/places/italy/cassino",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.4908,
+        "lon": 13.8315
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cassino",
+        "de": "Cassino",
+        "en": "Cassino",
+        "es": "Cassino",
+        "fr": "Cassino",
+        "it": "Cassino",
+        "nl": "Cassino"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-frosinone",
       "name": "Frosinone",
       "route": "/places/italy/frosinone",
