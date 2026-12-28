@@ -1,0 +1,66 @@
+{
+  "id": "it-campania",
+  "name": "Campania",
+  "country_code": "IT",
+  "type": "region",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/campania",
+  "source_file": "seo-pages/places/italy/campania.js",
+  "coordinates": {
+    "lat": 40.7,
+    "lon": 14.8
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Campania",
+    "de": "Kampanien",
+    "en": "Campania",
+    "es": "Campania",
+    "fr": "Campanie",
+    "it": "Campania",
+    "nl": "Campania"
+  },
+  "aliases": [
+    "Campania",
+    "Kampanien",
+    "Campanie",
+    "Campania region",
+    "Regione Campania",
+    "Campania Italy"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vesuvius_from_Naples.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Mount_Vesuvius",
+    "author": "Wikimedia Commons contributors",
+    "license": "See individual file page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Mount_Vesuvius",
+    "width": 1600,
+    "height": 900
+  },
+  "sources": [
+    "https://www.regione.campania.it/",
+    "https://www.italia.it/en/campania",
+    "https://whc.unesco.org/en/list/829/",
+    "https://whc.unesco.org/en/list/842/",
+    "https://www.parks.it/parco.cilento/"
+  ],
+  "official_sources": [
+    "https://www.regione.campania.it/",
+    "https://www.italia.it/en/campania"
+  ],
+  "editorial_notes": "Regional overview of Campania in southern Italy, not a city page. Stable ID it-campania, route /places/italy/campania, type region tier_1, map center 40.7,14.8 zoom 7, no parent, global discovery. Covers Naples and Bay, Vesuvius, Pompeii/Herculaneum/Torre Annunziata UNESCO archaeological sites, Amalfi Coast, Salerno, Cilento and Paestum, Caserta Royal Palace, Apennine interior, Capri/Ischia/Procida. Seven-language SSR cs/de/en/es/fr/it/nl with one H1 and one main editorial H2 per locale, AdministrativeArea and BreadcrumbList JSON-LD, localized SEO, map deep link, mobile-first CTA, credited Wikimedia image source and discovery integration."
+}
