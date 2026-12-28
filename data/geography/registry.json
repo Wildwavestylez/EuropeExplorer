@@ -1,5 +1,5 @@
 {
-  "registry_version": 1771,
+  "registry_version": 1772,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94443,6 +94443,64 @@
         "https://commons.wikimedia.org/wiki/File:Morgia-Quadra-Frosolone-Molise-Rock-Road.jpg"
       ],
       "editorial_notes": "Regional overview for Molise in central-southern Italy, not a city page. Stable ID it-molise, route /places/italy/molise, country IT, type region, tier_1, representative map center 41.7,14.6 zoom 7, no parent, global discovery. Covers Campobasso and Monforte Castle, Isernia and Fontana Fraterna, Palaeolithic Isernia La Pineta, Termoli old town/Swabian castle/cathedral/Adriatic beaches, Samnite sanctuary at Pietrabbondante, Roman Sepino/Altilia, Agnone Marinelli bell foundry, Matese and Mainarde mountains, San Vincenzo al Volturno Abbey, Lake Castel San Vincenzo, transhumance tratturi and local pastoral traditions. Seven-language SSR regional overview cs/de/en/es/fr/it/nl with AdministrativeArea schema, Italy breadcrumb, one canonical H1 and one editorial H2 per language, localized SEO, map deep link, mobile-first CTA, credited Wikimedia Commons photo by Accolturato CC BY-SA 4.0. Sources Regione Molise, Italia.it, Visit Molise and Commons."
+    },
+    {
+      "id": "it-campobasso",
+      "name": "Campobasso",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/campobasso",
+      "source_file": "seo-pages/places/italy/campobasso.js",
+      "coordinates": {
+        "lat": 41.56,
+        "lon": 14.662
+      },
+      "parent_id": "it-molise",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Campobasso",
+        "de": "Campobasso",
+        "en": "Campobasso",
+        "es": "Campobasso",
+        "fr": "Campobasso",
+        "it": "Campobasso",
+        "nl": "Campobasso"
+      },
+      "aliases": [
+        "Campobasso",
+        "Campobasso Italy",
+        "Campobasso Molise"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Campobasso_Castello_Monforte.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Castello_Monforte_(Campobasso)",
+        "author": "Wikimedia Commons contributors",
+        "license": "CC BY-SA / individual files vary",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Castello_Monforte_(Campobasso)",
+        "width": 1200,
+        "height": 800
+      },
+      "sources": [
+        "https://www.comune.campobasso.it/",
+        "https://www.regione.molise.it/",
+        "https://www.italia.it/en/molise",
+        "https://commons.wikimedia.org/wiki/Category:Castello_Monforte_(Campobasso)"
+      ],
+      "editorial_notes": "Seven-language Campobasso city destination in Molise. City page with localized SSR cs/de/en/es/fr/it/nl, one H1 and one principal editorial H2 per locale, canonical and hreflang, City/BreadcrumbList schema, map CTA and discovery content. Highlights Monforte Castle, historic hilltop lanes, Cathedral of the Holy Trinity, San Bartolomeo, Museo Sannitico and Campobasso as a base for Molise mountain interior. Parent region it-molise, route /places/italy/campobasso, coordinates 41.5600,14.6620, global discovery, tier_2. Image credits/source link to Commons category; verify selected file-specific license before production image attribution."
     }
   ],
   "version": 1751

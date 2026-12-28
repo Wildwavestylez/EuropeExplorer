@@ -1,0 +1,42 @@
+{
+  "cell_id": "131-194",
+  "bounds": {
+    "minLat": 41,
+    "maxLat": 42,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "it-campobasso",
+      "name": "Campobasso",
+      "route": "/places/italy/campobasso",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.56,
+        "lon": 14.662
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Campobasso",
+        "de": "Campobasso",
+        "en": "Campobasso",
+        "es": "Campobasso",
+        "fr": "Campobasso",
+        "it": "Campobasso",
+        "nl": "Campobasso"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
