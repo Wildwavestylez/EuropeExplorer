@@ -1,0 +1,69 @@
+{
+  "id": "it-napoli",
+  "name": "Napoli",
+  "country_code": "IT",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/italy/napoli",
+  "source_file": "seo-pages/places/italy/napoli.js",
+  "coordinates": {
+    "lat": 40.8513,
+    "lon": 14.2581
+  },
+  "parent_id": "it-campania",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Napoli",
+    "de": "Neapel",
+    "en": "Naples",
+    "es": "Nápoles",
+    "fr": "Naples",
+    "it": "Napoli",
+    "nl": "Napels"
+  },
+  "aliases": [
+    "Napoli",
+    "Naples",
+    "Neapel",
+    "Nápoles",
+    "Napels",
+    "Napoli Italy",
+    "Naples Campania",
+    "Neapolis"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Spaccanapoli.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Spaccanapoli.jpg",
+    "author": "Jeffmatt",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Spaccanapoli.jpg",
+    "width": 400,
+    "height": 495
+  },
+  "sources": [
+    "https://whc.unesco.org/en/list/726/",
+    "https://www.italia.it/en/campania/naples/things-to-do/naples-historic-centre",
+    "https://patrimoniomondiale.comune.napoli.it/en/naples-world-heritage/",
+    "https://www.visitnaples.eu/en/neapolitanity/things-to-do/5-things-to-do-in-the-historic-centre-of-naples",
+    "https://commons.wikimedia.org/wiki/File:Spaccanapoli.jpg"
+  ],
+  "official_sources": [
+    "https://whc.unesco.org/en/list/726/",
+    "https://www.italia.it/en/campania/naples/things-to-do/naples-historic-centre",
+    "https://patrimoniomondiale.comune.napoli.it/en/naples-world-heritage/"
+  ],
+  "editorial_notes": "Seven-language Napoli city destination, stable ID it-napoli, route /places/italy/napoli, country IT, city tier_1, map center 40.8513,14.2581 zoom 15, parent region it-campania, global discovery. Story covers Greek Neapolis founded around 470 BC, UNESCO historic centre, Greco-Roman urban grid, Spaccanapoli and decumani, San Gennaro Cathedral, Santa Chiara, Castel Nuovo, Piazza del Plebiscito and Royal Palace, harbour, waterfront, Vesuvius and Neapolitan street culture. Seven localized SSR versions cs/de/en/es/fr/it/nl with one H1 and one principal editorial H2 per locale, localized SEO title/description, canonical/hreflang, City and BreadcrumbList JSON-LD, map deep link, mobile-first CTA and automatic destination discovery. Hero image Spaccanapoli by Jeffmatt is listed public domain on Wikimedia Commons. Sources UNESCO World Heritage Centre, Italia.it, Napoli UNESCO heritage portal and Visit Naples.";
+}
