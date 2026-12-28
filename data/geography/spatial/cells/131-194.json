@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-isernia",
+      "name": "Isernia",
+      "route": "/places/italy/isernia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.596,
+        "lon": 14.233
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Isernia",
+        "de": "Isernia",
+        "en": "Isernia",
+        "es": "Isernia",
+        "fr": "Isernia",
+        "it": "Isernia",
+        "nl": "Isernia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
