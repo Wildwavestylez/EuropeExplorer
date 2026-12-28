@@ -1,5 +1,5 @@
 {
-  "registry_version": 1786,
+  "registry_version": 1787,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95270,6 +95270,67 @@
       "type": "city",
       "sequence": 2451,
       "country_code": "IT"
+    },
+    {
+      "id": "it-puglia",
+      "name": "Puglia",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/puglia",
+      "source_file": "seo-pages/places/italy/puglia.js",
+      "coordinates": {
+        "lat": 40.8,
+        "lon": 17.2
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Puglia",
+        "de": "Apulien",
+        "en": "Puglia",
+        "es": "Apulia",
+        "fr": "Pouilles",
+        "it": "Puglia",
+        "nl": "Puglia"
+      },
+      "aliases": [
+        "Puglia",
+        "Apulia",
+        "Apulien",
+        "Regione Puglia",
+        "Puglia Italy"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alberobello_trulli.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Alberobello_trulli.JPG",
+        "author": "Pizzaemandolino",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 2048,
+        "height": 1536
+      },
+      "sources": [
+        "https://www.regione.puglia.it/",
+        "https://www.italia.it/en/puglia",
+        "https://whc.unesco.org/en/list/787/",
+        "https://commons.wikimedia.org/wiki/File:Alberobello_trulli.JPG"
+      ],
+      "editorial_notes": "Regional overview of Puglia in southeastern Italy, not a city page. Covers Gargano, Bari and Bari Vecchia, Basilica of Saint Nicholas, Polignano a Mare, Monopoli, Alberobello trulli UNESCO, Ostuni, Lecce/Salento, Otranto and Gallipoli, olive groves, Adriatic and Ionian coasts. Representative center 40.8,17.2 zoom 7. Seven-language SSR cs/de/en/es/fr/it/nl, localized SEO, one H1, one editorial H2, map CTA and credited hero photo. Photo Alberobello_trulli.JPG by Pizzaemandolino, CC0 1.0. Sequence entry 2452 in data/SEO_SEQUENCE.md.",
+      "sequence": 2452
     }
   ],
   "version": 1751
