@@ -1,5 +1,5 @@
 {
-  "registry_version": 1781,
+  "registry_version": 1782,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95085,6 +95085,57 @@
         "https://www.comune.caserta.it/"
       ],
       "editorial_notes": "Seven-language city landing page focused on UNESCO-listed Royal Palace of Caserta, eighteenth-century Bourbon palace designed by Luigi Vanvitelli, state rooms, monumental staircase, park fountains and cascades, historic centre and Caserta Vecchia. Map center 41.0732,14.3324 zoom 14, parent Campania, global discovery. Each locale has localized H1/title/OG title/breadcrumb/City schema identity, one editorial H2, map CTA and destination discovery. Photo link is a Wikimedia Commons category source; individual file and license need validation."
+    },
+    {
+      "id": "it-aversa",
+      "name": "Aversa",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/aversa",
+      "source_file": "seo-pages/places/italy/aversa.js",
+      "coordinates": {
+        "lat": 40.9733,
+        "lon": 14.2074
+      },
+      "parent_id": "it-campania",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aversa",
+        "de": "Aversa",
+        "en": "Aversa",
+        "es": "Aversa",
+        "fr": "Aversa",
+        "it": "Aversa",
+        "nl": "Aversa"
+      },
+      "aliases": [
+        "Aversa",
+        "Aversa Italy",
+        "Aversa Campania",
+        "Aversa historic centre"
+      ],
+      "sources": [
+        "https://www.comune.aversa.ce.it/",
+        "https://www.geonames.org/"
+      ],
+      "official_sources": [
+        "https://www.comune.aversa.ce.it/"
+      ],
+      "editorial_notes": "Seven-language city landing page focused on Aversa's Norman origins, medieval historic centre, Cathedral of Saint Paul and local urban culture. Map center 40.9733,14.2074 zoom 14, parent Campania, global discovery. Each locale has localized H1/title/description, one editorial H2, map CTA and destination discovery."
     }
   ],
   "version": 1751
