@@ -2431,7 +2431,7 @@ První společně potvrzené destinace v pořadí výroby:
 2415. Foligno – druhé významné město provincie Perugia, historické centrum v údolí řeky Topino a důležitý dopravní i kulturní uzel Umbrie — HOTOVO
 2416. Terni – hlavní město provincie Terni, průmyslové a historické město v údolí Nery, známé blízkostí vodopádů Cascata delle Marmore — HOTOVO
 2417. Orvieto – významné historické město provincie Terni, dramaticky položené na tufové skále s gotickým dómem, podzemními chodbami a etruským dědictvím — HOTOVO
-2418. Lazio – regionální přehled středoitalského regionu Lazio, krajiny kolem Říma, Apenin, Tyrhénského pobřeží, historických měst a archeologického dědictví
+2418. Lazio – regionální přehled středoitalského regionu Lazio, krajiny kolem Říma, Apenin, Tyrhénského pobřeží, historických měst a archeologického dědictví — HOTOVO
 2419. Frosinone – hlavní město provincie Frosinone, historické město v jižním Laziu s výhledy do údolí řeky Sacco a blízkostí Apenin
 2420. Cassino – významné město provincie Frosinone, známé opatstvím Montecassino, historickým dědictvím a polohou na jihu regionu
 2421. Latina – hlavní město provincie Latina, moderní město v oblasti Agro Pontino s architekturou 20. století a blízkostí pobřeží
