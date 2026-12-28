@@ -1,5 +1,5 @@
 {
-  "registry_version": 1803,
+  "registry_version": 1804,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -96142,6 +96142,51 @@
         "Sassi di Matera"
       ],
       "editorial_notes": "Sedmijazyčná městská SEO landing page, hlavní město provincie Matera, světově proslulé Sassi di Matera UNESCO, čtvrti Sasso Caveoso a Sasso Barisano, skalní kostely, katedrála Santa Maria della Bruna, kaňon Gravina a park Murgia Materana. Center 40.6664,16.6043 zoom 14. Photo panorama Sassi from Belvedere di Piazza Giovanni Pascoli, Jules Verne Times Two, Wikimedia Commons, CC BY-SA 4.0. SEO_SEQUENCE.md položka 2468."
+    },
+    {
+      "id": "it-policoro",
+      "name": "Policoro",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/policoro",
+      "source_file": "seo-pages/places/italy/policoro.js",
+      "coordinates": {
+        "lat": 40.212,
+        "lon": 16.675
+      },
+      "parent_id": "it-matera",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Policoro",
+        "de": "Policoro",
+        "en": "Policoro",
+        "es": "Policoro",
+        "fr": "Policoro",
+        "it": "Policoro",
+        "nl": "Policoro"
+      },
+      "aliases": [
+        "Policoro",
+        "Policoro Italy",
+        "Policoro Basilicata",
+        "Heraclea",
+        "Bosco Pantano di Policoro"
+      ],
+      "editorial_notes": "Sedmijazyčná městská SEO landing page, jónské pobřežní centrum provincie Matera. Antické Herakleia, archeologický park Siris–Herakleia, Museo Archeologico Nazionale della Siritide, pláže a promenáda, přírodní rezervace Bosco Pantano di Policoro a WWF oáza. Center 40.212,16.675 zoom 14. Photo Policoro Oasi WWF (10).jpg, Ragioidmen, Wikimedia Commons, CC BY-SA 3.0. SEO_SEQUENCE.md položka 2469."
     }
   ],
   "version": 1751
