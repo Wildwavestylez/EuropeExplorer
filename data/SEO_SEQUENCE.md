@@ -2444,7 +2444,7 @@ První společně potvrzené destinace v pořadí výroby:
 2428. L’Aquila — HOTOVO
 2429. Avezzano — HOTOVO
 2430. Teramo — HOTOVO
-2431. Giulianova – významné pobřežní město provincie Teramo, přímořské letovisko s historickým centrem, přístavem a dlouhými plážemi
+2431. Giulianova – významné pobřežní město provincie Teramo, přímořské letovisko s historickým centrem, přístavem a dlouhými plážemi — HOTOVO
 2432. Pescara – hlavní město provincie Pescara, největší město Abruzza a živá jadranská metropole s plážemi, přístavem a kulturními památkami
 2433. Montesilvano – druhé největší město provincie Pescara, oblíbené pobřežní letovisko s plážemi, promenádou a moderním městským zázemím
 2434. Chieti – hlavní město provincie Chieti, historické město na kopci s římským dědictvím, archeologickým muzeem a výhledy na Jadran
