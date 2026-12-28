@@ -2442,7 +2442,7 @@ První společně potvrzené destinace v pořadí výroby:
 2426. Tarquinia — HOTOVO
 2427. Abruzzo — HOTOVO
 2428. L’Aquila — HOTOVO
-2429. Avezzano – druhé největší město provincie L’Aquila, významné centrum oblasti Marsica u jezera Fucino a podhůří Apenin
+2429. Avezzano — HOTOVO
 2430. Teramo – hlavní město provincie Teramo, historické město mezi Gran Sasso a Jadranem s římskými památkami a katedrálou
 2431. Giulianova – významné pobřežní město provincie Teramo, přímořské letovisko s historickým centrem, přístavem a dlouhými plážemi
 2432. Pescara – hlavní město provincie Pescara, největší město Abruzza a živá jadranská metropole s plážemi, přístavem a kulturními památkami
