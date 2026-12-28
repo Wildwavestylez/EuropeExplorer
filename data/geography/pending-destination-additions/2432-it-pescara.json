@@ -1,0 +1,54 @@
+{
+  "id": "it-pescara",
+  "name": "Pescara",
+  "route": "/places/italy/pescara",
+  "country_code": "IT",
+  "type": "city",
+  "tier": "tier_2",
+  "coordinates": {
+    "lat": 42.4643,
+    "lon": 14.2142
+  },
+  "zoom": 13,
+  "parent_id": "it-abruzzo",
+  "discovery_scope": "global",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "source_file": "seo-pages/places/italy/pescara.js",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "aliases": [
+    "Pescara",
+    "Castellammare Adriatico",
+    "Pescara Abruzzo",
+    "Pescara Adriatic coast"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pescara%20-%20ponte%20del%20mare%2001.JPG?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Pescara_-_ponte_del_mare_01.JPG",
+    "author": "Luca Aless",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 2592,
+    "height": 3888
+  },
+  "description": "Seven-language destination page for Pescara, Abruzzo: Adriatic city and province capital with Ponte del Mare, long urban beaches, fishing harbour, historic quarters and the Gabriele D’Annunzio museum.",
+  "sources": [
+    "https://www.italia.it/en/abruzzo/pescara",
+    "https://www.turismo.abruzzo.it/en/pescara/",
+    "https://www.comune.pescara.it/",
+    "https://commons.wikimedia.org/wiki/File:Pescara_-_ponte_del_mare_01.JPG"
+  ],
+  "official_sources": [
+    "https://www.italia.it/en/abruzzo/pescara",
+    "https://www.comune.pescara.it/"
+  ],
+  "editorial_notes": "Pescara is the capital of its namesake province and the largest city in Abruzzo, located at the mouth of the Pescara river on the Adriatic. The modern city formed from historic Pescara and Castellammare Adriatico. Highlights include Ponte del Mare pedestrian/cycle bridge, seafront promenade, urban sandy beaches, fishing port, old quarters and the birthplace museum of Gabriele D’Annunzio. Map centre 42.4643,14.2142, zoom 13. Seven localized editorial versions in cs,de,en,es,fr,it,nl; one destination H1 and one main editorial H2 per locale; City JSON-LD, SEO title/description, canonical/hreflang, map deep link and discovery integration. Hero photo Ponte del Mare by Luca Aless, Wikimedia Commons, CC BY-SA 4.0, with linked attribution and license. Sources: Italia.it, Abruzzo tourism portal, Comune di Pescara and Commons."
+}
