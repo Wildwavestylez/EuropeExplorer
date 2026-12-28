@@ -2430,7 +2430,7 @@ První společně potvrzené destinace v pořadí výroby:
 2414. Perugia – hlavní město regionu Umbria a provincie Perugia, etruské a středověké město na kopci s historickým centrem, univerzitami a kulturními festivaly — HOTOVO
 2415. Foligno – druhé významné město provincie Perugia, historické centrum v údolí řeky Topino a důležitý dopravní i kulturní uzel Umbrie — HOTOVO
 2416. Terni – hlavní město provincie Terni, průmyslové a historické město v údolí Nery, známé blízkostí vodopádů Cascata delle Marmore — HOTOVO
-2417. Orvieto – významné historické město provincie Terni, dramaticky položené na tufové skále s gotickým dómem, podzemními chodbami a etruským dědictvím
+2417. Orvieto – významné historické město provincie Terni, dramaticky položené na tufové skále s gotickým dómem, podzemními chodbami a etruským dědictvím — HOTOVO
 2418. Lazio – regionální přehled středoitalského regionu Lazio, krajiny kolem Říma, Apenin, Tyrhénského pobřeží, historických měst a archeologického dědictví
 2419. Frosinone – hlavní město provincie Frosinone, historické město v jižním Laziu s výhledy do údolí řeky Sacco a blízkostí Apenin
 2420. Cassino – významné město provincie Frosinone, známé opatstvím Montecassino, historickým dědictvím a polohou na jihu regionu
