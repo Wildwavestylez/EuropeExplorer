@@ -2472,7 +2472,7 @@ První společně potvrzené destinace v pořadí výroby:
 2455. Barletta – jedno ze správních center provincie Barletta-Andria-Trani, historické město s hradem, kolosem a pobřežní promenádou — HOTOVO
 2456. Trani – jedno ze správních center provincie Barletta-Andria-Trani, přístavní město s románskou katedrálou u moře a historickým centrem — HOTOVO
 2457. Brindisi – hlavní město provincie Brindisi, historický přístav na Jadranu s římskými sloupy, nábřežím a významnou námořní tradicí — HOTOVO
-2458. Ostuni – významné město provincie Brindisi, proslulé bíle omítnutým historickým centrem na kopci a panoramaty olivové krajiny
+2458. Ostuni – významné město provincie Brindisi, proslulé bíle omítnutým historickým centrem na kopci a panoramaty olivové krajiny — HOTOVO
 2459. Foggia – hlavní město provincie Foggia, historické a zemědělské centrum Tavoliere s katedrálou, náměstími a kulturním dědictvím
 2460. Manfredonia – významné pobřežní město provincie Foggia, přístavní centrum u poloostrova Gargano s hradem a přírodními scenériemi
 2461. Lecce – hlavní město provincie Lecce, barokní město Salenta s bohatě zdobenými kostely, římským amfiteátrem a historickým centrem
