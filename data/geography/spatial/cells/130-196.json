@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-policoro",
+      "name": "Policoro",
+      "localized_names": {
+        "cs": "Policoro",
+        "de": "Policoro",
+        "en": "Policoro",
+        "es": "Policoro",
+        "fr": "Policoro",
+        "it": "Policoro",
+        "nl": "Policoro"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.212,
+        "lon": 16.675
+      },
+      "route": "/places/italy/policoro",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
