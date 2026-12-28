@@ -1,5 +1,5 @@
 {
-  "registry_version": 1801,
+  "registry_version": 1802,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -96054,6 +96054,50 @@
         "Potenza Basilicata"
       ],
       "editorial_notes": "Sedmijazyčná městská SEO landing page, hlavní město Basilicaty a provincie Potenza. Historické centrum na hřebeni nad údolím Basento, Via Pretoria, katedrála San Gerardo a panoramata Apenin. Center 40.642,15.805 zoom 14. Photo Panorama Potenza.jpg, LucanoPz, Wikimedia Commons, CC BY-SA 4.0. SEO_SEQUENCE.md položka 2466."
+    },
+    {
+      "id": "it-melfi",
+      "name": "Melfi",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/melfi",
+      "source_file": "seo-pages/places/italy/melfi.js",
+      "coordinates": {
+        "lat": 40.9984,
+        "lon": 15.6528
+      },
+      "parent_id": "it-basilicata",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Melfi",
+        "de": "Melfi",
+        "en": "Melfi",
+        "es": "Melfi",
+        "fr": "Melfi",
+        "it": "Melfi",
+        "nl": "Melfi"
+      },
+      "aliases": [
+        "Melfi",
+        "Melfi Italy",
+        "Melfi Basilicata",
+        "Castello di Melfi"
+      ],
+      "editorial_notes": "Sedmijazyčná městská SEO landing page, historické centrum provincie Potenza v oblasti Vulture. Normansko-štaufský hrad založený Robertem Guiscardem a rozšířený Fridrichem II., Národní archeologické muzeum Vulture Melfese, katedrála Santa Maria Assunta a tufové skalní kostely Santa Margherita a Santa Lucia. Center 40.9984,15.6528 zoom 14. Photo Melfi Paesaggio.jpg, Aldo Montemarano, Wikimedia Commons, CC BY-SA 4.0. SEO_SEQUENCE.md položka 2467."
     }
   ],
   "version": 1751

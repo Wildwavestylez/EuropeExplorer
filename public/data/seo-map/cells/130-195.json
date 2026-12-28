@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-melfi",
+      "name": "Melfi",
+      "localized_names": {
+        "cs": "Melfi",
+        "de": "Melfi",
+        "en": "Melfi",
+        "es": "Melfi",
+        "fr": "Melfi",
+        "it": "Melfi",
+        "nl": "Melfi"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.9984,
+        "lon": 15.6528
+      },
+      "route": "/places/italy/melfi",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-potenza",
       "name": "Potenza",
       "localized_names": {
