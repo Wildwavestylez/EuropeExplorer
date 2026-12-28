@@ -2474,7 +2474,7 @@ První společně potvrzené destinace v pořadí výroby:
 2457. Brindisi – hlavní město provincie Brindisi, historický přístav na Jadranu s římskými sloupy, nábřežím a významnou námořní tradicí — HOTOVO
 2458. Ostuni – významné město provincie Brindisi, proslulé bíle omítnutým historickým centrem na kopci a panoramaty olivové krajiny — HOTOVO
 2459. Foggia – hlavní město provincie Foggia, historické a zemědělské centrum Tavoliere s katedrálou, náměstími a kulturním dědictvím — HOTOVO — HOTOVO
-2460. Manfredonia – významné pobřežní město provincie Foggia, přístavní centrum u poloostrova Gargano s hradem a přírodními scenériemi
+2460. Manfredonia – významné pobřežní město provincie Foggia, přístavní centrum u poloostrova Gargano s hradem a přírodními scenériemi — HOTOVO
 2461. Lecce – hlavní město provincie Lecce, barokní město Salenta s bohatě zdobenými kostely, římským amfiteátrem a historickým centrem
 2462. Nardò – významné město provincie Lecce, elegantní historické centrum s barokními paláci a blízkostí pobřeží Jónského moře
 2463. Taranto – hlavní město provincie Taranto, historické přístavní město mezi dvěma moři s antickým dědictvím, starým městem a námořní tradicí
