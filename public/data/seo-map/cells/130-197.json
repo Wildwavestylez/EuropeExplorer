@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-brindisi",
+      "name": "Brindisi",
+      "localized_names": {
+        "cs": "Brindisi",
+        "de": "Brindisi",
+        "en": "Brindisi",
+        "es": "Brindisi",
+        "fr": "Brindisi",
+        "it": "Brindisi",
+        "nl": "Brindisi"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.6328,
+        "lon": 17.9368
+      },
+      "route": "/places/italy/brindisi",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-monopoli",
       "name": "Monopoli",
       "localized_names": {
