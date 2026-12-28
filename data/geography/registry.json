@@ -1,5 +1,5 @@
 {
-  "registry_version": 1799,
+  "registry_version": 1800,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95965,6 +95965,52 @@
         "Martina Franca, Italy"
       ],
       "editorial_notes": "Historická městská destinace v srdci Valle d'Itria v Apulii, v provincii Taranto. Barokní centrum s bílými fasádami, propracovanými portály, balkony a malými náměstími. Dominantou je Basilica di San Martino na Piazza Plebiscito; důležitá je také Piazza Maria Immacolata s arkádovým podloubím, historické paláce a kostely. Regionální kontext: krajina trulli, masserie, vinic a dalších měst Itria Valley. Reprezentativní mapový bod 40.7056,17.3364, zoom 15. Hero photo Puglia MartinaFranca1 tango7174.jpg, Tango7174, Wikimedia Commons, CC BY-SA 4.0, přímá upload.wikimedia.org URL; zobrazuje Piazza Plebiscito, hodinovou věž a baziliku San Martino. Zdroje: https://commons.wikimedia.org/wiki/File:Puglia_MartinaFranca1_tango7174.jpg ; https://www.italia.it/en/puglia/martina-franca ; https://visitpuglia.it/en. SEO_SEQUENCE.md položka 2464."
+    },
+    {
+      "id": "it-basilicata",
+      "name": "Basilicata",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/basilicata",
+      "source_file": "seo-pages/places/italy/basilicata.js",
+      "coordinates": {
+        "lat": 40.55,
+        "lon": 16.1
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Basilicata",
+        "de": "Basilikata",
+        "en": "Basilicata",
+        "es": "Basilicata",
+        "fr": "Basilicate",
+        "it": "Basilicata",
+        "nl": "Basilicata"
+      },
+      "aliases": [
+        "Basilicata",
+        "Basilikata",
+        "Lucania",
+        "Regione Basilicata",
+        "Basilicata Italy",
+        "Basilicata region"
+      ],
+      "editorial_notes": "Regionální průvodce Basilicata / historická Lucania, nikoli městská stránka. Region na jihu Itálie mezi Apulií, Kampánií a Kalábrií, s pobřežím Jónského i Tyrhénského moře. Hlavní destinace: Matera (Sassi a skalní kostely UNESCO), Potenza, Castelmezzano, Pietrapertosa, Lucanské Dolomity, Národní park Pollino, oblast vyhaslého vulkánu Vulture a jezera Monticchio, Metaponto a archeologické dědictví Magna Graecia, pláže Jónského pobřeží a Maratea na Tyrhénském pobřeží. Reprezentativní regionální střed 40.55,16.1, zoom 7. Sedm jazyků cs/de/en/es/fr/it/nl, lokalizované SEO, jedna H1, jedna editorial H2, map CTA, regionální hero foto. Photo Dolomiti lucane (Basilicata).jpg, DinaBenedettoFerrandina, Wikimedia Commons, CC BY-SA 4.0, direct thumbnail. Zdroje: https://www.italia.it/en/basilicata ; https://www.italia.it/en/basilicata/guide-history-facts ; https://whc.unesco.org/en/list/670/ ; https://commons.wikimedia.org/wiki/File:Dolomiti_lucane_(Basilicata).jpg. SEO_SEQUENCE.md položka 2465."
     }
   ],
   "version": 1751
