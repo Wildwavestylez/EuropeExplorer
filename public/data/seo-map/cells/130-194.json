@@ -1,0 +1,40 @@
+{
+  "cell_id": "130-194",
+  "bounds": {
+    "minLat": 40,
+    "maxLat": 41,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "it-napoli",
+      "name": "Napoli",
+      "localized_names": {
+        "cs": "Napoli",
+        "de": "Neapel",
+        "en": "Naples",
+        "es": "Nápoles",
+        "fr": "Naples",
+        "it": "Napoli",
+        "nl": "Napels"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.8513,
+        "lon": 14.2581
+      },
+      "route": "/places/italy/napoli",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
