@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
 
 const SITE="https://europe-explorer.org",SLUG="/places/italy/avezzano",ID="it-avezzano",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"42.0283",lon:"13.4264",zoom:"14"};
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Avezzano%2C%20Piazza%20Risorgimento.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Avezzano,_Piazza_Risorgimento.jpg","author":"","license":"","licenseUrl":"","width":1600,"height":1067};
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Piazza%20Risorgimento%20ad%20Avezzano.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Piazza_Risorgimento_ad_Avezzano.jpg","author":"Marica Massaro","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":4000,"height":3000};
 const N={cs:"Avezzano",de:"Avezzano",en:"Avezzano",es:"Avezzano",fr:"Avezzano",it:"Avezzano",nl:"Avezzano"};
 const COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"};
 const REGION={cs:"Abruzzo",de:"Abruzzen",en:"Abruzzo",es:"Abruzos",fr:"Abruzzes",it:"Abruzzo",nl:"Abruzzo"};
