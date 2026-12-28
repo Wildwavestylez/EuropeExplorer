@@ -1,5 +1,5 @@
 {
-  "registry_version": 1774,
+  "registry_version": 1775,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -94630,6 +94630,70 @@
         "https://www.visitmolise.eu/en/scheda-localita/-/d/dms/1489394/isernia"
       ],
       "editorial_notes": "Seven-language Isernia city destination in Molise. Stable ID it-isernia, route /places/italy/isernia, country IT, type city tier_2, map center 41.5960,14.2330 zoom 15, parent region it-molise, global discovery. Story highlights Isernia as provincial capital; early human presence and Paleolithic Isernia La Pineta with National Paleolithic Museum; Cathedral of Saint Peter built over an ancient Italic temple; former monastery Santa Maria delle Monache and archaeological collections; emblematic Fontana Fraterna six-spout stone loggia fountain assembled from historic fragments; city history including 1943 bombing and inland Molise as a base for Samnite sites, mountain villages and protected landscapes. Seven localized SSR versions cs,de,en,es,fr,it,nl with one destination H1 and one principal editorial H2 per locale, localized SEO title/description, canonical/hreflang, City and BreadcrumbList JSON-LD, map deep link, mobile-first CTA and destination discovery. Photo of Fontana Fraterna via Wikimedia Commons category; check individual file page for author and license before definitive attribution. Sources Comune di Isernia, Visit Molise, Pro Loco Isernia and Commons."
+    },
+    {
+      "id": "it-venafro",
+      "name": "Venafro",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/venafro",
+      "source_file": "seo-pages/places/italy/venafro.js",
+      "coordinates": {
+        "lat": 41.483,
+        "lon": 14.045
+      },
+      "parent_id": "it-molise",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Venafro",
+        "de": "Venafro",
+        "en": "Venafro",
+        "es": "Venafro",
+        "fr": "Venafro",
+        "it": "Venafro",
+        "nl": "Venafro"
+      },
+      "aliases": [
+        "Venafro",
+        "Venafro Molise",
+        "Venafro Italy",
+        "Venafrum"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Castello_Pandone_Venafro.jpg?width=1600",
+        "filePage": "https://museimolise.cultura.gov.it/en/luoghi/national-museum-of-pandone-castle/",
+        "author": "Musei Molise / Ministero della Cultura",
+        "license": "Institutional image; verify reuse terms",
+        "licenseUrl": "https://museimolise.cultura.gov.it/en/luoghi/national-museum-of-pandone-castle/",
+        "width": 1600,
+        "height": 1067
+      },
+      "sources": [
+        "https://museimolise.cultura.gov.it/en/luoghi/national-museum-of-pandone-castle/",
+        "https://museimolise.cultura.gov.it/en/luoghi/national-archaeological-museum-of-venafro/",
+        "https://antonello.khi.fi.it/en/city/venafro",
+        "https://molise-italia.com/en/places-to-visit/venafro/",
+        "https://www.viaggiomolise.it/venafro/"
+      ],
+      "official_sources": [
+        "https://museimolise.cultura.gov.it/en/luoghi/national-museum-of-pandone-castle/",
+        "https://museimolise.cultura.gov.it/en/luoghi/national-archaeological-museum-of-venafro/"
+      ],
+      "editorial_notes": "Seven-language Venafro city destination in Molise. Stable ID it-venafro, route /places/italy/venafro, country IT, type city tier_2, map center 41.4830,14.0450 zoom 15, parent region it-molise, global discovery. Story covers Venafro as western gateway to Molise at foot of Monte Santa Croce; Samnite settlement and Roman Venafrum with theatre and Verlasce amphitheatre; Pandone Castle, medieval fortress transformed to noble residence and Enrico Pandone’s 1522–1527 life-size horse frescoes, today National Museum; National Archaeological Museum in former Santa Chiara monastery with Roman mosaics/statues and medieval finds; olive groves and celebrated local olive oil. Seven localized SSR versions cs,de,en,es,fr,it,nl with one destination H1 and one principal editorial H2 per locale, localized SEO title/description, canonical/hreflang, City and BreadcrumbList JSON-LD, map deep link, mobile-first CTA and destination discovery. Hero image source institutional Musei Molise page; confirm exact reuse license before definitive image deployment. Sources Direzione regionale Musei nazionali Molise, Antonello, Molise Italia and Viaggio Molise."
     }
   ],
   "version": 1751

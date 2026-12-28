@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-venafro",
+      "name": "Venafro",
+      "route": "/places/italy/venafro",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.483,
+        "lon": 14.045
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Venafro",
+        "de": "Venafro",
+        "en": "Venafro",
+        "es": "Venafro",
+        "fr": "Venafro",
+        "it": "Venafro",
+        "nl": "Venafro"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
