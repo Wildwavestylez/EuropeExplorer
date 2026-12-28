@@ -2482,7 +2482,7 @@ První společně potvrzené destinace v pořadí výroby:
 
 2465. Basilicata – regionální přehled jižní Itálie, hornaté oblasti mezi Apeninami a Jónským mořem s historickými městy, skalními vesnicemi, archeologickým dědictvím a přírodními parky — HOTOVO
 2466. Potenza – hlavní město regionu Basilicata a provincie Potenza, horské město s historickým centrem, katedrálou a panoramaty Apenin — HOTOVO
-2467. Melfi – významné město provincie Potenza, historické centrum s normanským hradem, katedrálou a archeologickým dědictvím oblasti Vulture
+2467. Melfi – významné město provincie Potenza, historické centrum s normanským hradem, katedrálou a archeologickým dědictvím oblasti Vulture — HOTOVO
 2468. Matera – hlavní město provincie Matera, světově proslulé skalní čtvrti Sassi UNESCO, jeskynní obydlí, kostely a dramatická krajina
 2469. Policoro – významné město provincie Matera, jónské pobřežní centrum s archeologickým dědictvím antického Herakleia, plážemi a přírodními rezervacemi
 
