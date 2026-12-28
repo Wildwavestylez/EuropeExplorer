@@ -2448,7 +2448,7 @@ První společně potvrzené destinace v pořadí výroby:
 2432. Pescara – hlavní město provincie Pescara, největší město Abruzza a živá jadranská metropole s plážemi, přístavem a kulturními památkami — HOTOVO
 2433. Montesilvano – druhé největší město provincie Pescara, oblíbené pobřežní letovisko s plážemi, promenádou a moderním městským zázemím — HOTOVO
 2434. Chieti – hlavní město provincie Chieti, historické město na kopci s římským dědictvím, archeologickým muzeem a výhledy na Jadran — HOTOVO
-2435. Lanciano – významné historické město provincie Chieti, známé středověkým centrem, bazilikou eucharistického zázraku a kulturní tradicí
+2435. Lanciano – významné historické město provincie Chieti, známé středověkým centrem, bazilikou eucharistického zázraku a kulturní tradicí — HOTOVO
 2436. Molise – regionální přehled jižní Itálie, malého regionu mezi Apeninami a Jaderským mořem s historickými městy, horskými vesnicemi, archeologickými památkami a pobřežím
 2437. Campobasso – hlavní město regionu Molise a provincie Campobasso, historické město na kopci s hradem Monforte, starým centrem a panoramaty Apenin
 2438. Termoli – druhé největší město provincie Campobasso, jadranské přístavní a letoviskové město s opevněným starým městem, hradem a plážemi
