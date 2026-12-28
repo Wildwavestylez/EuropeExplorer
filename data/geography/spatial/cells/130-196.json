@@ -1,0 +1,42 @@
+{
+  "cell_id": "130-196",
+  "bounds": {
+    "minLat": 40,
+    "maxLat": 41,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "it-matera",
+      "name": "Matera",
+      "route": "/places/italy/matera",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.6664,
+        "lon": 16.6043
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Matera",
+        "de": "Matera",
+        "en": "Matera",
+        "es": "Matera",
+        "fr": "Matera",
+        "it": "Matera",
+        "nl": "Matera"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
