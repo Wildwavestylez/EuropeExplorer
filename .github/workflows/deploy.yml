@@ -67,7 +67,7 @@ jobs:
         id: registration
         if: steps.plan.outputs.pending_registration_changed == 'true' || steps.plan.outputs.run_full_geography == 'true' || github.event_name == 'push'
         env:
-          EE_PENDING_DESTINATION_IDS: it-policoro,it-calabria,it-catanzaro,it-lamezia-terme,it-cosenza,it-corigliano-rossano,it-crotone
+          EE_PENDING_DESTINATION_IDS: it-policoro
         run: node scripts/geography/apply-pending-destination-registrations.mjs
 
       - name: Regenerate sitemap from current destination registry
