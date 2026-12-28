@@ -1,5 +1,5 @@
 {
-  "registry_version": 1784,
+  "registry_version": 1785,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-28",
   "supported_languages": [
@@ -95218,6 +95218,32 @@
       "indexing_status": "unknown",
       "parent_id": null,
       "discovery_scope": "global"
+    },
+    {
+      "id": "it-benevento",
+      "name": "Benevento",
+      "country": "IT",
+      "region": "Campania",
+      "route": "/places/italy/benevento",
+      "source_file": "seo-pages/places/italy/benevento.js",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "coordinates": {
+        "lat": 41.1307,
+        "lon": 14.7782
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "type": "city",
+      "sequence": 2450,
+      "country_code": "IT"
     }
   ],
   "version": 1751

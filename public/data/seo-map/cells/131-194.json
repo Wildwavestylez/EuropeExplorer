@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-benevento",
+      "name": "Benevento",
+      "localized_names": {
+        "cs": "Benevento",
+        "de": "Benevento",
+        "en": "Benevento",
+        "es": "Benevento",
+        "fr": "Benevento",
+        "it": "Benevento",
+        "nl": "Benevento"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.1307,
+        "lon": 14.7782
+      },
+      "route": "/places/italy/benevento",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-campobasso",
       "name": "Campobasso",
       "localized_names": {
