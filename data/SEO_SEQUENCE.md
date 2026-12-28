@@ -2434,7 +2434,7 @@ První společně potvrzené destinace v pořadí výroby:
 2418. Lazio – regionální přehled středoitalského regionu Lazio, krajiny kolem Říma, Apenin, Tyrhénského pobřeží, historických měst a archeologického dědictví — HOTOVO
 2419. Frosinone – hlavní město provincie Frosinone, historické město v jižním Laziu s výhledy do údolí řeky Sacco a blízkostí Apenin — HOTOVO
 2420. Cassino – významné město provincie Frosinone, známé opatstvím Montecassino, historickým dědictvím a polohou na jihu regionu — HOTOVO
-2421. Latina – hlavní město provincie Latina, moderní město v oblasti Agro Pontino s architekturou 20. století a blízkostí pobřeží
+2421. Latina – hlavní město provincie Latina, moderní město v oblasti Agro Pontino s architekturou 20. století a blízkostí pobřeží — HOTOVO
 2422. Aprilia – druhé největší město provincie Latina, rozvíjející se městské a průmyslové centrum nedaleko Říma a pobřeží
 2423. Rieti – hlavní město provincie Rieti, historické město v údolí řeky Velino obklopené Apeninami a známé jako geografické srdce Itálie
 2424. Fara in Sabina – významné město provincie Rieti, historické centrum v Sabinských kopcích s panoramaty a kulturním dědictvím
