@@ -2468,7 +2468,7 @@ První společně potvrzené destinace v pořadí výroby:
 
 2452. Puglia (Apulien) – regionální přehled jihovýchodní Itálie, oblasti Salenta, jadranského a Jónského pobřeží, olivových hájů, trulli, historických měst a středomořské kultury — HOTOVO
 2453. Bari – hlavní město regionu Puglia a metropolitní oblasti Bari, významné jadranské přístavní město se starým městem, bazilikou sv. Mikuláše a pobřežní promenádou — HOTOVO
-2454. Monopoli – významné město metropolitní oblasti Bari, malebný historický přístav s opevněným centrem, rybářskou tradicí a plážemi
+2454. Monopoli – významné město metropolitní oblasti Bari, malebný historický přístav s opevněným centrem, rybářskou tradicí a plážemi — HOTOVO
 2455. Barletta – jedno ze správních center provincie Barletta-Andria-Trani, historické město s hradem, kolosem a pobřežní promenádou
 2456. Trani – jedno ze správních center provincie Barletta-Andria-Trani, přístavní město s románskou katedrálou u moře a historickým centrem
 2457. Brindisi – hlavní město provincie Brindisi, historický přístav na Jadranu s římskými sloupy, nábřežím a významnou námořní tradicí
