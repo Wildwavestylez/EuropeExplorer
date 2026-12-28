@@ -3,9 +3,23 @@
   "name": "Ariano Irpino",
   "country": "IT",
   "region": "Campania",
-  "slug": "/places/italy/ariano-irpino",
-  "lat": 41.1527,
-  "lon": 15.0892,
+  "route": "/places/italy/ariano-irpino",
+  "source_file": "seo-pages/places/italy/ariano-irpino.js",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "coordinates": {
+    "lat": 41.1527,
+    "lon": 15.0892
+  },
+  "record_status": "active",
+  "publication_status": "source_implemented",
   "type": "city",
   "sequence": 2449
 }
