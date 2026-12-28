@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-terni",
+      "name": "Terni",
+      "route": "/places/italy/terni",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.5636,
+        "lon": 12.6427
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Terni",
+        "de": "Terni",
+        "en": "Terni",
+        "es": "Terni",
+        "fr": "Terni",
+        "it": "Terni",
+        "nl": "Terni"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
