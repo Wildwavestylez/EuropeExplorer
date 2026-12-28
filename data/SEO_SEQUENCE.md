@@ -2476,7 +2476,7 @@ První společně potvrzené destinace v pořadí výroby:
 2459. Foggia – hlavní město provincie Foggia, historické a zemědělské centrum Tavoliere s katedrálou, náměstími a kulturním dědictvím — HOTOVO
 2460. Manfredonia – významné pobřežní město provincie Foggia, přístavní centrum u poloostrova Gargano s hradem a přírodními scenériemi — HOTOVO
 2461. Lecce – hlavní město provincie Lecce, barokní město Salenta s bohatě zdobenými kostely, římským amfiteátrem a historickým centrem — HOTOVO
-2462. Nardò – významné město provincie Lecce, elegantní historické centrum s barokními paláci a blízkostí pobřeží Jónského moře
+2462. Nardò – významné město provincie Lecce, elegantní historické centrum s barokními paláci a blízkostí pobřeží Jónského moře — HOTOVO
 2463. Taranto – hlavní město provincie Taranto, historické přístavní město mezi dvěma moři s antickým dědictvím, starým městem a námořní tradicí
 2464. Martina Franca – významné město provincie Taranto, barokní centrum v údolí Itria s paláci, úzkými uličkami a tradiční architekturou
 
