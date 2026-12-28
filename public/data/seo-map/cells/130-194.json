@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-battipaglia",
+      "name": "Battipaglia",
+      "localized_names": {
+        "cs": "Battipaglia",
+        "de": "Battipaglia",
+        "en": "Battipaglia",
+        "es": "Battipaglia",
+        "fr": "Battipaglia",
+        "it": "Battipaglia",
+        "nl": "Battipaglia"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.6088,
+        "lon": 14.9824
+      },
+      "route": "/places/italy/battipaglia",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-giugliano-in-campania",
       "name": "Giugliano in Campania",
       "localized_names": {
