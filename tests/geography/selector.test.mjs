@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import fs from 'node:fs'
 import { spawnSync } from 'node:child_process'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -462,4 +463,12 @@ test('global relation loader changes select relation runtime checks without loca
   assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
   assert.equal(plan.tests.includes('local-landmark-discovery.test.mjs'), false)
   assert.equal(plan.runBuild, true)
+})
+
+
+test('any pending destination file triggers generic registration regardless of selector flag or destination ID', () => {
+  const workflow = fs.readFileSync(path.join(ROOT, '.github/workflows/deploy.yml'), 'utf8')
+  const registrationStep = workflow.split('id: registration')[1]?.split('      - name: Regenerate sitemap')[0] || ''
+  assert.match(registrationStep, /hashFiles\('data\/geography\/pending-destination-additions\/\*\.json'\) != ''/)
+  assert.doesNotMatch(registrationStep, /it-sciacca\.json|EE_PENDING_DESTINATION_IDS: it-/)
 })
