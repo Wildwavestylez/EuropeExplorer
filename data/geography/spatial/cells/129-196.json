@@ -1,0 +1,73 @@
+{
+  "cell_id": "129-196",
+  "bounds": {
+    "minLat": 39,
+    "maxLat": 40,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "it-corigliano-rossano",
+      "name": "Corigliano-Rossano",
+      "route": "/places/italy/corigliano-rossano",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 39.5957,
+        "lon": 16.5168
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Corigliano-Rossano",
+        "de": "Corigliano-Rossano",
+        "en": "Corigliano-Rossano",
+        "es": "Corigliano-Rossano",
+        "fr": "Corigliano-Rossano",
+        "it": "Corigliano-Rossano",
+        "nl": "Corigliano-Rossano"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-cosenza",
+      "name": "Cosenza",
+      "route": "/places/italy/cosenza",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 39.2985,
+        "lon": 16.2537
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cosenza",
+        "de": "Cosenza",
+        "en": "Cosenza",
+        "es": "Cosenza",
+        "fr": "Cosenza",
+        "it": "Cosenza",
+        "nl": "Cosenza"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

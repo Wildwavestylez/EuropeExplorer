@@ -1,0 +1,73 @@
+{
+  "cell_id": "128-196",
+  "bounds": {
+    "minLat": 38,
+    "maxLat": 39,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "it-catanzaro",
+      "name": "Catanzaro",
+      "route": "/places/italy/catanzaro",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 38.9059,
+        "lon": 16.5944
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Catanzaro",
+        "de": "Catanzaro",
+        "en": "Catanzaro",
+        "es": "Catanzaro",
+        "fr": "Catanzaro",
+        "it": "Catanzaro",
+        "nl": "Catanzaro"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-lamezia-terme",
+      "name": "Lamezia Terme",
+      "route": "/places/italy/lamezia-terme",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 38.9676,
+        "lon": 16.3092
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lamezia Terme",
+        "de": "Lamezia Terme",
+        "en": "Lamezia Terme",
+        "es": "Lamezia Terme",
+        "fr": "Lamezia Terme",
+        "it": "Lamezia Terme",
+        "nl": "Lamezia Terme"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "registry_version": 1805,
+  "registry_version": 1810,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "supported_languages": [
     "cs",
     "de",
@@ -96234,6 +96234,221 @@
         "Calabria Italy"
       ],
       "editorial_notes": "Sedmijazyčná regionální SEO landing page; Calabria is region, not city. Southern tip of mainland Italy between Tyrrhenian and Ionian seas; varied beaches, cliffs, Tropea, Scilla, Reggio Calabria, Riace Bronzes, Magna Graecia, Sila, Pollino, Aspromonte, lakes, national parks and mountain trails. Regional center 38.9,16.5 zoom 7. Photo Ciminà.jpg, Nicoletta Ielasi, Wikimedia Commons, CC BY-SA 4.0; countryside of Ciminà in Aspromonte National Park. SEO_SEQUENCE.md item 2470."
+    },
+    {
+      "id": "it-catanzaro",
+      "name": "Catanzaro",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/catanzaro",
+      "source_file": "seo-pages/places/italy/catanzaro.js",
+      "coordinates": {
+        "lat": 38.9059,
+        "lon": 16.5944
+      },
+      "parent_id": "it-calabria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Catanzaro",
+        "de": "Catanzaro",
+        "en": "Catanzaro",
+        "es": "Catanzaro",
+        "fr": "Catanzaro",
+        "it": "Catanzaro",
+        "nl": "Catanzaro"
+      },
+      "aliases": [
+        "Catanzaro",
+        "Catanzaro Italy",
+        "Catanzaro Calabria"
+      ],
+      "editorial_notes": "Seven-language city page, map center 38.9059,16.5944, zoom 14. Hero image Catanzaro.jpg, August Dominus, Wikimedia Commons. SEO_SEQUENCE.md item 2471. Verified Wikimedia Commons photo: Catanzaro.jpg, August Dominus, CC0 1.0; https://commons.wikimedia.org/wiki/File:Catanzaro.jpg."
+    },
+    {
+      "id": "it-lamezia-terme",
+      "name": "Lamezia Terme",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/lamezia-terme",
+      "source_file": "seo-pages/places/italy/lamezia-terme.js",
+      "coordinates": {
+        "lat": 38.9676,
+        "lon": 16.3092
+      },
+      "parent_id": "it-calabria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lamezia Terme",
+        "de": "Lamezia Terme",
+        "en": "Lamezia Terme",
+        "es": "Lamezia Terme",
+        "fr": "Lamezia Terme",
+        "it": "Lamezia Terme",
+        "nl": "Lamezia Terme"
+      },
+      "aliases": [
+        "Lamezia Terme",
+        "Lamezia Terme Italy",
+        "Lamezia Terme Calabria"
+      ],
+      "editorial_notes": "Seven-language city page, map center 38.9676,16.3092, zoom 14. Hero image Lamezia Terme.jpg, FedericaG rizzo, Wikimedia Commons. SEO_SEQUENCE.md item 2472. Verified Wikimedia Commons photo: Lamezia Terme.jpg, FedericaG rizzo, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Lamezia_Terme.jpg."
+    },
+    {
+      "id": "it-cosenza",
+      "name": "Cosenza",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/cosenza",
+      "source_file": "seo-pages/places/italy/cosenza.js",
+      "coordinates": {
+        "lat": 39.2985,
+        "lon": 16.2537
+      },
+      "parent_id": "it-calabria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cosenza",
+        "de": "Cosenza",
+        "en": "Cosenza",
+        "es": "Cosenza",
+        "fr": "Cosenza",
+        "it": "Cosenza",
+        "nl": "Cosenza"
+      },
+      "aliases": [
+        "Cosenza",
+        "Cosenza Italy",
+        "Cosenza Calabria"
+      ],
+      "editorial_notes": "Seven-language city page, map center 39.2985,16.2537, zoom 14. Hero image Cosenza, centro storico.jpg, Giorgio Grano, Wikimedia Commons. SEO_SEQUENCE.md item 2473. Verified Wikimedia Commons photo: Cosenza, centro storico.jpg, Giorgio Grano, CC0 1.0; https://commons.wikimedia.org/wiki/File:Cosenza,_centro_storico.jpg."
+    },
+    {
+      "id": "it-corigliano-rossano",
+      "name": "Corigliano-Rossano",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/corigliano-rossano",
+      "source_file": "seo-pages/places/italy/corigliano-rossano.js",
+      "coordinates": {
+        "lat": 39.5957,
+        "lon": 16.5168
+      },
+      "parent_id": "it-calabria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Corigliano-Rossano",
+        "de": "Corigliano-Rossano",
+        "en": "Corigliano-Rossano",
+        "es": "Corigliano-Rossano",
+        "fr": "Corigliano-Rossano",
+        "it": "Corigliano-Rossano",
+        "nl": "Corigliano-Rossano"
+      },
+      "aliases": [
+        "Corigliano-Rossano",
+        "Corigliano-Rossano Italy",
+        "Corigliano-Rossano Calabria"
+      ],
+      "editorial_notes": "Seven-language city page, map center 39.5957,16.5168, zoom 14. Hero image Corigliano-Rossano - Castello di Corigliano Calabro - 4.jpg, Antonina Dattola, Wikimedia Commons. SEO_SEQUENCE.md item 2474. Verified Wikimedia Commons photo: Corigliano-Rossano - Castello di Corigliano Calabro - 4.jpg, Antonina Dattola, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Corigliano-Rossano_-_Castello_di_Corigliano_Calabro_-_4.jpg."
+    },
+    {
+      "id": "it-crotone",
+      "name": "Crotone",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/crotone",
+      "source_file": "seo-pages/places/italy/crotone.js",
+      "coordinates": {
+        "lat": 39.0808,
+        "lon": 17.1275
+      },
+      "parent_id": "it-calabria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Crotone",
+        "de": "Crotone",
+        "en": "Crotone",
+        "es": "Crotone",
+        "fr": "Crotone",
+        "it": "Crotone",
+        "nl": "Crotone"
+      },
+      "aliases": [
+        "Crotone",
+        "Crotone Italy",
+        "Crotone Calabria"
+      ],
+      "editorial_notes": "Seven-language city page, map center 39.0808,17.1275, zoom 14. Hero image Crotone - Piazza Pitagora - 2.jpg, Benjamin Smith, Wikimedia Commons. SEO_SEQUENCE.md item 2475. Verified Wikimedia Commons photo: Crotone - Piazza Pitagora - 2.jpg, Benjamin Smith, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Crotone_-_Piazza_Pitagora_-_2.jpg."
     }
   ],
   "version": 1751
