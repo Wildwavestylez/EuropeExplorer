@@ -7,6 +7,27 @@ function normalizeLandingPalette(html){
  const palette={ '#101d2a':'#101c2b','#101d2b':'#101c2b','#101c2a':'#101c2b','#132333':'#142334','#132334':'#142334','#182a39':'#172b3e','#182a3a':'#172b3e','#e8c69f':'#f2a65a','#e8c69e':'#f2a65a','#e3ad72':'#f2a65a','#d8b080':'#f2a65a','#d4b080':'#f2a65a','#d4a875':'#f2a65a','#d4a66f':'#f2a65a','#d2a36f':'#f2a65a','#e8c69f':'#f2a65a','#f0c99e':'#f2a65a','#f0c69a':'#f2a65a','#e9c79d':'#f2a65a','#e4bd8e':'#f2a65a','#e2b783':'#f2a65a','#e0b27b':'#f2a65a' };
  return html.replace(/<style>([\s\S]*?)<\/style>/gi,(_,css)=>'<style>'+css.replace(/#[0-9a-f]{6}\b/gi,color=>palette[color.toLowerCase()]||color)+'</style>');
 }
+function repairBreadcrumbJsonLd(html){
+ return html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi,(script,json)=>{
+  let data;try{data=JSON.parse(json)}catch{return script}
+  const nodes=Array.isArray(data)?data:[data];
+  for(const node of nodes){
+   if(node?.["@type"]!=="BreadcrumbList"||!Array.isArray(node.itemListElement))continue;
+   for(const entry of node.itemListElement){
+    if(!entry||entry["@type"]!=="ListItem")continue;
+    const itemName=entry.name||entry.item?.name;
+    if(itemName&&!entry.name)entry.name=itemName;
+    if(typeof entry.item==="string"){
+     entry.item={"@id":entry.item,...(itemName?{name:itemName}:{})};
+    }else if(entry.item&&typeof entry.item==="object"){
+     if(!entry.item["@id"]&&entry.item.url)entry.item["@id"]=entry.item.url;
+     if(itemName&&!entry.item.name)entry.item.name=itemName;
+    }
+   }
+  }
+  return '<script type="application/ld+json">'+JSON.stringify(data).replace(/</g,'\\u003c')+'</script>';
+ });
+}
 function htmlResponse(body,response){const headers=new Headers(response.headers);headers.delete("content-length");headers.delete("content-encoding");headers.delete("etag");return new Response(body,{status:response.status,statusText:response.statusText,headers});}
 export async function onRequest(context){
  const response=await context.next(),type=response.headers.get("content-type")||"";
@@ -14,7 +35,7 @@ export async function onRequest(context){
  const match=new URL(context.request.url).pathname.match(/^\/([a-z]{2})(\/places\/.*)$/);if(!match)return response;
  const [,lang,route]=match,destination=registry.destinations.find(item=>item.route===route&&item.record_status==="active");
  if(!destination||!destination.supported_languages.includes(lang))return response;
- let html=normalizeLandingPalette(await response.text());if(!html.includes("</main>"))return htmlResponse(html,response);
+ let html=repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text()));if(!html.includes("</main>"))return htmlResponse(html,response);
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
