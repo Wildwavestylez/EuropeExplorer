@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/italy/marsala'
 const CENTER = { lat: '37.7980', lon: '12.4350', zoom: '16' }
-const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Marsala%20salina%20windmill.jpg?width=1600', filePage: 'https://commons.wikimedia.org/wiki/File:Marsala_salina_windmill.jpg', author: 'Mboesch', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' }
+const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Marsala-porta-garibaldi.JPG?width=1600', filePage: 'https://commons.wikimedia.org/wiki/File:Marsala-porta-garibaldi.JPG', author: 'Mboesch', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' }
 const LANGS = {
   "cs": {
     "locale": "cs_IT",
