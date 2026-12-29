@@ -1,5 +1,5 @@
 {
-  "registry_version": 1854,
+  "registry_version": 1855,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98569,6 +98569,50 @@
       ],
       "created_from": "seo_sequence_2522",
       "editorial_notes": "Ptuj is one of Slovenia's oldest towns, on the Drava in Slovenian Styria, with Roman Poetovio heritage, Ptuj Castle and its regional museum, medieval square and Kurentovanje winter carnival. Central map coordinates 46.4209,15.8677 zoom 16. Hero image Ptuj Castle, Slovenia.jpg, author Viktar Palstsiuk, CC BY-SA 4.0. Sources: https://www.visitptuj.eu/ ; https://www.ptuj.si/ ; https://commons.wikimedia.org/wiki/File:Ptuj_Castle,_Slovenia.jpg."
+    },
+    {
+      "id": "si-slovenj-gradec",
+      "name": "Slovenj Gradec",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/slovenj-gradec",
+      "source_file": "seo-pages/places/slovenia/slovenj-gradec.js",
+      "coordinates": {
+        "lat": 46.5091,
+        "lon": 15.0792
+      },
+      "parent_id": "si-koroska",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slovenj Gradec",
+        "de": "Slovenj Gradec",
+        "en": "Slovenj Gradec",
+        "es": "Slovenj Gradec",
+        "fr": "Slovenj Gradec",
+        "it": "Slovenj Gradec",
+        "nl": "Slovenj Gradec"
+      },
+      "aliases": [
+        "Slovenj Gradec",
+        "Slovenjgradec",
+        "Slovenj Gradec, Slovenia"
+      ],
+      "created_from": "seo_sequence_2524",
+      "editorial_notes": "Koroška’s historic cultural centre in the Mislinja Valley; town rights in 1267; medieval core, St Elizabeth Church consecrated 1251, Holy Spirit church frescoes, Rotenturn, Koroška museum and art gallery, Hugo Wolf birthplace museum (born 1860), UN Messenger of Peace title in 1989; mountain gateway to Pohorje and Uršlja Gora. Coordinates 46.5091,15.0792 zoom 16. Hero photo CC BY-SA 4.0 Ajznponar: https://commons.wikimedia.org/wiki/File:Slovenj_Gradec,_Trg_svobode_and_St._Elizabeth_church.jpg. Sources: https://www.slovenjgradec.si/en/About-the-City ; https://koroska.si/en/plan-your-visit/about-destination/slovenj-gradec/ ; https://culture.gov.si/en/Birthplace_of_Hugo_Wolf"
     }
   ],
   "version": 1751
