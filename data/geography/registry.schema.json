@@ -341,6 +341,10 @@
         },
         "allOf": [
           {
+            "if": { "properties": { "discovery_scope": { "const": "regional" } }, "required": ["discovery_scope"] },
+            "then": { "properties": { "type": { "const": "region" } }, "required": ["type"] }
+          },
+          {
             "if": {
               "required": [
                 "local_discovery_mode"
