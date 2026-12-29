@@ -67,7 +67,7 @@ jobs:
         id: registration
         if: steps.plan.outputs.pending_registration_changed == 'true' || steps.plan.outputs.run_full_geography == 'true'
         env:
-          EE_PENDING_DESTINATION_IDS: it-messina
+          EE_PENDING_DESTINATION_IDS: it-messina,it-sciacca
         run: node scripts/geography/apply-pending-destination-registrations.mjs
 
       - name: Regenerate sitemap from current destination registry
