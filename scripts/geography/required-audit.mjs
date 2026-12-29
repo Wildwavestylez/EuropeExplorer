@@ -7,6 +7,7 @@ const read = file => JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))
 const registry = read('data/geography/registry.json')
 const publicDestinations = registry.destinations.filter(d => d.record_status === 'active' && ['source_implemented','published'].includes(d.publication_status))
 const eligible = publicDestinations.filter(d => d.type !== 'region')
+const mapDestinations = publicDestinations.filter(d => d.type !== 'region')
 const ids = new Set(eligible.map(d => d.id))
 const routes = new Set(eligible.map(d => d.route))
 const errors = []
@@ -19,10 +20,10 @@ for (const cell of mapManifest.cells || []) {
   for (const destination of shard.destinations || []) mapIds.add(destination.id)
 }
 if (mapManifest.source_registry_version !== registry.registry_version) errors.push('SEO map manifest registry version is stale')
-if (mapManifest.destination_count !== publicDestinations.length) errors.push('SEO map destination count mismatch')
+if (mapManifest.destination_count !== mapDestinations.length) errors.push('SEO map destination count mismatch')
 for (const d of publicDestinations) {
   if (!d.id || !d.route || !d.source_file || !fs.existsSync(path.join(root,d.source_file))) errors.push('Missing registry/source registration: '+d.id)
-  if (!mapIds.has(d.id)) errors.push('Missing SEO map point: '+d.id)
+  if (d.type !== 'region' && !mapIds.has(d.id)) errors.push('Missing SEO map point: '+d.id)
   for (const locale of locales) {
     const url = 'https://europe-explorer.org/'+locale+d.route
     if (!sitemapUrls.has(url)) errors.push('Missing sitemap locale URL: '+d.id+' '+locale)
