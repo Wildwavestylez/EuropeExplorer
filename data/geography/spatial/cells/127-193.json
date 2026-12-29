@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-agrigento",
+      "name": "Agrigento",
+      "route": "/places/italy/agrigento",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 37.2922,
+        "lon": 13.5881
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Agrigento",
+        "de": "Agrigent",
+        "en": "Agrigento",
+        "es": "Agrigento",
+        "fr": "Agrigente",
+        "it": "Agrigento",
+        "nl": "Agrigento"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-sciacca",
       "name": "Sciacca",
       "route": "/places/italy/sciacca",
