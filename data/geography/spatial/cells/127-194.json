@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-enna",
+      "name": "Enna",
+      "route": "/places/italy/enna",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 37.5659,
+        "lon": 14.2794
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Enna",
+        "de": "Enna",
+        "en": "Enna",
+        "es": "Enna",
+        "fr": "Enna",
+        "it": "Enna",
+        "nl": "Enna"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-gela",
       "name": "Gela",
       "route": "/places/italy/gela",
