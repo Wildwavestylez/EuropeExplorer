@@ -813,7 +813,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'germany/sangerhausen.js', slug: '/places/germany/sangerhausen', name: 'Sangerhausen', lat: '51.4728', lon: '11.2957', mapLat: '51.4728', mapLon: '11.2957', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/eckernfoerde.js', slug: '/places/germany/eckernfoerde', name: 'Eckernförde', lat: '54.4721', lon: '9.8370', mapLat: '54.4721', mapLon: '9.8370', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'italy/enna.js', slug: '/places/italy/enna', name: 'Enna', lat: '37.5659', lon: '14.2794', mapLat: '37.5659', mapLon: '14.2794', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
-  { file: 'italy/siracusa.js', slug: '/places/italy/siracusa', name: 'Siracusa (Syracuse)', lat: '37.0606', lon: '15.2939', mapLat: '37.0606', mapLon: '15.2939', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'italy/siracusa.js', slug: '/places/italy/siracusa', name: 'Siracusa', lat: '37.0606', lon: '15.2939', mapLat: '37.0606', mapLon: '15.2939', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
 ])
 
