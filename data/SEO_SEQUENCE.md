@@ -2498,11 +2498,11 @@ První společně potvrzené destinace v pořadí výroby:
 2479. Vibo Valentia – hlavní město provincie Vibo Valentia, historické město na kopci s hradem, archeologickým muzeem a výhledy na pobřeží — HOTOVO
 2480. Tropea – významné město provincie Vibo Valentia, ikonické přímořské letovisko s historickým centrem na útesu, plážemi a svatyní Santa Maria dell’Isola — HOTOVO
 
-2481. Sicilia (Sicílie) – regionální přehled největšího ostrova Středomoří, sopečné krajiny Etny, antických památek, barokních měst, pobřeží a menších ostrovů
-2482. Palermo – hlavní město regionu Sicilia a metropolitní oblasti Palermo, kulturní centrum s arab normanskými památkami, historickými trhy a paláci
-2483. Cefalù – významné město metropolitní oblasti Palermo, přímořské historické centrum s normanskou katedrálou, plážemi a skalním masivem La Rocca
-2484. Catania – hlavní město metropolitní oblasti Catania, barokní město pod Etnou s historickým centrem, tržišti a černým lávovým kamenem
-2485. Acireale – významné město metropolitní oblasti Catania, barokní centrum na pobřeží s kostely, karnevalovou tradicí a výhledy na Etnu
+2481. Sicilia (Sicílie) – regionální přehled největšího ostrova Středomoří, sopečné krajiny Etny, antických památek, barokních měst, pobřeží a menších ostrovů — HOTOVO
+2482. Palermo – hlavní město regionu Sicilia a metropolitní oblasti Palermo, kulturní centrum s arab normanskými památkami, historickými trhy a paláci — HOTOVO
+2483. Cefalù – významné město metropolitní oblasti Palermo, přímořské historické centrum s normanskou katedrálou, plážemi a skalním masivem La Rocca — HOTOVO
+2484. Catania – hlavní město metropolitní oblasti Catania, barokní město pod Etnou s historickým centrem, tržišti a černým lávovým kamenem — HOTOVO
+2485. Acireale – významné město metropolitní oblasti Catania, barokní centrum na pobřeží s kostely, karnevalovou tradicí a výhledy na Etnu — HOTOVO
 2486. Messina – hlavní město metropolitní oblasti Messina, přístavní město u průlivu s katedrálou, astronomickými hodinami a výhledy na Kalábrii
 2487. Taormina – významné město metropolitní oblasti Messina, proslulé antickým divadlem, historickými uličkami a panoramaty Etny i moře
 2488. Agrigento – hlavní město provincie Agrigento, historické město u Údolí chrámů UNESCO a jižního pobřeží Sicílie
