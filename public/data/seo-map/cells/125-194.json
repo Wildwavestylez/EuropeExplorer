@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "mt-birkirkara",
+      "name": "Birkirkara",
+      "localized_names": {
+        "cs": "Birkirkara",
+        "de": "Birkirkara",
+        "en": "Birkirkara",
+        "es": "Birkirkara",
+        "fr": "Birkirkara",
+        "it": "Birkirkara",
+        "nl": "Birkirkara"
+      },
+      "country_code": "MT",
+      "type": "city",
+      "coordinates": {
+        "lat": 35.89667,
+        "lon": 14.4625
+      },
+      "route": "/places/malta/birkirkara",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "mt-malta",
       "name": "Malta",
       "localized_names": {

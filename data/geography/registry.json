@@ -1,5 +1,5 @@
 {
-  "registry_version": 1848,
+  "registry_version": 1849,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98270,6 +98270,67 @@
         "https://commons.wikimedia.org/wiki/File:Wignacourt_Tower,_St_Paul%27s_Bay,_Malta.jpg"
       ],
       "editorial_notes": "Malta's northeast coastal locality, approx 16 km from Valletta, including historic San Pawl, Bugibba, Qawra, Xemxija and Mistra areas. St Paul shipwreck around AD 60 is tradition associated with bay and islets; archaeological heritage includes prehistoric tombs, Neolithic temples, Punic remains and Roman road/baths/apiary at Xemxija. Wignacourt Tower completed in 1610, first coastal defence tower in Malta network. Coastline promenades, beaches and coves. Map center St Paul's waterfront / bay 35.95105,14.40826 zoom 15. Hero photo Wignacourt Tower by Marika Caruana, Wikimedia Commons CC BY-SA 4.0."
+    },
+    {
+      "id": "mt-birkirkara",
+      "name": "Birkirkara",
+      "country_code": "MT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/malta/birkirkara",
+      "source_file": "seo-pages/places/malta/birkirkara.js",
+      "coordinates": {
+        "lat": 35.89667,
+        "lon": 14.4625
+      },
+      "parent_id": "mt-malta",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Birkirkara",
+        "de": "Birkirkara",
+        "en": "Birkirkara",
+        "es": "Birkirkara",
+        "fr": "Birkirkara",
+        "it": "Birkirkara",
+        "nl": "Birkirkara"
+      },
+      "aliases": [
+        "Birkirkara",
+        "B’Kara",
+        "B'Kara",
+        "Birchircara",
+        "Birkirkara Malta"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/St_Helen_Basilica_04.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:St_Helen_Basilica_04.jpg",
+        "author": "Continentaleurope",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sources": [
+        "https://birkirkaralc.gov.mt/en/page/6/",
+        "https://birkirkaralc.gov.mt/en/homepage/geography-and-history/",
+        "https://birkirkaralc.gov.mt/en/historical-places/",
+        "https://stelenamuseum.com/museum/four-main-themes/",
+        "https://birchircararailwaymuseum.com/",
+        "https://maltarailway.net/discover/stations/birkirkara-3/",
+        "https://commons.wikimedia.org/wiki/File:St_Helen_Basilica_04.jpg"
+      ],
+      "editorial_notes": "Birkirkara is one of Malta's largest and oldest central localities; historic center with traditional narrow streets, multiple churches and St Helen Basilica. Basilica construction began 1727; famed for large bell and patron saint procession. Malta Railway opened 1883, Birkirkara station was key stop on Valletta-Rabat route, closed 1931; station survives in public garden with railway museum and original preserved carriage. During WWII the town housed government offices and artistic treasures moved from heavily bombed harbour area. Map center 35.89667,14.46250 zoom 16. Main image St Helen Basilica 04 by Continentaleurope, Wikimedia Commons CC BY 4.0. Sources local council, St Helen Museum, Malta Railway history and Commons file."
     }
   ],
   "version": 1751

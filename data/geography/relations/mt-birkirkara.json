@@ -1,0 +1,467 @@
+{
+  "destination_id": "mt-birkirkara",
+  "locales": {
+    "cs": [
+      {
+        "id": "mt-valletta",
+        "name": "Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-st-pauls-bay",
+        "name": "St. Paul’s Bay",
+        "route": "/places/malta/st-pauls-bay",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 149
+      }
+    ],
+    "de": [
+      {
+        "id": "mt-valletta",
+        "name": "Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-st-pauls-bay",
+        "name": "St. Paul’s Bay",
+        "route": "/places/malta/st-pauls-bay",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 149
+      }
+    ],
+    "en": [
+      {
+        "id": "mt-valletta",
+        "name": "Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-st-pauls-bay",
+        "name": "St. Paul’s Bay",
+        "route": "/places/malta/st-pauls-bay",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 149
+      }
+    ],
+    "es": [
+      {
+        "id": "mt-valletta",
+        "name": "La Valeta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-st-pauls-bay",
+        "name": "St. Paul’s Bay",
+        "route": "/places/malta/st-pauls-bay",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 149
+      }
+    ],
+    "fr": [
+      {
+        "id": "mt-valletta",
+        "name": "La Valette",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "mt-malta",
+        "name": "Malte",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-st-pauls-bay",
+        "name": "St. Paul’s Bay",
+        "route": "/places/malta/st-pauls-bay",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Raguse",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Syracuse",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 149
+      }
+    ],
+    "it": [
+      {
+        "id": "mt-valletta",
+        "name": "La Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-st-pauls-bay",
+        "name": "St. Paul’s Bay",
+        "route": "/places/malta/st-pauls-bay",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 149
+      }
+    ],
+    "nl": [
+      {
+        "id": "mt-valletta",
+        "name": "Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-st-pauls-bay",
+        "name": "St. Paul’s Bay",
+        "route": "/places/malta/st-pauls-bay",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 149
+      }
+    ]
+  }
+}
