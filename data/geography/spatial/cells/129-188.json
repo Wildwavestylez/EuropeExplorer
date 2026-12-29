@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-carbonia",
+      "name": "Carbonia",
+      "route": "/places/italy/carbonia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 39.1657,
+        "lon": 8.5259
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Carbonia",
+        "de": "Carbonia",
+        "en": "Carbonia",
+        "es": "Carbonia",
+        "fr": "Carbonia",
+        "it": "Carbonia",
+        "nl": "Carbonia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-iglesias",
       "name": "Iglesias",
       "route": "/places/italy/iglesias",
