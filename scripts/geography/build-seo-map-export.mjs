@@ -19,7 +19,8 @@ const stableJson = value => JSON.stringify(value, null, 2) + "\n";
 // route. Deployment verification is tracked separately and is not an eligibility gate.
 function isPublicDestination(destination) {
   return destination.record_status === "active"
-    && ["source_implemented", "published"].includes(destination.publication_status);
+    && ["source_implemented", "published"].includes(destination.publication_status)
+    && destination.type !== "region";
 }
 
 export function buildSeoMapExport(registry) {
