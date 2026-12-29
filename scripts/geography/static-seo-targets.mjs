@@ -6,7 +6,7 @@ export const LOCALES = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Country guide routes served from seo-pages/places/<country>.js.
 // Vatican is listed in the sitemap but has no page source yet; it is skipped
 // with a warning until a source file exists.
-export const COUNTRY_ROUTES = ['czechia', 'austria', 'italy', 'slovakia', 'vatican']
+export const COUNTRY_ROUTES = ['czechia', 'austria', 'italy', 'slovakia', 'slovenia', 'vatican']
 
 // Every active destination, region guide and country guide is rendered to
 // static HTML at build time. Page sources live in seo-pages/ (outside
