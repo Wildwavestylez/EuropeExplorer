@@ -2,227 +2,261 @@ import regionRegistry from '../../../data/geography/regions.json' with { type: '
 import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
 
 const SITE = 'https://europe-explorer.org'
-const SLUG = '/places/slovakia/bratislava-region'
-const REGION_ID = 'sk-bratislava-region'
-const CENTER = { lat: 48.25, lon: 17.35, zoom: 9 }
+const SLUG = '/places/slovenia/pomurska'
+const REGION_ID = 'si-pomurska'
+const CENTER = { lat: 46.65, lon: 16.15, zoom: 9 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const REGION = regionRegistry.regions.find(region => region.id === REGION_ID)
 
 const LANGS = {
-  cs: {
-    locale: 'cs_SK', name: 'Bratislavský kraj',
-    title: 'Bratislavský kraj – Bratislava, Malé Karpaty a Podunají | Europe Explorer',
-    description: 'Poznejte Bratislavský kraj: korunovační Bratislavu, Malé Karpaty, Záhoří, Podunajskou nížinu a krajinu na soutoku evropských hranic.',
-    kicker: 'Metropole na Dunaji, vinohrady a krajina mezi Karpaty a řekou',
-    hook: 'Bratislavský kraj je nejzápadnější částí Slovenska a místem, kde se setkávají různé podoby střední Evropy. Bratislava vyrůstá na Dunaji s dědictvím někdejšího korunovačního města, zatímco severovýchodní obzor zvedají zalesněné svahy Malých Karpat. Na západě se otevírá rovinatější Záhoří, na jihu a východě Podunajská nížina s vodními rameny, lužní krajinou a zemědělskými oblastmi.',
-    scope: 'Jde o samosprávný kraj, nikoli pouze o okolí hlavního města. Zahrnuje Bratislavu a okresy Malacky, Pezinok a Senec; jeho krajina sahá od Záhoří přes Malé Karpaty až k Podunají.',
-    cta: 'Prozkoumat kraj na mapě',
-    areasHeading: 'Čtyři odlišné tváře kraje',
-    areasIntro: 'Na relativně malém území se střídá velkoměstské prostředí, karpatské lesy, vinařské svahy i nížinná krajina Dunaje.',
-    placesHeading: 'Města a místa k objevování',
-    placesIntro: 'Odkazy vedou pouze na samostatné průvodce, které už jsou v Europe Exploreru skutečně dokončené.',
-    emptyPlaces: 'Další městské a místní průvodce pro Bratislavský kraj připravujeme. Odkazy přidáme po dokončení jednotlivých stránek.',
-    back: 'Zpět na průvodce Slovenskem',
-    tag: 'REGIONÁLNÍ PRŮVODCE',
-    areas: [
-      ['Bratislava a Dunaj', 'Hlavní město s korunovační minulostí, historickým centrem a polohou na významné evropské řece.'],
-      ['Malé Karpaty a vinařská města', 'Lesnaté pohoří severovýchodně od Bratislavy, pod jehož svahy leží tradiční vinařská města a obce.'],
-      ['Záhoří', 'Západní část kraje s borovými lesy, písečnými půdami, rybníky a otevřenou krajinou směrem k Moravě.'],
-      ['Podunají a okolí Sence', 'Nížinná krajina na jihu a východě kraje, vodní plochy, říční ramena a rekreační zázemí v okolí Sence.']
+  "cs": {
+    "locale": "cs_SI",
+    "name": "Pomursko",
+    "title": "Pomursko – řeka Mura, termální prameny a panonská krajina | Europe Explorer",
+    "description": "Objevte Pomursko na severovýchodě Slovinska: řeku Muru, roviny Prekmurje, zelené kopce Gorička, vinice Jeruzalema a termální lázně.",
+    "kicker": "Panonský kout Slovinska mezi řekou, vinicemi a termálními prameny",
+    "hook": "Pomursko leží na severovýchodním okraji Slovinska, kde se krajina otevírá do panonských rovin a podél řeky Mury. Statistický region spojuje Prekmurje na sever od řeky s oblastí Prlekija na jihu; mezi nimi se střídají úrodná pole, mokřady, mírné kopce Gorička a vinice Jeruzalema. Region je známý termálními a minerálními prameny, malými městy, tradičními vesnicemi i kulturními vlivy sousedního Maďarska. Je to klidnější část země, která nabízí jinou tvář Slovinska než alpské hory a jadranské pobřeží.",
+    "scope": "Pomurský statistický region má 1 336 km² a tvoří jej 27 obcí. Mapa otevírá severovýchod Slovinska kolem Murské Soboty, Mury, Gorička a Lendavských i jeruzalémských vinic.",
+    "cta": "Prozkoumat Pomursko na mapě",
+    "areasHeading": "Čtyři krajinné tváře Pomurska",
+    "areasIntro": "Od širokých rovin podél Mury po zvlněné vinice a termální místa se region mění v krátkých vzdálenostech",
+    "placesHeading": "Města a místa k objevování",
+    "placesIntro": "Přehled bude propojovat samostatné průvodce Europe Exploreru, jakmile budou jednotlivé stránky dokončené.",
+    "emptyPlaces": "Městské a místní průvodce Pomurskem se budou postupně doplňovat po dokončení vlastních landing pages.",
+    "back": "Zpět na průvodce Slovinskem",
+    "tag": "POMURSKO · SLOVINSKO",
+    "areas": [
+      [
+        "Prekmurje a roviny Mury",
+        "Rozlehlá zemědělská krajina na sever od řeky, s mokřady, vesnicemi, Murskou Sobotou a tradičními místními chutěmi."
+      ],
+      [
+        "Goričko a hrad Grad",
+        "Mírně zvlněné severní kopce, lesy a chráněná krajina Goričko; výraznou historickou dominantou je hrad Grad."
+      ],
+      [
+        "Lendavské a jeruzalémské vinice",
+        "Východní a jižní svahy přecházejí do vinařské krajiny, vyhlídek, malých sklepů a venkovských cest."
+      ],
+      [
+        "Mura, lázně a prameny",
+        "Řeka Mura propojuje krajinu s termálními a minerálními prameny v Moravských Toplicích, Radenci, Banovci a Lendavě."
+      ]
     ]
   },
-  de: {
-    locale: 'de_SK', name: 'Bratislavaer Region',
-    title: 'Bratislavaer Region – Donau, Kleine Karpaten und Weinorte | Europe Explorer',
-    description: 'Entdecken Sie die Region Bratislava mit der Krönungsstadt an der Donau, den Kleinen Karpaten, Záhorie und dem Donautiefland.',
-    kicker: 'Eine Donaumetropole zwischen Karpaten, Weinbergen und Tiefland',
-    hook: 'Die Region Bratislava bildet den westlichsten Teil der Slowakei und vereint unterschiedliche Landschaften Mitteleuropas. Bratislava liegt an der Donau und bewahrt das Erbe einer ehemaligen Krönungsstadt. Im Nordosten erheben sich die bewaldeten Hänge der Kleinen Karpaten. Im Westen öffnet sich die flachere Landschaft von Záhorie, während im Süden und Osten das Donautiefland mit Flussarmen, Auen und landwirtschaftlich geprägten Ebenen liegt.',
-    scope: 'Es handelt sich um eine selbstverwaltete Region und nicht nur um das Umland der Hauptstadt. Sie umfasst Bratislava sowie die Bezirke Malacky, Pezinok und Senec und reicht von Záhorie über die Kleinen Karpaten bis zur Donau.',
-    cta: 'Die Region auf der Karte entdecken',
-    areasHeading: 'Vier Landschaften der Region',
-    areasIntro: 'Auf engem Raum wechseln sich Großstadt, Karpatenwälder, Weinberge und die weite Landschaft der Donau ab.',
-    placesHeading: 'Städte und Orte zum Entdecken',
-    placesIntro: 'Die Links führen ausschließlich zu eigenständigen Reiseführern, die bei Europe Explorer bereits umgesetzt sind.',
-    emptyPlaces: 'Weitere Stadt- und Ortsführer für die Region Bratislava sind in Vorbereitung und werden nach Fertigstellung ergänzt.',
-    back: 'Zurück zum Slowakei-Reiseführer',
-    tag: 'REGIONALER REISEFÜHRER',
-    areas: [
-      ['Bratislava und die Donau', 'Die Hauptstadt mit Krönungsgeschichte, historischem Zentrum und ihrer Lage am bedeutenden europäischen Strom.'],
-      ['Kleine Karpaten und Weinorte', 'Bewaldetes Gebirge nordöstlich von Bratislava, an dessen Hängen traditionsreiche Weinorte liegen.'],
-      ['Záhorie', 'Der westliche Teil der Region mit Kiefernwäldern, sandigen Böden, Teichen und offenen Landschaften Richtung March.'],
-      ['Donautiefland und Senec', 'Flache Landschaften im Süden und Osten mit Flussarmen, Wasserflächen und Erholungsgebieten rund um Senec.']
+  "de": {
+    "locale": "de_SI",
+    "name": "Pomurska-Region",
+    "title": "Pomurska – Mur, Thermalquellen und pannonische Landschaft | Europe Explorer",
+    "description": "Entdecken Sie Pomurska im Nordosten Sloweniens: die Mur, die Ebene von Prekmurje, die Hügel von Goričko, Weinberge und Thermalbäder.",
+    "kicker": "Pannonischer Winkel Sloweniens zwischen Fluss, Weinbergen und Thermalquellen",
+    "hook": "Pomurska liegt am nordöstlichen Rand Sloweniens, wo sich das Land in die pannonischen Ebenen und entlang der Mur öffnet. Die statistische Region verbindet Prekmurje nördlich des Flusses mit Prlekija im Süden; dazwischen wechseln fruchtbare Felder, Feuchtgebiete, sanfte Hügel von Goričko und die Weinberge von Jeruzalem. Bekannt ist die Region für Thermal- und Mineralquellen, kleine Städte, traditionelle Dörfer und kulturelle Einflüsse des benachbarten Ungarn. Sie zeigt eine ruhigere Seite Sloweniens, fern der alpinen Berge und der Adriaküste.",
+    "scope": "Die statistische Region Pomurska umfasst 1.336 km² und 27 Gemeinden. Die Karte öffnet den Nordosten Sloweniens rund um Murska Sobota, die Mur, Goričko und die Weinlandschaften von Lendava und Jeruzalem.",
+    "cta": "Pomurska auf der Karte entdecken",
+    "areasHeading": "Vier Landschaften von Pomurska",
+    "areasIntro": "Von den weiten Ebenen an der Mur bis zu sanften Weinbergen und Thermalorten verändert sich die Region auf kurzen Wegen.",
+    "placesHeading": "Städte und Orte zum Entdecken",
+    "placesIntro": "Hier werden eigenständige Europe-Explorer-Führer verlinkt, sobald die jeweiligen Seiten fertiggestellt sind.",
+    "emptyPlaces": "Stadt- und Ortsführer für Pomurska werden nach Fertigstellung ihrer eigenen Landingpages schrittweise ergänzt.",
+    "back": "Zurück zum Slowenien-Reiseführer",
+    "tag": "POMURSKA · SLOWENIEN",
+    "areas": [
+      [
+        "Prekmurje und die Mur-Ebene",
+        "Weite Agrarlandschaft nördlich des Flusses mit Feuchtgebieten, Dörfern, Murska Sobota und regionaler Küche."
+      ],
+      [
+        "Goričko und Schloss Grad",
+        "Sanfte nördliche Hügel, Wälder und das Landschaftsschutzgebiet Goričko; Schloss Grad ist ein markantes historisches Wahrzeichen."
+      ],
+      [
+        "Weinberge von Lendava und Jeruzalem",
+        "Die östlichen und südlichen Hänge gehen in Weinlandschaften mit Aussichtspunkten, kleinen Kellern und ländlichen Wegen über."
+      ],
+      [
+        "Mur, Thermen und Quellen",
+        "Die Mur verbindet die Landschaft mit Thermal- und Mineralquellen in Moravske Toplice, Radenci, Banovci und Lendava."
+      ]
     ]
   },
-  en: {
-    locale: 'en_US', name: 'Bratislava Region',
-    title: 'Bratislava Region – the Danube, Little Carpathians and wine country | Europe Explorer',
-    description: 'Explore Slovakia’s Bratislava Region: the historic capital on the Danube, the Little Carpathians, Záhorie and the Danubian Lowland.',
-    kicker: 'A Danube capital between the Carpathians, vineyards and lowlands',
-    hook: 'The Bratislava Region is Slovakia’s westernmost region and a meeting point of several Central European landscapes. Bratislava stands on the Danube, shaped by its past as a coronation city. The wooded slopes of the Little Carpathians rise to the north-east, while the flatter Záhorie landscape opens to the west. South and east of the capital, the Danubian Lowland brings river channels, floodplain scenery and broad agricultural plains.',
-    scope: 'This is an administrative self-governing region, not simply the area around the capital. It includes Bratislava and the districts of Malacky, Pezinok and Senec, extending from Záhorie across the Little Carpathians to the Danube lowlands.',
-    cta: 'Explore the region on the map',
-    areasHeading: 'Four sides of the region',
-    areasIntro: 'Within a relatively compact area, urban life gives way to Carpathian woodland, vineyard slopes and the open landscapes of the Danube.',
-    placesHeading: 'Towns and places to discover',
-    placesIntro: 'Links are shown only for dedicated guides that have already been implemented in Europe Explorer.',
-    emptyPlaces: 'More town and local guides for the Bratislava Region are being prepared and will appear here when complete.',
-    back: 'Back to the Slovakia guide',
-    tag: 'REGIONAL GUIDE',
-    areas: [
-      ['Bratislava and the Danube', 'The capital, with its coronation heritage, historic centre and setting beside a major European river.'],
-      ['Little Carpathians and wine towns', 'A wooded mountain range north-east of Bratislava, with traditional wine towns and villages along its foothills.'],
-      ['Záhorie', 'The region’s western landscape of pine forests, sandy soils, ponds and open country towards the Morava River.'],
-      ['Danubian Lowland and Senec', 'Lowland scenery south and east of the capital, with river channels, lakes and recreation around Senec.']
+  "en": {
+    "locale": "en_SI",
+    "name": "Pomurska Region",
+    "title": "Pomurska – the Mura River, thermal springs and Pannonian landscapes | Europe Explorer",
+    "description": "Explore Pomurska in northeastern Slovenia: the Mura River, Prekmurje plains, Goričko hills, Jeruzalem vineyards and thermal spas.",
+    "kicker": "Slovenia’s Pannonian corner of rivers, vineyards and thermal springs",
+    "hook": "Pomurska lies on Slovenia’s northeastern edge, where the landscape opens into Pannonian plains and follows the Mura River. The statistical region brings together Prekmurje north of the river and Prlekija to the south, with fertile fields, wetlands, the gentle hills of Goričko and the vineyards around Jeruzalem in between. It is known for thermal and mineral springs, small towns, traditional villages and cultural influences from neighbouring Hungary. This quieter part of the country offers a different Slovenia from the Alpine mountains and Adriatic coast.",
+    "scope": "The Pomurska statistical region covers 1,336 km² and includes 27 municipalities. The map opens northeastern Slovenia around Murska Sobota, the Mura, Goričko and the Lendava and Jeruzalem wine hills.",
+    "cta": "Explore Pomurska on the map",
+    "areasHeading": "Four landscapes of Pomurska",
+    "areasIntro": "From broad river plains to rolling vineyards and thermal towns, the region changes character over short distances.",
+    "placesHeading": "Towns and places to discover",
+    "placesIntro": "This directory will link to Europe Explorer guides as individual destination pages are completed.",
+    "emptyPlaces": "Pomurska town and place guides will be added progressively after their individual landing pages are finished.",
+    "back": "Back to the Slovenia guide",
+    "tag": "POMURSKA · SLOVENIA",
+    "areas": [
+      [
+        "Prekmurje and the Mura plains",
+        "Broad agricultural landscapes north of the river, with wetlands, villages, Murska Sobota and local food traditions."
+      ],
+      [
+        "Goričko and Grad Castle",
+        "Gentle northern hills, forests and the Goričko Landscape Park, with Grad Castle as a striking historic landmark."
+      ],
+      [
+        "Lendava and Jeruzalem vineyards",
+        "Eastern and southern slopes unfold into wine country, viewpoints, small cellars and rural lanes."
+      ],
+      [
+        "The Mura, spas and springs",
+        "The river connects the landscape with thermal and mineral springs at Moravske Toplice, Radenci, Banovci and Lendava."
+      ]
     ]
   },
-  es: {
-    locale: 'es_SK', name: 'Región de Bratislava',
-    title: 'Región de Bratislava – Danubio, Pequeños Cárpatos y viñedos | Europe Explorer',
-    description: 'Descubre la región eslovaca de Bratislava: la capital histórica junto al Danubio, los Pequeños Cárpatos, Záhorie y la llanura danubiana.',
-    kicker: 'Una capital del Danubio entre montañas, viñedos y llanuras',
-    hook: 'La región de Bratislava ocupa el extremo occidental de Eslovaquia y reúne varios paisajes de Europa Central. Bratislava se alza junto al Danubio y conserva el legado de su pasado como ciudad de coronación. Al noreste aparecen las laderas boscosas de los Pequeños Cárpatos; al oeste se extiende el paisaje más llano de Záhorie. Hacia el sur y el este, la llanura danubiana presenta brazos fluviales, bosques de ribera y campos abiertos.',
-    scope: 'Es una región administrativa autónoma, no solo el entorno de la capital. Incluye Bratislava y los distritos de Malacky, Pezinok y Senec, desde Záhorie y los Pequeños Cárpatos hasta las tierras bajas del Danubio.',
-    cta: 'Explorar la región en el mapa',
-    areasHeading: 'Cuatro paisajes de la región',
-    areasIntro: 'En un territorio relativamente compacto se suceden la ciudad, los bosques carpáticos, las laderas vinícolas y las llanuras del Danubio.',
-    placesHeading: 'Ciudades y lugares por descubrir',
-    placesIntro: 'Los enlaces aparecen únicamente para guías propias que ya están implementadas en Europe Explorer.',
-    emptyPlaces: 'Estamos preparando más guías de ciudades y localidades de la región de Bratislava.',
-    back: 'Volver a la guía de Eslovaquia',
-    tag: 'GUÍA REGIONAL',
-    areas: [
-      ['Bratislava y el Danubio', 'La capital, con su pasado de coronaciones, su centro histórico y su ubicación junto a un gran río europeo.'],
-      ['Pequeños Cárpatos y pueblos vinícolas', 'Una cadena montañosa boscosa al noreste de Bratislava, con localidades vinícolas tradicionales en sus laderas.'],
-      ['Záhorie', 'La parte occidental de la región, con pinares, suelos arenosos, estanques y paisajes abiertos hacia el río Morava.'],
-      ['Llanura del Danubio y Senec', 'Tierras bajas al sur y al este, con canales fluviales, lagos y zonas recreativas alrededor de Senec.']
+  "es": {
+    "locale": "es_SI",
+    "name": "Región de Pomurska",
+    "title": "Pomurska – el río Mura, aguas termales y paisaje panónico | Europe Explorer",
+    "description": "Descubre Pomurska, al noreste de Eslovenia: el río Mura, las llanuras de Prekmurje, las colinas de Goričko, viñedos y balnearios termales.",
+    "kicker": "El rincón panónico de Eslovenia entre ríos, viñedos y aguas termales",
+    "hook": "Pomurska se encuentra en el extremo nororiental de Eslovenia, donde el paisaje se abre hacia las llanuras panónicas y sigue el curso del río Mura. La región estadística reúne Prekmurje, al norte del río, y Prlekija, al sur; entre ambas aparecen campos fértiles, humedales, las suaves colinas de Goričko y los viñedos de Jeruzalem. Es conocida por sus manantiales termales y minerales, pequeñas ciudades, pueblos tradicionales e influencias culturales de la vecina Hungría. Esta zona más tranquila muestra una Eslovenia distinta de las montañas alpinas y la costa adriática.",
+    "scope": "La región estadística de Pomurska ocupa 1.336 km² y comprende 27 municipios. El mapa abre el noreste esloveno alrededor de Murska Sobota, el Mura, Goričko y los viñedos de Lendava y Jeruzalem.",
+    "cta": "Explorar Pomurska en el mapa",
+    "areasHeading": "Cuatro paisajes de Pomurska",
+    "areasIntro": "Desde las amplias llanuras fluviales hasta los viñedos ondulados y los balnearios, el paisaje cambia en distancias cortas.",
+    "placesHeading": "Ciudades y lugares por descubrir",
+    "placesIntro": "El directorio enlazará con guías propias de Europe Explorer a medida que se completen las páginas de cada destino.",
+    "emptyPlaces": "Las guías de ciudades y lugares de Pomurska se añadirán gradualmente al terminar sus landing pages individuales.",
+    "back": "Volver a la guía de Eslovenia",
+    "tag": "POMURSKA · ESLOVENIA",
+    "areas": [
+      [
+        "Prekmurje y las llanuras del Mura",
+        "Amplia zona agrícola al norte del río, con humedales, pueblos, Murska Sobota y tradiciones gastronómicas locales."
+      ],
+      [
+        "Goričko y el castillo de Grad",
+        "Colinas suaves del norte, bosques y el parque paisajístico de Goričko; el castillo de Grad destaca como monumento histórico."
+      ],
+      [
+        "Viñedos de Lendava y Jeruzalem",
+        "Las laderas orientales y meridionales se convierten en paisajes vinícolas, miradores, pequeñas bodegas y caminos rurales."
+      ],
+      [
+        "El Mura, termas y manantiales",
+        "El río conecta el paisaje con fuentes termales y minerales en Moravske Toplice, Radenci, Banovci y Lendava."
+      ]
     ]
   },
-  fr: {
-    locale: 'fr_SK', name: 'Région de Bratislava',
-    title: 'Région de Bratislava – Danube, Petites Carpates et vignobles | Europe Explorer',
-    description: 'Découvrez la région de Bratislava : la capitale historique sur le Danube, les Petites Carpates, Záhorie et la plaine danubienne.',
-    kicker: 'Une capitale danubienne entre Carpates, vignobles et plaines',
-    hook: 'La région de Bratislava occupe l’extrême ouest de la Slovaquie et réunit plusieurs paysages d’Europe centrale. Bratislava s’est développée sur le Danube et conserve l’héritage de son passé de ville de couronnement. Au nord-est s’élèvent les versants boisés des Petites Carpates. À l’ouest s’ouvre le paysage plus plat de Záhorie, tandis qu’au sud et à l’est la plaine danubienne déroule bras de rivière, forêts alluviales et espaces agricoles.',
-    scope: 'Il s’agit d’une région administrative autonome, et non du seul environnement de la capitale. Elle comprend Bratislava ainsi que les districts de Malacky, Pezinok et Senec, de Záhorie aux Petites Carpates et aux plaines du Danube.',
-    cta: 'Explorer la région sur la carte',
-    areasHeading: 'Quatre paysages de la région',
-    areasIntro: 'Sur un territoire relativement compact se succèdent ville, forêts carpatiques, coteaux viticoles et paysages ouverts du Danube.',
-    placesHeading: 'Villes et lieux à découvrir',
-    placesIntro: 'Les liens ne présentent que les guides dédiés déjà disponibles dans Europe Explorer.',
-    emptyPlaces: 'D’autres guides de villes et de localités de la région de Bratislava seront ajoutés une fois terminés.',
-    back: 'Retour au guide de la Slovaquie',
-    tag: 'GUIDE RÉGIONAL',
-    areas: [
-      ['Bratislava et le Danube', 'La capitale, son passé de ville de couronnement, son centre historique et sa situation au bord d’un grand fleuve européen.'],
-      ['Petites Carpates et villes viticoles', 'Un massif boisé au nord-est de Bratislava, bordé de villes et villages aux traditions viticoles.'],
-      ['Záhorie', 'À l’ouest, des pinèdes, des sols sablonneux, des étangs et des paysages ouverts en direction de la Morava.'],
-      ['Plaine danubienne et Senec', 'Les basses terres au sud et à l’est, avec bras fluviaux, plans d’eau et espaces de loisirs autour de Senec.']
+  "fr": {
+    "locale": "fr_SI",
+    "name": "Région de Pomurska",
+    "title": "Pomurska – la rivière Mura, sources thermales et paysages pannonien | Europe Explorer",
+    "description": "Découvrez Pomurska, au nord-est de la Slovénie : la Mura, les plaines de Prekmurje, les collines de Goričko, les vignobles et les thermes.",
+    "kicker": "Le coin pannonien de la Slovénie entre rivière, vignobles et sources thermales",
+    "hook": "Pomurska se trouve à l’extrémité nord-est de la Slovénie, là où le paysage s’ouvre sur les plaines pannoniennes et suit la rivière Mura. La région statistique réunit Prekmurje, au nord du cours d’eau, et Prlekija au sud ; entre les deux se succèdent champs fertiles, zones humides, collines douces de Goričko et vignobles de Jeruzalem. Elle est connue pour ses sources thermales et minérales, ses petites villes, ses villages traditionnels et les influences culturelles de la Hongrie voisine. Cette partie plus paisible révèle une Slovénie différente des montagnes alpines et du littoral adriatique.",
+    "scope": "La région statistique de Pomurska couvre 1 336 km² et comprend 27 communes. La carte présente le nord-est slovène autour de Murska Sobota, de la Mura, de Goričko et des vignobles de Lendava et Jeruzalem.",
+    "cta": "Explorer Pomurska sur la carte",
+    "areasHeading": "Quatre paysages de Pomurska",
+    "areasIntro": "Des vastes plaines fluviales aux collines viticoles et aux villes thermales, les paysages changent rapidement.",
+    "placesHeading": "Villes et lieux à découvrir",
+    "placesIntro": "Cet annuaire renverra vers les guides Europe Explorer dès que les pages propres à chaque destination seront achevées.",
+    "emptyPlaces": "Les guides des villes et lieux de Pomurska seront ajoutés progressivement après la réalisation de leurs landing pages.",
+    "back": "Retour au guide de la Slovénie",
+    "tag": "POMURSKA · SLOVÉNIE",
+    "areas": [
+      [
+        "Prekmurje et les plaines de la Mura",
+        "Vaste paysage agricole au nord de la rivière, avec zones humides, villages, Murska Sobota et traditions culinaires locales."
+      ],
+      [
+        "Goričko et le château de Grad",
+        "Collines douces du nord, forêts et parc paysager de Goričko ; le château de Grad constitue un repère historique remarquable."
+      ],
+      [
+        "Vignobles de Lendava et Jeruzalem",
+        "Les versants orientaux et méridionaux s’ouvrent sur des vignobles, points de vue, petits celliers et chemins ruraux."
+      ],
+      [
+        "La Mura, thermes et sources",
+        "La rivière relie le paysage aux sources thermales et minérales de Moravske Toplice, Radenci, Banovci et Lendava."
+      ]
     ]
   },
-  it: {
-    locale: 'it_SK', name: 'Regione di Bratislava',
-    title: 'Regione di Bratislava – Danubio, Piccoli Carpazi e vigneti | Europe Explorer',
-    description: 'Scopri la regione di Bratislava: la capitale storica sul Danubio, i Piccoli Carpazi, Záhorie e la pianura danubiana.',
-    kicker: 'Una capitale sul Danubio tra Carpazi, vigneti e pianure',
-    hook: 'La regione di Bratislava è la parte più occidentale della Slovacchia e riunisce diversi paesaggi dell’Europa centrale. Bratislava sorge sul Danubio e conserva l’eredità del suo passato di città delle incoronazioni. A nord-est si innalzano i pendii boscosi dei Piccoli Carpazi; a ovest si apre il paesaggio più pianeggiante di Záhorie. A sud e a est, la pianura danubiana alterna canali fluviali, boschi ripariali e ampie aree agricole.',
-    scope: 'È una regione amministrativa autonoma, non soltanto l’area intorno alla capitale. Comprende Bratislava e i distretti di Malacky, Pezinok e Senec, da Záhorie ai Piccoli Carpazi e alla pianura del Danubio.',
-    cta: 'Esplora la regione sulla mappa',
-    areasHeading: 'Quattro paesaggi della regione',
-    areasIntro: 'In un territorio relativamente compatto si alternano città, boschi carpatici, pendii vitati e pianure aperte del Danubio.',
-    placesHeading: 'Città e luoghi da scoprire',
-    placesIntro: 'I collegamenti sono mostrati soltanto per le guide dedicate già realizzate in Europe Explorer.',
-    emptyPlaces: 'Altre guide di città e località della regione di Bratislava saranno aggiunte quando saranno completate.',
-    back: 'Torna alla guida della Slovacchia',
-    tag: 'GUIDA REGIONALE',
-    areas: [
-      ['Bratislava e il Danubio', 'La capitale, con il suo passato di città delle incoronazioni, il centro storico e la posizione lungo un grande fiume europeo.'],
-      ['Piccoli Carpazi e città del vino', 'Una catena montuosa boscosa a nord-est di Bratislava, con città e villaggi legati alla tradizione vinicola.'],
-      ['Záhorie', 'La parte occidentale della regione, con pinete, terreni sabbiosi, stagni e paesaggi aperti verso il fiume Morava.'],
-      ['Pianura danubiana e Senec', 'Le pianure a sud e a est, con canali fluviali, laghi e aree ricreative nei dintorni di Senec.']
+  "it": {
+    "locale": "it_SI",
+    "name": "Regione Pomurska",
+    "title": "Pomurska – il fiume Mura, sorgenti termali e paesaggi pannonici | Europe Explorer",
+    "description": "Scopri Pomurska nel nord-est della Slovenia: il fiume Mura, le pianure del Prekmurje, le colline di Goričko, vigneti e terme.",
+    "kicker": "L’angolo pannonico della Slovenia tra fiumi, vigneti e sorgenti termali",
+    "hook": "Pomurska si trova all’estremità nord-orientale della Slovenia, dove il paesaggio si apre nelle pianure pannoniche e segue il fiume Mura. La regione statistica riunisce il Prekmurje a nord del fiume e la Prlekija a sud; tra queste aree si alternano campi fertili, zone umide, le dolci colline di Goričko e i vigneti di Jeruzalem. È conosciuta per le sorgenti termali e minerali, le piccole città, i villaggi tradizionali e le influenze culturali della vicina Ungheria. Questa parte più tranquilla mostra una Slovenia diversa dalle montagne alpine e dalla costa adriatica.",
+    "scope": "La regione statistica di Pomurska copre 1.336 km² e comprende 27 comuni. La mappa apre il nord-est sloveno intorno a Murska Sobota, al Mura, a Goričko e ai vigneti di Lendava e Jeruzalem.",
+    "cta": "Esplora Pomurska sulla mappa",
+    "areasHeading": "Quattro paesaggi di Pomurska",
+    "areasIntro": "Dalle ampie pianure fluviali ai vigneti ondulati e alle località termali, il paesaggio cambia in brevi distanze.",
+    "placesHeading": "Città e luoghi da scoprire",
+    "placesIntro": "Questa directory collegherà le guide Europe Explorer man mano che saranno completate le singole pagine delle destinazioni.",
+    "emptyPlaces": "Le guide delle città e dei luoghi di Pomurska saranno aggiunte gradualmente dopo il completamento delle landing page individuali.",
+    "back": "Torna alla guida della Slovenia",
+    "tag": "POMURSKA · SLOVENIA",
+    "areas": [
+      [
+        "Prekmurje e pianure del Mura",
+        "Ampio paesaggio agricolo a nord del fiume, con zone umide, villaggi, Murska Sobota e tradizioni gastronomiche locali."
+      ],
+      [
+        "Goričko e castello di Grad",
+        "Dolci colline settentrionali, boschi e parco paesaggistico di Goričko; il castello di Grad è un importante riferimento storico."
+      ],
+      [
+        "Vigneti di Lendava e Jeruzalem",
+        "I pendii orientali e meridionali si aprono tra vigneti, punti panoramici, piccole cantine e strade rurali."
+      ],
+      [
+        "Il Mura, terme e sorgenti",
+        "Il fiume collega il paesaggio alle sorgenti termali e minerali di Moravske Toplice, Radenci, Banovci e Lendava."
+      ]
     ]
   },
-  nl: {
-    locale: 'nl_SK', name: 'Regio Bratislava',
-    title: 'Regio Bratislava – Donau, Kleine Karpaten en wijnplaatsen | Europe Explorer',
-    description: 'Ontdek de regio Bratislava: de historische hoofdstad aan de Donau, de Kleine Karpaten, Záhorie en het Donau-laagland.',
-    kicker: 'Een Donauhoofdstad tussen Karpaten, wijngaarden en laagland',
-    hook: 'De regio Bratislava vormt het westelijkste deel van Slowakije en brengt verschillende landschappen van Midden-Europa samen. Bratislava ligt aan de Donau en draagt het erfgoed van een voormalige kroningsstad. Ten noordoosten rijzen de beboste hellingen van de Kleine Karpaten op. In het westen ligt het vlakkere Záhorie, terwijl ten zuiden en oosten van de hoofdstad het Donau-laagland met rivierarmen, ooibossen en landbouwgebieden begint.',
-    scope: 'Dit is een zelfstandige bestuurlijke regio en niet alleen het gebied rond de hoofdstad. De regio omvat Bratislava en de districten Malacky, Pezinok en Senec, van Záhorie via de Kleine Karpaten tot het Donau-laagland.',
-    cta: 'Ontdek de regio op de kaart',
-    areasHeading: 'Vier gezichten van de regio',
-    areasIntro: 'Binnen een relatief klein gebied wisselen stad, Karpatenbossen, wijngaardhellingen en het open Donau-laagland elkaar af.',
-    placesHeading: 'Steden en plekken om te ontdekken',
-    placesIntro: 'Links worden alleen getoond voor eigen gidsen die al in Europe Explorer zijn uitgewerkt.',
-    emptyPlaces: 'Meer stads- en plaatsgidsen voor de regio Bratislava worden voorbereid en verschijnen zodra ze klaar zijn.',
-    back: 'Terug naar de gids voor Slowakije',
-    tag: 'REGIOGIDS',
-    areas: [
-      ['Bratislava en de Donau', 'De hoofdstad met haar kroningsverleden, historische centrum en ligging aan een belangrijke Europese rivier.'],
-      ['Kleine Karpaten en wijnplaatsen', 'Een beboste bergrug ten noordoosten van Bratislava, met traditionele wijnsteden en dorpen aan de voet.'],
-      ['Záhorie', 'Het westelijke deel van de regio met dennenbossen, zandgronden, vijvers en open landschap richting de Morava.'],
-      ['Donau-laagland en Senec', 'Laagland ten zuiden en oosten van de hoofdstad, met rivierarmen, meren en recreatie rond Senec.']
+  "nl": {
+    "locale": "nl_SI",
+    "name": "Pomurska-regio",
+    "title": "Pomurska – de rivier de Mura, thermale bronnen en het Pannonische landschap | Europe Explorer",
+    "description": "Ontdek Pomurska in het noordoosten van Slovenië: de Mura, de vlaktes van Prekmurje, de heuvels van Goričko, wijngaarden en thermale baden.",
+    "kicker": "De Pannonische hoek van Slovenië met rivieren, wijngaarden en thermale bronnen",
+    "hook": "Pomurska ligt aan de noordoostelijke rand van Slovenië, waar het landschap zich opent naar de Pannonische vlaktes en de rivier de Mura volgt. De statistische regio omvat Prekmurje ten noorden van de rivier en Prlekija in het zuiden; daartussen liggen vruchtbare velden, wetlands, de glooiende heuvels van Goričko en de wijngaarden rond Jeruzalem. De streek staat bekend om thermale en mineraalbronnen, kleine steden, traditionele dorpen en culturele invloeden uit het naburige Hongarije. Dit rustigere deel van het land laat een andere kant van Slovenië zien dan de Alpen en de Adriatische kust.",
+    "scope": "De statistische regio Pomurska beslaat 1.336 km² en omvat 27 gemeenten. De kaart opent het noordoosten van Slovenië rond Murska Sobota, de Mura, Goričko en de wijnheuvels van Lendava en Jeruzalem.",
+    "cta": "Ontdek Pomurska op de kaart",
+    "areasHeading": "Vier landschappen van Pomurska",
+    "areasIntro": "Van brede rivier vlaktes tot glooiende wijngaarden en thermale plaatsen verandert het landschap binnen korte afstanden.",
+    "placesHeading": "Steden en plekken om te ontdekken",
+    "placesIntro": "Deze gids zal linken naar Europe Explorer-pagina’s zodra de afzonderlijke bestemmingspagina’s zijn afgerond.",
+    "emptyPlaces": "Gidsen voor steden en plekken in Pomurska worden stapsgewijs toegevoegd zodra hun eigen landingspagina’s gereed zijn.",
+    "back": "Terug naar de Slovenië-gids",
+    "tag": "POMURSKA · SLOVENIË",
+    "areas": [
+      [
+        "Prekmurje en de Mura-vlaktes",
+        "Uitgestrekt landbouwgebied ten noorden van de rivier, met wetlands, dorpen, Murska Sobota en lokale eetcultuur."
+      ],
+      [
+        "Goričko en kasteel Grad",
+        "Glooiende noordelijke heuvels, bossen en het landschapspark Goričko; kasteel Grad is een opvallend historisch herkenningspunt."
+      ],
+      [
+        "Wijngaarden van Lendava en Jeruzalem",
+        "De oostelijke en zuidelijke hellingen lopen over in wijnlandschappen, uitzichtpunten, kleine kelders en landelijke wegen."
+      ],
+      [
+        "De Mura, thermen en bronnen",
+        "De rivier verbindt het landschap met thermale en mineraalbronnen in Moravske Toplice, Radenci, Banovci en Lendava."
+      ]
     ]
   }
 }
 
-const PLACE_DESCRIPTIONS = {
-  "cs": {
-    "sk-malacky": "Záhorácké město s Pálffyovským kaštieľem, františkánským klášterem a maurskou synagogou.",
-    "sk-pezinok": "Vinohradnické město na úpatí Malých Karpat s někdejším vodním hradem a Malokarpatským muzeem.",
-    "sk-senec": "Historické obchodní město s renesančním Tureckým domem a rekreačními Slnečnými jazerami.",
-    "sk-modra": "Vinohradnické královské město s Hornou bránou, lidovou majolikou a odkazem Ľudovíta Štúra.",
-    "sk-svaty-jur": "Historické vinařské městečko s gotickým kostelem sv. Jiří, dřevěnou zvonicí, hradbami a rezervací Šúr.",
-    "sk-stupava": "Záhorácké město s Pálffyovským kaštieľem, obnoveným parkem, římskou historií a tradicí fajánse."
-  },
-  "de": {
-    "sk-malacky": "Eine Stadt in Záhorie mit Pálffy-Herrenhaus, Franziskanerkloster und maurischer Synagoge.",
-    "sk-pezinok": "Weinstadt am Fuß der Kleinen Karpaten mit ehemaliger Wasserburg und Museum der Kleinen Karpaten.",
-    "sk-senec": "Historische Handelsstadt mit dem befestigten Renaissance-Herrenhaus Türkisches Haus und den Sonnenseen.",
-    "sk-modra": "Königliche Weinstadt mit Oberem Tor, Volksmajolika und dem Erbe von Ľudovít Štúr.",
-    "sk-svaty-jur": "Historische Weinstadt mit gotischer St.-Georgs-Kirche, hölzernem Glockenturm, Stadtmauern und Naturreservat Šúr.",
-    "sk-stupava": "Stadt in Záhorie mit Pálffy-Herrenhaus, erneuertem Park, römischer Geschichte und Fayence-Tradition."
-  },
-  "en": {
-    "sk-malacky": "A Záhorie town known for its Pálffy manor, Franciscan monastery and Moorish synagogue.",
-    "sk-pezinok": "A wine town beneath the Little Carpathians, with a former water castle and regional wine museum.",
-    "sk-senec": "A historic market town with the fortified Renaissance Turkish House and the Sunny Lakes.",
-    "sk-modra": "A former royal wine town known for its Upper Gate, folk majolica and the legacy of Ľudovít Štúr.",
-    "sk-svaty-jur": "A historic wine town with a Gothic church, wooden belfry, old town walls and Šúr nature reserve.",
-    "sk-stupava": "A Záhorie town with the Pálffy manor, restored park, Roman heritage and a distinctive pottery tradition."
-  },
-  "es": {
-    "sk-malacky": "Ciudad de Záhorie con la mansión de los Pálffy, un monasterio franciscano y una sinagoga morisca.",
-    "sk-pezinok": "Ciudad vinícola al pie de los Pequeños Cárpatos, con un antiguo castillo de agua y un museo regional.",
-    "sk-senec": "Ciudad histórica de mercados con la Casa Turca renacentista fortificada y los Lagos Soleados.",
-    "sk-modra": "Antigua ciudad real del vino, conocida por la Puerta Alta, la mayólica popular y Ľudovít Štúr.",
-    "sk-svaty-jur": "Localidad vinícola histórica con iglesia gótica, campanario de madera, murallas y reserva natural de Šúr.",
-    "sk-stupava": "Localidad de Záhorie con mansión de los Pálffy, parque restaurado, pasado romano y tradición ceramista."
-  },
-  "fr": {
-    "sk-malacky": "Ville de Záhorie avec le manoir des Pálffy, un monastère franciscain et une synagogue mauresque.",
-    "sk-pezinok": "Ville viticole au pied des Petites Carpates, avec un ancien château d’eau et un musée régional.",
-    "sk-senec": "Ancienne ville de marchés avec la Maison turque fortifiée de la Renaissance et les Lacs ensoleillés.",
-    "sk-modra": "Ancienne ville royale viticole, connue pour la Porte supérieure, la majolique et Ľudovít Štúr.",
-    "sk-svaty-jur": "Ancienne ville viticole avec église gothique, clocher en bois, remparts et réserve naturelle de Šúr.",
-    "sk-stupava": "Ville de Záhorie avec le manoir des Pálffy, un parc restauré, un passé romain et une tradition de faïence."
-  },
-  "it": {
-    "sk-malacky": "Città di Záhorie con il palazzo dei Pálffy, un monastero francescano e una sinagoga moresca.",
-    "sk-pezinok": "Città vinicola ai piedi dei Piccoli Carpazi, con un antico castello d’acqua e un museo regionale.",
-    "sk-senec": "Storica città di mercato con la Casa Turca rinascimentale fortificata e i Laghi Solari.",
-    "sk-modra": "Antica città regia del vino, nota per la Porta Superiore, la maiolica popolare e Ľudovít Štúr.",
-    "sk-svaty-jur": "Storica città del vino con chiesa gotica, campanile ligneo, mura antiche e riserva naturale di Šúr.",
-    "sk-stupava": "Città di Záhorie con il palazzo dei Pálffy, un parco restaurato, tracce romane e tradizione della faïence."
-  },
-  "nl": {
-    "sk-malacky": "Een stad in Záhorie met het Pálffy-landhuis, een franciscanenklooster en een Moorse synagoge.",
-    "sk-pezinok": "Een wijnstad aan de voet van de Kleine Karpaten, met een voormalig waterkasteel en regionaal museum.",
-    "sk-senec": "Historische handelsstad met het versterkte renaissance-landhuis Turkse Huis en de Zonnemeren.",
-    "sk-modra": "Voormalige koninklijke wijnstad met de Bovenpoort, volksmajolica en het erfgoed van Ľudovít Štúr.",
-    "sk-svaty-jur": "Historische wijnstad met gotische kerk, houten klokkentoren, stadsmuren en natuurreservaat Šúr.",
-    "sk-stupava": "Stad in Záhorie met het Pálffy-landhuis, een vernieuwd park, Romeins erfgoed en een faience-traditie."
-  }
-}
+const PLACE_DESCRIPTIONS = {}
 
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
@@ -242,7 +276,7 @@ export async function onRequestGet({ params }) {
   const placeCards = destinations.map(item => '<a class="place-card" href="/' + lang + item.route + '"><span class="place-name">' + escapeHtml(item.localized_names?.[lang] || item.name) + '</span><span class="place-description">' + escapeHtml(item.name === 'Bratislava' ? t.areas[0][1] : (PLACE_DESCRIPTIONS[lang]?.[item.id] || '')) + '</span><span class="card-arrow" aria-hidden="true">↗</span></a>').join('')
   const placesContent = placeCards || '<p class="empty">' + escapeHtml(t.emptyPlaces) + '</p>'
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'AdministrativeArea', name: t.name, containedInPlace: { '@type': 'Country', name: 'Slovakia' }, description: t.description, url: canonical },
+    { '@context': 'https://schema.org', '@type': 'AdministrativeArea', name: t.name, containedInPlace: { '@type': 'Country', name: 'Slovenia' }, description: t.description, url: canonical },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.name, item: canonical }] }
   ]
   return new Response(`<!doctype html>
@@ -262,10 +296,10 @@ export async function onRequestGet({ params }) {
 </head>
 <body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
-<main><section class="hero"><div class="copy"><nav class="breadcrumb" aria-label="Breadcrumb"><span>${escapeHtml(t.name)}</span></nav><div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(t.name)}</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="support">${escapeHtml(t.scope)}</p><div class="hero-action"><a class="cta" href="/?view=map&amp;country=SK&amp;lat=${CENTER.lat}&amp;lon=${CENTER.lon}&amp;zoom=${CENTER.zoom}&amp;lang=${lang}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid-lines"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">${CENTER.lat}° · ${CENTER.lon}°</span></div></section>
+<main><section class="hero"><div class="copy"><nav class="breadcrumb" aria-label="Breadcrumb"><span>${escapeHtml(t.name)}</span></nav><div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(t.name)}</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="support">${escapeHtml(t.scope)}</p><div class="hero-action"><a class="cta" href="/?view=map&amp;country=SI&amp;lat=${CENTER.lat}&amp;lon=${CENTER.lon}&amp;zoom=${CENTER.zoom}&amp;lang=${lang}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid-lines"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">${CENTER.lat}° · ${CENTER.lon}°</span></div></section>
 <section class="content" aria-labelledby="areas-heading"><h2 class="section-heading" id="areas-heading">${escapeHtml(t.areasHeading)}</h2><p class="section-intro">${escapeHtml(t.areasIntro)}</p><div class="area-grid">${areaCards}</div>
 <section class="places-section" aria-labelledby="places-heading"><h2 class="section-heading" id="places-heading">${escapeHtml(t.placesHeading)}</h2><p class="section-intro">${escapeHtml(t.placesIntro)}</p><div class="place-grid">${placesContent}</div></section>
 </section></main>
-<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/slovakia">${escapeHtml(t.back)} ↗</a></footer>
+<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/slovenia">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800', 'x-content-type-options': 'nosniff' } })
 }

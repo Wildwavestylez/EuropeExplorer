@@ -4790,6 +4790,55 @@
         ]
       },
       "editorial_notes": "Seven-language administrative region overview of Sardinia, Mediterranean island with Nuragic Bronze Age heritage, UNESCO Su Nuraxi at Barumini, Cagliari, Alghero’s Catalan heritage, Sassari, Gennargentu mountains, turquoise coasts, lagoons and protected natural areas. SEO_SEQUENCE item 2500; regional page, not city."
+    },
+    {
+      "id": "si-pomurska",
+      "name": "Pomurska",
+      "country_codes": [
+        "SI"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pomursko",
+        "de": "Pomurska-Region",
+        "en": "Pomurska Region",
+        "es": "Región de Pomurska",
+        "fr": "Région de Pomurska",
+        "it": "Regione Pomurska",
+        "nl": "Pomurska-regio"
+      },
+      "aliases": [
+        "Pomurska",
+        "Pomurje",
+        "Pomurska statistical region",
+        "Pomurska regija"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SI"
+        ],
+        "bbox": [
+          15.7,
+          46.4,
+          16.6,
+          46.9
+        ]
+      },
+      "editorial_notes": "Statistický region na severovýchodě Slovinska, 1 336 km² a 27 obcí. Krajina řeky Mury, Prekmurje na sever od řeky a Prlekija na jihu, panonské roviny, mokřady, kopce Goričko a vinařská oblast Jeruzalem/Lendava; termální a minerální prameny Moravske Toplice, Radenci, Banovci a Lendava. Samostatný regionální hub (nikoli destinace v global Nearest 8 graphu). Zatím destination_ids prázdné; Murska Sobota a Lendava se připojí po dokončení jejich městských landing pages.",
+      "created_from": "SEO_SEQUENCE item 2517; new regional hub landing page"
     }
   ]
 }

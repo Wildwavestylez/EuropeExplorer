@@ -1019,7 +1019,28 @@ export const COUNTRY_GUIDES = {
         "nl": "Maribor, Pohorje, wijngaarden, thermale baden en Pannonische vlaktes."
       }
     }
-  ],
+,
+    {
+      "route": "/places/slovenia/pomurska",
+      "names": {
+        "cs": "Pomursko",
+        "de": "Pomurska-Region",
+        "en": "Pomurska Region",
+        "es": "Región de Pomurska",
+        "fr": "Région de Pomurska",
+        "it": "Regione Pomurska",
+        "nl": "Pomurska-regio"
+      },
+      "descriptions": {
+        "cs": "Řeka Mura, panonské roviny Prekmurje, Goričko, vinice a termální prameny.",
+        "de": "Die Mur, pannonische Ebenen von Prekmurje, Goričko, Weinberge und Thermalquellen.",
+        "en": "The Mura River, Prekmurje plains, Goričko hills, vineyards and thermal springs.",
+        "es": "El río Mura, las llanuras de Prekmurje, Goričko, viñedos y aguas termales.",
+        "fr": "La Mura, les plaines de Prekmurje, Goričko, vignobles et sources thermales.",
+        "it": "Il Mura, le pianure del Prekmurje, Goričko, vigneti e sorgenti termali.",
+        "nl": "De Mura, de vlaktes van Prekmurje, Goričko, wijngaarden en thermale bronnen."
+      }
+    }  ],
   "places": [
     {
       "names": {
