@@ -229,7 +229,7 @@ const LANGS = {
     "scope": "De statistische regio Pomurska beslaat 1.336 km² en omvat 27 gemeenten. De kaart opent het noordoosten van Slovenië rond Murska Sobota, de Mura, Goričko en de wijnheuvels van Lendava en Jeruzalem.",
     "cta": "Ontdek Pomurska op de kaart",
     "areasHeading": "Vier landschappen van Pomurska",
-    "areasIntro": "Van brede rivier vlaktes tot glooiende wijngaarden en thermale plaatsen verandert het landschap binnen korte afstanden.",
+    "areasIntro": "Van brede riviervlaktes tot glooiende wijngaarden en thermale plaatsen verandert het landschap binnen korte afstanden.",
     "placesHeading": "Steden en plekken om te ontdekken",
     "placesIntro": "Deze gids zal linken naar Europe Explorer-pagina’s zodra de afzonderlijke bestemmingspagina’s zijn afgerond.",
     "emptyPlaces": "Gidsen voor steden en plekken in Pomurska worden stapsgewijs toegevoegd zodra hun eigen landingspagina’s gereed zijn.",
