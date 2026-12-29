@@ -1,0 +1,104 @@
+{
+  "cell_id": "128-195",
+  "bounds": {
+    "minLat": 38,
+    "maxLat": 39,
+    "minLon": 15,
+    "maxLon": 16
+  },
+  "destinations": [
+    {
+      "id": "it-gioia-tauro",
+      "name": "Gioia Tauro",
+      "route": "/places/italy/gioia-tauro",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 38.4259,
+        "lon": 15.8989
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gioia Tauro",
+        "de": "Gioia Tauro",
+        "en": "Gioia Tauro",
+        "es": "Gioia Tauro",
+        "fr": "Gioia Tauro",
+        "it": "Gioia Tauro",
+        "nl": "Gioia Tauro"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-reggio-calabria",
+      "name": "Reggio Calabria",
+      "route": "/places/italy/reggio-calabria",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 38.1113,
+        "lon": 15.6473
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Reggio Calabria",
+        "de": "Reggio Calabria",
+        "en": "Reggio Calabria",
+        "es": "Reggio Calabria",
+        "fr": "Reggio Calabria",
+        "it": "Reggio Calabria",
+        "nl": "Reggio Calabria"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-tropea",
+      "name": "Tropea",
+      "route": "/places/italy/tropea",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 38.6766,
+        "lon": 15.8974
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tropea",
+        "de": "Tropea",
+        "en": "Tropea",
+        "es": "Tropea",
+        "fr": "Tropea",
+        "it": "Tropea",
+        "nl": "Tropea"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

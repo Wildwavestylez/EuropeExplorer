@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-tropea",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-vibo-valentia",
+        "name": "Vibo Valentia",
+        "route": "/places/italy/vibo-valentia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-gioia-tauro",
+        "name": "Gioia Tauro",
+        "route": "/places/italy/gioia-tauro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-lamezia-terme",
+        "name": "Lamezia Terme",
+        "route": "/places/italy/lamezia-terme",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-catanzaro",
+        "name": "Catanzaro",
+        "route": "/places/italy/catanzaro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "it-reggio-calabria",
+        "name": "Reggio Calabria",
+        "route": "/places/italy/reggio-calabria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-cosenza",
+        "name": "Cosenza",
+        "route": "/places/italy/cosenza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "it-isola-di-capo-rizzuto",
+        "name": "Isola di Capo Rizzuto",
+        "route": "/places/italy/isola-di-capo-rizzuto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "it-corigliano-rossano",
+        "name": "Corigliano-Rossano",
+        "route": "/places/italy/corigliano-rossano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 115
+      }
+    ],
+    "de": [
+      {
+        "id": "it-vibo-valentia",
+        "name": "Vibo Valentia",
+        "route": "/places/italy/vibo-valentia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-gioia-tauro",
+        "name": "Gioia Tauro",
+        "route": "/places/italy/gioia-tauro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-lamezia-terme",
+        "name": "Lamezia Terme",
+        "route": "/places/italy/lamezia-terme",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-catanzaro",
+        "name": "Catanzaro",
+        "route": "/places/italy/catanzaro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "it-reggio-calabria",
+        "name": "Reggio Calabria",
+        "route": "/places/italy/reggio-calabria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-cosenza",
+        "name": "Cosenza",
+        "route": "/places/italy/cosenza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "it-isola-di-capo-rizzuto",
+        "name": "Isola di Capo Rizzuto",
+        "route": "/places/italy/isola-di-capo-rizzuto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "it-corigliano-rossano",
+        "name": "Corigliano-Rossano",
+        "route": "/places/italy/corigliano-rossano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 115
+      }
+    ],
+    "en": [
+      {
+        "id": "it-vibo-valentia",
+        "name": "Vibo Valentia",
+        "route": "/places/italy/vibo-valentia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-gioia-tauro",
+        "name": "Gioia Tauro",
+        "route": "/places/italy/gioia-tauro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-lamezia-terme",
+        "name": "Lamezia Terme",
+        "route": "/places/italy/lamezia-terme",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-catanzaro",
+        "name": "Catanzaro",
+        "route": "/places/italy/catanzaro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "it-reggio-calabria",
+        "name": "Reggio Calabria",
+        "route": "/places/italy/reggio-calabria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-cosenza",
+        "name": "Cosenza",
+        "route": "/places/italy/cosenza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "it-isola-di-capo-rizzuto",
+        "name": "Isola di Capo Rizzuto",
+        "route": "/places/italy/isola-di-capo-rizzuto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "it-corigliano-rossano",
+        "name": "Corigliano-Rossano",
+        "route": "/places/italy/corigliano-rossano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 115
+      }
+    ],
+    "es": [
+      {
+        "id": "it-vibo-valentia",
+        "name": "Vibo Valentia",
+        "route": "/places/italy/vibo-valentia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-gioia-tauro",
+        "name": "Gioia Tauro",
+        "route": "/places/italy/gioia-tauro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-lamezia-terme",
+        "name": "Lamezia Terme",
+        "route": "/places/italy/lamezia-terme",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-catanzaro",
+        "name": "Catanzaro",
+        "route": "/places/italy/catanzaro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "it-reggio-calabria",
+        "name": "Reggio Calabria",
+        "route": "/places/italy/reggio-calabria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-cosenza",
+        "name": "Cosenza",
+        "route": "/places/italy/cosenza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "it-isola-di-capo-rizzuto",
+        "name": "Isola di Capo Rizzuto",
+        "route": "/places/italy/isola-di-capo-rizzuto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "it-corigliano-rossano",
+        "name": "Corigliano-Rossano",
+        "route": "/places/italy/corigliano-rossano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 115
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-vibo-valentia",
+        "name": "Vibo Valentia",
+        "route": "/places/italy/vibo-valentia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-gioia-tauro",
+        "name": "Gioia Tauro",
+        "route": "/places/italy/gioia-tauro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-lamezia-terme",
+        "name": "Lamezia Terme",
+        "route": "/places/italy/lamezia-terme",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-catanzaro",
+        "name": "Catanzaro",
+        "route": "/places/italy/catanzaro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "it-reggio-calabria",
+        "name": "Reggio Calabria",
+        "route": "/places/italy/reggio-calabria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-cosenza",
+        "name": "Cosenza",
+        "route": "/places/italy/cosenza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "it-isola-di-capo-rizzuto",
+        "name": "Isola di Capo Rizzuto",
+        "route": "/places/italy/isola-di-capo-rizzuto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "it-corigliano-rossano",
+        "name": "Corigliano-Rossano",
+        "route": "/places/italy/corigliano-rossano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 115
+      }
+    ],
+    "it": [
+      {
+        "id": "it-vibo-valentia",
+        "name": "Vibo Valentia",
+        "route": "/places/italy/vibo-valentia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-gioia-tauro",
+        "name": "Gioia Tauro",
+        "route": "/places/italy/gioia-tauro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-lamezia-terme",
+        "name": "Lamezia Terme",
+        "route": "/places/italy/lamezia-terme",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-catanzaro",
+        "name": "Catanzaro",
+        "route": "/places/italy/catanzaro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "it-reggio-calabria",
+        "name": "Reggio Calabria",
+        "route": "/places/italy/reggio-calabria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-cosenza",
+        "name": "Cosenza",
+        "route": "/places/italy/cosenza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "it-isola-di-capo-rizzuto",
+        "name": "Isola di Capo Rizzuto",
+        "route": "/places/italy/isola-di-capo-rizzuto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "it-corigliano-rossano",
+        "name": "Corigliano-Rossano",
+        "route": "/places/italy/corigliano-rossano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 115
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-vibo-valentia",
+        "name": "Vibo Valentia",
+        "route": "/places/italy/vibo-valentia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "it-gioia-tauro",
+        "name": "Gioia Tauro",
+        "route": "/places/italy/gioia-tauro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "it-lamezia-terme",
+        "name": "Lamezia Terme",
+        "route": "/places/italy/lamezia-terme",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "it-catanzaro",
+        "name": "Catanzaro",
+        "route": "/places/italy/catanzaro",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "it-reggio-calabria",
+        "name": "Reggio Calabria",
+        "route": "/places/italy/reggio-calabria",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "it-cosenza",
+        "name": "Cosenza",
+        "route": "/places/italy/cosenza",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "it-isola-di-capo-rizzuto",
+        "name": "Isola di Capo Rizzuto",
+        "route": "/places/italy/isola-di-capo-rizzuto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "it-corigliano-rossano",
+        "name": "Corigliano-Rossano",
+        "route": "/places/italy/corigliano-rossano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 115
+      }
+    ]
+  }
+}
