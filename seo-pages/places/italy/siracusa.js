@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE = 'https://europe-explorer.org'
-const SLUG = '/places/italy/modica'
+const SLUG = '/places/italy/siracusa'
 const CENTER = { lat: '37.0755', lon: '15.2866', zoom: '16' }
 const LANGS = {
   "cs": {
@@ -133,7 +133,7 @@ const LANGS = {
 const PHOTO = {
   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cathedral%20of%20Syracuse.jpg?width=1280",
   "filePage": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Syracuse.jpg",
-  "author": "Karmakolle",
+  "author": "Julian Lupyan",
   "license": "CC0 1.0",
   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
 }
