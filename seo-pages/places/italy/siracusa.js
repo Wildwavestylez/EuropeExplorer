@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/italy/siracusa'
-const CENTER = { lat: '37.0755', lon: '15.2866', zoom: '16' }
+const CENTER = { lat: '37.0606', lon: '15.2939', zoom: '16' }
 const LANGS = {
   "cs": {
     "locale": "cs_IT",
