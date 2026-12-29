@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-oristano",
+      "name": "Oristano",
+      "route": "/places/italy/oristano",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 39.903,
+        "lon": 8.591
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oristano",
+        "de": "Oristano",
+        "en": "Oristano",
+        "es": "Oristano",
+        "fr": "Oristano",
+        "it": "Oristano",
+        "nl": "Oristano"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
