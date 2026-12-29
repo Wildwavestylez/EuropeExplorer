@@ -1,5 +1,5 @@
 {
-  "registry_version": 1838,
+  "registry_version": 1839,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97741,6 +97741,53 @@
         "https://commons.wikimedia.org/wiki/File:Cattedrale_di_San_Nicola.jpg"
       ],
       "editorial_notes": "Independent historic city and provincial capital in northwestern Sardinia. Sassari gained free commune/city status in 1294 and its medieval statutes are an important Sardinian civic source. Medieval walls, winding old-town lanes and noble palaces; San Nicola Cathedral developed from Romanesque foundations through Catalan Gothic to its Baroque facade; Palazzo Ducale built 1775–1804 and now town hall; Rosello Fountain from 1605–1606; Piazza d’Italia and monument to Victor Emmanuel II; Discesa dei Candelieri procession on August 14, with guilds carrying tall votive candles. Map focus cathedral/old centre 40.7259,8.5550 zoom 16. Seven-language page follows Plzeň structural reference and destination discovery. Hero image Cattedrale di San Nicola.jpg by Photo2023, Wikimedia Commons, CC BY 4.0."
+    },
+    {
+      "id": "it-alghero",
+      "name": "Alghero",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/alghero",
+      "source_file": "seo-pages/places/italy/alghero.js",
+      "coordinates": {
+        "lat": 40.5579,
+        "lon": 8.3197
+      },
+      "parent_id": "it-sardegna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alghero",
+        "de": "Alghero",
+        "en": "Alghero",
+        "es": "Alghero",
+        "fr": "Alghero",
+        "it": "Alghero",
+        "nl": "Alghero"
+      },
+      "aliases": [
+        "Alghero",
+        "Alghero, Sardinia",
+        "Alghero, Italy"
+      ],
+      "sources": [
+        "https://www.algheroturismo.com/",
+        "https://www.comune.alghero.ss.it/"
+      ],
+      "editorial_notes": "Historic coastal city in northwestern Sardinia with strong Catalan and Aragonese heritage. Sea-facing medieval walls and towers, historic centre with Santa Maria Cathedral, harbour and Torre di Sulis; Algherese is a local Catalan variety still spoken. Nearby Capo Caccia cliffs and Grotta di Nettuno, accessible by boat or Escala del Cabirol. Map centre old town/harbour 40.5579,8.3197 zoom 16. Seven-language page based on Plzeň structural reference and destination discovery."
     }
   ],
   "version": 1751

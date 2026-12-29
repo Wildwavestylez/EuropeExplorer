@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-alghero",
+      "name": "Alghero",
+      "route": "/places/italy/alghero",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.5579,
+        "lon": 8.3197
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alghero",
+        "de": "Alghero",
+        "en": "Alghero",
+        "es": "Alghero",
+        "fr": "Alghero",
+        "it": "Alghero",
+        "nl": "Alghero"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-sassari",
       "name": "Sassari",
       "route": "/places/italy/sassari",
