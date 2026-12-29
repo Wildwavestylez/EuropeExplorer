@@ -2524,7 +2524,7 @@ První společně potvrzené destinace v pořadí výroby:
 2503. Sassari – hlavní město provincie Sassari, historické město na severozápadě ostrova s katedrálou, paláci a kulturním dědictvím — HOTOVO
 2504. Alghero – významné město provincie Sassari, katalánsky ovlivněné historické centrum, hradby, přístav a pobřeží s jeskyněmi — HOTOVO
 2505. Nuoro – hlavní město provincie Nuoro, kulturní centrum vnitrozemí s tradiční sardinskou kulturou a blízkými horskými oblastmi — HOTOVO
-2506. Olbia – významné město provincie Sassari, severovýchodní přístavní a turistické centrum u Costa Smeralda s archeologickými památkami
+2506. Olbia – významné město provincie Sassari, severovýchodní přístavní a turistické centrum u Costa Smeralda s archeologickými památkami — HOTOVO
 2507. Oristano – hlavní město provincie Oristano, historické město na západním pobřeží s tradicemi, lagunami a plážemi Sinis
 2508. Bosa – významné město provincie Oristano, barevné historické město u řeky Temo s hradem Malaspina a pobřežní krajinou
 2509. Carbonia – hlavní město provincie Sud Sardegna, město s modernistickou architekturou a dědictvím uhelného průmyslu
