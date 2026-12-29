@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/italy/trapani'
 const CENTER = { lat: '38.0176', lon: '12.5360', zoom: '16' }
-const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Trapani%20salt%20pans%20windmills.jpg?width=1600', filePage: 'https://commons.wikimedia.org/wiki/Category:Salt_pans_of_Trapani', author: 'Wikimedia Commons contributors', license: 'See file page for license', licenseUrl: 'https://commons.wikimedia.org/wiki/Category:Salt_pans_of_Trapani' }
+const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Trapani%20salina%20windmill.jpg?width=1600', filePage: 'https://commons.wikimedia.org/wiki/File:Trapani_salina_windmill.jpg', author: 'Martin van Baal', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }
 const LANGS = {
   "cs": {
     "locale": "cs_IT",
