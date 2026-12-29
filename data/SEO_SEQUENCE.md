@@ -2530,7 +2530,7 @@ První společně potvrzené destinace v pořadí výroby:
 2509. Carbonia – hlavní město provincie Sud Sardegna, město s modernistickou architekturou a dědictvím uhelného průmyslu — HOTOVO
 2510. Porto Torres – významné město provincie Sassari, přístavní centrum s římskými památkami a přístupem k severozápadnímu pobřeží — HOTOVO
 
-2511. Malta – přehled ostrovního státu ve Středozemním moři, historických měst, megalitických chrámů, pevností, zátok a středomořského pobřeží
+2511. Malta – přehled ostrovního státu ve Středozemním moři, historických měst, megalitických chrámů, pevností, zátok a středomořského pobřeží — HOTOVO
 2512. Valletta – hlavní město Malty, opevněné historické centrum UNESCO s barokní architekturou, přístavy a kulturními památkami
 2513. St. Paul’s Bay (San Pawl il-Baħar) – nejlidnatější maltská lokalita, pobřežní oblast s turistickými centry, promenádami a zátokami
 2514. Birkirkara – jedno z největších měst Malty, vnitrozemské městské centrum s historickými kostely a tradičními čtvrtěmi
