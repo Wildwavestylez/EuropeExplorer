@@ -67,7 +67,8 @@ jobs:
         id: registration
         if: steps.plan.outputs.pending_registration_changed == 'true' || steps.plan.outputs.run_full_geography == 'true' || github.event_name == 'push'
         env:
-          EE_PENDING_DESTINATION_IDS: it-palermo,it-cefalu,it-catania,it-acireale
+          # Sicily city registration batch is paused until its sequence pages are approved.
+          EE_PENDING_DESTINATION_IDS: skip
         run: node scripts/geography/apply-pending-destination-registrations.mjs
 
       - name: Regenerate sitemap from current destination registry
