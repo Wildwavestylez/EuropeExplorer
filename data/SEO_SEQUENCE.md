@@ -2511,7 +2511,7 @@ První společně potvrzené destinace v pořadí výroby:
 2491. Gela – významné město provincie Caltanissetta, pobřežní centrum s antickými řeckými kořeny, archeologickými lokalitami a dlouhými plážemi — HOTOVO
 2492. Enna – hlavní město provincie Enna, horské město ve středu ostrova s panoramaty, hradem Lombardie a historickým centrem — HOTOVO
 2493. Piazza Armerina – významné město provincie Enna, známé římskou vilou Casale UNESCO s mimořádnými antickými mozaikami — HOTOVO
-2494. Ragusa – hlavní město provincie Ragusa, barokní město UNESCO s čtvrtí Ragusa Ibla, kostely, paláci a malebnými uličkami
+2494. Ragusa – hlavní město provincie Ragusa, barokní město UNESCO s čtvrtí Ragusa Ibla, kostely, paláci a malebnými uličkami — HOTOVO
 2495. Modica – významné město provincie Ragusa, barokní město UNESCO proslulé členitým historickým centrem a tradiční čokoládou
 2496. Siracusa (Syracuse) – hlavní město provincie Siracusa, antické město s archeologickým parkem, ostrovem Ortigia a barokními památkami
 2497. Noto – významné město provincie Siracusa, barokní město UNESCO s monumentální katedrálou, paláci a elegantními ulicemi
