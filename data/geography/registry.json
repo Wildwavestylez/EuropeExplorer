@@ -1,5 +1,5 @@
 {
-  "registry_version": 1835,
+  "registry_version": 1836,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97590,6 +97590,56 @@
         "Sardinia region"
       ],
       "editorial_notes": "Seven-language regional SEO landing page; Sardegna/Sardinia is an Italian island region, not a city. Covers Nuragic Bronze Age heritage including UNESCO-listed Su Nuraxi at Barumini, Cagliari and its Castello district, Alghero’s Catalan heritage, Gennargentu mountains, turquoise coves, lagoons and protected coastal nature. Map center 40.0,9.0 zoom 7. Hero photo Nuraghe Su Nuraxi.jpg by Ciamabue, Wikimedia Commons, CC BY 2.0; source and license linked on page. SEO_SEQUENCE item 2500."
+    },
+    {
+      "id": "it-cagliari",
+      "name": "Cagliari",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/cagliari",
+      "source_file": "seo-pages/places/italy/cagliari.js",
+      "coordinates": {
+        "lat": 39.216,
+        "lon": 9.1164
+      },
+      "parent_id": "it-sardegna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cagliari",
+        "de": "Cagliari",
+        "en": "Cagliari",
+        "es": "Cagliari",
+        "fr": "Cagliari",
+        "it": "Cagliari",
+        "nl": "Cagliari"
+      },
+      "aliases": [
+        "Cagliari",
+        "Casteddu",
+        "Cagliari, Sardinia",
+        "Cagliari, Italy"
+      ],
+      "sources": [
+        "https://cagliariturismo.comune.cagliari.it/en/get-cagliari",
+        "https://cagliariturismo.comune.cagliari.it/en/percorsi/archaeological-cagliari",
+        "https://cagliariturismo.comune.cagliari.it/en/percorsi/bonaria-tour",
+        "https://commons.wikimedia.org/wiki/File:CagliariBastioneRemy.jpg"
+      ],
+      "editorial_notes": "Cagliari, Sardegna regional capital and metropolitan centre; historic Castello on limestone hill, Pisan walls and towers, Bastione di Saint Remy, Roman amphitheatre and Tigellio, early Christian San Saturnino, harbour, Marina/Stampace/Villanova districts, Poetto beach, Molentargius wetlands and Santa Gilla lagoon with flamingos. Representative map focus: Bastione di Saint Remy / historic centre 39.2160,9.1164 zoom 16. Seven-locale landing page follows Plzeň structure and Europe Explorer destination discovery. Hero image Bastione Saint Remy by Elgaard, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 1751
