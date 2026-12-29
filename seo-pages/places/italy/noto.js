@@ -154,7 +154,7 @@ export async function onRequestGet({ params }) {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: eyebrowParts[0], item: SITE + '/' + lang + '/places/italy' },
         { '@type': 'ListItem', position: 2, name: eyebrowParts[1], item: SITE + '/' + lang + '/places/italy/sicilia' },
-        { '@type': 'ListItem', position: 3, name: 'Modica', item: canonical }
+        { '@type': 'ListItem', position: 3, name: 'Noto', item: canonical }
       ]
     }
   ]
