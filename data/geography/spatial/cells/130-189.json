@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-olbia",
+      "name": "Olbia",
+      "route": "/places/italy/olbia",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.9239,
+        "lon": 9.5004
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olbia",
+        "de": "Olbia",
+        "en": "Olbia",
+        "es": "Olbia",
+        "fr": "Olbia",
+        "it": "Olbia",
+        "nl": "Olbia"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

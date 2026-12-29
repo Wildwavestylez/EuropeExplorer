@@ -1,5 +1,5 @@
 {
-  "registry_version": 1840,
+  "registry_version": 1841,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97833,6 +97833,57 @@
         "Nuoro, Italia"
       ],
       "editorial_notes": "Samostatná městská SEO destinace v srdci Barbagie, provincie Nuoro, vnitrozemská Sardinie. Reprezentativní bod historického centra 40.3210,9.3300 zoom 16. Hlavní kulturní prvky: staré čtvrti Sèuna a Santu Predu, Casa Museo Grazia Deledda (Nobelova cena za literaturu 1926), Piazza Sebastiano Satta s instalací Costantina Nivoly, neoklasicistní katedrála Santa Maria della Neve z 19. století, Museo del Costume a Monte Ortobene s vyhlídkami a sochou Redentore. Historický a kulturní kontext ověřen v Distretto Culturale del Nuorese, Italia.it, VisitNuoro a Regione Sardegna. Hero fotografie panoramatu Nuoro z Monte Ortobene: Veduta della città di Nuoro, Paola Asproni, Wikimedia Commons, CC BY-SA 4.0. Zdroj: https://www.distrettoculturaledelnuorese.it/en/experience-nuorese/what-see/village/Nuoro/ ; https://www.italia.it/en/sardinia/nuoro ; https://www.visitnuoro.com/cosa-vedere-itinerari/nuoro/ ; https://commons.wikimedia.org/wiki/File:Veduta_della_citt%C3%A0_di_Nuoro.jpg"
+    },
+    {
+      "id": "it-olbia",
+      "name": "Olbia",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/olbia",
+      "source_file": "seo-pages/places/italy/olbia.js",
+      "coordinates": {
+        "lat": 40.9239,
+        "lon": 9.5004
+      },
+      "parent_id": "it-sardegna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olbia",
+        "de": "Olbia",
+        "en": "Olbia",
+        "es": "Olbia",
+        "fr": "Olbia",
+        "it": "Olbia",
+        "nl": "Olbia"
+      },
+      "aliases": [
+        "Olbia",
+        "Olbia, Sardinia",
+        "Olbia, Sardegna",
+        "Olbia, Italy",
+        "Olbia, Italia"
+      ],
+      "sources": [
+        "https://www.comune.olbia.ot.it/it/vivere/704444",
+        "https://www.sardegnacultura.it/en/articles/olbia-citta-romana",
+        "https://www.gallurawelcome.it/en/olbia-en/",
+        "https://commons.wikimedia.org/wiki/File:Sardinia,_Olbia,_Basilica_di_San_Simplico.jpg"
+      ],
+      "editorial_notes": "Samostatná městská SEO destinace v severovýchodní Sardinii, historická brána do Gallury a přístavní centrum u zálivu Olbia. Reprezentativní bod historického centra 40.9239,9.5004 zoom 16. Hlavní prvky: románská bazilika San Simplicio (11.–13. století), kostel San Paolo, archeologické muzeum na ostrůvku Peddone se starověkými nálezy a lodními pozůstatky, Corso Umberto, římský akvadukt, nuragická svatyně Sa Testa a hrad Pedres. Městská turistická informace a historické památky ověřeny v Comune di Olbia, SardegnaCultura a Gallura Welcome. Hero photo: Basilica di San Simplicio, Dr. Thomas Liptak, Wikimedia Commons, CC BY-SA 4.0. Map deep link centered on old town/harbour."
     }
   ],
   "version": 1751
