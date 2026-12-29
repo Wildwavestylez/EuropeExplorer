@@ -9,7 +9,7 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..')
 const REGISTRY='data/geography/registry.json'
 const PENDING=path.join(ROOT,'data/geography/pending-destination-additions')
 const requested=(process.env.EE_PENDING_DESTINATION_IDS||'').split(',').map(value=>value.trim()).filter(Boolean)
-const targets=['it-catanzaro','it-lamezia-terme','it-cosenza','it-corigliano-rossano','it-crotone']
+const targets=['it-isola-di-capo-rizzuto','it-reggio-calabria','it-gioia-tauro','it-vibo-valentia','it-tropea']
 const locales=['cs','de','en','es','fr','it','nl']
 const readJson=file=>JSON.parse(fs.readFileSync(path.join(ROOT,file),'utf8'))
 const writeJson=(file,value)=>fs.writeFileSync(path.join(ROOT,file),JSON.stringify(value,null,2)+'\n')
