@@ -294,9 +294,10 @@
             "type": "string",
             "enum": [
               "global",
-              "local_cluster"
+              "local_cluster",
+              "regional"
             ],
-            "description": "Optional discovery graph scope. Missing means global."
+            "description": "Optional discovery graph scope. Missing means global; regional is reserved for region records."
           },
           "local_discovery_mode": {
             "type": "string",
