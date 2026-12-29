@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-messina",
+      "name": "Messina",
+      "route": "/places/italy/messina",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 38.1938,
+        "lon": 15.554
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Messina",
+        "de": "Messina",
+        "en": "Messina",
+        "es": "Messina",
+        "fr": "Messine",
+        "it": "Messina",
+        "nl": "Messina"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-reggio-calabria",
       "name": "Reggio Calabria",
       "route": "/places/italy/reggio-calabria",

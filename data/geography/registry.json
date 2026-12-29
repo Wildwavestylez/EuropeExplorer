@@ -1,5 +1,5 @@
 {
-  "registry_version": 1820,
+  "registry_version": 1821,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -96883,6 +96883,50 @@
         "Sicily region"
       ],
       "editorial_notes": "Seven-language regional SEO landing page; Sicilia is a region, not a city. Island destination featuring Mount Etna, Greek and Roman heritage, Arab-Norman Palermo, Baroque towns, beaches, nature reserves and the Aeolian, Egadi and Pelagie islands. Map center 37.5,14.1 zoom 7. SEO_SEQUENCE item 2481. Hero photo Mount-Etna.jpg by Juliettemari, Wikimedia Commons, CC BY-SA 4.0 with source and license links."
+    },
+    {
+      "id": "it-messina",
+      "name": "Messina",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/messina",
+      "source_file": "seo-pages/places/italy/messina.js",
+      "coordinates": {
+        "lat": 38.1938,
+        "lon": 15.554
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Messina",
+        "de": "Messina",
+        "en": "Messina",
+        "es": "Messina",
+        "fr": "Messine",
+        "it": "Messina",
+        "nl": "Messina"
+      },
+      "aliases": [
+        "Messina",
+        "Messina Sicily",
+        "Messina Italy",
+        "Messine"
+      ],
+      "editorial_notes": "SEO_SEQUENCE item 2486. Independent city destination, global scope, seven-language landing. Representative point Piazza del Duomo, 38.1938,15.554, zoom 16. Messina is Sicily’s northeastern port at the Strait, featuring Norman cathedral, 1933 astronomical clock, Orion Fountain, Annunziata dei Catalani, Regional Museum and Cristo Re viewpoint. Sources: University of Messina Travel Guide https://international.unime.it/sites/sten/files/2025-11/All.%204%20Messina%20Travel%20Guide.pdf ; https://www.unime.it/sites/default/files/2022-08/Handbook%20Incoming%20Students.pdf. Hero image: Messina Cathedral.jpg, AkakiBalanchivadze, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Messina_Cathedral.jpg. Image attribution/license linked on page."
     }
   ],
   "version": 1751
