@@ -9,7 +9,7 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..')
 const REGISTRY='data/geography/registry.json'
 const PENDING=path.join(ROOT,'data/geography/pending-destination-additions')
 const requested=(process.env.EE_PENDING_DESTINATION_IDS||'').split(',').map(value=>value.trim()).filter(Boolean)
-const targets=['it-palermo','it-cefalu','it-catania','it-acireale']
+const targets=['it-sicilia','it-palermo','it-cefalu','it-catania','it-acireale']
 const locales=['cs','de','en','es','fr','it','nl']
 const readJson=file=>JSON.parse(fs.readFileSync(path.join(ROOT,file),'utf8'))
 const writeJson=(file,value)=>fs.writeFileSync(path.join(ROOT,file),JSON.stringify(value,null,2)+'\n')
@@ -18,17 +18,36 @@ const rules=readJson('data/geography/rules.json')
 async function addOne(id){
  const pendingFile='it-'+id.replace(/^it-/,'')+'.json'
  const full=path.join(PENDING,pendingFile)
+ const registry=readJson(REGISTRY)
+ const existing=registry.destinations.find(destination=>destination.id===id)
+ if(existing){
+  const source=existing.source_file
+  if(!source||!fs.existsSync(path.join(ROOT,source)))throw new Error('Registered destination source missing: '+id)
+  if(existing.route!=='/places/italy/'+id.replace(/^it-/,'')||!Array.isArray(existing.supported_languages)||!locales.every(locale=>existing.supported_languages.includes(locale)))throw new Error('Existing destination registration mismatch: '+id)
+  if(id!=='it-sicilia'&&existing.parent_id!=='it-sicilia')throw new Error('Sicily city parent mismatch: '+id)
+  if(fs.existsSync(full)){
+   const parsed=JSON.parse(fs.readFileSync(full,'utf8')),records=Array.isArray(parsed)?parsed:[parsed]
+   if(records.length!==1||records[0].id!==id||records[0].route!==existing.route)throw new Error('Pending record conflicts with existing destination: '+id)
+   fs.rmSync(full)
+  }
+  const relationFile=path.join(ROOT,'data/geography/relations',id.replace(/^it-/,'')+'.json')
+  if(!fs.existsSync(relationFile))throw new Error('Missing nearest-eight relation shard for registered destination: '+id)
+  const relation=JSON.parse(fs.readFileSync(relationFile,'utf8'))
+  if(!locales.every(locale=>Array.isArray(relation.locales?.[locale])&&relation.locales[locale].length===8))throw new Error('Nearest-eight relation incomplete: '+id)
+  console.log('Verified existing destination registration and seven-language nearest-eight: '+id)
+  return id
+ }
  if(!fs.existsSync(full))throw new Error('Missing queued pending destination: '+pendingFile)
  const parsed=JSON.parse(fs.readFileSync(full,'utf8'))
  const records=Array.isArray(parsed)?parsed:[parsed]
  if(records.length!==1)throw new Error('Expected exactly one pending record in '+pendingFile)
  const item=records[0]
  if(item.id!==id)throw new Error('Pending ID mismatch: expected '+id+', got '+item.id)
- const registry=readJson(REGISTRY)
- if(registry.destinations.some(destination=>destination.id===id))throw new Error('Destination already registered: '+id)
  if(registry.destinations.some(destination=>destination.route===item.route))throw new Error('Destination route already registered: '+item.route)
- if(item.type!=='city'||item.discovery_scope==='local_cluster'||item.record_status!=='active'||!['source_implemented','published'].includes(item.publication_status))throw new Error('Expected active implemented global city: '+id)
- if(item.parent_id!=='it-sicilia')throw new Error('Sicily city must use parent_id it-sicilia: '+id)
+ const expectedType=id==='it-sicilia'?'region':'city'
+ if(item.type!==expectedType||item.discovery_scope==='local_cluster'||item.record_status!=='active'||!['source_implemented','published'].includes(item.publication_status))throw new Error('Expected active implemented global '+expectedType+': '+id)
+ if(expectedType==='region'&&item.parent_id!==null)throw new Error('Sicilia region must be a top-level destination')
+ if(expectedType==='city'&&item.parent_id!=='it-sicilia')throw new Error('Sicily city must use parent_id it-sicilia: '+id)
  if(!item.source_file||!fs.existsSync(path.join(ROOT,item.source_file)))throw new Error('Missing destination source: '+item.source_file)
  if(!Array.isArray(item.supported_languages)||!locales.every(locale=>item.supported_languages.includes(locale)))throw new Error('Destination must support all seven locales: '+id)
  if(!Number.isFinite(item.coordinates?.lat)||!Number.isFinite(item.coordinates?.lon))throw new Error('Invalid destination coordinates: '+id)
@@ -53,7 +72,6 @@ async function addOne(id){
  console.log('Incrementally registered and indexed '+id+'; registry version '+registry.registry_version+'; nearest-eight affected '+plan.diagnostics.affected_source_count+'; changed source cells '+plan.changed_source_cell_ids.length)
  return id
 }
-
 if(requested.join(',')===targets.join(',')){
  const added=[]
  for(const id of targets)added.push(await addOne(id))
