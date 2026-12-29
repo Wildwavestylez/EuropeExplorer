@@ -1,0 +1,467 @@
+{
+  "destination_id": "si-celje",
+  "locales": {
+    "cs": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "de": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "en": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "es": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "fr": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "it": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "nl": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-leutschach-an-der-weinstrasse",
+        "name": "Leutschach an der Weinstraße",
+        "route": "/places/austria/leutschach-an-der-weinstrasse",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ]
+  }
+}

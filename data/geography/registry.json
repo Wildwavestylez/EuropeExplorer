@@ -1,5 +1,5 @@
 {
-  "registry_version": 1856,
+  "registry_version": 1857,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98657,6 +98657,56 @@
       ],
       "created_from": "seo_sequence_2525",
       "editorial_notes": "Ravne na Koroškem is the principal town of Slovenia's Koroška region in the Meža Valley, close to the Austrian border. Ironworking and steel production have shaped its development; cultural attractions include Ravne Castle and the Forma Viva outdoor steel sculpture collection. The destination page describes industry, culture and wooded valley scenery. Map centre 46.5435,14.9592, zoom 16. Photo attribution intentionally pending; image is not a publication blocker per production instructions. Sources: https://www.ravne.si/ ; https://www.koroska.si/ ; https://www.visit-slovenia.eu/."
+    },
+    {
+      "id": "si-celje",
+      "name": "Celje",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "regional",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/celje",
+      "source_file": "seo-pages/places/slovenia/celje.js",
+      "coordinates": {
+        "lat": 46.2309,
+        "lon": 15.2608
+      },
+      "parent_id": "si-savinjska",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Celje",
+        "de": "Celje",
+        "en": "Celje",
+        "es": "Celje",
+        "fr": "Celje",
+        "it": "Celje",
+        "nl": "Celje"
+      },
+      "aliases": [
+        "Cilli",
+        "Celeia"
+      ],
+      "created_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "version": 1,
+      "description": "Historic Slovenian city in the Savinja Valley, known for Celje Castle and the medieval Counts of Celje.",
+      "sources": [
+        "https://www.visitcelje.eu/",
+        "https://www.slovenia.info/en/places-to-go/regions/alpine-slovenia/savinjska"
+      ],
+      "editorial_notes": "Seven-language destination page covering Roman Celeia, the Counts of Celje, Celje Castle and historic centre. Map centre 46.2309,15.2608 zoom 16. Hero photo metadata is pending independent verification and is not a publication blocker.",
+      "discovery_scope": "global"
     }
   ],
   "version": 1751
