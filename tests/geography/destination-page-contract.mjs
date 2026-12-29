@@ -9,7 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
-  { file: 'malta/st-pauls-bay.js', slug: '/places/malta/st-pauls-bay', name: 'St. Paul’s Bay (San Pawl il-Baħar)', lat: '35.95105', lon: '14.40826', mapLat: '35.95105', mapLon: '14.40826', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'malta/st-pauls-bay.js', slug: '/places/malta/st-pauls-bay', name: 'St. Paul’s Bay', lat: '35.95105', lon: '14.40826', mapLat: '35.95105', mapLon: '14.40826', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'malta/valletta.js', slug: '/places/malta/valletta', name: 'Valletta', lat: '35.90056', lon: '14.51444', mapLat: '35.90056', mapLon: '14.51444', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'germany/anklam.js', slug: '/places/germany/anklam', name: 'Anklam', coordinates: { lat: 53.8555, lon: 13.6890 } },
   { file: 'germany/naumburg-saale.js', slug: '/places/germany/naumburg-saale', name: 'Naumburg (Saale)', lat: '51.15256', lon: '11.80991', mapLat: '51.15256', mapLon: '11.80991', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
