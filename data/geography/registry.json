@@ -1,5 +1,5 @@
 {
-  "registry_version": 1834,
+  "registry_version": 1835,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97543,6 +97543,53 @@
         "https://commons.wikimedia.org/wiki/File:Marsala-porta-garibaldi.JPG"
       ],
       "editorial_notes": "Samostatná městská destinace na západě Sicílie. Reprezentativní mapový bod: historické centrum a Porta Garibaldi, 37.7980,12.4350, zoom 16. Hlavní obsah: Porta Garibaldi (Porta di Mare), Piazza della Repubblica, katedrála s normanskými kořeny, historie fortifikovaného vína Marsala, laguna Stagnone, solné pánve a fénické archeologické dědictví na ostrově Mozia. Hero photo: Marsala-porta-garibaldi.JPG, Mboesch, Wikimedia Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "it-sardegna",
+      "name": "Sardegna",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/sardegna",
+      "source_file": "seo-pages/places/italy/sardegna.js",
+      "coordinates": {
+        "lat": 40,
+        "lon": 9
+      },
+      "parent_id": null,
+      "discovery_scope": "regional",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sardinie",
+        "de": "Sardinien",
+        "en": "Sardinia",
+        "es": "Cerdeña",
+        "fr": "Sardaigne",
+        "it": "Sardegna",
+        "nl": "Sardinië"
+      },
+      "aliases": [
+        "Sardegna",
+        "Sardinia",
+        "Sardinien",
+        "Sardinie",
+        "Cerdeña",
+        "Sardaigne",
+        "Sardinia region"
+      ],
+      "editorial_notes": "Seven-language regional SEO landing page; Sardegna/Sardinia is an Italian island region, not a city. Covers Nuragic Bronze Age heritage including UNESCO-listed Su Nuraxi at Barumini, Cagliari and its Castello district, Alghero’s Catalan heritage, Gennargentu mountains, turquoise coves, lagoons and protected coastal nature. Map center 40.0,9.0 zoom 7. Hero photo Nuraghe Su Nuraxi.jpg by Ciamabue, Wikimedia Commons, CC BY 2.0; source and license linked on page. SEO_SEQUENCE item 2500."
     }
   ],
   "version": 1751
