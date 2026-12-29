@@ -125,7 +125,7 @@ const LANGS = {
 }
 
 const PHOTO = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Ragusa_Ibla_in_Sicily.jpg/1280px-Ragusa_Ibla_in_Sicily.jpg",
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ragusa_Ibla_in_Sicily.jpg?width=1280",
   "filePage": "https://commons.wikimedia.org/wiki/File:Ragusa_Ibla_in_Sicily.jpg",
   "author": "Nicolas Chadeville",
   "license": "CC BY-SA 4.0",
