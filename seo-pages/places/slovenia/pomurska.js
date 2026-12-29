@@ -47,7 +47,7 @@ const LANGS = {
   "de": {
     "locale": "de_SI",
     "name": "Pomurska-Region",
-    "title": "Pomurska – Mur, Thermalquellen und pannonische Landschaft | Europe Explorer",
+    "title": "Pomurska-Region – Mur, Thermalquellen und pannonische Landschaft | Europe Explorer",
     "description": "Entdecken Sie Pomurska im Nordosten Sloweniens: die Mur, die Ebene von Prekmurje, die Hügel von Goričko, Weinberge und Thermalbäder.",
     "kicker": "Pannonischer Winkel Sloweniens zwischen Fluss, Weinbergen und Thermalquellen",
     "hook": "Pomurska liegt am nordöstlichen Rand Sloweniens, wo sich das Land in die pannonischen Ebenen und entlang der Mur öffnet. Die statistische Region verbindet Prekmurje nördlich des Flusses mit Prlekija im Süden; dazwischen wechseln fruchtbare Felder, Feuchtgebiete, sanfte Hügel von Goričko und die Weinberge von Jeruzalem. Bekannt ist die Region für Thermal- und Mineralquellen, kleine Städte, traditionelle Dörfer und kulturelle Einflüsse des benachbarten Ungarn. Sie zeigt eine ruhigere Seite Sloweniens, fern der alpinen Berge und der Adriaküste.",
@@ -82,7 +82,7 @@ const LANGS = {
   "en": {
     "locale": "en_SI",
     "name": "Pomurska Region",
-    "title": "Pomurska – the Mura River, thermal springs and Pannonian landscapes | Europe Explorer",
+    "title": "Pomurska Region – the Mura River, thermal springs and Pannonian landscapes | Europe Explorer",
     "description": "Explore Pomurska in northeastern Slovenia: the Mura River, Prekmurje plains, Goričko hills, Jeruzalem vineyards and thermal spas.",
     "kicker": "Slovenia’s Pannonian corner of rivers, vineyards and thermal springs",
     "hook": "Pomurska lies on Slovenia’s northeastern edge, where the landscape opens into Pannonian plains and follows the Mura River. The statistical region brings together Prekmurje north of the river and Prlekija to the south, with fertile fields, wetlands, the gentle hills of Goričko and the vineyards around Jeruzalem in between. It is known for thermal and mineral springs, small towns, traditional villages and cultural influences from neighbouring Hungary. This quieter part of the country offers a different Slovenia from the Alpine mountains and Adriatic coast.",
@@ -117,7 +117,7 @@ const LANGS = {
   "es": {
     "locale": "es_SI",
     "name": "Región de Pomurska",
-    "title": "Pomurska – el río Mura, aguas termales y paisaje panónico | Europe Explorer",
+    "title": "Región de Pomurska – el río Mura, aguas termales y paisaje panónico | Europe Explorer",
     "description": "Descubre Pomurska, al noreste de Eslovenia: el río Mura, las llanuras de Prekmurje, las colinas de Goričko, viñedos y balnearios termales.",
     "kicker": "El rincón panónico de Eslovenia entre ríos, viñedos y aguas termales",
     "hook": "Pomurska se encuentra en el extremo nororiental de Eslovenia, donde el paisaje se abre hacia las llanuras panónicas y sigue el curso del río Mura. La región estadística reúne Prekmurje, al norte del río, y Prlekija, al sur; entre ambas aparecen campos fértiles, humedales, las suaves colinas de Goričko y los viñedos de Jeruzalem. Es conocida por sus manantiales termales y minerales, pequeñas ciudades, pueblos tradicionales e influencias culturales de la vecina Hungría. Esta zona más tranquila muestra una Eslovenia distinta de las montañas alpinas y la costa adriática.",
@@ -152,7 +152,7 @@ const LANGS = {
   "fr": {
     "locale": "fr_SI",
     "name": "Région de Pomurska",
-    "title": "Pomurska – la rivière Mura, sources thermales et paysages pannonien | Europe Explorer",
+    "title": "Région de Pomurska – la rivière Mura, sources thermales et paysage pannonien | Europe Explorer",
     "description": "Découvrez Pomurska, au nord-est de la Slovénie : la Mura, les plaines de Prekmurje, les collines de Goričko, les vignobles et les thermes.",
     "kicker": "Le coin pannonien de la Slovénie entre rivière, vignobles et sources thermales",
     "hook": "Pomurska se trouve à l’extrémité nord-est de la Slovénie, là où le paysage s’ouvre sur les plaines pannoniennes et suit la rivière Mura. La région statistique réunit Prekmurje, au nord du cours d’eau, et Prlekija au sud ; entre les deux se succèdent champs fertiles, zones humides, collines douces de Goričko et vignobles de Jeruzalem. Elle est connue pour ses sources thermales et minérales, ses petites villes, ses villages traditionnels et les influences culturelles de la Hongrie voisine. Cette partie plus paisible révèle une Slovénie différente des montagnes alpines et du littoral adriatique.",
@@ -187,7 +187,7 @@ const LANGS = {
   "it": {
     "locale": "it_SI",
     "name": "Regione Pomurska",
-    "title": "Pomurska – il fiume Mura, sorgenti termali e paesaggi pannonici | Europe Explorer",
+    "title": "Regione Pomurska – il fiume Mura, sorgenti termali e paesaggi pannonici | Europe Explorer",
     "description": "Scopri Pomurska nel nord-est della Slovenia: il fiume Mura, le pianure del Prekmurje, le colline di Goričko, vigneti e terme.",
     "kicker": "L’angolo pannonico della Slovenia tra fiumi, vigneti e sorgenti termali",
     "hook": "Pomurska si trova all’estremità nord-orientale della Slovenia, dove il paesaggio si apre nelle pianure pannoniche e segue il fiume Mura. La regione statistica riunisce il Prekmurje a nord del fiume e la Prlekija a sud; tra queste aree si alternano campi fertili, zone umide, le dolci colline di Goričko e i vigneti di Jeruzalem. È conosciuta per le sorgenti termali e minerali, le piccole città, i villaggi tradizionali e le influenze culturali della vicina Ungheria. Questa parte più tranquilla mostra una Slovenia diversa dalle montagne alpine e dalla costa adriatica.",
@@ -222,7 +222,7 @@ const LANGS = {
   "nl": {
     "locale": "nl_SI",
     "name": "Pomurska-regio",
-    "title": "Pomurska – de rivier de Mura, thermale bronnen en het Pannonische landschap | Europe Explorer",
+    "title": "Pomurska-regio – de rivier de Mura, thermale bronnen en het Pannonische landschap | Europe Explorer",
     "description": "Ontdek Pomurska in het noordoosten van Slovenië: de Mura, de vlaktes van Prekmurje, de heuvels van Goričko, wijngaarden en thermale baden.",
     "kicker": "De Pannonische hoek van Slovenië met rivieren, wijngaarden en thermale bronnen",
     "hook": "Pomurska ligt aan de noordoostelijke rand van Slovenië, waar het landschap zich opent naar de Pannonische vlaktes en de rivier de Mura volgt. De statistische regio omvat Prekmurje ten noorden van de rivier en Prlekija in het zuiden; daartussen liggen vruchtbare velden, wetlands, de glooiende heuvels van Goričko en de wijngaarden rond Jeruzalem. De streek staat bekend om thermale en mineraalbronnen, kleine steden, traditionele dorpen en culturele invloeden uit het naburige Hongarije. Dit rustigere deel van het land laat een andere kant van Slovenië zien dan de Alpen en de Adriatische kust.",
