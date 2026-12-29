@@ -1,0 +1,229 @@
+# Europe Explorer — Plzeň Visual Reference
+
+**Status:** approved visual reference for destination landing pages  
+**Reference implementation:** `seo-pages/places/czechia/plzen.js`  
+**Purpose:** describe the visitor-facing design precisely so new landing pages reproduce the Plzeň look and feel without repeated subjective redesign or unnecessary audits.
+
+This document records the rendered design and layout of the approved Plzeň page. Plzeň is the visual and structural benchmark; it is not an invitation to repeatedly re-audit or redesign the reference page.
+
+## 1. Overall visual identity
+
+- Dark, atmospheric, editorial travel-magazine style.
+- Background is deep navy, with a restrained blue gradient in the hero.
+- Warm amber/orange is the sole strong accent, used for breadcrumb details, labels, CTA, small highlights and hover states.
+- Large, calm typography; generous whitespace; thin subdued borders.
+- The page is one continuous destination story, not a collection of unrelated SEO panels.
+- Main content width is controlled and centered. The hero has a wider, two-column composition on desktop; the story and related destinations use a narrower reading width.
+- Same visual structure in all seven locales (cs, de, en, es, fr, it, nl). Text length and natural line wrapping may vary by language; this is not a design inconsistency.
+
+## 2. Color palette
+
+Values are taken from the Plzeň page CSS.
+
+| Purpose | Color |
+|---|---|
+| Main page / shell background | `#101C2B` |
+| Hero gradient start | `#142334` |
+| Hero gradient middle | `#172B3E` |
+| Hero radial glow | `#20394D` |
+| Dark panel / CTA text background tone | `#142437` |
+| Secondary dark panel | `#172B3E` |
+| Main heading / brand | `#F4F1E9` |
+| Main body text | `#E9EDF0` |
+| Lead text | `#E6EDF0` |
+| Supporting paragraph / editorial text | `#B9C6CF` |
+| Secondary / muted text | `#81919D` |
+| Muted kicker / brand secondary | `#9AABB7` |
+| Warm accent / CTA | `#F2A65A` |
+| Accent text in discovery cards | `#E5A45F` |
+| Photo / card borders | `#40576A`, `#34495B` |
+| Header / section separators | `#263647`, `#293B4C` |
+
+Do not introduce bright white backgrounds, unrelated accent colors, gradients that compete with the hero, or heavy shadows that change the quiet dark editorial style.
+
+## 3. Typography
+
+Google Fonts imported by the reference:
+
+- **Manrope** — brand wordmark, main H1, section H2, CTA and strong card titles.
+- **DM Sans** — default body text, lead, editorial paragraph and general UI text.
+- **DM Mono** — breadcrumbs, uppercase eyebrow/kicker labels, language selector, small technical-style labels and footer.
+
+Typography characteristics:
+
+- H1: Manrope, weight 600, responsive size `clamp(42px, 6vw, 76px)`, line-height 1.05, warm off-white, tight letter spacing (desktop `-3px`, reduced to `-1.8px` on mobile).
+- Section H2: Manrope, weight about 650, responsive `clamp(23px, 3vw, 34px)`, line-height 1.2.
+- Lead: DM Sans, responsive 17–20px, line-height 1.7.
+- Editorial text: DM Sans, 15px, line-height 1.9.
+- Supporting text: DM Sans, 14–15px, comfortable line-height around 1.65–1.85.
+- Labels and eyebrow: DM Mono, around 10–11px, uppercase, letter spacing around 1.2–1.5px.
+- Avoid excessive bolding, cramped line-height, oversized body copy or mixing in additional font families.
+
+## 4. Header / top navigation
+
+The header is a single dark horizontal bar above the hero:
+
+- Minimum height: 76px.
+- Horizontal padding: `12px clamp(22px, 5.5vw, 90px)`.
+- Flex layout: brand on the left, language selector on the right.
+- Bottom border: thin `#263647`.
+- Background matches the page shell; no bright block or large drop shadow.
+
+Brand:
+- Link to the Europe Explorer map/home (`/`).
+- Compact circular mark, 34×34px, thin muted blue-gray border, amber symbol centered inside.
+- Wordmark “EUROPE EXPLORER / DISCOVER” in Manrope, 13px, weight 800, letter spacing 2px.
+- Main wordmark in `#F4F1E9`; secondary “/ DISCOVER” lighter in weight and muted.
+
+Language selector:
+- Small uppercase locale codes (CS, DE, EN, ES, FR, IT, NL), not long language names.
+- DM Mono, about 10px.
+- Muted text by default; active locale and hover use amber text with subtle dark blue-gray background.
+- Compact links with small padding and rounded corners; wrap naturally when needed.
+- The active locale is marked semantically as the current page.
+
+## 5. Page sequence and content hierarchy
+
+The visitor sees sections in this exact order:
+
+1. **Header / brand + language selector**
+2. **Hero section**
+   - localized breadcrumb
+   - destination kicker / short editorial strapline
+   - H1 with the destination name
+   - concise lead paragraph
+   - one short map-support sentence
+   - one primary map CTA
+   - representative destination photo and credit
+3. **Editorial story**
+   - section H2
+   - one longer localized story paragraph
+   - highlighted “Did you know?” fact panel
+4. **Continue exploring Europe / Nearest 8**
+   - localized section eyebrow, heading and short explanation
+   - eight closest other eligible destinations, when available
+   - destination cards and regional link
+5. **Footer**
+   - small Europe Explorer brand statement
+   - localized back/home link
+
+Do not reorder the hero CTA below the photo or story. Do not duplicate the main CTA lower on the page. Do not add a second introduction that repeats the hero lead.
+
+## 6. Hero section
+
+- Dark navy hero background with subtle radial blue glow and diagonal linear gradient:
+  `radial-gradient(ellipse at 75% 35%, #20394D 0, transparent 45%)` over `linear-gradient(115deg, #142334, #172B3E 65%, #101C2B)`.
+- Desktop padding: `58px clamp(24px, 8vw, 130px) 48px`.
+- Breadcrumb appears first, above the hero content, with about 26px lower margin.
+- Main hero uses a two-column CSS grid:
+  - copy column around 1.05fr
+  - image column around .95fr, minimum 340px
+  - gap responsive to viewport, about 34–76px
+  - vertically aligned around center
+- Copy block maximum width: 760px.
+
+### Breadcrumb
+
+- One compact horizontal row.
+- DM Mono, 10px, uppercase, letter spacing 1.2px.
+- Amber country/region links and small separators; current destination subdued in gray.
+- A short amber line precedes the breadcrumb.
+- Breadcrumb is localized and reflects country → region → current destination.
+
+### Kicker and H1
+
+- Kicker precedes H1, muted blue-gray, uppercase DM Mono, 10px, with about 18px bottom margin.
+- H1 is the destination identity and visual focal point: large Manrope, warm off-white, weight 600.
+- Keep the heading concise and do not let an editorial tagline replace the actual destination H1.
+
+### Lead, map support and CTA
+
+- Lead is short, readable and brighter than the longer story text.
+- One supporting sentence follows the lead, in a warm light amber tone, explaining what the visitor can explore on the map.
+- One primary CTA follows the support text with about 25px top margin.
+- CTA is an actual link to the map deep link with correct destination coordinates, zoom and locale.
+- CTA appearance: amber `#F2A65A` rectangle, dark navy text, slight 3px corner radius, minimum width 220px, padding 16px 22px, bold 13px Manrope; arrow glyph on the right.
+- It must be easy to tap and must remain immediately after the support text.
+
+## 7. Main destination photo
+
+- On desktop, photo sits in the right hero column, aligned as part of the same visual intro as the text.
+- Use one representative, verified photo of the destination’s defining landmark or character—not a generic unrelated city view.
+- Image is full available column width, natural height, natural aspect ratio:
+  `width: 100%; height: auto; object-fit: contain`.
+- Do not crop the main landmark to force a fixed card ratio. Do not use a fixed height or max-height that cuts off important parts.
+- Thin muted blue-gray border; no heavy frame or decorative shadow.
+- On mobile, image moves below the hero copy and CTA. It is not placed before the CTA.
+- Credit sits directly below image in small muted DM Sans text, with the source and license links in subdued warm accent color.
+- Provide accurate localized alt text. Image itself and credit/source/license remain consistent across locales unless the image changes.
+
+## 8. Editorial story and fact panel
+
+- Story section uses centered max width 1180px.
+- Desktop padding: about 58px top and 66px bottom; mobile spacing reduces.
+- Keep one editorial article with a clear H2 and one main paragraph.
+- H2 uses Manrope, warm off-white, responsive 23–34px.
+- Story paragraph uses DM Sans 15px, line-height 1.9, muted `#B9C6CF`.
+- Story text adds context and details; it must not merely repeat the lead or become a long list/catalog.
+
+Fact panel:
+- Appears below the story paragraph, with about 28px top margin.
+- Dark blue panel `#172B3E`, padding 18px 22px.
+- Thin 2px amber left border.
+- Text is compact, around 14px, line-height 1.7, warm light tone.
+- A bold localized fact label (e.g. “Did you know?”) leads into one concise verified fact.
+- The panel is a single highlight, not a stack of multiple cards.
+
+## 9. Nearest 8 / discovery section
+
+- This section follows the story and fact panel; it is separated from the rest by a thin dark blue-gray top border.
+- Section padding: `34px clamp(22px, 5.5vw, 90px)`.
+- Inner content max width: 1180px, centered.
+- Localized region label first: DM Mono, 11px, uppercase, letter spacing 1.5px, amber.
+- Main section heading next: Manrope, bold 700, responsive 22–32px, warm off-white.
+- Intro paragraph: muted gray-blue, line-height 1.7, max width 720px.
+- Destination cards appear below with about 22px top margin and 12px grid gap.
+- Cards use responsive grid `repeat(auto-fit, minmax(210px, 1fr))`.
+- Card design: dark `#142437` fill, 1px `#34495B` border, 12px radius, 16px padding, horizontal flex layout.
+- Card title is strong and off-white; localized descriptive note is smaller muted `#AAB8C2`; distance, when present, is small monospace amber.
+- Destination photo, when available, appears on the right of the card, around 30% width / max 180px, 16:9, rounded 8px, cover-cropped within the small card thumbnail only.
+- Exactly eight nearest eligible destinations are shown when available. They are data-driven and localized; do not hand-build or invent a city list for each page.
+- Regional link appears after the grid in amber.
+
+## 10. Footer
+
+- Footer is a simple, understated closing bar; no large multi-column sitemap or unrelated promotional blocks.
+- Top border: thin `#293B4C`.
+- Padding: `20px clamp(22px, 5.5vw, 90px)`.
+- Desktop: brand statement left, back/home link right, vertically centered and spaced apart.
+- Text uses DM Mono, 10px, uppercase, letter spacing around .7px, muted `#81919D`.
+- Link is pale gray-blue by default and amber on hover.
+- On mobile, footer items stack vertically and align to the start.
+
+## 11. Responsive behavior
+
+Breakpoints used by the reference:
+
+- **850px:** hero switches from two columns to one column; photo follows the copy and CTA; hero/story spacing becomes tighter.
+- **520px:** header stacks brand and language selector; language links align left; hero padding becomes about 35px 22px 38px; H1 letter spacing reduces; CTA becomes full width; story and footer spacing reduces; footer stacks vertically.
+
+Mobile hero order is mandatory:
+**breadcrumb → kicker → H1 → lead → map-support text → primary CTA → photo + credit → editorial story → fact → Nearest 8 → footer.**
+
+The image should appear early after the CTA but does not have to fit entirely in the first screen. Preserve readability and natural image proportions; do not compress the content unnaturally just to force everything above the fold.
+
+## 12. Seven-language consistency and review scope
+
+- The same template, CSS, section order and component styling serve all seven locales.
+- Translate all visible visitor-facing text: breadcrumb, kicker, lead, map-support text, CTA, image alt, story heading and paragraph, fact label and fact, Nearest 8 heading/intro/cards, regional link, language accessibility label and footer link.
+- The page must read naturally in its own language. Do not allow accidental English/German/Czech fragments to leak into another locale. Proper names and accepted international terms are fine.
+- Natural differences in word length, wrapping, or paragraph height between languages are acceptable.
+- Review only the new or explicitly changed page: confirm the Plzeň visual pattern, section order, language purity, functional CTA, responsive hero/photo order, and absence of visible broken/duplicated content.
+- If the rendered page is clean and its relevant CI checks pass, mark it complete and stop. Do not keep searching for theoretical issues, re-audit unrelated pages, inspect harmless source-code peculiarities, or reopen approved destinations without a concrete reported problem.
+- Plzeň itself is the approved reference and should not be repeatedly rechecked or redesigned.
+
+## 13. Reference source
+
+- Plzeň implementation: `seo-pages/places/czechia/plzen.js`
+- Shared West Bohemia breadcrumb and related-destination section: `seo-pages/_lib/west-bohemia-navigation.js`
+- This document describes the existing approved visitor-facing pattern; it does not authorize changes to shared runtime, map logic, SEO routing, or the geographic Nearest 8 algorithm.
