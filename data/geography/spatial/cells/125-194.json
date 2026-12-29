@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "mt-mosta",
+      "name": "Mosta",
+      "route": "/places/malta/mosta",
+      "country_code": "MT",
+      "type": "city",
+      "coordinates": {
+        "lat": 35.90953,
+        "lon": 14.42585
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mosta",
+        "de": "Mosta",
+        "en": "Mosta",
+        "es": "Mosta",
+        "fr": "Mosta",
+        "it": "Mosta",
+        "nl": "Mosta"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "mt-st-pauls-bay",
       "name": "St. Paul’s Bay",
       "route": "/places/malta/st-pauls-bay",

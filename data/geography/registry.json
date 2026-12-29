@@ -1,5 +1,5 @@
 {
-  "registry_version": 1849,
+  "registry_version": 1850,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98331,6 +98331,65 @@
         "https://commons.wikimedia.org/wiki/File:St_Helen_Basilica_04.jpg"
       ],
       "editorial_notes": "Birkirkara is one of Malta's largest and oldest central localities; historic center with traditional narrow streets, multiple churches and St Helen Basilica. Basilica construction began 1727; famed for large bell and patron saint procession. Malta Railway opened 1883, Birkirkara station was key stop on Valletta-Rabat route, closed 1931; station survives in public garden with railway museum and original preserved carriage. During WWII the town housed government offices and artistic treasures moved from heavily bombed harbour area. Map center 35.89667,14.46250 zoom 16. Main image St Helen Basilica 04 by Continentaleurope, Wikimedia Commons CC BY 4.0. Sources local council, St Helen Museum, Malta Railway history and Commons file."
+    },
+    {
+      "id": "mt-mosta",
+      "name": "Mosta",
+      "country_code": "MT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/malta/mosta",
+      "source_file": "seo-pages/places/malta/mosta.js",
+      "coordinates": {
+        "lat": 35.90953,
+        "lon": 14.42585
+      },
+      "parent_id": "mt-malta",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mosta",
+        "de": "Mosta",
+        "en": "Mosta",
+        "es": "Mosta",
+        "fr": "Mosta",
+        "it": "Mosta",
+        "nl": "Mosta"
+      },
+      "aliases": [
+        "Mosta",
+        "Il-Mosta",
+        "Mosta, Malta",
+        "Mosta Rotunda",
+        "Mosta Dome"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mosta_dome.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Mosta_dome.jpg",
+        "author": "Continentaleurope",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sources": [
+        "https://mostachurch.com/?lang=en",
+        "https://mostarotundafoundation.org/",
+        "https://mostarotundafoundation.org/visit/",
+        "https://malteselivingabroad.gov.mt/wp-content/uploads/2023/04/NEWS357.pdf#page=9",
+        "https://commons.wikimedia.org/wiki/File:Mosta_dome.jpg"
+      ],
+      "editorial_notes": "Mosta, Malta, historic inland town centered on the Rotunda (Basilica of the Assumption). Designed by Giorgio Grognet de Vassé; construction began 1833 and continued into 1860s. Dome inspired by Pantheon and among largest unsupported domes. On 9 Apr 1942, German bomb pierced dome during prayer service, fell among worshippers and failed to explode; nobody injured, remembered as Miracle of Mosta. Replica bomb displayed in sacristy; visitors can access crypt, church museum and WWII shelter. Map point at Rotunda, 35.90953,14.42585 zoom 16. Photo Mosta dome.jpg by Continentaleurope, Wikimedia Commons CC BY-SA 4.0. Sources Mosta Parish portal, Rotunda Foundation, Maltese newsletter historical account, Commons photo file."
     }
   ],
   "version": 1751
