@@ -2543,7 +2543,7 @@ První společně potvrzené destinace v pořadí výroby:
 2520. Podravska – statistický region kolem řeky Drávy, vinařské oblasti, historických měst a severovýchodního Slovinska — HOTOVO
 2521. Maribor – hlavní městské centrum regionu Podravska, město u Drávy s historickým jádrem, nejstarší révou a kulturní scénou — HOTOVO
 2522. Ptuj – významné město regionu Podravska, jedno z nejstarších slovinských měst s hradem, římskou historií a tradičním karnevalem — HOTOVO
-2523. Koroška – statistický region slovinského Korutan, horské krajiny, lesů, údolí a průmyslových měst
+2523. Koroška – statistický region slovinského Korutan, horské krajiny, lesů, údolí a průmyslových měst — HOTOVO
 2524. Slovenj Gradec – hlavní městské centrum regionu Koroška, historické město s kulturní tradicí a starým náměstím
 2525. Ravne na Koroškem – významné město regionu Koroška, centrum ocelářské tradice, sportu a údolní krajiny
 2526. Savinjska – statistický region kolem řeky Savinja, měst, lázní, údolí a horské krajiny
