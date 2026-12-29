@@ -2515,7 +2515,7 @@ První společně potvrzené destinace v pořadí výroby:
 2495. Modica – významné město provincie Ragusa, barokní město UNESCO proslulé členitým historickým centrem a tradiční čokoládou — HOTOVO
 2496. Siracusa (Syracuse) – hlavní město provincie Siracusa, antické město s archeologickým parkem, ostrovem Ortigia a barokními památkami — HOTOVO
 2497. Noto – významné město provincie Siracusa, barokní město UNESCO s monumentální katedrálou, paláci a elegantními ulicemi — HOTOVO
-2498. Trapani – hlavní město provincie Trapani, přístavní město na západním cípu Sicílie s historickým centrem, solnými pláněmi a blízkými ostrovy
+2498. Trapani – hlavní město provincie Trapani, přístavní město na západním cípu Sicílie s historickým centrem, solnými pláněmi a blízkými ostrovy — HOTOVO
 2499. Marsala – významné město provincie Trapani, známé historickým centrem, vinařstvím Marsala, přístavem a archeologickým dědictvím
 
 2500. Sardegna (Sardinie) – regionální přehled středomořského ostrova s tyrkysovým pobřežím, nuragickou civilizací, horskou krajinou, tradičními vesnicemi a přírodními rezervacemi
