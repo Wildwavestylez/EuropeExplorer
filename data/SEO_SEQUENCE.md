@@ -2534,7 +2534,7 @@ První společně potvrzené destinace v pořadí výroby:
 2512. Valletta – hlavní město Malty, opevněné historické centrum UNESCO s barokní architekturou, přístavy a kulturními památkami — HOTOVO
 2513. St. Paul’s Bay (San Pawl il-Baħar) – nejlidnatější maltská lokalita, pobřežní oblast s turistickými centry, promenádami a zátokami — HOTOVO
 2514. Birkirkara – jedno z největších měst Malty, vnitrozemské městské centrum s historickými kostely a tradičními čtvrtěmi — HOTOVO
-2515. Mosta – významné maltské město proslulé monumentální rotundou, historickým centrem a živým městským prostředím
+2515. Mosta – významné maltské město proslulé monumentální rotundou, historickým centrem a živým městským prostředím — HOTOVO
 
 2516. Slovenija (Slovinsko) – přehled státu ve střední Evropě, Julských Alp, jezer, jeskyní, historických měst, zelené krajiny a krátkého jadranského pobřeží
 2517. Pomurska – statistický region na severovýchodě Slovinska, krajina řeky Mury, termálních lázní, vinic a rovinatého Prekmurje
