@@ -1,0 +1,42 @@
+{
+  "cell_id": "128-192",
+  "bounds": {
+    "minLat": 38,
+    "maxLat": 39,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "it-trapani",
+      "name": "Trapani",
+      "route": "/places/italy/trapani",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 38.0176,
+        "lon": 12.536
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trapani",
+        "de": "Trapani",
+        "en": "Trapani",
+        "es": "Trapani",
+        "fr": "Trapani",
+        "it": "Trapani",
+        "nl": "Trapani"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
