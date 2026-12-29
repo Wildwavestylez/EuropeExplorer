@@ -1,0 +1,42 @@
+{
+  "cell_id": "126-195",
+  "bounds": {
+    "minLat": 36,
+    "maxLat": 37,
+    "minLon": 15,
+    "maxLon": 16
+  },
+  "destinations": [
+    {
+      "id": "it-noto",
+      "name": "Noto",
+      "route": "/places/italy/noto",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 36.8905,
+        "lon": 15.0713
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Noto",
+        "de": "Noto",
+        "en": "Noto",
+        "es": "Noto",
+        "fr": "Noto",
+        "it": "Noto",
+        "nl": "Noto"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

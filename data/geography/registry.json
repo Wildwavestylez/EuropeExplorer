@@ -1,5 +1,5 @@
 {
-  "registry_version": 1831,
+  "registry_version": 1832,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97393,6 +97393,58 @@
         "https://commons.wikimedia.org/wiki/File:Cathedral_of_Syracuse.jpg"
       ],
       "editorial_notes": "SEO_SEQUENCE item 2496. Main provincial capital Siracusa/Syracuse in southeastern Sicily, global Nearest 8, seven locales. Representative map focus: Ortigia cathedral/historic core at 37.0606,15.2939 zoom 16. Greek colony founded by Corinthians in 8th century BC on Ortigia, later expanded to five districts. UNESCO World Heritage since 2005 as historic Syracuse together with rocky necropolis of Pantalica. Main identity: Ortigia island historic centre, Cathedral incorporating ancient Athena temple columns into Baroque façade, Temple of Apollo, Piazza Archimede and Fountain of Diana; Neapolis Archaeological Park with Greek Theatre, Roman amphitheatre, altar of Hieron II, Latomies and Ear of Dionysius. Main photo: Cathedral of Syracuse.jpg, Julian Lupyan, Wikimedia Commons, CC0 1.0, https://commons.wikimedia.org/wiki/File:Cathedral_of_Syracuse.jpg. Research: UNESCO World Heritage Centre https://whc.unesco.org/en/list/1200/ ; Italia.it https://www.italia.it/en/sicily/syracuse ; Visit Sicily https://www.visitsicily.info/en/listing/syracuse/ ; Regione Siciliana Archaeological Park https://parchiarcheologici.regione.sicilia.it/en/parco-archeologico-di-siracusa-eloro-villa-del-tellaro-e-akrai/."
+    },
+    {
+      "id": "it-noto",
+      "name": "Noto",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/noto",
+      "source_file": "seo-pages/places/italy/noto.js",
+      "coordinates": {
+        "lat": 36.8905,
+        "lon": 15.0713
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Noto",
+        "de": "Noto",
+        "en": "Noto",
+        "es": "Noto",
+        "fr": "Noto",
+        "it": "Noto",
+        "nl": "Noto"
+      },
+      "aliases": [
+        "Noto",
+        "Noto, Sicily",
+        "Noto, Sicilia",
+        "Noto, Siracusa",
+        "Noto, Italy"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1024/",
+        "https://www.visitsicily.info/en/noto-the-sicilian-baroque/",
+        "https://www.italia.it/en/sicily/noto",
+        "https://www.italia.it/en/sicily/siracusa/cathedral-of-note",
+        "https://commons.wikimedia.org/wiki/File:Noto_Cathedral_BW_2025-04-26_11-08-40.jpg"
+      ],
+      "editorial_notes": "Samostatná městská destinace na jihovýchodě Sicílie, součást UNESCO Pozdně barokní města Val di Noto (zápis 2002). Původní Noto zničilo zemětřesení roku 1693; nové město bylo vybudováno asi 10 km jižněji podle pravidelného urbanistického plánu. Reprezentativní mapový bod: historické centrum, Piazza Municipio a katedrála San Nicolò, 36.8905,15.0713, zoom 16. Hlavní obsah: zlatavý vápenec, Corso Vittorio Emanuele, katedrála, Palazzo Ducezio a post-earthquake Baroque urban design. Hero photo: Noto Cathedral BW 2025-04-26 11-08-40.jpg, Berthold Werner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: UNESCO WHC, Visit Sicily, Italia.it, Wikimedia Commons."
     }
   ],
   "version": 1751
