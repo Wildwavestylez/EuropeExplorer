@@ -172,7 +172,7 @@ export async function onRequestGet({ params }) {
       ]
     }
   ]
-  const relatedHtml = destinationDiscoveryHtml('it-siracusa', lang)
+  const relatedHtml = await destinationDiscoveryHtml('it-siracusa', lang)
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
