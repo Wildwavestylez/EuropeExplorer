@@ -20,7 +20,7 @@ test('Trapani satisfies the shared destination-page contract in all seven locale
     assert.ok(story.length >= 700 && story.length <= 1000, locale + ' editorial story length: ' + story.length)
     assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, locale + ' single H1')
     assert.ok(html.includes('Trapani%20salina%20windmill.jpg') && html.includes('Martin van Baal') && html.includes('CC BY-SA 4.0'), locale + ' licensed Trapani salt-pan photo attribution')
-    assert.ok(html.includes('Corso Vittorio Emanuele') && html.includes('San Lorenzo') && html.includes('Egadi'), locale + ' destination-specific Trapani content')
+    assert.ok(html.includes('Corso Vittorio Emanuele') && html.includes('San Lorenzo') && html.includes('Erice'), locale + ' destination-specific Trapani content')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' Nearest 8 discovery')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' exactly eight Nearest 8 cards')
     assert.ok(!story.includes('Noto') && !story.includes('Modica'), locale + ' no copied city editorial story')
