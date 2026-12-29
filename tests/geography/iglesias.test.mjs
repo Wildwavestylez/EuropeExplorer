@@ -24,9 +24,9 @@ test('Iglesias satisfies shared destination-page contract in all seven locales',
     assert.equal(response.status, 200, locale)
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { ...page, locale }), [], locale)
-    const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/)?.[1] || ''
+    const story = html.slice(html.indexOf('story-title')).split('<p>')[1].split('</p>')[0] || ''
     assert.ok(story.length >= 700 && story.length <= 1000, locale + ' editorial story length: ' + story.length)
-    assert.equal((html.match(/<h1(?:\\s|>)/g) || []).length, 1, locale + ' single H1')
+    assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, locale + ' single H1')
     assert.ok(html.includes('Cattedrale_Iglesias.jpg') && html.includes('Alex10') && html.includes('CC BY-SA 3.0'), locale + ' verified Santa Chiara photo attribution')
     assert.ok(html.includes('Santa Chiara') && html.includes('Castello Salvaterra') && html.includes('mining'), locale + ' destination-specific content')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' Nearest 8 discovery')
