@@ -1,3 +1,4 @@
+// Siracusa map focus: Ortigia cathedral and historic waterfront; seven locales with generated global Nearest 8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/italy/siracusa'
