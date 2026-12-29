@@ -167,7 +167,7 @@ export async function onRequestGet({ params }) {
       ]
     }
   ]
-  const relatedHtml = destinationDiscoveryHtml('it-noto', lang)
+  const relatedHtml = await destinationDiscoveryHtml('it-noto', lang)
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
