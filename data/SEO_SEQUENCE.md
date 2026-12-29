@@ -2504,7 +2504,7 @@ První společně potvrzené destinace v pořadí výroby:
 2484. Catania – hlavní město metropolitní oblasti Catania, barokní město pod Etnou s historickým centrem, tržišti a černým lávovým kamenem — HOTOVO
 2485. Acireale – významné město metropolitní oblasti Catania, barokní centrum na pobřeží s kostely, karnevalovou tradicí a výhledy na Etnu — HOTOVO
 2486. Messina – hlavní město metropolitní oblasti Messina, přístavní město u průlivu s katedrálou, astronomickými hodinami a výhledy na Kalábrii — HOTOVO
-2487. Taormina – významné město metropolitní oblasti Messina, proslulé antickým divadlem, historickými uličkami a panoramaty Etny i moře
+2487. Taormina – významné město metropolitní oblasti Messina, proslulé antickým divadlem, historickými uličkami a panoramaty Etny i moře — HOTOVO
 2488. Agrigento – hlavní město provincie Agrigento, historické město u Údolí chrámů UNESCO a jižního pobřeží Sicílie
 2489. Sciacca – významné město provincie Agrigento, přístavní a lázeňské centrum s historickým jádrem, termálními prameny a rybářskou tradicí
 2490. Caltanissetta – hlavní město provincie Caltanissetta, vnitrozemské historické centrum spojené s těžbou síry a sicilskou kulturou
