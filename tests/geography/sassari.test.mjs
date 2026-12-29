@@ -27,7 +27,7 @@ test('Sassari satisfies shared destination-page contract in all seven locales', 
     const story = html.slice(html.indexOf('story-title')).split('<p>')[1].split('</p>')[0] || ''
     assert.ok(story.length >= 700 && story.length <= 1000, locale + ' editorial story length: ' + story.length)
     assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, locale + ' single H1')
-    assert.ok(html.includes('Cattedrale_Sassari.jpg') && html.includes('Photo2023') && html.includes('CC BY 4.0'), locale + ' verified San Nicola photo attribution')
+    assert.ok(html.includes('Cattedrale_di_San_Nicola.jpg') && html.includes('Photo2023') && html.includes('CC BY 4.0'), locale + ' verified San Nicola photo attribution')
     assert.ok(html.includes('San Nicola') && html.includes('Palazzo Ducale') && html.includes('Candelieri'), locale + ' destination-specific content')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' Nearest 8 discovery')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' exactly eight Nearest 8 cards')
