@@ -87,10 +87,10 @@ if(requested.join(',')===targets.join(',')){
  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids='+added.join(',')+'\n')
  console.log('Sicily city batch complete in exact sequence: '+added.join(', '))
 }else{
- // Compatibility for the brief interval before deploy.yml is updated to the five-city batch.
- const targetFiles=new Set(requested.map(id=>'it-'+id.replace(/^it-/,'')+'.json'))
+ // Generic pending registration: process every selected valid queue record in this CI,
+ // rather than silently consuming only the first lexicographic file.
+ const targetFiles=new Set(requested.map(id=>id.replace(/^it-/,'')+'.json'))
  const files=fs.existsSync(PENDING)?fs.readdirSync(PENDING).filter(name=>name.endsWith('.json')&&(!targetFiles.size||targetFiles.has(name))).sort():[]
- if(files.length>1)files.splice(1)
  if(!files.length){
   if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids=\n')
   console.log('No pending destination registrations.')
@@ -102,21 +102,28 @@ if(requested.join(',')===targets.join(',')){
   for(const file of files){
    const full=path.join(PENDING,file)
    const parsed=JSON.parse(fs.readFileSync(full,'utf8'))
-   for(const item of Array.isArray(parsed)?parsed:[parsed]){
-    if(!item||typeof item!=='object'||!item.id||!item.route||!item.source_file)throw new Error('Pending destination must include id, route and source_file: '+file)
-    if(ids.has(item.id)||routes.has(item.route))throw new Error('Duplicate destination ID or route: '+item.id)
-    if(!fs.existsSync(path.join(ROOT,item.source_file)))throw new Error('Missing destination source: '+item.source_file)
-    if(!Array.isArray(item.supported_languages)||!locales.every(lang=>item.supported_languages.includes(lang)))throw new Error('Destination must support all seven languages: '+item.id)
-    if(!Number.isFinite(item.coordinates?.lat)||!Number.isFinite(item.coordinates?.lon))throw new Error('Invalid destination coordinates: '+item.id)
-    if(item.record_status!=='active'||!['source_implemented','published'].includes(item.publication_status))throw new Error('Destination is not active and implemented: '+item.id)
-    ids.add(item.id);routes.add(item.route);registry.destinations.push(item);added.push(item.id)
-   }
+   const records=Array.isArray(parsed)?parsed:[parsed]
+   if(records.length!==1)throw new Error('Expected exactly one pending record in '+file)
+   const item=records[0]
+   if(!item||typeof item!=='object'||!item.id||!item.route||!item.source_file)throw new Error('Pending destination must include id, route and source_file: '+file)
+   if(file!==item.id+'.json')throw new Error('Pending filename/ID mismatch: '+file+' vs '+item.id)
+   if(ids.has(item.id)||routes.has(item.route))throw new Error('Duplicate destination ID or route: '+item.id)
+   if(!/^\/[a-z0-9-]+(?:\/[a-z0-9-]+)+$/.test(item.route))throw new Error('Invalid canonical destination route: '+item.route)
+   if(!/^[a-z0-9-]+$/.test(item.id))throw new Error('Invalid destination ID: '+item.id)
+   if(item.record_status!=='active'||!['source_implemented','published'].includes(item.publication_status)||item.discovery_scope==='local_cluster')throw new Error('Destination is not active and globally implemented: '+item.id)
+   if(item.type==='region'&&item.discovery_scope==='global')throw new Error('Region must not enter the global Nearest 8 graph: '+item.id)
+   if(item.type!=='region'&&item.discovery_scope!=='global')throw new Error('Non-region destination must use global discovery scope: '+item.id)
+   if(!item.source_file||!fs.existsSync(path.join(ROOT,item.source_file)))throw new Error('Missing destination source: '+item.source_file)
+   if(!Array.isArray(item.supported_languages)||!locales.every(lang=>item.supported_languages.includes(lang)))throw new Error('Destination must support all seven languages: '+item.id)
+   if(!Number.isFinite(item.coordinates?.lat)||!Number.isFinite(item.coordinates?.lon)||item.coordinates.lat < -90||item.coordinates.lat > 90||item.coordinates.lon < -180||item.coordinates.lon > 180)throw new Error('Invalid destination coordinates: '+item.id)
+   if(item.country_code==='IT'&&item.route.startsWith('/places/italy/')&&item.type==='city'&&item.parent_id!=='it-sicilia')throw new Error('Italian city must use parent_id it-sicilia: '+item.id)
+   ids.add(item.id);routes.add(item.route);registry.destinations.push(item);added.push(item.id)
    fs.rmSync(full)
   }
   registry.registry_version+=added.length
   registry.updated_at=new Date().toISOString().slice(0,10)
   writeJson(REGISTRY,registry)
   if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids='+added.join(',')+'\n')
-  console.log('Incrementally registered pending destination(s): '+added.join(', ')+'; registry version '+registry.registry_version)
+  console.log('Incrementally registered all pending destination(s): '+added.join(', ')+'; registry version '+registry.registry_version)
  }
 }

@@ -178,6 +178,7 @@ jobs:
 
           console.log('Incrementally integrating ' + missing[0].id + ' into the spatial network.')
           execFileSync('node', ['scripts/geography/generate-relations.mjs', '--add', missing[0].id], {stdio: 'inherit'})
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'incremental_destination_id=' + missing[0].id + '\n')
           setIncremental('true')
           NODE
 
@@ -209,7 +210,7 @@ jobs:
           tests/geography/spatial-full-generation.test.mjs
 
       - name: Update destination photo index
-        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != '' || (steps.registration.outputs.pending_destination_ids != '' && steps.sync.outputs.incremental != 'true')
+        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != '' || steps.registration.outputs.pending_destination_ids != ''
         run: |
           if [ -n "${{ steps.sync.outputs.incremental_destination_id }}" ]; then
             node scripts/geography/generate-destination-photos.mjs --add "${{ steps.sync.outputs.incremental_destination_id }}"
@@ -218,9 +219,9 @@ jobs:
           fi
 
       - name: Update SEO map export
-        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != '' || (steps.registration.outputs.pending_destination_ids != '' && steps.sync.outputs.incremental != 'true')
+        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != '' || steps.registration.outputs.pending_destination_ids != ''
         run: |
-          if [ -n "${{ steps.sync.outputs.incremental_destination_id }}" ]; then
+          if [ -n "${{ steps.sync.outputs.incremental_destination_id }}" ] && [ -z "${{ steps.registration.outputs.pending_destination_ids }}" ]; then
             node scripts/geography/build-seo-map-export.mjs --add "${{ steps.sync.outputs.incremental_destination_id }}"
           else
             npm run geography:seo-map:build
@@ -408,6 +409,21 @@ jobs:
             echo "::notice::No Wrangler credentials in Actions. This repository's prior Pages workflow used the Git-integrated deployment path; main push triggers Pages. Continue only to the strict live production verification below, which must prove the deployed content is current."
           fi
 
+      - name: Verify live static Agrigento and Caltanissetta HTML in all seven locales
+        run: |
+          set -euo pipefail
+          for locale in cs de en es fr it nl; do
+            for slug in agrigento caltanissetta; do
+              if [ "$slug" = "agrigento" ]; then name="Agrigento"; else name="Caltanissetta"; fi
+              url="https://europe-explorer.org/$locale/places/italy/$slug"
+              html="$(mktemp)"
+              curl --fail --silent --show-error --location --retry 5 --retry-delay 10 "$url" -o "$html"
+              grep -Fq "<h1>$name</h1>" "$html" || { echo "::error::Live route returned SPA/non-destination HTML: $url"; head -c 800 "$html"; exit 1; }
+              grep -Fq "https://europe-explorer.org/$locale/places/italy/$slug" "$html" || { echo "::error::Live static HTML canonical missing: $url"; exit 1; }
+              rm -f "$html"
+            done
+          done
+          echo "Live static SEO smoke PASS: Agrigento and Caltanissetta × 7 locales."
       - name: Verify live destination sitemap, Nearest 8 and AT/DE/CZ map deep links
         run: |
           set -euo pipefail
