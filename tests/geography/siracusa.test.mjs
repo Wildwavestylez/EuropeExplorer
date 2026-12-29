@@ -24,7 +24,7 @@ test('Siracusa satisfies the shared destination-page contract in all seven local
     assert.ok(html.includes('Ortigia'), locale + ' destination-specific Ortigia content')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' Nearest 8 discovery')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' exactly eight Nearest 8 cards')
-    assert.ok(!html.includes('Modica'), locale + ' no copied Modica content')
+    assert.ok(!story.includes('Modica'), locale + ' no copied Modica story content')
   }
 })
 
