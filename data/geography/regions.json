@@ -1,5 +1,5 @@
 {
-  "registry_version": 991,
+  "registry_version": 992,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -4844,6 +4844,59 @@
       "created_from": "SEO_SEQUENCE item 2517; new regional hub landing page",
       "route": "/places/slovenia/pomurska",
       "source_file": "seo-pages/places/slovenia/pomurska.js"
+    },
+    {
+      "id": "si-podravska",
+      "name": "Podravska",
+      "country_codes": [
+        "SI"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Podravsko",
+        "de": "Podravska-Region",
+        "en": "Podravska Region",
+        "es": "Región de Podravska",
+        "fr": "Région de Podravska",
+        "it": "Regione Podravska",
+        "nl": "Podravska-regio"
+      },
+      "aliases": [
+        "Podravska",
+        "Podravje",
+        "Podravska statistical region",
+        "Podravska regija"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SI"
+        ],
+        "bbox": [
+          15.2,
+          46.2,
+          16.3,
+          46.7
+        ]
+      },
+      "editorial_notes": "Podravska statistical region in northeast Slovenia, 2,170 km² and 41 municipalities, official SURS. Drava corridor around Maribor and Ptuj; Dravsko-ptujska plain, Slovenske gorice, Haloze, Pohorje and Kozjak. Regional hub page, not a city destination in the global Nearest 8 graph. Add city landing pages to destination_ids only after their pages are implemented/published. Sources: https://www.stat.si/obcine/Region/Index/2 ; https://www.stat.si/obcine/en/Region/Index/2 ; https://rra-podravje.si/regija-podravje/o-regiji ; https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/ptuj",
+      "created_from": "SEO_SEQUENCE item 2520; new regional hub landing page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/podravska",
+      "source_file": "seo-pages/places/slovenia/podravska.js"
     }
   ]
 }
