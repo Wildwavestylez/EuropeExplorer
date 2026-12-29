@@ -21,7 +21,7 @@ test('Noto satisfies the shared destination-page contract in all seven locales',
     assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, locale + ' single H1')
     assert.ok(html.includes('Noto%20Cathedral%20BW%202025-04-26%2011-08-40.jpg') && html.includes('Berthold Werner') && html.includes('CC BY-SA 4.0'), locale + ' licensed cathedral photo attribution')
     assert.ok(html.includes('Corso Vittorio Emanuele') && html.includes('Palazzo Ducezio'), locale + ' destination-specific Noto content')
-    assert.ok(html.includes('id="destination-discovery"'), locale + ' Nearest 8 discovery')
+    assert.ok(html.includes('id="destination-discovery"'), locale + ' Nearest 8 discovery: ' + html.slice(-1200))
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' exactly eight Nearest 8 cards')
     assert.ok(!story.includes('Modica'), locale + ' no copied Modica editorial story')
     assert.ok(html.includes('view=map') && html.includes('country=IT') && html.includes('lat=36.8905') && html.includes('lon=15.0713'), locale + ' map deep link focus')
