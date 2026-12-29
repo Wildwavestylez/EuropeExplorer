@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-siracusa",
+      "name": "Siracusa",
+      "route": "/places/italy/siracusa",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 37.0606,
+        "lon": 15.2939
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Siracusa",
+        "de": "Siracusa",
+        "en": "Siracusa",
+        "es": "Siracusa",
+        "fr": "Syracuse",
+        "it": "Siracusa",
+        "nl": "Siracusa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-taormina",
       "name": "Taormina",
       "route": "/places/italy/taormina",

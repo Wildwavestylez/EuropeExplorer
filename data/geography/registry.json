@@ -1,5 +1,5 @@
 {
-  "registry_version": 1830,
+  "registry_version": 1831,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97338,6 +97338,61 @@
         "https://commons.wikimedia.org/wiki/File:San_Giorgio,_Modica.JPG"
       ],
       "editorial_notes": "Samostatná městská destinace na jihovýchodě Sicílie, provincie Ragusa; město tvoří členité horní a dolní historické části v údolí Hyblejských vrchů. Po zemětřesení roku 1693 bylo obnovováno v pozdně barokním stylu; historické centrum je součástí UNESCO Late Baroque Towns of the Val di Noto (zápis 2002). Reprezentativní mapový bod a střed výřezu: historické centrum/Duomo di San Giorgio, 36.8627,14.7604, zoom 16. Hero fotografie: San Giorgio, Modica.JPG, Karmakolle, Wikimedia Commons, CC0 1.0; ověřený soubor zachycuje katedrálu San Giorgio. Město je známé tradiční čokoládou vyráběnou při nízké teplotě, s charakteristickou zrnitou texturou. Zdroje: Italia.it, Visit Sicily, UNESCO World Heritage Centre a Wikimedia Commons."
+    },
+    {
+      "id": "it-siracusa",
+      "name": "Siracusa",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/siracusa",
+      "source_file": "seo-pages/places/italy/siracusa.js",
+      "coordinates": {
+        "lat": 37.0606,
+        "lon": 15.2939
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Siracusa",
+        "de": "Siracusa",
+        "en": "Siracusa",
+        "es": "Siracusa",
+        "fr": "Syracuse",
+        "it": "Siracusa",
+        "nl": "Siracusa"
+      },
+      "aliases": [
+        "Siracusa",
+        "Syracuse",
+        "Siracusa Sicily",
+        "Syracuse Sicily",
+        "Siracusa Italy",
+        "Syracuse Italy",
+        "Ortigia",
+        "Neapolis Archaeological Park"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/1200/",
+        "https://www.italia.it/en/sicily/syracuse",
+        "https://www.visitsicily.info/en/listing/syracuse/",
+        "https://parchiarcheologici.regione.sicilia.it/en/parco-archeologico-di-siracusa-eloro-villa-del-tellaro-e-akrai/",
+        "https://commons.wikimedia.org/wiki/File:Cathedral_of_Syracuse.jpg"
+      ],
+      "editorial_notes": "SEO_SEQUENCE item 2496. Main provincial capital Siracusa/Syracuse in southeastern Sicily, global Nearest 8, seven locales. Representative map focus: Ortigia cathedral/historic core at 37.0606,15.2939 zoom 16. Greek colony founded by Corinthians in 8th century BC on Ortigia, later expanded to five districts. UNESCO World Heritage since 2005 as historic Syracuse together with rocky necropolis of Pantalica. Main identity: Ortigia island historic centre, Cathedral incorporating ancient Athena temple columns into Baroque façade, Temple of Apollo, Piazza Archimede and Fountain of Diana; Neapolis Archaeological Park with Greek Theatre, Roman amphitheatre, altar of Hieron II, Latomies and Ear of Dionysius. Main photo: Cathedral of Syracuse.jpg, Julian Lupyan, Wikimedia Commons, CC0 1.0, https://commons.wikimedia.org/wiki/File:Cathedral_of_Syracuse.jpg. Research: UNESCO World Heritage Centre https://whc.unesco.org/en/list/1200/ ; Italia.it https://www.italia.it/en/sicily/syracuse ; Visit Sicily https://www.visitsicily.info/en/listing/syracuse/ ; Regione Siciliana Archaeological Park https://parchiarcheologici.regione.sicilia.it/en/parco-archeologico-di-siracusa-eloro-villa-del-tellaro-e-akrai/."
     }
   ],
   "version": 1751
