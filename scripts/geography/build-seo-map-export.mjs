@@ -262,11 +262,20 @@ if (addIndex !== -1) {
   const destinationId = process.argv[addIndex + 1];
   if (!destinationId || process.argv.length !== addIndex + 2) throw new Error("Usage: node scripts/geography/build-seo-map-export.mjs --add <destination-id>");
   const previousManifest = readJson("public/data/seo-map/manifest.json");
-  const incremental = buildIncrementalSeoMapExport(registry, destinationId, previousManifest);
-  writeAtomically(path.join(OUTPUT_DIR, incremental.relativePath), stableJson(incremental.shard));
-  writeAtomically(MANIFEST_PATH, stableJson(incremental.manifest));
-  writeAtomically(MAP_COUNTRIES_PATH, stableJson(incremental.countryCodes));
-  console.log("Incremental SEO map export: added " + destinationId + " to cell " + incremental.shard.cell_id + "; updated one cell, manifest and country list.");
+  const activeCount = registry.destinations.filter(isPublicDestination).length;
+  if (previousManifest.destination_count !== activeCount - 1) {
+    // One-time migration: registry may contain pre-existing regional SEO pages that
+    // older map manifests excluded. Reconcile map data only; never regenerate SEO pages.
+    const output = buildSeoMapExport(registry);
+    write(output);
+    console.log("Reconciled SEO map export against registry (regional eligibility migration): " + output.manifest.destination_count + " destinations, " + output.manifest.cell_count + " cells.");
+  } else {
+    const incremental = buildIncrementalSeoMapExport(registry, destinationId, previousManifest);
+    writeAtomically(path.join(OUTPUT_DIR, incremental.relativePath), stableJson(incremental.shard));
+    writeAtomically(MANIFEST_PATH, stableJson(incremental.manifest));
+    writeAtomically(MAP_COUNTRIES_PATH, stableJson(incremental.countryCodes));
+    console.log("Incremental SEO map export: added " + destinationId + " to cell " + incremental.shard.cell_id + "; updated one cell, manifest and country list.");
+  }
 } else {
   const output = buildSeoMapExport(registry);
   if (process.argv.includes("--check")) {
