@@ -15,7 +15,7 @@ test('Siracusa satisfies the shared destination-page contract in all seven local
       lat: '37.0606',
       lon: '15.2939'
     }), [], locale)
-    const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\\/h2><p>([\s\S]*?)<\\/p>/)?.[1] || ''
+    const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)?.[1] || ''
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length: ' + story.length)
     assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, locale + ' single H1')
     assert.ok(html.includes('Cathedral%20of%20Syracuse.jpg') && html.includes('Julian Lupyan') && html.includes('CC0 1.0'), locale + ' verified cathedral photo attribution')
