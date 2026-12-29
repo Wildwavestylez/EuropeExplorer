@@ -2508,7 +2508,7 @@ První společně potvrzené destinace v pořadí výroby:
 2488. Agrigento – hlavní město provincie Agrigento, historické město u Údolí chrámů UNESCO a jižního pobřeží Sicílie — HOTOVO
 2489. Sciacca – významné město provincie Agrigento, přístavní a lázeňské centrum s historickým jádrem, termálními prameny a rybářskou tradicí — HOTOVO
 2490. Caltanissetta – hlavní město provincie Caltanissetta, vnitrozemské historické centrum spojené s těžbou síry a sicilskou kulturou — HOTOVO
-2491. Gela – významné město provincie Caltanissetta, pobřežní centrum s antickými řeckými kořeny, archeologickými lokalitami a dlouhými plážemi
+2491. Gela – významné město provincie Caltanissetta, pobřežní centrum s antickými řeckými kořeny, archeologickými lokalitami a dlouhými plážemi — HOTOVO
 2492. Enna – hlavní město provincie Enna, horské město ve středu ostrova s panoramaty, hradem Lombardie a historickým centrem
 2493. Piazza Armerina – významné město provincie Enna, známé římskou vilou Casale UNESCO s mimořádnými antickými mozaikami
 2494. Ragusa – hlavní město provincie Ragusa, barokní město UNESCO s čtvrtí Ragusa Ibla, kostely, paláci a malebnými uličkami
