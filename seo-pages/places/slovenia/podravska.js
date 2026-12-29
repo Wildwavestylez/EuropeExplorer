@@ -256,7 +256,7 @@ const LANGS = {
   }
 }
 
-const PLACE_DESCRIPTIONS = {}}
+const PLACE_DESCRIPTIONS = {}
 
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
