@@ -2522,7 +2522,7 @@ První společně potvrzené destinace v pořadí výroby:
 2501. Cagliari – hlavní město regionu Sardegna a metropolitní oblasti Cagliari, přístavní město s historickou čtvrtí Castello, římskými památkami a plážemi — HOTOVO
 2502. Iglesias – významné město provincie Sud Sardegna, historické centrum spojené s hornickou tradicí, kostely a krajinou jihozápadní Sardinie — HOTOVO
 2503. Sassari – hlavní město provincie Sassari, historické město na severozápadě ostrova s katedrálou, paláci a kulturním dědictvím — HOTOVO
-2504. Alghero – významné město provincie Sassari, katalánsky ovlivněné historické centrum, hradby, přístav a pobřeží s jeskyněmi
+2504. Alghero – významné město provincie Sassari, katalánsky ovlivněné historické centrum, hradby, přístav a pobřeží s jeskyněmi — HOTOVO
 2505. Nuoro – hlavní město provincie Nuoro, kulturní centrum vnitrozemí s tradiční sardinskou kulturou a blízkými horskými oblastmi
 2506. Olbia – významné město provincie Sassari, severovýchodní přístavní a turistické centrum u Costa Smeralda s archeologickými památkami
 2507. Oristano – hlavní město provincie Oristano, historické město na západním pobřeží s tradicemi, lagunami a plážemi Sinis
