@@ -1,5 +1,5 @@
 {
-  "registry_version": 1852,
+  "registry_version": 1853,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98482,6 +98482,50 @@
       ],
       "created_from": "seo_sequence_2519",
       "editorial_notes": "Lendava-Lendva, východní Slovinsko na maďarské a chorvatské hranici, multikulturní a dvojjazyčné město. Pravěké osídlení a historický dopravní uzel; hrad s počátky ve 12. století, poprvé písemně doložen 1192, barokní přestavba 1690–1707; dnes galerie a muzeum. Vinarium na Lendavských goricích, vyhlídková plošina 42 m, výhled na 4 státy. Termální voda s parafínem objevena při vrtání v Petišovci 1965, přírodní léčivé vlastnosti uznány 1981. Hero photo: Lendava Castle (1).jpg, Krzysztof Golik (Tournasol7), CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Lendava_Castle_(1).jpg. Map center: castle/old town 46.56546,16.45211 zoom 16. Sources: https://culture.gov.si/en/Lendava_Castle ; https://vinarium-lendava.si/en/vinarium-tower/lendava-welcomes-you/ ; https://vinarium-lendava.si/ ; https://terme-lendava.si/en/lendvai-thermal-spa/the-history-of-the-thermal-spa/ ; https://www.lendava.net/index.php/mesto-lendava ; https://muraba.hu/en/organisation/founders/ ; https://commons.wikimedia.org/wiki/File:Lendava_Castle_(1).jpg."
+    },
+    {
+      "id": "si-maribor",
+      "name": "Maribor",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/maribor",
+      "source_file": "seo-pages/places/slovenia/maribor.js",
+      "coordinates": {
+        "lat": 46.5558,
+        "lon": 15.6459
+      },
+      "parent_id": "si-podravska",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maribor",
+        "de": "Maribor",
+        "en": "Maribor",
+        "es": "Maribor",
+        "fr": "Maribor",
+        "it": "Maribor",
+        "nl": "Maribor"
+      },
+      "aliases": [
+        "Maribor",
+        "Marburg an der Drau",
+        "Maribor, Slovenia"
+      ],
+      "created_from": "seo_sequence_2521",
+      "editorial_notes": "Maribor is Slovenia's second-largest city, the urban centre of Podravska and historic capital of Slovenian Styria on the Drava River below Pohorje. The historic Lent quarter was a former river port; the Žametovka grapevine there is over 450 years old and listed by Guinness as the world's oldest still-fruiting vine. City core includes Glavni trg, Maribor Castle, cathedral, Lent, synagogue and medieval towers; nearby parks, Piramida and Pohorje provide green recreation. Map CTA coordinates 46.5558,15.6459 zoom 16. Hero photo Lent, Maribor.jpg, author Viktar Palstsiuk, CC BY-SA 4.0. Sources: https://www.visitmaribor.si/en/ ; https://www.visitmaribor.si/en/what-to-do/sights/4962-lent ; https://www.slovenia.info/en/places-to-go/regions/alpine-slovenia/maribor-pohorje ; https://www.stat.si/krajevnaimena/en/Settlements/Details/2620 ; https://commons.wikimedia.org/wiki/File:Lent,_Maribor.jpg."
     }
   ],
   "version": 1751

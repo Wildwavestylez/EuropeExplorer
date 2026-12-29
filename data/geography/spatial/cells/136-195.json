@@ -533,6 +533,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "si-maribor",
+      "name": "Maribor",
+      "route": "/places/slovenia/maribor",
+      "country_code": "SI",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.5558,
+        "lon": 15.6459
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Maribor",
+        "de": "Maribor",
+        "en": "Maribor",
+        "es": "Maribor",
+        "fr": "Maribor",
+        "it": "Maribor",
+        "nl": "Maribor"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
