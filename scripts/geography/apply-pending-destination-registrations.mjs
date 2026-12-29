@@ -9,7 +9,7 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..')
 const REGISTRY='data/geography/registry.json'
 const PENDING=path.join(ROOT,'data/geography/pending-destination-additions')
 const requested=(process.env.EE_PENDING_DESTINATION_IDS||'').split(',').map(value=>value.trim()).filter(Boolean)
-const targets=['it-isola-di-capo-rizzuto','it-reggio-calabria','it-gioia-tauro','it-vibo-valentia','it-tropea']
+const targets=['it-palermo','it-cefalu','it-catania','it-acireale']
 const locales=['cs','de','en','es','fr','it','nl']
 const readJson=file=>JSON.parse(fs.readFileSync(path.join(ROOT,file),'utf8'))
 const writeJson=(file,value)=>fs.writeFileSync(path.join(ROOT,file),JSON.stringify(value,null,2)+'\n')
@@ -28,6 +28,7 @@ async function addOne(id){
  if(registry.destinations.some(destination=>destination.id===id))throw new Error('Destination already registered: '+id)
  if(registry.destinations.some(destination=>destination.route===item.route))throw new Error('Destination route already registered: '+item.route)
  if(item.type!=='city'||item.discovery_scope==='local_cluster'||item.record_status!=='active'||!['source_implemented','published'].includes(item.publication_status))throw new Error('Expected active implemented global city: '+id)
+ if(item.parent_id!=='it-sicilia')throw new Error('Sicily city must use parent_id it-sicilia: '+id)
  if(!item.source_file||!fs.existsSync(path.join(ROOT,item.source_file)))throw new Error('Missing destination source: '+item.source_file)
  if(!Array.isArray(item.supported_languages)||!locales.every(locale=>item.supported_languages.includes(locale)))throw new Error('Destination must support all seven locales: '+id)
  if(!Number.isFinite(item.coordinates?.lat)||!Number.isFinite(item.coordinates?.lon))throw new Error('Invalid destination coordinates: '+id)
@@ -57,7 +58,7 @@ if(requested.join(',')===targets.join(',')){
  const added=[]
  for(const id of targets)added.push(await addOne(id))
  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids='+added.join(',')+'\n')
- console.log('Calabria city batch complete in exact sequence: '+added.join(', '))
+ console.log('Sicily city batch complete in exact sequence: '+added.join(', '))
 }else{
  // Compatibility for the brief interval before deploy.yml is updated to the five-city batch.
  const targetFiles=new Set(requested.map(id=>'it-'+id.replace(/^it-/,'')+'.json'))
