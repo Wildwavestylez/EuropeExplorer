@@ -1,0 +1,42 @@
+{
+  "cell_id": "126-194",
+  "bounds": {
+    "minLat": 36,
+    "maxLat": 37,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "it-ragusa",
+      "name": "Ragusa",
+      "route": "/places/italy/ragusa",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 36.9261,
+        "lon": 14.7367
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ragusa",
+        "de": "Ragusa",
+        "en": "Ragusa",
+        "es": "Ragusa",
+        "fr": "Raguse",
+        "it": "Ragusa",
+        "nl": "Ragusa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
