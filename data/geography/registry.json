@@ -1,5 +1,5 @@
 {
-  "registry_version": 1844,
+  "registry_version": 1845,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98040,6 +98040,58 @@
         "https://commons.wikimedia.org/wiki/File:Carbonia,_Piazza_Roma.jpg"
       ],
       "editorial_notes": "Samostatná městská SEO destinace v Sulcis na jihu Sardinie. Mapový bod u Piazza Roma a historicko-modernistického centra: 39.1657, 8.5259, zoom 16. Hlavní místa: Piazza Roma, radnice, Torre Civica, kostel San Ponziano, Dopolavoro/Cine-Teatro, modernistické městské plánování a Grande Miniera di Serbariu s Museo del Carbone. Datum založení a inaugurace ověřeny Comune di Carbonia a SardegnaCultura; důl a muzeum ověřeny Museo del Carbone a Italia.it. Hero photo: Carbonia, Piazza Roma, Alex10, Wikimedia Commons, CC BY-SA 4.0. Map deep link centered on Piazza Roma."
+    },
+    {
+      "id": "it-porto-torres",
+      "name": "Porto Torres",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/porto-torres",
+      "source_file": "seo-pages/places/italy/porto-torres.js",
+      "coordinates": {
+        "lat": 40.8319,
+        "lon": 8.4004
+      },
+      "parent_id": "it-sardegna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Porto Torres",
+        "de": "Porto Torres",
+        "en": "Porto Torres",
+        "es": "Porto Torres",
+        "fr": "Porto Torres",
+        "it": "Porto Torres",
+        "nl": "Porto Torres"
+      },
+      "aliases": [
+        "Porto Torres",
+        "Porto Torres, Sardinia",
+        "Porto Torres, Sardegna",
+        "Porto Torres, Italy",
+        "Porto Torres, Italia"
+      ],
+      "sources": [
+        "https://comune.porto-torres.ss.it/it/amministrazione/unita-organizzativa/Ufficio-turistico-comunale-Tourist-Office/",
+        "https://www.sardegnacultura.it/en/articles/porto-torres-basilica-di-san-gavino",
+        "https://www.sardegnacultura.it/index.php/en/articles/porto-torres-citta-romana-di-turris-libisonis",
+        "https://www.italia.it/en/sardinia/sassari/porto-torres",
+        "https://commons.wikimedia.org/wiki/File:Basilica_Di_San_Gavino_01.jpg"
+      ],
+      "editorial_notes": "Independent port city in northwestern Sardinia on the Gulf of Asinara. Roman colony Turris Libisonis founded in 1st century BC near Mannu mouth; ancient urban remains, baths, mosaics and Roman bridge. Medieval episcopal seat and first capital of Judicate of Torres/Logudoro. 11th-century Basilica of San Gavino, largest Romanesque church in Sardinia, notable for two opposite apses and archaeological layers; Balai coastal churches, Antiquarium Turritano, Asinara National Park and marine protected area. Map center at basilica/old town 40.8319,8.4004 zoom 16. Seven-language page based on Plzeň approved structure and Sassari pattern. Hero photo Basilica Di San Gavino 01.jpg by Mihael Grmek, Wikimedia Commons, CC BY-SA 3.0. Sources: Comune di Porto Torres tourist office; SardegnaCultura basilica and Turris Libisonis articles; Italia.it Porto Torres."
     }
   ],
   "version": 1751
