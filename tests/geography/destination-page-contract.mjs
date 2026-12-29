@@ -824,6 +824,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'italy/iglesias.js', slug: '/places/italy/iglesias', name: 'Iglesias', lat: '39.3113', lon: '8.5377', mapLat: '39.3113', mapLon: '8.5377', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
   { file: 'italy/sassari.js', slug: '/places/italy/sassari', name: 'Sassari', lat: '40.7259', lon: '8.5550', mapLat: '40.7259', mapLon: '8.5550', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
 
+  { file: 'malta/malta.js', slug: '/places/malta/malta', name: 'Malta', lat: '35.9', lon: '14.4', mapLat: '35.9', mapLon: '14.4', entityType: 'TouristDestination', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
