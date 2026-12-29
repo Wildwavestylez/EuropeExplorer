@@ -11,7 +11,7 @@ const REGION = regionRegistry.regions.find(region => region.id === REGION_ID)
 const LANGS = {
   "cs": {
     "locale": "cs_SI",
-    "name": "Korutansko",
+    "name": "Koroška",
     "title": "Koroška – slovinské Korutany, horská údolí, lesy a alpská krajina | Europe Explorer",
     "description": "Objevte Korošku na severu Slovinska: horské lesy, údolí řeky Drávy a Meže, historická města, průmyslovou tradici i stezky pod Karavankami.",
     "kicker": "Slovinské Korutany mezi alpskými hřebeny, lesy a údolími",
