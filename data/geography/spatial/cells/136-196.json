@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "si-lendava",
+      "name": "Lendava",
+      "route": "/places/slovenia/lendava",
+      "country_code": "SI",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.56546,
+        "lon": 16.45211
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lendava",
+        "de": "Lendava",
+        "en": "Lendava",
+        "es": "Lendava",
+        "fr": "Lendava",
+        "it": "Lendava",
+        "nl": "Lendava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "si-murska-sobota",
       "name": "Murska Sobota",
       "route": "/places/slovenia/murska-sobota",
