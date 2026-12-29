@@ -1,5 +1,5 @@
 {
-  "registry_version": 1853,
+  "registry_version": 1854,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98526,6 +98526,49 @@
       ],
       "created_from": "seo_sequence_2521",
       "editorial_notes": "Maribor is Slovenia's second-largest city, the urban centre of Podravska and historic capital of Slovenian Styria on the Drava River below Pohorje. The historic Lent quarter was a former river port; the Žametovka grapevine there is over 450 years old and listed by Guinness as the world's oldest still-fruiting vine. City core includes Glavni trg, Maribor Castle, cathedral, Lent, synagogue and medieval towers; nearby parks, Piramida and Pohorje provide green recreation. Map CTA coordinates 46.5558,15.6459 zoom 16. Hero photo Lent, Maribor.jpg, author Viktar Palstsiuk, CC BY-SA 4.0. Sources: https://www.visitmaribor.si/en/ ; https://www.visitmaribor.si/en/what-to-do/sights/4962-lent ; https://www.slovenia.info/en/places-to-go/regions/alpine-slovenia/maribor-pohorje ; https://www.stat.si/krajevnaimena/en/Settlements/Details/2620 ; https://commons.wikimedia.org/wiki/File:Lent,_Maribor.jpg."
+    },
+    {
+      "id": "si-ptuj",
+      "name": "Ptuj",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/ptuj",
+      "source_file": "seo-pages/places/slovenia/ptuj.js",
+      "coordinates": {
+        "lat": 46.4209,
+        "lon": 15.8677
+      },
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ptuj",
+        "de": "Ptuj",
+        "en": "Ptuj",
+        "es": "Ptuj",
+        "fr": "Ptuj",
+        "it": "Ptuj",
+        "nl": "Ptuj"
+      },
+      "aliases": [
+        "Ptuj",
+        "Pettau",
+        "Ptuj, Slovenia"
+      ],
+      "created_from": "seo_sequence_2522",
+      "editorial_notes": "Ptuj is one of Slovenia's oldest towns, on the Drava in Slovenian Styria, with Roman Poetovio heritage, Ptuj Castle and its regional museum, medieval square and Kurentovanje winter carnival. Central map coordinates 46.4209,15.8677 zoom 16. Hero image Ptuj Castle, Slovenia.jpg, author Viktar Palstsiuk, CC BY-SA 4.0. Sources: https://www.visitptuj.eu/ ; https://www.ptuj.si/ ; https://commons.wikimedia.org/wiki/File:Ptuj_Castle,_Slovenia.jpg."
     }
   ],
   "version": 1751
