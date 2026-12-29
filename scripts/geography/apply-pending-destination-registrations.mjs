@@ -55,6 +55,15 @@ async function addOne(id){
  registry.registry_version+=1
  registry.updated_at=new Date().toISOString().slice(0,10)
  writeJson(REGISTRY,registry)
+ // Regions are intentionally excluded from the global nearest-eight source/candidate graph.
+ // Register regional SEO pages and map/photo exports without forcing a full spatial rebuild.
+ if(expectedType==='region'){
+  execFileSync(process.execPath,['scripts/geography/generate-destination-photos.mjs','--add',id],{cwd:ROOT,stdio:'inherit'})
+  execFileSync(process.execPath,['scripts/geography/build-seo-map-export.mjs','--add',id],{cwd:ROOT,stdio:'inherit'})
+  fs.rmSync(full)
+  console.log('Incrementally registered regional SEO/map destination (not in global nearest-eight graph): '+id)
+  return id
+ }
  const spatialManifest=readJson('data/geography/spatial/manifest.json')
  const sourceIndexManifest=readJson('data/geography/spatial/source-index/manifest.json')
  const existingRelationIds=fs.readdirSync(path.join(ROOT,'data/geography/relations')).filter(filename=>/^[a-z0-9-]+\.json$/.test(filename)).map(filename=>filename.slice(0,-5))
