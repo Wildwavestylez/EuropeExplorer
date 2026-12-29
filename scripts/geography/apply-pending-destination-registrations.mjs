@@ -30,7 +30,7 @@ async function addOne(id){
    if(records.length!==1||records[0].id!==id||records[0].route!==existing.route)throw new Error('Pending record conflicts with existing destination: '+id)
    fs.rmSync(full)
   }
-  const relationFile=path.join(ROOT,'data/geography/relations',id.replace(/^it-/,'')+'.json')
+  const relationFile=path.join(ROOT,'data/geography/relations',id+'.json')
   if(!fs.existsSync(relationFile))throw new Error('Missing nearest-eight relation shard for registered destination: '+id)
   const relation=JSON.parse(fs.readFileSync(relationFile,'utf8'))
   if(!locales.every(locale=>Array.isArray(relation.locales?.[locale])&&relation.locales[locale].length===8))throw new Error('Nearest-eight relation incomplete: '+id)
