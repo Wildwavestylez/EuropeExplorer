@@ -423,10 +423,9 @@ jobs:
             const route = '/places/italy/' + slug
             const entry = registry.destinations.find(item => item.route === route && item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status))
             if (!entry || !fs.existsSync(entry.source_file)) throw new Error('Active registry/source missing: ' + slug)
-            const source = fs.readFileSync(entry.source_file, 'utf8')
             for (const locale of locales) {
-              const localizedName = source.match(new RegExp('(?:^|\\n)' + locale + ":\\{locale:'[^']*',name:'([^']*)'"))?.[1]
-              if (!localizedName) throw new Error('Localized destination name missing in source: ' + slug + '/' + locale)
+              const localizedName = entry.localized_names?.[locale]
+              if (!localizedName) throw new Error('Localized destination name missing in active registry: ' + slug + '/' + locale)
               const path = 'dist/' + locale + route + '/index.html'
               if (!fs.existsSync(path) || !fs.statSync(path).size) throw new Error('Static page missing: ' + path)
               const html = fs.readFileSync(path, 'utf8')
