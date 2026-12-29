@@ -95,6 +95,35 @@
       ]
     },
     {
+      "id": "it-piemonte",
+      "name": "Piemonte",
+      "localized_names": {
+        "cs": "Piemonte",
+        "de": "Piemont",
+        "en": "Piedmont",
+        "es": "Piamonte",
+        "fr": "Piémont",
+        "it": "Piemonte",
+        "nl": "Piemonte"
+      },
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 45.0703,
+        "lon": 7.6869
+      },
+      "route": "/places/italy/piemonte",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-sarre",
       "name": "Sarre",
       "localized_names": {
@@ -142,6 +171,35 @@
         "lon": 7.6869
       },
       "route": "/places/italy/torino",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "it-valle-daosta",
+      "name": "Valle d’Aosta",
+      "localized_names": {
+        "cs": "Údolí Aosta",
+        "de": "Aostatal",
+        "en": "Aosta Valley",
+        "es": "Valle de Aosta",
+        "fr": "Vallée d’Aoste",
+        "it": "Valle d’Aosta",
+        "nl": "Aostadal"
+      },
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 45.737,
+        "lon": 7.32
+      },
+      "route": "/places/italy/valle-daosta",
       "supported_languages": [
         "cs",
         "de",

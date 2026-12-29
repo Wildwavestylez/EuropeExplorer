@@ -1,5 +1,5 @@
 {
-  "registry_version": 1819,
+  "registry_version": 1820,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -96836,6 +96836,53 @@
         "Acireale Italy"
       ],
       "editorial_notes": "Seven-language destination page; map center 37.6125,15.1657, zoom 14. SEO_SEQUENCE item 2485. Hero photo: Basilica di San Sebastiano Acireale.jpg, Wikimedia Commons; attribution and license details linked on source page."
+    },
+    {
+      "id": "it-sicilia",
+      "name": "Sicilia",
+      "country_code": "IT",
+      "type": "region",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/sicilia",
+      "source_file": "seo-pages/places/italy/sicilia.js",
+      "coordinates": {
+        "lat": 37.5,
+        "lon": 14.1
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sicílie",
+        "de": "Sizilien",
+        "en": "Sicily",
+        "es": "Sicilia",
+        "fr": "Sicile",
+        "it": "Sicilia",
+        "nl": "Sicilië"
+      },
+      "aliases": [
+        "Sicilia",
+        "Sicily",
+        "Sicile",
+        "Sizilien",
+        "Sicílie",
+        "Sicilia Italy",
+        "Sicily region"
+      ],
+      "editorial_notes": "Seven-language regional SEO landing page; Sicilia is a region, not a city. Island destination featuring Mount Etna, Greek and Roman heritage, Arab-Norman Palermo, Baroque towns, beaches, nature reserves and the Aeolian, Egadi and Pelagie islands. Map center 37.5,14.1 zoom 7. SEO_SEQUENCE item 2481. Hero photo Mount-Etna.jpg by Juliettemari, Wikimedia Commons, CC BY-SA 4.0 with source and license links."
     }
   ],
   "version": 1751

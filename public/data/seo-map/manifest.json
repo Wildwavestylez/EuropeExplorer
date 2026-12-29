@@ -10,11 +10,31 @@
     "nl"
   ],
   "source": "data/geography/registry.json",
-  "source_registry_version": 1819,
+  "source_registry_version": 1820,
   "cell_size_degrees": 1,
-  "destination_count": 1933,
-  "cell_count": 143,
+  "destination_count": 1965,
+  "cell_count": 144,
   "cells": [
+    {
+      "id": "127-194",
+      "file": "/data/seo-map/cells/127-194.json",
+      "destination_count": 1,
+      "locale_counts": {
+        "cs": 1,
+        "de": 1,
+        "en": 1,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 1
+      },
+      "bounds": {
+        "minLat": 37,
+        "maxLat": 38,
+        "minLon": 14,
+        "maxLon": 15
+      }
+    },
     {
       "id": "127-195",
       "file": "/data/seo-map/cells/127-195.json",
@@ -98,15 +118,15 @@
     {
       "id": "128-196",
       "file": "/data/seo-map/cells/128-196.json",
-      "destination_count": 3,
+      "destination_count": 4,
       "locale_counts": {
-        "cs": 3,
-        "de": 3,
-        "en": 3,
-        "es": 3,
-        "fr": 3,
-        "it": 3,
-        "nl": 3
+        "cs": 4,
+        "de": 4,
+        "en": 4,
+        "es": 4,
+        "fr": 4,
+        "it": 4,
+        "nl": 4
       },
       "bounds": {
         "minLat": 38,
@@ -178,15 +198,15 @@
     {
       "id": "130-194",
       "file": "/data/seo-map/cells/130-194.json",
-      "destination_count": 6,
+      "destination_count": 7,
       "locale_counts": {
-        "cs": 6,
-        "de": 6,
-        "en": 6,
-        "es": 6,
-        "fr": 6,
-        "it": 6,
-        "nl": 6
+        "cs": 7,
+        "de": 7,
+        "en": 7,
+        "es": 7,
+        "fr": 7,
+        "it": 7,
+        "nl": 7
       },
       "bounds": {
         "minLat": 40,
@@ -218,15 +238,15 @@
     {
       "id": "130-196",
       "file": "/data/seo-map/cells/130-196.json",
-      "destination_count": 2,
+      "destination_count": 3,
       "locale_counts": {
-        "cs": 2,
-        "de": 2,
-        "en": 2,
-        "es": 2,
-        "fr": 2,
-        "it": 2,
-        "nl": 2
+        "cs": 3,
+        "de": 3,
+        "en": 3,
+        "es": 3,
+        "fr": 3,
+        "it": 3,
+        "nl": 3
       },
       "bounds": {
         "minLat": 40,
@@ -238,15 +258,15 @@
     {
       "id": "130-197",
       "file": "/data/seo-map/cells/130-197.json",
-      "destination_count": 5,
+      "destination_count": 6,
       "locale_counts": {
-        "cs": 5,
-        "de": 5,
-        "en": 5,
-        "es": 5,
-        "fr": 5,
-        "it": 5,
-        "nl": 5
+        "cs": 6,
+        "de": 6,
+        "en": 6,
+        "es": 6,
+        "fr": 6,
+        "it": 6,
+        "nl": 6
       },
       "bounds": {
         "minLat": 40,
@@ -278,15 +298,15 @@
     {
       "id": "131-192",
       "file": "/data/seo-map/cells/131-192.json",
-      "destination_count": 25,
+      "destination_count": 26,
       "locale_counts": {
-        "cs": 25,
-        "de": 25,
-        "en": 25,
-        "es": 25,
-        "fr": 25,
-        "it": 25,
-        "nl": 25
+        "cs": 26,
+        "de": 26,
+        "en": 26,
+        "es": 26,
+        "fr": 26,
+        "it": 26,
+        "nl": 26
       },
       "bounds": {
         "minLat": 41,
@@ -318,15 +338,15 @@
     {
       "id": "131-194",
       "file": "/data/seo-map/cells/131-194.json",
-      "destination_count": 6,
+      "destination_count": 7,
       "locale_counts": {
-        "cs": 6,
-        "de": 6,
-        "en": 6,
-        "es": 6,
-        "fr": 6,
-        "it": 6,
-        "nl": 6
+        "cs": 7,
+        "de": 7,
+        "en": 7,
+        "es": 7,
+        "fr": 7,
+        "it": 7,
+        "nl": 7
       },
       "bounds": {
         "minLat": 41,
@@ -418,15 +438,15 @@
     {
       "id": "132-192",
       "file": "/data/seo-map/cells/132-192.json",
-      "destination_count": 7,
+      "destination_count": 8,
       "locale_counts": {
-        "cs": 7,
-        "de": 7,
-        "en": 7,
-        "es": 7,
-        "fr": 7,
-        "it": 7,
-        "nl": 7
+        "cs": 8,
+        "de": 8,
+        "en": 8,
+        "es": 8,
+        "fr": 8,
+        "it": 8,
+        "nl": 8
       },
       "bounds": {
         "minLat": 42,
@@ -438,15 +458,15 @@
     {
       "id": "132-193",
       "file": "/data/seo-map/cells/132-193.json",
-      "destination_count": 6,
+      "destination_count": 7,
       "locale_counts": {
-        "cs": 6,
-        "de": 6,
-        "en": 6,
-        "es": 6,
-        "fr": 6,
-        "it": 6,
-        "nl": 6
+        "cs": 7,
+        "de": 7,
+        "en": 7,
+        "es": 7,
+        "fr": 7,
+        "it": 7,
+        "nl": 7
       },
       "bounds": {
         "minLat": 42,
@@ -538,15 +558,15 @@
     {
       "id": "133-191",
       "file": "/data/seo-map/cells/133-191.json",
-      "destination_count": 7,
+      "destination_count": 8,
       "locale_counts": {
-        "cs": 7,
-        "de": 7,
-        "en": 7,
-        "es": 7,
-        "fr": 7,
-        "it": 7,
-        "nl": 7
+        "cs": 8,
+        "de": 8,
+        "en": 8,
+        "es": 8,
+        "fr": 8,
+        "it": 8,
+        "nl": 8
       },
       "bounds": {
         "minLat": 43,
@@ -578,15 +598,15 @@
     {
       "id": "133-193",
       "file": "/data/seo-map/cells/133-193.json",
-      "destination_count": 6,
+      "destination_count": 7,
       "locale_counts": {
-        "cs": 6,
-        "de": 6,
-        "en": 6,
-        "es": 6,
-        "fr": 6,
-        "it": 6,
-        "nl": 6
+        "cs": 7,
+        "de": 7,
+        "en": 7,
+        "es": 7,
+        "fr": 7,
+        "it": 7,
+        "nl": 7
       },
       "bounds": {
         "minLat": 43,
@@ -618,15 +638,15 @@
     {
       "id": "134-188",
       "file": "/data/seo-map/cells/134-188.json",
-      "destination_count": 7,
+      "destination_count": 8,
       "locale_counts": {
-        "cs": 7,
-        "de": 7,
-        "en": 7,
-        "es": 7,
-        "fr": 7,
-        "it": 7,
-        "nl": 7
+        "cs": 8,
+        "de": 8,
+        "en": 8,
+        "es": 8,
+        "fr": 8,
+        "it": 8,
+        "nl": 8
       },
       "bounds": {
         "minLat": 44,
@@ -658,15 +678,15 @@
     {
       "id": "134-190",
       "file": "/data/seo-map/cells/134-190.json",
-      "destination_count": 8,
+      "destination_count": 9,
       "locale_counts": {
-        "cs": 8,
-        "de": 8,
-        "en": 8,
-        "es": 8,
-        "fr": 8,
-        "it": 8,
-        "nl": 8
+        "cs": 9,
+        "de": 9,
+        "en": 9,
+        "es": 9,
+        "fr": 9,
+        "it": 9,
+        "nl": 9
       },
       "bounds": {
         "minLat": 44,
@@ -718,15 +738,15 @@
     {
       "id": "135-187",
       "file": "/data/seo-map/cells/135-187.json",
-      "destination_count": 5,
+      "destination_count": 7,
       "locale_counts": {
-        "cs": 5,
-        "de": 5,
-        "en": 5,
-        "es": 5,
-        "fr": 5,
-        "it": 5,
-        "nl": 5
+        "cs": 7,
+        "de": 7,
+        "en": 7,
+        "es": 7,
+        "fr": 7,
+        "it": 7,
+        "nl": 7
       },
       "bounds": {
         "minLat": 45,
@@ -758,15 +778,15 @@
     {
       "id": "135-189",
       "file": "/data/seo-map/cells/135-189.json",
-      "destination_count": 15,
+      "destination_count": 16,
       "locale_counts": {
-        "cs": 15,
-        "de": 15,
-        "en": 15,
-        "es": 15,
-        "fr": 15,
-        "it": 15,
-        "nl": 15
+        "cs": 16,
+        "de": 16,
+        "en": 16,
+        "es": 16,
+        "fr": 16,
+        "it": 16,
+        "nl": 16
       },
       "bounds": {
         "minLat": 45,
@@ -798,15 +818,15 @@
     {
       "id": "135-191",
       "file": "/data/seo-map/cells/135-191.json",
-      "destination_count": 6,
+      "destination_count": 7,
       "locale_counts": {
-        "cs": 6,
-        "de": 6,
-        "en": 6,
-        "es": 6,
-        "fr": 6,
-        "it": 6,
-        "nl": 6
+        "cs": 7,
+        "de": 7,
+        "en": 7,
+        "es": 7,
+        "fr": 7,
+        "it": 7,
+        "nl": 7
       },
       "bounds": {
         "minLat": 45,
@@ -858,15 +878,15 @@
     {
       "id": "136-186",
       "file": "/data/seo-map/cells/136-186.json",
-      "destination_count": 11,
+      "destination_count": 15,
       "locale_counts": {
-        "cs": 11,
-        "de": 11,
-        "en": 11,
-        "es": 11,
-        "fr": 11,
-        "it": 11,
-        "nl": 11
+        "cs": 15,
+        "de": 15,
+        "en": 15,
+        "es": 15,
+        "fr": 15,
+        "it": 15,
+        "nl": 15
       },
       "bounds": {
         "minLat": 46,
@@ -918,15 +938,15 @@
     {
       "id": "136-189",
       "file": "/data/seo-map/cells/136-189.json",
-      "destination_count": 15,
+      "destination_count": 16,
       "locale_counts": {
-        "cs": 15,
-        "de": 15,
-        "en": 15,
-        "es": 15,
-        "fr": 15,
-        "it": 15,
-        "nl": 15
+        "cs": 16,
+        "de": 16,
+        "en": 16,
+        "es": 16,
+        "fr": 16,
+        "it": 16,
+        "nl": 16
       },
       "bounds": {
         "minLat": 46,
@@ -958,15 +978,15 @@
     {
       "id": "136-191",
       "file": "/data/seo-map/cells/136-191.json",
-      "destination_count": 5,
+      "destination_count": 6,
       "locale_counts": {
-        "cs": 5,
-        "de": 5,
-        "en": 5,
-        "es": 5,
-        "fr": 5,
-        "it": 5,
-        "nl": 5
+        "cs": 6,
+        "de": 6,
+        "en": 6,
+        "es": 6,
+        "fr": 6,
+        "it": 6,
+        "nl": 6
       },
       "bounds": {
         "minLat": 46,
@@ -998,15 +1018,15 @@
     {
       "id": "136-193",
       "file": "/data/seo-map/cells/136-193.json",
-      "destination_count": 23,
+      "destination_count": 24,
       "locale_counts": {
-        "cs": 23,
-        "de": 23,
-        "en": 23,
-        "es": 23,
-        "fr": 23,
-        "it": 23,
-        "nl": 23
+        "cs": 24,
+        "de": 24,
+        "en": 24,
+        "es": 24,
+        "fr": 24,
+        "it": 24,
+        "nl": 24
       },
       "bounds": {
         "minLat": 46,
@@ -1098,15 +1118,15 @@
     {
       "id": "137-187",
       "file": "/data/seo-map/cells/137-187.json",
-      "destination_count": 21,
+      "destination_count": 22,
       "locale_counts": {
-        "cs": 21,
-        "de": 21,
-        "en": 21,
-        "es": 21,
-        "fr": 21,
-        "it": 21,
-        "nl": 21
+        "cs": 22,
+        "de": 22,
+        "en": 22,
+        "es": 22,
+        "fr": 22,
+        "it": 22,
+        "nl": 22
       },
       "bounds": {
         "minLat": 47,
@@ -1118,15 +1138,15 @@
     {
       "id": "137-188",
       "file": "/data/seo-map/cells/137-188.json",
-      "destination_count": 31,
+      "destination_count": 32,
       "locale_counts": {
-        "cs": 31,
-        "de": 31,
-        "en": 31,
-        "es": 31,
-        "fr": 31,
-        "it": 31,
-        "nl": 31
+        "cs": 32,
+        "de": 32,
+        "en": 32,
+        "es": 32,
+        "fr": 32,
+        "it": 32,
+        "nl": 32
       },
       "bounds": {
         "minLat": 47,
@@ -1138,15 +1158,15 @@
     {
       "id": "137-189",
       "file": "/data/seo-map/cells/137-189.json",
-      "destination_count": 23,
+      "destination_count": 24,
       "locale_counts": {
-        "cs": 23,
-        "de": 23,
-        "en": 23,
-        "es": 23,
-        "fr": 23,
-        "it": 23,
-        "nl": 23
+        "cs": 24,
+        "de": 24,
+        "en": 24,
+        "es": 24,
+        "fr": 24,
+        "it": 24,
+        "nl": 24
       },
       "bounds": {
         "minLat": 47,
@@ -1178,15 +1198,15 @@
     {
       "id": "137-191",
       "file": "/data/seo-map/cells/137-191.json",
-      "destination_count": 30,
+      "destination_count": 31,
       "locale_counts": {
-        "cs": 30,
-        "de": 30,
-        "en": 30,
-        "es": 30,
-        "fr": 30,
-        "it": 30,
-        "nl": 30
+        "cs": 31,
+        "de": 31,
+        "en": 31,
+        "es": 31,
+        "fr": 31,
+        "it": 31,
+        "nl": 31
       },
       "bounds": {
         "minLat": 47,
@@ -1638,15 +1658,15 @@
     {
       "id": "138-201",
       "file": "/data/seo-map/cells/138-201.json",
-      "destination_count": 11,
+      "destination_count": 12,
       "locale_counts": {
-        "cs": 11,
-        "de": 11,
-        "en": 11,
-        "es": 11,
-        "fr": 11,
-        "it": 11,
-        "nl": 11
+        "cs": 12,
+        "de": 12,
+        "en": 12,
+        "es": 12,
+        "fr": 12,
+        "it": 12,
+        "nl": 12
       },
       "bounds": {
         "minLat": 48,
@@ -1678,15 +1698,15 @@
     {
       "id": "139-186",
       "file": "/data/seo-map/cells/139-186.json",
-      "destination_count": 13,
+      "destination_count": 14,
       "locale_counts": {
-        "cs": 13,
-        "de": 13,
-        "en": 13,
-        "es": 13,
-        "fr": 13,
-        "it": 13,
-        "nl": 13
+        "cs": 14,
+        "de": 14,
+        "en": 14,
+        "es": 14,
+        "fr": 14,
+        "it": 14,
+        "nl": 14
       },
       "bounds": {
         "minLat": 49,
@@ -2798,15 +2818,15 @@
     {
       "id": "144-190",
       "file": "/data/seo-map/cells/144-190.json",
-      "destination_count": 5,
+      "destination_count": 6,
       "locale_counts": {
-        "cs": 5,
-        "de": 5,
-        "en": 5,
-        "es": 5,
-        "fr": 5,
-        "it": 5,
-        "nl": 5
+        "cs": 6,
+        "de": 6,
+        "en": 6,
+        "es": 6,
+        "fr": 6,
+        "it": 6,
+        "nl": 6
       },
       "bounds": {
         "minLat": 54,
@@ -2838,15 +2858,15 @@
     {
       "id": "144-192",
       "file": "/data/seo-map/cells/144-192.json",
-      "destination_count": 1,
+      "destination_count": 2,
       "locale_counts": {
-        "cs": 1,
-        "de": 1,
-        "en": 1,
-        "es": 1,
-        "fr": 1,
-        "it": 1,
-        "nl": 1
+        "cs": 2,
+        "de": 2,
+        "en": 2,
+        "es": 2,
+        "fr": 2,
+        "it": 2,
+        "nl": 2
       },
       "bounds": {
         "minLat": 54,

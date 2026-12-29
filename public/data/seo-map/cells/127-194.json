@@ -1,0 +1,40 @@
+{
+  "cell_id": "127-194",
+  "bounds": {
+    "minLat": 37,
+    "maxLat": 38,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "it-sicilia",
+      "name": "Sicilia",
+      "localized_names": {
+        "cs": "Sicílie",
+        "de": "Sizilien",
+        "en": "Sicily",
+        "es": "Sicilia",
+        "fr": "Sicile",
+        "it": "Sicilia",
+        "nl": "Sicilië"
+      },
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 37.5,
+        "lon": 14.1
+      },
+      "route": "/places/italy/sicilia",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

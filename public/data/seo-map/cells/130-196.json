@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-basilicata",
+      "name": "Basilicata",
+      "localized_names": {
+        "cs": "Basilicata",
+        "de": "Basilikata",
+        "en": "Basilicata",
+        "es": "Basilicata",
+        "fr": "Basilicate",
+        "it": "Basilicata",
+        "nl": "Basilicata"
+      },
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 40.55,
+        "lon": 16.1
+      },
+      "route": "/places/italy/basilicata",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-matera",
       "name": "Matera",
       "localized_names": {

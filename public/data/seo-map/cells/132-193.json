@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-abruzzo",
+      "name": "Abruzzo",
+      "localized_names": {
+        "cs": "Abruzzo",
+        "de": "Abruzzen",
+        "en": "Abruzzo",
+        "es": "Abruzos",
+        "fr": "Abruzzes",
+        "it": "Abruzzo",
+        "nl": "Abruzzo"
+      },
+      "country_code": "IT",
+      "type": "region",
+      "coordinates": {
+        "lat": 42.3,
+        "lon": 13.8
+      },
+      "route": "/places/italy/abruzzo",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-ascoli-piceno",
       "name": "Ascoli Piceno",
       "localized_names": {
