@@ -1,5 +1,5 @@
 {
-  "registry_version": 1845,
+  "registry_version": 1846,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98092,6 +98092,66 @@
         "https://commons.wikimedia.org/wiki/File:Basilica_Di_San_Gavino_01.jpg"
       ],
       "editorial_notes": "Independent port city in northwestern Sardinia on the Gulf of Asinara. Roman colony Turris Libisonis founded in 1st century BC near Mannu mouth; ancient urban remains, baths, mosaics and Roman bridge. Medieval episcopal seat and first capital of Judicate of Torres/Logudoro. 11th-century Basilica of San Gavino, largest Romanesque church in Sardinia, notable for two opposite apses and archaeological layers; Balai coastal churches, Antiquarium Turritano, Asinara National Park and marine protected area. Map center at basilica/old town 40.8319,8.4004 zoom 16. Seven-language page based on Plzeň approved structure and Sassari pattern. Hero photo Basilica Di San Gavino 01.jpg by Mihael Grmek, Wikimedia Commons, CC BY-SA 3.0. Sources: Comune di Porto Torres tourist office; SardegnaCultura basilica and Turris Libisonis articles; Italia.it Porto Torres."
+    },
+    {
+      "id": "mt-malta",
+      "name": "Malta",
+      "country_code": "MT",
+      "type": "destination_cluster",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/malta/malta",
+      "source_file": "seo-pages/places/malta/malta.js",
+      "coordinates": {
+        "lat": 35.9,
+        "lon": 14.4
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malta",
+        "de": "Malta",
+        "en": "Malta",
+        "es": "Malta",
+        "fr": "Malte",
+        "it": "Malta",
+        "nl": "Malta"
+      },
+      "aliases": [
+        "Republic of Malta",
+        "Maltese Islands",
+        "Maltese Archipelago",
+        "Malta island country",
+        "Repubblika ta Malta"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Lagoon_%28Malta%29_16.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Blue_Lagoon_(Malta)_16.jpg",
+        "author": "Joseolgon",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sources": [
+        "https://www.gov.mt/en/About%20Malta/Pages/The%20Maltese%20Islands.aspx",
+        "https://european-union.europa.eu/principles-countries-history/eu-countries/malta_en",
+        "https://whc.unesco.org/en/list/131/",
+        "https://whc.unesco.org/en/list/132",
+        "https://www.visitmalta.com/en/malta-gozo-unesco-sites/",
+        "https://commons.wikimedia.org/wiki/File:Blue_Lagoon_(Malta)_16.jpg"
+      ],
+      "editorial_notes": "Archipelago overview destination cluster for Malta, not the Austrian Malta Hochalmstraße place. Malta lies south of Sicily; archipelago includes Malta, Gozo and Comino, about 316 sq km; Valletta capital and UNESCO fortified city founded after 1565 Great Siege. Prehistoric Megalithic Temples and Ħal Saflieni Hypogeum are UNESCO World Heritage sites; seven temples across Malta and Gozo. Mdina historic fortified city, Gozo rural character, Comino Blue Lagoon. Map overview coordinates 35.9,14.4 zoom 9. Hero image Blue Lagoon, Comino, Malta 16.jpg by Joseolgon, Wikimedia Commons CC BY 4.0. Sources: Malta Government, European Union, UNESCO Valletta and temples pages, Visit Malta, Wikimedia Commons."
     }
   ],
   "version": 1751

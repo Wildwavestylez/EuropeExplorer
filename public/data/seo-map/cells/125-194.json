@@ -1,0 +1,40 @@
+{
+  "cell_id": "125-194",
+  "bounds": {
+    "minLat": 35,
+    "maxLat": 36,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "mt-malta",
+      "name": "Malta",
+      "localized_names": {
+        "cs": "Malta",
+        "de": "Malta",
+        "en": "Malta",
+        "es": "Malta",
+        "fr": "Malte",
+        "it": "Malta",
+        "nl": "Malta"
+      },
+      "country_code": "MT",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 35.9,
+        "lon": 14.4
+      },
+      "route": "/places/malta/malta",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
