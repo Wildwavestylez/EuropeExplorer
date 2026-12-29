@@ -822,6 +822,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'italy/marsala.js', slug: '/places/italy/marsala', name: 'Marsala', lat: '37.7980', lon: '12.4350', mapLat: '37.7980', mapLon: '12.4350', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
   { file: 'italy/cagliari.js', slug: '/places/italy/cagliari', name: 'Cagliari', lat: '39.2160', lon: '9.1164', mapLat: '39.2160', mapLon: '9.1164', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
   { file: 'italy/iglesias.js', slug: '/places/italy/iglesias', name: 'Iglesias', lat: '39.3113', lon: '8.5377', mapLat: '39.3113', mapLon: '8.5377', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
+  { file: 'italy/sassari.js', slug: '/places/italy/sassari', name: 'Sassari', lat: '40.7259', lon: '8.5550', mapLat: '40.7259', mapLon: '8.5550', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
 
 ])
 
