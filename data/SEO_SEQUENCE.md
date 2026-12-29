@@ -2537,7 +2537,7 @@ První společně potvrzené destinace v pořadí výroby:
 2515. Mosta – významné maltské město proslulé monumentální rotundou, historickým centrem a živým městským prostředím — HOTOVO
 
 2516. Slovenija (Slovinsko) – přehled státu ve střední Evropě, Julských Alp, jezer, jeskyní, historických měst, zelené krajiny a krátkého jadranského pobřeží — HOTOVO
-2517. Pomurska – statistický region na severovýchodě Slovinska, krajina řeky Mury, termálních lázní, vinic a rovinatého Prekmurje
+2517. Pomurska – statistický region na severovýchodě Slovinska, krajina řeky Mury, termálních lázní, vinic a rovinatého Prekmurje — HOTOVO
 2518. Murska Sobota – hlavní městské centrum regionu Pomurska, historické město s hradem, parky a kulturním životem
 2519. Lendava – významné město regionu Pomurska, multikulturní centrum u maďarské hranice s hradem, vinicemi a termálními lázněmi
 2520. Podravska – statistický region kolem řeky Drávy, vinařské oblasti, historických měst a severovýchodního Slovinska
