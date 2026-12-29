@@ -2528,7 +2528,7 @@ První společně potvrzené destinace v pořadí výroby:
 2507. Oristano – hlavní město provincie Oristano, historické město na západním pobřeží s tradicemi, lagunami a plážemi Sinis — HOTOVO
 2508. Bosa – významné město provincie Oristano, barevné historické město u řeky Temo s hradem Malaspina a pobřežní krajinou — HOTOVO
 2509. Carbonia – hlavní město provincie Sud Sardegna, město s modernistickou architekturou a dědictvím uhelného průmyslu — HOTOVO
-2510. Porto Torres – významné město provincie Sassari, přístavní centrum s římskými památkami a přístupem k severozápadnímu pobřeží
+2510. Porto Torres – významné město provincie Sassari, přístavní centrum s římskými památkami a přístupem k severozápadnímu pobřeží — HOTOVO
 
 2511. Malta – přehled ostrovního státu ve Středozemním moři, historických měst, megalitických chrámů, pevností, zátok a středomořského pobřeží
 2512. Valletta – hlavní město Malty, opevněné historické centrum UNESCO s barokní architekturou, přístavy a kulturními památkami
