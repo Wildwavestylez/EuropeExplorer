@@ -1,5 +1,5 @@
 {
-  "registry_version": 990,
+  "registry_version": 991,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -4734,6 +4734,62 @@
       "indexing_status": "unknown",
       "route": "/places/italy/sicilia",
       "source_file": "seo-pages/places/italy/sicilia.js"
+    },
+    {
+      "id": "it-sardegna",
+      "name": "Sardegna",
+      "country_codes": [
+        "IT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "it-cagliari",
+        "it-iglesias",
+        "it-sassari",
+        "it-alghero"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sardinie",
+        "de": "Sardinien",
+        "en": "Sardinia",
+        "es": "Cerdeña",
+        "fr": "Sardaigne",
+        "it": "Sardegna",
+        "nl": "Sardinië"
+      },
+      "aliases": [
+        "Sardegna",
+        "Sardinia",
+        "Sardinien",
+        "Sardinie",
+        "Cerdeña",
+        "Sardaigne",
+        "Regione Sardegna"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "IT"
+        ],
+        "bbox": [
+          8.1,
+          38.8,
+          9.9,
+          41.3
+        ]
+      },
+      "editorial_notes": "Seven-language administrative region overview of Sardinia, Mediterranean island with Nuragic Bronze Age heritage, UNESCO Su Nuraxi at Barumini, Cagliari, Alghero’s Catalan heritage, Sassari, Gennargentu mountains, turquoise coasts, lagoons and protected natural areas. SEO_SEQUENCE item 2500; regional page, not city."
     }
   ]
 }
