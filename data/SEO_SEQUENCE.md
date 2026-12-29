@@ -2540,7 +2540,7 @@ První společně potvrzené destinace v pořadí výroby:
 2517. Pomurska – statistický region na severovýchodě Slovinska, krajina řeky Mury, termálních lázní, vinic a rovinatého Prekmurje — HOTOVO
 2518. Murska Sobota – hlavní městské centrum regionu Pomurska, historické město s hradem, parky a kulturním životem — HOTOVO
 2519. Lendava – významné město regionu Pomurska, multikulturní centrum u maďarské hranice s hradem, vinicemi a termálními lázněmi — HOTOVO
-2520. Podravska – statistický region kolem řeky Drávy, vinařské oblasti, historických měst a severovýchodního Slovinska
+2520. Podravska – statistický region kolem řeky Drávy, vinařské oblasti, historických měst a severovýchodního Slovinska — HOTOVO
 2521. Maribor – hlavní městské centrum regionu Podravska, město u Drávy s historickým jádrem, nejstarší révou a kulturní scénou
 2522. Ptuj – významné město regionu Podravska, jedno z nejstarších slovinských měst s hradem, římskou historií a tradičním karnevalem
 2523. Koroška – statistický region slovinského Korutan, horské krajiny, lesů, údolí a průmyslových měst
