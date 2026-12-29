@@ -817,6 +817,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'italy/noto.js', slug: '/places/italy/noto', name: 'Noto', lat: '36.8905', lon: '15.0713', mapLat: '36.8905', mapLon: '15.0713', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
 
+  { file: 'italy/trapani.js', slug: '/places/italy/trapani', name: 'Trapani', lat: '38.0176', lon: '12.5360', mapLat: '38.0176', mapLon: '12.5360', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
