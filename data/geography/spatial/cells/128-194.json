@@ -1,0 +1,42 @@
+{
+  "cell_id": "128-194",
+  "bounds": {
+    "minLat": 38,
+    "maxLat": 39,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "it-cefalu",
+      "name": "Cefalù",
+      "route": "/places/italy/cefalu",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 38.0384,
+        "lon": 14.0226
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cefalù",
+        "de": "Cefalù",
+        "en": "Cefalù",
+        "es": "Cefalù",
+        "fr": "Cefalù",
+        "it": "Cefalù",
+        "nl": "Cefalù"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

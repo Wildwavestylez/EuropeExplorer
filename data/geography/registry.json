@@ -1,5 +1,5 @@
 {
-  "registry_version": 1815,
+  "registry_version": 1819,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -96664,6 +96664,178 @@
         "Tropea Calabria"
       ],
       "editorial_notes": "Seven-language city page, map center 38.6766,15.8974, zoom 14. Hero image Panorama di Tropea.jpg, GiuseppeNP, Wikimedia Commons. SEO_SEQUENCE.md item 2480. Verified Wikimedia Commons photo: Panorama di Tropea.jpg, GiuseppeNP, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Panorama_di_Tropea.jpg."
+    },
+    {
+      "id": "it-palermo",
+      "name": "Palermo",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/palermo",
+      "source_file": "seo-pages/places/italy/palermo.js",
+      "coordinates": {
+        "lat": 38.1157,
+        "lon": 13.3615
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Palermo",
+        "de": "Palermo",
+        "en": "Palermo",
+        "es": "Palermo",
+        "fr": "Palermo",
+        "it": "Palermo",
+        "nl": "Palermo"
+      },
+      "aliases": [
+        "Palermo",
+        "Palermo Sicily",
+        "Palermo Italy"
+      ],
+      "editorial_notes": "Seven-language destination page; map center 38.1157,13.3615, zoom 13. SEO_SEQUENCE item 2482. Hero photo: Cattedrale di Palermo.jpg, Wikimedia Commons; attribution and license details linked on source page."
+    },
+    {
+      "id": "it-cefalu",
+      "name": "Cefalù",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/cefalu",
+      "source_file": "seo-pages/places/italy/cefalu.js",
+      "coordinates": {
+        "lat": 38.0384,
+        "lon": 14.0226
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cefalù",
+        "de": "Cefalù",
+        "en": "Cefalù",
+        "es": "Cefalù",
+        "fr": "Cefalù",
+        "it": "Cefalù",
+        "nl": "Cefalù"
+      },
+      "aliases": [
+        "Cefalù",
+        "Cefalù Sicily",
+        "Cefalù Italy"
+      ],
+      "editorial_notes": "Seven-language destination page; map center 38.0384,14.0226, zoom 14. SEO_SEQUENCE item 2483. Hero photo: Cefalu Cathedral.jpg, Wikimedia Commons; attribution and license details linked on source page."
+    },
+    {
+      "id": "it-catania",
+      "name": "Catania",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/catania",
+      "source_file": "seo-pages/places/italy/catania.js",
+      "coordinates": {
+        "lat": 37.5079,
+        "lon": 15.083
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Catania",
+        "de": "Catania",
+        "en": "Catania",
+        "es": "Catania",
+        "fr": "Catania",
+        "it": "Catania",
+        "nl": "Catania"
+      },
+      "aliases": [
+        "Catania",
+        "Catania Sicily",
+        "Catania Italy"
+      ],
+      "editorial_notes": "Seven-language destination page; map center 37.5079,15.083, zoom 13. SEO_SEQUENCE item 2484. Hero photo: Piazza del Duomo (Catania).jpg, Wikimedia Commons; attribution and license details linked on source page."
+    },
+    {
+      "id": "it-acireale",
+      "name": "Acireale",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/acireale",
+      "source_file": "seo-pages/places/italy/acireale.js",
+      "coordinates": {
+        "lat": 37.6125,
+        "lon": 15.1657
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Acireale",
+        "de": "Acireale",
+        "en": "Acireale",
+        "es": "Acireale",
+        "fr": "Acireale",
+        "it": "Acireale",
+        "nl": "Acireale"
+      },
+      "aliases": [
+        "Acireale",
+        "Acireale Sicily",
+        "Acireale Italy"
+      ],
+      "editorial_notes": "Seven-language destination page; map center 37.6125,15.1657, zoom 14. SEO_SEQUENCE item 2485. Hero photo: Basilica di San Sebastiano Acireale.jpg, Wikimedia Commons; attribution and license details linked on source page."
     }
   ],
   "version": 1751

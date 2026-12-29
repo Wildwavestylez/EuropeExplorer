@@ -1,0 +1,40 @@
+{
+  "cell_id": "128-193",
+  "bounds": {
+    "minLat": 38,
+    "maxLat": 39,
+    "minLon": 13,
+    "maxLon": 14
+  },
+  "destinations": [
+    {
+      "id": "it-palermo",
+      "name": "Palermo",
+      "localized_names": {
+        "cs": "Palermo",
+        "de": "Palermo",
+        "en": "Palermo",
+        "es": "Palermo",
+        "fr": "Palermo",
+        "it": "Palermo",
+        "nl": "Palermo"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 38.1157,
+        "lon": 13.3615
+      },
+      "route": "/places/italy/palermo",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

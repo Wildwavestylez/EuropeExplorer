@@ -1,0 +1,73 @@
+{
+  "cell_id": "127-195",
+  "bounds": {
+    "minLat": 37,
+    "maxLat": 38,
+    "minLon": 15,
+    "maxLon": 16
+  },
+  "destinations": [
+    {
+      "id": "it-acireale",
+      "name": "Acireale",
+      "route": "/places/italy/acireale",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 37.6125,
+        "lon": 15.1657
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Acireale",
+        "de": "Acireale",
+        "en": "Acireale",
+        "es": "Acireale",
+        "fr": "Acireale",
+        "it": "Acireale",
+        "nl": "Acireale"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-catania",
+      "name": "Catania",
+      "route": "/places/italy/catania",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 37.5079,
+        "lon": 15.083
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Catania",
+        "de": "Catania",
+        "en": "Catania",
+        "es": "Catania",
+        "fr": "Catania",
+        "it": "Catania",
+        "nl": "Catania"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
