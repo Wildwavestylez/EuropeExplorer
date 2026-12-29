@@ -1,5 +1,5 @@
 {
-  "registry_version": 1833,
+  "registry_version": 1834,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97494,6 +97494,55 @@
         "https://commons.wikimedia.org/wiki/File:Trapani_salina_windmill.jpg"
       ],
       "editorial_notes": "Samostatná městská destinace na západním cípu Sicílie. Reprezentativní mapový bod: historické centrum a přístav, 38.0176,12.5360, zoom 16. Hlavní obsah: poloostrovní historické centrum, Corso Vittorio Emanuele, katedrála San Lorenzo, kostel Sant’Agostino, solné pláně a větrné mlýny, přístavní spojení k Egadským ostrovům, blízké Erice a místní rybářská kuchyně. Hero photo: Trapani salina windmill.jpg, Martin van Baal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Visit Sicily, Italia.it, Wikimedia Commons."
+    },
+    {
+      "id": "it-marsala",
+      "name": "Marsala",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/marsala",
+      "source_file": "seo-pages/places/italy/marsala.js",
+      "coordinates": {
+        "lat": 37.798,
+        "lon": 12.435
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Marsala",
+        "de": "Marsala",
+        "en": "Marsala",
+        "es": "Marsala",
+        "fr": "Marsala",
+        "it": "Marsala",
+        "nl": "Marsala"
+      },
+      "aliases": [
+        "Marsala",
+        "Marsala, Sicily",
+        "Marsala, Sicilia",
+        "Marsala, Italy"
+      ],
+      "sources": [
+        "https://www.visitsicily.info/en/marsala/",
+        "https://www.italia.it/en/sicily/marsala",
+        "https://commons.wikimedia.org/wiki/File:Marsala-porta-garibaldi.JPG"
+      ],
+      "editorial_notes": "Samostatná městská destinace na západě Sicílie. Reprezentativní mapový bod: historické centrum a Porta Garibaldi, 37.7980,12.4350, zoom 16. Hlavní obsah: Porta Garibaldi (Porta di Mare), Piazza della Repubblica, katedrála s normanskými kořeny, historie fortifikovaného vína Marsala, laguna Stagnone, solné pánve a fénické archeologické dědictví na ostrově Mozia. Hero photo: Marsala-porta-garibaldi.JPG, Mboesch, Wikimedia Commons, CC BY-SA 3.0."
     }
   ],
   "version": 1751
