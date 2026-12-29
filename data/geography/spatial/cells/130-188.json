@@ -1,0 +1,42 @@
+{
+  "cell_id": "130-188",
+  "bounds": {
+    "minLat": 40,
+    "maxLat": 41,
+    "minLon": 8,
+    "maxLon": 9
+  },
+  "destinations": [
+    {
+      "id": "it-sassari",
+      "name": "Sassari",
+      "route": "/places/italy/sassari",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.7259,
+        "lon": 8.555
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sassari",
+        "de": "Sassari",
+        "en": "Sassari",
+        "es": "Sassari",
+        "fr": "Sassari",
+        "it": "Sassari",
+        "nl": "Sassari"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
