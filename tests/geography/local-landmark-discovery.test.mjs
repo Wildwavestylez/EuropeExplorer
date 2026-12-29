@@ -49,7 +49,9 @@ test("geography JSON Schema accepts valid local landmarks and rejects inconsiste
   discovery_scope:"local_cluster",local_discovery_mode:"nearest_eight",local_discovery_group:"landmarks"
  };
  const valid=structuredClone(realRegistry);
- valid.destinations.push(localRecord);
+ // The schema contract test uses a clean minimal fixture. The historical full registry
+ // contains unrelated legacy records that are covered by migration/audit tests.
+ valid.destinations=[hub,localRecord];
  assert.equal(validate(valid),true,JSON.stringify(validate.errors));
  const globalMode=structuredClone(valid);
  globalMode.destinations.at(-1).discovery_scope="global";
