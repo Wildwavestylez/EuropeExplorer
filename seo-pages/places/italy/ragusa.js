@@ -73,7 +73,7 @@ const LANGS = {
   },
   "fr": {
     "locale": "fr_IT",
-    "title": "Raguse – ville baroque UNESCO et quartier historique de Ragusa Ibla | Europe Explorer",
+    "title": "Ragusa – ville baroque UNESCO et quartier historique de Ragusa Ibla | Europe Explorer",
     "description": "Découvrez Raguse en Sicile : Ragusa Ibla classée UNESCO, la cathédrale San Giorgio, palais, escaliers et vues sur la vallée.",
     "eyebrow": "ITALIE · SICILE",
     "kicker": "Raguse – deux quartiers historiques au cœur d’une même histoire sicilienne",
