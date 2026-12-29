@@ -2487,11 +2487,11 @@ První společně potvrzené destinace v pořadí výroby:
 2469. Policoro – významné město provincie Matera, jónské pobřežní centrum s archeologickým dědictvím antického Herakleia, plážemi a přírodními rezervacemi — HOTOVO
 
 2470. Calabria (Kalábrie) – regionální přehled jižní Itálie mezi Tyrhénským a Jónským mořem, s pobřežím Costa degli Dei, Tropeou a Scillou, bronzy z Riace, dědictvím Magna Graecia, horskými oblastmi Sila, Pollino a Aspromonte a národními parky — HOTOVO
-2471. Catanzaro – hlavní město regionu Calabria a provincie Catanzaro, město na kopcích s historickým centrem, mostem Morandi a blízkostí jónského pobřeží
-2472. Lamezia Terme – významné město provincie Catanzaro, dopravní a lázeňské centrum s historickými čtvrtěmi, termálními prameny a polohou mezi dvěma pobřežími
-2473. Cosenza – hlavní město provincie Cosenza, historické město na soutoku řek s významným starým centrem, hradem a kulturní tradicí
-2474. Corigliano-Rossano – významné město provincie Cosenza, rozsáhlé pobřežní město s historickými jádry Corigliano a Rossano, byzantským dědictvím a jónskými plážemi
-2475. Crotone – hlavní město provincie Crotone, jónské přístavní město s antickým řeckým dědictvím, hradem a pobřežními archeologickými lokalitami
+2471. Catanzaro – hlavní město regionu Calabria a provincie Catanzaro, město na kopcích s historickým centrem, mostem Morandi a blízkostí jónského pobřeží — HOTOVO
+2472. Lamezia Terme – významné město provincie Catanzaro, dopravní a lázeňské centrum s historickými čtvrtěmi, termálními prameny a polohou mezi dvěma pobřežími — HOTOVO
+2473. Cosenza – hlavní město provincie Cosenza, historické město na soutoku řek s významným starým centrem, hradem a kulturní tradicí — HOTOVO
+2474. Corigliano-Rossano – významné město provincie Cosenza, rozsáhlé pobřežní město s historickými jádry Corigliano a Rossano, byzantským dědictvím a jónskými plážemi — HOTOVO
+2475. Crotone – hlavní město provincie Crotone, jónské přístavní město s antickým řeckým dědictvím, hradem a pobřežními archeologickými lokalitami — HOTOVO
 2476. Isola di Capo Rizzuto – významné pobřežní centrum provincie Crotone, známé chráněnou mořskou oblastí, plážemi a přírodní krajinou
 2477. Reggio Calabria – hlavní město metropolitní oblasti Reggio Calabria, přístavní město s archeologickým muzeem bronzů z Riace, promenádou a výhledy na Sicílii
 2478. Gioia Tauro – významné město metropolitní oblasti Reggio Calabria, přístavní a obchodní centrum na pobřeží Tyrhénského moře
