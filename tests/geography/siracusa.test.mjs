@@ -21,6 +21,7 @@ test('Siracusa satisfies the shared destination-page contract in all seven local
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length: ' + story.length)
     assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, locale + ' single H1')
     assert.ok(html.includes('Cathedral%20of%20Syracuse.jpg') && html.includes('Julian Lupyan') && html.includes('CC0 1.0'), locale + ' verified cathedral photo attribution')
+    assert.ok(html.includes('Ortigia'), locale + ' destination-specific Ortigia content')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' Nearest 8 discovery')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' exactly eight Nearest 8 cards')
     assert.ok(!html.includes('Modica'), locale + ' no copied Modica content')
