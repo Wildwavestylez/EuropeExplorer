@@ -1,0 +1,467 @@
+{
+  "destination_id": "si-ravne-na-koroskem",
+  "locales": {
+    "cs": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-lavamund",
+        "name": "Lavamünd",
+        "route": "/places/austria/lavamund",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "at-st-paul-im-lavanttal",
+        "name": "St. Paul im Lavanttal",
+        "route": "/places/austria/st-paul-im-lavanttal",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "at-griffen",
+        "name": "Griffen",
+        "route": "/places/austria/griffen",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eberndorf",
+        "name": "Eberndorf",
+        "route": "/places/austria/eberndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-eibiswald",
+        "name": "Eibiswald",
+        "route": "/places/austria/eibiswald",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      }
+    ]
+  }
+}
