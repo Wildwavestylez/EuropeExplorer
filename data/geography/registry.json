@@ -1,5 +1,5 @@
 {
-  "registry_version": 1850,
+  "registry_version": 1851,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98390,6 +98390,51 @@
         "https://commons.wikimedia.org/wiki/File:Mosta_dome.jpg"
       ],
       "editorial_notes": "Mosta, Malta, historic inland town centered on the Rotunda (Basilica of the Assumption). Designed by Giorgio Grognet de Vassé; construction began 1833 and continued into 1860s. Dome inspired by Pantheon and among largest unsupported domes. On 9 Apr 1942, German bomb pierced dome during prayer service, fell among worshippers and failed to explode; nobody injured, remembered as Miracle of Mosta. Replica bomb displayed in sacristy; visitors can access crypt, church museum and WWII shelter. Map point at Rotunda, 35.90953,14.42585 zoom 16. Photo Mosta dome.jpg by Continentaleurope, Wikimedia Commons CC BY-SA 4.0. Sources Mosta Parish portal, Rotunda Foundation, Maltese newsletter historical account, Commons photo file."
+    },
+    {
+      "id": "si-murska-sobota",
+      "name": "Murska Sobota",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/murska-sobota",
+      "source_file": "seo-pages/places/slovenia/murska-sobota.js",
+      "coordinates": {
+        "lat": 46.6625,
+        "lon": 16.166
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Murska Sobota",
+        "de": "Murska Sobota",
+        "en": "Murska Sobota",
+        "es": "Murska Sobota",
+        "fr": "Murska Sobota",
+        "it": "Murska Sobota",
+        "nl": "Murska Sobota"
+      },
+      "aliases": [
+        "Murska Sobota",
+        "Muraszombatha",
+        "Muraszombat",
+        "Murska Sobota, Slovenia"
+      ],
+      "created_from": "seo_sequence_2518",
+      "editorial_notes": "Město v severovýchodním Slovinsku, centrum Prekmurje a regionu Pomurska na panonské rovině u řeky Mury. Muraszombatha doložena roku 1348; starší sídlo u kostela sv. Mikuláše, dvůr Belmura u dnešního zámku ve 13. století. Zámek poprvé zmíněn 1255, renesančně přestavěn v 16. století, barokní úpravy 18. století; Pomurské muzeum zde od 1956. Městský park a historické centrum jsou reprezentativní mapovou oblastí; map CTA souřadnice 46.6625,16.1660 zoom 16. Hero fotografie Murska Sobota Castle, Photo by Szilas, Wikimedia Commons, CC0 1.0; https://commons.wikimedia.org/wiki/File:Murska_Sobota_grad,_2017-05-25-2.jpg. Sources: https://www.murska-sobota.si/mestna-obcina/murska-sobota/osebna-izkaznica ; https://www.murska-sobota.si/mestna-obcina/murska-sobota/skozi-zgodovino ; https://www.visitpomurje.eu/en/explore/the-renaissance-castle-in-murska-sobota ; https://www.visitmurskasobota.si/for-visitors/murska-sobota-srce-pomurja/?lang=en ; https://culture.gov.si/en/Pomurje_Museum_Murska_Sobota ; https://commons.wikimedia.org/wiki/File:Murska_Sobota_grad,_2017-05-25-2.jpg."
     }
   ],
   "version": 1751
