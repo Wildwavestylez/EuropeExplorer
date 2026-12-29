@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "it-modica",
+      "name": "Modica",
+      "localized_names": {
+        "cs": "Modica",
+        "de": "Modica",
+        "en": "Modica",
+        "es": "Modica",
+        "fr": "Modica",
+        "it": "Modica",
+        "nl": "Modica"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 36.8627,
+        "lon": 14.7604
+      },
+      "route": "/places/italy/modica",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-ragusa",
       "name": "Ragusa",
       "localized_names": {

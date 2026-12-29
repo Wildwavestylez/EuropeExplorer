@@ -1,5 +1,5 @@
 {
-  "registry_version": 1829,
+  "registry_version": 1830,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97285,6 +97285,59 @@
         "Ragusa, Sicily"
       ],
       "editorial_notes": "SEO_SEQUENCE item 2494. Sicily city, globally eligible Nearest 8, seven-language page. Historic Ibla map focus 36.9261,14.7367 zoom 16. Core identity: Ragusa Superiore and Ragusa Ibla, city rebuilt in Sicilian Baroque after 1693 earthquake; UNESCO Late Baroque Towns of the Val di Noto (2002); Cathedral of San Giorgio by Rosario Gagliardi, Piazza Duomo, Palazzo Cosentini and stairways/viewpoints. Hero image Ragusa Ibla in Sicily.jpg, Nicolas Chadeville, Wikimedia Commons, CC BY-SA 4.0. Sources: official Ragusa Welcome Cathedral San Giorgio https://www.ragusawelcome.com/en/ragusawelcome/why-visit-ragusa/culture-and-unesco/ragusa-churches/the-cathedral-of-st-george ; UNESCO Val di Noto https://whc.unesco.org/en/list/1024/ ; Wikimedia Commons file https://commons.wikimedia.org/wiki/File:Ragusa_Ibla_in_Sicily.jpg."
+    },
+    {
+      "id": "it-modica",
+      "name": "Modica",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/modica",
+      "source_file": "seo-pages/places/italy/modica.js",
+      "coordinates": {
+        "lat": 36.8627,
+        "lon": 14.7604
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Modica",
+        "de": "Modica",
+        "en": "Modica",
+        "es": "Modica",
+        "fr": "Modica",
+        "it": "Modica",
+        "nl": "Modica"
+      },
+      "aliases": [
+        "Modica, Sicily",
+        "Modica, Sicilia",
+        "Modica, Ragusa",
+        "Modica, Italy",
+        "Modica chocolate",
+        "Modica Alta",
+        "Modica Bassa"
+      ],
+      "sources": [
+        "https://www.italia.it/en/sicily/modica",
+        "https://www.visitsicily.info/en/modica/",
+        "https://whc.unesco.org/en/list/1024/",
+        "https://commons.wikimedia.org/wiki/File:San_Giorgio,_Modica.JPG"
+      ],
+      "editorial_notes": "Samostatná městská destinace na jihovýchodě Sicílie, provincie Ragusa; město tvoří členité horní a dolní historické části v údolí Hyblejských vrchů. Po zemětřesení roku 1693 bylo obnovováno v pozdně barokním stylu; historické centrum je součástí UNESCO Late Baroque Towns of the Val di Noto (zápis 2002). Reprezentativní mapový bod a střed výřezu: historické centrum/Duomo di San Giorgio, 36.8627,14.7604, zoom 16. Hero fotografie: San Giorgio, Modica.JPG, Karmakolle, Wikimedia Commons, CC0 1.0; ověřený soubor zachycuje katedrálu San Giorgio. Město je známé tradiční čokoládou vyráběnou při nízké teplotě, s charakteristickou zrnitou texturou. Zdroje: Italia.it, Visit Sicily, UNESCO World Heritage Centre a Wikimedia Commons."
     }
   ],
   "version": 1751
