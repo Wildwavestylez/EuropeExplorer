@@ -1,0 +1,467 @@
+{
+  "destination_id": "mt-valletta",
+  "locales": {
+    "cs": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 116
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "it-agrigento",
+        "name": "Agrigento",
+        "route": "/places/italy/agrigento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 175
+      }
+    ],
+    "de": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 116
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "it-agrigento",
+        "name": "Agrigent",
+        "route": "/places/italy/agrigento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 175
+      }
+    ],
+    "en": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 116
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "it-agrigento",
+        "name": "Agrigento",
+        "route": "/places/italy/agrigento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 175
+      }
+    ],
+    "es": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 116
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "it-agrigento",
+        "name": "Agrigento",
+        "route": "/places/italy/agrigento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 175
+      }
+    ],
+    "fr": [
+      {
+        "id": "mt-malta",
+        "name": "Malte",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Raguse",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 116
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Syracuse",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "it-agrigento",
+        "name": "Agrigente",
+        "route": "/places/italy/agrigento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 175
+      }
+    ],
+    "it": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 116
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "it-agrigento",
+        "name": "Agrigento",
+        "route": "/places/italy/agrigento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 175
+      }
+    ],
+    "nl": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 10
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 116
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "it-agrigento",
+        "name": "Agrigento",
+        "route": "/places/italy/agrigento",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 175
+      }
+    ]
+  }
+}

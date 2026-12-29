@@ -1,5 +1,5 @@
 {
-  "registry_version": 1846,
+  "registry_version": 1847,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98152,6 +98152,64 @@
         "https://commons.wikimedia.org/wiki/File:Blue_Lagoon_(Malta)_16.jpg"
       ],
       "editorial_notes": "Archipelago overview destination cluster for Malta, not the Austrian Malta Hochalmstraße place. Malta lies south of Sicily; archipelago includes Malta, Gozo and Comino, about 316 sq km; Valletta capital and UNESCO fortified city founded after 1565 Great Siege. Prehistoric Megalithic Temples and Ħal Saflieni Hypogeum are UNESCO World Heritage sites; seven temples across Malta and Gozo. Mdina historic fortified city, Gozo rural character, Comino Blue Lagoon. Map overview coordinates 35.9,14.4 zoom 9. Hero image Blue Lagoon, Comino, Malta 16.jpg by Joseolgon, Wikimedia Commons CC BY 4.0. Sources: Malta Government, European Union, UNESCO Valletta and temples pages, Visit Malta, Wikimedia Commons."
+    },
+    {
+      "id": "mt-valletta",
+      "name": "Valletta",
+      "country_code": "MT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/malta/valletta",
+      "source_file": "seo-pages/places/malta/valletta.js",
+      "coordinates": {
+        "lat": 35.90056,
+        "lon": 14.51444
+      },
+      "parent_id": "mt-malta",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Valletta",
+        "de": "Valletta",
+        "en": "Valletta",
+        "es": "La Valeta",
+        "fr": "La Valette",
+        "it": "La Valletta",
+        "nl": "Valletta"
+      },
+      "aliases": [
+        "Valletta",
+        "La Valette",
+        "La Valletta",
+        "Il-Belt",
+        "Valetta"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Valletta%2C_Malta%27s_Grand_Harbor.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Valletta,_Malta%27s_Grand_Harbor.jpg",
+        "author": "TerryDOtt",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sources": [
+        "https://whc.unesco.org/en/list/131/",
+        "https://whc.unesco.org/document/228195#page=72",
+        "https://www.travelomalta.com/places-to-visit/valletta/",
+        "https://commons.wikimedia.org/wiki/File:Valletta,_Malta%27s_Grand_Harbor.jpg"
+      ],
+      "editorial_notes": "Malta capital city, fortified peninsula between Grand Harbour and Marsamxett Harbour. Founded after 1565 Great Siege; building began 1566, named for Grand Master Jean de la Valette. Renaissance grid plan, bastions, Upper Barrakka Gardens, Grand Master’s Palace, St John’s Co-Cathedral, Manoel Theatre. UNESCO World Heritage since 1980; 320 monuments within 55ha historic area. Coordinates UNESCO location 35.90056,14.51444, map zoom 16. Hero image Valletta and Grand Harbour by TerryDOtt, Wikimedia Commons CC BY 4.0. Sources UNESCO City of Valletta and history dossier, Travel Malta, Commons photo file."
     }
   ],
   "version": 1751

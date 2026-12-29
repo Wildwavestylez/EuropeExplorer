@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "mt-valletta",
+      "name": "Valletta",
+      "route": "/places/malta/valletta",
+      "country_code": "MT",
+      "type": "city",
+      "coordinates": {
+        "lat": 35.90056,
+        "lon": 14.51444
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Valletta",
+        "de": "Valletta",
+        "en": "Valletta",
+        "es": "La Valeta",
+        "fr": "La Valette",
+        "it": "La Valletta",
+        "nl": "Valletta"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
