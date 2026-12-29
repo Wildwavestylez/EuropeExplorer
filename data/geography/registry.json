@@ -1,5 +1,5 @@
 {
-  "registry_version": 1847,
+  "registry_version": 1848,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -98210,6 +98210,66 @@
         "https://commons.wikimedia.org/wiki/File:Valletta,_Malta%27s_Grand_Harbor.jpg"
       ],
       "editorial_notes": "Malta capital city, fortified peninsula between Grand Harbour and Marsamxett Harbour. Founded after 1565 Great Siege; building began 1566, named for Grand Master Jean de la Valette. Renaissance grid plan, bastions, Upper Barrakka Gardens, Grand Master’s Palace, St John’s Co-Cathedral, Manoel Theatre. UNESCO World Heritage since 1980; 320 monuments within 55ha historic area. Coordinates UNESCO location 35.90056,14.51444, map zoom 16. Hero image Valletta and Grand Harbour by TerryDOtt, Wikimedia Commons CC BY 4.0. Sources UNESCO City of Valletta and history dossier, Travel Malta, Commons photo file."
+    },
+    {
+      "id": "mt-st-pauls-bay",
+      "name": "St. Paul’s Bay",
+      "country_code": "MT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/malta/st-pauls-bay",
+      "source_file": "seo-pages/places/malta/st-pauls-bay.js",
+      "coordinates": {
+        "lat": 35.95105,
+        "lon": 14.40826
+      },
+      "parent_id": "mt-malta",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "St. Paul’s Bay",
+        "de": "St. Paul’s Bay",
+        "en": "St. Paul’s Bay",
+        "es": "St. Paul’s Bay",
+        "fr": "St. Paul’s Bay",
+        "it": "St. Paul’s Bay",
+        "nl": "St. Paul’s Bay"
+      },
+      "aliases": [
+        "St. Paul’s Bay",
+        "Saint Paul’s Bay",
+        "San Pawl il-Baħar",
+        "San Pawl il-Bahar",
+        "St Pauls Bay",
+        "St. Paul's Bay"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Wignacourt_Tower%2C_St_Paul%27s_Bay%2C_Malta.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Wignacourt_Tower,_St_Paul%27s_Bay,_Malta.jpg",
+        "author": "Marika Caruana",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sources": [
+        "https://sanpawlilbaharlc.gov.mt/en/homepage/geography-and-history/",
+        "https://sanpawlilbaharlc.gov.mt/en/historical-places/",
+        "https://dinlarthelwa.org/wignacourt-tower-2/",
+        "https://sanctipauli.mt/about/",
+        "https://commons.wikimedia.org/wiki/File:Wignacourt_Tower,_St_Paul%27s_Bay,_Malta.jpg"
+      ],
+      "editorial_notes": "Malta's northeast coastal locality, approx 16 km from Valletta, including historic San Pawl, Bugibba, Qawra, Xemxija and Mistra areas. St Paul shipwreck around AD 60 is tradition associated with bay and islets; archaeological heritage includes prehistoric tombs, Neolithic temples, Punic remains and Roman road/baths/apiary at Xemxija. Wignacourt Tower completed in 1610, first coastal defence tower in Malta network. Coastline promenades, beaches and coves. Map center St Paul's waterfront / bay 35.95105,14.40826 zoom 15. Hero photo Wignacourt Tower by Marika Caruana, Wikimedia Commons CC BY-SA 4.0."
     }
   ],
   "version": 1751

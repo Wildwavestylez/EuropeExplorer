@@ -1,0 +1,467 @@
+{
+  "destination_id": "mt-st-pauls-bay",
+  "locales": {
+    "cs": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-valletta",
+        "name": "Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 158
+      }
+    ],
+    "de": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-valletta",
+        "name": "Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 158
+      }
+    ],
+    "en": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-valletta",
+        "name": "Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 158
+      }
+    ],
+    "es": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-valletta",
+        "name": "La Valeta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 158
+      }
+    ],
+    "fr": [
+      {
+        "id": "mt-malta",
+        "name": "Malte",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-valletta",
+        "name": "La Valette",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Raguse",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Syracuse",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 158
+      }
+    ],
+    "it": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-valletta",
+        "name": "La Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 158
+      }
+    ],
+    "nl": [
+      {
+        "id": "mt-malta",
+        "name": "Malta",
+        "route": "/places/malta/malta",
+        "country_code": "MT",
+        "type": "destination_cluster",
+        "distance_km": 6
+      },
+      {
+        "id": "mt-valletta",
+        "name": "Valletta",
+        "route": "/places/malta/valletta",
+        "country_code": "MT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-modica",
+        "name": "Modica",
+        "route": "/places/italy/modica",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "it-ragusa",
+        "name": "Ragusa",
+        "route": "/places/italy/ragusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 112
+      },
+      {
+        "id": "it-noto",
+        "name": "Noto",
+        "route": "/places/italy/noto",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "it-gela",
+        "name": "Gela",
+        "route": "/places/italy/gela",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "it-siracusa",
+        "name": "Siracusa",
+        "route": "/places/italy/siracusa",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "it-piazza-armerina",
+        "name": "Piazza Armerina",
+        "route": "/places/italy/piazza-armerina",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 158
+      }
+    ]
+  }
+}
