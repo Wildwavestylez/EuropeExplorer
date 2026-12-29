@@ -2518,7 +2518,7 @@ První společně potvrzené destinace v pořadí výroby:
 2498. Trapani – hlavní město provincie Trapani, přístavní město na západním cípu Sicílie s historickým centrem, solnými pláněmi a blízkými ostrovy — HOTOVO
 2499. Marsala – významné město provincie Trapani, známé historickým centrem, vinařstvím Marsala, přístavem a archeologickým dědictvím — HOTOVO
 
-2500. Sardegna (Sardinie) – regionální přehled středomořského ostrova s tyrkysovým pobřežím, nuragickou civilizací, horskou krajinou, tradičními vesnicemi a přírodními rezervacemi
+2500. Sardegna (Sardinie) – regionální přehled středomořského ostrova s tyrkysovým pobřežím, nuragickou civilizací, horskou krajinou, tradičními vesnicemi a přírodními rezervacemi — HOTOVO
 2501. Cagliari – hlavní město regionu Sardegna a metropolitní oblasti Cagliari, přístavní město s historickou čtvrtí Castello, římskými památkami a plážemi
 2502. Iglesias – významné město provincie Sud Sardegna, historické centrum spojené s hornickou tradicí, kostely a krajinou jihozápadní Sardinie
 2503. Sassari – hlavní město provincie Sassari, historické město na severozápadě ostrova s katedrálou, paláci a kulturním dědictvím
