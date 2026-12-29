@@ -1,0 +1,42 @@
+{
+  "cell_id": "127-193",
+  "bounds": {
+    "minLat": 37,
+    "maxLat": 38,
+    "minLon": 13,
+    "maxLon": 14
+  },
+  "destinations": [
+    {
+      "id": "it-sciacca",
+      "name": "Sciacca",
+      "route": "/places/italy/sciacca",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 37.5089,
+        "lon": 13.0833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sciacca",
+        "de": "Sciacca",
+        "en": "Sciacca",
+        "es": "Sciacca",
+        "fr": "Sciacca",
+        "it": "Sciacca",
+        "nl": "Sciacca"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

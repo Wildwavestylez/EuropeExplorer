@@ -1,5 +1,5 @@
 {
-  "registry_version": 1821,
+  "registry_version": 1822,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -96927,6 +96927,49 @@
         "Messine"
       ],
       "editorial_notes": "SEO_SEQUENCE item 2486. Independent city destination, global scope, seven-language landing. Representative point Piazza del Duomo, 38.1938,15.554, zoom 16. Messina is Sicily’s northeastern port at the Strait, featuring Norman cathedral, 1933 astronomical clock, Orion Fountain, Annunziata dei Catalani, Regional Museum and Cristo Re viewpoint. Sources: University of Messina Travel Guide https://international.unime.it/sites/sten/files/2025-11/All.%204%20Messina%20Travel%20Guide.pdf ; https://www.unime.it/sites/default/files/2022-08/Handbook%20Incoming%20Students.pdf. Hero image: Messina Cathedral.jpg, AkakiBalanchivadze, Wikimedia Commons, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Messina_Cathedral.jpg. Image attribution/license linked on page."
+    },
+    {
+      "id": "it-sciacca",
+      "name": "Sciacca",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/sciacca",
+      "source_file": "seo-pages/places/italy/sciacca.js",
+      "coordinates": {
+        "lat": 37.5089,
+        "lon": 13.0833
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sciacca",
+        "de": "Sciacca",
+        "en": "Sciacca",
+        "es": "Sciacca",
+        "fr": "Sciacca",
+        "it": "Sciacca",
+        "nl": "Sciacca"
+      },
+      "aliases": [
+        "Sciacca",
+        "Sciacca Sicily",
+        "Sciacca Italy"
+      ],
+      "editorial_notes": "SEO_SEQUENCE item 2489. Seven-language landing page. Historic hill centre above fishing harbour on southwest Sicily; medieval streets, churches, palaces and fortifications; fishing port and market, ceramics, thermal springs and spa history. Map center 37.5089, 13.0833 zoom 16. Image needs non-blocking final Commons source/license verification. Content claims should be checked against municipality/tourism sources. Register globally and include in incremental map/Nearest 8. Registration queue file must be changed in the same commit when deliberately re-queuing an unregistered destination: deploy.yml applies pending registration only when select-tests reports pending_registration_changed=true. Workflow target list includes it-sciacca, but that list alone does not force registration. The committed page source is eligible for static SSR only after this registry insertion."
     }
   ],
   "version": 1751
