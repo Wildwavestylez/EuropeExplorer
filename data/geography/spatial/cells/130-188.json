@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-bosa",
+      "name": "Bosa",
+      "route": "/places/italy/bosa",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.2963,
+        "lon": 8.503
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bosa",
+        "de": "Bosa",
+        "en": "Bosa",
+        "es": "Bosa",
+        "fr": "Bosa",
+        "it": "Bosa",
+        "nl": "Bosa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-sassari",
       "name": "Sassari",
       "route": "/places/italy/sassari",

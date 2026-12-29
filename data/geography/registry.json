@@ -1,5 +1,5 @@
 {
-  "registry_version": 1842,
+  "registry_version": 1843,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97936,6 +97936,58 @@
         "https://commons.wikimedia.org/wiki/File:14_749_Oristano,_Torre_San_Cristoforo.jpg"
       ],
       "editorial_notes": "Samostatná městská SEO destinace na západě Sardinie, historické centrum středověkého Giudicato d’Arborea. Reprezentativní bod Piazza Roma/Torre di Mariano II 39.9030,8.5910 zoom 16. Hlavní místa: Torre di Mariano II (1290), katedrála Santa Maria Assunta, Piazza Eleonora s památníkem Eleonory d’Arborea, Antiquarium Arborense, tradiční Sa Sartiglia; blízká krajina Sinis zahrnuje laguny, plameňáky, křemenné pláže a archeologické Tharros, samostatné cíle mimo město. Faktické údaje ověřeny v Comune di Oristano, Oristano Turismo a SardegnaCultura. Hero photo: Torre di San Cristoforo, Falk2, Wikimedia Commons, CC BY-SA 4.0. Map deep link centered on Piazza Roma and historic center."
+    },
+    {
+      "id": "it-bosa",
+      "name": "Bosa",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/bosa",
+      "source_file": "seo-pages/places/italy/bosa.js",
+      "coordinates": {
+        "lat": 40.2963,
+        "lon": 8.503
+      },
+      "parent_id": "it-sardegna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bosa",
+        "de": "Bosa",
+        "en": "Bosa",
+        "es": "Bosa",
+        "fr": "Bosa",
+        "it": "Bosa",
+        "nl": "Bosa"
+      },
+      "aliases": [
+        "Bosa",
+        "Bosa, Sardinia",
+        "Bosa, Sardegna",
+        "Bosa, Italy",
+        "Bosa, Italia"
+      ],
+      "sources": [
+        "https://comune.bosa.or.it/luogo/la-citta/",
+        "https://www.sardegnacultura.it/index.php/en/articles/bosa-castello-di-serravalle",
+        "https://idese.cultura.gov.it/en/place/castello-dei-malaspina-or-serravalle/",
+        "https://www.italia.it/en/sardinia/bosa",
+        "https://commons.wikimedia.org/wiki/File:14_662_Bosa,_Temo,_Castello_Malaspina.jpg"
+      ],
+      "editorial_notes": "Samostatná městská SEO destinace v historické Planargii na západě Sardinie. Reprezentativní mapový bod u Ponte Vecchio a historického centra, 40.2963, 8.5030, zoom 16. Hlavní místa: Castello Malaspina/Serravalle, Sa Costa, Temo a Ponte Vecchio, Corso Vittorio Emanuele, katedrála Neposkvrněného početí, staré koželužny Sas Conzas; v okolí Bosa Marina a západní pobřežní zátoky. Město a řeka ověřeny Comune di Bosa; hrad a kaple ověřeny SardegnaCultura a IDese. Hero photo: 14 662 Bosa, Temo, Castello Malaspina, Falk2, Wikimedia Commons, CC BY-SA 4.0. Map deep link centered on old town/riverfront."
     }
   ],
   "version": 1751
