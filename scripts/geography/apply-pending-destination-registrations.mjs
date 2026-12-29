@@ -16,7 +16,7 @@ const writeJson=(file,value)=>fs.writeFileSync(path.join(ROOT,file),JSON.stringi
 const rules=readJson('data/geography/rules.json')
 
 async function addOne(id){
- const pendingFile='it-'+id.replace(/^it-/,'')+'.json'
+ const pendingFile='it-'+id+'.json
  const full=path.join(PENDING,pendingFile)
  const registry=readJson(REGISTRY)
  const existing=registry.destinations.find(destination=>destination.id===id)
