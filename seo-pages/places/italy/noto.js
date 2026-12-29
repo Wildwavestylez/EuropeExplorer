@@ -6,6 +6,7 @@ const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Noto%2
 const LANGS = {
   "cs": {
     "locale": "cs_IT",
+    "eyebrow": "ITÁLIE · SICÍLIE",
     "title": "Noto – sicilské baroko, UNESCO a zlaté kamenné paláce | Europe Explorer",
     "description": "Objevte Noto na jihovýchodě Sicílie: katedrálu sv. Mikuláše, Palazzo Ducezio, Corso Vittorio Emanuele a barokní město UNESCO.",
     "kicker": "Noto – město, kde sicilské baroko září ve zlatém kameni",
@@ -23,6 +24,7 @@ const LANGS = {
   },
   "de": {
     "locale": "de_IT",
+    "eyebrow": "ITALIEN · SIZILIEN",
     "title": "Noto – sizilianischer Barock, UNESCO und goldene Palastfassaden | Europe Explorer",
     "description": "Entdecken Sie Noto im Südosten Siziliens: die Kathedrale San Nicolò, Palazzo Ducezio, Corso Vittorio Emanuele und die UNESCO-Barockstadt.",
     "kicker": "Noto – wo sizilianischer Barock im goldenen Stein leuchtet",
@@ -40,6 +42,7 @@ const LANGS = {
   },
   "en": {
     "locale": "en_IT",
+    "eyebrow": "ITALY · SICILY",
     "title": "Noto – Sicilian Baroque, UNESCO heritage and golden stone palaces | Europe Explorer",
     "description": "Explore Noto in southeastern Sicily: the Cathedral of San Nicolò, Palazzo Ducezio, Corso Vittorio Emanuele and its UNESCO-listed Baroque centre.",
     "kicker": "Noto – where Sicilian Baroque glows in golden stone",
@@ -57,6 +60,7 @@ const LANGS = {
   },
   "es": {
     "locale": "es_IT",
+    "eyebrow": "ITALIA · SICILIA",
     "title": "Noto – barroco siciliano, UNESCO y palacios de piedra dorada | Europe Explorer",
     "description": "Descubre Noto, en el sureste de Sicilia: la catedral de San Nicolò, Palazzo Ducezio, Corso Vittorio Emanuele y su centro barroco UNESCO.",
     "kicker": "Noto – donde el barroco siciliano brilla en piedra dorada",
@@ -74,6 +78,7 @@ const LANGS = {
   },
   "fr": {
     "locale": "fr_IT",
+    "eyebrow": "ITALIE · SICILE",
     "title": "Noto – baroque sicilien, UNESCO et palais de pierre dorée | Europe Explorer",
     "description": "Découvrez Noto dans le sud-est de la Sicile : cathédrale San Nicolò, Palazzo Ducezio, Corso Vittorio Emanuele et centre baroque classé à l’UNESCO.",
     "kicker": "Noto – le baroque sicilien illuminé par la pierre dorée",
@@ -91,6 +96,7 @@ const LANGS = {
   },
   "it": {
     "locale": "it_IT",
+    "eyebrow": "ITALIA · SICILIA",
     "title": "Noto – barocco siciliano, UNESCO e palazzi di pietra dorata | Europe Explorer",
     "description": "Scopri Noto nel sud-est della Sicilia: la Cattedrale di San Nicolò, Palazzo Ducezio, Corso Vittorio Emanuele e il centro barocco UNESCO.",
     "kicker": "Noto – dove il barocco siciliano risplende nella pietra dorata",
@@ -108,6 +114,7 @@ const LANGS = {
   },
   "nl": {
     "locale": "nl_IT",
+    "eyebrow": "ITALIË · SICILIË",
     "title": "Noto – Siciliaanse barok, UNESCO en gouden stenen paleizen | Europe Explorer",
     "description": "Ontdek Noto in zuidoostelijk Sicilië: de kathedraal van San Nicolò, Palazzo Ducezio, Corso Vittorio Emanuele en het UNESCO-barokke centrum.",
     "kicker": "Noto – waar Siciliaanse barok schittert in gouden steen",
