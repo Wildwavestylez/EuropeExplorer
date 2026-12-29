@@ -1,5 +1,5 @@
 {
-  "registry_version": 1823,
+  "registry_version": 1825,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97015,6 +97015,95 @@
         "Agrigento Italy"
       ],
       "editorial_notes": "SEO_SEQUENCE item 2488. Independent city destination in Sicily, global discovery scope, seven-language landing page. Center at historic city/Valley of the Temples access area, 37.2922, 13.5881, zoom 16. Ancient Akragas, founded as a Greek colony in the 6th century BC; Valley of the Temples archaeological park and UNESCO World Heritage since 1997; Temple of Concordia, old hill town and southern coast; nearby Scala dei Turchi. Main photo: Temple of Concordia, Wikimedia Commons, Sailko, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Temple_of_Concordia_Agrigento.jpg. Editorial research sources: UNESCO World Heritage listing for Archaeological Area of Agrigento; Parco Archeologico e Paesaggistico della Valle dei Templi official site; Italia.it Agrigento guide."
+    },
+    {
+      "id": "it-caltanissetta",
+      "name": "Caltanissetta",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/caltanissetta",
+      "source_file": "seo-pages/places/italy/caltanissetta.js",
+      "coordinates": {
+        "lat": 37.49,
+        "lon": 14.062
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Caltanissetta",
+        "de": "Caltanissetta",
+        "en": "Caltanissetta",
+        "es": "Caltanissetta",
+        "fr": "Caltanissetta",
+        "it": "Caltanissetta",
+        "nl": "Caltanissetta"
+      },
+      "aliases": [
+        "Caltanissetta",
+        "Caltanissetta Sicily",
+        "Caltanissetta Italy",
+        "Nissa"
+      ],
+      "editorial_notes": "SEO_SEQUENCE item 2490. Independent city destination in central Sicily, global discovery scope, seven-language landing page. Coordinates 37.4900,14.0620, zoom 16, historic centre/Piazza Garibaldi. Key identity: Santa Maria la Nova Cathedral and Borremans frescoes, Fontana del Tritone, medieval Pietrarossa Castle ruins, Palazzo Moncada and civic museum, sulphur mining heritage. Main photo: Caltanissetta Cathedral Santa Maria la Nova.jpg, Insider93, Wikimedia Commons, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Caltanissetta_Cathedral_Santa_Maria_la_Nova.jpg. Sources: Visit Sicily official destination guide https://www.visitsicily.info/en/localita/caltanissetta/; Wikimedia Commons file page for cathedral image; Caltanissetta city historic and cultural landmarks."
+    },
+    {
+      "id": "it-taormina",
+      "name": "Taormina",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/taormina",
+      "source_file": "seo-pages/places/italy/taormina.js",
+      "coordinates": {
+        "lat": 37.8525,
+        "lon": 15.2922
+      },
+      "parent_id": "it-sicilia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Taormina",
+        "de": "Taormina",
+        "en": "Taormina",
+        "es": "Taormina",
+        "fr": "Taormine",
+        "it": "Taormina",
+        "nl": "Taormina"
+      },
+      "aliases": [
+        "Taormina",
+        "Taormina Sicily",
+        "Taormina Italy",
+        "Tauromenion",
+        "Tauromenium"
+      ],
+      "editorial_notes": "SEO_SEQUENCE item 2487. Independent city destination, global scope, seven-language landing page. Representative point at the Ancient Theatre, 37.8525,15.2922, zoom 17. Taormina is a hill town on Sicily's eastern coast known for its third-century BC Ancient Theatre later remodelled by Romans, Corso Umberto, Piazza IX Aprile, Villa Comunale and protected Isola Bella; panoramas include the Ionian Sea, Giardini Naxos and Mount Etna. Sources: Italia.it Taormina guide https://www.italia.it/en/sicily/taormina/guide-history-facts ; Visit Sicily https://www.visitsicily.co/en/listing/taormina-2/ ; ASM Taormina https://www.asmtaormina.com/en/taormina-and-surroundings/ ; Taormina municipality 2024 plan https://l190.comune.taormina.me.it/L190/sezione/download/277927?activePage=&idSezione=17254&search=&sort=#page=7 . Hero photo: Taormina - the greek theater, with mount Etna in the background.jpg, author Nicolas Chadeville, Wikimedia Commons CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Taormina_-_the_greek_theater,_with_mount_Etna_in_the_background.jpg and https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ],
   "version": 1751

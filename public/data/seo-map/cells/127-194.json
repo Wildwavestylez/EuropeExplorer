@@ -6,5 +6,35 @@
     "minLon": 14,
     "maxLon": 15
   },
-  "destinations": []
+  "destinations": [
+    {
+      "id": "it-caltanissetta",
+      "name": "Caltanissetta",
+      "localized_names": {
+        "cs": "Caltanissetta",
+        "de": "Caltanissetta",
+        "en": "Caltanissetta",
+        "es": "Caltanissetta",
+        "fr": "Caltanissetta",
+        "it": "Caltanissetta",
+        "nl": "Caltanissetta"
+      },
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 37.49,
+        "lon": 14.062
+      },
+      "route": "/places/italy/caltanissetta",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
 }
