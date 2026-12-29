@@ -815,6 +815,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'italy/enna.js', slug: '/places/italy/enna', name: 'Enna', lat: '37.5659', lon: '14.2794', mapLat: '37.5659', mapLon: '14.2794', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
   { file: 'italy/siracusa.js', slug: '/places/italy/siracusa', name: 'Siracusa', lat: '37.0606', lon: '15.2939', mapLat: '37.0606', mapLon: '15.2939', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 
+  { file: 'italy/noto.js', slug: '/places/italy/noto', name: 'Noto', lat: '36.8905', lon: '15.0713', mapLat: '36.8905', mapLon: '15.0713', entityType: 'City', storyMinLength: 700, storyMaxLength: 1000 },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
