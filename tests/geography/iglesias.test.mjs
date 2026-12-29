@@ -28,7 +28,7 @@ test('Iglesias satisfies shared destination-page contract in all seven locales',
     assert.ok(story.length >= 700 && story.length <= 1000, locale + ' editorial story length: ' + story.length)
     assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, locale + ' single H1')
     assert.ok(html.includes('Cattedrale_Iglesias.jpg') && html.includes('Alex10') && html.includes('CC BY-SA 3.0'), locale + ' verified Santa Chiara photo attribution')
-    assert.ok(html.includes('Santa Chiara') && html.includes('Castello Salvaterra') && html.includes('mining'), locale + ' destination-specific content')
+    assert.ok(html.includes('Santa Chiara') && html.includes('Castello Salvaterra') && html.includes('Villa di Chiesa'), locale + ' destination-specific content')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' Nearest 8 discovery')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' exactly eight Nearest 8 cards')
     assert.ok(!story.includes('Marsala') && !story.includes('Palermo') && !story.includes('Sardegna is an island'), locale + ' no copied city editorial story')
