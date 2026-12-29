@@ -46,7 +46,7 @@ const LANGS = {
   },
   "de": {
     "locale": "de_SI",
-    "name": "Koroška-Region",
+    "name": "Koroška",
     "title": "Koroška – Slowenische Kärntner Berge, Täler, Wälder und Alpenlandschaft | Europe Explorer",
     "description": "Entdecken Sie Koroška im Norden Sloweniens: Bergwälder, die Täler von Drau und Meža, historische Orte, Industriegeschichte und Wege unter den Karawanken.",
     "kicker": "Slowenisches Kärnten zwischen Alpenkämmen, Wäldern und Tälern",
@@ -81,7 +81,7 @@ const LANGS = {
   },
   "en": {
     "locale": "en_SI",
-    "name": "Koroška Region",
+    "name": "Koroška",
     "title": "Koroška – Slovenian Carinthia, mountain valleys, forests and Alpine scenery | Europe Explorer",
     "description": "Explore Koroška in northern Slovenia: mountain forests, the Drava and Meža valleys, historic towns, industrial heritage and trails beneath the Karawanks.",
     "kicker": "Slovenian Carinthia among Alpine ridges, forests and valleys",
@@ -116,7 +116,7 @@ const LANGS = {
   },
   "es": {
     "locale": "es_SI",
-    "name": "Región de Koroška",
+    "name": "Koroška",
     "title": "Koroška – la Carintia eslovena, valles montañosos, bosques y paisaje alpino | Europe Explorer",
     "description": "Descubre Koroška, en el norte de Eslovenia: bosques de montaña, los valles del Drava y el Meža, ciudades históricas, tradición industrial y rutas bajo los Karavancos.",
     "kicker": "La Carintia eslovena entre crestas alpinas, bosques y valles",
@@ -151,7 +151,7 @@ const LANGS = {
   },
   "fr": {
     "locale": "fr_SI",
-    "name": "Région de Koroška",
+    "name": "Koroška",
     "title": "Koroška – la Carinthie slovène, vallées de montagne, forêts et paysages alpins | Europe Explorer",
     "description": "Découvrez Koroška, au nord de la Slovénie : forêts de montagne, vallées de la Drava et de la Meža, villes historiques, héritage industriel et sentiers sous les Karavanke.",
     "kicker": "La Carinthie slovène entre crêtes alpines, forêts et vallées",
@@ -186,7 +186,7 @@ const LANGS = {
   },
   "it": {
     "locale": "it_SI",
-    "name": "Regione Koroška",
+    "name": "Koroška",
     "title": "Koroška – la Carinzia slovena, valli montane, foreste e paesaggi alpini | Europe Explorer",
     "description": "Scopri Koroška, nel nord della Slovenia: foreste di montagna, valli della Drava e della Meža, città storiche, tradizione industriale e sentieri sotto le Caravanche.",
     "kicker": "La Carinzia slovena tra creste alpine, foreste e vallate",
@@ -221,7 +221,7 @@ const LANGS = {
   },
   "nl": {
     "locale": "nl_SI",
-    "name": "Koroška-regio",
+    "name": "Koroška",
     "title": "Koroška – Sloveens Karinthië, bergdalen, bossen en alpien landschap | Europe Explorer",
     "description": "Ontdek Koroška in het noorden van Slovenië: bergbossen, de Drava- en Meža-valleien, historische plaatsen, industrieel erfgoed en wandelroutes onder de Karawanken.",
     "kicker": "Sloveens Karinthië tussen Alpenruggen, bossen en valleien",
