@@ -303,3 +303,5 @@ export async function onRequestGet({ params }) {
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/slovenia">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800', 'x-content-type-options': 'nosniff' } })
 }
+
+// Incremental destination-registration refresh: this regional overview consumes the live destination registry and must be rerendered when Ravne na Koroškem is added.
