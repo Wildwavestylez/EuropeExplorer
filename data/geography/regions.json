@@ -1,7 +1,7 @@
 {
-  "registry_version": 989,
+  "registry_version": 990,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "supported_languages": [
     "cs",
     "de",
@@ -4674,6 +4674,66 @@
       "indexing_status": "unknown",
       "route": "/places/italy/abruzzo",
       "source_file": "seo-pages/places/italy/abruzzo.js"
+    },
+    {
+      "id": "it-sicilia",
+      "name": "Sicilia",
+      "country_codes": [
+        "IT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "it-palermo",
+        "it-cefalu",
+        "it-catania",
+        "it-acireale"
+      ],
+      "child_region_ids": [],
+      "parent_region_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sicílie",
+        "de": "Sizilien",
+        "en": "Sicily",
+        "es": "Sicilia",
+        "fr": "Sicile",
+        "it": "Sicilia",
+        "nl": "Sicilië"
+      },
+      "aliases": [
+        "Sicilia",
+        "Sicily",
+        "Sicile",
+        "Sizilien",
+        "Sicilia region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "IT"
+        ],
+        "bbox": [
+          12.4,
+          35.5,
+          15.7,
+          38.8
+        ]
+      },
+      "editorial_notes": "Seven-language administrative regional overview of Sicily, the largest Mediterranean island. Includes Mount Etna, Greek and Roman heritage, Palermo’s Arab-Norman monuments, Cefalù, Catania, Val di Noto Baroque towns, coastal reserves and the Aeolian, Egadi and Pelagie islands. Region page and map overview, not a city. Region parent is explicitly null because Italy has no parent region record in regions.json; Sicilian city destinations use parent_id it-sicilia.",
+      "created_from": "SEO_SEQUENCE item 2481; seven-language regional landing page; Sicilia parent region for destination entries",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/sicilia",
+      "source_file": "seo-pages/places/italy/sicilia.js"
     }
   ]
 }
