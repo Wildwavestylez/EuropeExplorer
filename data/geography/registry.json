@@ -1,5 +1,5 @@
 {
-  "registry_version": 1839,
+  "registry_version": 1840,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-29",
   "supported_languages": [
@@ -97788,6 +97788,51 @@
         "https://www.comune.alghero.ss.it/"
       ],
       "editorial_notes": "Historic coastal city in northwestern Sardinia with strong Catalan and Aragonese heritage. Sea-facing medieval walls and towers, historic centre with Santa Maria Cathedral, harbour and Torre di Sulis; Algherese is a local Catalan variety still spoken. Nearby Capo Caccia cliffs and Grotta di Nettuno, accessible by boat or Escala del Cabirol. Map centre old town/harbour 40.5579,8.3197 zoom 16. Seven-language page based on Plzeň structural reference and destination discovery."
+    },
+    {
+      "id": "it-nuoro",
+      "name": "Nuoro",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/nuoro",
+      "source_file": "seo-pages/places/italy/nuoro.js",
+      "coordinates": {
+        "lat": 40.321,
+        "lon": 9.33
+      },
+      "parent_id": "it-sardegna",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nuoro",
+        "de": "Nuoro",
+        "en": "Nuoro",
+        "es": "Nuoro",
+        "fr": "Nuoro",
+        "it": "Nuoro",
+        "nl": "Nuoro"
+      },
+      "aliases": [
+        "Nuoro",
+        "Nuoro, Sardinia",
+        "Nuoro, Sardegna",
+        "Nuoro, Italy",
+        "Nuoro, Italia"
+      ],
+      "editorial_notes": "Samostatná městská SEO destinace v srdci Barbagie, provincie Nuoro, vnitrozemská Sardinie. Reprezentativní bod historického centra 40.3210,9.3300 zoom 16. Hlavní kulturní prvky: staré čtvrti Sèuna a Santu Predu, Casa Museo Grazia Deledda (Nobelova cena za literaturu 1926), Piazza Sebastiano Satta s instalací Costantina Nivoly, neoklasicistní katedrála Santa Maria della Neve z 19. století, Museo del Costume a Monte Ortobene s vyhlídkami a sochou Redentore. Historický a kulturní kontext ověřen v Distretto Culturale del Nuorese, Italia.it, VisitNuoro a Regione Sardegna. Hero fotografie panoramatu Nuoro z Monte Ortobene: Veduta della città di Nuoro, Paola Asproni, Wikimedia Commons, CC BY-SA 4.0. Zdroj: https://www.distrettoculturaledelnuorese.it/en/experience-nuorese/what-see/village/Nuoro/ ; https://www.italia.it/en/sardinia/nuoro ; https://www.visitnuoro.com/cosa-vedere-itinerari/nuoro/ ; https://commons.wikimedia.org/wiki/File:Veduta_della_citt%C3%A0_di_Nuoro.jpg"
     }
   ],
   "version": 1751

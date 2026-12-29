@@ -1,0 +1,42 @@
+{
+  "cell_id": "130-189",
+  "bounds": {
+    "minLat": 40,
+    "maxLat": 41,
+    "minLon": 9,
+    "maxLon": 10
+  },
+  "destinations": [
+    {
+      "id": "it-nuoro",
+      "name": "Nuoro",
+      "route": "/places/italy/nuoro",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 40.321,
+        "lon": 9.33
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nuoro",
+        "de": "Nuoro",
+        "en": "Nuoro",
+        "es": "Nuoro",
+        "fr": "Nuoro",
+        "it": "Nuoro",
+        "nl": "Nuoro"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
