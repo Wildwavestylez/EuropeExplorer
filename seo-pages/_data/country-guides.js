@@ -924,5 +924,324 @@ export const COUNTRY_GUIDES = {
         "tag": "LANDENGIDS DUITSLAND"
       }
      }
+  },
+  slovenia: {
+  "code": "SI",
+  "slug": "/places/slovenia",
+  "schemaName": "Slovenia",
+  "alternateNames": [
+    "Republic of Slovenia",
+    "Slovenija"
+  ],
+  "center": {
+    "lat": 46.05,
+    "lon": 14.5,
+    "zoom": 7
+  },
+  "regions": [
+    {
+      "names": {
+        "cs": "Alpské Slovinsko",
+        "de": "Alpines Slowenien",
+        "en": "Alpine Slovenia",
+        "es": "Eslovenia alpina",
+        "fr": "Slovénie alpine",
+        "it": "Slovenia alpina",
+        "nl": "Alpisch Slovenië"
+      },
+      "descriptions": {
+        "cs": "Julské Alpy, Triglav, Bled, Bohinj a údolí Soči.",
+        "de": "Julische Alpen, Triglav, Bled, Bohinj und das Soča-Tal.",
+        "en": "The Julian Alps, Triglav, Bled, Bohinj and the Soča Valley.",
+        "es": "Alpes Julianos, Triglav, Bled, Bohinj y el valle del Soča.",
+        "fr": "Alpes juliennes, Triglav, Bled, Bohinj et vallée de la Soča.",
+        "it": "Alpi Giulie, Triglav, Bled, Bohinj e valle della Soča.",
+        "nl": "Julische Alpen, Triglav, Bled, Bohinj en de Soča-vallei."
+      }
+    },
+    {
+      "names": {
+        "cs": "Ljubljana a střední Slovinsko",
+        "de": "Ljubljana und Zentralslowenien",
+        "en": "Ljubljana and Central Slovenia",
+        "es": "Liubliana y Eslovenia central",
+        "fr": "Ljubljana et Slovénie centrale",
+        "it": "Lubiana e Slovenia centrale",
+        "nl": "Ljubljana en Centraal-Slovenië"
+      },
+      "descriptions": {
+        "cs": "Hlavní město, řeka Ljubljanica, architektura a zelené zázemí.",
+        "de": "Hauptstadt, Ljubljanica, Architektur und grünes Umland.",
+        "en": "The capital, Ljubljanica River, architecture and green hinterland.",
+        "es": "La capital, el río Ljubljanica, arquitectura y entorno verde.",
+        "fr": "La capitale, la Ljubljanica, l’architecture et un arrière-pays verdoyant.",
+        "it": "La capitale, il fiume Ljubljanica, architettura e dintorni verdi.",
+        "nl": "De hoofdstad, Ljubljanica, architectuur en groene omgeving."
+      }
+    },
+    {
+      "names": {
+        "cs": "Středomořské a krasové Slovinsko",
+        "de": "Mediterranes und Karst-Slowenien",
+        "en": "Mediterranean and Karst Slovenia",
+        "es": "Eslovenia mediterránea y kárstica",
+        "fr": "Slovénie méditerranéenne et karstique",
+        "it": "Slovenia mediterranea e carsica",
+        "nl": "Mediterraan en Karst-Slovenië"
+      },
+      "descriptions": {
+        "cs": "Jeskyně, krasová plošina, vinice, Piran a Jadran.",
+        "de": "Höhlen, Karstplateau, Weinberge, Piran und die Adria.",
+        "en": "Caves, karst plateau, vineyards, Piran and the Adriatic.",
+        "es": "Cuevas, meseta kárstica, viñedos, Piran y el Adriático.",
+        "fr": "Grottes, plateau karstique, vignobles, Piran et Adriatique.",
+        "it": "Grotte, altopiano carsico, vigneti, Pirano e Adriatico.",
+        "nl": "Grotten, karstplateau, wijngaarden, Piran en Adriatische Zee."
+      }
+    },
+    {
+      "names": {
+        "cs": "Východní Slovinsko",
+        "de": "Ostslowenien",
+        "en": "Eastern Slovenia",
+        "es": "Eslovenia oriental",
+        "fr": "Slovénie orientale",
+        "it": "Slovenia orientale",
+        "nl": "Oost-Slovenië"
+      },
+      "descriptions": {
+        "cs": "Maribor, Pohorje, vinice, termální lázně a panonské roviny.",
+        "de": "Maribor, Pohorje, Weinberge, Thermalbäder und pannonische Ebenen.",
+        "en": "Maribor, Pohorje, vineyards, thermal spas and Pannonian plains.",
+        "es": "Maribor, Pohorje, viñedos, balnearios termales y llanuras panónicas.",
+        "fr": "Maribor, Pohorje, vignobles, thermes et plaines pannoniennes.",
+        "it": "Maribor, Pohorje, vigneti, terme e pianure pannoniche.",
+        "nl": "Maribor, Pohorje, wijngaarden, thermale baden en Pannonische vlaktes."
+      }
+    }
+  ],
+  "places": [
+    {
+      "names": {
+        "cs": "Ljubljana",
+        "de": "Ljubljana",
+        "en": "Ljubljana",
+        "es": "Liubliana",
+        "fr": "Ljubljana",
+        "it": "Lubiana",
+        "nl": "Ljubljana"
+      },
+      "descriptions": {
+        "cs": "Zelené hlavní město s hradem, řekou a architekturou Jože Plečnika.",
+        "de": "Grüne Hauptstadt mit Burg, Flussufer und Architektur von Jože Plečnik.",
+        "en": "A green capital with a castle, riverside and Jože Plečnik’s architecture.",
+        "es": "Capital verde con castillo, ribera y arquitectura de Jože Plečnik.",
+        "fr": "Capitale verte avec château, quais et architecture de Jože Plečnik.",
+        "it": "Capitale verde con castello, lungofiume e architettura di Jože Plečnik.",
+        "nl": "Groene hoofdstad met kasteel, rivieroevers en architectuur van Jože Plečnik."
+      }
+    },
+    {
+      "names": {
+        "cs": "Bled a Bohinj",
+        "de": "Bled und Bohinj",
+        "en": "Bled and Bohinj",
+        "es": "Bled y Bohinj",
+        "fr": "Bled et Bohinj",
+        "it": "Bled e Bohinj",
+        "nl": "Bled en Bohinj"
+      },
+      "descriptions": {
+        "cs": "Alpská jezera, ostrovní kostel, hrad a horské údolí.",
+        "de": "Alpenseen, Inselkirche, Burg und Bergtal.",
+        "en": "Alpine lakes, an island church, a castle and mountain valley.",
+        "es": "Lagos alpinos, iglesia en una isla, castillo y valle montañoso.",
+        "fr": "Lacs alpins, église insulaire, château et vallée de montagne.",
+        "it": "Laghi alpini, chiesa sull’isola, castello e valle montana.",
+        "nl": "Alpenmeren, eilandkerk, kasteel en bergdal."
+      }
+    },
+    {
+      "names": {
+        "cs": "Postojnská a Škocjanské jeskyně",
+        "de": "Höhlen von Postojna und Škocjan",
+        "en": "Postojna and Škocjan Caves",
+        "es": "Cuevas de Postojna y Škocjan",
+        "fr": "Grottes de Postojna et Škocjan",
+        "it": "Grotte di Postumia e Škocjan",
+        "nl": "Grotten van Postojna en Škocjan"
+      },
+      "descriptions": {
+        "cs": "Podzemní krasové sály a soutěska zapsaná na seznamu UNESCO.",
+        "de": "Karsthöhlen und eine UNESCO-gelistete unterirdische Schlucht.",
+        "en": "Karst caverns and an underground canyon recognised by UNESCO.",
+        "es": "Cavernas kársticas y un cañón subterráneo reconocido por la UNESCO.",
+        "fr": "Cavernes karstiques et canyon souterrain reconnu par l’UNESCO.",
+        "it": "Caverne carsiche e canyon sotterraneo riconosciuto dall’UNESCO.",
+        "nl": "Karstgrotten en een ondergrondse kloof op de UNESCO-lijst."
+      }
+    },
+    {
+      "names": {
+        "cs": "Piran a slovinské pobřeží",
+        "de": "Piran und die slowenische Küste",
+        "en": "Piran and the Slovenian coast",
+        "es": "Piran y la costa eslovena",
+        "fr": "Piran et la côte slovène",
+        "it": "Pirano e la costa slovena",
+        "nl": "Piran en de Sloveense kust"
+      },
+      "descriptions": {
+        "cs": "Benátské uličky, náměstí u moře a krátké pobřeží Jadranu.",
+        "de": "Venezianische Gassen, ein Platz am Meer und die kurze Adriaküste.",
+        "en": "Venetian lanes, a seafront square and the short Adriatic coast.",
+        "es": "Calles venecianas, plaza junto al mar y la breve costa adriática.",
+        "fr": "Ruelles vénitiennes, place en bord de mer et courte côte adriatique.",
+        "it": "Vicoli veneziani, piazza sul mare e breve costa adriatica.",
+        "nl": "Venetiaanse straatjes, plein aan zee en de korte Adriatische kust."
+      }
+    },
+    {
+      "names": {
+        "cs": "Maribor a východní vinařská krajina",
+        "de": "Maribor und das östliche Weinland",
+        "en": "Maribor and the eastern wine country",
+        "es": "Maribor y la región vinícola oriental",
+        "fr": "Maribor et les vignobles de l’est",
+        "it": "Maribor e la regione vinicola orientale",
+        "nl": "Maribor en het oostelijke wijngebied"
+      },
+      "descriptions": {
+        "cs": "Město na Drávě, historické centrum a kopce s vinicemi.",
+        "de": "Stadt an der Drau, historische Altstadt und Weinberge in den Hügeln.",
+        "en": "A city on the Drava, historic centre and vineyard hills.",
+        "es": "Ciudad junto al Drava, centro histórico y colinas de viñedos.",
+        "fr": "Ville sur la Drave, centre historique et collines viticoles.",
+        "it": "Città sulla Drava, centro storico e colline vitate.",
+        "nl": "Stad aan de Drava, historische kern en heuvels met wijngaarden."
+      }
+    }
+  ],
+  "locales": {
+    "cs": {
+      "locale": "cs_SI",
+      "name": "Slovinsko",
+      "breadcrumb": "Slovinsko",
+      "title": "Slovinsko – Alpy, krasové jeskyně, jezera a Jadran | Europe Explorer",
+      "description": "Objevte Slovinsko: Julské Alpy, Triglav, jezera Bled a Bohinj, krasové jeskyně, historická města i krátké pobřeží Jadranu.",
+      "kicker": "ZELENÁ KRAJINA NA KŘIŽOVATCE ALP, KRASU A JADRANU",
+      "hook": "Slovinsko je malá země, v níž se během krátké cesty střídají čtyři výrazné světy: alpské hory, krasové podzemí, středomořské pobřeží a nížiny na východě. Nad severozápadem se zvedají Julské Alpy s Triglavem, nejvyšší horou země a symbolem Slovinska. Jezera Bled a Bohinj, údolí řeky Soči a lesy Triglavského národního parku ukazují horskou tvář krajiny. Pod povrchem čeká rozsáhlý kras, známý Postojnskou jeskyní a soutěskou Škocjanských jeskyní zapsaných na seznamu UNESCO. Ljubljana spojuje městský život s řekou a architekturou Jože Plečnika, zatímco Piran a další pobřežní města připomínají benátské vlivy. Na východě se krajina otevírá do vinic, termálních lázní a zemědělských rovin.",
+      "support": "Mapa Europe Exploreru pomáhá objevovat slovinská města, alpská jezera, hrady, jeskyně i pobřeží Jadranu.",
+      "cta": "Prozkoumat Slovinsko na mapě",
+      "regionHeading": "Čtyři krajinné světy Slovinska",
+      "regionIntro": "Slovinsko se dá poznávat přes čtyři přirozené krajinné oblasti, které se v malé zemi rychle střídají. Nejde o administrativní regiony, ale o orientační geografické celky.",
+      "placesHeading": "Města a místa, kde začít",
+      "placesIntro": "Výběr představuje známá města a přírodní cíle. Karty bez vlastní landing page Europe Exploreru slouží jako informační tipy, nikoli jako odkazy.",
+      "back": "Zpět na Europe Explorer",
+      "tag": "PRŮVODCE SLOVINSKEM"
+    },
+    "de": {
+      "locale": "de_SI",
+      "name": "Slowenien",
+      "breadcrumb": "Slowenien",
+      "title": "Slowenien – Alpen, Karsthöhlen, Seen und Adria | Europe Explorer",
+      "description": "Entdecken Sie Slowenien: Julische Alpen, Triglav, die Seen Bled und Bohinj, Karsthöhlen, historische Städte und die kurze Adriaküste.",
+      "kicker": "GRÜNES LAND AM KREUZWEG VON ALPEN, KARST UND ADRIA",
+      "hook": "Slowenien ist ein kleines Land, in dem sich auf kurzer Reise vier unterschiedliche Landschaftswelten begegnen: alpine Berge, unterirdischer Karst, mediterrane Küste und östliche Ebenen. Im Nordwesten erheben sich die Julischen Alpen mit dem Triglav, dem höchsten Berg und Nationalsymbol Sloweniens. Die Seen Bled und Bohinj, das Soča-Tal und die Wälder des Triglav-Nationalparks zeigen die alpine Seite des Landes. Unter der Oberfläche liegt eine ausgedehnte Karstlandschaft, bekannt durch die Höhle von Postojna und die zum UNESCO-Welterbe gehörenden Škocjan-Höhlen. Ljubljana verbindet städtisches Leben mit Flussufer und der Architektur von Jože Plečnik, während Piran und andere Küstenorte venezianische Einflüsse erkennen lassen. Im Osten öffnen sich Weinberge, Thermalbäder und landwirtschaftlich geprägte Ebenen.",
+      "support": "Die Europe-Explorer-Karte hilft, slowenische Städte, Alpenseen, Burgen, Höhlen und die Adriaküste zu entdecken.",
+      "cta": "Slowenien auf der Karte entdecken",
+      "regionHeading": "Vier Landschaftswelten Sloweniens",
+      "regionIntro": "Slowenien lässt sich über vier natürliche Landschaftsräume entdecken, die sich auf kleinem Gebiet rasch abwechseln. Es handelt sich um geografische Orientierung, nicht um Verwaltungsregionen.",
+      "placesHeading": "Städte und Orte für den Einstieg",
+      "placesIntro": "Die Auswahl stellt bekannte Städte und Naturziele vor. Karten ohne eigene Europe-Explorer-Landingpage sind informative Hinweise und keine Links.",
+      "back": "Zurück zu Europe Explorer",
+      "tag": "SLOWENIEN-REISEFÜHRER"
+    },
+    "en": {
+      "locale": "en_SI",
+      "name": "Slovenia",
+      "breadcrumb": "Slovenia",
+      "title": "Slovenia – Alps, karst caves, lakes and the Adriatic | Europe Explorer",
+      "description": "Explore Slovenia: the Julian Alps, Mount Triglav, Lakes Bled and Bohinj, karst caves, historic towns and a short Adriatic coast.",
+      "kicker": "A GREEN LAND AT THE CROSSROADS OF ALPS, KARST AND ADRIATIC",
+      "hook": "Slovenia is a small country where four distinct landscapes meet within a short journey: Alpine mountains, underground karst, a Mediterranean coast and eastern plains. The Julian Alps rise in the northwest, crowned by Triglav, the country’s highest mountain and national symbol. Lakes Bled and Bohinj, the Soča Valley and the forests of Triglav National Park reveal Slovenia’s Alpine character. Beneath the surface lies an extensive karst world, known for Postojna Cave and the Škocjan Caves, listed as a UNESCO World Heritage Site. Ljubljana combines urban life with riverside streets and the architecture of Jože Plečnik, while Piran and other coastal towns reflect Venetian influences. In the east, the landscape opens into vineyards, thermal spas and agricultural lowlands.",
+      "support": "The Europe Explorer map helps you discover Slovenian towns, Alpine lakes, castles, caves and the Adriatic coast.",
+      "cta": "Explore Slovenia on the map",
+      "regionHeading": "Four landscape worlds of Slovenia",
+      "regionIntro": "Slovenia can be explored through four natural landscape areas that change quickly across this compact country. These are geographic guide regions, not administrative divisions.",
+      "placesHeading": "Towns and places to start with",
+      "placesIntro": "This selection introduces well-known towns and natural attractions. Cards without their own Europe Explorer landing page are informative suggestions, not links.",
+      "back": "Back to Europe Explorer",
+      "tag": "SLOVENIA COUNTRY GUIDE"
+    },
+    "es": {
+      "locale": "es_SI",
+      "name": "Eslovenia",
+      "breadcrumb": "Eslovenia",
+      "title": "Eslovenia – Alpes, cuevas kársticas, lagos y Adriático | Europe Explorer",
+      "description": "Descubre Eslovenia: los Alpes Julianos, el Triglav, los lagos Bled y Bohinj, cuevas kársticas, ciudades históricas y una breve costa adriática.",
+      "kicker": "UN PAÍS VERDE ENTRE LOS ALPES, EL KARST Y EL ADRIÁTICO",
+      "hook": "Eslovenia es un país pequeño donde cuatro paisajes distintos se encuentran en un recorrido corto: montañas alpinas, karst subterráneo, costa mediterránea y llanuras orientales. En el noroeste se elevan los Alpes Julianos, con el Triglav, la montaña más alta y símbolo nacional. Los lagos Bled y Bohinj, el valle del Soča y los bosques del Parque Nacional del Triglav muestran su carácter alpino. Bajo la superficie se extiende un mundo kárstico conocido por la cueva de Postojna y las cuevas de Škocjan, inscritas en el Patrimonio Mundial de la UNESCO. Liubliana combina vida urbana, calles junto al río y la arquitectura de Jože Plečnik, mientras que Piran y otras localidades costeras conservan influencias venecianas. En el este, el paisaje se abre a viñedos, balnearios termales y llanuras agrícolas.",
+      "support": "El mapa de Europe Explorer permite descubrir ciudades eslovenas, lagos alpinos, castillos, cuevas y la costa adriática.",
+      "cta": "Explorar Eslovenia en el mapa",
+      "regionHeading": "Cuatro paisajes de Eslovenia",
+      "regionIntro": "Eslovenia se puede recorrer a través de cuatro áreas naturales que cambian rápidamente en este pequeño país. Son zonas geográficas orientativas, no divisiones administrativas.",
+      "placesHeading": "Ciudades y lugares para comenzar",
+      "placesIntro": "Esta selección presenta ciudades conocidas y destinos naturales. Las tarjetas sin página propia de Europe Explorer son sugerencias informativas, no enlaces.",
+      "back": "Volver a Europe Explorer",
+      "tag": "GUÍA DE ESLOVENIA"
+    },
+    "fr": {
+      "locale": "fr_SI",
+      "name": "Slovénie",
+      "breadcrumb": "Slovénie",
+      "title": "Slovénie – Alpes, grottes karstiques, lacs et Adriatique | Europe Explorer",
+      "description": "Découvrez la Slovénie : Alpes juliennes, Triglav, lacs de Bled et Bohinj, grottes karstiques, villes historiques et courte côte adriatique.",
+      "kicker": "UN PAYS VERT AU CARREFOUR DES ALPES, DU KARST ET DE L’ADRIATIQUE",
+      "hook": "La Slovénie est un petit pays où quatre paysages distincts se rencontrent au fil d’un court voyage : montagnes alpines, monde karstique souterrain, littoral méditerranéen et plaines orientales. Au nord-ouest s’élèvent les Alpes juliennes, avec le Triglav, sommet le plus haut et symbole national. Les lacs de Bled et de Bohinj, la vallée de la Soča et les forêts du parc national du Triglav révèlent son caractère alpin. Sous la surface s’étend un vaste univers karstique, connu pour la grotte de Postojna et les grottes de Škocjan, inscrites au patrimoine mondial de l’UNESCO. Ljubljana associe vie urbaine, quais et architecture de Jože Plečnik, tandis que Piran et d’autres villes côtières témoignent d’influences vénitiennes. À l’est, le paysage s’ouvre sur des vignobles, des thermes et des plaines agricoles.",
+      "support": "La carte Europe Explorer permet de découvrir les villes slovènes, les lacs alpins, les châteaux, les grottes et la côte adriatique.",
+      "cta": "Explorer la Slovénie sur la carte",
+      "regionHeading": "Quatre paysages slovènes",
+      "regionIntro": "La Slovénie se découvre à travers quatre espaces naturels qui se succèdent rapidement dans ce petit pays. Il s’agit de repères géographiques, et non de divisions administratives.",
+      "placesHeading": "Villes et lieux pour commencer",
+      "placesIntro": "Cette sélection présente des villes connues et des sites naturels. Les cartes sans page Europe Explorer propre sont des suggestions informatives, pas des liens.",
+      "back": "Retour à Europe Explorer",
+      "tag": "GUIDE DE LA SLOVÉNIE"
+    },
+    "it": {
+      "locale": "it_SI",
+      "name": "Slovenia",
+      "breadcrumb": "Slovenia",
+      "title": "Slovenia – Alpi, grotte carsiche, laghi e Adriatico | Europe Explorer",
+      "description": "Scopri la Slovenia: Alpi Giulie, Triglav, laghi di Bled e Bohinj, grotte carsiche, città storiche e una breve costa adriatica.",
+      "kicker": "UN PAESE VERDE TRA ALPI, CARSO E ADRIATICO",
+      "hook": "La Slovenia è un piccolo paese dove, in un viaggio breve, si incontrano quattro paesaggi distinti: montagne alpine, mondo carsico sotterraneo, costa mediterranea e pianure orientali. Nel nord-ovest si elevano le Alpi Giulie, con il Triglav, la montagna più alta e simbolo nazionale. I laghi di Bled e Bohinj, la valle della Soča e i boschi del Parco nazionale del Triglav mostrano il carattere alpino del paese. Sotto la superficie si estende un vasto mondo carsico, noto per la grotta di Postumia e le grotte di Škocjan, inserite nel patrimonio mondiale UNESCO. Lubiana unisce vita urbana, lungofiume e architettura di Jože Plečnik, mentre Pirano e altre località costiere conservano influenze veneziane. A est il paesaggio si apre tra vigneti, terme e pianure agricole.",
+      "support": "La mappa Europe Explorer aiuta a scoprire città slovene, laghi alpini, castelli, grotte e costa adriatica.",
+      "cta": "Esplora la Slovenia sulla mappa",
+      "regionHeading": "Quattro paesaggi della Slovenia",
+      "regionIntro": "La Slovenia si può esplorare attraverso quattro aree naturali che cambiano rapidamente in questo piccolo paese. Sono riferimenti geografici, non suddivisioni amministrative.",
+      "placesHeading": "Città e luoghi da cui iniziare",
+      "placesIntro": "Questa selezione presenta città note e attrazioni naturali. Le schede senza una propria pagina Europe Explorer sono suggerimenti informativi, non link.",
+      "back": "Torna a Europe Explorer",
+      "tag": "GUIDA ALLA SLOVENIA"
+    },
+    "nl": {
+      "locale": "nl_SI",
+      "name": "Slovenië",
+      "breadcrumb": "Slovenië",
+      "title": "Slovenië – Alpen, karstgrotten, meren en de Adriatische Zee | Europe Explorer",
+      "description": "Ontdek Slovenië: de Julische Alpen, Triglav, de meren Bled en Bohinj, karstgrotten, historische steden en een korte Adriatische kust.",
+      "kicker": "EEN GROEN LAND OP HET KRUISPUNT VAN ALPEN, KARST EN ADRIATISCHE ZEE",
+      "hook": "Slovenië is een klein land waar vier verschillende landschappen elkaar tijdens een korte reis ontmoeten: Alpenbergen, ondergrondse karst, een mediterrane kust en oostelijke vlaktes. In het noordwesten rijzen de Julische Alpen op, met de Triglav, de hoogste berg en het nationale symbool. De meren Bled en Bohinj, de Soča-vallei en de bossen van het Triglav Nationaal Park tonen het alpine karakter. Onder de grond ligt een uitgestrekte karstwereld, bekend om de grot van Postojna en de Škocjan-grotten, die op de UNESCO-Werelderfgoedlijst staan. Ljubljana combineert stadsleven met rivieroevers en de architectuur van Jože Plečnik, terwijl Piran en andere kustplaatsen Venetiaanse invloeden laten zien. In het oosten opent het landschap zich naar wijngaarden, thermale baden en landbouwvlaktes.",
+      "support": "De Europe Explorer-kaart helpt je Sloveense steden, bergmeren, kastelen, grotten en de Adriatische kust te ontdekken.",
+      "cta": "Ontdek Slovenië op de kaart",
+      "regionHeading": "Vier landschappen van Slovenië",
+      "regionIntro": "Slovenië is te ontdekken via vier natuurlijke landschapsgebieden die elkaar in dit compacte land snel afwisselen. Het zijn geografische oriëntatiegebieden, geen bestuurlijke regio’s.",
+      "placesHeading": "Steden en plekken om mee te beginnen",
+      "placesIntro": "Deze selectie introduceert bekende steden en natuurgebieden. Kaarten zonder eigen Europe Explorer-landingspagina zijn informatieve tips, geen links.",
+      "back": "Terug naar Europe Explorer",
+      "tag": "LANDENGIDS SLOVENIË"
+    }
   }
+}
 }

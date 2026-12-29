@@ -45,11 +45,12 @@ test("the welcome picker only has active country guide entries", () => {
   }
 });
 
-test("Slovakia, Austria and Italy have complete localized SSR country guides", () => {
+test("Slovakia, Austria, Italy and Slovenia have complete localized SSR country guides", () => {
   const expected = [
     ["SK", "slovakia", "/places/slovakia", "seo-pages/places/slovakia.js"],
     ["AT", "austria", "/places/austria", "seo-pages/places/austria.js"],
-    ["IT", "italy", "/places/italy", "seo-pages/places/italy.js"]
+    ["IT", "italy", "/places/italy", "seo-pages/places/italy.js"],
+    ["SI", "slovenia", "/places/slovenia", "seo-pages/places/slovenia.js"]
   ];
   for (const [code, key, route, sourceFile] of expected) {
     const record = countries.countries.find(country => country.country_code === code);
