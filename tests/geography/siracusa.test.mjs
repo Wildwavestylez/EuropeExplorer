@@ -2,9 +2,11 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { onRequestGet } from '../../seo-pages/places/italy/siracusa.js'
 import { CURRENT_DESTINATION_PAGES, inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
-import { installRelationAssetFetch } from './helpers/mock-relation-assets.mjs'
+import { readFileSync } from 'node:fs'
+import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
 
-installRelationAssetFetch()
+const relation = JSON.parse(readFileSync(new URL('../../data/geography/relations/it-siracusa.json', import.meta.url), 'utf8'))
+setRelationAssets({ fetch: async () => new Response(JSON.stringify(relation), { status: 200, headers: { 'content-type': 'application/json' } }) })
 
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/italy/siracusa')
 
