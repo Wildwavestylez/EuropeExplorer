@@ -2,6 +2,7 @@ const SITE='https://europe-explorer.org',SLUG='/places/slovenia/jugovzhodna-slov
 const T={
   "cs": {
     "name": "Jugovzhodna Slovenija",
+    "country": "Slovinsko",
     "title": "Jugovzhodna Slovenija – jihovýchodní Slovinsko, Dolenjsko, Bílá krajina a Kočevsko | Europe Explorer",
     "description": "Objevte region Jugovzhodna Slovenija: Dolenjsko, Bílou krajinu a Kočevsko-Ribniško, lesnatou krajinu, řeku Krku, historická města a kulturní tradice.",
     "kicker": "Tři krajiny jihovýchodního Slovinska, od vinic po hluboké lesy",
@@ -32,6 +33,7 @@ const T={
   },
   "de": {
     "name": "Jugovzhodna Slovenija",
+    "country": "Slowenien",
     "title": "Jugovzhodna Slovenija – Südostslowenien, Dolenjska, Bela krajina und Kočevsko | Europe Explorer",
     "description": "Entdecken Sie Jugovzhodna Slovenija mit Dolenjska, Bela krajina und Kočevsko-Ribniško: Wälder, Krka-Fluss, historische Orte und lebendige Kulturtraditionen.",
     "kicker": "Drei Landschaften Südostsloweniens – von Weinbergen bis zu tiefen Wäldern",
@@ -62,6 +64,7 @@ const T={
   },
   "en": {
     "name": "South-East Slovenia",
+    "country": "Slovenia",
     "title": "South-East Slovenia – Dolenjska, Bela krajina and Kočevsko | Europe Explorer",
     "description": "Explore South-East Slovenia, from Dolenjska and Bela krajina to Kočevsko-Ribniško: forest landscapes, the Krka River, historic towns and regional traditions.",
     "kicker": "Three landscapes of south-eastern Slovenia, from vineyards to deep forests",
@@ -92,6 +95,7 @@ const T={
   },
   "es": {
     "name": "Eslovenia sudoriental",
+    "country": "Eslovenia",
     "title": "Eslovenia sudoriental – Dolenjska, Bela krajina y Kočevsko | Europe Explorer",
     "description": "Descubre Eslovenia sudoriental: Dolenjska, Bela krajina y Kočevsko-Ribniško, bosques, el río Krka, ciudades históricas y tradiciones locales.",
     "kicker": "Tres paisajes del sureste esloveno, de viñedos a bosques profundos",
@@ -122,6 +126,7 @@ const T={
   },
   "fr": {
     "name": "Slovénie du Sud-Est",
+    "country": "Slovénie",
     "title": "Slovénie du Sud-Est – Dolenjska, Bela krajina et Kočevsko | Europe Explorer",
     "description": "Découvrez la Slovénie du Sud-Est, de Dolenjska et Bela krajina à Kočevsko-Ribniško : forêts, rivière Krka, villes historiques et traditions régionales.",
     "kicker": "Trois paysages du sud-est slovène, des vignobles aux grandes forêts",
@@ -152,6 +157,7 @@ const T={
   },
   "it": {
     "name": "Slovenia sud-orientale",
+    "country": "Slovenia",
     "title": "Slovenia sud-orientale – Dolenjska, Bela krajina e Kočevsko | Europe Explorer",
     "description": "Scopri la Slovenia sud-orientale, da Dolenjska e Bela krajina a Kočevsko-Ribniško: foreste, fiume Krka, città storiche e tradizioni regionali.",
     "kicker": "Tre paesaggi del sud-est sloveno, dai vigneti alle grandi foreste",
@@ -182,6 +188,7 @@ const T={
   },
   "nl": {
     "name": "Zuidoost-Slovenië",
+    "country": "Slovenië",
     "title": "Zuidoost-Slovenië – Dolenjska, Bela krajina en Kočevsko | Europe Explorer",
     "description": "Ontdek Zuidoost-Slovenië, van Dolenjska en Bela krajina tot Kočevsko-Ribniško: bossen, de rivier Krka, historische steden en regionale tradities.",
     "kicker": "Drie landschappen in Zuidoost-Slovenië, van wijngaarden tot uitgestrekte bossen",
