@@ -837,6 +837,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "si-jesenice",
+      "name": "Jesenice",
+      "route": "/places/slovenia/jesenice",
+      "country_code": "SI",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.4367,
+        "lon": 14.0528
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jesenice",
+        "de": "Jesenice",
+        "en": "Jesenice",
+        "es": "Jesenice",
+        "fr": "Jesenice",
+        "it": "Jesenice",
+        "nl": "Jesenice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "si-kocevje",
       "name": "Kočevje",
       "route": "/places/slovenia/kocevje",

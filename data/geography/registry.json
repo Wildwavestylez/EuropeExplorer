@@ -1,5 +1,5 @@
 {
-  "registry_version": 1871,
+  "registry_version": 1872,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99326,6 +99326,50 @@
       ],
       "editorial_notes": "Historické město a správní centrum Gorenjska na skalnatém ostrohu nad soutokem řek Kokra a Sáva. Staré město, kostel sv. Cantia a jeho druhů, říční kaňony, tunely pod historickým centrem, spojení s básníkem France Prešerenem; alpská vstupní brána do oblasti Bled, Bohinj a Kranjska Gora. Souřadnice mapového bodu historického centra 46.2389,14.3556, zoom 15. Hero photo: Wikimedia Commons file page linked for license attribution; photo does not block completion. Sources to verify factual editorial claims: https://www.visitkranj.com/ ; https://www.kranj.si/ ; https://www.slovenia.info/en/places-to-go/regions/gorenjska",
       "created_from": "SEO_SEQUENCE item 2545; seven-language city landing page"
+    },
+    {
+      "id": "si-jesenice",
+      "name": "Jesenice",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/jesenice",
+      "source_file": "seo-pages/places/slovenia/jesenice.js",
+      "coordinates": {
+        "lat": 46.4367,
+        "lon": 14.0528
+      },
+      "parent_id": "si-gorenjska",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jesenice",
+        "de": "Jesenice",
+        "en": "Jesenice",
+        "es": "Jesenice",
+        "fr": "Jesenice",
+        "it": "Jesenice",
+        "nl": "Jesenice"
+      },
+      "aliases": [
+        "Jesenice",
+        "Jesenice Slovenia",
+        "Jesenice Gorenjska"
+      ],
+      "editorial_notes": "Severní Gorenjska, údolí Sáva Dolinka, alpské město s železářskou historií; Stara Sava, muzeální dědictví, Karavanky, Vrata, Peričnik, Bled. Historické průmyslové jádro jako charakteristický příběh. Mapový bod 46.4367,14.0528 zoom 14. Photo optional Wikimedia, does not block. Sources for editorial verification: https://www.jesenice.si/ ; https://www.slovenia.info/en/places-to-go/regions/gorenjska ; https://www.visitkranj.com/ ",
+      "created_from": "SEO_SEQUENCE item 2546; seven-language city landing page"
     }
   ],
   "version": 1751
