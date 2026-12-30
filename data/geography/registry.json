@@ -1,5 +1,5 @@
 {
-  "registry_version": 1909,
+  "registry_version": 1910,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -101218,6 +101218,68 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       "editorial_notes": "Đakovo is in central Slavonia, Osijek-Baranja County, around 45.3081,18.4111. Landmark St Peter's Cathedral (1866–1882) was commissioned/advanced by Bishop Josip Juraj Strossmayer, red-brick monumental basilica with twin towers, dome, frescos, sculptures, and decorative elements. Cathedral square and Bishop's Palace, historic core preserves 18th/19th-century outline. Town's famous Lipizzaner State Stud Farm and Đakovački vezovi folklore festival, local wines. History 11th/13th century, diocesan centre from 1239, Ottoman occupation from 1536 to 1690 per sources. Visitor map center 45.3081,18.4111 zoom 16, cathedral square/historic core. Global Europe-wide Nearest 8 discovery. Main photo Commons Đakovo (1).jpg by Marko Jukić -Majkl, CC BY-SA 4.0. Sources: Đakovo Tourist Board history and sacred sites https://visitdjakovo.com/Engistrazite/povijest ; https://visitdjakovo.com/Engistrazite/sakralniObjekti ; Tourist Board main https://visitdjakovo.com/Engindex ; County tourism https://visitslavoniabaranja.com/en/dakovo/."
+    },
+    {
+      "id": "hr-sibenik",
+      "name": "Šibenik",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/sibenik",
+      "source_file": "seo-pages/places/croatia/sibenik.js",
+      "coordinates": {
+        "lat": 43.7355,
+        "lon": 15.8896
+      },
+      "parent_id": "hr-northern-dalmatia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šibenik",
+        "de": "Šibenik",
+        "en": "Šibenik",
+        "es": "Šibenik",
+        "fr": "Šibenik",
+        "it": "Šibenik",
+        "nl": "Šibenik"
+      },
+      "aliases": [
+        "Sibenik",
+        "Šibenik Croatia",
+        "Šibenik-Knin County",
+        "Šibenik Cathedral"
+      ],
+      "sources": [
+        "https://visit-sibenik.eu/en/explore/sibenik/",
+        "https://www.visit-sibenik.eu/en/explore/culture-heritage/",
+        "https://whc.unesco.org/en/list/963/",
+        "https://commons.wikimedia.org/wiki/File:Sibenik_katedrala01_Croatia.jpg"
+      ],
+      "official_sources": [
+        "https://visit-sibenik.eu/en/explore/sibenik/",
+        "https://www.visit-sibenik.eu/en/explore/culture-heritage/",
+        "https://whc.unesco.org/en/list/963/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sibenik%20katedrala01%20Croatia.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sibenik_katedrala01_Croatia.jpg",
+        "author": "K. Korlević (Korlevic)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sibenik_katedrala01_Croatia.jpg"
+      },
+      "editorial_notes": "Šibenik is a Croatian Adriatic port at the mouth of the Krka, first documented in 1066 and county seat. Historic centre on slopes above harbour, Cathedral of St James built 1431–1536 entirely from stone, transition late Gothic/Renaissance, sculpted heads frieze; UNESCO World Heritage since 2000. St Michael, St John, Barone fortresses; St Nicholas Fortress at St Anthony Channel is a separate UNESCO site. Map centre 43.7355,15.8896 zoom 16 focused on cathedral square/old town. Global Europe-wide Nearest 8. Hero image Sibenik katedrala01 Croatia.jpg by K. Korlević, released public domain. Official sources: Šibenik tourism https://visit-sibenik.eu/en/explore/sibenik/ ; heritage https://www.visit-sibenik.eu/en/explore/culture-heritage/ ; UNESCO https://whc.unesco.org/en/list/963/."
     }
   ],
   "version": 1751

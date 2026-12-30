@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "hr-sibenik",
+      "name": "Šibenik",
+      "route": "/places/croatia/sibenik",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.7355,
+        "lon": 15.8896
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šibenik",
+        "de": "Šibenik",
+        "en": "Šibenik",
+        "es": "Šibenik",
+        "fr": "Šibenik",
+        "it": "Šibenik",
+        "nl": "Šibenik"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
