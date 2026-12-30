@@ -1,5 +1,5 @@
 {
-  "registry_version": 1868,
+  "registry_version": 1869,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99223,6 +99223,35 @@
         "https://www.ilirska-bistrica.si/about",
         "https://www.zelenikras.si/file/4916187007104006_world-of-wonders_eng.pdf"
       ]
+    },
+    {
+      "id": "si-ljubljana",
+      "name": "Ljubljana",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/ljubljana",
+      "source_file": "seo-pages/places/slovenia/ljubljana.js",
+      "coordinates": {
+        "lat": 46.0511,
+        "lon": 14.5051
+      },
+      "parent_id": "si-osrednjeslovenska",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "created_from": "SEO_SEQUENCE item 2542; seven-language city landing"
     }
   ],
   "version": 1751
