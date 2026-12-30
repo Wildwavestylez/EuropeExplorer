@@ -5465,5 +5465,37 @@
       "route": "/places/croatia/krapinsko-zagorska-zupanija",
       "source_file": "seo-pages/places/croatia/krapinsko-zagorska-zupanija.js"
     }
+    },
+    {
+      "id": "hr-central-croatia-slavonia",
+      "name": "Centrální Chorvatsko a Slavonie",
+      "country_codes": ["HR"],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "localized_names": {
+        "cs": "Centrální Chorvatsko a Slavonie",
+        "de": "Zentral- und Ostkroatien: Slawonien",
+        "en": "Central Croatia and Slavonia",
+        "es": "Croacia central y Eslavonia",
+        "fr": "Croatie centrale et Slavonie",
+        "it": "Croazia centrale e Slavonia",
+        "nl": "Centraal-Kroatië en Slavonië"
+      },
+      "aliases": ["Central Croatia", "Slavonia", "Central Croatia and Slavonia", "Kontinentalna Hrvatska"],
+      "map_scope": {
+        "country_codes": ["HR"],
+        "bbox": [15.2, 45.1, 19.0, 46.6]
+      },
+      "editorial_notes": "Kurátorský geografický a kulturní celek, nikoli jedna administrativní župa: propojuje kontinentální střed Chorvatska se Slavonií na východě. Střední Chorvatsko zahrnuje pahorkatiny, vinice, historická města a říční údolí Sávy, Drávy a Kupy; Slavonie zahrnuje panonské nížiny, Baranju a Srijem mezi Drávou, Sávou a Dunajem. Témata: Varaždin, Sisak, Osijek, Đakovo, Vukovar, Lonjsko polje, Kopački rit a Papuk. Stránka představuje krajinu a kulturní geografii, nikoli formální správní region.",
+      "created_from": "SEO_SEQUENCE.md item 2560; seven-language regional landscape landing page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/central-croatia-slavonia",
+      "source_file": "seo-pages/places/croatia/central-croatia-slavonia.js"
+    }
   ]
 }
