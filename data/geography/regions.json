@@ -1,5 +1,5 @@
 {
-  "registry_version": 996,
+  "registry_version": 997,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -5203,6 +5203,57 @@
       "created_from": "SEO_SEQUENCE item 2541; seven-language regional hub page",
       "route": "/places/slovenia/osrednjeslovenska",
       "source_file": "seo-pages/places/slovenia/osrednjeslovenska.js"
+    },
+    {
+      "id": "si-gorenjska",
+      "name": "Gorenjska",
+      "country_codes": [
+        "SI"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gorenjsko",
+        "de": "Region Gorenjska",
+        "en": "Gorenjska Region",
+        "es": "Región de Gorenjska",
+        "fr": "Région de Gorenjska",
+        "it": "Regione Gorenjska",
+        "nl": "Regio Gorenjska"
+      },
+      "aliases": [
+        "Gorenjska",
+        "Gorenjska statistical region",
+        "Upper Carniola",
+        "Alpine Slovenia"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SI"
+        ],
+        "bbox": [
+          13.4,
+          45.7,
+          14.9,
+          46.6
+        ]
+      },
+      "editorial_notes": "Northwestern Slovenian statistical region of Alpine Slovenia, covering 2,137 km² and 18 municipalities; SURS 2024 population 209,491. Alpine and cultural landscape includes Julian Alps, Karawanks, Kamnik-Savinja Alps, Bled, Bohinj, Triglav (2,864 m), Kranjska Gora, Planica, Kranj and Škofja Loka. Regional landing page is a curated guide, not a city node in global Nearest 8. Sources: SURS https://www.stat.si/obcine/en/Region/Index/9 ; BSC Gorenjska https://www.bsc-kranj.si/en/About-gorenjska/ ; Slovenia.si https://slovenia.si/this-is-slovenia/slovenian-regions",
+      "created_from": "SEO_SEQUENCE item 2544; seven-language regional hub page",
+      "route": "/places/slovenia/gorenjska",
+      "source_file": "seo-pages/places/slovenia/gorenjska.js"
     }
   ]
 }
