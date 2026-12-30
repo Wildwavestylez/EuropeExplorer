@@ -2616,7 +2616,7 @@ První společně potvrzené destinace v pořadí výroby:
 2592. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím — HOTOVO
 2593. Střední Dalmácie – dalmatské pobřeží a ostrovy, historická města pod horským masivem — HOTOVO
 2594. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem — HOTOVO
-2595. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi
+2595. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi — HOTOVO
 2596. Istrie – jadranský poloostrov historických měst, vinic, olivových hájů a pobřežních letovisek
 2597. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
 2598. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
