@@ -1,5 +1,5 @@
 {
-  "registry_version": 1860,
+  "registry_version": 1861,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -98838,6 +98838,54 @@
       ],
       "notes": "Main town in Zasavska, Slovenia, located in the Medija stream valley near the Sava. Mining history of over 250 years, local coal mining museum in the former Loke mine engine house, Delavski dom cultural centre since 1960, surrounding hiking hills and Zasavska Sveta gora. Map centre 46.13417, 14.99417, zoom 16. City landing page.",
       "discovery_scope": "global"
+    },
+    {
+      "id": "si-krsko",
+      "name": "Krško",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/krsko",
+      "source_file": "seo-pages/places/slovenia/krsko.js",
+      "coordinates": {
+        "lat": 45.959,
+        "lon": 15.492
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krško",
+        "de": "Krško",
+        "en": "Krško",
+        "es": "Krško",
+        "fr": "Krško",
+        "it": "Krško",
+        "nl": "Krško"
+      },
+      "aliases": [
+        "Krsko",
+        "Krško, Slovenia",
+        "Krško, Slovenija"
+      ],
+      "sources": [
+        "https://www.visitkrsko.com/en/old-town",
+        "https://www.zgodovinska-mesta.si/en/towns/krsko/",
+        "https://www.visitkrsko.com/en/sights/rajhenburg-castle"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace ve slovinském Posavsku na pravém břehu Sávy. Městská práva získala 1477; v 16. století významné protestantské centrum spojené s Adamem Bohoričem a Jurijem Dalmatinem. Poslední domov Janeze Vajkarda Valvasora. Historické centrum, Valvasorův komplex, městský park, knihovna a Hočevarovo mauzoleum. V blízkosti hrad Rajhenburg nad soutokem Sávy a Brestanice. Reprezentativní mapový bod 45.959,15.492, zoom 16. Zdroje: oficiální TIC Krško, slovinská historická města a Visit Krško."
     }
   ],
   "version": 1751
