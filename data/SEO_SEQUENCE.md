@@ -2598,7 +2598,7 @@ První společně potvrzené destinace v pořadí výroby:
 2574. Lika a Gorski kotar – horská a krasová vnitrozemská oblast, lesy, jezera a národní parky — HOTOVO
 2575. Plitvická jezera – národní park s kaskádami jezer, vodopády a lesními stezkami — HOTOVO
 2576. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím — HOTOVO
-2577. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
+2577. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran — HOTOVO
 2578. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
 2579. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
 2580. Požega – správní centrum župy, historické město s barokním náměstím a kulturní tradicí
