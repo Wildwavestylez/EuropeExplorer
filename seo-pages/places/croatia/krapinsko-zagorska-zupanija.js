@@ -50,7 +50,7 @@ const LANGS={
   "de": {
     "locale": "de_HR",
     "name": "Krapinsko-zagorska županija",
-    "title": "Krapinsko-zagorska županija (Krapina-Zagorje) – Burgen, Thermalbäder und grüne Hügel | Europe Explorer",
+    "title": "Krapinsko-zagorska županija – Burgen, Thermalbäder und grüne Hügel | Europe Explorer",
     "description": "Entdecken Sie Krapina-Zagorje nördlich von Zagreb: grüne Hügel, Burgen, Thermalbäder, Krapina und traditionelle Dörfer.",
     "kicker": "Grüne Hügel, historische Burgen und Thermaltradition",
     "hook": "Die Gespanschaft Krapina-Zagorje liegt nördlich von Zagreb zwischen grünen Hügeln, Weinbergen, Dörfern und historischen Anwesen. Zagorje lockt mit Burgen, Thermalbädern, regionaler Küche und Krapinas bekanntem Neandertaler-Museum.",
