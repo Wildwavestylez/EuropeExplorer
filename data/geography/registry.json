@@ -1,5 +1,5 @@
 {
-  "registry_version": 1916,
+  "registry_version": 1917,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -101590,6 +101590,66 @@
         "https://visitsplit.com/",
         "https://whc.unesco.org/en/list/97/"
       ]
+    },
+    {
+      "id": "hr-makarska",
+      "name": "Makarska",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/makarska",
+      "source_file": "seo-pages/places/croatia/makarska.js",
+      "coordinates": {
+        "lat": 43.2969,
+        "lon": 17.017
+      },
+      "parent_id": "hr-central-dalmatia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Makarska",
+        "de": "Makarska",
+        "en": "Makarska",
+        "es": "Makarska",
+        "fr": "Makarska",
+        "it": "Makarska",
+        "nl": "Makarska"
+      },
+      "aliases": [
+        "Makarska Croatia",
+        "Makarska Riviera",
+        "Muccurum"
+      ],
+      "sources": [
+        "https://www.dalmatia.hr/destination/makarska/",
+        "https://www.visit-croatia.hr/en/destinations/central-dalmatia/makarska-riviera/makarska",
+        "https://www.htz.hr/sites/default/files/2023-09/Srce%20Jadrana%20-%20ENG.pdf",
+        "https://commons.wikimedia.org/wiki/File:Makarska_-_luka.jpg"
+      ],
+      "official_sources": [
+        "https://www.dalmatia.hr/destination/makarska/",
+        "https://www.visit-croatia.hr/en/destinations/central-dalmatia/makarska-riviera/makarska"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Makarska%20-%20luka.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Makarska_-_luka.jpg",
+        "author": "Silverije",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "editorial_notes": "Makarska is a coastal city and centre of the Makarska Riviera in Central Dalmatia, in a natural harbour between St Peter peninsula and Cape Osejava at the foot of Biokovo. Map centre 43.2969,17.0170 zoom 16 focused on Kačić Square/old town and harbour. Roman Muccurum mentioned in 533; historic centre around Kačić Square, Baroque Co-Cathedral of St Mark, monument to poet Andrija Kačić Miošić; Franciscan monastery construction began 1502, Malacological Museum; promenades at St Peter peninsula and Osejava; Biokovo trails and Skywalk. Makarana cake protected Croatian intangible heritage. Global Europe-wide Nearest 8. Hero photo Makarska - luka.jpg by Silverije, CC BY-SA 4.0. Sources: Dalmatia County tourism; Visit Croatia Central Dalmatia; Croatian Tourist Board; Wikimedia Commons."
     }
   ],
   "version": 1751

@@ -1,0 +1,42 @@
+{
+  "cell_id": "133-197",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 17,
+    "maxLon": 18
+  },
+  "destinations": [
+    {
+      "id": "hr-makarska",
+      "name": "Makarska",
+      "route": "/places/croatia/makarska",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.2969,
+        "lon": 17.017
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Makarska",
+        "de": "Makarska",
+        "en": "Makarska",
+        "es": "Makarska",
+        "fr": "Makarska",
+        "it": "Makarska",
+        "nl": "Makarska"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
