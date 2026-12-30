@@ -1,5 +1,5 @@
 {
-  "registry_version": 1912,
+  "registry_version": 1913,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -101394,6 +101394,69 @@
         "https://muzej-vukovar.hr/"
       ],
       "editorial_notes": "Vukovar, historic Croatian city and county center on the Danube, at the mouth of the Vuka. Baroque townscape, Eltz Manor and Vukovar City Museum, riverside promenade and memorial heritage. Nearby Vučedol archaeological site and museum provide prehistoric cultural context. Map center 45.3517,19.0023 zoom 16 focused on historic center and Danube. Global Europe-wide Nearest 8 discovery. Official sources: Vukovar Tourist Board https://www.turizamvukovar.hr/ and Vukovar City Museum https://muzej-vukovar.hr/."
+    },
+    {
+      "id": "hr-vinkovci",
+      "name": "Vinkovci",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/vinkovci",
+      "source_file": "seo-pages/places/croatia/vinkovci.js",
+      "coordinates": {
+        "lat": 45.29111,
+        "lon": 18.80111
+      },
+      "parent_id": "hr-central-croatia-slavonia",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vinkovci",
+        "de": "Vinkovci",
+        "en": "Vinkovci",
+        "es": "Vinkovci",
+        "fr": "Vinkovci",
+        "it": "Vinkovci",
+        "nl": "Vinkovci"
+      },
+      "aliases": [
+        "Cibalae",
+        "Cibalia"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vinkovci%20(1).jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Vinkovci_(1).jpg",
+        "author": "Marko Jukić -Majkl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853
+      },
+      "created_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "version": 1,
+      "description": "Historic Slavonian city above Roman Cibalae, with archaeological heritage, early Christian sites and the Bosut river.",
+      "sources": [
+        "https://visitvinkovci.com/en/istrazite/sakralna-bastina/",
+        "https://visitvinkovci.com/wp-content/uploads/2023/11/VINKOVCI_A_Z_en.pdf",
+        "https://commons.wikimedia.org/wiki/File:Vinkovci_(1).jpg"
+      ],
+      "editorial_notes": "Roman Cibalae under the modern city centre; Roman roads and archaeological heritage; early Christian Church of Saints Eusebius and Polion; Bosut river; Vinkovačke jeseni cultural festival. Avoid claiming uninterrupted settlement or superlative age without sourcing.",
+      "discovery_scope": "global",
+      "official_sources": [
+        "https://visitvinkovci.com/en/istrazite/sakralna-bastina/"
+      ]
     }
   ],
   "version": 1751
