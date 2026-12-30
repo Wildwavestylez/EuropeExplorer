@@ -2547,7 +2547,7 @@ První společně potvrzené destinace v pořadí výroby:
 2524. Slovenj Gradec – hlavní městské centrum regionu Koroška, historické město s kostelem sv. Alžběty, muzei a odkazem skladatele Huga Wolfa — HOTOVO
 2525. Ravne na Koroškem – významné město regionu Koroška, centrum ocelářské tradice, sportu a údolní krajiny — HOTOVO
 2526. Savinjska – statistický region kolem řeky Savinja, měst, lázní, údolí a horské krajiny — HOTOVO
-2527. Celje – hlavní městské centrum regionu Savinjska, historické město s hradem Celje a významným středověkým dědictvím
+2527. Celje – hlavní městské centrum regionu Savinjska, historické město s hradem Celje a významným středověkým dědictvím — HOTOVO
 2528. Velenje – významné město regionu Savinjska, moderní město s jezerem, hornickou historií a kulturními atrakcemi
 2529. Zasavska – nejmenší slovinský statistický region, údolí řeky Sávy s hornickou a průmyslovou historií
 2530. Trbovlje – hlavní městské centrum regionu Zasavska, bývalé hornické město s průmyslovou krajinou a výraznými kulturními projekty
