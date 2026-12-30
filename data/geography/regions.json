@@ -5307,6 +5307,58 @@
       "created_from": "SEO_SEQUENCE item 2547; seven-language regional hub page",
       "route": "/places/slovenia/goriska",
       "source_file": "seo-pages/places/slovenia/goriska.js"
+    },
+    {
+      "id": "si-obalno-kraska",
+      "name": "Obalno-kraška",
+      "country_codes": [
+        "SI"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Obalno-kraška",
+        "de": "Region Obalno-kraška",
+        "en": "Obalno-kraška Region",
+        "es": "Región Obalno-kraška",
+        "fr": "Région Obalno-kraška",
+        "it": "Regione Obalno-kraška",
+        "nl": "Regio Obalno-kraška"
+      },
+      "aliases": [
+        "Obalno-kraška",
+        "Obalno-kraška statistical region",
+        "Slovenian Istria",
+        "Slovenian Coast",
+        "Karst",
+        "Brkini"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SI"
+        ],
+        "bbox": [
+          13.4,
+          45.4,
+          14.1,
+          45.8
+        ]
+      },
+      "editorial_notes": "Southwestern Slovenia's coastal and karst statistical region, 1,043 km² and eight municipalities: Ankaran, Divača, Hrpelje-Kozina, Izola, Komen, Koper, Piran and Sežana. Includes Slovenian Istria and the coastal towns of Koper, Izola and Piran, salt pans at Sečovlje and Strunjan, and inland Karst and Brkini. Koper is the main urban and port centre; Sežana is the Karst urban hub. Regional hub page, not a city destination in the global Nearest 8 graph. Map centre 45.55,13.95 zoom 8. Sources: SURS https://www.stat.si/obcine/en/Region/Index/12 ; GOV.SI regional plan https://www.gov.si/assets/ministrstva/MLSKRR/Direktorat-za-regionalni-razvoj/RRP-2021_2027/RRP-Obalno-kraske-razvojne-regije.pdf ; Slovenia Tourism https://www.slovenia.info/en/places-to-go/regions/mediterranean-karst-slovenia/portoroz-piran",
+      "route": "/places/slovenia/obalno-kraska",
+      "source_file": "seo-pages/places/slovenia/obalno-kraska.js"
     }
   ]
 }
