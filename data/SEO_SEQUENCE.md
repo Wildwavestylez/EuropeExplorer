@@ -2608,7 +2608,7 @@ První společně potvrzené destinace v pořadí výroby:
 2584. Severní Dalmácie – pobřeží a ostrovy kolem Zadaru, historická města a národní parky — HOTOVO
 2585. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami — HOTOVO
 2586. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu — HOTOVO
-2587. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
+2587. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou — HOTOVO
 2588. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
 2589. Šibenik – správní centrum župy, historické přístavní město s katedrálou UNESCO a pevnostmi
 2590. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
