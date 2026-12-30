@@ -1,0 +1,467 @@
+{
+  "destination_id": "si-domzale",
+  "locales": {
+    "cs": [
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental a Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 47
+      }
+    ],
+    "de": [
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental und Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 47
+      }
+    ],
+    "en": [
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental and the Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 47
+      }
+    ],
+    "es": [
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental y Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 47
+      }
+    ],
+    "fr": [
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental et Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 47
+      }
+    ],
+    "it": [
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental e Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 47
+      }
+    ],
+    "nl": [
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental en het Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 47
+      }
+    ]
+  }
+}

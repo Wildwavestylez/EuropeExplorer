@@ -1,5 +1,5 @@
 {
-  "registry_version": 1869,
+  "registry_version": 1870,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99252,6 +99252,35 @@
         "nl"
       ],
       "created_from": "SEO_SEQUENCE item 2542; seven-language city landing"
+    },
+    {
+      "id": "si-domzale",
+      "name": "Domžale",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/domzale",
+      "source_file": "seo-pages/places/slovenia/domzale.js",
+      "coordinates": {
+        "lat": 46.1377,
+        "lon": 14.5938
+      },
+      "parent_id": "si-osrednjeslovenska",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "created_from": "SEO_SEQUENCE item 2543; seven-language city landing"
     }
   ],
   "version": 1751
