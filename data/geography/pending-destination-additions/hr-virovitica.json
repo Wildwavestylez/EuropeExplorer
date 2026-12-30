@@ -1,0 +1,59 @@
+{
+  "id": "hr-virovitica",
+  "name": "Virovitica",
+  "country_code": "HR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/croatia/virovitica",
+  "source_file": "seo-pages/places/croatia/virovitica.js",
+  "coordinates": {
+    "lat": 45.8319,
+    "lon": 17.3839
+  },
+  "parent_id": "hr-slavonia",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Virovitica",
+    "de": "Virovitica",
+    "en": "Virovitica",
+    "es": "Virovitica",
+    "fr": "Virovitica",
+    "it": "Virovitica",
+    "nl": "Virovitica"
+  },
+  "aliases": [
+    "Virovitica, Croatia",
+    "Virovitica, Kroatien",
+    "Virovitica, Slavonia"
+  ],
+  "sources": [
+    "https://www.tz-virovitica.hr/",
+    "https://www.virovitica.hr/",
+    "https://www.tz-virovitica.hr/en/"
+  ],
+  "official_sources": [
+    "https://www.virovitica.hr/",
+    "https://www.tz-virovitica.hr/"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Virovitica_-_Castle.jpg?width=1280",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Virovitica_-_Castle.jpg",
+    "author": "Wikimedia Commons contributors",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "editorial_notes": "Seven-language Virovitica landing page: county seat in northern Slavonia near the Drava, known for the Baroque Pejačević manor and historic park. Coordinates 45.8319,17.3839. Confirm photo file/licensing attribution before publish; page uses Wikimedia Commons image reference pending exact source verification."
+}
