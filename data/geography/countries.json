@@ -1,7 +1,7 @@
 {
   "registry_version": 1,
   "purpose": "Country-level editorial landing pages available from the Europe Explorer welcome-page area picker. This catalogue is separate from postal-area map coverage.",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-30",
   "supported_languages": [
     "cs",
     "de",
@@ -290,6 +290,41 @@
         "fr": "Alpes juliennes, lacs, grottes karstiques, villes historiques et Adriatique",
         "it": "Alpi Giulie, laghi, grotte carsiche, città storiche e Adriatico",
         "nl": "Julische Alpen, meren, karstgrotten, historische steden en Adriatische Zee"
+      }
+    },
+    {
+      "country_code": "HR",
+      "route": "/places/croatia",
+      "source_file": "seo-pages/places/croatia.js",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chorvatsko",
+        "de": "Kroatien",
+        "en": "Croatia",
+        "es": "Croacia",
+        "fr": "Croatie",
+        "it": "Croazia",
+        "nl": "Kroatië"
+      },
+      "localized_descriptions": {
+        "cs": "Jadranské pobřeží, ostrovy, historická města a národní parky",
+        "de": "Adriaküste, Inseln, historische Städte und Nationalparks",
+        "en": "Adriatic coast, islands, historic cities and national parks",
+        "es": "Costa adriática, islas, ciudades históricas y parques nacionales",
+        "fr": "Côte adriatique, îles, villes historiques et parcs nationaux",
+        "it": "Costa adriatica, isole, città storiche e parchi nazionali",
+        "nl": "Adriatische kust, eilanden, historische steden en nationale parken"
       }
     }
   ]
