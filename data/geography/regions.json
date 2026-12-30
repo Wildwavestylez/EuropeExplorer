@@ -1,5 +1,5 @@
 {
-  "registry_version": 994,
+  "registry_version": 995,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -5057,17 +5057,6 @@
       "record_status": "active",
       "publication_status": "source_implemented",
       "destination_ids": [
-        "si-krsko"
-      ],
-"id": "si-posavska",
-      "name": "Posavska",
-      "country_codes": [
-        "SI"
-      ],
-      "type": "geographic",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "destination_ids": [
         "si-krsko",
         "si-brezice"
       ],
@@ -5111,6 +5100,55 @@
       "indexing_status": "unknown",
       "route": "/places/slovenia/posavska",
       "source_file": "seo-pages/places/slovenia/posavska.js"
+    },
+    {
+      "id": "si-primorsko-notranjska",
+      "name": "Primorsko-notranjska",
+      "country_codes": [
+        "SI"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Primorsko-notranjska",
+        "de": "Region Primorsko-notranjska",
+        "en": "Primorsko-notranjska Region",
+        "es": "Región de Primorsko-notranjska",
+        "fr": "Région Primorsko-notranjska",
+        "it": "Regione Primorsko-notranjska",
+        "nl": "Primorsko-notranjska-regio"
+      },
+      "aliases": [
+        "Primorsko-notranjska",
+        "Primorsko-notranjska statistical region",
+        "Notranjska",
+        "Green Karst",
+        "Zeleni kras"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SI"
+        ],
+        "bbox": [
+          13.9,
+          45.4,
+          14.7,
+          46.1
+        ]
+      },
+      "editorial_notes": "Slovenia’s Primorsko-notranjska statistical region in the southwest, 1,456 km² and six municipalities: Bloke, Cerknica, Ilirska Bistrica, Loška dolina, Pivka and Postojna. Green Karst landscape includes intermittent Lake Cerknica, Postojna Cave, Predjama Castle, Rakov Škocjan natural bridges, Pivka seasonal lakes, forests and Snežnik massif. Regional hub page, not a city destination in global Nearest 8 graph. Sources: SURS https://www.stat.si/obcine/en/Region/Index/10 ; Green Karst https://notranjski-park.si/en/plan-your-trip/green-karst ; Notranjska tourism https://notranjska.com/en/"
     }
   ]
 }
