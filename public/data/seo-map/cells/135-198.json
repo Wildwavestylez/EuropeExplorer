@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-osijek",
+      "name": "Osijek",
+      "localized_names": {
+        "cs": "Osijek",
+        "de": "Osijek",
+        "en": "Osijek",
+        "es": "Osijek",
+        "fr": "Osijek",
+        "it": "Osijek",
+        "nl": "Osijek"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.555,
+        "lon": 18.6955
+      },
+      "route": "/places/croatia/osijek",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-slavonski-brod",
       "name": "Slavonski Brod",
       "localized_names": {

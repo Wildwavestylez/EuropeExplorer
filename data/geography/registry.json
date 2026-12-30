@@ -1,5 +1,5 @@
 {
-  "registry_version": 1907,
+  "registry_version": 1908,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -101095,6 +101095,66 @@
         "Biograd Zadar County"
       ],
       "editorial_notes": "Croatian historic coastal town on a small peninsula facing Pašman Channel between Bošana and Soline bays, 28 km south of Zadar. Written mention in 10th century; in 11th century it was a seat of Croatian kings and bishops, and Coloman was crowned there in 1102. Parish Church of St Anastasia is an important central landmark (18th century; city tourist sources say 1761). Historic local heritage preserved at Zavičajni muzej on waterfront. Harbour and ferry link to Pašman; modern marinas, promenade and beaches, including Soline. Nearby nature and island routes include Kornati, Lake Vrana and Telašćica. Map centre 43.9370,15.4510 zoom 16, historic town peninsula and waterfront. Global Europe-wide Nearest 8 discovery. Hero image Biograd na Moru Croatia 2025 harbour.jpg, Klapi, Wikimedia Commons, CC BY-SA 4.0. Sources: City of Biograd history https://www.biogradnamoru.hr/o-biogradu/povijest-biograda ; official city overview https://www.biogradnamoru.hr/o-biogradu ; Tourist Board https://www.discover-biograd.com/en/explore/biograd-na-moru ; image license https://commons.wikimedia.org/wiki/File:Biograd_na_Moru_Croatia_2025_harbour.jpg."
+    },
+    {
+      "id": "hr-osijek",
+      "name": "Osijek",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/osijek",
+      "source_file": "seo-pages/places/croatia/osijek.js",
+      "coordinates": {
+        "lat": 45.555,
+        "lon": 18.6955
+      },
+      "parent_id": "hr-central-croatia-slavonia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Osijek",
+        "de": "Osijek",
+        "en": "Osijek",
+        "es": "Osijek",
+        "fr": "Osijek",
+        "it": "Osijek",
+        "nl": "Osijek"
+      },
+      "aliases": [
+        "Osijek Croatia",
+        "Osijek Slavonia",
+        "Osijek Drava"
+      ],
+      "sources": [
+        "https://www.tzosijek.hr/",
+        "https://www.osijek.hr/",
+        "https://www.tzosijek.hr/tvrda/",
+        "https://commons.wikimedia.org/wiki/File:Osijek_Tvr%C4%91a.jpg"
+      ],
+      "official_sources": [
+        "https://www.osijek.hr/",
+        "https://www.tzosijek.hr/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Osijek_Tvr%C4%91a.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Osijek_Tvr%C4%91a.jpg",
+        "author": "Wikimedia Commons contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Osijek, major eastern Croatian city on right bank of the Drava, county seat and cultural-administrative center of Slavonia. Historic Tvrđa is a Baroque fortress district developed after Ottoman rule ended in the area, preserving regular street plan, squares and military architecture. City landmark Cathedral of St Peter and Paul is monumental neo-Gothic and completed early 20th century. Drava riverside promenade and bridges, parks/cafes. Nearby Kopački rit Nature Park wetlands near Drava-Danube confluence. Visitor map center 45.5550,18.6955 zoom 16, Tvrđa/historic core and river. Global Nearest 8 discovery. Sources city Osijek official https://www.osijek.hr/; Tourist Board https://www.tzosijek.hr/ and Tvrđa section https://www.tzosijek.hr/tvrda/. Photo candidate Tvrđa Osijek Commons file; verify availability/license in CI/asset audit, photo not blocking."
     }
   ],
   "version": 1751
