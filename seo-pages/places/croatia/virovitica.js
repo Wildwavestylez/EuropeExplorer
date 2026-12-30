@@ -4,7 +4,7 @@ const SITE='https://europe-explorer.org'
 const SLUG='/places/croatia/virovitica'
 const DESTINATION_ID='hr-virovitica'
 const CENTER={lat:'45.8319',lon:'17.3839',zoom:'15'}
-const REGION_PATH='/places/croatia/slavonia'
+const REGION_PATH='/places/croatia'
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Pejacevic_Palace_in_Virovitica_%2822%29.jpg?width=1280',filePage:'https://commons.wikimedia.org/wiki/File:Pejacevic_Palace_in_Virovitica_(22).jpg',author:'Tournasol7',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const T={
