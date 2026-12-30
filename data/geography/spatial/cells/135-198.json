@@ -1,0 +1,42 @@
+{
+  "cell_id": "135-198",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 18,
+    "maxLon": 19
+  },
+  "destinations": [
+    {
+      "id": "hr-slavonski-brod",
+      "name": "Slavonski Brod",
+      "route": "/places/croatia/slavonski-brod",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.1572,
+        "lon": 18.0069
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slavonski Brod",
+        "de": "Slavonski Brod",
+        "en": "Slavonski Brod",
+        "es": "Slavonski Brod",
+        "fr": "Slavonski Brod",
+        "it": "Slavonski Brod",
+        "nl": "Slavonski Brod"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
