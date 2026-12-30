@@ -1,5 +1,5 @@
 {
-  "registry_version": 1875,
+  "registry_version": 1876,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99506,6 +99506,51 @@
         "Brkini"
       ],
       "editorial_notes": "Southwestern Slovenia's coastal and karst statistical region, 1,043 km² and eight municipalities: Ankaran, Divača, Hrpelje-Kozina, Izola, Komen, Koper, Piran and Sežana. Includes Slovenian Istria, coastal towns, salt pans at Sečovlje and Strunjan, inland Karst and Brkini. Koper is the main urban and port centre; Sežana is the Karst hub. Regional hub page, not a city destination in the global Nearest 8 graph. Map centre 45.55,13.95 zoom 8. Sources: SURS https://www.stat.si/obcine/en/Region/Index/12 ; GOV.SI regional plan https://www.gov.si/assets/ministrstva/MLSKRR/Direktorat-za-regionalni-razvoj/RRP-2021_2027/RRP-Obalno-kraske-razvojne-regije.pdf ; Slovenia Tourism https://www.slovenia.info/en/places-to-go/regions/mediterranean-karst-slovenia/portoroz-piran"
+    },
+    {
+      "id": "si-koper",
+      "name": "Koper",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/koper",
+      "source_file": "seo-pages/places/slovenia/koper.js",
+      "coordinates": {
+        "lat": 45.5481,
+        "lon": 13.7302
+      },
+      "parent_id": "si-obalno-kraska",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Koper",
+        "de": "Koper",
+        "en": "Koper",
+        "es": "Koper",
+        "fr": "Koper",
+        "it": "Capodistria",
+        "nl": "Koper"
+      },
+      "aliases": [
+        "Koper",
+        "Capodistria",
+        "Capo d'Istria",
+        "Koper Slovenia",
+        "Koper-Capodistria"
+      ],
+      "editorial_notes": "Historic coastal city in Slovenian Istria, formerly an island settlement, linked to mainland in 1825. Venetian heritage in Tito Square, Praetorian Palace, Venetian Loggia, Cathedral of the Assumption and bell tower. St Nazarius bell cast in Venice in 1333, among Slovenia's oldest surviving bells. Main map focus Tito Square 45.5481,13.7302 zoom 16. Main photo Wikimedia Commons File:Koper - Pretorska palača (53634284886).jpg by Fred Romero, CC BY 4.0. Sources: Visit Koper https://visitkoper.si/en/discover-koper-and-slovenian-istria-top-6-experiences-and-attractions/ ; Slovenia Tourism https://www.slovenia.info/en/places-to-go/regions/mediterranean-karst-slovenia/koper ; Culture of Slovenia https://culture.gov.si/en/Praetorian_Palace ; Visit Koper history https://visitkoper.si/en/category/travel/"
     }
   ],
   "version": 1751
