@@ -566,6 +566,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-zabok",
+      "name": "Zabok",
+      "route": "/places/croatia/zabok",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.026,
+        "lon": 15.909
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zabok",
+        "de": "Zabok",
+        "en": "Zabok",
+        "es": "Zabok",
+        "fr": "Zabok",
+        "it": "Zabok",
+        "nl": "Zabok"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "si-celje",
       "name": "Celje",
       "route": "/places/slovenia/celje",
