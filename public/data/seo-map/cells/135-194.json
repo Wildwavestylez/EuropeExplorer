@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-opatija",
+      "name": "Opatija",
+      "localized_names": {
+        "cs": "Opatija",
+        "de": "Opatija",
+        "en": "Opatija",
+        "es": "Opatija",
+        "fr": "Opatija",
+        "it": "Opatija",
+        "nl": "Opatija"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.3377,
+        "lon": 14.3059
+      },
+      "route": "/places/croatia/opatija",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-rijeka",
       "name": "Rijeka",
       "localized_names": {

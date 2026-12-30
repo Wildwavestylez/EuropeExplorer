@@ -1,5 +1,5 @@
 {
-  "registry_version": 1893,
+  "registry_version": 1894,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -100332,6 +100332,56 @@
         "https://www.htz.hr/"
       ],
       "editorial_notes": "Rijeka is Croatia's principal port and administrative centre of Primorje-Gorski Kotar County. City landmarks include pedestrian Korzo, City Tower, central market, Croatian National Theatre Ivan Zajc and Trsat Castle/pilgrimage sanctuary overlooking harbour and Kvarner. It is an authentic port city and gateway to Kvarner islands. Coordinates city centre approx 45.3271,14.4422, zoom 14. Parent region Kvarner; global city discovery and Nearest 8. Hero photo Rijeka, Kroatien - panoramio.jpg by nschuwi, CC BY 3.0."
+    },
+    {
+      "id": "hr-opatija",
+      "name": "Opatija",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/opatija",
+      "source_file": "seo-pages/places/croatia/opatija.js",
+      "coordinates": {
+        "lat": 45.3377,
+        "lon": 14.3059
+      },
+      "parent_id": "hr-kvarner",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Opatija",
+        "de": "Opatija",
+        "en": "Opatija",
+        "es": "Opatija",
+        "fr": "Opatija",
+        "it": "Opatija",
+        "nl": "Opatija"
+      },
+      "aliases": [
+        "Abbazia",
+        "Opatija Croatia",
+        "Opatija Riviera"
+      ],
+      "sources": [
+        "https://www.visitopatija.eu/en/lungomare-volosko-opatija-v23",
+        "https://www.visitopatija.com/en/villa-angiolina",
+        "https://www.visitopatija.com/en/history-of-opatija",
+        "https://www.visit-croatia.hr/de/destinations/kvarner-primorje/opatija-riviera/opatija",
+        "https://commons.wikimedia.org/wiki/File:Opatija_Villa_Angiolina.jpg"
+      ],
+      "editorial_notes": "Opatija is an elegant Kvarner coastal resort and administrative centre in Primorje-Gorski Kotar County. Villa Angiolina, built by Rijeka merchant Iginio Scarpa in 1844, marks the beginning of the town's tourism tradition and now houses the Croatian Museum of Tourism. Historic hotels and villas, Angiolina Park, St James's Church, Maiden with the Seagull statue and the Lungomare seafront promenade are key landmarks. Officially declared an imperial climatic health resort in 1889. Coordinates 45.3377,14.3059, zoom 16; global city discovery and Nearest 8, parent Kvarner. Hero image Villa Angiolina by Helmlechner, Wikimedia Commons, CC0 1.0."
     }
   ],
   "version": 1751
