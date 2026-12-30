@@ -5359,6 +5359,58 @@
       "editorial_notes": "Southwestern Slovenia's coastal and karst statistical region, 1,043 km² and eight municipalities: Ankaran, Divača, Hrpelje-Kozina, Izola, Komen, Koper, Piran and Sežana. Includes Slovenian Istria and the coastal towns of Koper, Izola and Piran, salt pans at Sečovlje and Strunjan, and inland Karst and Brkini. Koper is the main urban and port centre; Sežana is the Karst urban hub. Regional hub page, not a city destination in the global Nearest 8 graph. Map centre 45.55,13.95 zoom 8. Sources: SURS https://www.stat.si/obcine/en/Region/Index/12 ; GOV.SI regional plan https://www.gov.si/assets/ministrstva/MLSKRR/Direktorat-za-regionalni-razvoj/RRP-2021_2027/RRP-Obalno-kraske-razvojne-regije.pdf ; Slovenia Tourism https://www.slovenia.info/en/places-to-go/regions/mediterranean-karst-slovenia/portoroz-piran",
       "route": "/places/slovenia/obalno-kraska",
       "source_file": "seo-pages/places/slovenia/obalno-kraska.js"
+    },
+    {
+      "id": "hr-zagrebacka-zupanija",
+      "name": "Zagrebačka županija",
+      "country_codes": [
+        "HR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zagrebačka županija",
+        "de": "Gespanschaft Zagreb",
+        "en": "Zagreb County",
+        "es": "Condado de Zagreb",
+        "fr": "Comitat de Zagreb",
+        "it": "Contea di Zagabria",
+        "nl": "Zagreb County"
+      },
+      "aliases": [
+        "Zagrebačka županija",
+        "Zagreb County",
+        "Zagreber Gespanschaft"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "HR"
+        ],
+        "bbox": [
+          15.2,
+          45.45,
+          16.7,
+          46.1
+        ]
+      },
+      "editorial_notes": "Administrativní župa obklopující hlavní město Záhřeb, které má samostatný správní status. Regionální landing page propojuje Samobor, Zaprešić, sávskou nížinu, historická sídla a zelené příměstské zázemí; městské průvodce se přidávají po dokončení vlastních stránek.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/zagrebacka-zupanija",
+      "source_file": "seo-pages/places/croatia/zagrebacka-zupanija.js"
     }
   ]
 }
