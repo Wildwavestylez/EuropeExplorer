@@ -7,7 +7,7 @@ const CENTER={lat:'45.4929',lon:'15.5553',zoom:'15'}
 const COUNTRY_PATH='/places/croatia/central-croatia-slavonia'
 const REGION_PATH='/places/croatia/central-croatia-slavonia'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_HR",
     "country": "Chorvatsko",
