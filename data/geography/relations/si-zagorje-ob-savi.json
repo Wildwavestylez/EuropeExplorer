@@ -1,0 +1,467 @@
+{
+  "destination_id": "si-zagorje-ob-savi",
+  "locales": {
+    "cs": [
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "de": [
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "en": [
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "es": [
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "fr": [
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "it": [
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ],
+    "nl": [
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "si-velenje",
+        "name": "Velenje",
+        "route": "/places/slovenia/velenje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "si-slovenj-gradec",
+        "name": "Slovenj Gradec",
+        "route": "/places/slovenia/slovenj-gradec",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-ravne-na-koroskem",
+        "name": "Ravne na Koroškem",
+        "route": "/places/slovenia/ravne-na-koroskem",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "at-bleiburg",
+        "name": "Bleiburg",
+        "route": "/places/austria/bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "at-feistritz-ob-bleiburg",
+        "name": "Feistritz ob Bleiburg",
+        "route": "/places/austria/feistritz-ob-bleiburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 53
+      }
+    ]
+  }
+}
