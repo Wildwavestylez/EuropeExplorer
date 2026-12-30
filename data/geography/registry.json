@@ -1,5 +1,5 @@
 {
-  "registry_version": 1903,
+  "registry_version": 1904,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -100892,6 +100892,60 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       "editorial_notes": "Slavonski Brod, Croatian city and county seat on the Sava, near the Roman settlement Marsonia and historic river crossing. The defining landmark is the star-shaped Brod Fortress, constructed 1715–1780 as Habsburg border defense, with bastions, water moats, St Anne's church and former barracks. City heritage also includes the Sava promenade, Ivana Brlić-Mažuranić Square and connections to Croatian author Ivana Brlić-Mažuranić and tamburica music. Coordinates visitor centre/fortress 45.1572,18.0069, zoom 16. Hero photo Brod Fortress by Tmatijase, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "hr-nova-gradiska",
+      "name": "Nova Gradiška",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/nova-gradiska",
+      "source_file": "seo-pages/places/croatia/nova-gradiska.js",
+      "coordinates": {
+        "lat": 45.255,
+        "lon": 17.383
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nova Gradiška",
+        "de": "Nova Gradiška",
+        "en": "Nova Gradiška",
+        "es": "Nova Gradiška",
+        "fr": "Nova Gradiška",
+        "it": "Nova Gradiška",
+        "nl": "Nova Gradiška"
+      },
+      "aliases": [
+        "Nova Gradiška Croatia",
+        "Nova Gradiska Croatia",
+        "Nova Gradiška, Slavonia"
+      ],
+      "sources": [
+        "https://novagradiska.hr/o-nama/",
+        "https://novagradiska.hr/zivot-u-novoj-gradiski/znamenitosti/",
+        "https://visitnova-gradiska.croatia.hr/de-de/sehenswurdigkeiten",
+        "https://www.enciklopedija.hr/clanak/nova-gradiska",
+        "https://commons.wikimedia.org/wiki/File:Crkva_sv._Terezije_Avilske_u_N._Gradi%C5%A1ki.jpg"
+      ],
+      "official_sources": [
+        "https://novagradiska.hr/",
+        "https://visitnova-gradiska.croatia.hr/",
+        "https://gmng.hr/o-muzeju/vizija-i-misija-muzeja/"
+      ]
     }
   ],
   "version": 1751
