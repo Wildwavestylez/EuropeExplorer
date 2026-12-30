@@ -1,5 +1,5 @@
 {
-  "registry_version": 1874,
+  "registry_version": 1875,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99460,6 +99460,52 @@
       ],
       "editorial_notes": "Historic town in Vipava Valley, Slovenia, with Roman Castra fortress and almost continuous walls featuring 14 towers. Roman roadside post Fluvio Frigido became a fort in the 3rd century; modern centre contains remains and open-air excavations of command complex. Veno Pilon gallery, first Slovenian postwar government established here in 1945; nearby vineyards and karst landscape. Main photo: Wikimedia Commons File:Ajdovscina, Roman fortress 01.jpg by Ajznponar, CC0 1.0. Sources: https://www.vipavskadolina.si/en/odkrivaj/kraji/Ajdovscina ; https://www.vipavskadolina.si/en/odkrivaj/dediscina/kultura/dediscina-rimljanov/rimska-utrdba-castra ; https://goriskimuzej.si/en/permanent-exhibitions/museum-collection-ajdovscina/fluvio-frigido-castra-flovius-ajdovscina",
       "created_from": "SEO_SEQUENCE item 2549; seven-language city landing page"
+    },
+    {
+      "id": "si-obalno-kraska",
+      "name": "Obalno-kraška",
+      "country_code": "SI",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/obalno-kraska",
+      "source_file": "seo-pages/places/slovenia/obalno-kraska.js",
+      "coordinates": {
+        "lat": 45.55,
+        "lon": 13.95
+      },
+      "parent_id": null,
+      "discovery_scope": "regional",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Obalno-kraška",
+        "de": "Region Obalno-kraška",
+        "en": "Obalno-kraška Region",
+        "es": "Región Obalno-kraška",
+        "fr": "Région Obalno-kraška",
+        "it": "Regione Obalno-kraška",
+        "nl": "Regio Obalno-kraška"
+      },
+      "aliases": [
+        "Obalno-kraška",
+        "Obalno-kraška statistical region",
+        "Slovenian Istria",
+        "Slovenian Coast",
+        "Karst",
+        "Brkini"
+      ],
+      "editorial_notes": "Southwestern Slovenia's coastal and karst statistical region, 1,043 km² and eight municipalities: Ankaran, Divača, Hrpelje-Kozina, Izola, Komen, Koper, Piran and Sežana. Includes Slovenian Istria, coastal towns, salt pans at Sečovlje and Strunjan, inland Karst and Brkini. Koper is the main urban and port centre; Sežana is the Karst hub. Regional hub page, not a city destination in the global Nearest 8 graph. Map centre 45.55,13.95 zoom 8. Sources: SURS https://www.stat.si/obcine/en/Region/Index/12 ; GOV.SI regional plan https://www.gov.si/assets/ministrstva/MLSKRR/Direktorat-za-regionalni-razvoj/RRP-2021_2027/RRP-Obalno-kraske-razvojne-regije.pdf ; Slovenia Tourism https://www.slovenia.info/en/places-to-go/regions/mediterranean-karst-slovenia/portoroz-piran"
     }
   ],
   "version": 1751
