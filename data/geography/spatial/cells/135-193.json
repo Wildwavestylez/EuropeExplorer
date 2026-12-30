@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "si-nova-gorica",
+      "name": "Nova Gorica",
+      "route": "/places/slovenia/nova-gorica",
+      "country_code": "SI",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.956,
+        "lon": 13.648
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nova Gorica",
+        "de": "Nova Gorica",
+        "en": "Nova Gorica",
+        "es": "Nova Gorica",
+        "fr": "Nova Gorica",
+        "it": "Nova Gorica",
+        "nl": "Nova Gorica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
