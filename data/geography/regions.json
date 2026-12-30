@@ -1,7 +1,7 @@
 {
   "registry_version": 993,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "supported_languages": [
     "cs",
     "de",
@@ -4997,6 +4997,55 @@
       "editorial_notes": "Savinjska statistical region in central and northern Slovenia, spanning lower Savinja valley and hop-growing area around Žalec, Celje and Velenje, plus Upper Savinja valley, Solčava and protected Logar Valley below Kamnik-Savinja Alps. Regional hub page, not a city destination in global Nearest 8 graph. Sources: https://www.slovenia.info/en/places-to-go/regions/alpine-slovenia/upper-savinja-valley ; https://www.visitsavinjska.com/ ; https://www.stat.si/obcine/Region/Index/6",
       "route": "/places/slovenia/savinjska",
       "source_file": "seo-pages/places/slovenia/savinjska.js"
+    },
+    {
+      "id": "si-zasavska",
+      "name": "Zasavska",
+      "country_codes": [
+        "SI"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zasavska",
+        "de": "Region Zasavska",
+        "en": "Zasavska Region",
+        "es": "Región de Zasavska",
+        "fr": "Région de Zasavska",
+        "it": "Regione Zasavska",
+        "nl": "Zasavska-regio"
+      },
+      "aliases": [
+        "Zasavska",
+        "Zasavje",
+        "Central Sava Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SI"
+        ],
+        "bbox": [
+          14.8,
+          46,
+          15.3,
+          46.3
+        ]
+      },
+      "editorial_notes": "Zasavska statistical region in central Slovenia along the middle Sava River, the smallest Slovenian statistical region by area (485 km² per current SURS), comprising Hrastnik, Litija, Trbovlje and Zagorje ob Savi. Mountainous Posavje hills, steep wooded slopes, narrow river valleys; coal mining legacy, industrial development, glassmaking tradition and regional transition. Kum is known locally as the Triglav of Zasavje. Regional hub page, not a city destination in the global Nearest 8 graph. Seven-language page source implemented for static SEO rendering. Sources: https://www.stat.si/obcine/sI/Region/Index/5 ; https://www.rra-zasavje.si/en/zasavje-region/ ; https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/5817-slovenia-feels-expo-welcome-to-the-zasavska-region ; https://www.gov.si/en/news/2021-09-28-prime-minister-jansa-visits-the-zasavje-region/",
+      "route": "/places/slovenia/zasavska",
+      "source_file": "seo-pages/places/slovenia/zasavska.js"
     }
   ]
 }
