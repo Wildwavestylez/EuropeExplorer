@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-karlovac",
+      "name": "Karlovac",
+      "localized_names": {
+        "cs": "Karlovac",
+        "de": "Karlovac",
+        "en": "Karlovac",
+        "es": "Karlovac",
+        "fr": "Karlovac",
+        "it": "Karlovac",
+        "nl": "Karlovac"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.4929,
+        "lon": 15.5553
+      },
+      "route": "/places/croatia/karlovac",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-samobor",
       "name": "Samobor",
       "localized_names": {
