@@ -1263,8 +1263,7 @@ export const COUNTRY_GUIDES = {
       "back": "Terug naar Europe Explorer",
       "tag": "LANDENGIDS SLOVENIË"
     }
-  }
-}
+  },
   croatia: {
   "code": "HR",
   "slug": "/places/croatia",
