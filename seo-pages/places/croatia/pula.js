@@ -90,7 +90,7 @@ const T={
   "it": {
     "country": "Croazia",
     "name": "Pula",
-    "title": "Pola – anfiteatro romano e storica città portuale | Europe Explorer",
+    "title": "Pula – anfiteatro romano e storica città portuale | Europe Explorer",
     "description": "Scopri Pola, nel sud dell’Istria, con la sua Arena romana, i monumenti antichi, il centro storico e il lungomare.",
     "eyebrow": "CROAZIA · ISTRIA MERIDIONALE",
     "kicker": "L’eredità romana sull’Adriatico blu",
