@@ -167,7 +167,7 @@ const LANGS={
   "fr": {
     "locale": "fr_HR",
     "name": "Comitat de Krapina-Zagorje",
-    "title": "Krapina-Zagorje – châteaux, thermes et collines verdoyantes | Europe Explorer",
+    "title": "Comitat de Krapina-Zagorje – châteaux, thermes et collines verdoyantes | Europe Explorer",
     "description": "Découvrez Krapina-Zagorje au nord de Zagreb : collines, châteaux, thermes, Krapina et villages traditionnels.",
     "kicker": "Collines vertes, châteaux historiques et tradition thermale",
     "hook": "Le comitat de Krapina-Zagorje se trouve au nord de Zagreb, dans un paysage de collines vertes, de vignobles, de villages et de domaines historiques. Zagorje attire par ses châteaux, ses thermes, sa cuisine locale et le musée néandertalien de Krapina.",
