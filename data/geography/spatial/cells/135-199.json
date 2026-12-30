@@ -1,0 +1,42 @@
+{
+  "cell_id": "135-199",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 19,
+    "maxLon": 20
+  },
+  "destinations": [
+    {
+      "id": "hr-vukovar",
+      "name": "Vukovar",
+      "route": "/places/croatia/vukovar",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.3517,
+        "lon": 19.0023
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vukovar",
+        "de": "Vukovar",
+        "en": "Vukovar",
+        "es": "Vukovar",
+        "fr": "Vukovar",
+        "it": "Vukovar",
+        "nl": "Vukovar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
