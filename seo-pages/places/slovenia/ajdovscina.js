@@ -7,7 +7,7 @@ const CENTER={lat:'45.8892',lon:'13.9054',zoom:'16'}
 const COUNTRY_PATH='/places/slovenia'
 const REGION_PATH='/places/slovenia/goriska'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ajdovščina_old_town.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Ajdovščina_old_town.jpg',author:'Ajznponar',license:'CC0 1.0',licenseUrl:'https://commons.wikimedia.org/wiki/File:Ajdovščina_old_town.jpg'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ajdovscina,_Roman_fortress_01.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Ajdovscina,_Roman_fortress_01.jpg',author:'Ajznponar',license:'CC0 1.0 Universal Public Domain Dedication',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
