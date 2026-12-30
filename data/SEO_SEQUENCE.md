@@ -2581,7 +2581,7 @@ První společně potvrzené destinace v pořadí výroby:
 2557. Zaprešić – významné město Zagrebačke županije, příměstské centrum západně od Záhřebu s historickými sídly a parky — HOTOVO
 2558. Krapina – správní centrum župy, historické město a významné naleziště neandertálců — HOTOVO
 2559. Zabok – významné město župy, dopravní a obchodní centrum Zagorje s okolními historickými sídly — HOTOVO
-2560. Centrální Chorvatsko a Slavonie – zelené vnitrozemí, historická města, řeky, hrady, nížiny a přírodní parky
+2560. Centrální Chorvatsko a Slavonie – zelené vnitrozemí, historická města, řeky, hrady, nížiny a přírodní parky — HOTOVO
 2561. Sisak – správní centrum župy, historické říční město s římskými kořeny a pevností
 2562. Kutina – významné město župy, centrum Moslaviny s průmyslovou tradicí a přírodním okolím
 2563. Karlovac – správní centrum župy, pevnostní město na soutoku čtyř řek
