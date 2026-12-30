@@ -11,7 +11,7 @@ const LANGS={
   "cs": {
     "locale": "cs_HR",
     "name": "Krapinsko-zagorska županija",
-    "title": "Krapinsko-zagorská župa – hrady, lázně a zelené Zagorje | Europe Explorer",
+    "title": "Krapinsko-zagorska županija – hrady, lázně a zelené Zagorje | Europe Explorer",
     "description": "Objevte Krapinsko-zagorskou župu severně od Záhřebu: zelené pahorky, hrady, lázně, Krapinu a tradiční vesnice.",
     "kicker": "Zelené pahorky, historické hrady a lázeňská tradice",
     "hook": "Krapinsko-zagorska županija leží severně od Záhřebu v krajině zelených pahorků, vinic, vesnic a historických sídel. Zagorje láká na hrady, termální lázně, místní gastronomii a Krapinu s významným muzeem neandertálců.",
