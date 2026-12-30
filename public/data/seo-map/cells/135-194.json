@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "si-ilirska-bistrica",
+      "name": "Ilirska Bistrica",
+      "localized_names": {
+        "cs": "Ilirska Bistrica",
+        "de": "Ilirska Bistrica",
+        "en": "Ilirska Bistrica",
+        "es": "Ilirska Bistrica",
+        "fr": "Ilirska Bistrica",
+        "it": "Ilirska Bistrica",
+        "nl": "Ilirska Bistrica"
+      },
+      "country_code": "SI",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.5672,
+        "lon": 14.2408
+      },
+      "route": "/places/slovenia/ilirska-bistrica",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "si-postojna",
       "name": "Postojna",
       "localized_names": {

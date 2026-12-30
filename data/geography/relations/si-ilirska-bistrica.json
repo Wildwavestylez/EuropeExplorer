@@ -1,0 +1,467 @@
+{
+  "destination_id": "si-ilirska-bistrica",
+  "locales": {
+    "cs": [
+      {
+        "id": "si-postojna",
+        "name": "Postojna",
+        "route": "/places/slovenia/postojna",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-trieste",
+        "name": "Terst",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "si-novo-mesto",
+        "name": "Novo mesto",
+        "route": "/places/slovenia/novo-mesto",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 86
+      }
+    ],
+    "de": [
+      {
+        "id": "si-postojna",
+        "name": "Postojna",
+        "route": "/places/slovenia/postojna",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-trieste",
+        "name": "Triest",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "si-novo-mesto",
+        "name": "Novo mesto",
+        "route": "/places/slovenia/novo-mesto",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 86
+      }
+    ],
+    "en": [
+      {
+        "id": "si-postojna",
+        "name": "Postojna",
+        "route": "/places/slovenia/postojna",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-trieste",
+        "name": "Trieste",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "si-novo-mesto",
+        "name": "Novo mesto",
+        "route": "/places/slovenia/novo-mesto",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 86
+      }
+    ],
+    "es": [
+      {
+        "id": "si-postojna",
+        "name": "Postojna",
+        "route": "/places/slovenia/postojna",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-trieste",
+        "name": "Trieste",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "si-novo-mesto",
+        "name": "Novo mesto",
+        "route": "/places/slovenia/novo-mesto",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 86
+      }
+    ],
+    "fr": [
+      {
+        "id": "si-postojna",
+        "name": "Postojna",
+        "route": "/places/slovenia/postojna",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-trieste",
+        "name": "Trieste",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "si-novo-mesto",
+        "name": "Novo mesto",
+        "route": "/places/slovenia/novo-mesto",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 86
+      }
+    ],
+    "it": [
+      {
+        "id": "si-postojna",
+        "name": "Postojna",
+        "route": "/places/slovenia/postojna",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-trieste",
+        "name": "Trieste",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "si-novo-mesto",
+        "name": "Novo mesto",
+        "route": "/places/slovenia/novo-mesto",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 86
+      }
+    ],
+    "nl": [
+      {
+        "id": "si-postojna",
+        "name": "Postojna",
+        "route": "/places/slovenia/postojna",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-trieste",
+        "name": "Triest",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 76
+      },
+      {
+        "id": "si-novo-mesto",
+        "name": "Novo mesto",
+        "route": "/places/slovenia/novo-mesto",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 77
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 86
+      }
+    ]
+  }
+}
