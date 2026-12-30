@@ -2617,8 +2617,8 @@ První společně potvrzené destinace v pořadí výroby:
 2593. Střední Dalmácie – dalmatské pobřeží a ostrovy, historická města pod horským masivem — HOTOVO
 2594. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem — HOTOVO
 2595. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi — HOTOVO
-2596. Istrie – jadranský poloostrov historických měst, vinic, olivových hájů a pobřežních letovisek
-2597. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
+2596. Istrie – jadranský poloostrov historických měst, vinic, olivových hájů a pobřežních letovisek — HOTOVO
+2597. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí — HOTOVO
 2598. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
 2599. Jižní Dalmácie – jižní pobřeží, ostrovy, Dubrovník a údolí Neretvy
 2600. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
