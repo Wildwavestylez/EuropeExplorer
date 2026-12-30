@@ -2592,12 +2592,12 @@ První společně potvrzené destinace v pořadí výroby:
 2568. Križevci – významné město župy, historické centrum s kostely a kulturními památkami
 2569. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi
 2570. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí
-2571. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
-2572. Kvarner – oblast přístavů, ostrovů, horského zázemí a jadranských letovisek
+2571. Kvarner – oblast přístavů, ostrovů, horského zázemí a jadranských letovisek
+2572. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
 2573. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare
-2574. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
-2575. Lika a Gorski kotar – horská a krasová vnitrozemská oblast, lesy, jezera a národní parky
-2576. Plitvická jezera – národní park s kaskádami jezer, vodopády a lesními stezkami
+2574. Lika a Gorski kotar – horská a krasová vnitrozemská oblast, lesy, jezera a národní parky
+2575. Plitvická jezera – národní park s kaskádami jezer, vodopády a lesními stezkami
+2576. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
 2577. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
 2578. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
 2579. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
@@ -2605,8 +2605,8 @@ První společně potvrzené destinace v pořadí výroby:
 2581. Pakrac – významné město župy, historické sídlo na úpatí Papuku s kulturním dědictvím
 2582. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
 2583. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie
-2584. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
-2585. Severní Dalmácie – pobřeží a ostrovy kolem Zadaru, historická města a národní parky
+2584. Severní Dalmácie – pobřeží a ostrovy kolem Zadaru, historická města a národní parky
+2585. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
 2586. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu
 2587. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
 2588. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
@@ -2614,14 +2614,14 @@ První společně potvrzené destinace v pořadí výroby:
 2590. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
 2591. Vukovar – správní centrum župy, historické město na Dunaji s říční promenádou a památníky
 2592. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím
-2593. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem
-2594. Střední Dalmácie – dalmatské pobřeží a ostrovy, historická města pod horským masivem
+2593. Střední Dalmácie – dalmatské pobřeží a ostrovy, historická města pod horským masivem
+2594. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem
 2595. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi
-2596. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
-2597. Istrie – jadranský poloostrov historických měst, vinic, olivových hájů a pobřežních letovisek
+2596. Istrie – jadranský poloostrov historických měst, vinic, olivových hájů a pobřežních letovisek
+2597. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
 2598. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
-2599. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
-2600. Jižní Dalmácie – jižní pobřeží, ostrovy, Dubrovník a údolí Neretvy
+2599. Jižní Dalmácie – jižní pobřeží, ostrovy, Dubrovník a údolí Neretvy
+2600. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
 2601. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
 2602. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
 2603. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
