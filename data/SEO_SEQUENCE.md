@@ -2576,7 +2576,7 @@ První společně potvrzené destinace v pořadí výroby:
 
 2553. Hrvatska (Chorvatsko) – přehled státu na Jadranu, historických měst, ostrovů, pobřeží, národních parků a středomořské i středoevropské krajiny — HOTOVO
 2554. Zagrebačka županija – župa obklopující hlavní město, zelené kopce, historická sídla a příměstskou krajinu — HOTOVO
-2555. Samobor – významné město Zagrebačke županije, historické centrum, náměstí, cukrářská tradice a výletní okolí
+2555. Samobor – významné město Zagrebačke županije, historické centrum, náměstí, cukrářská tradice a výletní okolí — HOTOVO
 2556. Zaprešić – významné město Zagrebačke županije, příměstské centrum západně od Záhřebu s historickými sídly a parky
 2557. Krapinsko-zagorska županija – župa severně od Záhřebu, zelené pahorky, hrady, lázně a tradiční zagorské vesnice
 2558. Krapina – správní centrum župy, historické město a významné naleziště neandertálců
