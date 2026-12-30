@@ -2585,7 +2585,7 @@ První společně potvrzené destinace v pořadí výroby:
 2561. Sisak – správní centrum župy, historické říční město s římskými kořeny a pevností — HOTOVO
 2562. Kutina – významné město župy, centrum Moslaviny s průmyslovou tradicí a přírodním okolím — HOTOVO
 2563. Karlovac – správní centrum župy, pevnostní město na soutoku čtyř řek — HOTOVO
-2564. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra
+2564. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra — HOTOVO
 2565. Varaždin – správní centrum župy, barokní historické město s hradem a kulturní tradicí
 2566. Ivanec – významné město župy, centrum pod Ivanščicí s průmyslovou historií a turistickými trasami
 2567. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei
