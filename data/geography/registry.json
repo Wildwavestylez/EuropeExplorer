@@ -1,5 +1,5 @@
 {
-  "registry_version": 1865,
+  "registry_version": 1866,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99080,6 +99080,55 @@
       ],
       "editorial_notes": "Významné město regionu Jugovzhodna Slovenija a centrum rozsáhlé lesní krajiny Kočevsko; historické městské centrum u řeky Rinža, Šeškov dom a kulturní dědictví Gottscheerů, jezero Kočevje a přístup do lesů s pralesem Krokar zapsaným na seznamu UNESCO. Souřadnice reprezentují centrum Kočevje, mapový deep link zoom 16. Hlavní fotografie má zobrazovat skutečný charakteristický pohled na centrum nebo Šeškov dom; fotografie neblokuje vydání.",
       "created_from": "SEO_SEQUENCE item 2537; seven-language city landing"
+    },
+    {
+      "id": "si-primorsko-notranjska",
+      "name": "Primorsko-notranjska",
+      "country_code": "SI",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/primorsko-notranjska",
+      "source_file": "seo-pages/places/slovenia/primorsko-notranjska.js",
+      "coordinates": {
+        "lat": 45.68,
+        "lon": 14.25
+      },
+      "parent_id": null,
+      "discovery_scope": "regional",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Primorsko-notranjska",
+        "de": "Primorsko-notranjska",
+        "en": "Primorsko-notranjska",
+        "es": "Primorsko-notranjska",
+        "fr": "Primorsko-notranjska",
+        "it": "Primorsko-notranjska",
+        "nl": "Primorsko-notranjska"
+      },
+      "aliases": [
+        "Primorsko-notranjska",
+        "Primorsko-notranjska statistical region",
+        "Green Karst",
+        "Zeleni kras"
+      ],
+      "sources": [
+        "https://www.stat.si/obcine/en/Region/Index/10",
+        "https://notranjski-park.si/en/plan-your-trip/green-karst",
+        "https://notranjska.com/en/"
+      ],
+      "editorial_notes": "Slovenian statistical region in the southwest, 1,456 km² and six municipalities: Bloke, Cerknica, Ilirska Bistrica, Loška dolina, Pivka and Postojna (SURS). Green Karst landscape is characterized by intermittent Lake Cerknica, Postojna Cave, Predjama Castle, Rakov Škocjan natural bridges, Pivka seasonal lakes, forests and Snežnik massif. Regional SEO hub, not a city destination in the global Nearest 8 graph. Map centre 45.68,14.25 zoom 9. Seven-language page source implemented. Sources: SURS, Notranjska Regional Park/Green Karst and Notranjska tourism portal."
     }
   ],
   "version": 1751
