@@ -2555,7 +2555,7 @@ První společně potvrzené destinace v pořadí výroby:
 2532. Posavska – statistický region podél dolního toku Sávy, historických měst, vinic a říční krajiny — HOTOVO
 2533. Krško – hlavní městské centrum regionu Posavska, město u Sávy s historickým jádrem a významným energetickým zázemím — HOTOVO
 2534. Brežice – významné město regionu Posavska, historické centrum s hradem, termálními lázněmi a blízkostí hranic — HOTOVO
-2535. Jugovzhodna Slovenija – jihovýchodní statistický region, krajina Dolenjska a Bílá krajina, řek, lesů a historických sídel
+2535. Jugovzhodna Slovenija – jihovýchodní statistický region, krajina Dolenjska a Bílá krajina, řek, lesů a historických sídel — HOTOVO
 2536. Novo mesto – hlavní městské centrum regionu Jugovzhodna Slovenija, historické město na řece Krce s významným kulturním a průmyslovým zázemím
 2537. Kočevje – významné město regionu Jugovzhodna Slovenija, centrum rozsáhlých lesů Kočevsko a přírody jižního Slovinska
 2538. Primorsko-notranjska – jihozápadní vnitrozemský statistický region, krasových jezer, jeskyní, lesů a náhorní krajiny
