@@ -1,5 +1,5 @@
 {
-  "registry_version": 1918,
+  "registry_version": 1919,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -101711,6 +101711,69 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
       },
       "editorial_notes": "Region landing page for the Croatian Istrian peninsula, with broad geographic framing around 45.1,13.9 zoom 9, global discovery scope and 7 locales. Istria combines Pula's Roman Arena, Rovinj's St Euphemia church, Poreč's UNESCO Euphrasian Basilica, Motovun/Grožnjan hill towns, Lim Bay, Brijuni and Cape Kamenjak. Do not claim Pula is county capital; Pazin is the administrative seat. Main photo: Motovun Istria from South.jpg by Aconcagua, CC BY-SA 3.0. Sources: Istria Tourist Board, Croatian tourism board, official Pula tourism and Wikimedia Commons."
+    },
+    {
+      "id": "hr-pazin",
+      "name": "Pazin",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/pazin",
+      "source_file": "seo-pages/places/croatia/pazin.js",
+      "coordinates": {
+        "lat": 45.2403,
+        "lon": 13.9306
+      },
+      "parent_id": "hr-istria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pazin",
+        "de": "Pazin",
+        "en": "Pazin",
+        "es": "Pazin",
+        "fr": "Pazin",
+        "it": "Pazin",
+        "nl": "Pazin"
+      },
+      "aliases": [
+        "Pazin Croatia",
+        "Pazin Istria",
+        "Pisino",
+        "Kaštel Pazin"
+      ],
+      "sources": [
+        "https://www.istra.hr/en/destinations/pazin",
+        "https://www.istra.hr/en/destinations/pazin/experience/pazin-castle",
+        "https://www.istra.hr/en/destinations/the-pazin-cave",
+        "https://www.istra.hr/en/experience/culture/museums-and-collections/2508",
+        "https://commons.wikimedia.org/wiki/File:Pazinski_ka%C5%A1tel_-_jugoistok.jpg"
+      ],
+      "official_sources": [
+        "https://www.istra.hr/en/destinations/pazin",
+        "https://www.istra.hr/en/destinations/pazin/experience/pazin-castle",
+        "https://www.istra.hr/en/destinations/the-pazin-cave"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pazinski%20ka%C5%A1tel%20-%20jugoistok.jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Pazinski_ka%C5%A1tel_-_jugoistok.jpg",
+        "author": "Silverije",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "City landing page for Pazin, central Istria and administrative centre of Istria County. Coordinates 45.2403,13.9306 zoom 16; global discovery scope, 7 locales. Castle first recorded in 983 stands above the Pazinčica karst abyss; protected sinkhole, castle museums, Jules Verne Mathias Sandorf connection (1885). Main photo Pazinski kaštel - jugoistok.jpg by Silverije, CC BY-SA 4.0. Use official Istria Tourist Board sources."
     }
   ],
   "version": 1751

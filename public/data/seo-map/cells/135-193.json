@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-pazin",
+      "name": "Pazin",
+      "localized_names": {
+        "cs": "Pazin",
+        "de": "Pazin",
+        "en": "Pazin",
+        "es": "Pazin",
+        "fr": "Pazin",
+        "it": "Pazin",
+        "nl": "Pazin"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.2403,
+        "lon": 13.9306
+      },
+      "route": "/places/croatia/pazin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "it-gorizia",
       "name": "Gorizia",
       "localized_names": {
