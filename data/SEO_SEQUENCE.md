@@ -2566,7 +2566,7 @@ První společně potvrzené destinace v pořadí výroby:
 2543. Domžale – významné město regionu Osrednjeslovenska, severní předměstské centrum Lublaně s průmyslovou tradicí a zeleným okolím — HOTOVO
 2544. Gorenjska – severozápadní statistický region Slovinska, Julské Alpy, jezero Bled, horská údolí a alpská města — HOTOVO
 2545. Kranj – hlavní městské centrum regionu Gorenjska, historické město na soutoku řek pod Alpami s kulturními památkami — HOTOVO
-2546. Jesenice – významné město regionu Gorenjska, alpské průmyslové centrum poblíž hranic s Rakouskem a horských středisek
+2546. Jesenice – významné město regionu Gorenjska, alpské průmyslové centrum poblíž hranic s Rakouskem a horských středisek — HOTOVO
 2547. Goriška – západní statistický region Slovinska, údolí Soči, vinice, krasová krajina a pohraniční města
 2548. Nova Gorica – hlavní městské centrum regionu Goriška, moderní město u italské hranice s kulturním a vinařským zázemím
 2549. Ajdovščina – významné město regionu Goriška, historické centrum v údolí Vipavy obklopené vinicemi a krasovou krajinou
