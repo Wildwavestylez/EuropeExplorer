@@ -276,3 +276,41 @@ The Plzeň reference and this standard define the shared Europe Explorer page fr
 5. After that pass, implement and validate the manual switch and system preference behavior, then add Light and further palettes incrementally.
 
 Do not claim automatic device detection, manual switching, persistence, or alternate palettes are live until the corresponding implementation and tests have actually passed.
+
+## 17. Future hotel-search CTA on destination landing pages
+
+**Status: approved future design preparation only. Do not display or implement the hotel-search button during current destination production or the corrective pass unless a separate implementation task explicitly authorizes it.**
+
+Destination pages may later include a shared, localized accommodation-search CTA that connects visitors to an affiliate hotel-search experience (planned partner candidate: Stay22). This should be a reusable feature of the landing-page template, not custom markup manually added to individual destination files.
+
+### 17.1 Placement and visual treatment
+
+- Future placement: near the end of the destination page, after the editorial story / fact panel and Nearest 8 discovery section, immediately before the simple footer.
+- Keep it visually subordinate to the hero's primary map CTA. It must not compete with the destination H1, map action, or editorial content.
+- Follow the approved Plzeň design system: dark navy panel, restrained blue-gray border, warm amber/orange CTA accent, Manrope for the CTA label, DM Sans for supporting copy, and generous but compact spacing.
+- Use a concise localized invitation and one clear button, for example “Find accommodation nearby” / “Search hotels nearby”; adapt naturally to each language rather than translating word-for-word.
+- The component must be responsive, accessible, keyboard operable, and comfortable to tap on mobile.
+- Do not add a generic hotel image or decorative graphic unless a later approved implementation establishes a verified, reusable asset.
+
+### 17.2 Destination-aware linking
+
+- The CTA should pass the current destination context to the partner search when the partner integration supports it: destination name and/or slug, and coordinates where useful and supported.
+- Cities, regions, and individual attractions may need different nearby-accommodation search behavior; define this in the shared component/configuration rather than hardcoding one-off links in page content.
+- Verify Stay22's current affiliate tools, deep-link parameters, attribution/tracking, terms, and destination targeting before implementation. Do not assume an API, map embed, or arbitrary coordinate search is available.
+- Keep the destination page and Europe Explorer map fully usable without the affiliate provider. Partner content must not replace the site's own map or geographic discovery features.
+
+### 17.3 Seven-language and SEO requirements
+
+- The shared component must provide natural, complete copy and accessible button labels for all seven supported locales: cs, de, en, es, fr, it, nl.
+- Affiliate destination parameters must not alter the landing page's canonical URL, hreflang, H1/title, editorial content, map deep link, or Nearest 8 data.
+- Keep affiliate disclosure and link attributes (including appropriate sponsored-link marking) in the shared implementation and follow applicable disclosure requirements.
+- Avoid adding provider scripts, network calls, or affiliate tracking to pages before the feature is actually enabled and reviewed.
+
+### 17.4 Rollout boundaries
+
+1. During the corrective pass, preserve the current page structure and footer; do not insert visible placeholder buttons, empty CTA panels, provider scripts, or provisional affiliate URLs.
+2. Keep this design direction documented in the shared Plzeň standard so future implementation can be done once and reused across destination pages.
+3. Implement the shared CTA only as a separate, scoped feature after partner access, linking behavior, tracking, localization, and disclosure requirements are verified.
+4. When implemented, test representative city, region, and attraction pages in all seven locales and on desktop/mobile; confirm the map CTA remains primary and the affiliate CTA does not break layout or SEO.
+
+Do not claim hotel search, Stay22 integration, affiliate tracking, or commission functionality is live until implemented and verified.
