@@ -1,5 +1,5 @@
 {
-  "registry_version": 1877,
+  "registry_version": 1878,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99595,6 +99595,50 @@
         "Izola Isola"
       ],
       "editorial_notes": "Former island fishing town in Slovenian Istria. Medieval narrow lanes, mandrač old harbour, waterfront promenade and marina; St Maurus Church and tower on the high point; Manzioli Palace built in 1470, Venetian Gothic; Izolana – House of the Sea documents the town's island, fishing and fish-processing past. Map focus historic harbour/Manzioli Square 45.5367,13.6619 zoom 16. Hero photo Wikimedia Commons File:Izola harbour.jpg by Fuhrmann55, CC BY-SA 4.0. Sources: Slovenia Tourism https://www.slovenia.info/en/places-to-go/regions/mediterranean-karst-slovenia/izola ; Visit Izola https://www.visitizola.com/en/experiences/immerse-yourself-in-the-seaside-delights-of-izola ; Manzioli Palace https://www.visitizola.com/en/map/the-manzioli-and-lovisato-palaces ; Izolana https://www.visitizola.com/en/experiences/best-experiences/izolana-a-treasure-trove-of-marine-secrets"
+    },
+    {
+      "id": "hr-samobor",
+      "name": "Samobor",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/samobor",
+      "source_file": "seo-pages/places/croatia/samobor.js",
+      "coordinates": {
+        "lat": 45.8018,
+        "lon": 15.7096
+      },
+      "parent_id": "hr-zagrebacka-zupanija",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Samobor",
+        "de": "Samobor",
+        "en": "Samobor",
+        "es": "Samobor",
+        "fr": "Samobor",
+        "it": "Samobor",
+        "nl": "Samobor"
+      },
+      "aliases": [
+        "Samobor",
+        "Grad Samobor",
+        "Samobor, Croatia",
+        "Samobor, Zagreb County"
+      ],
+      "editorial_notes": "Historické město Zagrebačke županije západně od Záhřebu, se zachovaným centrem kolem náměstí krále Tomislava, tradiční kremšnitou a bermetem, Samoborským muzeem v někdejším sídle Ferda Livadiće a zříceninou středověkého Starého gradu na kopci Tepec. Reprezentativní mapový bod 45.8018,15.7096, zoom 16 (náměstí krále Tomislava a historické centrum). Hero fotografie Samobor main square.jpg, Robert Majetic, Wikimedia Commons, CC BY-SA 2.0. Zdroje: Visit Zagreb County Samobor; Croatia.hr; Samobor Museum/tourism materials; Wikimedia Commons File:Samobor main square.jpg. Samobor získal statut svobodného královského tržního města roku 1242 podle listiny Bély IV. Nearest 8 je globální evropský discovery scope."
     }
   ],
   "version": 1751

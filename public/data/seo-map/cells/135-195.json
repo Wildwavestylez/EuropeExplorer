@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-samobor",
+      "name": "Samobor",
+      "localized_names": {
+        "cs": "Samobor",
+        "de": "Samobor",
+        "en": "Samobor",
+        "es": "Samobor",
+        "fr": "Samobor",
+        "it": "Samobor",
+        "nl": "Samobor"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.8018,
+        "lon": 15.7096
+      },
+      "route": "/places/croatia/samobor",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "si-brezice",
       "name": "Brežice",
       "localized_names": {
