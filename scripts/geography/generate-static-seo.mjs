@@ -8,7 +8,8 @@ const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data
 import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, LOCALES } from './static-seo-targets.mjs'
 
 // CACHE BASELINE REPAIR: this shared generator change intentionally disables incremental mode once,
-// causing CI to rebuild and validate the complete static SEO cache baseline.
+// because the restored cache is missing unaffected Posavska locale pages. CI must render and
+// validate the complete static SEO baseline before incremental runs can safely resume.
 // All SEO pages are rendered through the existing page and discovery middleware
 // at build time; page sources live in seo-pages/, outside the Functions bundle.
 const ROOT = process.cwd()
