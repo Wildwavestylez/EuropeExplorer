@@ -2581,751 +2581,750 @@ První společně potvrzené destinace v pořadí výroby:
 2557. Zaprešić – významné město Zagrebačke županije, příměstské centrum západně od Záhřebu s historickými sídly a parky — HOTOVO
 2558. Krapina – správní centrum župy, historické město a významné naleziště neandertálců — HOTOVO
 2559. Zabok – významné město župy, dopravní a obchodní centrum Zagorje s okolními historickými sídly — HOTOVO
-2560. Centrální Chorvatsko – zelené vnitrozemí, historická města, řeky, hrady a lázeňská místa
-2561. Slavonie – východní nížiny, údolí Drávy a Sávy, historická města a přírodní parky
-2562. Istrie – jadranský poloostrov historických měst, vinic, olivových hájů a pobřežních letovisek
-2563. Kvarner – oblast přístavů, ostrovů, horského zázemí a jadranských letovisek
-2564. Severní Dalmácie – pobřeží a ostrovy kolem Zadaru, historická města a národní parky
-2565. Střední Dalmácie – dalmatské pobřeží a ostrovy, historická města pod horským masivem
-2566. Jižní Dalmácie – jižní pobřeží, ostrovy, Dubrovník a údolí Neretvy
-2567. Lika a Gorski kotar – horská a krasová vnitrozemská oblast, lesy, jezera a národní parky
-2568. Plitvická jezera – národní park s kaskádami jezer, vodopády a lesními stezkami
-2569. Sisak – správní centrum župy, historické říční město s římskými kořeny a pevností
-2570. Kutina – významné město župy, centrum Moslaviny s průmyslovou tradicí a přírodním okolím
-2571. Karlovac – správní centrum župy, pevnostní město na soutoku čtyř řek
-2572. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra
-2573. Varaždin – správní centrum župy, barokní historické město s hradem a kulturní tradicí
-2574. Ivanec – významné město župy, centrum pod Ivanščicí s průmyslovou historií a turistickými trasami
-2575. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei
-2576. Križevci – významné město župy, historické centrum s kostely a kulturními památkami
-2577. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi
-2578. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí
-2579. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
-2580. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare
-2581. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
-2582. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
-2583. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
-2584. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
-2585. Požega – správní centrum župy, historické město s barokním náměstím a kulturní tradicí
-2586. Pakrac – významné město župy, historické sídlo na úpatí Papuku s kulturním dědictvím
-2587. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
-2588. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie
-2589. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
-2590. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu
-2591. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
-2592. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
-2593. Šibenik – správní centrum župy, historické přístavní město s katedrálou UNESCO a pevnostmi
-2594. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
-2595. Vukovar – správní centrum župy, historické město na Dunaji s říční promenádou a památníky
-2596. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím
-2597. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem
-2598. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi
-2599. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
-2600. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
-2601. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
-2602. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
-2603. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
-2604. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
-2605. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
-2606. Rovinj – ikonické istrijské letovisko s benátským starým městem, přístavem, ostrovy a plážemi
-2607. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty
-2608. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem
-2609. Novigrad (Istrie) – malebné pobřežní letovisko s přístavem, starým městem a rodinnými plážemi
-2610. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem
-2611. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou
-2612. Medulin – jižní istrijské letovisko s písečnou pláží Bijeca, zátokami a blízkostí mysu Kamenjak
-2613. Rabac – letovisko na východním pobřeží Istrie s tyrkysovými zátokami, plážemi a výhledy na ostrov Cres
-2614. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací
-2615. Krk – ostrovní turistické centrum s historickým městem, plážemi, přístavy a propojením mostem s pevninou
-2616. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní
-2617. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi
-2618. Novalja – známé letovisko na ostrově Pag s plážemi, zátokami a živou letní scénou
-2619. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem
-2620. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány
-2621. Primošten – dalmatské pobřežní letovisko na poloostrově s historickým jádrem, plážemi a vinicemi
-2622. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy
-2623. Trogir – historické pobřežní město UNESCO u Splitu s marinami, plážemi a ostrovním zázemím
-2624. Omiš – dalmatské letovisko u ústí Cetiny s plážemi, kaňonem, raftingem a horskou krajinou
-2625. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem
-2626. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo
-2627. Hvar – ostrovní město a letovisko s historickým centrem, pevností, přístavem a plážovými zátokami
-2628. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami
-2629. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi
-2630. Orebić – pobřežní letovisko na Pelješaci s plážemi, výhledy na Korčulu a možnostmi výletů na ostrovy
-2631. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
-2632. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií
-2633. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo
+2560. Centrální Chorvatsko a Slavonie – zelené vnitrozemí, historická města, řeky, hrady, nížiny a přírodní parky
+2561. Sisak – správní centrum župy, historické říční město s římskými kořeny a pevností
+2562. Kutina – významné město župy, centrum Moslaviny s průmyslovou tradicí a přírodním okolím
+2563. Karlovac – správní centrum župy, pevnostní město na soutoku čtyř řek
+2564. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra
+2565. Varaždin – správní centrum župy, barokní historické město s hradem a kulturní tradicí
+2566. Ivanec – významné město župy, centrum pod Ivanščicí s průmyslovou historií a turistickými trasami
+2567. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei
+2568. Križevci – významné město župy, historické centrum s kostely a kulturními památkami
+2569. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi
+2570. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí
+2571. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
+2572. Kvarner – oblast přístavů, ostrovů, horského zázemí a jadranských letovisek
+2573. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare
+2574. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
+2575. Lika a Gorski kotar – horská a krasová vnitrozemská oblast, lesy, jezera a národní parky
+2576. Plitvická jezera – národní park s kaskádami jezer, vodopády a lesními stezkami
+2577. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
+2578. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
+2579. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
+2580. Požega – správní centrum župy, historické město s barokním náměstím a kulturní tradicí
+2581. Pakrac – významné město župy, historické sídlo na úpatí Papuku s kulturním dědictvím
+2582. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
+2583. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie
+2584. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
+2585. Severní Dalmácie – pobřeží a ostrovy kolem Zadaru, historická města a národní parky
+2586. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu
+2587. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
+2588. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
+2589. Šibenik – správní centrum župy, historické přístavní město s katedrálou UNESCO a pevnostmi
+2590. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
+2591. Vukovar – správní centrum župy, historické město na Dunaji s říční promenádou a památníky
+2592. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím
+2593. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem
+2594. Střední Dalmácie – dalmatské pobřeží a ostrovy, historická města pod horským masivem
+2595. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi
+2596. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
+2597. Istrie – jadranský poloostrov historických měst, vinic, olivových hájů a pobřežních letovisek
+2598. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
+2599. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
+2600. Jižní Dalmácie – jižní pobřeží, ostrovy, Dubrovník a údolí Neretvy
+2601. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
+2602. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
+2603. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
+2604. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
+2605. Rovinj – ikonické istrijské letovisko s benátským starým městem, přístavem, ostrovy a plážemi
+2606. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty
+2607. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem
+2608. Novigrad (Istrie) – malebné pobřežní letovisko s přístavem, starým městem a rodinnými plážemi
+2609. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem
+2610. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou
+2611. Medulin – jižní istrijské letovisko s písečnou pláží Bijeca, zátokami a blízkostí mysu Kamenjak
+2612. Rabac – letovisko na východním pobřeží Istrie s tyrkysovými zátokami, plážemi a výhledy na ostrov Cres
+2613. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací
+2614. Krk – ostrovní turistické centrum s historickým městem, plážemi, přístavy a propojením mostem s pevninou
+2615. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní
+2616. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi
+2617. Novalja – známé letovisko na ostrově Pag s plážemi, zátokami a živou letní scénou
+2618. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem
+2619. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány
+2620. Primošten – dalmatské pobřežní letovisko na poloostrově s historickým jádrem, plážemi a vinicemi
+2621. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy
+2622. Trogir – historické pobřežní město UNESCO u Splitu s marinami, plážemi a ostrovním zázemím
+2623. Omiš – dalmatské letovisko u ústí Cetiny s plážemi, kaňonem, raftingem a horskou krajinou
+2624. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem
+2625. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo
+2626. Hvar – ostrovní město a letovisko s historickým centrem, pevností, přístavem a plážovými zátokami
+2627. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami
+2628. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi
+2629. Orebić – pobřežní letovisko na Pelješaci s plážemi, výhledy na Korčulu a možnostmi výletů na ostrovy
+2630. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
+2631. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií
+2632. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo
 
-2634. Francie
-2635. Île-de-France
-2636. Paris
-2637. Melun
-2638. Meaux
-2639. Versailles
-2640. Saint-Germain-en-Laye
-2641. Évry-Courcouronnes
-2642. Massy
-2643. Nanterre
-2644. Boulogne-Billancourt
-2645. Bobigny
-2646. Saint-Denis
-2647. Créteil
-2648. Vitry-sur-Seine
-2649. Cergy
-2650. Argenteuil
-2651. Hauts-de-France
-2652. Lille
-2653. Roubaix
-2654. Valenciennes
-2655. Arras
-2656. Calais
-2657. Boulogne-sur-Mer
-2658. Amiens
-2659. Abbeville
-2660. Beauvais
-2661. Compiègne
-2662. Laon
-2663. Saint-Quentin
+2633. Francie
+2634. Île-de-France
+2635. Paris
+2636. Melun
+2637. Meaux
+2638. Versailles
+2639. Saint-Germain-en-Laye
+2640. Évry-Courcouronnes
+2641. Massy
+2642. Nanterre
+2643. Boulogne-Billancourt
+2644. Bobigny
+2645. Saint-Denis
+2646. Créteil
+2647. Vitry-sur-Seine
+2648. Cergy
+2649. Argenteuil
+2650. Hauts-de-France
+2651. Lille
+2652. Roubaix
+2653. Valenciennes
+2654. Arras
+2655. Calais
+2656. Boulogne-sur-Mer
+2657. Amiens
+2658. Abbeville
+2659. Beauvais
+2660. Compiègne
+2661. Laon
+2662. Saint-Quentin
 
-2664. Normandie
-2665. Rouen
-2666. Le Havre
-2667. Caen
-2668. Lisieux
-2669. Saint-Lô
-2670. Cherbourg-en-Cotentin
-2671. Évreux
-2672. Vernon
-2673. Alençon
-2674. Flers
+2663. Normandie
+2664. Rouen
+2665. Le Havre
+2666. Caen
+2667. Lisieux
+2668. Saint-Lô
+2669. Cherbourg-en-Cotentin
+2670. Évreux
+2671. Vernon
+2672. Alençon
+2673. Flers
 
-2675. Grand Est
-2676. Charleville-Mézières
-2677. Sedan
-2678. Troyes
-2679. Romilly-sur-Seine
-2680. Châlons-en-Champagne
-2681. Reims
-2682. Chaumont — HOTOVO
-2683. Saint-Dizier
-2684. Nancy
-2685. Vandœuvre-lès-Nancy
-2686. Bar-le-Duc
-2687. Verdun
-2688. Metz
-2689. Thionville
-2690. Strasbourg
-2691. Haguenau
-2692. Colmar
-2693. Mulhouse
-2694. Épinal
-2695. Saint-Dié-des-Vosges
+2674. Grand Est
+2675. Charleville-Mézières
+2676. Sedan
+2677. Troyes
+2678. Romilly-sur-Seine
+2679. Châlons-en-Champagne
+2680. Reims
+2681. Chaumont — HOTOVO
+2682. Saint-Dizier
+2683. Nancy
+2684. Vandœuvre-lès-Nancy
+2685. Bar-le-Duc
+2686. Verdun
+2687. Metz
+2688. Thionville
+2689. Strasbourg
+2690. Haguenau
+2691. Colmar
+2692. Mulhouse
+2693. Épinal
+2694. Saint-Dié-des-Vosges
 
-2696. Bourgogne-Franche-Comté
-2697. Dijon
-2698. Beaune
-2699. Besançon
-2700. Montbéliard
-2701. Lons-le-Saunier
-2702. Dole
-2703. Nevers
-2704. Cosne-Cours-sur-Loire
-2705. Vesoul
-2706. Héricourt
-2707. Mâcon
-2708. Chalon-sur-Saône
-2709. Auxerre
-2710. Sens
-2711. Belfort
-2712. Delle
+2695. Bourgogne-Franche-Comté
+2696. Dijon
+2697. Beaune
+2698. Besançon
+2699. Montbéliard
+2700. Lons-le-Saunier
+2701. Dole
+2702. Nevers
+2703. Cosne-Cours-sur-Loire
+2704. Vesoul
+2705. Héricourt
+2706. Mâcon
+2707. Chalon-sur-Saône
+2708. Auxerre
+2709. Sens
+2710. Belfort
+2711. Delle
 
-2713. Centre-Val de Loire
-2714. Bourges
-2715. Vierzon
-2716. Chartres
-2717. Dreux
-2718. Châteauroux
-2719. Issoudun
-2720. Tours
-2721. Joué-lès-Tours
-2722. Blois
-2723. Romorantin-Lanthenay
-2724. Orléans
-2725. Olivet
+2712. Centre-Val de Loire
+2713. Bourges
+2714. Vierzon
+2715. Chartres
+2716. Dreux
+2717. Châteauroux
+2718. Issoudun
+2719. Tours
+2720. Joué-lès-Tours
+2721. Blois
+2722. Romorantin-Lanthenay
+2723. Orléans
+2724. Olivet
 
-2726. Pays de la Loire
-2727. Nantes
-2728. Saint-Nazaire
-2729. Angers
-2730. Cholet
-2731. Laval
-2732. Château-Gontier-sur-Mayenne
-2733. Le Mans
-2734. La Flèche
-2735. La Roche-sur-Yon
-2736. Les Sables-d'Olonne
+2725. Pays de la Loire
+2726. Nantes
+2727. Saint-Nazaire
+2728. Angers
+2729. Cholet
+2730. Laval
+2731. Château-Gontier-sur-Mayenne
+2732. Le Mans
+2733. La Flèche
+2734. La Roche-sur-Yon
+2735. Les Sables-d'Olonne
 
-2737. Bretagne
-2738. Saint-Brieuc
-2739. Lannion
-2740. Quimper
-2741. Brest
-2742. Rennes
-2743. Saint-Malo
-2744. Vannes
-2745. Lorient
+2736. Bretagne
+2737. Saint-Brieuc
+2738. Lannion
+2739. Quimper
+2740. Brest
+2741. Rennes
+2742. Saint-Malo
+2743. Vannes
+2744. Lorient
 
-2746. Nouvelle-Aquitaine
-2747. Angoulême
-2748. Cognac
-2749. La Rochelle
-2750. Rochefort
-2751. Tulle
-2752. Brive-la-Gaillarde
-2753. Guéret
-2754. Aubusson
-2755. Périgueux
-2756. Bergerac
-2757. Bordeaux
-2758. Mérignac
-2759. Mont-de-Marsan
-2760. Dax
-2761. Agen
-2762. Villeneuve-sur-Lot
-2763. Pau
-2764. Bayonne
-2765. Niort
-2766. Bressuire
-2767. Poitiers
-2768. Châtellerault
-2769. Limoges
-2770. Saint-Junien
+2745. Nouvelle-Aquitaine
+2746. Angoulême
+2747. Cognac
+2748. La Rochelle
+2749. Rochefort
+2750. Tulle
+2751. Brive-la-Gaillarde
+2752. Guéret
+2753. Aubusson
+2754. Périgueux
+2755. Bergerac
+2756. Bordeaux
+2757. Mérignac
+2758. Mont-de-Marsan
+2759. Dax
+2760. Agen
+2761. Villeneuve-sur-Lot
+2762. Pau
+2763. Bayonne
+2764. Niort
+2765. Bressuire
+2766. Poitiers
+2767. Châtellerault
+2768. Limoges
+2769. Saint-Junien
 
-2771. Auvergne-Rhône-Alpes
-2772. Bourg-en-Bresse
-2773. Oyonnax
-2774. Moulins
-2775. Montluçon
-2776. Privas
-2777. Annonay
-2778. Aurillac
-2779. Saint-Flour
-2780. Valence
-2781. Montélimar
-2782. Grenoble
-2783. Vienne
-2784. Saint-Étienne
-2785. Roanne
-2786. Le Puy-en-Velay
-2787. Yssingeaux
-2788. Clermont-Ferrand
-2789. Riom
-2790. Lyon
-2791. Villeurbanne
-2792. Chambéry
-2793. Aix-les-Bains
-2794. Annecy
-2795. Thonon-les-Bains
+2770. Auvergne-Rhône-Alpes
+2771. Bourg-en-Bresse
+2772. Oyonnax
+2773. Moulins
+2774. Montluçon
+2775. Privas
+2776. Annonay
+2777. Aurillac
+2778. Saint-Flour
+2779. Valence
+2780. Montélimar
+2781. Grenoble
+2782. Vienne
+2783. Saint-Étienne
+2784. Roanne
+2785. Le Puy-en-Velay
+2786. Yssingeaux
+2787. Clermont-Ferrand
+2788. Riom
+2789. Lyon
+2790. Villeurbanne
+2791. Chambéry
+2792. Aix-les-Bains
+2793. Annecy
+2794. Thonon-les-Bains
 
-2796. Occitanie
-2797. Foix
-2798. Pamiers
-2799. Carcassonne
-2800. Narbonne
-2801. Nîmes
-2802. Alès
-2803. Toulouse
-2804. Colomiers
-2805. Auch
-2806. Condom
-2807. Montpellier
-2808. Béziers
-2809. Cahors
-2810. Figeac
-2811. Mende
-2812. Marvejols
-2813. Perpignan
-2814. Canet-en-Roussillon
-2815. Tarbes
-2816. Lourdes
-2817. Rodez
-2818. Millau
-2819. Montauban
-2820. Castelsarrasin
+2795. Occitanie
+2796. Foix
+2797. Pamiers
+2798. Carcassonne
+2799. Narbonne
+2800. Nîmes
+2801. Alès
+2802. Toulouse
+2803. Colomiers
+2804. Auch
+2805. Condom
+2806. Montpellier
+2807. Béziers
+2808. Cahors
+2809. Figeac
+2810. Mende
+2811. Marvejols
+2812. Perpignan
+2813. Canet-en-Roussillon
+2814. Tarbes
+2815. Lourdes
+2816. Rodez
+2817. Millau
+2818. Montauban
+2819. Castelsarrasin
 
-2821. Provence-Alpes-Côte d'Azur (PACA)
-2822. Digne-les-Bains
-2823. Manosque
-2824. Gap
-2825. Briançon
-2826. Nice
-2827. Cannes
-2828. Marseille
-2829. Aix-en-Provence
-2830. Toulon
-2831. Draguignan
-2832. Avignon
-2833. Orange
+2820. Provence-Alpes-Côte d'Azur (PACA)
+2821. Digne-les-Bains
+2822. Manosque
+2823. Gap
+2824. Briançon
+2825. Nice
+2826. Cannes
+2827. Marseille
+2828. Aix-en-Provence
+2829. Toulon
+2830. Draguignan
+2831. Avignon
+2832. Orange
 
-2834. Corse
-2835. Ajaccio
-2836. Bastia
-2837. Porto-Vecchio
-2838. Corte
+2833. Corse
+2834. Ajaccio
+2835. Bastia
+2836. Porto-Vecchio
+2837. Corte
 
-2839. Saint-Tropez
-2840. Monaco
+2838. Saint-Tropez
+2839. Monaco
 
-2841. Andorra
-2842. Andorra la Vella
+2840. Andorra
+2841. Andorra la Vella
 
-2843. España
+2842. España
 
-2844. Andalucía
-2845. Almería
-2846. El Ejido
-2847. Cádiz
-2848. Jerez de la Frontera
-2849. Córdoba
-2850. Lucena
-2851. Granada
-2852. Motril
-2853. Huelva
-2854. Lepe
-2855. Jaén
-2856. Linares
-2857. Málaga
-2858. Marbella
-2859. Sevilla
-2860. Dos Hermanas
+2843. Andalucía
+2844. Almería
+2845. El Ejido
+2846. Cádiz
+2847. Jerez de la Frontera
+2848. Córdoba
+2849. Lucena
+2850. Granada
+2851. Motril
+2852. Huelva
+2853. Lepe
+2854. Jaén
+2855. Linares
+2856. Málaga
+2857. Marbella
+2858. Sevilla
+2859. Dos Hermanas
 
-2861. Aragón
-2862. Huesca
-2863. Monzón
-2864. Teruel
-2865. Alcañiz
-2866. Zaragoza
-2867. Calatayud
+2860. Aragón
+2861. Huesca
+2862. Monzón
+2863. Teruel
+2864. Alcañiz
+2865. Zaragoza
+2866. Calatayud
 
-2868. Asturias
-2869. Oviedo
-2870. Gijón
+2867. Asturias
+2868. Oviedo
+2869. Gijón
 
-2871. Islas Baleares
-2872. Palma
-2873. Manacor
+2870. Islas Baleares
+2871. Palma
+2872. Manacor
 
-2874. País Vasco
-2875. Bilbao
-2876. Barakaldo
-2877. Vitoria-Gasteiz
-2878. Llodio
-2879. San Sebastián
-2880. Irun
+2873. País Vasco
+2874. Bilbao
+2875. Barakaldo
+2876. Vitoria-Gasteiz
+2877. Llodio
+2878. San Sebastián
+2879. Irun
 
-2881. Extremadura
-2882. Badajoz
-2883. Mérida
-2884. Cáceres
-2885. Plasencia
+2880. Extremadura
+2881. Badajoz
+2882. Mérida
+2883. Cáceres
+2884. Plasencia
 
-2886. Galicia
-2887. A Coruña
-2888. Santiago de Compostela
-2889. Lugo
-2890. Monforte de Lemos
-2891. Ourense
-2892. O Barco de Valdeorras
-2893. Pontevedra
-2894. Vigo
+2885. Galicia
+2886. A Coruña
+2887. Santiago de Compostela
+2888. Lugo
+2889. Monforte de Lemos
+2890. Ourense
+2891. O Barco de Valdeorras
+2892. Pontevedra
+2893. Vigo
 
-2895. Islas Canarias
-2896. Las Palmas de Gran Canaria
-2897. Telde
-2898. Santa Cruz de Tenerife
-2899. San Cristóbal de La Laguna
+2894. Islas Canarias
+2895. Las Palmas de Gran Canaria
+2896. Telde
+2897. Santa Cruz de Tenerife
+2898. San Cristóbal de La Laguna
 
-2900. Cantabria
-2901. Santander
-2902. Torrelavega
+2899. Cantabria
+2900. Santander
+2901. Torrelavega
 
-2903. Castilla-La Mancha
-2904. Albacete
-2905. Hellín
-2906. Ciudad Real
-2907. Puertollano
-2908. Cuenca
-2909. Tarancón
-2910. Guadalajara
-2911. Azuqueca de Henares
-2912. Toledo
-2913. Talavera de la Reina
+2902. Castilla-La Mancha
+2903. Albacete
+2904. Hellín
+2905. Ciudad Real
+2906. Puertollano
+2907. Cuenca
+2908. Tarancón
+2909. Guadalajara
+2910. Azuqueca de Henares
+2911. Toledo
+2912. Talavera de la Reina
 
-2914. Cataluña
-2915. Barcelona
-2916. L'Hospitalet de Llobregat
-2917. Girona
-2918. Figueres
-2919. Lleida
-2920. Tàrrega
-2921. Tarragona
-2922. Reus
+2913. Cataluña
+2914. Barcelona
+2915. L'Hospitalet de Llobregat
+2916. Girona
+2917. Figueres
+2918. Lleida
+2919. Tàrrega
+2920. Tarragona
+2921. Reus
 
-2923. Castilla y León
-2924. Ávila
-2925. Arévalo
-2926. Burgos
-2927. Miranda de Ebro
-2928. León
-2929. Ponferrada
-2930. Palencia
-2931. Aguilar de Campoo
-2932. Salamanca
-2933. Béjar
-2934. Segovia
-2935. Cuéllar
-2936. Soria
-2937. Almazán
-2938. Valladolid
-2939. Medina del Campo
-2940. Zamora
-2941. Benavente
+2922. Castilla y León
+2923. Ávila
+2924. Arévalo
+2925. Burgos
+2926. Miranda de Ebro
+2927. León
+2928. Ponferrada
+2929. Palencia
+2930. Aguilar de Campoo
+2931. Salamanca
+2932. Béjar
+2933. Segovia
+2934. Cuéllar
+2935. Soria
+2936. Almazán
+2937. Valladolid
+2938. Medina del Campo
+2939. Zamora
+2940. Benavente
 
-2942. La Rioja
-2943. Logroño
-2944. Calahorra
+2941. La Rioja
+2942. Logroño
+2943. Calahorra
 
-2945. Comunidad de Madrid
-2946. Madrid
-2947. Alcalá de Henares
+2944. Comunidad de Madrid
+2945. Madrid
+2946. Alcalá de Henares
 
-2948. Región de Murcia
-2949. Murcia
-2950. Cartagena
+2947. Región de Murcia
+2948. Murcia
+2949. Cartagena
 
-2951. Navarra
-2952. Pamplona
-2953. Tudela
+2950. Navarra
+2951. Pamplona
+2952. Tudela
 
-2954. Comunitat Valenciana
-2955. Castellón de la Plana
-2956. Vila-real
-2957. Valencia
-2958. Gandia
-2959. Alicante
-2960. Elche
+2953. Comunitat Valenciana
+2954. Castellón de la Plana
+2955. Vila-real
+2956. Valencia
+2957. Gandia
+2958. Alicante
+2959. Elche
 
-2961. Gibraltar
-2962. Ceuta
-2963. Melilla
+2960. Gibraltar
+2961. Ceuta
+2962. Melilla
 
-2964. Portugal
-2965. Distrito de Aveiro
-2966. Aveiro
-2967. Espinho
-2968. Distrito de Beja
-2969. Beja
-2970. Serpa
-2971. Distrito de Braga
-2972. Braga
-2973. Guimarães
-2974. Distrito de Bragança
-2975. Bragança
-2976. Mirandela
-2977. Distrito de Castelo Branco
-2978. Castelo Branco
-2979. Covilhã
-2980. Distrito de Coimbra
-2981. Coimbra
-2982. Figueira da Foz
-2983. Distrito de Évora
-2984. Évora
-2985. Estremoz
-2986. Distrito de Faro
-2987. Faro
-2988. Portimão
-2989. Distrito da Guarda
-2990. Guarda
-2991. Seia
-2992. Distrito de Leiria
-2993. Leiria
-2994. Caldas da Rainha
-2995. Distrito de Lisboa
-2996. Lisboa
-2997. Sintra
-2998. Distrito de Portalegre
-2999. Portalegre
-3000. Elvas
-3001. Distrito do Porto
-3002. Porto
-3003. Vila Nova de Gaia
-3004. Distrito de Santarém
-3005. Santarém
-3006. Tomar
-3007. Distrito de Setúbal
-3008. Setúbal
-3009. Almada
-3010. Distrito de Viana do Castelo
-3011. Viana do Castelo
-3012. Ponte de Lima
-3013. Distrito de Vila Real
-3014. Vila Real
-3015. Chaves
-3016. Distrito de Viseu
-3017. Viseu
-3018. Lamego
-3019. Região Autónoma dos Açores
-3020. Ponta Delgada
-3021. Angra do Heroísmo
-3022. Horta
-3023. Ilha de São Miguel
-3024. Ilha Terceira
-3025. Ilha do Faial
-3026. Ilha do Pico
-3027. Ilha de São Jorge
-3028. Ilha Graciosa
-3029. Ilha das Flores
-3030. Ilha do Corvo
-3031. Ilha de Santa Maria
-3032. Região Autónoma da Madeira
-3033. Funchal
-3034. Câmara de Lobos
-3035. Porto Santo
+2963. Portugal
+2964. Distrito de Aveiro
+2965. Aveiro
+2966. Espinho
+2967. Distrito de Beja
+2968. Beja
+2969. Serpa
+2970. Distrito de Braga
+2971. Braga
+2972. Guimarães
+2973. Distrito de Bragança
+2974. Bragança
+2975. Mirandela
+2976. Distrito de Castelo Branco
+2977. Castelo Branco
+2978. Covilhã
+2979. Distrito de Coimbra
+2980. Coimbra
+2981. Figueira da Foz
+2982. Distrito de Évora
+2983. Évora
+2984. Estremoz
+2985. Distrito de Faro
+2986. Faro
+2987. Portimão
+2988. Distrito da Guarda
+2989. Guarda
+2990. Seia
+2991. Distrito de Leiria
+2992. Leiria
+2993. Caldas da Rainha
+2994. Distrito de Lisboa
+2995. Lisboa
+2996. Sintra
+2997. Distrito de Portalegre
+2998. Portalegre
+2999. Elvas
+3000. Distrito do Porto
+3001. Porto
+3002. Vila Nova de Gaia
+3003. Distrito de Santarém
+3004. Santarém
+3005. Tomar
+3006. Distrito de Setúbal
+3007. Setúbal
+3008. Almada
+3009. Distrito de Viana do Castelo
+3010. Viana do Castelo
+3011. Ponte de Lima
+3012. Distrito de Vila Real
+3013. Vila Real
+3014. Chaves
+3015. Distrito de Viseu
+3016. Viseu
+3017. Lamego
+3018. Região Autónoma dos Açores
+3019. Ponta Delgada
+3020. Angra do Heroísmo
+3021. Horta
+3022. Ilha de São Miguel
+3023. Ilha Terceira
+3024. Ilha do Faial
+3025. Ilha do Pico
+3026. Ilha de São Jorge
+3027. Ilha Graciosa
+3028. Ilha das Flores
+3029. Ilha do Corvo
+3030. Ilha de Santa Maria
+3031. Região Autónoma da Madeira
+3032. Funchal
+3033. Câmara de Lobos
+3034. Porto Santo
 
-3036. Crna Gora (Černá Hora) – přehled státu, jadranského pobřeží, horských oblastí, historických měst a dovolenkových letovisek
-3037. Podgorica
-3038. Nikšić
-3039. Pljevlja
-3040. Bijelo Polje
-3041. Cetinje
-3042. Bar
-3043. Ulcinj
-3044. Budva
-3045. Kotor
-3046. Herceg Novi
-3047. Tivat
-3048. Berane
-3049. Rožaje
-3050. Plav
-3051. Žabljak
-3052. Kolašin
-3053. Plužine
-3054. Danilovgrad
-3055. Mojkovac
-3056. Petrovac na Moru – pobřežní letovisko s plážemi a historickým centrem
-3057. Sveti Stefan – ikonické ostrovní letovisko a pláže Budvanské riviéry
-3058. Perast – historické pobřežní městečko v Bokě Kotorské s ostrovními kostely
-3059. Ada Bojana – ostrovní plážová oblast a přírodní lokalita u Ulcinje
-3060. Durmitor – horský národní park, jezera, kaňony a turistické trasy
+3035. Crna Gora (Černá Hora) – přehled státu, jadranského pobřeží, horských oblastí, historických měst a dovolenkových letovisek
+3036. Podgorica
+3037. Nikšić
+3038. Pljevlja
+3039. Bijelo Polje
+3040. Cetinje
+3041. Bar
+3042. Ulcinj
+3043. Budva
+3044. Kotor
+3045. Herceg Novi
+3046. Tivat
+3047. Berane
+3048. Rožaje
+3049. Plav
+3050. Žabljak
+3051. Kolašin
+3052. Plužine
+3053. Danilovgrad
+3054. Mojkovac
+3055. Petrovac na Moru – pobřežní letovisko s plážemi a historickým centrem
+3056. Sveti Stefan – ikonické ostrovní letovisko a pláže Budvanské riviéry
+3057. Perast – historické pobřežní městečko v Bokě Kotorské s ostrovními kostely
+3058. Ada Bojana – ostrovní plážová oblast a přírodní lokalita u Ulcinje
+3059. Durmitor – horský národní park, jezera, kaňony a turistické trasy
 
-3061. Shqipëria (Albánie) – přehled státu, jadranského a Jónského pobřeží, historických měst, hor a dovolenkových destinací
-3062. Tiranë
-3063. Durrës
-3064. Shkodër
-3065. Vlorë
-3066. Sarandë
-3067. Berat
-3068. Gjirokastër
-3069. Korçë
-3070. Elbasan
-3071. Fier
-3072. Lezhë
-3073. Krujë
-3074. Pogradec
-3075. Përmet
-3076. Lushnjë
-3077. Kavajë
-3078. Kukës
-3079. Peshkopi
-3080. Burrel
-3081. Tepelenë
-3082. Librazhd
-3083. Gramsh
-3084. Ersekë
-3085. Ksamil – oblíbené letovisko s tyrkysovými plážemi a ostrovy
-3086. Himarë – pobřežní městečko a letovisko Albánské riviéry
-3087. Dhërmi – plážové letovisko podél Jónského pobřeží
-3088. Borsh – dlouhá pobřežní pláž a letovisko na Albánské riviéře
-3089. Qeparo – pobřežní letovisko s historickou vesnicí a plážemi
-3090. Jalë – zátoka a plážová turistická oblast
-3091. Golem – velké přímořské letovisko jižně od Durrës
-3092. Shëngjin – pobřežní letovisko u Lezhë s písečnými plážemi
-3093. Velipojë – plážové letovisko na severu Albánie
-3094. Divjakë – pobřežní přírodní a turistická oblast u laguny
-3095. Spille – klidnější pobřežní letovisko s dlouhou pláží
-3096. Theth – horská vesnice a turistické centrum v Albánských Alpách
-3097. Valbonë – horské údolí a výchozí bod treků v Albánských Alpách
-3098. Tushemisht – turistická obec u Ohridského jezera
-3099. Zvërnec – ostrovní klášter a pobřežní přírodní lokalita u Vlorë
-
+3060. Shqipëria (Albánie) – přehled státu, jadranského a Jónského pobřeží, historických měst, hor a dovolenkových destinací
+3061. Tiranë
+3062. Durrës
+3063. Shkodër
+3064. Vlorë
+3065. Sarandë
+3066. Berat
+3067. Gjirokastër
+3068. Korçë
+3069. Elbasan
+3070. Fier
+3071. Lezhë
+3072. Krujë
+3073. Pogradec
+3074. Përmet
+3075. Lushnjë
+3076. Kavajë
+3077. Kukës
+3078. Peshkopi
+3079. Burrel
+3080. Tepelenë
+3081. Librazhd
+3082. Gramsh
+3083. Ersekë
+3084. Ksamil – oblíbené letovisko s tyrkysovými plážemi a ostrovy
+3085. Himarë – pobřežní městečko a letovisko Albánské riviéry
+3086. Dhërmi – plážové letovisko podél Jónského pobřeží
+3087. Borsh – dlouhá pobřežní pláž a letovisko na Albánské riviéře
+3088. Qeparo – pobřežní letovisko s historickou vesnicí a plážemi
+3089. Jalë – zátoka a plážová turistická oblast
+3090. Golem – velké přímořské letovisko jižně od Durrës
+3091. Shëngjin – pobřežní letovisko u Lezhë s písečnými plážemi
+3092. Velipojë – plážové letovisko na severu Albánie
+3093. Divjakë – pobřežní přírodní a turistická oblast u laguny
+3094. Spille – klidnější pobřežní letovisko s dlouhou pláží
+3095. Theth – horská vesnice a turistické centrum v Albánských Alpách
+3096. Valbonë – horské údolí a výchozí bod treků v Albánských Alpách
+3097. Tushemisht – turistická obec u Ohridského jezera
+3098. Zvërnec – ostrovní klášter a pobřežní přírodní lokalita u Vlorë
 
 
-3100. Ελλάδα (Řecko)
 
-3101. Athény
-3102. Pireus
+3099. Ελλάδα (Řecko)
 
-3103. Soluň
-3104. Katerini
-3105. Polygyros
+3100. Athény
+3101. Pireus
 
-3106. Kavala
-3107. Alexandroupoli
-3108. Xanthi
+3102. Soluň
+3103. Katerini
+3104. Polygyros
 
-3109. Kastoria
-3110. Florina
+3105. Kavala
+3106. Alexandroupoli
+3107. Xanthi
 
-3111. Ioannina
-3112. Parga
-3113. Preveza
+3108. Kastoria
+3109. Florina
 
-3114. Volos
-3115. Larisa
-3116. Kalambaka
-3117. Skiathos
+3110. Ioannina
+3111. Parga
+3112. Preveza
 
-3118. Korfu
-3119. Lefkada
-3120. Argostoli
-3121. Zakynthos
+3113. Volos
+3114. Larisa
+3115. Kalambaka
+3116. Skiathos
 
-3122. Patras
-3123. Nafpaktos
-3124. Olympia
+3117. Korfu
+3118. Lefkada
+3119. Argostoli
+3120. Zakynthos
 
-3125. Delphi
-3126. Arachova
-3127. Chalkida
-3128. Karpenisi
-3129. Théby (Thiva)
+3121. Patras
+3122. Nafpaktos
+3123. Olympia
 
-3130. Nafplio
-3131. Kalamata
-3132. Sparta
-3133. Monemvasia
-3134. Pylos
+3124. Delphi
+3125. Arachova
+3126. Chalkida
+3127. Karpenisi
+3128. Théby (Thiva)
 
-3135. Mytilene
-3136. Chios
-3137. Samos
+3129. Nafplio
+3130. Kalamata
+3131. Sparta
+3132. Monemvasia
+3133. Pylos
 
-3138. Rhodos
-3139. Kos
-3140. Santorini
-3141. Mykonos
-3142. Naxos
-3143. Paros
-3144. Syros
+3134. Mytilene
+3135. Chios
+3136. Samos
 
-3145. Heraklion
-3146. Chania
-3147. Rethymno
-3148. Agios Nikolaos
+3137. Rhodos
+3138. Kos
+3139. Santorini
+3140. Mykonos
+3141. Naxos
+3142. Paros
+3143. Syros
+
+3144. Heraklion
+3145. Chania
+3146. Rethymno
+3147. Agios Nikolaos
 
 Řecká letoviska
-3149. Vouliagmeni – pobřežní letovisko u Athén s plážemi a přímořskou promenádou
-3150. Neos Marmaras – letovisko na poloostrově Sithonia s přístavem a plážemi
-3151. Sarti – plážové letovisko na Sithonii s výhledy na Athos
-3152. Sivota – přístavní letovisko v Epiru s ostrovy a zátokami
-3153. Tsagarada – horská vesnice v Pelionu s tradiční architekturou a zeleným okolím
-3154. Koukounaries – plážová oblast na Skiathosu s borovicemi a písečným pobřežím
-3155. Paleokastritsa – známé korfské letovisko s členitými zátokami a klášterem
-3156. Sidari – severní letovisko Korfu s plážemi a skalními útvary Canal d’Amour
-3157. Nidri – letovisko na Lefkadě s přístavem a výlety na okolní ostrovy
-3158. Laganas – rušné plážové letovisko na Zakynthosu u zátoky s mořskými želvami
-3159. Tolo – pobřežní letovisko na Argolském poloostrově s písečnou pláží
-3160. Porto Heli – přístavní letovisko na východě Peloponésu s marinou a zátokami
-3161. Faliraki – oblíbené plážové letovisko na Rhodosu s dlouhým pobřežím
-3162. Lindos – historická vesnice a letovisko na Rhodosu s akropolí a plážemi
-3163. Kardamena – přímořské letovisko na Kosu s plážemi a živým centrem
-3164. Oia – ikonická vesnice Santorini s výhledy na kalderu a západy slunce
-3165. Kamari – plážové letovisko Santorini s černým sopečným pískem
-3166. Naoussa – přístavní letovisko na Parosu s tradičními uličkami a plážemi
-3167. Elounda – elegantní pobřežní letovisko na Krétě s výhledy na záliv Mirabello
-3168. Hersonissos – rušné krétské letovisko s plážemi a turistickým zázemím
-3169. Malia – krétské plážové letovisko s historickým palácovým areálem
-3170. Plakias – klidnější letovisko na jižním pobřeží Kréty s širokou pláží
-3171. Matala – pobřežní letovisko na Krétě se známými jeskyněmi a pláží
+3148. Vouliagmeni – pobřežní letovisko u Athén s plážemi a přímořskou promenádou
+3149. Neos Marmaras – letovisko na poloostrově Sithonia s přístavem a plážemi
+3150. Sarti – plážové letovisko na Sithonii s výhledy na Athos
+3151. Sivota – přístavní letovisko v Epiru s ostrovy a zátokami
+3152. Tsagarada – horská vesnice v Pelionu s tradiční architekturou a zeleným okolím
+3153. Koukounaries – plážová oblast na Skiathosu s borovicemi a písečným pobřežím
+3154. Paleokastritsa – známé korfské letovisko s členitými zátokami a klášterem
+3155. Sidari – severní letovisko Korfu s plážemi a skalními útvary Canal d’Amour
+3156. Nidri – letovisko na Lefkadě s přístavem a výlety na okolní ostrovy
+3157. Laganas – rušné plážové letovisko na Zakynthosu u zátoky s mořskými želvami
+3158. Tolo – pobřežní letovisko na Argolském poloostrově s písečnou pláží
+3159. Porto Heli – přístavní letovisko na východě Peloponésu s marinou a zátokami
+3160. Faliraki – oblíbené plážové letovisko na Rhodosu s dlouhým pobřežím
+3161. Lindos – historická vesnice a letovisko na Rhodosu s akropolí a plážemi
+3162. Kardamena – přímořské letovisko na Kosu s plážemi a živým centrem
+3163. Oia – ikonická vesnice Santorini s výhledy na kalderu a západy slunce
+3164. Kamari – plážové letovisko Santorini s černým sopečným pískem
+3165. Naoussa – přístavní letovisko na Parosu s tradičními uličkami a plážemi
+3166. Elounda – elegantní pobřežní letovisko na Krétě s výhledy na záliv Mirabello
+3167. Hersonissos – rušné krétské letovisko s plážemi a turistickým zázemím
+3168. Malia – krétské plážové letovisko s historickým palácovým areálem
+3169. Plakias – klidnější letovisko na jižním pobřeží Kréty s širokou pláží
+3170. Matala – pobřežní letovisko na Krétě se známými jeskyněmi a pláží
 
-3172. България (Bulharsko) – přehled státu, černomořského pobřeží, historických měst, hor a dovolenkových letovisek
+3171. България (Bulharsko) – přehled státu, černomořského pobřeží, historických měst, hor a dovolenkových letovisek
 
-3173. Blagoevgrad – správní centrum bulharské oblasti
-3174. Petrich – další významné město oblasti Blagoevgrad
-3175. Burgas – správní centrum bulharské oblasti
-3176. Aytos – další významné město oblasti Burgas
-3177. Varna – správní centrum bulharské oblasti
-3178. Provadia – další významné město oblasti Varna
-3179. Veliko Tarnovo – správní centrum bulharské oblasti
-3180. Gorna Oryahovitsa – další významné město oblasti Veliko Tarnovo
-3181. Vidin – správní centrum bulharské oblasti
-3182. Belogradchik – další významné město oblasti Vidin
-3183. Vratsa – správní centrum bulharské oblasti
-3184. Kozloduy – další významné město oblasti Vratsa
-3185. Gabrovo – správní centrum bulharské oblasti
-3186. Sevlievo – další významné město oblasti Gabrovo
-3187. Dobrich – správní centrum bulharské oblasti
-3188. Balchik – další významné město oblasti Dobrich
-3189. Kardzhali – správní centrum bulharské oblasti
-3190. Momchilgrad – další významné město oblasti Kardzhali
-3191. Kyustendil – správní centrum bulharské oblasti
-3192. Dupnitsa – další významné město oblasti Kyustendil
-3193. Lovech – správní centrum bulharské oblasti
-3194. Troyan – další významné město oblasti Lovech
-3195. Montana – správní centrum bulharské oblasti
-3196. Lom – další významné město oblasti Montana
-3197. Pazardzhik – správní centrum bulharské oblasti
-3198. Velingrad – další významné město oblasti Pazardzhik
-3199. Pernik – správní centrum bulharské oblasti
-3200. Radomir – další významné město oblasti Pernik
-3201. Pleven – správní centrum bulharské oblasti
-3202. Cherven Bryag – další významné město oblasti Pleven
-3203. Plovdiv – správní centrum bulharské oblasti
-3204. Asenovgrad – další významné město oblasti Plovdiv
-3205. Razgrad – správní centrum bulharské oblasti
-3206. Isperih – další významné město oblasti Razgrad
-3207. Ruse – správní centrum bulharské oblasti
-3208. Byala – další významné město oblasti Ruse
-3209. Silistra – správní centrum bulharské oblasti
-3210. Tutrakan – další významné město oblasti Silistra
-3211. Sliven – správní centrum bulharské oblasti
-3212. Nova Zagora – další významné město oblasti Sliven
-3213. Smolyan – správní centrum bulharské oblasti
-3214. Devin – další významné město oblasti Smolyan
-3215. Sofia (oblast) – správní centrum bulharské oblasti
-3216. Samokov – další významné město oblasti Sofia (oblast)
-3217. Sofia (stolitsa) – správní centrum bulharské oblasti
-3218. Stara Zagora – správní centrum bulharské oblasti
-3219. Kazanlak – další významné město oblasti Stara Zagora
-3220. Targovishte – správní centrum bulharské oblasti
-3221. Popovo – další významné město oblasti Targovishte
-3222. Haskovo – správní centrum bulharské oblasti
-3223. Dimitrovgrad – další významné město oblasti Haskovo
-3224. Shumen – správní centrum bulharské oblasti
-3225. Veliki Preslav – další významné město oblasti Shumen
-3226. Yambol – správní centrum bulharské oblasti
-3227. Elhovo – další významné město oblasti Yambol
+3172. Blagoevgrad – správní centrum bulharské oblasti
+3173. Petrich – další významné město oblasti Blagoevgrad
+3174. Burgas – správní centrum bulharské oblasti
+3175. Aytos – další významné město oblasti Burgas
+3176. Varna – správní centrum bulharské oblasti
+3177. Provadia – další významné město oblasti Varna
+3178. Veliko Tarnovo – správní centrum bulharské oblasti
+3179. Gorna Oryahovitsa – další významné město oblasti Veliko Tarnovo
+3180. Vidin – správní centrum bulharské oblasti
+3181. Belogradchik – další významné město oblasti Vidin
+3182. Vratsa – správní centrum bulharské oblasti
+3183. Kozloduy – další významné město oblasti Vratsa
+3184. Gabrovo – správní centrum bulharské oblasti
+3185. Sevlievo – další významné město oblasti Gabrovo
+3186. Dobrich – správní centrum bulharské oblasti
+3187. Balchik – další významné město oblasti Dobrich
+3188. Kardzhali – správní centrum bulharské oblasti
+3189. Momchilgrad – další významné město oblasti Kardzhali
+3190. Kyustendil – správní centrum bulharské oblasti
+3191. Dupnitsa – další významné město oblasti Kyustendil
+3192. Lovech – správní centrum bulharské oblasti
+3193. Troyan – další významné město oblasti Lovech
+3194. Montana – správní centrum bulharské oblasti
+3195. Lom – další významné město oblasti Montana
+3196. Pazardzhik – správní centrum bulharské oblasti
+3197. Velingrad – další významné město oblasti Pazardzhik
+3198. Pernik – správní centrum bulharské oblasti
+3199. Radomir – další významné město oblasti Pernik
+3200. Pleven – správní centrum bulharské oblasti
+3201. Cherven Bryag – další významné město oblasti Pleven
+3202. Plovdiv – správní centrum bulharské oblasti
+3203. Asenovgrad – další významné město oblasti Plovdiv
+3204. Razgrad – správní centrum bulharské oblasti
+3205. Isperih – další významné město oblasti Razgrad
+3206. Ruse – správní centrum bulharské oblasti
+3207. Byala – další významné město oblasti Ruse
+3208. Silistra – správní centrum bulharské oblasti
+3209. Tutrakan – další významné město oblasti Silistra
+3210. Sliven – správní centrum bulharské oblasti
+3211. Nova Zagora – další významné město oblasti Sliven
+3212. Smolyan – správní centrum bulharské oblasti
+3213. Devin – další významné město oblasti Smolyan
+3214. Sofia (oblast) – správní centrum bulharské oblasti
+3215. Samokov – další významné město oblasti Sofia (oblast)
+3216. Sofia (stolitsa) – správní centrum bulharské oblasti
+3217. Stara Zagora – správní centrum bulharské oblasti
+3218. Kazanlak – další významné město oblasti Stara Zagora
+3219. Targovishte – správní centrum bulharské oblasti
+3220. Popovo – další významné město oblasti Targovishte
+3221. Haskovo – správní centrum bulharské oblasti
+3222. Dimitrovgrad – další významné město oblasti Haskovo
+3223. Shumen – správní centrum bulharské oblasti
+3224. Veliki Preslav – další významné město oblasti Shumen
+3225. Yambol – správní centrum bulharské oblasti
+3226. Elhovo – další významné město oblasti Yambol
 
 
-3228. Kavarna – přímořské město u mysu Kaliakra
-3229. Albena – velké rodinné plážové letovisko
-3230. Zlaté písky (Golden Sands) – významné černomořské turistické centrum
-3231. Kranevo – menší letovisko mezi Albenou a Varnou
-3232. Sveti Konstantin i Elena – lázeňské a pobřežní letovisko
-3233. Byala – přímořské město s plážemi
-3234. Obzor – plážové město mezi Varnou a Burgasem
-3235. Sveti Vlas – moderní letovisko s přístavem
-3236. Slunečné pobřeží (Sunny Beach) – velké bulharské plážové letovisko
-3237. Nesebar – historické pobřežní město UNESCO
-3238. Ravda – turistické letovisko u Nesebaru
-3239. Pomorie – historické město a lázeňská oblast
-3240. Chernomorets – klidnější přímořské městečko
-3241. Sozopol – historické pobřežní město a letovisko
-3242. Duni – resortní letovisko na jižním pobřeží
-3243. Primorsko – oblíbené letovisko s dlouhými plážemi
-3244. Kiten – menší prázdninové město
-3245. Lozenets – pobřežní letovisko na jihu Bulharska
-3246. Tsarevo – přímořské město u pohoří Strandža
-3247. Ahtopol – malé historické pobřežní město
-3248. Sinemorets – jižní letovisko u ústí řeky Veleky
-3249. Rezovo – nejjižnější pobřežní vesnice u turecké hranice
+3227. Kavarna – přímořské město u mysu Kaliakra
+3228. Albena – velké rodinné plážové letovisko
+3229. Zlaté písky (Golden Sands) – významné černomořské turistické centrum
+3230. Kranevo – menší letovisko mezi Albenou a Varnou
+3231. Sveti Konstantin i Elena – lázeňské a pobřežní letovisko
+3232. Byala – přímořské město s plážemi
+3233. Obzor – plážové město mezi Varnou a Burgasem
+3234. Sveti Vlas – moderní letovisko s přístavem
+3235. Slunečné pobřeží (Sunny Beach) – velké bulharské plážové letovisko
+3236. Nesebar – historické pobřežní město UNESCO
+3237. Ravda – turistické letovisko u Nesebaru
+3238. Pomorie – historické město a lázeňská oblast
+3239. Chernomorets – klidnější přímořské městečko
+3240. Sozopol – historické pobřežní město a letovisko
+3241. Duni – resortní letovisko na jižním pobřeží
+3242. Primorsko – oblíbené letovisko s dlouhými plážemi
+3243. Kiten – menší prázdninové město
+3244. Lozenets – pobřežní letovisko na jihu Bulharska
+3245. Tsarevo – přímořské město u pohoří Strandža
+3246. Ahtopol – malé historické pobřežní město
+3247. Sinemorets – jižní letovisko u ústí řeky Veleky
+3248. Rezovo – nejjižnější pobřežní vesnice u turecké hranice
