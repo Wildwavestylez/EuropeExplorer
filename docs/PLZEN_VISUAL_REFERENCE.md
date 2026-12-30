@@ -285,7 +285,9 @@ Destination pages may later include a shared, localized accommodation-search CTA
 
 ### 17.1 Placement and visual treatment
 
-- Future placement: near the end of the destination page, after the editorial story / fact panel and Nearest 8 discovery section, immediately before the simple footer.
+- Future placement: **inside the main destination-content flow, after the editorial story and fact panel, but before Nearest 8**. Prefer placing it immediately after the localized “Did you know?” fact panel.
+- This is a deliberate visitor-journey position: the visitor has already learned about and connected with the destination, so accommodation search feels like a useful next step rather than an advertisement shown before the destination story. It remains visible without being buried at the very bottom.
+- Do not place the CTA directly below the hero, above the editorial story, or after Nearest 8 / immediately before the footer.
 - Keep it visually subordinate to the hero's primary map CTA. It must not compete with the destination H1, map action, or editorial content.
 - Follow the approved Plzeň design system: dark navy panel, restrained blue-gray border, warm amber/orange CTA accent, Manrope for the CTA label, DM Sans for supporting copy, and generous but compact spacing.
 - Use a concise localized invitation and one clear button, for example “Find accommodation nearby” / “Search hotels nearby”; adapt naturally to each language rather than translating word-for-word.
@@ -308,7 +310,7 @@ Destination pages may later include a shared, localized accommodation-search CTA
 
 ### 17.4 Rollout boundaries
 
-1. During the corrective pass, preserve the current page structure and footer; do not insert visible placeholder buttons, empty CTA panels, provider scripts, or provisional affiliate URLs.
+1. During the corrective pass, preserve the current live page structure and footer; do not insert visible placeholder buttons, empty CTA panels, provider scripts, or provisional affiliate URLs. The approved future position is after the “Did you know?” fact panel and before Nearest 8.
 2. Keep this design direction documented in the shared Plzeň standard so future implementation can be done once and reused across destination pages.
 3. Implement the shared CTA only as a separate, scoped feature after partner access, linking behavior, tracking, localization, and disclosure requirements are verified.
 4. When implemented, test representative city, region, and attraction pages in all seven locales and on desktop/mobile; confirm the map CTA remains primary and the affiliate CTA does not break layout or SEO.
