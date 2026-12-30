@@ -7,7 +7,7 @@ const CENTER={lat:'45.2675',lon:'15.2246',zoom:'16'}
 const COUNTRY_PATH='/places/croatia/central-croatia-slavonia'
 const REGION_PATH='/places/croatia/central-croatia-slavonia'
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Z-280_Stari_grad_Ogulin_01.jpg?width=960',filePage:'https://commons.wikimedia.org/wiki/File:Z-280_Stari_grad_Ogulin_01.jpg',author:'Miroslav.vajdic',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}\nconst SUPPORTED=['cs','de','en','es','fr','it','nl']
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_HR",
     "country": "Chorvatsko",
