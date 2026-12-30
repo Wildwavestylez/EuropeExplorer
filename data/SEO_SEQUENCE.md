@@ -2558,7 +2558,7 @@ První společně potvrzené destinace v pořadí výroby:
 2535. Jugovzhodna Slovenija – jihovýchodní statistický region, krajina Dolenjska a Bílá krajina, řek, lesů a historických sídel — HOTOVO
 2536. Novo mesto – hlavní městské centrum regionu Jugovzhodna Slovenija, historické město na řece Krce s významným kulturním a průmyslovým zázemím — HOTOVO
 2537. Kočevje – významné město regionu Jugovzhodna Slovenija, centrum rozsáhlých lesů Kočevsko a přírody jižního Slovinska — HOTOVO
-2538. Primorsko-notranjska – jihozápadní vnitrozemský statistický region, krasových jezer, jeskyní, lesů a náhorní krajiny
+2538. Primorsko-notranjska – jihozápadní vnitrozemský statistický region, krasových jezer, jeskyní, lesů a náhorní krajiny — HOTOVO
 2539. Postojna – hlavní městské centrum regionu Primorsko-notranjska, známé Postojenskou jeskyní, krasovou krajinou a historickým centrem
 2540. Ilirska Bistrica – významné město regionu Primorsko-notranjska, centrum pod Snežnikem s lesnatou krajinou a trasami do hor
 2541. Osrednjeslovenska – centrální statistický region Slovinska, metropolitní zázemí hlavního města, řeky, kopce a kulturní památky
