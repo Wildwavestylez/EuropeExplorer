@@ -1,7 +1,7 @@
 {
-  "registry_version": 1857,
+  "registry_version": 1858,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "supported_languages": [
     "cs",
     "de",
@@ -98706,6 +98706,52 @@
         "https://www.slovenia.info/en/places-to-go/regions/alpine-slovenia/savinjska"
       ],
       "editorial_notes": "Seven-language destination page covering Roman Celeia, the Counts of Celje, Celje Castle and historic centre. Map centre 46.2309,15.2608 zoom 16. Hero photo metadata is pending independent verification and is not a publication blocker.",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "si-velenje",
+      "name": "Velenje",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "regional",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/velenje",
+      "source_file": "seo-pages/places/slovenia/velenje.js",
+      "coordinates": {
+        "lat": 46.3592,
+        "lon": 15.1103
+      },
+      "parent_id": "si-savinjska",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Velenje",
+        "de": "Velenje",
+        "en": "Velenje",
+        "es": "Velenje",
+        "fr": "Velenje",
+        "it": "Velenje",
+        "nl": "Velenje"
+      },
+      "aliases": [
+        "Wöllan"
+      ],
+      "sources": [
+        "https://www.velenje.si/",
+        "https://www.visitsaleska.si/",
+        "https://www.slovenia.info/"
+      ],
+      "notes": "Regional city in Savinjska, known for the medieval Velenje Castle, lignite mining history, planned modern centre and Velenje Lake. Map centre 46.3592, 15.1103, zoom 16. Main image attribution/license is unverified and must not block page publication.",
       "discovery_scope": "global"
     }
   ],
