@@ -85,6 +85,12 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
 }
 
 let renderTargets = TARGETS
+// Recover safely from an incomplete restored cache by rebuilding the complete static SEO baseline once.
+// This keeps incremental validation strict: no missing unaffected HTML is ever silently accepted.
+if (incrementalMode && Object.keys(previousCache.entries || {}).length < TARGETS.length * LOCALES.length) {
+  console.log('Incremental static SEO disabled: cache baseline is incomplete; rendering the full static SEO target set once.')
+  incrementalMode = false
+}
 if (incrementalMode) {
   if (!incrementalIds.size && process.env.EE_STATIC_SEO_ALLOW_EMPTY_TARGETS !== 'true') {
     throw new Error('Incremental static SEO build refused: no destination targets were selected.')
