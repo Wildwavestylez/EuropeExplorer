@@ -1,5 +1,5 @@
 {
-  "registry_version": 997,
+  "registry_version": 998,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -5254,6 +5254,59 @@
       "created_from": "SEO_SEQUENCE item 2544; seven-language regional hub page",
       "route": "/places/slovenia/gorenjska",
       "source_file": "seo-pages/places/slovenia/gorenjska.js"
+    },
+    {
+      "id": "si-goriska",
+      "name": "Goriška",
+      "country_codes": [
+        "SI"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Goriška",
+        "de": "Region Goriška",
+        "en": "Goriška Region",
+        "es": "Región de Goriška",
+        "fr": "Région de Goriška",
+        "it": "Regione Goriška",
+        "nl": "Regio Goriška"
+      },
+      "aliases": [
+        "Goriška",
+        "Goriska",
+        "Goriška statistical region",
+        "Western Slovenia",
+        "Soča Valley",
+        "Vipava Valley"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SI"
+        ],
+        "bbox": [
+          13.3,
+          45.5,
+          13.9,
+          46.2
+        ]
+      },
+      "editorial_notes": "Western Slovenian statistical region combining the Soča valley, Vipava valley vineyards, Goriška Brda, karst landscape and Nova Gorica-Gorizia cross-border urban area. Regional hub page, not a city node in global Nearest 8. Sources for editorial research: Slovenia tourism https://www.slovenia.info/en ; Soča Valley https://www.soca-valley.com/en/ ; Vipava Valley https://www.vipavskadolina.si/en/",
+      "created_from": "SEO_SEQUENCE item 2547; seven-language regional hub page",
+      "route": "/places/slovenia/goriska",
+      "source_file": "seo-pages/places/slovenia/goriska.js"
     }
   ]
 }
