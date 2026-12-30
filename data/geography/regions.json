@@ -1,5 +1,5 @@
 {
-  "registry_version": 995,
+  "registry_version": 996,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -5151,6 +5151,58 @@
       "editorial_notes": "Slovenia’s Primorsko-notranjska statistical region in the southwest, 1,456 km² and six municipalities: Bloke, Cerknica, Ilirska Bistrica, Loška dolina, Pivka and Postojna. Green Karst landscape includes intermittent Lake Cerknica, Postojna Cave, Predjama Castle, Rakov Škocjan natural bridges, Pivka seasonal lakes, forests and Snežnik massif. Regional hub page, not a city destination in global Nearest 8 graph. Sources: SURS https://www.stat.si/obcine/en/Region/Index/10 ; Green Karst https://notranjski-park.si/en/plan-your-trip/green-karst ; Notranjska tourism https://notranjska.com/en/",
       "route": "/places/slovenia/primorsko-notranjska",
       "source_file": "seo-pages/places/slovenia/primorsko-notranjska.js"
+    },
+    {
+      "id": "si-osrednjeslovenska",
+      "name": "Osrednjeslovenska",
+      "country_codes": [
+        "SI"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Osrednjeslovensko",
+        "de": "Region Osrednjeslovenska",
+        "en": "Osrednjeslovenska Region",
+        "es": "Región de Osrednjeslovenska",
+        "fr": "Région d’Osrednjeslovenska",
+        "it": "Regione Osrednjeslovenska",
+        "nl": "Osrednjeslovenska-regio"
+      },
+      "aliases": [
+        "Osrednjeslovenska",
+        "Central Slovenia",
+        "Central Slovenian statistical region",
+        "Ljubljana Region",
+        "Osrednja Slovenija"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SI"
+        ],
+        "bbox": [
+          13.9,
+          45.6,
+          15.2,
+          46.3
+        ]
+      },
+      "editorial_notes": "Central Slovenia statistical region, around Ljubljana and the Ljubljana Basin. SURS reports 2,334 km² and 25 municipalities, over 566,000 residents in 2024 and the country's highest population density. Region blends Ljubljana metropolitan/cultural hub with Ljubljansko barje wetlands, pre-Alpine hills, river valleys, Kamnik and Kamnik Alps, historic small towns and rural heritage. Region page is a curated regional guide, not a city node in global Nearest 8. Source: SURS https://www.stat.si/obcine/en/Region/Index/8 ; Visit Ljubljana https://www.visitljubljana.com/en/visitors/sights-and-activities/ljubljana-region ; https://www.visitljubljana.com/en/media/press-resources/a-perfect-base-for-exploring-slovenia-ljubljana-region",
+      "created_from": "SEO_SEQUENCE item 2541; seven-language regional hub page",
+      "route": "/places/slovenia/osrednjeslovenska",
+      "source_file": "seo-pages/places/slovenia/osrednjeslovenska.js"
     }
   ]
 }
