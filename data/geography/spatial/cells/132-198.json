@@ -1,0 +1,42 @@
+{
+  "cell_id": "132-198",
+  "bounds": {
+    "minLat": 42,
+    "maxLat": 43,
+    "minLon": 18,
+    "maxLon": 19
+  },
+  "destinations": [
+    {
+      "id": "hr-dubrovnik",
+      "name": "Dubrovnik",
+      "route": "/places/croatia/dubrovnik",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.6407,
+        "lon": 18.1083
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dubrovnik",
+        "de": "Dubrovnik",
+        "en": "Dubrovnik",
+        "es": "Dubrovnik",
+        "fr": "Dubrovnik",
+        "it": "Dubrovnik",
+        "nl": "Dubrovnik"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "registry_version": 1920,
+  "registry_version": 1921,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -101833,6 +101833,66 @@
         "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pula_Arena.jpg"
       },
       "editorial_notes": "Seven-language city landing page for Pula, southern Istria and Croatia's Adriatic coast. Coordinates 44.8738,13.8413, zoom 16; global discovery scope. Roman Arena/amphitheatre, Arch of the Sergii, Gate of Hercules, Roman forum and Temple of Augustus; main page photo of the Arena. Parent is the registered Istria destination hr-istria."
+    },
+    {
+      "id": "hr-dubrovnik",
+      "name": "Dubrovnik",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/dubrovnik",
+      "source_file": "seo-pages/places/croatia/dubrovnik.js",
+      "coordinates": {
+        "lat": 42.6407,
+        "lon": 18.1083
+      },
+      "parent_id": "hr-south-dalmatia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dubrovnik",
+        "de": "Dubrovnik",
+        "en": "Dubrovnik",
+        "es": "Dubrovnik",
+        "fr": "Dubrovnik",
+        "it": "Dubrovnik",
+        "nl": "Dubrovnik"
+      },
+      "aliases": [
+        "Dubrovnik Croatia",
+        "Dubrovnik Dalmatia",
+        "Ragusa",
+        "Dubrovnik Old Town"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/95/",
+        "https://www.dubrovnik.hr/uploads/pages/350/Dubrovnik-Management-plan-ENG.pdf",
+        "https://tzdubrovnik.hr/lang/13/user_files/novak/DRI_ENG_web.pdf"
+      ],
+      "official_sources": [
+        "https://www.dubrovnik.hr/",
+        "https://tzdubrovnik.hr/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik%20Old%20Town%201.jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Dubrovnik_Old_Town_1.jpg",
+        "author": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Seven-language city landing page for Dubrovnik, historic centre of southern Dalmatia and Dubrovnik-Neretva County. Coordinates 42.6407,18.1083, zoom 16; global discovery scope. Old City UNESCO-listed 1979; medieval walls, Stradun, Pile/Ploče gates, Onofrio Fountain, Franciscan monastery, Sponza Palace, St Blaise, Rector's Palace, Minčeta/Bokar/Revelin/Lovrijenac fortresses, old harbour and Lokrum view. Photo Dubrovnik Old Town 1.jpg by kallerna, CC BY-SA 4.0. Parent hr-south-dalmatia."
     }
   ],
   "version": 1751
