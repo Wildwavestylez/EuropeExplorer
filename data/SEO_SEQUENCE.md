@@ -2600,7 +2600,7 @@ První společně potvrzené destinace v pořadí výroby:
 2576. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím — HOTOVO
 2577. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran — HOTOVO
 2578. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem — HOTOVO
-2579. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
+2579. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím — HOTOVO
 2580. Požega – správní centrum župy, historické město s barokním náměstím a kulturní tradicí
 2581. Pakrac – významné město župy, historické sídlo na úpatí Papuku s kulturním dědictvím
 2582. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
