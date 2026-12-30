@@ -1,0 +1,40 @@
+{
+  "cell_id": "133-196",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "hr-split",
+      "name": "Split",
+      "localized_names": {
+        "cs": "Split",
+        "de": "Split",
+        "en": "Split",
+        "es": "Split",
+        "fr": "Split",
+        "it": "Spalato",
+        "nl": "Split"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.5081,
+        "lon": 16.4402
+      },
+      "route": "/places/croatia/split",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
