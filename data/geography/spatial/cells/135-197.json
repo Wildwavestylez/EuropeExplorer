@@ -39,6 +39,29 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-pakrac",
+      "name": "Pakrac",
+      "route": "/places/croatia/pakrac",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.4362,
+        "lon": 17.1945
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-pozega",
       "name": "Požega",
       "route": "/places/croatia/pozega",

@@ -1,5 +1,5 @@
 {
-  "registry_version": 1901,
+  "registry_version": 1902,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -100804,6 +100804,33 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       "editorial_notes": "Požega, historic city and county seat in central Slavonia’s Golden Valley, framed by Psunj, Papuk, Dilj and Požeška gora. Medieval fortress documented in 1227; Holy Trinity Square with baroque arcades and votive plague monument; St Teresa of Ávila church begun 1756 and consecrated 1763, 63m tower; became cathedral in 1997. First Slavonian grammar school founded 1699; 19th-century cultural legacy earned epithet Slavonian Athens. Coordinates for central visitor area 45.34,17.68, zoom 16. Main image St Teresa cathedral tower by Rosier-HR, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "hr-pakrac",
+      "name": "Pakrac",
+      "country": "HR",
+      "route": "/places/croatia/pakrac",
+      "source_file": "seo-pages/places/croatia/pakrac.js",
+      "coordinates": {
+        "lat": 45.4362,
+        "lon": 17.1945
+      },
+      "kind": "city",
+      "eligible_for_nearest_eight": true,
+      "type": "city",
+      "country_code": "HR",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
     }
   ],
   "version": 1751
