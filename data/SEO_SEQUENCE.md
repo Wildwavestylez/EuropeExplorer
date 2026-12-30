@@ -2576,95 +2576,85 @@ První společně potvrzené destinace v pořadí výroby:
 
 2553. Hrvatska (Chorvatsko) – přehled státu na Jadranu, historických měst, ostrovů, pobřeží, národních parků a středomořské i středoevropské krajiny — HOTOVO
 2554. Zagrebačka županija – župa obklopující hlavní město, zelené kopce, historická sídla a příměstskou krajinu — HOTOVO
-2555. Samobor – významné město Zagrebačke županije, historické centrum, náměstí, cukrářská tradice a výletní okolí — HOTOVO
-2556. Zaprešić – významné město Zagrebačke županije, příměstské centrum západně od Záhřebu s historickými sídly a parky — HOTOVO
-2557. Krapinsko-zagorska županija – župa severně od Záhřebu, zelené pahorky, hrady, lázně a tradiční zagorské vesnice — HOTOVO
-2558. Krapina – správní centrum župy, historické město a významné naleziště neandertálců — HOTOVO
-2559. Zabok – významné město župy, dopravní a obchodní centrum Zagorje s okolními historickými sídly — HOTOVO
-2560. Sisačko-moslavačka županija – župa podél řek Sávy a Kupy, historických měst, lesů a přírodních parků
-2561. Sisak – správní centrum župy, historické říční město s římskými kořeny a pevností
-2562. Kutina – významné město župy, centrum Moslaviny s průmyslovou tradicí a přírodním okolím
-2563. Karlovačka županija – župa řek, lesů, historických pevností a přechodu do horské oblasti
-2564. Karlovac – správní centrum župy, pevnostní město na soutoku čtyř řek
-2565. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra
-2566. Varaždinska županija – župa severního Chorvatska s historickými městy, lázněmi a zelenou krajinou
-2567. Varaždin – správní centrum župy, barokní historické město s hradem a kulturní tradicí
-2568. Ivanec – významné město župy, centrum pod Ivanščicí s průmyslovou historií a turistickými trasami
-2569. Koprivničko-križevačka županija – župa Podráví, zemědělské krajiny, historických měst a kulturních tradic
-2570. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei
-2571. Križevci – významné město župy, historické centrum s kostely a kulturními památkami
-2572. Bjelovarsko-bilogorska županija – župa vnitrozemí s lesy, zemědělskou krajinou, lázněmi a historickými městy
-2573. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi
-2574. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí
-2575. Primorsko-goranska županija – župa Kvarneru, přístavních měst, ostrovů, hor a jadranského pobřeží
-2576. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
-2577. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare
-2578. Ličko-senjska županija – rozlehlá župa hor, lesů, krasu, pobřeží a národních parků
-2579. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
-2580. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
-2581. Virovitičko-podravska županija – župa Podráví s říční krajinou, lesy, zemědělstvím a historickými městy
-2582. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
-2583. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
-2584. Požeško-slavonska županija – župa Slavonie s úrodnými pláněmi, vinicemi a horským pohořím Papuk
+2555. Krapinsko-zagorska županija – župa severně od Záhřebu, zelené pahorky, hrady, lázně a tradiční zagorské vesnice — HOTOVO
+2556. Istrie – jadranský poloostrov historických měst, vinic, olivových hájů a pobřežních letovisek
+2557. Kvarner – oblast přístavů, ostrovů, horského zázemí a jadranských letovisek
+2558. Severní Dalmácie – pobřeží a ostrovy kolem Zadaru, historická města a národní parky
+2559. Střední Dalmácie – dalmatské pobřeží a ostrovy, historická města pod horským masivem
+2560. Jižní Dalmácie – jižní pobřeží, ostrovy, Dubrovník a údolí Neretvy
+2561. Lika a Gorski kotar – horská a krasová vnitrozemská oblast, lesy, jezera a národní parky
+2562. Plitvická jezera – národní park s kaskádami jezer, vodopády a lesními stezkami
+2563. Centrální Chorvatsko – zelené vnitrozemí, historická města, řeky, hrady a lázeňská místa
+2564. Slavonie – východní nížiny, údolí Drávy a Sávy, historická města a přírodní parky
+2565. Samobor – významné město Zagrebačke županije, historické centrum, náměstí, cukrářská tradice a výletní okolí — HOTOVO
+2566. Zaprešić – významné město Zagrebačke županije, příměstské centrum západně od Záhřebu s historickými sídly a parky — HOTOVO
+2567. Krapina – správní centrum župy, historické město a významné naleziště neandertálců — HOTOVO
+2568. Zabok – významné město župy, dopravní a obchodní centrum Zagorje s okolními historickými sídly — HOTOVO
+2569. Sisak – správní centrum župy, historické říční město s římskými kořeny a pevností
+2570. Kutina – významné město župy, centrum Moslaviny s průmyslovou tradicí a přírodním okolím
+2571. Karlovac – správní centrum župy, pevnostní město na soutoku čtyř řek
+2572. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra
+2573. Varaždin – správní centrum župy, barokní historické město s hradem a kulturní tradicí
+2574. Ivanec – významné město župy, centrum pod Ivanščicí s průmyslovou historií a turistickými trasami
+2575. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei
+2576. Križevci – významné město župy, historické centrum s kostely a kulturními památkami
+2577. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi
+2578. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí
+2579. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
+2580. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare
+2581. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
+2582. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
+2583. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
+2584. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím
 2585. Požega – správní centrum župy, historické město s barokním náměstím a kulturní tradicí
 2586. Pakrac – významné město župy, historické sídlo na úpatí Papuku s kulturním dědictvím
-2587. Brodsko-posavska županija – župa podél Sávy, slavonské roviny, historických měst a přírodních oblastí
-2588. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
-2589. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie
-2590. Zadarska županija – župa severní Dalmácie, ostrovů, pobřeží, historických měst a přírodních parků
-2591. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
-2592. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu
-2593. Osječko-baranjska županija – župa východní Slavonie a Baranji, řek, úrodných rovin a kulturních měst
-2594. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
-2595. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
-2596. Šibensko-kninska županija – župa střední Dalmácie s ostrovy, historickým pobřežím a krasovým vnitrozemím
-2597. Šibenik – správní centrum župy, historické přístavní město s katedrálou UNESCO a pevnostmi
-2598. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
-2599. Vukovarsko-srijemska županija – župa východní Slavonie a Srijemu, řek, historických měst a zemědělské krajiny
-2600. Vukovar – správní centrum župy, historické město na Dunaji s říční promenádou a památníky
-2601. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím
-2602. Splitsko-dalmatinska županija – župa střední Dalmácie, pobřeží, ostrovů, hor a historických měst
-2603. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem
-2604. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi
-2605. Istarska županija – župa Istrie, poloostrova historických měst, vinic, olivových hájů a jadranského pobřeží
-2606. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
-2607. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
-2608. Dubrovačko-neretvanska županija – jižní župa Chorvatska, historického pobřeží, ostrovů a údolí Neretvy
-2609. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
-2610. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
-2611. Međimurska županija – nejsevernější župa Chorvatska mezi řekami Mura a Dráva, zelená krajina a vinařské tradice
-2612. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
-2613. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
-2614. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
-
-2615. Rovinj – ikonické istrijské letovisko s benátským starým městem, přístavem, ostrovy a plážemi
-2616. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty
-2617. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem
-2618. Novigrad (Istrie) – malebné pobřežní letovisko s přístavem, starým městem a rodinnými plážemi
-2619. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem
-2620. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou
-2621. Medulin – jižní istrijské letovisko s písečnou pláží Bijeca, zátokami a blízkostí mysu Kamenjak
-2622. Rabac – letovisko na východním pobřeží Istrie s tyrkysovými zátokami, plážemi a výhledy na ostrov Cres
-2623. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací
-2624. Krk – ostrovní turistické centrum s historickým městem, plážemi, přístavy a propojením mostem s pevninou
-2625. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní
-2626. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi
-2627. Novalja – známé letovisko na ostrově Pag s plážemi, zátokami a živou letní scénou
-2628. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem
-2629. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány
-2630. Primošten – dalmatské pobřežní letovisko na poloostrově s historickým jádrem, plážemi a vinicemi
-2631. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy
-2632. Trogir – historické pobřežní město UNESCO u Splitu s marinami, plážemi a ostrovním zázemím
-2633. Omiš – dalmatské letovisko u ústí Cetiny s plážemi, kaňonem, raftingem a horskou krajinou
-2634. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem
-2635. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo
-2636. Hvar – ostrovní město a letovisko s historickým centrem, pevností, přístavem a plážovými zátokami
-2637. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami
-2638. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi
-2639. Orebić – pobřežní letovisko na Pelješaci s plážemi, výhledy na Korčulu a možnostmi výletů na ostrovy
-2640. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
-2641. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií
-2642. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo
+2587. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
+2588. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie
+2589. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
+2590. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu
+2591. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
+2592. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
+2593. Šibenik – správní centrum župy, historické přístavní město s katedrálou UNESCO a pevnostmi
+2594. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
+2595. Vukovar – správní centrum župy, historické město na Dunaji s říční promenádou a památníky
+2596. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím
+2597. Split – správní centrum župy, město s Diokleciánovým palácem UNESCO a živým přístavem
+2598. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi
+2599. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí
+2600. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
+2601. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
+2602. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
+2603. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
+2604. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
+2605. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
+2606. Rovinj – ikonické istrijské letovisko s benátským starým městem, přístavem, ostrovy a plážemi
+2607. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty
+2608. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem
+2609. Novigrad (Istrie) – malebné pobřežní letovisko s přístavem, starým městem a rodinnými plážemi
+2610. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem
+2611. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou
+2612. Medulin – jižní istrijské letovisko s písečnou pláží Bijeca, zátokami a blízkostí mysu Kamenjak
+2613. Rabac – letovisko na východním pobřeží Istrie s tyrkysovými zátokami, plážemi a výhledy na ostrov Cres
+2614. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací
+2615. Krk – ostrovní turistické centrum s historickým městem, plážemi, přístavy a propojením mostem s pevninou
+2616. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní
+2617. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi
+2618. Novalja – známé letovisko na ostrově Pag s plážemi, zátokami a živou letní scénou
+2619. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem
+2620. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány
+2621. Primošten – dalmatské pobřežní letovisko na poloostrově s historickým jádrem, plážemi a vinicemi
+2622. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy
+2623. Trogir – historické pobřežní město UNESCO u Splitu s marinami, plážemi a ostrovním zázemím
+2624. Omiš – dalmatské letovisko u ústí Cetiny s plážemi, kaňonem, raftingem a horskou krajinou
+2625. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem
+2626. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo
+2627. Hvar – ostrovní město a letovisko s historickým centrem, pevností, přístavem a plážovými zátokami
+2628. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami
+2629. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi
+2630. Orebić – pobřežní letovisko na Pelješaci s plážemi, výhledy na Korčulu a možnostmi výletů na ostrovy
+2631. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
+2632. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií
+2633. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo
 
 2643. Francie
 2644. Île-de-France
