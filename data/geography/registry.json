@@ -1,5 +1,5 @@
 {
-  "registry_version": 1890,
+  "registry_version": 1891,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -100184,6 +100184,55 @@
         "https://commons.wikimedia.org/wiki/File:Bjelovar_pavillion.jpg"
       ],
       "editorial_notes": "Bjelovar-Bilogora županija, severní Chorvatsko. Založeno roku 1756 rozhodnutím Marie Terezie jako plánované vojenské a správní centrum vojenské hranice; pravoúhlý půdorys a centrální náměstí. Hudební pavilon na náměstí Eugena Kvaternika od architekta Zdenka Strižiće, otevřen 8.10.1943, původně bílý kámen z Brače; symbol města a park s alejemi. Barokní kostel sv. Terezie z Ávily 1772, dnes katedrála Bjelovarsko-križevecké diecéze; bývalá vojenská správa, městské muzeum, korzo a parky. Mapové centrum 45.89865,16.84221 zoom 16. Hero photo: Bjelovar pavillion.jpg, Fraxinus, CC BY-SA 3.0. Sedm jazyků, global discovery/Nearest 8. Zdroje: oficiální turistická organizace Bjelovar-Bilogora, město Bjelovar, Wikimedia Commons."
+    },
+    {
+      "id": "hr-daruvar",
+      "name": "Daruvar",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/daruvar",
+      "source_file": "seo-pages/places/croatia/daruvar.js",
+      "coordinates": {
+        "lat": 45.5906,
+        "lon": 17.2251
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Daruvar",
+        "de": "Daruvar",
+        "en": "Daruvar",
+        "es": "Daruvar",
+        "fr": "Daruvar",
+        "it": "Daruvar",
+        "nl": "Daruvar"
+      },
+      "aliases": [
+        "Daruvar Croatia",
+        "Daruvarske toplice",
+        "Aquae Balissae"
+      ],
+      "sources": [
+        "https://www.visitdaruvar.hr/en/dozivi-2/sport-i-rekreacija-sport-and-recreation/daruvarske-toplice-daruvar-spa.html",
+        "https://www.visitdaruvar.hr/en/otkrij-2/zanimljivosti/izvori-termalne-vode-thermal-water.html",
+        "https://www.visitdaruvar.hr/en/dozivi-2/aktivnosti-u-prirodi/daruvarske-toplice-daruvar-spa.html",
+        "https://commons.wikimedia.org/wiki/File:Druvarske_toplice,_Julijev_park_01.jpg"
+      ],
+      "editorial_notes": "Daruvar v západní Slavonii, Bjelovarsko-bilogorská župa, cca 45.5906,17.2251. Termální prameny 39,2–47,5 °C a léčivé peloidy/fango, římské Aquae Balissae; historický lázeňský park Julijev park s budovami Antunova kupka, Ivanova kupka, Švýcarský dům, Villa Arcadia a centrální bahenní lázně; komplex lázní tradice od 18. století, parková kompozice 150+ let. Silné centrum české menšiny v Chorvatsku, české kulturní instituce, školy a tradice; zámek Jankovićů, vinařství. Foto hero: Druvarske toplice, Julijev park 01.jpg, SMESNJAKphotoZ, CC BY-SA 4.0, Commons. Sedm jazyků, global discovery/Nearest 8. Zdroje: oficiální Visit Daruvar, Daruvar Spa, Wikimedia Commons."
     }
   ],
   "version": 1751
