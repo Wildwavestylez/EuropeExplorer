@@ -1,5 +1,5 @@
 {
-  "registry_version": 1896,
+  "registry_version": 1897,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -100495,6 +100495,68 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       "editorial_notes": "Independent national-park destination landing page in Croatia's Lika region. The Plitvice Lakes system has 16 named lakes, divided into Upper and Lower Lakes, connected by waterfalls and formed by active tufa/travertine barrier growth. Declared Croatia's first national park on 8 April 1949 and listed as UNESCO World Heritage in 1979. The park lies between Mala Kapela and Lička Plješivica ranges in a forested karst landscape; its wider catchment, forests and meadows are part of the conservation context. Coordinates 44.8800,15.6100, map zoom 13, centered on the central lake cascade. Seven localized editorial versions. Hero image of Veliki slap by AriannaGabi, Wikimedia Commons, CC BY-SA 4.0. Editorial facts verified from the official park website and UNESCO World Heritage Centre."
+    },
+    {
+      "id": "hr-gospic",
+      "name": "Gospić",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/gospic",
+      "source_file": "seo-pages/places/croatia/gospic.js",
+      "coordinates": {
+        "lat": 44.546,
+        "lon": 15.375
+      },
+      "parent_id": "hr-lika-gorski-kotar",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gospić",
+        "de": "Gospić",
+        "en": "Gospić",
+        "es": "Gospić",
+        "fr": "Gospić",
+        "it": "Gospić",
+        "nl": "Gospić"
+      },
+      "aliases": [
+        "Gospic",
+        "Gospić, Croatia",
+        "Gospić, Kroatien"
+      ],
+      "sources": [
+        "https://visitgospic.com/informations/the-town-of-gospic/",
+        "https://gospic.hr/gospic-za-turiste/",
+        "https://visit-lika.com/en/page/gospic",
+        "https://mcnikolatesla.hr/about-us/",
+        "https://commons.wikimedia.org/wiki/File:Gospi%C4%87,_Ulica_dr._Ante_Star%C4%8Devi%C4%87a.jpg"
+      ],
+      "official_sources": [
+        "https://visitgospic.com/",
+        "https://gospic.hr/gospic-za-turiste/",
+        "https://mcnikolatesla.hr/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gospi%C4%87%2C_Ulica_dr._Ante_Star%C4%8Devi%C4%87a.jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Gospi%C4%87,_Ulica_dr._Ante_Star%C4%8Devi%C4%87a.jpg",
+        "author": "Silverije",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Seven-language destination page for Gospić, county seat and cultural center of Lika-Senj County below the Velebit range. Historic sources state first mention in 1604; focus on the Annunciation church, Lika Museum, traditional regional architecture and nearby Smiljan, birthplace of Nikola Tesla, whose memorial center opened in 2006. Coordinates 44.5460,15.3750. Hero photo of Dr Ante Starčević Street by Silverije, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 1751

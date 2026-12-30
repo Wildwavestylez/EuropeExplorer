@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-gospic",
+      "name": "Gospić",
+      "localized_names": {
+        "cs": "Gospić",
+        "de": "Gospić",
+        "en": "Gospić",
+        "es": "Gospić",
+        "fr": "Gospić",
+        "it": "Gospić",
+        "nl": "Gospić"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.546,
+        "lon": 15.375
+      },
+      "route": "/places/croatia/gospic",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-plitvicka-jezera",
       "name": "Plitvice Lakes",
       "localized_names": {
