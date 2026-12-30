@@ -1,5 +1,5 @@
 {
-  "registry_version": 1864,
+  "registry_version": 1865,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99035,6 +99035,51 @@
         "https://www.zgodovinska-mesta.si/en/towns/novo-mesto/"
       ],
       "editorial_notes": "Novo mesto je významné administrativní, kulturní a hospodářské centrum regionu Jugovzhodna Slovenija v meandru řeky Krky. Městská práva udělil Rudolf IV. Habsburský 7. dubna 1365. Historické Glavni trg s arkádami je uváděno jako největší středověké náměstí ve Slovinsku. Město je známé archeologickými nálezy situl z doby železné, z lokality Kapiteljska njiva a Marof; oblast je přezdívána městem situlí. Katedrála sv. Mikuláše uchovává obraz od Tintoretta, františkánský klášter má historickou knihovnu. Řeka Krka, vinařská Trška Gora a Gorjanci tvoří charakteristické okolí. Reprezentativní mapový bod 45.8038,15.1693 u Glavni trg, zoom 16. Zdroje: město Novo mesto, Visit Novo mesto, Slovenia Tourism, Slovenian Historic Towns."
+    },
+    {
+      "id": "si-kocevje",
+      "name": "Kočevje",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/kocevje",
+      "source_file": "seo-pages/places/slovenia/kocevje.js",
+      "coordinates": {
+        "lat": 46.1209,
+        "lon": 14.8151
+      },
+      "parent_id": "si-jugovzhodna-slovenija",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kočevje",
+        "de": "Kočevje",
+        "en": "Kočevje",
+        "es": "Kočevje",
+        "fr": "Kočevje",
+        "it": "Kočevje",
+        "nl": "Kočevje"
+      },
+      "aliases": [
+        "Kočevje",
+        "Kocevje",
+        "Kočevje, Slovenia",
+        "Kočevje, Slovenia"
+      ],
+      "editorial_notes": "Významné město regionu Jugovzhodna Slovenija a centrum rozsáhlé lesní krajiny Kočevsko; historické městské centrum u řeky Rinža, Šeškov dom a kulturní dědictví Gottscheerů, jezero Kočevje a přístup do lesů s pralesem Krokar zapsaným na seznamu UNESCO. Souřadnice reprezentují centrum Kočevje, mapový deep link zoom 16. Hlavní fotografie má zobrazovat skutečný charakteristický pohled na centrum nebo Šeškov dom; fotografie neblokuje vydání.",
+      "created_from": "SEO_SEQUENCE item 2537; seven-language city landing"
     }
   ],
   "version": 1751
