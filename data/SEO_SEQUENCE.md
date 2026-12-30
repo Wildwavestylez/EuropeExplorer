@@ -2611,7 +2611,7 @@ První společně potvrzené destinace v pořadí výroby:
 2587. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou — HOTOVO
 2588. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí — HOTOVO
 2589. Šibenik – správní centrum župy, historické přístavní město s katedrálou UNESCO a pevnostmi — HOTOVO
-2590. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor
+2590. Knin – významné město župy, historické sídlo s mohutnou pevností a zázemím Dinárských hor — HOTOVO
 2591. Vukovar – správní centrum župy, historické město na Dunaji s říční promenádou a památníky
 2592. Vinkovci – významné město župy, jedno z nejstarších sídel v Evropě s archeologickým dědictvím
 2593. Střední Dalmácie – dalmatské pobřeží a ostrovy, historická města pod horským masivem
