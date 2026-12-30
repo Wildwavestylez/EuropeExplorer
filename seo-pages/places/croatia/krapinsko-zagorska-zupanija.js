@@ -206,7 +206,7 @@ const LANGS={
   "it": {
     "locale": "it_HR",
     "name": "Contea di Krapina-Zagorje",
-    "title": "Krapina-Zagorje – castelli, terme e colline verdi | Europe Explorer",
+    "title": "Contea di Krapina-Zagorje – castelli, terme e colline verdi | Europe Explorer",
     "description": "Scoprite Krapina-Zagorje a nord di Zagabria: colline verdi, castelli, terme, Krapina e borghi tradizionali.",
     "kicker": "Colline verdi, castelli storici e tradizione termale",
     "hook": "La contea di Krapina-Zagorje si trova a nord di Zagabria, tra colline verdi, vigneti, borghi e dimore storiche. Zagorje è nota per castelli, terme, cucina locale e il museo dei Neanderthal di Krapina.",
