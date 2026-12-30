@@ -1,0 +1,467 @@
+{
+  "destination_id": "hr-varazdin",
+  "locales": {
+    "cs": [
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "hr-krapina",
+        "name": "Krapina",
+        "route": "/places/croatia/krapina",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "hr-zabok",
+        "name": "Zabok",
+        "route": "/places/croatia/zabok",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 62
+      }
+    ],
+    "de": [
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "hr-krapina",
+        "name": "Krapina",
+        "route": "/places/croatia/krapina",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "hr-zabok",
+        "name": "Zabok",
+        "route": "/places/croatia/zabok",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 62
+      }
+    ],
+    "en": [
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "hr-krapina",
+        "name": "Krapina",
+        "route": "/places/croatia/krapina",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "hr-zabok",
+        "name": "Zabok",
+        "route": "/places/croatia/zabok",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 62
+      }
+    ],
+    "es": [
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "hr-krapina",
+        "name": "Krapina",
+        "route": "/places/croatia/krapina",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "hr-zabok",
+        "name": "Zabok",
+        "route": "/places/croatia/zabok",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 62
+      }
+    ],
+    "fr": [
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "hr-krapina",
+        "name": "Krapina",
+        "route": "/places/croatia/krapina",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "hr-zabok",
+        "name": "Zabok",
+        "route": "/places/croatia/zabok",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 62
+      }
+    ],
+    "it": [
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "hr-krapina",
+        "name": "Krapina",
+        "route": "/places/croatia/krapina",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "hr-zabok",
+        "name": "Zabok",
+        "route": "/places/croatia/zabok",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 62
+      }
+    ],
+    "nl": [
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "si-ptuj",
+        "name": "Ptuj",
+        "route": "/places/slovenia/ptuj",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "hr-krapina",
+        "name": "Krapina",
+        "route": "/places/croatia/krapina",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "hr-zabok",
+        "name": "Zabok",
+        "route": "/places/croatia/zabok",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "at-mureck",
+        "name": "Mureck",
+        "route": "/places/austria/mureck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 62
+      }
+    ]
+  }
+}
