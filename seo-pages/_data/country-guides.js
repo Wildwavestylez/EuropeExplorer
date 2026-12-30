@@ -1265,4 +1265,328 @@ export const COUNTRY_GUIDES = {
     }
   }
 }
+  croatia: {
+  "code": "HR",
+  "slug": "/places/croatia",
+  "schemaName": "Croatia",
+  "alternateNames": [
+    "Republic of Croatia",
+    "Hrvatska"
+  ],
+  "continent": "Europe",
+  "center": {
+    "lat": 45.8,
+    "lon": 15.98,
+    "zoom": 6
+  },
+  "regions": [
+    {
+      "names": {
+        "cs": "Istrie a severní Jadran",
+        "de": "Istrien und die nördliche Adria",
+        "en": "Istria and the northern Adriatic",
+        "es": "Istria y el Adriático norte",
+        "fr": "Istrie et Adriatique du Nord",
+        "it": "Istria e Adriatico settentrionale",
+        "nl": "Istrië en de noordelijke Adriatische kust"
+      },
+      "descriptions": {
+        "cs": "Rovinj, Pula, kamenná města, římské památky a středomořské zázemí.",
+        "de": "Rovinj, Pula, steinerne Altstädte, römische Denkmäler und mediterranes Hinterland.",
+        "en": "Rovinj, Pula, stone towns, Roman monuments and Mediterranean hinterland.",
+        "es": "Rovinj, Pula, ciudades de piedra, monumentos romanos y entorno mediterráneo.",
+        "fr": "Rovinj, Pula, villes de pierre, vestiges romains et arrière-pays méditerranéen.",
+        "it": "Rovigno, Pola, città in pietra, monumenti romani e entroterra mediterraneo.",
+        "nl": "Rovinj, Pula, stenen stadjes, Romeinse monumenten en mediterraan achterland."
+      }
+    },
+    {
+      "names": {
+        "cs": "Dalmácie a ostrovy",
+        "de": "Dalmatien und die Inseln",
+        "en": "Dalmatia and the islands",
+        "es": "Dalmacia y las islas",
+        "fr": "Dalmatie et les îles",
+        "it": "Dalmazia e le isole",
+        "nl": "Dalmatië en de eilanden"
+      },
+      "descriptions": {
+        "cs": "Split, Zadar, Dubrovník, členité pobřeží a ostrovy Hvar, Brač či Korčula.",
+        "de": "Split, Zadar, Dubrovnik, zerklüftete Küste und Inseln wie Hvar, Brač und Korčula.",
+        "en": "Split, Zadar, Dubrovnik, a indented coastline and islands such as Hvar, Brač and Korčula.",
+        "es": "Split, Zadar, Dubrovnik, costa recortada e islas como Hvar, Brač y Korčula.",
+        "fr": "Split, Zadar, Dubrovnik, littoral découpé et îles comme Hvar, Brač et Korčula.",
+        "it": "Spalato, Zara, Dubrovnik, costa frastagliata e isole come Hvar, Brač e Korčula.",
+        "nl": "Split, Zadar, Dubrovnik, grillige kust en eilanden als Hvar, Brač en Korčula."
+      }
+    },
+    {
+      "names": {
+        "cs": "Záhřeb a kontinentální Chorvatsko",
+        "de": "Zagreb und das kontinentale Kroatien",
+        "en": "Zagreb and continental Croatia",
+        "es": "Zagreb y la Croacia continental",
+        "fr": "Zagreb et la Croatie continentale",
+        "it": "Zagabria e Croazia continentale",
+        "nl": "Zagreb en continentaal Kroatië"
+      },
+      "descriptions": {
+        "cs": "Hlavní město, historické Slavonsko, řeky, lesy a panonská nížina.",
+        "de": "Hauptstadt, historisches Slawonien, Flüsse, Wälder und pannonische Ebene.",
+        "en": "The capital, historic Slavonia, rivers, forests and the Pannonian plain.",
+        "es": "La capital, Eslavonia histórica, ríos, bosques y llanura panónica.",
+        "fr": "La capitale, la Slavonie historique, rivières, forêts et plaine pannonienne.",
+        "it": "La capitale, la Slavonia storica, fiumi, foreste e pianura pannonica.",
+        "nl": "De hoofdstad, historisch Slavonië, rivieren, bossen en de Pannonische vlakte."
+      }
+    },
+    {
+      "names": {
+        "cs": "Lika, Gorski kotar a krasové hory",
+        "de": "Lika, Gorski kotar und Karstgebirge",
+        "en": "Lika, Gorski Kotar and karst mountains",
+        "es": "Lika, Gorski Kotar y montañas kársticas",
+        "fr": "Lika, Gorski Kotar et montagnes karstiques",
+        "it": "Lika, Gorski Kotar e montagne carsiche",
+        "nl": "Lika, Gorski Kotar en karstgebergte"
+      },
+      "descriptions": {
+        "cs": "Plitvická jezera, zalesněné hory, kaňony, prameny a národní parky.",
+        "de": "Plitvicer Seen, bewaldete Berge, Schluchten, Quellen und Nationalparks.",
+        "en": "Plitvice Lakes, forested mountains, canyons, springs and national parks.",
+        "es": "Lagos de Plitvice, montañas boscosas, cañones, manantiales y parques nacionales.",
+        "fr": "Lacs de Plitvice, montagnes boisées, canyons, sources et parcs nationaux.",
+        "it": "Laghi di Plitvice, montagne boscose, canyon, sorgenti e parchi nazionali.",
+        "nl": "Plitvic meren, beboste bergen, kloven, bronnen en nationale parken."
+      }
+    }
+  ],
+  "places": [
+    {
+      "names": {
+        "cs": "Záhřeb",
+        "de": "Zagreb",
+        "en": "Zagreb",
+        "es": "Zagreb",
+        "fr": "Zagreb",
+        "it": "Zagabria",
+        "nl": "Zagreb"
+      },
+      "descriptions": {
+        "cs": "Hlavní město s horním městem, katedrálou, trhy a živou kavárenskou kulturou.",
+        "de": "Hauptstadt mit Oberstadt, Kathedrale, Märkten und lebendiger Café-Kultur.",
+        "en": "The capital with an Upper Town, cathedral, markets and lively café culture.",
+        "es": "Capital con ciudad alta, catedral, mercados y animada cultura de cafés.",
+        "fr": "Capitale avec ville haute, cathédrale, marchés et culture des cafés.",
+        "it": "Capitale con città alta, cattedrale, mercati e vivace cultura dei caffè.",
+        "nl": "Hoofdstad met bovenstad, kathedraal, markten en levendige cafécultuur."
+      },
+      "route": "/places/croatia/zagreb"
+    },
+    {
+      "names": {
+        "cs": "Dubrovník",
+        "de": "Dubrovnik",
+        "en": "Dubrovnik",
+        "es": "Dubrovnik",
+        "fr": "Dubrovnik",
+        "it": "Dubrovnik",
+        "nl": "Dubrovnik"
+      },
+      "descriptions": {
+        "cs": "Městské hradby, kamenné ulice a historické centrum u jižního Jadranu.",
+        "de": "Stadtmauern, steinerne Gassen und historische Altstadt an der südlichen Adria.",
+        "en": "City walls, stone lanes and a historic centre on the southern Adriatic.",
+        "es": "Murallas, calles de piedra y centro histórico en el Adriático sur.",
+        "fr": "Remparts, ruelles de pierre et centre historique sur l’Adriatique méridionale.",
+        "it": "Mura, vicoli in pietra e centro storico sull’Adriatico meridionale.",
+        "nl": "Stadsmuren, stenen straatjes en historisch centrum aan de zuidelijke Adriatische Zee."
+      },
+      "route": "/places/croatia/dubrovnik"
+    },
+    {
+      "names": {
+        "cs": "Split",
+        "de": "Split",
+        "en": "Split",
+        "es": "Split",
+        "fr": "Split",
+        "it": "Spalato",
+        "nl": "Split"
+      },
+      "descriptions": {
+        "cs": "Diokleciánův palác, římské dědictví a přístavní promenáda.",
+        "de": "Diokletianpalast, römisches Erbe und Hafenpromenade.",
+        "en": "Diocletian’s Palace, Roman heritage and a waterfront promenade.",
+        "es": "Palacio de Diocleciano, legado romano y paseo marítimo.",
+        "fr": "Palais de Dioclétien, héritage romain et promenade portuaire.",
+        "it": "Palazzo di Diocleziano, eredità romana e lungomare.",
+        "nl": "Paleis van Diocletianus, Romeins erfgoed en boulevard aan zee."
+      },
+      "route": "/places/croatia/split"
+    },
+    {
+      "names": {
+        "cs": "Plitvická jezera",
+        "de": "Plitvicer Seen",
+        "en": "Plitvice Lakes",
+        "es": "Lagos de Plitvice",
+        "fr": "Lacs de Plitvice",
+        "it": "Laghi di Plitvice",
+        "nl": "Plitvic meren"
+      },
+      "descriptions": {
+        "cs": "Kaskády jezer a vodopádů v lesnatém národním parku.",
+        "de": "Eine Kaskade aus Seen und Wasserfällen im bewaldeten Nationalpark.",
+        "en": "A cascade of lakes and waterfalls in a forested national park.",
+        "es": "Cascadas de lagos y saltos de agua en un parque nacional boscoso.",
+        "fr": "Enchaînement de lacs et cascades dans un parc national boisé.",
+        "it": "Cascate di laghi e salti d’acqua in un parco nazionale boscoso.",
+        "nl": "Een reeks meren en watervallen in een bebost nationaal park."
+      }
+    },
+    {
+      "names": {
+        "cs": "Rovinj a Istrie",
+        "de": "Rovinj und Istrien",
+        "en": "Rovinj and Istria",
+        "es": "Rovinj e Istria",
+        "fr": "Rovinj et l’Istrie",
+        "it": "Rovigno e Istria",
+        "nl": "Rovinj en Istrië"
+      },
+      "descriptions": {
+        "cs": "Benátsky působící staré město, přístav a istrské pobřeží.",
+        "de": "Venezianisch geprägte Altstadt, Hafen und istrische Küste.",
+        "en": "A Venetian-flavoured old town, harbour and Istrian coastline.",
+        "es": "Casco antiguo de influencia veneciana, puerto y costa istriana.",
+        "fr": "Vieille ville d’influence vénitienne, port et littoral istrien.",
+        "it": "Centro storico d’influenza veneziana, porto e costa istriana.",
+        "nl": "Oud centrum met Venetiaanse sfeer, haven en Istrische kust."
+      }
+    }
+  ],
+  "regionLayout": "paired",
+  "locales": {
+    "cs": {
+      "locale": "cs_HR",
+      "name": "Chorvatsko",
+      "breadcrumb": "Chorvatsko",
+      "title": "Chorvatsko – Jadranské pobřeží, ostrovy a historická města | Europe Explorer",
+      "description": "Objevte Chorvatsko: istrské přístavy, dalmatská města, ostrovy Jadranu, Plitvická jezera a kulturní krajinu vnitrozemí.",
+      "kicker": "KRAJINA JADRANU, OSTROVŮ A STŘEDOEVROPSKÝCH DĚJIN",
+      "hook": "Chorvatsko se rozkládá od panonských nížin a zalesněných hor až po dlouhé členité pobřeží Jadranu. Jeho identitu formují různé historické vrstvy: římské městské památky, benátská přístavní centra, habsburské vlivy i slovanská tradice. Istrie nabízí kamenná města a středomořskou krajinu, Dalmácie propojuje antické jádro Splitu, hradby Dubrovníku a stovky ostrovů s průzračnými zátokami. Ve vnitrozemí leží hlavní město Záhřeb, lesy a krasová území; Plitvická jezera připomínají mimořádnou sílu vody v horské krajině. Chorvatsko není jen letní pobřežní destinace: jeho města, národní parky, ostrovy a kontinentální regiony tvoří pestrou síť míst k objevování.",
+      "support": "Mapa Europe Exploreru pomáhá orientovat se v chorvatských městech, pobřežních oblastech a přírodních cílech podle dostupných mapových dat.",
+      "cta": "Prozkoumat Chorvatsko na mapě",
+      "regionHeading": "Krajiny a pobřežní oblasti Chorvatska",
+      "regionIntro": "Chorvatsko lze poznávat přes několik výrazných geografických celků. Jde o orientační krajinné oblasti, nikoli o přesný administrativní přehled.",
+      "placesHeading": "Města a místa, kde začít",
+      "placesIntro": "Výběr představuje známé městské a přírodní cíle. Karty bez vlastní landing page Europe Exploreru jsou informační tipy, nikoli odkazy.",
+      "back": "Zpět na Europe Explorer",
+      "tag": "PRŮVODCE CHORVATSKEM"
+    },
+    "de": {
+      "locale": "de_HR",
+      "name": "Kroatien",
+      "breadcrumb": "Kroatien",
+      "title": "Kroatien – Adriaküste, Inseln und historische Städte | Europe Explorer",
+      "description": "Entdecken Sie Kroatien: istrische Hafenorte, dalmatinische Städte, Adriainseln, die Plitvicer Seen und das kulturelle Binnenland.",
+      "kicker": "LAND DER ADRIA, INSELN UND MITTELEUROPÄISCHEN GESCHICHTE",
+      "hook": "Kroatien reicht von pannonischen Ebenen und bewaldeten Gebirgen bis zu einer langen, stark gegliederten Adriaküste. Seine Identität ist von mehreren historischen Schichten geprägt: römischen Stadtresten, venezianischen Hafenstädten, habsburgischen Einflüssen und slawischen Traditionen. Istrien bietet steinerne Altstädte und mediterrane Landschaften; Dalmatien verbindet Splits antikes Zentrum, Dubrovniks Mauern und Hunderte Inseln mit klaren Buchten. Im Landesinneren liegen die Hauptstadt Zagreb, Wälder und Karstgebiete; die Plitvicer Seen zeigen eindrucksvoll die Gestaltungskraft des Wassers in den Bergen. Kroatien ist mehr als ein sommerliches Küstenziel: Städte, Nationalparks, Inseln und kontinentale Regionen bilden ein vielfältiges Netz zum Entdecken.",
+      "support": "Die Europe-Explorer-Karte hilft, kroatische Städte, Küstenregionen und Naturziele anhand der verfügbaren Kartendaten zu erkunden.",
+      "cta": "Kroatien auf der Karte entdecken",
+      "regionHeading": "Landschaften und Küstenräume Kroatiens",
+      "regionIntro": "Kroatien lässt sich über mehrere markante geografische Räume entdecken. Die Übersicht dient der Orientierung und ist keine exakte Verwaltungsgliederung.",
+      "placesHeading": "Städte und Orte für den Einstieg",
+      "placesIntro": "Die Auswahl stellt bekannte Stadt- und Naturziele vor. Karten ohne eigene Europe-Explorer-Landingpage sind informative Tipps, keine Links.",
+      "back": "Zurück zu Europe Explorer",
+      "tag": "KROATIEN-REISEFÜHRER"
+    },
+    "en": {
+      "locale": "en_HR",
+      "name": "Croatia",
+      "breadcrumb": "Croatia",
+      "title": "Croatia – Adriatic coast, islands and historic cities | Europe Explorer",
+      "description": "Explore Croatia: Istrian harbour towns, Dalmatian cities, Adriatic islands, Plitvice Lakes and the cultural landscapes inland.",
+      "kicker": "A LAND OF THE ADRIATIC, ISLANDS AND CENTRAL EUROPEAN HISTORY",
+      "hook": "Croatia stretches from Pannonian lowlands and wooded mountains to a long, deeply indented Adriatic coast. Its character reflects many historical layers: Roman urban remains, Venetian port towns, Habsburg influences and Slavic traditions. Istria offers stone-built towns and Mediterranean scenery, while Dalmatia links Split’s ancient core, Dubrovnik’s walls and hundreds of islands with clear coves. Inland lie the capital Zagreb, forests and karst landscapes; Plitvice Lakes reveal the remarkable work of water in a mountain setting. Croatia is more than a summer seaside destination: its cities, national parks, islands and continental regions form a varied landscape to explore.",
+      "support": "The Europe Explorer map helps you explore Croatian cities, coastal areas and natural landmarks according to available map data.",
+      "cta": "Explore Croatia on the map",
+      "regionHeading": "Croatia’s landscapes and coastal regions",
+      "regionIntro": "Croatia can be explored through several distinctive geographic areas. These are broad landscape guides, not an exact administrative breakdown.",
+      "placesHeading": "Cities and places to start with",
+      "placesIntro": "This selection introduces well-known urban and natural destinations. Cards without their own Europe Explorer landing page are informational suggestions, not links.",
+      "back": "Back to Europe Explorer",
+      "tag": "CROATIA COUNTRY GUIDE"
+    },
+    "es": {
+      "locale": "es_HR",
+      "name": "Croacia",
+      "breadcrumb": "Croacia",
+      "title": "Croacia – costa adriática, islas y ciudades históricas | Europe Explorer",
+      "description": "Descubra Croacia: puertos de Istria, ciudades dálmatas, islas del Adriático, lagos de Plitvice y paisajes culturales del interior.",
+      "kicker": "TIERRA DEL ADRIÁTICO, LAS ISLAS Y LA HISTORIA CENTROEUROPEA",
+      "hook": "Croacia se extiende desde las llanuras panónicas y las montañas boscosas hasta una larga costa adriática muy recortada. Su identidad reúne distintas capas históricas: restos urbanos romanos, puertos venecianos, influencias habsburgas y tradición eslava. Istria ofrece ciudades de piedra y paisajes mediterráneos; Dalmacia combina el núcleo antiguo de Split, las murallas de Dubrovnik y cientos de islas con calas transparentes. En el interior se encuentran la capital Zagreb, bosques y terrenos kársticos; los lagos de Plitvice muestran la extraordinaria obra del agua en la montaña. Croacia es mucho más que un destino costero de verano: sus ciudades, parques nacionales, islas y regiones continentales forman un mosaico diverso para explorar.",
+      "support": "El mapa de Europe Explorer ayuda a descubrir ciudades croatas, zonas costeras y lugares naturales según los datos cartográficos disponibles.",
+      "cta": "Explorar Croacia en el mapa",
+      "regionHeading": "Paisajes y zonas costeras de Croacia",
+      "regionIntro": "Croacia puede descubrirse a través de varias áreas geográficas características. Son zonas orientativas del paisaje, no una división administrativa exacta.",
+      "placesHeading": "Ciudades y lugares para comenzar",
+      "placesIntro": "La selección presenta destinos urbanos y naturales conocidos. Las tarjetas sin página propia de Europe Explorer son sugerencias informativas, no enlaces.",
+      "back": "Volver a Europe Explorer",
+      "tag": "GUÍA DE CROACIA"
+    },
+    "fr": {
+      "locale": "fr_HR",
+      "name": "Croatie",
+      "breadcrumb": "Croatie",
+      "title": "Croatie – côte adriatique, îles et villes historiques | Europe Explorer",
+      "description": "Découvrez la Croatie : ports istriennes, villes dalmates, îles de l’Adriatique, lacs de Plitvice et paysages culturels de l’intérieur.",
+      "kicker": "TERRE D’ADRIATIQUE, D’ÎLES ET D’HISTOIRE CENTRE-EUROPÉENNE",
+      "hook": "La Croatie s’étend des plaines pannoniennes et des montagnes boisées à une longue côte adriatique très découpée. Son identité rassemble plusieurs strates historiques : vestiges urbains romains, ports vénitiens, influences des Habsbourg et traditions slaves. L’Istrie offre des villes de pierre et des paysages méditerranéens ; la Dalmatie associe le centre antique de Split, les remparts de Dubrovnik et des centaines d’îles aux criques limpides. À l’intérieur se trouvent Zagreb, la capitale, des forêts et des reliefs karstiques ; les lacs de Plitvice illustrent le travail remarquable de l’eau en montagne. La Croatie ne se résume pas à une destination balnéaire estivale : villes, parcs nationaux, îles et régions continentales composent un ensemble varié à découvrir.",
+      "support": "La carte Europe Explorer permet d’explorer les villes croates, les régions côtières et les sites naturels selon les données disponibles.",
+      "cta": "Explorer la Croatie sur la carte",
+      "regionHeading": "Paysages et espaces côtiers de Croatie",
+      "regionIntro": "La Croatie se découvre à travers plusieurs grands ensembles géographiques. Il s’agit de repères paysagers, et non d’un découpage administratif exact.",
+      "placesHeading": "Villes et lieux pour commencer",
+      "placesIntro": "Cette sélection présente des destinations urbaines et naturelles connues. Les cartes sans page Europe Explorer dédiée sont des suggestions informatives, pas des liens.",
+      "back": "Retour à Europe Explorer",
+      "tag": "GUIDE DE LA CROATIE"
+    },
+    "it": {
+      "locale": "it_HR",
+      "name": "Croazia",
+      "breadcrumb": "Croazia",
+      "title": "Croazia – costa adriatica, isole e città storiche | Europe Explorer",
+      "description": "Scoprite la Croazia: porti istriani, città dalmate, isole dell’Adriatico, laghi di Plitvice e paesaggi culturali dell’entroterra.",
+      "kicker": "TERRA DI ADRIATICO, ISOLE E STORIA MITTELEUROPEA",
+      "hook": "La Croazia si estende dalle pianure pannoniche e dai monti boscosi fino a una lunga costa adriatica frastagliata. La sua identità riflette diverse stratificazioni storiche: resti urbani romani, porti veneziani, influenze asburgiche e tradizioni slave. L’Istria offre città in pietra e paesaggi mediterranei; la Dalmazia unisce il centro antico di Spalato, le mura di Dubrovnik e centinaia di isole con baie limpide. Nell’entroterra si trovano la capitale Zagabria, foreste e paesaggi carsici; i laghi di Plitvice mostrano la straordinaria azione dell’acqua in montagna. La Croazia è molto più di una meta balneare estiva: città, parchi nazionali, isole e regioni continentali formano un mosaico da esplorare.",
+      "support": "La mappa Europe Explorer aiuta a scoprire città croate, aree costiere e luoghi naturali secondo i dati disponibili.",
+      "cta": "Esplora la Croazia sulla mappa",
+      "regionHeading": "Paesaggi e regioni costiere della Croazia",
+      "regionIntro": "La Croazia si può esplorare attraverso diverse aree geografiche caratteristiche. Sono riferimenti paesaggistici, non una divisione amministrativa precisa.",
+      "placesHeading": "Città e luoghi da cui iniziare",
+      "placesIntro": "La selezione presenta note destinazioni urbane e naturali. Le schede senza una landing page Europe Explorer dedicata sono suggerimenti informativi, non link.",
+      "back": "Torna a Europe Explorer",
+      "tag": "GUIDA ALLA CROAZIA"
+    },
+    "nl": {
+      "locale": "nl_HR",
+      "name": "Kroatië",
+      "breadcrumb": "Kroatië",
+      "title": "Kroatië – Adriatische kust, eilanden en historische steden | Europe Explorer",
+      "description": "Ontdek Kroatië: Istrische havenplaatsen, Dalmatische steden, Adriatische eilanden, de Plitvic meren en culturele landschappen in het binnenland.",
+      "kicker": "LAND VAN ADRIATISCHE ZEE, EILANDEN EN CENTRAAL-EUROPESE GESCHIEDENIS",
+      "hook": "Kroatië loopt van de Pannonische laaglanden en beboste bergen tot een lange, sterk ingesneden Adriatische kust. Het land draagt verschillende historische lagen: Romeinse stadsresten, Venetiaanse havensteden, Habsburgse invloeden en Slavische tradities. Istrië biedt stenen stadjes en mediterrane landschappen; Dalmatië verbindt het antieke centrum van Split, de muren van Dubrovnik en honderden eilanden met heldere baaien. In het binnenland liggen hoofdstad Zagreb, bossen en karstgebieden; de Plitvic meren tonen de bijzondere kracht van water in een berglandschap. Kroatië is meer dan een zomerse strandbestemming: steden, nationale parken, eilanden en continentale regio’s vormen een gevarieerd geheel om te ontdekken.",
+      "support": "De Europe Explorer-kaart helpt Kroatische steden, kustgebieden en natuurplekken te ontdekken op basis van beschikbare kaartgegevens.",
+      "cta": "Ontdek Kroatië op de kaart",
+      "regionHeading": "Landschappen en kustgebieden van Kroatië",
+      "regionIntro": "Kroatië is te verkennen via enkele karakteristieke geografische gebieden. Het zijn landschappelijke oriëntaties, geen exacte bestuurlijke indeling.",
+      "placesHeading": "Steden en plekken om mee te beginnen",
+      "placesIntro": "Deze selectie introduceert bekende stedelijke en natuurlijke bestemmingen. Kaarten zonder eigen Europe Explorer-landingspagina zijn informatieve tips, geen links.",
+      "back": "Terug naar Europe Explorer",
+      "tag": "LANDENGIDS KROATIË"
+    }
+  }
+}
 }
