@@ -1,5 +1,5 @@
 {
-  "registry_version": 1905,
+  "registry_version": 1906,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -101008,6 +101008,49 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       "editorial_notes": "Seven-language regional destination guide to Northern Dalmatia, the Zadar-centred northern Adriatic area: Zadar peninsula's Roman Forum, St Donatus and St Anastasia, modern Sea Organ and Greeting to the Sun; islands Pag, Ugljan, Pašman and Dugi Otok; Kornati National Park; Paklenica/Velebit canyons, Zrmanja karst river and Nin salt pans/lagoon. Coordinates 44.1194,15.2314 centred on Zadar with regional map zoom 9. Hero photo sunset over Kornati islands by Les Zg, Wikimedia Commons CC BY-SA 4.0."
+    },
+    {
+      "id": "hr-zadar",
+      "name": "Zadar",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/zadar",
+      "source_file": "seo-pages/places/croatia/zadar.js",
+      "coordinates": {
+        "lat": 44.1158,
+        "lon": 15.2245
+      },
+      "parent_id": "hr-northern-dalmatia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zadar",
+        "de": "Zadar",
+        "en": "Zadar",
+        "es": "Zadar",
+        "fr": "Zadar",
+        "it": "Zara",
+        "nl": "Zadar"
+      },
+      "aliases": [
+        "Zadar Croatia",
+        "Zadar Dalmatia",
+        "Zara Croatia"
+      ],
+      "editorial_notes": "Croatian coastal city and administrative/cultural centre of Northern Dalmatia, with Liburnian Jader and Roman Iadera roots. The historic centre includes the Roman Forum, 9th-century pre-Romanesque Church of St Donatus, Cathedral of St Anastasia, Church of St Chrysogonus, Venetian city walls and gates included in UNESCO World Heritage Venetian Works of Defence of the 16th and 17th Centuries. Modern waterfront features Sea Organ and Greeting to the Sun. Coordinates 44.1158,15.2245, zoom 16, historic forum/St Donatus visitor centre. Global Europe-wide Nearest 8 discovery. Hero image St Donatus Zadar.jpg, Böhringer Friedrich, Wikimedia Commons, CC BY-SA 2.5. Sources: Zadar Region Tourist Board https://www.zadar.hr/en/destinations/zadar ; Zadar tourism history https://zadar.travel/attractions/history ; UNESCO https://whc.unesco.org/en/list/1533/ ; Wikimedia image https://commons.wikimedia.org/wiki/File:St_Donatus_Zadar.jpg."
     }
   ],
   "version": 1751

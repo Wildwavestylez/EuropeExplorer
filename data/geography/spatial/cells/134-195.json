@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "hr-zadar",
+      "name": "Zadar",
+      "route": "/places/croatia/zadar",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.1158,
+        "lon": 15.2245
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zadar",
+        "de": "Zadar",
+        "en": "Zadar",
+        "es": "Zadar",
+        "fr": "Zadar",
+        "it": "Zara",
+        "nl": "Zadar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
