@@ -1,5 +1,5 @@
 {
-  "registry_version": 1898,
+  "registry_version": 1899,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -100619,6 +100619,68 @@
         "licenseUrl": "https://commons.wikimedia.org/wiki/File:Senj_30_juli_2023.jpg"
       },
       "editorial_notes": "Seven-language destination landing page for Senj, one of the oldest northern Adriatic towns, strategically situated below Velebit near the Vratnik pass. Nehaj Fortress was built in 1558 under Ivan Lenković, using material from demolished churches, monasteries and houses outside the town walls. Historic centre features old lanes, remains of fortifications, St Mary's Cathedral, Vukasović Palace and town museum; Senj has Glagolitic heritage and the Senj Missal was printed there in 1494. Coordinates 44.9890,14.9050. Hero photo Senj from Nehaj by David Castor, public domain."
+    },
+    {
+      "id": "hr-virovitica",
+      "name": "Virovitica",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/virovitica",
+      "source_file": "seo-pages/places/croatia/virovitica.js",
+      "coordinates": {
+        "lat": 45.8319,
+        "lon": 17.3839
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Virovitica",
+        "de": "Virovitica",
+        "en": "Virovitica",
+        "es": "Virovitica",
+        "fr": "Virovitica",
+        "it": "Virovitica",
+        "nl": "Virovitica"
+      },
+      "aliases": [
+        "Virovitica, Croatia",
+        "Virovitica, Kroatien",
+        "Virovitica, Slavonia"
+      ],
+      "sources": [
+        "https://www.tz-virovitica.hr/history-of-virovitica/",
+        "https://www.tz-virovitica.hr/pejacevic-castle/",
+        "https://www.tz-virovitica.hr/cultural-historical-attractions/",
+        "https://www.slavonija-podravina.hr/en/pejacevic-castle/",
+        "https://commons.wikimedia.org/wiki/File:Pejacevic_Palace_in_Virovitica_(22).jpg"
+      ],
+      "official_sources": [
+        "https://www.virovitica.hr/",
+        "https://www.tz-virovitica.hr/",
+        "https://www.slavonija-podravina.hr/en/pejacevic-castle/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pejacevic_Palace_in_Virovitica_%2822%29.jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Pejacevic_Palace_in_Virovitica_(22).jpg",
+        "author": "Tournasol7",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Seven-language Virovitica landing page: county seat in northern Slavonia near the Drava, known for the Pejačević castle/manor built 1800–1804 on the site of a medieval fortress, baroque-classicist style and historic park. Restored in 2019; now houses city museum with Wooden Age exhibit and tourist information. Coordinates 45.8319,17.3839. Main photo Pejačević Palace in Virovitica (22) by Tournasol7, CC BY-SA 4.0."
     }
   ],
   "version": 1751
