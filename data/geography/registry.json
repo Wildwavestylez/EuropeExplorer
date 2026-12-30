@@ -1,5 +1,5 @@
 {
-  "registry_version": 1919,
+  "registry_version": 1920,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -101774,6 +101774,65 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       "editorial_notes": "City landing page for Pazin, central Istria and administrative centre of Istria County. Coordinates 45.2403,13.9306 zoom 16; global discovery scope, 7 locales. Castle first recorded in 983 stands above the Pazinčica karst abyss; protected sinkhole, castle museums, Jules Verne Mathias Sandorf connection (1885). Main photo Pazinski kaštel - jugoistok.jpg by Silverije, CC BY-SA 4.0. Use official Istria Tourist Board sources."
+    },
+    {
+      "id": "hr-pula",
+      "name": "Pula",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/pula",
+      "source_file": "seo-pages/places/croatia/pula.js",
+      "coordinates": {
+        "lat": 44.8738,
+        "lon": 13.8413
+      },
+      "parent_id": "hr-istria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pula",
+        "de": "Pula",
+        "en": "Pula",
+        "es": "Pula",
+        "fr": "Pula",
+        "it": "Pula",
+        "nl": "Pula"
+      },
+      "aliases": [
+        "Pula Croatia",
+        "Pula Istria",
+        "Pola",
+        "Pola Croatia"
+      ],
+      "sources": [
+        "https://www.pulainfo.hr/en/",
+        "https://www.istra.hr/en/destinations/pula"
+      ],
+      "official_sources": [
+        "https://www.pulainfo.hr/en/",
+        "https://www.istra.hr/en/destinations/pula"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pula_Arena.jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Pula_Arena.jpg",
+        "author": "Wikimedia Commons contributor",
+        "license": "Wikimedia Commons",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pula_Arena.jpg"
+      },
+      "editorial_notes": "Seven-language city landing page for Pula, southern Istria and Croatia's Adriatic coast. Coordinates 44.8738,13.8413, zoom 16; global discovery scope. Roman Arena/amphitheatre, Arch of the Sergii, Gate of Hercules, Roman forum and Temple of Augustus; main page photo of the Arena. Parent is the registered Istria destination hr-istria."
     }
   ],
   "version": 1751
