@@ -1,7 +1,7 @@
 {
-  "registry_version": 999,
+  "registry_version": 1000,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "supported_languages": [
     "cs",
     "de",
@@ -5468,13 +5468,23 @@
     {
       "id": "hr-central-croatia-slavonia",
       "name": "Centrální Chorvatsko a Slavonie",
-      "country_codes": ["HR"],
+      "country_codes": [
+        "HR"
+      ],
       "type": "geographic",
       "record_status": "active",
       "publication_status": "source_implemented",
       "destination_ids": [],
       "child_region_ids": [],
-      "supported_languages": ["cs", "de", "en", "es", "fr", "it", "nl"],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
         "cs": "Centrální Chorvatsko a Slavonie",
         "de": "Zentral- und Ostkroatien",
@@ -5484,10 +5494,22 @@
         "it": "Croazia centrale e Slavonia",
         "nl": "Centraal-Kroatië en Slavonië"
       },
-      "aliases": ["Central Croatia", "Slavonia", "Central Croatia and Slavonia", "Kontinentalna Hrvatska"],
+      "aliases": [
+        "Central Croatia",
+        "Slavonia",
+        "Central Croatia and Slavonia",
+        "Kontinentalna Hrvatska"
+      ],
       "map_scope": {
-        "country_codes": ["HR"],
-        "bbox": [15.2, 45.1, 19.0, 46.6]
+        "country_codes": [
+          "HR"
+        ],
+        "bbox": [
+          15.2,
+          45.1,
+          19,
+          46.6
+        ]
       },
       "editorial_notes": "Kurátorský geografický a kulturní celek, nikoli jedna administrativní župa: propojuje kontinentální střed Chorvatska se Slavonií na východě. Střední Chorvatsko zahrnuje pahorkatiny, vinice, historická města a říční údolí Sávy, Drávy a Kupy; Slavonie zahrnuje panonské nížiny, Baranju a Srijem mezi Drávou, Sávou a Dunajem. Témata: Varaždin, Sisak, Osijek, Đakovo, Vukovar, Lonjsko polje, Kopački rit a Papuk. Stránka představuje krajinu a kulturní geografii, nikoli formální správní region.",
       "created_from": "SEO_SEQUENCE.md item 2560; seven-language regional landscape landing page",
@@ -5495,6 +5517,63 @@
       "indexing_status": "unknown",
       "route": "/places/croatia/central-croatia-slavonia",
       "source_file": "seo-pages/places/croatia/central-croatia-slavonia.js"
+    },
+    {
+      "id": "hr-south-dalmatia",
+      "name": "Jižní Dalmácie",
+      "country_codes": [
+        "HR"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jižní Dalmácie",
+        "de": "Süddalmatien",
+        "en": "South Dalmatia",
+        "es": "Dalmacia meridional",
+        "fr": "Dalmatie du Sud",
+        "it": "Dalmazia meridionale",
+        "nl": "Zuid-Dalmatië"
+      },
+      "aliases": [
+        "Southern Dalmatia",
+        "South Dalmatia",
+        "Dalmatia - Dubrovnik",
+        "Dalmacija - Dubrovnik",
+        "Južna Dalmacija"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "HR"
+        ],
+        "bbox": [
+          16,
+          41.4,
+          18.7,
+          43.5
+        ]
+      },
+      "editorial_notes": "Kurátorský geograficko-turistický celek jižního pobřeží Chorvatska, nikoli jedna administrativní jednotka. Zahrnuje Dubrovník a okolní pobřeží, poloostrov Pelješac, ostrovy Korčula, Mljet, Lastovo a Elafitské ostrovy i údolí a deltu Neretvy. Témata: historická Dubrovnická republika, městské hradby, přístavy, Ston a solné pánve, vinařství Pelješace, ostrovní příroda a říční delta.",
+      "created_from": "SEO_SEQUENCE item 2599 South Dalmatia regional landing page",
+      "sources": [
+        "https://visitdubrovnik.hr/about-the-county/",
+        "https://visitvis.croatia.hr/en-gb/rural-tourism/dalmatia-dubrovnik",
+        "https://explorecroatia.croatia.hr/en-gb/camping/dalmatia-dubrovnik",
+        "https://www.dubrovnik.hr/uploads/pages/350/GSTC-Dubrovnik-Re-Assessment-2023.pdf"
+      ],
+      "updated_at": "2026-12-31"
     }
   ]
 }
