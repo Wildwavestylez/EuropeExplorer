@@ -2563,7 +2563,7 @@ První společně potvrzené destinace v pořadí výroby:
 2540. Ilirska Bistrica – významné město regionu Primorsko-notranjska, centrum pod Snežnikem s lesnatou krajinou a trasami do hor — HOTOVO
 2541. Osrednjeslovenska – centrální statistický region Slovinska, metropolitní zázemí hlavního města, řeky, kopce a kulturní památky — HOTOVO
 2542. Ljubljana – hlavní město Slovinska a regionu Osrednjeslovenska, historické centrum u řeky Ljubljanice s hradem, mosty a živou kulturní scénou — HOTOVO
-2543. Domžale – významné město regionu Osrednjeslovenska, severní předměstské centrum Lublaně s průmyslovou tradicí a zeleným okolím
+2543. Domžale – významné město regionu Osrednjeslovenska, severní předměstské centrum Lublaně s průmyslovou tradicí a zeleným okolím — HOTOVO
 2544. Gorenjska – severozápadní statistický region Slovinska, Julské Alpy, jezero Bled, horská údolí a alpská města
 2545. Kranj – hlavní městské centrum regionu Gorenjska, historické město na soutoku řek pod Alpami s kulturními památkami
 2546. Jesenice – významné město regionu Gorenjska, alpské průmyslové centrum poblíž hranic s Rakouskem a horských středisek
