@@ -1,0 +1,42 @@
+{
+  "cell_id": "134-196",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "hr-knin",
+      "name": "Knin",
+      "route": "/places/croatia/knin",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.0401,
+        "lon": 16.199
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Knin",
+        "de": "Knin",
+        "en": "Knin",
+        "es": "Knin",
+        "fr": "Knin",
+        "it": "Knin",
+        "nl": "Knin"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

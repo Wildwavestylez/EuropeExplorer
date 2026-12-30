@@ -1,5 +1,5 @@
 {
-  "registry_version": 1910,
+  "registry_version": 1911,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -101280,6 +101280,68 @@
         "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sibenik_katedrala01_Croatia.jpg"
       },
       "editorial_notes": "Šibenik is a Croatian Adriatic port at the mouth of the Krka, first documented in 1066 and county seat. Historic centre on slopes above harbour, Cathedral of St James built 1431–1536 entirely from stone, transition late Gothic/Renaissance, sculpted heads frieze; UNESCO World Heritage since 2000. St Michael, St John, Barone fortresses; St Nicholas Fortress at St Anthony Channel is a separate UNESCO site. Map centre 43.7355,15.8896 zoom 16 focused on cathedral square/old town. Global Europe-wide Nearest 8. Hero image Sibenik katedrala01 Croatia.jpg by K. Korlević, released public domain. Official sources: Šibenik tourism https://visit-sibenik.eu/en/explore/sibenik/ ; heritage https://www.visit-sibenik.eu/en/explore/culture-heritage/ ; UNESCO https://whc.unesco.org/en/list/963/."
+    },
+    {
+      "id": "hr-knin",
+      "name": "Knin",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/knin",
+      "source_file": "seo-pages/places/croatia/knin.js",
+      "coordinates": {
+        "lat": 44.0401,
+        "lon": 16.199
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Knin",
+        "de": "Knin",
+        "en": "Knin",
+        "es": "Knin",
+        "fr": "Knin",
+        "it": "Knin",
+        "nl": "Knin"
+      },
+      "aliases": [
+        "Knin Croatia",
+        "Knin Fortress",
+        "Kninska tvrđava"
+      ],
+      "sources": [
+        "https://www.tz-knin.hr/en/explore/knin/",
+        "https://www.tz-knin.hr/en/explore/culture-heritage/",
+        "https://knin.hr/kninska-tvrdava/",
+        "https://www.visitsibenik.hr/en/destinacije/knin",
+        "https://commons.wikimedia.org/wiki/Category:Knin_Fortress"
+      ],
+      "official_sources": [
+        "https://www.tz-knin.hr/en/explore/knin/",
+        "https://www.tz-knin.hr/en/explore/culture-heritage/",
+        "https://knin.hr/kninska-tvrdava/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Knin%20fortress.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/Category:Knin_Fortress",
+        "author": "Wikimedia Commons contributors",
+        "license": "See file page for license",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Knin_Fortress"
+      },
+      "editorial_notes": "Knin is a royal historic city in Dalmatian hinterland below Dinara, near source of Krka. Fortress on Mount Spas dates back to 9th century, served as Croatian royal seat including King Dmitar Zvonimir; historic stronghold, now Knin Museum. Nature highlights include Krka spring, Krčić stream and Topolje waterfall, Dinara and Šarena Lakes. Map center 44.0401,16.1990 zoom 16 focused on town and fortress. Global Europe-wide Nearest 8. Hero image source currently points to Wikimedia Commons Knin Fortress category; confirm exact selected image, author and license before considering photo-credit final. Official sources: Knin Tourist Board https://www.tz-knin.hr/en/explore/knin/ ; culture/heritage https://www.tz-knin.hr/en/explore/culture-heritage/ ; City of Knin fortress https://knin.hr/kninska-tvrdava/ ; Visit Šibenik https://www.visitsibenik.hr/en/destinacije/knin."
     }
   ],
   "version": 1751
