@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-dakovo",
+      "name": "Đakovo",
+      "localized_names": {
+        "cs": "Đakovo",
+        "de": "Đakovo",
+        "en": "Đakovo",
+        "es": "Đakovo",
+        "fr": "Đakovo",
+        "it": "Đakovo",
+        "nl": "Đakovo"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.3081,
+        "lon": 18.4111
+      },
+      "route": "/places/croatia/dakovo",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-osijek",
       "name": "Osijek",
       "localized_names": {
