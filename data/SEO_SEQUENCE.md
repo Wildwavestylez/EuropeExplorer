@@ -2550,7 +2550,7 @@ První společně potvrzené destinace v pořadí výroby:
 2527. Celje – hlavní městské centrum regionu Savinjska, historické město s hradem Celje a významným středověkým dědictvím — HOTOVO
 2528. Velenje – významné město regionu Savinjska, moderní město s jezerem, hornickou historií a kulturními atrakcemi — HOTOVO
 2529. Zasavska – nejmenší slovinský statistický region, údolí řeky Sávy s hornickou a průmyslovou historií — HOTOVO
-2530. Trbovlje – hlavní městské centrum regionu Zasavska, bývalé hornické město s průmyslovou krajinou a výraznými kulturními projekty
+2530. Trbovlje – hlavní městské centrum regionu Zasavska, bývalé hornické město s průmyslovou krajinou a výraznými kulturními projekty — HOTOVO
 2531. Zagorje ob Savi – významné město regionu Zasavska, údolní centrum s hornickou minulostí a okolními kopci
 2532. Posavska – statistický region podél dolního toku Sávy, historických měst, vinic a říční krajiny
 2533. Krško – hlavní městské centrum regionu Posavska, město u Sávy s historickým jádrem a významným energetickým zázemím
