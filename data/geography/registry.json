@@ -1,5 +1,5 @@
 {
-  "registry_version": 1878,
+  "registry_version": 1879,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99639,6 +99639,50 @@
         "Samobor, Zagreb County"
       ],
       "editorial_notes": "Historické město Zagrebačke županije západně od Záhřebu, se zachovaným centrem kolem náměstí krále Tomislava, tradiční kremšnitou a bermetem, Samoborským muzeem v někdejším sídle Ferda Livadiće a zříceninou středověkého Starého gradu na kopci Tepec. Reprezentativní mapový bod 45.8018,15.7096, zoom 16 (náměstí krále Tomislava a historické centrum). Hero fotografie Samobor main square.jpg, Robert Majetic, Wikimedia Commons, CC BY-SA 2.0. Zdroje: Visit Zagreb County Samobor; Croatia.hr; Samobor Museum/tourism materials; Wikimedia Commons File:Samobor main square.jpg. Samobor získal statut svobodného královského tržního města roku 1242 podle listiny Bély IV. Nearest 8 je globální evropský discovery scope."
+    },
+    {
+      "id": "hr-zapresic",
+      "name": "Zaprešić",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/zapresic",
+      "source_file": "seo-pages/places/croatia/zapresic.js",
+      "coordinates": {
+        "lat": 45.8564,
+        "lon": 15.8078
+      },
+      "parent_id": "hr-zagrebacka-zupanija",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zaprešić",
+        "de": "Zaprešić",
+        "en": "Zaprešić",
+        "es": "Zaprešić",
+        "fr": "Zaprešić",
+        "it": "Zaprešić",
+        "nl": "Zaprešić"
+      },
+      "aliases": [
+        "Zaprešić",
+        "Zapresic",
+        "Zaprešić, Croatia",
+        "Zaprešić, Zagreb County"
+      ],
+      "editorial_notes": "Město západně od Záhřebu, historický areál Novi Dvori Jelačić spojený s Josipem Jelačićem, barokní sídlo Lužnica a parková krajina. Reprezentativní mapový bod 45.8564,15.8078 (městské centrum); globální evropský discovery scope Nearest 8."
     }
   ],
   "version": 1751
