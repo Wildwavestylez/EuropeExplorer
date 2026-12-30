@@ -2588,7 +2588,7 @@ První společně potvrzené destinace v pořadí výroby:
 2564. Ogulin – významné město župy, horské a přírodní centrum u kaňonu řeky Dobra — HOTOVO
 2565. Varaždin — HOTOVO – správní centrum župy, barokní historické město s hradem a kulturní tradicí
 2566. Ivanec – významné město župy, centrum pod Ivanščicí s průmyslovou historií a turistickými trasami — HOTOVO
-2567. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei
+2567. Koprivnica – správní centrum župy, historické město s pivovarnickou tradicí a muzei — HOTOVO
 2568. Križevci – významné město župy, historické centrum s kostely a kulturními památkami
 2569. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi
 2570. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí
