@@ -4,7 +4,7 @@ const SITE='https://europe-explorer.org'
 const SLUG='/places/croatia/makarska'
 const DESTINATION_ID='hr-makarska'
 const CENTER={lat:'43.2969',lon:'17.0170',zoom:'16'}
-const REGION_PATH='/hr/'
+const REGION_PATH=''
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Makarska%20-%20luka.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Makarska_-_luka.jpg',author:'Silverije',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const T={
