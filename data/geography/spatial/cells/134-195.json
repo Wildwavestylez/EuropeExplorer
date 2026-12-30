@@ -1,0 +1,42 @@
+{
+  "cell_id": "134-195",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 15,
+    "maxLon": 16
+  },
+  "destinations": [
+    {
+      "id": "hr-plitvicka-jezera",
+      "name": "Plitvice Lakes",
+      "route": "/places/croatia/plitvicka-jezera",
+      "country_code": "HR",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 44.88,
+        "lon": 15.61
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Plitvická jezera",
+        "de": "Plitvicer Seen",
+        "en": "Plitvice Lakes",
+        "es": "Lagos de Plitvice",
+        "fr": "Lacs de Plitvice",
+        "it": "Laghi di Plitvice",
+        "nl": "Plitvicemeren"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
