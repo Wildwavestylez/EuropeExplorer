@@ -2606,7 +2606,7 @@ První společně potvrzené destinace v pořadí výroby:
 2582. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou — HOTOVO
 2583. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie — HOTOVO
 2584. Severní Dalmácie – pobřeží a ostrovy kolem Zadaru, historická města a národní parky — HOTOVO
-2585. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
+2585. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami — HOTOVO
 2586. Biograd na Moru – významné město župy, přístavní a turistické centrum u Pašmanského kanálu
 2587. Osijek – správní centrum župy, historické město na Drávě s pevností Tvrđa a promenádou
 2588. Đakovo – významné město župy, známé monumentální katedrálou a slavonskou tradicí
