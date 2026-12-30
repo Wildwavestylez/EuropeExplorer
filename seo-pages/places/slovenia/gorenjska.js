@@ -18,8 +18,8 @@ nl:{locale:'nl_SI',name:'Gorenjska',title:'Gorenjska – Julische Alpen, Bled, B
 }
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
-export async function onRequestGet({request}) {
- const url=new URL(request.url);const lang=SUPPORTED.includes(url.searchParams.get('lang'))?url.searchParams.get('lang'):'en';const t=LANGS[lang]
+export async function onRequestGet({request,params={}}) {
+ const requested=params.lang||(request?new URL(request.url).searchParams.get('lang'):null);const lang=SUPPORTED.includes(requested)?requested:'en';const t=LANGS[lang]
  const languageLinks=SUPPORTED.map(code=>'<a href="'+SLUG+'?lang='+code+'"'+(code===lang?' aria-current="page"':'')+'>'+code.toUpperCase()+'</a>').join('')
  const areaCards=t.areas.map(([name,description])=>'<article class="area-card"><h3>'+esc(name)+'</h3><p>'+esc(description)+'</p></article>').join('')
  const destinations=REGION?.destination_ids||[]
