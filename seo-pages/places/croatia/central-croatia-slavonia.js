@@ -49,7 +49,7 @@ const LANGS={
   },
   "de": {
     "locale": "de_HR",
-    "name": "Zentral- und Ostkroatien: Slawonien",
+    "name": "Zentral- und Ostkroatien",
     "title": "Zentral- und Ostkroatien – Flüsse, Burgen und goldene Ebenen | Europe Explorer",
     "description": "Entdecken Sie Kroatiens Binnenland von grünen Hügeln und Flusstälern bis zu Slawoniens Ebenen, Barockstädten, Burgen und Feuchtgebieten.",
     "kicker": "Von grünen Hügeln und Flusstälern bis zu Slawoniens goldenen Ebenen",
