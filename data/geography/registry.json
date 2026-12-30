@@ -1,5 +1,5 @@
 {
-  "registry_version": 1866,
+  "registry_version": 1867,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -99129,6 +99129,49 @@
         "https://notranjska.com/en/"
       ],
       "editorial_notes": "Slovenian statistical region in the southwest, 1,456 km² and six municipalities: Bloke, Cerknica, Ilirska Bistrica, Loška dolina, Pivka and Postojna (SURS). Green Karst landscape is characterized by intermittent Lake Cerknica, Postojna Cave, Predjama Castle, Rakov Škocjan natural bridges, Pivka seasonal lakes, forests and Snežnik massif. Regional SEO hub, not a city destination in the global Nearest 8 graph. Map centre 45.68,14.25 zoom 9. Seven-language page source implemented. Sources: SURS, Notranjska Regional Park/Green Karst and Notranjska tourism portal."
+    },
+    {
+      "id": "si-postojna",
+      "name": "Postojna",
+      "country_code": "SI",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/postojna",
+      "source_file": "seo-pages/places/slovenia/postojna.js",
+      "coordinates": {
+        "lat": 45.7741,
+        "lon": 14.2137
+      },
+      "parent_id": "si-primorsko-notranjska",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Postojna",
+        "de": "Postojna",
+        "en": "Postojna",
+        "es": "Postojna",
+        "fr": "Postojna",
+        "it": "Postojna",
+        "nl": "Postojna"
+      },
+      "aliases": [
+        "Postojna",
+        "Postojna, Slovenia"
+      ],
+      "editorial_notes": "Významné městské centrum regionu Primorsko-notranjska, známé Postojnskou jeskyní, krasovou krajinou, historickým centrem a blízkým Predjamským hradem. Souřadnice reprezentují centrum města, mapový deep link zoom 16. Hlavní fotografie má zobrazovat charakteristickou dominantu Postojnské jeskyně nebo Predjamského hradu; ověřená fotografie neblokuje vydání.",
+      "created_from": "SEO_SEQUENCE item 2539; seven-language city landing"
     }
   ],
   "version": 1751
