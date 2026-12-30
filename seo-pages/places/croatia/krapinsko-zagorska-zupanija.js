@@ -282,6 +282,7 @@ const LANGS={
     "fact": "Krapina is een van Europa’s bekende Neanderthaler-vindplaatsen."
   }
 }
+function mapUrl(lang){return '/?view=map&country=HR&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 function esc(value){return String(value??'').replace(/[&<>\"]/g,char=>char==='&'?'&amp;':char==='<'?'&lt;':char==='>'?'&gt;':'&quot;').replace(/'/g,'&#39;')}
 export async function onRequestGet({request,params={}}) {
  const requested=params.lang||(request?new URL(request.url).searchParams.get('lang'):null);const lang=SUPPORTED.includes(requested)?requested:'en';const t=LANGS[lang]
