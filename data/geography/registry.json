@@ -1,5 +1,5 @@
 {
-  "registry_version": 1888,
+  "registry_version": 1889,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -100084,6 +100084,56 @@
         "https://commons.wikimedia.org/wiki/File:Glavni.trg.koprivnica.JPG"
       ],
       "editorial_notes": "Správní centrum Koprivnicko-križevecké župy a Podraviny. První písemná zmínka 1272; listina krále Ludvíka I. z 1356 potvrdila status svobodného královského města. Staré městské jádro navazuje na někdejší zemní opevnění; výrazné body jsou Zrinski, Jelačić a Florijanski náměstí, kostel sv. Mikuláše, barokní bývalá radnice dnes městské muzeum a městský park s pavilonem. Podravka a Muzeum výživy připomínají místní potravinářskou tradici. Reprezentativní mapový bod Zrinskiho náměstí 46.16318,16.83113, zoom 16. Hero photo: Glavni.trg.koprivnica.JPG, Mihovilhrgovic, Wikimedia Commons, CC BY-SA 3.0. Sedm jazyků; globální discovery/Nearest 8. Zdroje: oficiální město Koprivnica, turistický portál města, Wikimedia Commons."
+    },
+    {
+      "id": "hr-krizevci",
+      "name": "Križevci",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/krizevci",
+      "source_file": "seo-pages/places/croatia/krizevci.js",
+      "coordinates": {
+        "lat": 46.0258,
+        "lon": 16.5472
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Križevci",
+        "de": "Križevci",
+        "en": "Križevci",
+        "es": "Križevci",
+        "fr": "Križevci",
+        "it": "Križevci",
+        "nl": "Križevci"
+      },
+      "aliases": [
+        "Krizevci",
+        "Križevci Croatia",
+        "Križevci Koprivnica-Križevci County"
+      ],
+      "sources": [
+        "https://www.visitkrizevci.hr/en/explore-and-visit/attractions/",
+        "https://www.visitkrizevci.hr/en/explore-and-visit/architecture/",
+        "https://www.visitkrizevci.hr/en/explore-and-visit/town-of-eight-church-towers/",
+        "https://www.visitkrizevci.hr/en/activities/city-walks/",
+        "https://commons.wikimedia.org/wiki/File:Katedrala_Krizevci.jpg"
+      ],
+      "editorial_notes": "Križevci, severní Chorvatsko, Koprivnicko-križevecká župa. První písemná zmínka 1193; historicky Horní a Dolní město, sjednocení Marie Terezie roku 1752. Katedrála Nejsvětější Trojice a biskupská rezidence, středověké klášterní kořeny, novogotická úprava Hermanna Bollého; Karasův dům/muzeum, galerie Sabornica, Krvavý sněm 1397, město osmi kostelních věží. Mapové centrum 46.0258,16.5472, zoom 16. Hero photo: Katedrala Krizevci.jpg, Fraxinus, Wikimedia Commons, CC BY-SA 4.0. Sedm jazyků; globální discovery/Nearest 8. Zdroje: oficiální turistický portál Križevci, městské/regionální turistické zdroje, Wikimedia Commons."
     }
   ],
   "version": 1751
