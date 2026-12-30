@@ -1,5 +1,5 @@
 {
-  "registry_version": 1889,
+  "registry_version": 1890,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -100134,6 +100134,56 @@
         "https://commons.wikimedia.org/wiki/File:Katedrala_Krizevci.jpg"
       ],
       "editorial_notes": "Križevci, severní Chorvatsko, Koprivnicko-križevecká župa. První písemná zmínka 1193; historicky Horní a Dolní město, sjednocení Marie Terezie roku 1752. Katedrála Nejsvětější Trojice a biskupská rezidence, středověké klášterní kořeny, novogotická úprava Hermanna Bollého; Karasův dům/muzeum, galerie Sabornica, Krvavý sněm 1397, město osmi kostelních věží. Mapové centrum 46.0258,16.5472, zoom 16. Hero photo: Katedrala Krizevci.jpg, Fraxinus, Wikimedia Commons, CC BY-SA 4.0. Sedm jazyků; globální discovery/Nearest 8. Zdroje: oficiální turistický portál Križevci, městské/regionální turistické zdroje, Wikimedia Commons."
+    },
+    {
+      "id": "hr-bjelovar",
+      "name": "Bjelovar",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/bjelovar",
+      "source_file": "seo-pages/places/croatia/bjelovar.js",
+      "coordinates": {
+        "lat": 45.89865,
+        "lon": 16.84221
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bjelovar",
+        "de": "Bjelovar",
+        "en": "Bjelovar",
+        "es": "Bjelovar",
+        "fr": "Bjelovar",
+        "it": "Bjelovar",
+        "nl": "Bjelovar"
+      },
+      "aliases": [
+        "Bjelovar Croatia",
+        "Bjelovar-Bilogora County seat"
+      ],
+      "sources": [
+        "https://visitbjelovar.hr/en/what-i-can-see/bjelovar-in-general/history-of-the-city/",
+        "https://visitbjelovar.hr/en/what-i-can-see/bjelovar-in-general/",
+        "https://visitbjelovar.hr/en/tzbb/music-pavilion/",
+        "https://visitbjelovar.hr/en/tzbb/parks/",
+        "https://www.bjelovar.hr/o-bjelovaru/znamenitosti/",
+        "https://commons.wikimedia.org/wiki/File:Bjelovar_pavillion.jpg"
+      ],
+      "editorial_notes": "Bjelovar-Bilogora županija, severní Chorvatsko. Založeno roku 1756 rozhodnutím Marie Terezie jako plánované vojenské a správní centrum vojenské hranice; pravoúhlý půdorys a centrální náměstí. Hudební pavilon na náměstí Eugena Kvaternika od architekta Zdenka Strižiće, otevřen 8.10.1943, původně bílý kámen z Brače; symbol města a park s alejemi. Barokní kostel sv. Terezie z Ávily 1772, dnes katedrála Bjelovarsko-križevecké diecéze; bývalá vojenská správa, městské muzeum, korzo a parky. Mapové centrum 45.89865,16.84221 zoom 16. Hero photo: Bjelovar pavillion.jpg, Fraxinus, CC BY-SA 3.0. Sedm jazyků, global discovery/Nearest 8. Zdroje: oficiální turistická organizace Bjelovar-Bilogora, město Bjelovar, Wikimedia Commons."
     }
   ],
   "version": 1751

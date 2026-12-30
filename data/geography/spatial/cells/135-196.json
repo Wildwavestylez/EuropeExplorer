@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "hr-bjelovar",
+      "name": "Bjelovar",
+      "route": "/places/croatia/bjelovar",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.89865,
+        "lon": 16.84221
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bjelovar",
+        "de": "Bjelovar",
+        "en": "Bjelovar",
+        "es": "Bjelovar",
+        "fr": "Bjelovar",
+        "it": "Bjelovar",
+        "nl": "Bjelovar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-kutina",
       "name": "Kutina",
       "route": "/places/croatia/kutina",
