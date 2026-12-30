@@ -128,7 +128,7 @@ const LANGS={
   "es": {
     "locale": "es_HR",
     "name": "Condado de Krapina-Zagorje",
-    "title": "Krapina-Zagorje – castillos, balnearios y colinas verdes | Europe Explorer",
+    "title": "Condado de Krapina-Zagorje – castillos, balnearios y colinas verdes | Europe Explorer",
     "description": "Descubre Krapina-Zagorje al norte de Zagreb: colinas verdes, castillos, balnearios, Krapina y pueblos tradicionales.",
     "kicker": "Colinas verdes, castillos históricos y tradición termal",
     "hook": "El condado de Krapina-Zagorje está al norte de Zagreb, entre colinas verdes, viñedos, pueblos y fincas históricas. Zagorje destaca por sus castillos, balnearios, gastronomía local y el museo neandertal de Krapina.",
