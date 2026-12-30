@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-ivanec",
+      "name": "Ivanec",
+      "route": "/places/croatia/ivanec",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.2231,
+        "lon": 16.1198
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ivanec",
+        "de": "Ivanec",
+        "en": "Ivanec",
+        "es": "Ivanec",
+        "fr": "Ivanec",
+        "it": "Ivanec",
+        "nl": "Ivanec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-varazdin",
       "name": "Varaždin",
       "route": "/places/croatia/varazdin",
