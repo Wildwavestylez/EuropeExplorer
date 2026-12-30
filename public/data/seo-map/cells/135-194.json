@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-rijeka",
+      "name": "Rijeka",
+      "localized_names": {
+        "cs": "Rijeka",
+        "de": "Rijeka",
+        "en": "Rijeka",
+        "es": "Rijeka",
+        "fr": "Rijeka",
+        "it": "Rijeka",
+        "nl": "Rijeka"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.3271,
+        "lon": 14.4422
+      },
+      "route": "/places/croatia/rijeka",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "si-ilirska-bistrica",
       "name": "Ilirska Bistrica",
       "localized_names": {

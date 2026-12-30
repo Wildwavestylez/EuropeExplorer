@@ -1,5 +1,5 @@
 {
-  "registry_version": 1892,
+  "registry_version": 1893,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -100283,6 +100283,55 @@
         "https://commons.wikimedia.org/wiki/File:Bay_of_Rijeka,_part_of_Kvarner.jpg"
       ],
       "editorial_notes": "Kvarner tourist region on northern Adriatic: coast and rivieras Opatija, Rijeka, Crikvenica, Novi Vinodolski; islands Krk, Rab, Cres, Lošinj; green mountain hinterland Gorski kotar. Rijeka is largest Croatian port and county center. Region blends coast, islands, forested hills, long health tourism and cultural heritage. Map center anchored Rijeka (45.3271,14.4422), zoom 9, global discovery/Nearest 8. Hero photo Bay of Rijeka, part of Kvarner.jpg by Alen Ištoković, CC BY 3.0. All seven locale copy, map CTA and SEO metadata."
+    },
+    {
+      "id": "hr-rijeka",
+      "name": "Rijeka",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/rijeka",
+      "source_file": "seo-pages/places/croatia/rijeka.js",
+      "coordinates": {
+        "lat": 45.3271,
+        "lon": 14.4422
+      },
+      "parent_id": "hr-kvarner",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rijeka",
+        "de": "Rijeka",
+        "en": "Rijeka",
+        "es": "Rijeka",
+        "fr": "Rijeka",
+        "it": "Rijeka",
+        "nl": "Rijeka"
+      },
+      "aliases": [
+        "Fiume",
+        "Rijeka port",
+        "Rijeka Croatia"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Rijeka,_Kroatien_-_panoramio.jpg",
+        "https://www.rijeka.hr/",
+        "https://visitrijeka.hr/",
+        "https://www.htz.hr/"
+      ],
+      "editorial_notes": "Rijeka is Croatia's principal port and administrative centre of Primorje-Gorski Kotar County. City landmarks include pedestrian Korzo, City Tower, central market, Croatian National Theatre Ivan Zajc and Trsat Castle/pilgrimage sanctuary overlooking harbour and Kvarner. It is an authentic port city and gateway to Kvarner islands. Coordinates city centre approx 45.3271,14.4422, zoom 14. Parent region Kvarner; global city discovery and Nearest 8. Hero photo Rijeka, Kroatien - panoramio.jpg by nschuwi, CC BY 3.0."
     }
   ],
   "version": 1751
