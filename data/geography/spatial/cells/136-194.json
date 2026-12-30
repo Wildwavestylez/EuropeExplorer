@@ -868,6 +868,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "si-kranj",
+      "name": "Kranj",
+      "route": "/places/slovenia/kranj",
+      "country_code": "SI",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.2389,
+        "lon": 14.3556
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kranj",
+        "de": "Kranj",
+        "en": "Kranj",
+        "es": "Kranj",
+        "fr": "Kranj",
+        "it": "Kranj",
+        "nl": "Kranj"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "si-ljubljana",
       "name": "Ljubljana",
       "route": "/places/slovenia/ljubljana",

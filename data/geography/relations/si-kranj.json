@@ -1,0 +1,467 @@
+{
+  "destination_id": "si-kranj",
+  "locales": {
+    "cs": [
+      {
+        "id": "si-domzale",
+        "name": "Domžale",
+        "route": "/places/slovenia/domzale",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental a Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "de": [
+      {
+        "id": "si-domzale",
+        "name": "Domžale",
+        "route": "/places/slovenia/domzale",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental und Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "en": [
+      {
+        "id": "si-domzale",
+        "name": "Domžale",
+        "route": "/places/slovenia/domzale",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental and the Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "es": [
+      {
+        "id": "si-domzale",
+        "name": "Domžale",
+        "route": "/places/slovenia/domzale",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental y Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "fr": [
+      {
+        "id": "si-domzale",
+        "name": "Domžale",
+        "route": "/places/slovenia/domzale",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental et Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "it": [
+      {
+        "id": "si-domzale",
+        "name": "Domžale",
+        "route": "/places/slovenia/domzale",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental e Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "nl": [
+      {
+        "id": "si-domzale",
+        "name": "Domžale",
+        "route": "/places/slovenia/domzale",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "si-ljubljana",
+        "name": "Ljubljana",
+        "route": "/places/slovenia/ljubljana",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-bodental-meerauge",
+        "name": "Bodental en het Meerauge",
+        "route": "/places/austria/bodental-meerauge",
+        "country_code": "AT",
+        "type": "destination_cluster",
+        "distance_km": 28
+      },
+      {
+        "id": "at-tscheppaschlucht",
+        "name": "Tscheppaschlucht",
+        "route": "/places/austria/tscheppaschlucht",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "at-ferlach",
+        "name": "Ferlach",
+        "route": "/places/austria/ferlach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bad-eisenkappel",
+        "name": "Bad Eisenkappel",
+        "route": "/places/austria/bad-eisenkappel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "si-kocevje",
+        "name": "Kočevje",
+        "route": "/places/slovenia/kocevje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-klagenfurt-am-woerthersee",
+        "name": "Klagenfurt am Wörthersee",
+        "route": "/places/austria/klagenfurt-am-woerthersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      }
+    ]
+  }
+}
