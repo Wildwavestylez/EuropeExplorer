@@ -245,7 +245,7 @@ const LANGS={
   "nl": {
     "locale": "nl_HR",
     "name": "Krapina-Zagorje County",
-    "title": "Krapina-Zagorje – kastelen, thermale baden en groene heuvels | Europe Explorer",
+    "title": "Krapina-Zagorje County – kastelen, thermale baden en groene heuvels | Europe Explorer",
     "description": "Ontdek Krapina-Zagorje ten noorden van Zagreb: groene heuvels, kastelen, thermale baden, Krapina en traditionele dorpen.",
     "kicker": "Groene heuvels, historische kastelen en thermale tradities",
     "hook": "Krapina-Zagorje County ligt ten noorden van Zagreb tussen groene heuvels, wijngaarden, dorpen en historische landgoederen. Zagorje staat bekend om kastelen, thermale baden, lokale gerechten en het Neanderthalermuseum in Krapina.",
