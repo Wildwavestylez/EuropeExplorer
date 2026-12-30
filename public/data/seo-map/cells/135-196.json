@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-kutina",
+      "name": "Kutina",
+      "localized_names": {
+        "cs": "Kutina",
+        "de": "Kutina",
+        "en": "Kutina",
+        "es": "Kutina",
+        "fr": "Kutina",
+        "it": "Kutina",
+        "nl": "Kutina"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.4817,
+        "lon": 16.7817
+      },
+      "route": "/places/croatia/kutina",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-sisak",
       "name": "Sisak",
       "localized_names": {
