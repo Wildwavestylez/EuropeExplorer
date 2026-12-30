@@ -6,7 +6,7 @@ const DESTINATION_ID='hr-metkovic'
 const CENTER={lat:'43.0540',lon:'17.6480',zoom:'16'}
 const REGION_PATH='/places/croatia/south-dalmatia'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Metkovic_Neretva_river.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Metkovic_Neretva_river.jpg',author:'Wikimedia Commons contributor',license:'verify at source',licenseUrl:'https://commons.wikimedia.org/wiki/File:Metkovic_Neretva_river.jpg'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Neretva_metkovic1.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Neretva_metkovic1.jpg',author:'Wikimedia Commons contributor',license:'verify at source',licenseUrl:'https://commons.wikimedia.org/wiki/File:Metkovic_Neretva_river.jpg'}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=HR&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
