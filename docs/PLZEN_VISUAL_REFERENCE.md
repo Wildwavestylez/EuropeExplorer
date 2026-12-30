@@ -227,3 +227,52 @@ The image should appear early after the CTA but does not have to fit entirely in
 - Plzeň implementation: `seo-pages/places/czechia/plzen.js`
 - Shared West Bohemia breadcrumb and related-destination section: `seo-pages/_lib/west-bohemia-navigation.js`
 - This document describes the existing approved visitor-facing pattern; it does not authorize changes to shared runtime, map logic, SEO routing, or the geographic Nearest 8 algorithm.
+
+
+## 16. Future-ready color themes and device preference — approved design preparation
+
+**Status: approved design direction for a later implementation; this section does not require the theme switcher to be implemented during current destination production or corrective work.**
+
+The Plzeň reference and this standard define the shared Europe Explorer page frame and its visual identity. Future color themes must be alternate palettes of that same design system, not separate layouts, page templates, or independent microsite designs.
+
+### 16.1 Preserve the current Dark design as the base
+
+- The existing Europe Explorer dark/navy design with its warm amber/orange accent remains the baseline and the first supported theme.
+- The current shared layout, typography, spacing, components, navigation, responsive behavior, branding, and content hierarchy remain consistent across themes.
+- New themes change color tokens and theme-specific contrast details only; they must not invent a new page design or alter the approved Plzeň structure.
+- The initial preparation should centralize reusable interface colors as CSS custom properties/design tokens where practical, rather than scattering hard-coded colors through shared components.
+- Keep this preparation scoped to the landing-page shared frame and its styles. Do not modify the interactive map application, map controls, map data, or map-specific behavior as part of this standard.
+
+### 16.2 Automatic theme from the visitor's device
+
+- On a first visit, use the device/browser color preference through `prefers-color-scheme`: dark preference selects Europe Explorer Dark; light preference selects Europe Explorer Light once that theme is implemented.
+- Provide an explicit **“Automatic / According to device”** choice so visitors can return to system-driven behavior after manually selecting a theme.
+- If the visitor has a saved manual preference, that preference takes precedence over the current device setting until the visitor chooses Automatic again.
+- If a requested theme is not yet available, use the current Dark baseline as a safe fallback.
+
+### 16.3 Simple manual switch in the menu
+
+- Provide an easy-to-find, accessible theme setting in the shared site menu or settings area.
+- The visitor can switch themes without reloading the page.
+- Persist the manual preference locally (for example with `localStorage`) so it remains selected on later visits.
+- Offer at least the following choices as they become available: **Automatic / According to device**, **Europe Explorer Dark**, and **Europe Explorer Light**.
+- Later, additional coordinated color palettes may be offered (for example teal, green/nature, or violet spectrum). Keep the set intentional and consistent with the Europe Explorer brand; do not allow color variety to compromise readability or contrast.
+
+### 16.4 Implementation and accessibility requirements
+
+- Define theme colors through shared design tokens/CSS custom properties and apply them consistently to page background, text, panels/cards, borders, links, buttons, focus states, menus, and dialogs.
+- Verify readable text contrast and visible keyboard focus in every theme; color must not be the sole way to convey status or meaning.
+- Test the shared page frame on narrow mobile and desktop widths, including menu states and long localized labels across all seven supported locales.
+- Avoid a flash of the wrong theme on initial load: apply the saved/system theme early in the page initialization where the architecture allows.
+- Keep theme preference independent from locale, destination content, SEO metadata, canonical/hreflang, URLs, map deep links, and geography/Nearest 8 data.
+- Theme support must not require separate HTML/SEO page copies per palette or trigger regeneration of destination editorial content.
+
+### 16.5 Rollout order
+
+1. Preserve and document the current Plzeň-approved Dark visual design as the baseline.
+2. During preparation before the planned corrective pass, identify and centralize shared color tokens where practical, without changing the visible current theme or page layout.
+3. Complete the current Croatia destination production without introducing a theme redesign into that workflow.
+4. Use this standard and the approved Plzeň reference during the subsequent corrective pass; correct page structure and shared styles while keeping Dark appearance unchanged.
+5. After that pass, implement and validate the manual switch and system preference behavior, then add Light and further palettes incrementally.
+
+Do not claim automatic device detection, manual switching, persistence, or alternate palettes are live until the corresponding implementation and tests have actually passed.
