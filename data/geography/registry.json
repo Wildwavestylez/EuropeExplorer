@@ -1,5 +1,5 @@
 {
-  "registry_version": 1862,
+  "registry_version": 1863,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -98934,6 +98934,57 @@
         "https://www.slovenia.info/en/things-to-do/culture/historic-towns-and-old-town-centres-of-slovenia"
       ],
       "editorial_notes": "Samostatná historická městská destinace ve slovinském Posavsku na dolním toku Sávy, u soutoku Sávy a Krky. První písemná zmínka 1241, městská práva 1353. Renesanční hrad s barokní Vitešskou síní s freskami podle Ovidiových Proměn, sídlo Muzea Posáví od 1949; historické centrum a vodárenská věž z roku 1914. V blízkosti termální lázně Čatež, vinice a pohraniční kulturní krajina. Reprezentativní mapový bod 45.9033,15.5911, zoom 16. Zdroje: Visit Brežice, Culture.si, slovinská turistická centrála."
+    },
+    {
+      "id": "si-jugovzhodna-slovenija",
+      "name": "Jugovzhodna Slovenija",
+      "country_code": "SI",
+      "type": "region",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovenia/jugovzhodna-slovenija",
+      "source_file": "seo-pages/places/slovenia/jugovzhodna-slovenija.js",
+      "coordinates": {
+        "lat": 45.75,
+        "lon": 15.05
+      },
+      "parent_id": null,
+      "discovery_scope": "regional",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jugovzhodna Slovenija",
+        "de": "Jugovzhodna Slovenija",
+        "en": "South-East Slovenia",
+        "es": "Eslovenia sudoriental",
+        "fr": "Slovénie du Sud-Est",
+        "it": "Slovenia sud-orientale",
+        "nl": "Zuidoost-Slovenië"
+      },
+      "aliases": [
+        "Jugovzhodna Slovenija",
+        "South-East Slovenia",
+        "Südostslowenien",
+        "Southeast Slovenia",
+        "Slovenia sud-orientale"
+      ],
+      "sources": [
+        "https://www.stat.si/obcine/en/Region/Index/7",
+        "https://www.gov.si/en/news/2021-11-12-prime-minister-janez-jansa-on-a-working-visit-to-south-east-slovenia/",
+        "https://www.rc-nm.si/regionalni-razvoj/o-regiji/",
+        "https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/dolenjska"
+      ],
+      "editorial_notes": "Největší slovinská statistická regionální oblast (NUTS 3), 2 675 km² a 21 obcí; zahrnuje geografické a kulturní oblasti Dolenjska, Bela krajina a Kočevsko-Ribniško. Přibližně tři čtvrtiny rozlohy tvoří lesy. Dolenjska je spojena s údolím řeky Krky, vinařstvím a Cvičkem, Novo mesto je významné kulturní, správní a hospodářské centrum. Bela krajina je pohraniční oblast podél Kolpy s tradiční venkovskou kulturou. Kočevsko-Ribniško charakterizují rozsáhlé lesy, kras a řídce osídlená příroda. Reprezentativní mapový bod 45.75,15.05, zoom 9 jako regionální pohled. Zdroje: Slovinský statistický úřad, GOV.SI, Regionalni razvojni center Novo mesto, Slovenia Tourism."
     }
   ],
   "version": 1751
