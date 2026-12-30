@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-koprivnica",
+      "name": "Koprivnica",
+      "route": "/places/croatia/koprivnica",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.16318,
+        "lon": 16.83113
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Koprivnica",
+        "de": "Koprivnica",
+        "en": "Koprivnica",
+        "es": "Koprivnica",
+        "fr": "Koprivnica",
+        "it": "Koprivnica",
+        "nl": "Koprivnica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-varazdin",
       "name": "Varaždin",
       "route": "/places/croatia/varazdin",
