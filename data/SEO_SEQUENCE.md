@@ -2569,7 +2569,7 @@ První společně potvrzené destinace v pořadí výroby:
 2546. Jesenice – významné město regionu Gorenjska, alpské průmyslové centrum poblíž hranic s Rakouskem a horských středisek — HOTOVO
 2547. Goriška – západní statistický region Slovinska, údolí Soči, vinice, krasová krajina a pohraniční města — HOTOVO
 2548. Nova Gorica – hlavní městské centrum regionu Goriška, moderní město u italské hranice s kulturním a vinařským zázemím — HOTOVO
-2549. Ajdovščina – významné město regionu Goriška, historické centrum v údolí Vipavy obklopené vinicemi a krasovou krajinou
+2549. Ajdovščina – významné město regionu Goriška, historické centrum v údolí Vipavy obklopené vinicemi a krasovou krajinou — HOTOVO
 2550. Obalno-kraška – jihozápadní statistický region Slovinska, Jadranské pobřeží, přístavy, krasová krajina a historická města
 2551. Koper – hlavní městské centrum regionu Obalno-kraška, slovinský přístav s benátským historickým jádrem a pobřežní promenádou
 2552. Izola – významné pobřežní město regionu Obalno-kraška, bývalé rybářské město s historickým centrem, přístavem a plážemi
