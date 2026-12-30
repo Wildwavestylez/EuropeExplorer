@@ -2560,7 +2560,7 @@ První společně potvrzené destinace v pořadí výroby:
 2537. Kočevje – významné město regionu Jugovzhodna Slovenija, centrum rozsáhlých lesů Kočevsko a přírody jižního Slovinska — HOTOVO
 2538. Primorsko-notranjska – jihozápadní vnitrozemský statistický region, krasových jezer, jeskyní, lesů a náhorní krajiny — HOTOVO
 2539. Postojna – hlavní městské centrum regionu Primorsko-notranjska, známé Postojenskou jeskyní, krasovou krajinou a historickým centrem — HOTOVO
-2540. Ilirska Bistrica – významné město regionu Primorsko-notranjska, centrum pod Snežnikem s lesnatou krajinou a trasami do hor
+2540. Ilirska Bistrica – významné město regionu Primorsko-notranjska, centrum pod Snežnikem s lesnatou krajinou a trasami do hor — HOTOVO
 2541. Osrednjeslovenska – centrální statistický region Slovinska, metropolitní zázemí hlavního města, řeky, kopce a kulturní památky
 2542. Ljubljana – hlavní město Slovinska a regionu Osrednjeslovenska, historické centrum u řeky Ljubljanice s hradem, mosty a živou kulturní scénou
 2543. Domžale – významné město regionu Osrednjeslovenska, severní předměstské centrum Lublaně s průmyslovou tradicí a zeleným okolím
