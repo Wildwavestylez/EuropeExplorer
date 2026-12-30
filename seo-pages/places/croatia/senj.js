@@ -4,7 +4,7 @@ const SITE='https://europe-explorer.org'
 const SLUG='/places/croatia/senj'
 const DESTINATION_ID='hr-senj'
 const CENTER={lat:'44.9890',lon:'14.9050',zoom:'15'}
-const REGION_PATH='/places/croatia/lika-gorski-kotar'
+const REGION_PATH='/places/croatia/kvarner'
 const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Senj_30_juli_2023.jpg?width=1280',filePage:'https://commons.wikimedia.org/wiki/File:Senj_30_juli_2023.jpg',author:'David Castor',license:'Public domain',licenseUrl:'https://commons.wikimedia.org/wiki/File:Senj_30_juli_2023.jpg'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const T={
