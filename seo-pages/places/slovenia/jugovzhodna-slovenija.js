@@ -2,7 +2,7 @@ const SITE='https://europe-explorer.org',SLUG='/places/slovenia/jugovzhodna-slov
 const T={
   "cs": {
     "name": "Jugovzhodna Slovenija",
-    "title": "Jugovzhodní Slovinsko – Dolenjsko, Bílá krajina a Kočevsko | Europe Explorer",
+    "title": "Jugovzhodna Slovenija – jihovýchodní Slovinsko, Dolenjsko, Bílá krajina a Kočevsko | Europe Explorer",
     "description": "Objevte region Jugovzhodna Slovenija: Dolenjsko, Bílou krajinu a Kočevsko-Ribniško, lesnatou krajinu, řeku Krku, historická města a kulturní tradice.",
     "kicker": "Tři krajiny jihovýchodního Slovinska, od vinic po hluboké lesy",
     "hook": "Jugovzhodna Slovenija je největší slovinský statistický region. Na ploše 2 675 km² spojuje Dolenjsko, Bílou krajinu a Kočevsko-Ribniško – tři oblasti s odlišným charakterem, které propojuje zvlněná krajina, řeky, lesy a dlouhá historie osídlení. Region není jedním velkým městem: jeho příběh tvoří historická sídla, vinařské kopce, venkovské tradice i rozsáhlé přírodní území. Výrazným centrem je Novo mesto na řece Krce, odkud se otevírá cesta do dalších částí jihovýchodního Slovinska.",
@@ -32,7 +32,7 @@ const T={
   },
   "de": {
     "name": "Jugovzhodna Slovenija",
-    "title": "Südostslowenien – Dolenjska, Bela krajina und Kočevsko | Europe Explorer",
+    "title": "Jugovzhodna Slovenija – Südostslowenien, Dolenjska, Bela krajina und Kočevsko | Europe Explorer",
     "description": "Entdecken Sie Jugovzhodna Slovenija mit Dolenjska, Bela krajina und Kočevsko-Ribniško: Wälder, Krka-Fluss, historische Orte und lebendige Kulturtraditionen.",
     "kicker": "Drei Landschaften Südostsloweniens – von Weinbergen bis zu tiefen Wäldern",
     "hook": "Jugovzhodna Slovenija ist Sloweniens größte statistische Region. Auf 2.675 km² vereint sie Dolenjska, Bela krajina und das Gebiet Kočevsko-Ribniško – drei Landschaften mit eigenem Charakter, verbunden durch Hügel, Flüsse, Wälder und eine lange Siedlungsgeschichte. Die Region ist keine einzige große Stadt: Ihr Bild prägen historische Orte, Weinberge, ländliche Traditionen und weite Naturgebiete. Ein wichtiges Zentrum ist Novo mesto an der Krka, von wo aus sich die verschiedenen Teile Südostsloweniens erschließen.",
