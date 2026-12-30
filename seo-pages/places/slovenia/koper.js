@@ -7,7 +7,7 @@ const CENTER={lat:'45.5481',lon:'13.7302',zoom:'16'}
 const COUNTRY_PATH='/places/slovenia'
 const REGION_PATH='/places/slovenia/obalno-kraska'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ajdovscina,_Roman_fortress_01.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Ajdovscina,_Roman_fortress_01.jpg',author:'Ajznponar',license:'CC0 1.0 Universal Public Domain Dedication',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Koper_-_Pretorska_pala%C4%8Da_(53634284886).jpg',filePage:'https://commons.wikimedia.org/wiki/File:Koper_-_Pretorska_pala%C4%8Da_(53634284886).jpg',author:'Fred Romero',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
