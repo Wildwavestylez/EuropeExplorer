@@ -2596,7 +2596,7 @@ První společně potvrzené destinace v pořadí výroby:
 2572. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou — HOTOVO
 2573. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare — HOTOVO
 2574. Lika a Gorski kotar – horská a krasová vnitrozemská oblast, lesy, jezera a národní parky — HOTOVO
-2575. Plitvická jezera – národní park s kaskádami jezer, vodopády a lesními stezkami
+2575. Plitvická jezera – národní park s kaskádami jezer, vodopády a lesními stezkami — HOTOVO
 2576. Gospić – správní centrum župy, vnitrozemské město pod Velebitem s muzei a horským zázemím
 2577. Senj – významné pobřežní město župy, historický přístav s pevností Nehaj a výhledy na Jadran
 2578. Virovitica – správní centrum župy, město s barokním zámkem a historickým parkem
