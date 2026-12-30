@@ -1,0 +1,35 @@
+{
+  "id": "hr-vinkovci",
+  "name": "Vinkovci",
+  "country": "HR",
+  "type": "city",
+  "tier": "tier_2",
+  "active": true,
+  "status": "source_implemented",
+  "route": "/places/croatia/vinkovci",
+  "source_file": "seo-pages/places/croatia/vinkovci.js",
+  "coordinates": {
+    "lat": 45.29111,
+    "lon": 18.80111
+  },
+  "parent_id": "hr-central-croatia-slavonia",
+  "scope": "global",
+  "locales": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "aliases": [
+    "Cibalae",
+    "Vinkovci"
+  ],
+  "sources": [
+    "https://visitvinkovci.com/en/istrazite/sakralna-bastina/",
+    "https://visitvinkovci.com/wp-content/uploads/2023/11/VINKOVCI_A_Z_en.pdf"
+  ],
+  "editorial_notes": "Roman Cibalae under the modern city centre; Roman roads and archaeological heritage; early Christian Church of Saints Eusebius and Polion; Bosut river; Vinkovačke jeseni cultural festival. Avoid claiming uninterrupted settlement or superlative age without sourcing."
+}
