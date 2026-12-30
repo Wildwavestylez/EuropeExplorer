@@ -4,8 +4,8 @@ const SITE='https://europe-explorer.org'
 const SLUG='/places/croatia/vukovar'
 const DESTINATION_ID='hr-vukovar'
 const CENTER={lat:'45.3517',lon:'19.0023',zoom:'15'}
-const COUNTRY_PATH='/places/croatia/slavonia'
-const REGION_PATH='/places/croatia/slavonia'
+const COUNTRY_PATH = '/'
+const REGION_PATH = '/'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const T={
   "cs": {

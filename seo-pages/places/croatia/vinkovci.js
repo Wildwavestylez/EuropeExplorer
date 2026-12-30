@@ -2,8 +2,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/croatia/vinkovci'
 const DESTINATION_ID = 'hr-vinkovci'
-const COUNTRY_PATH = '/places/croatia/slavonia'
-const REGION_PATH = '/places/croatia/slavonia'
+const COUNTRY_PATH = '/'
+const REGION_PATH = '/'
 const CENTER = { lat: '45.29111', lon: '18.80111', zoom: '15' }
 const LANGS = {
   "cs": {
