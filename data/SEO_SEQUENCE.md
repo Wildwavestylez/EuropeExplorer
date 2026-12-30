@@ -2593,7 +2593,7 @@ První společně potvrzené destinace v pořadí výroby:
 2569. Bjelovar – správní centrum župy, plánované historické město s parky a kulturními institucemi — HOTOVO
 2570. Daruvar – významné město župy, lázeňské centrum s termálními prameny a kulturní tradicí — HOTOVO
 2571. Kvarner – oblast přístavů, ostrovů, horského zázemí a jadranských letovisek — HOTOVO
-2572. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou
+2572. Rijeka – správní centrum župy, významný přístav s historickým centrem, promenádou a kulturní scénou — HOTOVO
 2573. Opatija – významné město župy, elegantní pobřežní letovisko s vilami, parky a promenádou Lungomare
 2574. Lika a Gorski kotar – horská a krasová vnitrozemská oblast, lesy, jezera a národní parky
 2575. Plitvická jezera – národní park s kaskádami jezer, vodopády a lesními stezkami
