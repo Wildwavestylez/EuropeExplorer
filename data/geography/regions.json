@@ -1,5 +1,5 @@
 {
-  "registry_version": 998,
+  "registry_version": 999,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-30",
   "supported_languages": [
@@ -5411,6 +5411,59 @@
       "indexing_status": "unknown",
       "route": "/places/croatia/zagrebacka-zupanija",
       "source_file": "seo-pages/places/croatia/zagrebacka-zupanija.js"
+    },
+    {
+      "id": "hr-krapinsko-zagorska-zupanija",
+      "name": "Krapinsko-zagorska županija",
+      "country_codes": [
+        "HR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krapinsko-zagorska županija",
+        "de": "Gespanschaft Krapina-Zagorje",
+        "en": "Krapina-Zagorje County",
+        "es": "Condado de Krapina-Zagorje",
+        "fr": "Comitat de Krapina-Zagorje",
+        "it": "Contea di Krapina-Zagorje",
+        "nl": "Krapina-Zagorje County"
+      },
+      "aliases": [
+        "Krapinsko-zagorska županija",
+        "Krapina-Zagorje County",
+        "Krapina-Zagorje",
+        "Zagorje County"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "HR"
+        ],
+        "bbox": [
+          15.55,
+          46,
+          16.25,
+          46.35
+        ]
+      },
+      "editorial_notes": "Administrativní župa severně od Záhřebu, historické a kulturní Zagorje se zelenými pahorky, hrady, Krapinou, neandertálským muzeem, termálními lázněmi, vinicemi a venkovskými sídly. Regionální landing page propojuje města a výletní cíle po dokončení vlastních stránek.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/krapinsko-zagorska-zupanija",
+      "source_file": "seo-pages/places/croatia/krapinsko-zagorska-zupanija.js"
     }
   ]
 }
