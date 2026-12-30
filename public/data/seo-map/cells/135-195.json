@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "si-brezice",
+      "name": "Brežice",
+      "localized_names": {
+        "cs": "Brežice",
+        "de": "Brežice",
+        "en": "Brežice",
+        "es": "Brežice",
+        "fr": "Brežice",
+        "it": "Brežice",
+        "nl": "Brežice"
+      },
+      "country_code": "SI",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.9033,
+        "lon": 15.5911
+      },
+      "route": "/places/slovenia/brezice",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "si-krsko",
       "name": "Krško",
       "localized_names": {
