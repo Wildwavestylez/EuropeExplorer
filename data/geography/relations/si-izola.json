@@ -1,0 +1,467 @@
+{
+  "destination_id": "si-izola",
+  "locales": {
+    "cs": [
+      {
+        "id": "si-koper",
+        "name": "Koper",
+        "route": "/places/slovenia/koper",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-trieste",
+        "name": "Terst",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "si-ajdovscina",
+        "name": "Ajdovščina",
+        "route": "/places/slovenia/ajdovscina",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-ilirska-bistrica",
+        "name": "Ilirska Bistrica",
+        "route": "/places/slovenia/ilirska-bistrica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-nova-gorica",
+        "name": "Nova Gorica",
+        "route": "/places/slovenia/nova-gorica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "de": [
+      {
+        "id": "si-koper",
+        "name": "Koper",
+        "route": "/places/slovenia/koper",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-trieste",
+        "name": "Triest",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "si-ajdovscina",
+        "name": "Ajdovščina",
+        "route": "/places/slovenia/ajdovscina",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-ilirska-bistrica",
+        "name": "Ilirska Bistrica",
+        "route": "/places/slovenia/ilirska-bistrica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-nova-gorica",
+        "name": "Nova Gorica",
+        "route": "/places/slovenia/nova-gorica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "en": [
+      {
+        "id": "si-koper",
+        "name": "Koper",
+        "route": "/places/slovenia/koper",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-trieste",
+        "name": "Trieste",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "si-ajdovscina",
+        "name": "Ajdovščina",
+        "route": "/places/slovenia/ajdovscina",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-ilirska-bistrica",
+        "name": "Ilirska Bistrica",
+        "route": "/places/slovenia/ilirska-bistrica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-nova-gorica",
+        "name": "Nova Gorica",
+        "route": "/places/slovenia/nova-gorica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "es": [
+      {
+        "id": "si-koper",
+        "name": "Koper",
+        "route": "/places/slovenia/koper",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-trieste",
+        "name": "Trieste",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "si-ajdovscina",
+        "name": "Ajdovščina",
+        "route": "/places/slovenia/ajdovscina",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-ilirska-bistrica",
+        "name": "Ilirska Bistrica",
+        "route": "/places/slovenia/ilirska-bistrica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-nova-gorica",
+        "name": "Nova Gorica",
+        "route": "/places/slovenia/nova-gorica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "fr": [
+      {
+        "id": "si-koper",
+        "name": "Koper",
+        "route": "/places/slovenia/koper",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-trieste",
+        "name": "Trieste",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "si-ajdovscina",
+        "name": "Ajdovščina",
+        "route": "/places/slovenia/ajdovscina",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-ilirska-bistrica",
+        "name": "Ilirska Bistrica",
+        "route": "/places/slovenia/ilirska-bistrica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-nova-gorica",
+        "name": "Nova Gorica",
+        "route": "/places/slovenia/nova-gorica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "it": [
+      {
+        "id": "si-koper",
+        "name": "Capodistria",
+        "route": "/places/slovenia/koper",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-trieste",
+        "name": "Trieste",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "si-ajdovscina",
+        "name": "Ajdovščina",
+        "route": "/places/slovenia/ajdovscina",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-ilirska-bistrica",
+        "name": "Ilirska Bistrica",
+        "route": "/places/slovenia/ilirska-bistrica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-nova-gorica",
+        "name": "Nova Gorica",
+        "route": "/places/slovenia/nova-gorica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "nl": [
+      {
+        "id": "si-koper",
+        "name": "Koper",
+        "route": "/places/slovenia/koper",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-muggia",
+        "name": "Muggia",
+        "route": "/places/italy/muggia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "it-trieste",
+        "name": "Triest",
+        "route": "/places/italy/trieste",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "it-monfalcone",
+        "name": "Monfalcone",
+        "route": "/places/italy/monfalcone",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "si-ajdovscina",
+        "name": "Ajdovščina",
+        "route": "/places/slovenia/ajdovscina",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "it-gorizia",
+        "name": "Gorizia",
+        "route": "/places/italy/gorizia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-ilirska-bistrica",
+        "name": "Ilirska Bistrica",
+        "route": "/places/slovenia/ilirska-bistrica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "si-nova-gorica",
+        "name": "Nova Gorica",
+        "route": "/places/slovenia/nova-gorica",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 47
+      }
+    ]
+  }
+}

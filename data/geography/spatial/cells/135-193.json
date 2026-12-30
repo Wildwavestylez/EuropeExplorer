@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "si-izola",
+      "name": "Izola",
+      "route": "/places/slovenia/izola",
+      "country_code": "SI",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.5367,
+        "lon": 13.6619
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Izola",
+        "de": "Izola",
+        "en": "Izola",
+        "es": "Izola",
+        "fr": "Izola",
+        "it": "Isola",
+        "nl": "Izola"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "si-koper",
       "name": "Koper",
       "route": "/places/slovenia/koper",
