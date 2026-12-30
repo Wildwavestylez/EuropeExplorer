@@ -535,6 +535,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-krapina",
+      "name": "Krapina",
+      "route": "/places/croatia/krapina",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1606,
+        "lon": 15.878
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krapina",
+        "de": "Krapina",
+        "en": "Krapina",
+        "es": "Krapina",
+        "fr": "Krapina",
+        "it": "Krapina",
+        "nl": "Krapina"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "si-celje",
       "name": "Celje",
       "route": "/places/slovenia/celje",
