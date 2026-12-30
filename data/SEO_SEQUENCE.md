@@ -2603,7 +2603,7 @@ První společně potvrzené destinace v pořadí výroby:
 2579. Slatina – významné město župy, centrum podhůří Papuku s kulturním a zemědělským zázemím — HOTOVO
 2580. Požega – správní centrum župy, historické město s barokním náměstím a kulturní tradicí — HOTOVO
 2581. Pakrac – významné město župy, historické sídlo na úpatí Papuku s kulturním dědictvím — HOTOVO
-2582. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou
+2582. Slavonski Brod – správní centrum župy, město na Sávě s mohutnou pevností a promenádou — HOTOVO
 2583. Nova Gradiška – významné město župy, plánované historické centrum na západě Slavonie
 2584. Severní Dalmácie – pobřeží a ostrovy kolem Zadaru, historická města a národní parky
 2585. Zadar – správní centrum župy, historické pobřežní město s římskými a benátskými památkami
