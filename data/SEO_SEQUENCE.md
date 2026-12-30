@@ -2619,7 +2619,7 @@ První společně potvrzené destinace v pořadí výroby:
 2595. Makarska – významné pobřežní město župy, letovisko pod pohořím Biokovo s promenádou a plážemi — HOTOVO
 2596. Istrie – jadranský poloostrov historických měst, vinic, olivových hájů a pobřežních letovisek — HOTOVO
 2597. Pazin – správní centrum župy, vnitrozemské město s hradem nad krasovou propastí — HOTOVO
-2598. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem
+2598. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem — HOTOVO
 2599. Jižní Dalmácie – jižní pobřeží, ostrovy, Dubrovník a údolí Neretvy
 2600. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem
 2601. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
