@@ -1,15 +1,14 @@
 {
-  "mode": "apply",
-  "batch": "Italy photo repair – refreshed snapshot excluding all prior manual rejections",
-  "countryCode": "IT",
+  "mode": "dry-run",
+  "batch": "Germany missing-photo repair — first stable audit slice; duplicates excluded",
+  "countryCode": "DE",
   "batchSize": 15,
   "batchOffset": 0,
-  "expectedMissing": 22,
-  "expectedDuplicatePhotos": 0,
-  "previousDryRunWorkflowRun": 53030532471,
-  "applyAfterReview": true,
+  "expectedMissing": 45,
+  "expectedDuplicatePhotos": 2,
+  "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Apply only 9 verified safe candidates from dry-run #53030532471: Empoli, Arezzo, Montevarchi, Grosseto, Follonica, Livorno, Piombino, Lucca and Toscana. Leave Giulianova, Porto Sant’Elpidio, Venafro, Friuli-Venezia Giulia and Codroipo unchanged due to uncertain location/candidate margin or disallowed license.",
+  "runNote": "Dry-run only. Audit summary says 67 photo-missing, but page-level audit lists 66 total missing targets: DE 45, IT 14, SK 7. Germany slice excludes duplicate-photo targets (Korbach) and does not touch Kufstein/Korbach duplicates. Reconcile summary discrepancy before any apply.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -27,59 +26,183 @@
   ],
   "targetSnapshot": [
     {
-      "id": "it-giulianova",
+      "id": "de-kz-gedenkstaette-dachau",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-porto-sant-elpidio",
+      "id": "de-frankfurt-altstadt",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-venafro",
+      "id": "de-maintal",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-empoli",
+      "id": "de-bergen",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-arezzo",
+      "id": "de-geestland",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-montevarchi",
+      "id": "de-alfeld-leine",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-grosseto",
+      "id": "de-bad-belzig",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-follonica",
+      "id": "de-bielefeld",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-livorno",
+      "id": "de-bitterfeld-wolfen",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-piombino",
+      "id": "de-bleicherode",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-lucca",
+      "id": "de-bochum",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-friuli-venezia-giulia",
+      "id": "de-celle",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-codroipo",
+      "id": "de-chemnitz",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-toscana",
+      "id": "de-cloppenburg",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-garbsen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-gotha",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-hagen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-hamm",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-hannover",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-herne",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-hildesheim",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-holzminden",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-horb-am-neckar",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-ingolstadt",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-iserlohn",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-jever",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-kerpen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-krefeld",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-luebbenau-spreewald",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-moormerland",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-neckarsulm",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-nienburg-weser",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-nordhausen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-nordhorn",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-remscheid",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-storkow-mark",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-varel",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-warendorf",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-westerstede",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-wildeshausen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-witten",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-wittingen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-wittmund",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-witzenhausen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-elmshorn",
       "type": "photo-missing-registry"
     }
   ]
