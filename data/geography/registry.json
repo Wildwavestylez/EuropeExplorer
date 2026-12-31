@@ -1,5 +1,5 @@
 {
-  "registry_version": 1934,
+  "registry_version": 1935,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102612,6 +102612,52 @@
         "Crikvenica Riviera"
       ],
       "editorial_notes": "Kvarner coastal town at Dubračina mouth; Frankopan prince Nikola IV donated Pauline monastery on 14 Aug 1412 (oldest written name mention); first public bathing establishment 1888, Therapia hotel 1895, Miramare 1906; long pebble/sandy beaches, promenade, aquarium 150+ species, Fishermen's Week, Vinodol green hinterland. Sources official Crikvenica tourism board history and Visit Croatia."
+    },
+    {
+      "id": "hr-krk",
+      "name": "Krk",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/krk",
+      "source_file": "seo-pages/places/croatia/krk.js",
+      "coordinates": {
+        "lat": 45.026,
+        "lon": 14.575
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krk",
+        "de": "Krk",
+        "en": "Krk",
+        "es": "Krk",
+        "fr": "Krk",
+        "it": "Krk",
+        "nl": "Krk"
+      },
+      "aliases": [
+        "Krk",
+        "Krk town",
+        "Grad Krk",
+        "Krk Croatia",
+        "Krk island town",
+        "Veglia"
+      ],
+      "editorial_notes": "Historical town on southwest coast of Krk Island; Roman municipium known by inscription Splendidissima Civitas Curictarum; Roman cardo/decumanus; 5th-century early Christian basilica beneath Cathedral of Assumption; Frankopan castle and town walls; island under Venetian rule from 1480; island bridge access, beaches, harbour and nearby Punat/Košljun. Official tourism sources: visitkrk.city and krk.hr. Hero photo: 20140506 Krk town harbour.jpg, Isiwal, Wikimedia Commons, CC BY-SA 3.0."
     }
   ],
   "version": 1751
