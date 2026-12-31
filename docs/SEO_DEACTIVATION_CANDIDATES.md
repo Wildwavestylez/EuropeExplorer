@@ -634,3 +634,13 @@ Položky jsou převzaté z `data/SEO_SEQUENCE.md`. Kantony a hlavní města kant
 
 Položky jsou převzaté z `data/SEO_SEQUENCE.md`; číslo v hranaté závorkce odkazuje na původní pořadník. Kreisstädte, samostatná statutární města a druhá největší města okresů jsou vynechány. Již existující kandidáti nejsou znovu opakováni.
 
+
+
+## Stav po hromadné deaktivaci
+
+- **Datum:** 31. 12. 2026
+- **Deaktivace:** provedena guarded Apply #10, workflow run [52939095627](https://github.com/Wildwavestylez/EuropeExplorer/actions/runs/52939095627) — SUCCESS.
+- **Bot commit:** [`f9a38af19a410927de8c706804f579ef3e9ced01`](https://github.com/Wildwavestylez/EuropeExplorer/commit/f9a38af19a410927de8c706804f579ef3e9ced01).
+- **Výsledek:** 599 unikátních kandidátních ID má stav `paused`; 5 kandidátů bylo vyhodnoceno jako `no-page` a nemají samostatné registry ID k deaktivaci.
+- **Poznámka k reportu:** Apply log uvedl 599 nově paused + 1 již paused; tento rozpad je nekonzistentní s 599 unikátními kandidátními ID a bude opraven ve skriptu. Správné počítání musí vycházet pouze z množiny 599 ID: `newlyPaused = 599 - alreadyPaused`.
+- **Následné ověření:** po apply má proběhnout dry-run kontrola registry, sitemap, SEO mapy, spatial/source indexů a Nearest 8 bez výskytu kteréhokoli z těchto 599 ID.
