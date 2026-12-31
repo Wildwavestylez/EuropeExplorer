@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 134 |
+| photo-missing-registry | 125 |
 | duplicate-intro | 85 |
 | duplicate-photo | 2 |
 
@@ -31,12 +31,11 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | HR/hr-istria | 1 |
 | HR/hr-krapinsko-zagorska-zupanija | 2 |
 | HR/— | 9 |
-| IT/it-abruzzo | 4 |
-| IT/it-campania | 3 |
-| IT/it-lazio | 1 |
-| IT/it-liguria | 4 |
+| IT/it-abruzzo | 2 |
+| IT/it-campania | 1 |
+| IT/it-liguria | 1 |
 | IT/it-marche | 1 |
-| IT/it-molise | 2 |
+| IT/it-molise | 1 |
 | IT/it-toscana | 14 |
 | IT/it-trentino-alto-adige | 32 |
 | IT/it-valle-daosta | 1 |
@@ -174,25 +173,14 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 - **it-teramo — Teramo** [*] photo-missing-registry
 - **it-giulianova — Giulianova** [*] photo-missing-registry
-- **it-pescara — Pescara** [*] photo-missing-registry
-- **it-montesilvano — Montesilvano** [*] photo-missing-registry
 
 ### IT/it-campania
 
 - **it-giugliano-in-campania — Giugliano in Campania** [*] photo-missing-registry
-- **it-salerno — Salerno** [*] photo-missing-registry
-- **it-caserta — Caserta** [*] photo-missing-registry
-
-### IT/it-lazio
-
-- **it-frosinone — Frosinone** [*] photo-missing-registry
 
 ### IT/it-liguria
 
 - **it-imperia — Imperia** [*] photo-missing-registry
-- **it-sanremo — Sanremo** [*] photo-missing-registry
-- **it-savona — Savona** [*] photo-missing-registry
-- **it-albenga — Albenga** [*] photo-missing-registry
 
 ### IT/it-marche
 
@@ -200,7 +188,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 ### IT/it-molise
 
-- **it-isernia — Isernia** [*] photo-missing-registry
 - **it-venafro — Venafro** [*] photo-missing-registry
 
 ### IT/it-toscana
