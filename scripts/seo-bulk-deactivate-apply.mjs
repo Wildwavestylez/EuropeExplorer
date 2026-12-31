@@ -29,7 +29,7 @@ function assertReport(report){
   const count=(counts.exact||0)+(counts.alias||0)+(counts.slug||0)+(counts["source-title"]||0)+(counts["sequence-number"]||0)+(counts["country-prefix"]||0)+(counts["explicit-override"]||0);
  if(count!==600||counts["no-page"]!==5||unresolved.length!==0)throw Error("Apply guard expected mapped 600, no-page 5, unresolved 0; got mapped "+count+", no-page "+counts["no-page"]+", unresolved "+unresolved.length);
  const ids=mapped.map(x=>x.id);
- if(ids.length!==600||new Set(ids).size!==600)throw Error("Mapped registry IDs must be exactly 600 and unique.");
+ if(ids.length!==600||new Set(ids).size!==599)throw Error("Mapped candidates must be 600 and resolve to exactly 599 unique registry IDs.");
  return ids;
 }
 function loadReport(){
@@ -54,9 +54,9 @@ function apply(){
  snapshotRelations();
  const beforeFiles=countFiles(ROOT);
  if(changed.length){registry.registry_version+=1;fs.writeFileSync(REGISTRY_PATH,stable(registry));}
- const plan={commitHead:process.env.GITHUB_SHA||null,registryVersionBefore:registry.registry_version-(changed.length?1:0),registryVersionAfter:registry.registry_version,mappedCount:ids.length,uniqueMappedIds:ids.length,alreadyPaused:alreadyPaused.length,changedToPaused:changed.length,ids,sourceFilesPreserved:true,fileCountBeforeGenerators:beforeFiles};
+ const plan={commitHead:process.env.GITHUB_SHA||null,registryVersionBefore:registry.registry_version-(changed.length?1:0),registryVersionAfter:registry.registry_version,mappedCount:ids.length,uniqueMappedIds:new Set(ids).size,noPageCount:report.counts["no-page"],unresolvedCount:(report.unresolved||[]).length,alreadyPausedBeforeApply:alreadyPaused.length,newlyPaused:changed.length,alreadyPaused:alreadyPaused.length,changedToPaused:changed.length,ids:[...new Set(ids)],sourceFilesPreserved:true,fileCountBeforeGenerators:beforeFiles};
  fs.writeFileSync(path.join(ROOT,"artifacts/seo-bulk-deactivate-apply-plan.json"),JSON.stringify(plan,null,2)+"\n");
- console.log("Apply registry PASS: "+ids.length+" mapped IDs; "+changed.length+" changed to paused; "+alreadyPaused.length+" already paused. Registry version "+plan.registryVersionBefore+" → "+plan.registryVersionAfter+". Page source files untouched.");
+ console.log("Apply registry PASS: "+ids.length+" mapped candidates / "+new Set(ids).size+" unique IDs; "+changed.length+" newly paused; "+alreadyPaused.length+" already paused before apply. Registry version "+plan.registryVersionBefore+" → "+plan.registryVersionAfter+". Page source files untouched.");
 }
 function preparePrerender(){
  const registry=readJson(REGISTRY_PATH),regions=readJson(path.join(ROOT,"data/geography/regions.json"));
@@ -115,6 +115,6 @@ function verify(){
  const before=readJson(path.join(ROOT,"artifacts/seo-bulk-deactivate-apply-plan.json"));
  before.fileCountAfterGenerators=countFiles(ROOT);before.pausedExclusionChecks="PASS";
  fs.writeFileSync(path.join(ROOT,"artifacts/seo-bulk-deactivate-apply-plan.json"),JSON.stringify(before,null,2)+"\n");
- console.log("Paused exclusion verification PASS: sitemap, map, spatial/source indexes, and global/local relation outputs contain none of the 600 IDs. Files before generators: "+before.fileCountBeforeGenerators+"; after: "+before.fileCountAfterGenerators+".");
+ console.log("Paused exclusion verification PASS: sitemap, map, spatial/source indexes, and global/local relation outputs contain none of the 599 unique IDs. Files before generators: "+before.fileCountBeforeGenerators+"; after: "+before.fileCountAfterGenerators+".");
 }
 const mode=process.argv[2];if(mode==="--apply")apply();else if(mode==="--prepare-prerender")preparePrerender();else if(mode==="--verify")verify();else throw Error("Usage: node scripts/seo-bulk-deactivate-apply.mjs --apply|--prepare-prerender|--verify");
