@@ -7,7 +7,8 @@
 - Target scope verified against `docs/SEO_AUDIT.md`: 87 missing-photo destinations in `DE/—` plus Dachau, and all 4 German duplicate-photo findings; 4 additional missing-photo findings in other German regional sections are intentionally outside this batch.
 - Dry-run: 91 targets total, 5 safe matches, 86 uncertain, 0 applied.
 - Apply workflow: [run #12](https://github.com/Wildwavestylez/EuropeExplorer/actions/runs/52957034919)
-- Apply commit: `c551a8f28` (workflow-created commit rebased over concurrent audit updates).
+- Apply commits: `c551a8f28` (initial verified photos), `23fd972a4` (idempotent metadata/index correction), `2d41bb441` (final inline-PHOTO extraction correction; workflow-created commit rebased over concurrent audit updates).
+- Final apply workflow: [run #14](https://github.com/Wildwavestylez/EuropeExplorer/actions/runs/52958025096) — PASS, rebuild/index/audit/commit all successful.
 - Apply: 5 verified photos added to page source and destination photo index; 86 uncertain cases left unchanged.
 
 ## Applied Wikimedia Commons photos
