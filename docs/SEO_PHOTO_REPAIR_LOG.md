@@ -19,3 +19,12 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - The Plzeň visual standard remains unchanged.
 - The apply guard requires the current audit counts and exact target IDs to match the reviewed dry-run.
 - A stable 35-target snapshot preserves original offsets as the audit shrinks after successful applications.
+
+
+## Italy duplicate-intro repair
+
+- Baseline audit: 66 `duplicate-intro` findings.
+- First checkpoint: 31 remained after the Trentino-Alto Adige pass; all 28 findings across Bolzano, Merano, Trento and Rovereto were cleared, and Friuli-Venezia Giulia no longer appeared as a duplicate.
+- Second pass: 31 → 0 across Cento, Cesena, Ferrara, Forlì and Toscana. Each of the five pages received distinct lead and editorial story text in all seven locales (35 localized lead/story pairs).
+- Final SEO audit: 0 Italian `duplicate-intro` findings; 22 Italian `photo-missing-registry` findings remain for later photo review.
+- No design, template styling or Plzeň visual-standard changes were made.
