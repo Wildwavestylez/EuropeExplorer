@@ -86,8 +86,9 @@ for(const d of active)for(const lang of LANGS){
   if(!/color\s*:\s*#(?:aab7c0|81919d|9aabb7|b9c6cf)/i.test(currentCss))add(d,lang,'breadcrumb-current-muted','current destination must be subdued gray-blue');
   if(!/content\s*:\s*['"]['"]/.test(lineCss)&&!(/content\s*:\s*['"]['"]/.test(lineCss))&&!/width\s*:\s*25px/i.test(lineCss))add(d,lang,'breadcrumb-decorative-line','short amber ::before line is missing');
   if(!/background\s*:\s*#f2a65a/i.test(lineCss))add(d,lang,'breadcrumb-decorative-line-color','decorative line must be amber');
-  const normalizedWrapperCss=wrapperBreadcrumbCss.replace(/\b(?:border|padding|box-shadow)\s*:\s*(?:0(?:px)?|none)\s*!important/gi,'');
-  if(/background(?:-color)?\s*:\s*(?!transparent|none)[^;]+|border\s*:\s*(?!0(?:px)?\s+none|none|0)[^;]+|box-shadow\s*:\s*(?!none|0)[^;]+|padding\s*:\s*(?!0(?:px)?(?:\s|;|$)|0\s+0)[^;]+/i.test(normalizedWrapperCss))add(d,lang,'breadcrumb-extra-box','breadcrumb wrapper/nav must not render a box, panel background, border, shadow or padding');
+  const crumbBaseCss=declarations(/(?:^|,)\s*\.crumb\s*$/i),crumbNavBaseCss=declarations(/\.crumb\s*>\s*nav\.eyebrow/i);
+  const safeBoxOverride=declarations=>/background\s*:\s*transparent!important/i.test(declarations)&&/border\s*:\s*0!important/i.test(declarations)&&/box-shadow\s*:\s*none!important/i.test(declarations)&&/padding\s*:\s*0!important/i.test(declarations);
+  if(!safeBoxOverride(crumbBaseCss)||!safeBoxOverride(crumbNavBaseCss))add(d,lang,'breadcrumb-extra-box','breadcrumb wrapper/nav must explicitly neutralize panel background, border, shadow and padding');
   if(/<(?:div|p|section)[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?(?:Europe|Europa|Evropa)\s*›[\s\S]*?<\/(?:div|p|section)>/i.test(html))add(d,lang,'middle-breadcrumb-europe-prefix','redundant Europe-prefix breadcrumb in story');
  }
  const headerHtml=html.match(/<header\b[\s\S]*?<\/header>/i)?.[0]||'';
