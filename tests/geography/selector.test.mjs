@@ -163,7 +163,7 @@ test('spatial implementation changes select their dedicated validation group wit
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, true)
   assert.equal(plan.runBuild, true)
-  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runFullGeography, true)
   assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
   assert.equal(plan.tests.includes('plzen.test.mjs'), false)
 })
