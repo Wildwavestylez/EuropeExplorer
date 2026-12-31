@@ -43,7 +43,12 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const countryLabels={cs:"Evropa",de:"Europa",en:"Europe",es:"Europa",fr:"Europe",it:"Europa",nl:"Europa"};
  const crumb='<nav class="ee-breadcrumbs" aria-label="Breadcrumb"><a href="/'+lang+'/">'+countryLabels[lang]+'</a> '+(region?'<span aria-hidden="true">›</span> <a href="/'+lang+escapeHtml(region.route)+'">'+escapeHtml(region.localized_names?.[lang]||region.name)+'</a> ':'')+'<span aria-hidden="true">›</span> <span aria-current="page">'+escapeHtml(localized)+'</span></nav>';
  const css='<style>.ee-breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px clamp(22px,5.5vw,90px);font:11px system-ui,sans-serif;color:#9aabb7;background:#101c2b}.ee-breadcrumbs a{color:#e5a45f;text-decoration:none}.ee-breadcrumbs a:hover{text-decoration:underline}</style>';
- if(!html.includes('class="ee-breadcrumbs"')){html=html.replace(/<main\b[^>]*>/i,m=>m+css+crumb);html=html.replace(/<\/main>/i,crumb+'</main>');}
+ // Reference-template pages may already render a localized breadcrumb in the hero.
+ // Keep it as the single upper trail; middleware still appends the standard lower trail.
+ const hasPageBreadcrumb=/<nav\\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow)[^"']*["'])[^>]*>/i.test(html);
+ const hasMiddlewareBreadcrumb=html.includes('class="ee-breadcrumbs"');
+ if(!hasPageBreadcrumb&&!hasMiddlewareBreadcrumb)html=html.replace(/<main\\b[^>]*>/i,m=>m+css+crumb);
+ html=html.replace(/<\\/main>/i,crumb+'</main>');
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
 }
