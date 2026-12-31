@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 113 |
+| photo-missing-registry | 103 |
 | duplicate-intro | 85 |
 | duplicate-photo | 2 |
 
@@ -39,7 +39,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-toscana | 9 |
 | IT/it-trentino-alto-adige | 28 |
 | IT/it-valle-daosta | 1 |
-| IT/— | 58 |
+| IT/— | 48 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -238,7 +238,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 ### IT/—
 
-- **it-trentino-alto-adige — Trentino-Alto Adige/Südtirol** [*] photo-missing-registry
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [de] duplicate-intro — matches it-trentino-alto-adige/de
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [en] duplicate-intro — matches it-trentino-alto-adige/en
@@ -249,30 +248,24 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [*] photo-missing-registry
 - **it-codroipo — Codroipo** [*] photo-missing-registry
 - **it-pordenone — Pordenone** [*] photo-missing-registry
-- **it-sacile — Sacile** [*] photo-missing-registry
-- **it-gorizia — Gorizia** [*] photo-missing-registry
-- **it-adria — Adria** [*] photo-missing-registry
 - **it-cento — Cento** [de] duplicate-intro — matches it-cento/cs
 - **it-cento — Cento** [en] duplicate-intro — matches it-cento/cs
 - **it-cento — Cento** [es] duplicate-intro — matches it-cento/cs
 - **it-cento — Cento** [fr] duplicate-intro — matches it-cento/cs
 - **it-cento — Cento** [it] duplicate-intro — matches it-cento/cs
 - **it-cento — Cento** [nl] duplicate-intro — matches it-cento/cs
-- **it-cento — Cento** [*] photo-missing-registry
 - **it-cesena — Cesena** [de] duplicate-intro — matches it-cesena/cs
 - **it-cesena — Cesena** [en] duplicate-intro — matches it-cesena/cs
 - **it-cesena — Cesena** [es] duplicate-intro — matches it-cesena/cs
 - **it-cesena — Cesena** [fr] duplicate-intro — matches it-cesena/cs
 - **it-cesena — Cesena** [it] duplicate-intro — matches it-cesena/cs
 - **it-cesena — Cesena** [nl] duplicate-intro — matches it-cesena/cs
-- **it-cesena — Cesena** [*] photo-missing-registry
 - **it-ferrara — Ferrara** [de] duplicate-intro — matches it-ferrara/cs
 - **it-ferrara — Ferrara** [en] duplicate-intro — matches it-ferrara/cs
 - **it-ferrara — Ferrara** [es] duplicate-intro — matches it-ferrara/cs
 - **it-ferrara — Ferrara** [fr] duplicate-intro — matches it-ferrara/cs
 - **it-ferrara — Ferrara** [it] duplicate-intro — matches it-ferrara/cs
 - **it-ferrara — Ferrara** [nl] duplicate-intro — matches it-ferrara/cs
-- **it-ferrara — Ferrara** [*] photo-missing-registry
 - **it-forli — Forlì** [de] duplicate-intro — matches it-forli/cs
 - **it-forli — Forlì** [en] duplicate-intro — matches it-forli/cs
 - **it-forli — Forlì** [es] duplicate-intro — matches it-forli/cs
@@ -280,8 +273,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-forli — Forlì** [it] duplicate-intro — matches it-forli/cs
 - **it-forli — Forlì** [nl] duplicate-intro — matches it-forli/cs
 - **it-forli — Forlì** [*] photo-missing-registry
-- **it-imola — Imola** [*] photo-missing-registry
-- **it-riccione — Riccione** [*] photo-missing-registry
 - **it-toscana — Toscana** [cs] duplicate-intro — matches it-veneto/cs
 - **it-toscana — Toscana** [de] duplicate-intro — matches it-veneto/de
 - **it-toscana — Toscana** [en] duplicate-intro — matches it-veneto/en
@@ -290,7 +281,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-toscana — Toscana** [it] duplicate-intro — matches it-veneto/it
 - **it-toscana — Toscana** [nl] duplicate-intro — matches it-veneto/nl
 - **it-toscana — Toscana** [*] photo-missing-registry
-- **it-aprilia — Aprilia** [*] photo-missing-registry
 - **it-fara-in-sabina — Fara in Sabina** [*] photo-missing-registry
 - **it-tarquinia — Tarquinia** [*] photo-missing-registry
 - **it-chieti — Chieti** [*] photo-missing-registry
