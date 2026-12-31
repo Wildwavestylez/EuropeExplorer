@@ -47,7 +47,7 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  // Keep it as the single upper trail; middleware still appends the standard lower trail.
  const hasPageBreadcrumb=/<nav\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow)[^"']*["'])[^>]*>/i.test(html);
  const hasMiddlewareBreadcrumb=html.includes('class="ee-breadcrumbs"');
- if(!hasPageBreadcrumb&&!hasMiddlewareBreadcrumb)html=html.replace(/<main\\b[^>]*>/i,m=>m+css+crumb);
+ if(!hasPageBreadcrumb&&!hasMiddlewareBreadcrumb)html=html.replace(/<main\b[^>]*>/i,m=>m+css+crumb);
  html=html.replace(/<\/main>/i,crumb+'</main>');
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
