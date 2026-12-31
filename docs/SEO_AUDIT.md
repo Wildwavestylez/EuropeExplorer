@@ -4,7 +4,7 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T10:35:30.752Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T10:37:19.972Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
@@ -14,7 +14,6 @@ Generated: 2026-12-31T10:35:30.752Z | Registry active published/source_implement
 | duplicate-intro | 110 |
 | nearest8-missing | 98 |
 | html-h1-title-mismatch | 21 |
-| missing-h1 | 7 |
 | duplicate-photo | 5 |
 
 ## Findings by country / area
@@ -62,7 +61,6 @@ Generated: 2026-12-31T10:35:30.752Z | Registry active published/source_implement
 | SI/— | 17 |
 | SK/Prešovský kraj | 3 |
 | SK/Trenčianský kraj | 4 |
-| SK/— | 7 |
 
 ## Page-level findings
 
@@ -621,16 +619,6 @@ Generated: 2026-12-31T10:35:30.752Z | Registry active published/source_implement
 - **sk-myjava — Myjava** [*] photo-missing-registry
 - **sk-partizanske — Partizánske** [*] photo-missing-registry
 - **sk-prievidza — Prievidza** [*] photo-missing-registry
-
-### SK/—
-
-- **sk-galanta — Galanta** [cs] missing-h1
-- **sk-galanta — Galanta** [de] missing-h1
-- **sk-galanta — Galanta** [en] missing-h1
-- **sk-galanta — Galanta** [es] missing-h1
-- **sk-galanta — Galanta** [fr] missing-h1
-- **sk-galanta — Galanta** [it] missing-h1
-- **sk-galanta — Galanta** [nl] missing-h1
 
 ## Audit limitations
 
