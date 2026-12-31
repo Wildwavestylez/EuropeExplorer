@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-const SITE='https://europe-explorer.org', SLUG='/places/germany/hagen', ID='de-hagen', CENTER={lat:'51.3584',lon:'7.4738',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Hagen_-_Hohenhof_-_12.JPG',filePage:'https://commons.wikimedia.org/wiki/File:Hagen_-_Hohenhof_-_12.JPG',author:'Bärwinkel,Klaus',license:'CC BY 3.0',licenseUrl:'https://creativecommons.org/licenses/by/3.0/'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const SITE='https://europe-explorer.org', SLUG='/places/germany/hagen', ID='de-hagen', CENTER={lat:'51.3584',lon:'7.4738',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl']; const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/2/27/Hagen_Rathausplatz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",filePage:"https://commons.wikimedia.org/wiki/File:Hagen_Rathausplatz.jpg",author:"Klaus Ehlers",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
 const T={

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T11:40:47.158Z",
+  "generatedAt": "2026-12-31T13:14:18.876Z",
   "mode": "apply",
-  "scope": "87 missing-photo targets from DE/— plus Dachau, and all 4 German duplicate-photo findings; other DE regional-area missing-photo findings intentionally excluded from this batch",
+  "scope": "Germany photo audit in bounded 30-target slices; current audit-derived target scope",
   "criteria": {
     "wikiPageimagePriority": [
       "de",
@@ -31,817 +31,25 @@
     ]
   },
   "auditCounts": {
-    "missing": 87,
-    "duplicatePhoto": 4,
+    "missing": 29,
+    "duplicatePhoto": 1,
     "expectedMissing": 87,
-    "expectedDuplicate": 4,
-    "mismatch": false
+    "expectedDuplicate": 3,
+    "mismatch": true
+  },
+  "batch": {
+    "offset": 30,
+    "size": 30,
+    "total": 86,
+    "hasNext": true
   },
   "summary": {
-    "targets": 91,
-    "found": 5,
-    "uncertain": 86,
-    "applied": 5
+    "targets": 30,
+    "found": 8,
+    "uncertain": 22,
+    "applied": 8
   },
   "items": [
-    {
-      "id": "de-markgraefliches-opernhaus-bayreuth",
-      "name": "Markgräfliches Opernhaus Bayreuth",
-      "type": "duplicate-photo",
-      "duplicateOf": "de-bayreuth",
-      "area": "de-bayreuth",
-      "sourceFile": "seo-pages/places/germany/markgraefliches-opernhaus-bayreuth.js",
-      "coordinates": {
-        "lat": 49.944267,
-        "lon": 11.578863
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "no-safe-name-match-within-2km",
-      "details": [
-        "File:Markgräfliches Opernhaus.jpg",
-        "File:Bayreuth Markgräfliches Opernhaus Fürstenloge (1995).jpg",
-        "File:Markgräfliches Opernhaus Plakette Weltkulturerbe.jpg",
-        "File:Markgräfliches Opernhaus Sanierung Rückseite.jpg",
-        "File:Markgräfliches Opernhaus Sanierung Sandsteinfassade.jpg",
-        "File:Porträtfoto Jutta Ströter-Bender 2013 - Kopie.jpg",
-        "File:Operncafé im Redoutenhaus neben dem Markgräflichen Opernhaus - panoramio.jpg",
-        "File:Das Opernhaus bei Bayreuth - geo.hlipp.de - 15392.jpg",
-        "File:Markgräfliches Opernhaus Bayreuth innen 2020-10-13 3.jpg",
-        "File:Markgräfliches Opernhaus Bayreuth innen 2020-10-13 1.jpg",
-        "File:Markgräfliches Opernhaus Bayreuth innen 2020-10-13 2.jpg",
-        "File:Markgräfliches Opernhaus Bayreuth innen 2020-10-13 4.jpg"
-      ]
-    },
-    {
-      "id": "de-veste-coburg",
-      "name": "Veste Coburg",
-      "type": "duplicate-photo",
-      "duplicateOf": "de-coburg",
-      "area": "de-coburg",
-      "sourceFile": "seo-pages/places/germany/veste-coburg.js",
-      "coordinates": {
-        "lat": 50.263889,
-        "lon": 10.981389
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/In_der_Veste_Coburg_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "filePage": "https://commons.wikimedia.org/wiki/File:In_der_Veste_Coburg_-_panoramio.jpg",
-        "author": "holger mohaupt",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "commons-geosearch",
-      "fileTitle": "File:In der Veste Coburg - panoramio.jpg",
-      "dimensions": {
-        "width": 1550,
-        "height": 1163
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-kz-gedenkstaette-dachau",
-      "name": "KZ-Gedenkstätte Dachau",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "de-dachau",
-      "sourceFile": "seo-pages/places/germany/kz-gedenkstaette-dachau.js",
-      "coordinates": {
-        "lat": 48.2678,
-        "lon": 11.4677
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "no-safe-name-match-within-2km",
-      "details": [
-        "File:Dachau-WM.jpg",
-        "File:2444 - KZ Dachau - Appellplatz.JPG",
-        "File:2460 - KZ Dachau - Schubraum.JPG",
-        "File:2464 - KZ Dachau - Das Häftlingsbad.JPG",
-        "File:Dachau - Appellplatz.png",
-        "File:16JUN2005 Munich 089.jpg",
-        "File:D-BY-Dachau - KZ-Gedenkstätte Dachau 3149.JPG",
-        "File:Monumento en Dachau.jpg",
-        "File:Ehemalige Häftlingsbaracken 5.jpg",
-        "File:KZ Dachau - 01.JPG",
-        "File:KZ-Gedenkstätte Dachau, Jourhaus, Innenseite, 6.jpeg",
-        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (2).jpg"
-      ]
-    },
-    {
-      "id": "de-passau-dom-st-stephan",
-      "name": "Passau – Dom St. Stephan",
-      "type": "duplicate-photo",
-      "duplicateOf": "de-passau",
-      "area": "de-passau",
-      "sourceFile": "seo-pages/places/germany/passau-dom-st-stephan.js",
-      "coordinates": {
-        "lat": 48.57478,
-        "lon": 13.46335
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "no-safe-name-match-within-2km",
-      "details": [
-        "File:Passauer Christkindlmarkt.jpg",
-        "File:Passau Domplatz 8.jpg",
-        "File:Schöffberger (5637535464).jpg",
-        "File:Dom St. Stephan Passau Westfassade 01.jpg",
-        "File:Passau Max-Denkmal-03.JPG",
-        "File:Passau Domplatz 5.jpg",
-        "File:Domplatz 6 Passau.jpg",
-        "File:West facade of Passau cathedral 20190724 DSC0715 (48374251672).jpg",
-        "File:18.9.20 Passau 006 (50357243726).jpg",
-        "File:18.9.20 Passau 002 (50357384422).jpg",
-        "File:18.9.20 Passau 081 (50358511832).jpg",
-        "File:18.9.20 Passau 080 (50358369317).jpg"
-      ]
-    },
-    {
-      "id": "de-alfeld-leine",
-      "name": "Alfeld (Leine)",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/alfeld-leine.js",
-      "coordinates": {
-        "lat": 51.9857,
-        "lon": 9.8194
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "no-safe-name-match-within-2km",
-      "details": [
-        "File:Alfeld Leine Hochwasser - panoramio.jpg",
-        "File:Leinstraße 3, 1, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Leinstraße 1, 1, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Sedanstraße 13, 4, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Sedanstraße 15, 3, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Sedanstraße 20, 1, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Sedanstraße 21, 1, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Sedanstraße 22, 1, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Sedanstraße 25, 1, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Planstraße, 1, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Kriegerdenkmal, 1, Auf der Hackelmasch, Alfeld, Landkreis Hildesheim.jpg",
-        "File:Kriegerdenkmal, 2, Auf der Hackelmasch, Alfeld, Landkreis Hildesheim.jpg"
-      ]
-    },
-    {
-      "id": "de-arnsberg",
-      "name": "Arnsberg",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/arnsberg.js",
-      "coordinates": {
-        "lat": 51.3967,
-        "lon": 8.0647
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sauerland_Arnsberg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Sauerland_Arnsberg_2.jpg",
-        "author": "PaulT (Gunther Tschuch)",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-geosearch",
-      "fileTitle": "File:Sauerland Arnsberg 2.jpg",
-      "dimensions": {
-        "width": 1728,
-        "height": 1312
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-attendorn",
-      "name": "Attendorn",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/attendorn.js",
-      "coordinates": {
-        "lat": 51.1275,
-        "lon": 7.9034
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Attendorn_St._Johannes_Baptist_1951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Attendorn_St._Johannes_Baptist_1951.jpg",
-        "author": "Manfred Niermann",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-geosearch",
-      "fileTitle": "File:Attendorn St. Johannes Baptist 1951.jpg",
-      "dimensions": {
-        "width": 1253,
-        "height": 1288
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-aurich",
-      "name": "Aurich",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/aurich.js",
-      "coordinates": {
-        "lat": 53.4698,
-        "lon": 7.482
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Sous-Turm_Aurich_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Sous-Turm_Aurich_1.jpg",
-        "author": "Gerd Fahrenhorst",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-      },
-      "source": "commons-geosearch",
-      "fileTitle": "File:Sous-Turm Aurich 1.jpg",
-      "dimensions": {
-        "width": 1668,
-        "height": 2965
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-bad-belzig",
-      "name": "Bad Belzig",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-belzig.js",
-      "coordinates": {
-        "lat": 52.1369,
-        "lon": 12.587
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "multiple-eligible-commons-files",
-      "details": [
-        "File:Belzig,Burg Eisenhardt der Bergfried (Butterturm).jpg",
-        "File:Belzig,St.Bricciuskirche.JPG",
-        "File:Bad Belzig Postmeilensäule.JPG",
-        "File:Belzig Burg Eisenhardt - panoramio - Gottfried Hoffmann -… (2).jpg",
-        "File:Bad Belzig, Kursächsische Distanzsäule (1).jpg"
-      ]
-    },
-    {
-      "id": "de-bad-bentheim",
-      "name": "Bad Bentheim",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-bentheim.js",
-      "coordinates": {
-        "lat": 52.3025,
-        "lon": 7.157
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "no-safe-name-match-within-2km",
-      "details": [
-        "File:Herrgott von Bentheim.jpg",
-        "File:Blik Bad Bentheim Kruittoren.jpg",
-        "File:Wachttoren Kasteel Bentheim.jpg",
-        "File:Toren Katharinenkirche Kasteel Bentheim.JPG",
-        "File:Kanon Kasteel Bentheim.JPG",
-        "File:Burg Bentheim, Bad Bentheim - panoramio.jpg",
-        "File:48455 Bad Bentheim, Germany - panoramio (3).jpg",
-        "File:48455 Bad Bentheim, Germany - panoramio (6).jpg",
-        "File:48455 Bad Bentheim, Germany - panoramio (7).jpg",
-        "File:Schlosspark Bentheim 1.jpg",
-        "File:48455 Bad Bentheim, Germany - panoramio (9).jpg",
-        "File:48455 Bad Bentheim, Germany - panoramio (10).jpg"
-      ]
-    },
-    {
-      "id": "de-bad-harzburg",
-      "name": "Bad Harzburg",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-harzburg.js",
-      "coordinates": {
-        "lat": 51.8827,
-        "lon": 10.5595
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "no-safe-name-match-within-2km",
-      "details": [
-        "File:Radau Bad Harzburg.jpg",
-        "File:Motorradparken Bad Harzburg Nordmannstraße.jpg",
-        "File:Bad Harzburg Rathaus, Mai 2019.jpg",
-        "File:Bad Harzburg, Haus Herzog-Wilhelm-Straße 61.JPG",
-        "File:Bad Harzburg, Haus Herzog-Wilhelm-Straße 59.JPG",
-        "File:20221003 xl 154347076-Hotel Braunschweiger Hof.jpg",
-        "File:20221003 xl 154347076-Hotel Braunschweiger Hof 2.jpg",
-        "File:20221003 xl 154347076-Hotel Braunschweiger Hof 3.jpg",
-        "File:20221003 xl 154347076-Hotel Braunschweiger Hof 4.jpg",
-        "File:20221004 xl 081701747-Museum in der Remise.jpg",
-        "File:Herzog-Julius-Straße 28, 2, Bad Harzburg, Landkreis Goslar.jpg",
-        "File:Herzog-Julius-Straße 28, 3, Bad Harzburg, Landkreis Goslar.jpg"
-      ]
-    },
-    {
-      "id": "de-bad-liebenstein",
-      "name": "Bad Liebenstein",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-liebenstein.js",
-      "coordinates": {
-        "lat": 50.8158,
-        "lon": 10.3515
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "no-safe-name-match-within-2km",
-      "details": [
-        "File:WAK BALI 069.JPG",
-        "File:Friedenskirche,Bad Liebenstein.jpg",
-        "File:Thuringia BadLiebenstein asv2020-07 img05 Postamt.jpg",
-        "File:Thuringia BadLiebenstein asv2020-07 img06 Postamt.jpg",
-        "File:Thuringia BadLiebenstein asv2020-07 img07 Elisabethpark.jpg",
-        "File:Bad-Liebenstein-Friedenskirche-Innen-IMG 8054-9x3B-360x180G-PanoS-18-08-2023.jpg",
-        "File:Bad-Liebenstein-Friedenskirche-vSüdWest-DSC00865-x3B-18-08-2023.jpg",
-        "File:Bad-Liebenstein-Elisabethpark-großer-Teich-vonSüden-IMG 8174-8x3B-360x180G-PanoS-18-08-2023.jpg",
-        "File:Bad Liebenstein Infotafel Touristische Angebote zu Park und Schloss Altenstein.jpg",
-        "File:Bad Liebenstein Infotafel Touristische Angebote zu Welness im Kurort.jpg",
-        "File:Bad Liebenstein Friedenskirche Orgel (03).JPG",
-        "File:Bad Liebenstein Friedenskirche Orgel (04).JPG"
-      ]
-    },
-    {
-      "id": "de-bad-pyrmont",
-      "name": "Bad Pyrmont",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-pyrmont.js",
-      "coordinates": {
-        "lat": 51.9853,
-        "lon": 9.252
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "no-safe-name-match-within-2km",
-      "details": [
-        "File:Kur park - panoramio.jpg",
-        "File:Bad Pyrmont Kurpark - panoramio (1).jpg",
-        "File:Kurpark in Bad Pyrmont.jpg",
-        "File:Bad Pyrmont, Im Kurpark.jpg",
-        "File:Bad Pyrmont, Deutschland (Unsplash CoD2Q92UaEg).jpg",
-        "File:Bad Pyrmont, Deutschland (Unsplash dJVU4jXV1Q8).jpg",
-        "File:Bad Pyrmont, Germany - panoramio (2).jpg",
-        "File:Bad Pyrmont, Germany - panoramio (4).jpg",
-        "File:Bad Pyrmont, Germany - panoramio (12).jpg",
-        "File:Bad Pyrmont, Germany - panoramio (19).jpg",
-        "File:Bad Pyrmont, Germany - panoramio (20).jpg",
-        "File:Bad Pyrmont, Germany - panoramio (21).jpg"
-      ]
-    },
-    {
-      "id": "de-bad-salzungen",
-      "name": "Bad Salzungen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-salzungen.js",
-      "coordinates": {
-        "lat": 50.8159,
-        "lon": 10.2331
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bad_salzungen_Gradierwerk_pavillion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Bad_salzungen_Gradierwerk_pavillion.jpg",
-        "author": "Laserlicht",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "commons-geosearch",
-      "fileTitle": "File:Bad salzungen Gradierwerk pavillion.jpg",
-      "dimensions": {
-        "width": 1600,
-        "height": 1200
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-bad-zwischenahn",
-      "name": "Bad Zwischenahn",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-zwischenahn.js",
-      "coordinates": {
-        "lat": 53.1833,
-        "lon": 8.0167
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "no-safe-name-match-within-2km",
-      "details": [
-        "File:Windmühle in Bad Zwischenahn.jpg",
-        "File:Museum Ammerländer Bauernhaus.jpg",
-        "File:Einraumhaus.jpg",
-        "File:Schafstall im Museum Ammerländer Bauernhaus, Bad Zwischenahn.jpg",
-        "File:Zwischenahn Scheune Museum 1250847.jpg",
-        "File:Spieker Ammerländer Bauernhaus (32703180523).jpg",
-        "File:Ammerländer Buurnhus Bad Zwischenahn.jpg",
-        "File:Spieker Ammerländer Bauernhaus (203664529).jpeg",
-        "File:Бад Цвишенан, Цвишенановское зеро.jpg",
-        "File:Бад Цвишенан, Музей под открытым небом.jpg",
-        "File:Бад Цвишенан, Ветряная мельница.jpg",
-        "File:Galerieholländermühle in Bad Zwischenahn.jpg"
-      ]
-    },
-    {
-      "id": "de-bielefeld",
-      "name": "Bielefeld",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bielefeld.js",
-      "coordinates": {
-        "lat": 52.02,
-        "lon": 8.53
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-bitterfeld-wolfen",
-      "name": "Bitterfeld-Wolfen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bitterfeld-wolfen.js",
-      "coordinates": {
-        "lat": 51.6236,
-        "lon": 12.33
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-bleicherode",
-      "name": "Bleicherode",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bleicherode.js",
-      "coordinates": {
-        "lat": 51.4392,
-        "lon": 10.5688
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-bochum",
-      "name": "Bochum",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bochum.js",
-      "coordinates": {
-        "lat": 51.4818,
-        "lon": 7.2162
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-celle",
-      "name": "Celle",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/celle.js",
-      "coordinates": {
-        "lat": 52.623,
-        "lon": 10.0805
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-chemnitz",
-      "name": "Chemnitz",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/chemnitz.js",
-      "coordinates": {
-        "lat": 50.8322,
-        "lon": 12.9252
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-cloppenburg",
-      "name": "Cloppenburg",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/cloppenburg.js",
-      "coordinates": {
-        "lat": 52.847,
-        "lon": 8.045
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-cuxhaven",
-      "name": "Cuxhaven",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/cuxhaven.js",
-      "coordinates": {
-        "lat": 53.8617,
-        "lon": 8.6947
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-delmenhorst",
-      "name": "Delmenhorst",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/delmenhorst.js",
-      "coordinates": {
-        "lat": 53.0511,
-        "lon": 8.6309
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-diepholz",
-      "name": "Diepholz",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/diepholz.js",
-      "coordinates": {
-        "lat": 52.604,
-        "lon": 8.372
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-dingolfing",
-      "name": "Dingolfing",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/dingolfing.js",
-      "coordinates": {
-        "lat": 48.6312,
-        "lon": 12.4965
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-dortmund",
-      "name": "Dortmund",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/dortmund.js",
-      "coordinates": {
-        "lat": 51.5136,
-        "lon": 7.4653
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-eisenach",
-      "name": "Eisenach",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/eisenach.js",
-      "coordinates": {
-        "lat": 50.9747,
-        "lon": 10.3161
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-emden",
-      "name": "Emden",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/emden.js",
-      "coordinates": {
-        "lat": 53.3667,
-        "lon": 7.2059
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-eschwege",
-      "name": "Eschwege",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/eschwege.js",
-      "coordinates": {
-        "lat": 51.1881,
-        "lon": 10.0539
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-frankfurt-am-main",
-      "name": "Frankfurt am Main",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/frankfurt-am-main.js",
-      "coordinates": {
-        "lat": 50.1106,
-        "lon": 8.6821
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-friesoythe",
-      "name": "Friesoythe",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/friesoythe.js",
-      "coordinates": {
-        "lat": 53.02,
-        "lon": 7.855
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-fuerstenwalde-spree",
-      "name": "Fürstenwalde/Spree",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/fuerstenwalde-spree.js",
-      "coordinates": {
-        "lat": 52.3583,
-        "lon": 14.0639
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-garbsen",
-      "name": "Garbsen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/garbsen.js",
-      "coordinates": {
-        "lat": 52.425,
-        "lon": 9.598
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-gotha",
-      "name": "Gotha",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/gotha.js",
-      "coordinates": {
-        "lat": 50.9481,
-        "lon": 10.7017
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
     {
       "id": "de-hagen",
       "name": "Hagen",
@@ -853,12 +61,21 @@
         "lat": 51.3584,
         "lon": 7.4738
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hagen_Rathausplatz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hagen_Rathausplatz.jpg",
+        "author": "Klaus Ehlers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Hagen Rathausplatz.jpg",
+      "dimensions": {
+        "width": 1500,
+        "height": 1050
+      },
+      "uncertain": null,
+      "details": "Hagen"
     },
     {
       "id": "de-hameln",
@@ -871,12 +88,21 @@
         "lat": 52.1048,
         "lon": 9.3565
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Strret_in_Hameln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Strret_in_Hameln.jpg",
+        "author": "Sergey Kuznetsov",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Strret in Hameln.jpg",
+      "dimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "uncertain": null,
+      "details": "Hameln"
     },
     {
       "id": "de-hamm",
@@ -893,8 +119,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "noncanonical-image-url",
+      "details": [
+        "File:Hamm, Germany - panoramio - Foto Fitti (6).jpg",
+        "File:Antonistraße - panoramio (2).jpg",
+        "File:Haltestelle Gutenbergstraße - panoramio.jpg",
+        "File:Hansestadt Hamm - panoramio.jpg",
+        "File:Kaiser´s - panoramio.jpg",
+        "File:Königstraße - Gutenbergstraße - panoramio.jpg",
+        "File:Westfälischer Anzeiger - panoramio.jpg",
+        "File:Ostenwall - panoramio.jpg",
+        "File:Hamm, Germany - panoramio (318).jpg",
+        "File:Hamm, Germany - panoramio (328).jpg",
+        "File:Hamm, Germany - panoramio (1477).jpg",
+        "File:Hamm, Germany - panoramio (1480).jpg",
+        "File:Hamm, Germany - panoramio (1481).jpg",
+        "File:Hamm, Germany - panoramio (1541).jpg",
+        "File:Hamm, Germany - panoramio (1542).jpg",
+        "File:Hamm, Germany - panoramio (1543).jpg",
+        "File:Hamm, Germany - panoramio (1545).jpg",
+        "File:Hamm, Germany - panoramio (1546).jpg",
+        "File:Hamm, Germany - panoramio (1561).jpg",
+        "File:Hamm, Germany - panoramio (1619).jpg"
+      ]
     },
     {
       "id": "de-hannover",
@@ -911,8 +158,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "noncanonical-image-url",
+      "details": [
+        "File:Zinnober15.jpg",
+        "File:Coach MAN FRH 422 Hannover fire department.jpg",
+        "File:Kippa Walk Hannover May 2018 02.jpg",
+        "File:Kippa Walk Hannover May 2018 03.jpg",
+        "File:Kippa Walk Hannover May 2018 01.jpg",
+        "File:Kippa Walk Hannover May 2018 04.jpg",
+        "File:Kippa Walk Hannover May 2018 06.jpg",
+        "File:Kippa Walk Hannover May 2018 05.jpg",
+        "File:Kippa Walk Hannover May 2018 07.jpg",
+        "File:Kippa Walk Hannover May 2018 08.jpg",
+        "File:Kippa Walk Hannover May 2018 09.jpg",
+        "File:Kippa Walk Hannover May 2018 10.jpg",
+        "File:Kippa Walk Hannover May 2018 11.jpg",
+        "File:Kippa Walk Hannover May 2018 12.jpg",
+        "File:Kippa Walk Hannover May 2018 13.jpg",
+        "File:Kippa Walk Hannover May 2018 15.jpg",
+        "File:Kippa Walk Hannover May 2018 14.jpg",
+        "File:Kippa Walk Hannover May 2018 17.jpg",
+        "File:Kippa Walk Hannover May 2018 16.jpg",
+        "File:Kippa Walk Hannover May 2018 18.jpg"
+      ]
     },
     {
       "id": "de-herne",
@@ -929,8 +197,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Herne town hall.jpg",
+        "File:Herne koenigliches Bergrevier.jpg",
+        "File:District Court in Herne main entrance.jpg",
+        "File:District Court Herne front.jpg",
+        "File:District Court Herne.jpg",
+        "File:Herne Friedrich-Ebert-Platz 3-5.jpg",
+        "File:Herne prison 01.JPG",
+        "File:Herne cemetery Bergelmanns Hof 02.jpg",
+        "File:Herne cemetery Bergelmanns Hof 01.jpg",
+        "File:Herne prison 02.jpg",
+        "File:Herne Bebelstraße 18.jpg",
+        "File:Herne Bebelstraße 22 - 24.jpg",
+        "File:Herne Friedrich-Ebert-Platz 5.jpg",
+        "File:Herne Freiligrathstraße 5.jpg",
+        "File:Herne Freiligrathstraße 5 detail.jpg",
+        "File:Herne Poststraße 1.jpg",
+        "File:Herne Poststraße 3.jpg",
+        "File:Herne Poststraße 5.jpg",
+        "File:Herne Neustraße 29.jpg",
+        "File:Herne Poststraße 4 & 6.jpg"
+      ]
     },
     {
       "id": "de-hildesheim",
@@ -947,8 +236,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Hildesheim-St Michaels Church.outside.JPG",
+        "File:Hildesheim-St Michaels Church.Crypt.of.Bernward.JPG",
+        "File:Hildesheim-St Michaels Church.interior.JPG",
+        "File:Hildesheim-St Michaels Church.interior.01.JPG",
+        "File:Kirche St.Michaelis - Innenansicht.JPG",
+        "File:St.Michaeliskirche - Bilderdecke.JPG",
+        "File:Hildesheim, Michaeliskirche, Innenansicht.jpg",
+        "File:Hildesheim, Michaeliskirche, der Bothmer Epitaph.JPG",
+        "File:Hildesheim, Michaeliskirche, die Engelchorschranke.JPG",
+        "File:Hildesheim, Michaeliskirche, in der Krypta.JPG",
+        "File:Hildesheim, Michaeliskirche, die bemalte Decke.JPG",
+        "File:Hildesheim, Michaeliskirche, Teilinnenansicht mit Taufbecken.jpg",
+        "File:Hildesheim, Michaeliskirche, die Christussäule.JPG",
+        "File:Hildesheim, Michaeliskirche, Kapitell.JPG",
+        "File:Hildesheim, Michaeliskirche, Altar in der Krypta.jpg",
+        "File:Hildesheim, Michaeliskirche, die Krypta.JPG",
+        "File:Hildesheim, Michaeliskirche, Seitenschiff.JPG",
+        "File:Hildesheim, Michaeliskirche, Engelchorschranke.JPG",
+        "File:Hildesheim, Michaeliskirche, Grabplatte.JPG",
+        "File:Hildesheim, Michaeliskirche, Johannesaltar.JPG"
+      ]
     },
     {
       "id": "de-holzminden",
@@ -965,8 +275,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Jugendherberge Holzminden.jpg",
+        "File:Lutherkirche Holzminden.jpg",
+        "File:Holzminden, die Hintere Straße.jpg",
+        "File:Weserrunde 2016 Keerpunt Holzminden (29573732351).jpg",
+        "File:Holzminden, Obere Strasse.jpg",
+        "File:Alltagsmenschen Holzminden 1.jpg",
+        "File:Alltagsmenschen Holzminden 2.jpg",
+        "File:Marktbrunnen Holzminden.jpg",
+        "File:Stele an der Weserbrücke Holzminden.jpg",
+        "File:Sonnenuhr vor der Lutherkirche Holzminden.jpg",
+        "File:Bücherschrank, 1, Kirchplatz, Holzminden, Landkreis Holzminden.jpg",
+        "File:Johannismarkt 1, 1, Holzminden, Landkreis Holzminden.jpg",
+        "File:Johannismarkt 1, 2, Holzminden, Landkreis Holzminden.jpg",
+        "File:Grabenstraße, 1, Holzminden, Landkreis Holzminden.jpg",
+        "File:Hintere Straße 25, 3, Holzminden, Landkreis Holzminden.jpg",
+        "File:Hintere Straße 25, 1, Holzminden, Landkreis Holzminden.jpg",
+        "File:Hintere Straße 27, 1, Holzminden, Landkreis Holzminden.jpg",
+        "File:Hintere Straße 29, 1, Holzminden, Landkreis Holzminden.jpg",
+        "File:Hintere Straße 25, 2, Holzminden, Landkreis Holzminden.jpg",
+        "File:Johannismarkt 2a, 1, Holzminden, Landkreis Holzminden.jpg"
+      ]
     },
     {
       "id": "de-horb-am-neckar",
@@ -983,8 +314,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Horb Altheimer Straße - panoramio.jpg",
+        "File:Kornhaus mit Platzbrunnen - panoramio.jpg",
+        "File:Kornhaus Platzbrunnen Brunnenfigur - panoramio.jpg",
+        "File:Beim 366 km langen Neckartalradweg, Belle Arti (Ristorante Eiscafe Bar), Horb am Neckar - panoramio.jpg",
+        "File:Horb am Neckar mit Friseur No1 Cut^more by Doormann und Tuja Zeitarbeit - panoramio.jpg",
+        "File:Horb am Neckar 2017 (MTheiler) 4850 Wintergasse-Ecke-Marktstr.JPG",
+        "File:Horb am Neckar 2017 (MTheiler) 4852 Brunnen Untermarkt.JPG",
+        "File:Horb am Neckar 2017 (MTheiler) 4857 Hirschgasse.JPG",
+        "File:Horb am Neckar - geo.hlipp.de - 25262.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 014.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 309.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 310.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 311.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 312.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 313.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 314.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 315.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 316.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 317.jpg",
+        "File:Horb am Neckar 2018 by-RaBoe 318.jpg"
+      ]
     },
     {
       "id": "de-ingolstadt",
@@ -1001,8 +353,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Ingolstadt, St Moritz 002.jpg",
+        "File:Ingolstadt, St Moritz 003.JPG",
+        "File:Gumpert Apollo - panoramio.jpg",
+        "File:Ingolstadt, die Moritzstraße.jpg",
+        "File:Ingolstadt, Fassade des Icksteinhauses.jpg",
+        "File:Ingolstadt, Moritzkirche, Seitenaltar.jpg",
+        "File:Ingolstadt, Moritzkirche, die Kanzel.jpg",
+        "File:Ingolstadt, Moritzkirche, der Hochaltar.jpg",
+        "File:St. Moritz Ingolstadt.jpg",
+        "File:Ingolstadt - der Brunnen in Rathausplatz - geo.hlipp.de - 30194.jpg",
+        "File:Neues Rathaus Ingolstadt 2018.jpg",
+        "File:Theresienstraße 1, Ingolstadt.jpg",
+        "File:St. Moritz (Ingolstadt) Kapellenschrankwand.jpg",
+        "File:St. Moritz (Ingolstadt) linker Seitenaltar 1 2.jpg",
+        "File:St. Moritz (Ingolstadt) Epitaph.jpg",
+        "File:St. Moritz (Ingolstadt) linker Seitenaltar 2.2.jpg",
+        "File:St. Moritz (Ingolstadt) linker Seitenaltar 2.1.jpg",
+        "File:St. Moritz (Ingolstadt) linker Seitenaltar 1.1.jpg",
+        "File:St. Moritz (Ingolstadt) linker Seitenaltar 3.jpg",
+        "File:St. Moritz (Ingolstadt) linker Seitenaltar 4.2.jpg"
+      ]
     },
     {
       "id": "de-iserlohn",
@@ -1019,8 +392,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Iserlohner Altstadtstollen.jpg",
+        "File:Spielskulptur.jpg",
+        "File:Iserlohn-Poth1-1-Asio.jpg",
+        "File:Sankt Pankratiuskirche Iserlohn 2.jpg",
+        "File:Sankt Pankratiuskirche Iserlohn 1.jpg",
+        "File:Iserlohn-AltesRathaus6-Asio.jpg",
+        "File:Iserlohn Altes Rathaus frontal.jpg",
+        "File:Iserlohn Altes Rathaus Schmiedetor.jpg",
+        "File:Iserlohn Altes Rathaus Schmiedetor Löwenkopf.jpg",
+        "File:Iserlohn Alter Rathausplatz Findling.jpg",
+        "File:Iserlohn Engel Apotheke.jpg",
+        "File:Iserlohn Wermingser Str. 6.jpg",
+        "File:Iserlohn Wermingser Str. 6. Fledermaus.jpg",
+        "File:Iserlohn Wermingser Str. 18.jpg",
+        "File:Iserlohn Wermingser Str. 9, Reformierte Kirche.jpg",
+        "File:Iserlohn-Sonnenuhr Stadtmuseum.jpg",
+        "File:Iserlohn-Altstadtbunker 01.jpg",
+        "File:Iserlohn-Altstadtbunker 03.jpg",
+        "File:Iserlohn-Altstadtbunker 02.jpg",
+        "File:Iserlohn-Oberste Stadtkirche St. Marien 01.jpg"
+      ]
     },
     {
       "id": "de-jever",
@@ -1033,12 +427,21 @@
         "lat": 53.5742,
         "lon": 7.9003
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Friesischesbrauhauszujever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Friesischesbrauhauszujever.jpg",
+        "author": "Christoph Wilhelms ( Christoph73 )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Friesischesbrauhauszujever.jpg",
+      "dimensions": {
+        "width": 1704,
+        "height": 2272
+      },
+      "uncertain": null,
+      "details": "Jever"
     },
     {
       "id": "de-kerpen",
@@ -1051,12 +454,21 @@
         "lat": 50.87194,
         "lon": 6.69611
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Burg_Bergerhausen_Nordostseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Burg_Bergerhausen_Nordostseite.jpg",
+        "author": "Tohma",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Burg Bergerhausen Nordostseite.jpg",
+      "dimensions": {
+        "width": 1225,
+        "height": 886
+      },
+      "uncertain": null,
+      "details": "Kerpen"
     },
     {
       "id": "de-korbach",
@@ -1073,8 +485,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Korbach-002.jpg",
+        "File:Rathaus Korbach -1-3494.jpg",
+        "File:Korbach-AltesLandratsamt-3825.jpg",
+        "File:Korbach-Amtsgericht-3813.jpg",
+        "File:Korbach-Hartwigsches-Haus-3798.jpg",
+        "File:Korbach-HartwigschesHaus-Portal-2-3799.jpg",
+        "File:Korbach-NicolaiKirche-Portal-3805.jpg",
+        "File:Korbach-Nicolaikirche-3840.jpg",
+        "File:Korbach-ObererHerrenhof-2-3828.jpg",
+        "File:Korbach-ObererHerrenhof-3-3837.jpg",
+        "File:Korbach-ObererHerrenhof-1-3845.jpg",
+        "File:Korbach-ObererHerrenhof-3802.jpg",
+        "File:Bahnhof Korbach-3-4017.jpg",
+        "File:10-08-10-Korbach-Roland-DSCF3413.jpg",
+        "File:10-08-10Hartwigsches Haus Barokportal-DSCF3423.jpg",
+        "File:10-08-10-Rathaus Korbach DSCF3432.jpg",
+        "File:10-08-2010-Korbach Stadtbücherei-DSCF3419a.jpg",
+        "File:Korbach, Hartwigsches Haus, 2011-08 CN-02.jpg",
+        "File:Korbach, Amtsgericht, 2011-08 CN-01.jpg",
+        "File:Korbach, Alte Landesschule, 2011-08 CN-01.jpg"
+      ]
     },
     {
       "id": "de-krefeld",
@@ -1091,8 +524,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Text-Teller.JPG",
+        "File:Unterlegkeil-2.JPG",
+        "File:Unterlegkeil-1.JPG",
+        "File:TreuenadelDBwV.JPG",
+        "File:Blattnasennatter.JPG",
+        "File:Krefeld, straatzicht Sankt Antonstrasse foto2 2013-07-29 14.03.jpg",
+        "File:Stadttheater Krefeld 150323 AW.jpg",
+        "File:Population development of Krefeld 1604-2013.svg",
+        "File:Stolpersteine Krefeld, Wohnhaus Nordwall 80.jpg",
+        "File:Stolpersteine Krefeld, Wohnhaus (Nordwall 80).jpg",
+        "File:Stolpersteine Krefeld, Verlegeort Nordwall 80.jpg",
+        "File:Stolpersteine Krefeld, Verlegestelle Nordwall 80.jpg",
+        "File:Stolpersteine Krefeld, Verlegestelle (Nordwall 80).jpg",
+        "File:Stolpersteine Krefeld, Auguste Hertz (Nordwall 80).jpg",
+        "File:Stolpersteine Krefeld, Wohnhaus Nordwall 75.jpg",
+        "File:Stolpersteine Krefeld, Verlegestelle Nordwall 75.jpg",
+        "File:Stolpersteine Krefeld, Georg Kaufmann (Nordwall 75).jpg",
+        "File:Stolpersteine Krefeld, Erna Kaufmann (Nordwall 75).jpg",
+        "File:Stolpersteine Krefeld, Dr. Hugo Kaufmann (Nordwall 75).jpg",
+        "File:Stolperstein Erna Kaufmann.jpg"
+      ]
     },
     {
       "id": "de-kreuztal",
@@ -1109,8 +563,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Kreuztal Ferndorfkirche.jpg",
+        "File:Kreuztal – Friedrich-Wilhelm-Erbstollen 07.jpg",
+        "File:Kreuztal Gelbe Villa.jpg",
+        "File:Kreuztal Stollenhaus.jpg",
+        "File:Rail station at Kreuztal - panoramio.jpg",
+        "File:Kreuztal Bhf and Alte lokschuppen.jpg",
+        "File:Kreuztal Bhf and Alte lokschuppen, 3.jpg",
+        "File:Kreuztal Bhf and Alte lokschuppen, 2.jpg",
+        "File:Kreuztal Bhf and Alte lokschuppen, 4.jpg",
+        "File:Dop10rgb 32 428 5644 1 nw 2023.tif",
+        "File:Dop10rgb 32 428 5645 1 nw 2023.tif",
+        "File:Dop10rgb 32 428 5647 1 nw 2023.tif",
+        "File:Dop10rgb 32 429 5644 1 nw 2023.tif",
+        "File:Dop10rgb 32 429 5645 1 nw 2023.tif",
+        "File:Dop10rgb 32 429 5647 1 nw 2023.tif",
+        "File:Dop10rgb 32 430 5645 1 nw 2023.tif",
+        "File:Dop10rgb 32 430 5646 1 nw 2023.tif",
+        "File:Dop10rgb 32 430 5647 1 nw 2023.tif",
+        "File:Dop10rgb 32 431 5645 1 nw 2023.tif",
+        "File:Dop10rgb 32 431 5646 1 nw 2023.tif"
+      ]
     },
     {
       "id": "de-leer",
@@ -1127,8 +602,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:T-Mobile (Deutsche Telekom) telephone booth, Leer (2018) 01.jpg",
+        "File:Weissenburg Worth, Leer (2018) 03.jpg",
+        "File:Weissenburg Worth, Leer (2018) 01.jpg",
+        "File:Weissenburg Worth, Leer (2018) 02.jpg",
+        "File:Kino, Leer (2018).jpg",
+        "File:Darry's Pub, Leer (2018).jpg",
+        "File:C&A, Leer (2018).jpg",
+        "File:Deutsche Bank, Leer (2018).jpg",
+        "File:List of notary offices in Leer (2018).jpg",
+        "File:TUI, Leer (2018).jpg",
+        "File:Douglas, Leer (2018).jpg",
+        "File:Eis Cafe Venezia, Leer (2018).jpg",
+        "File:Waterborg, Leer (2018).jpg",
+        "File:T-Mobile, Leer (2018).jpg",
+        "File:Mister Lady, Leer (2018).jpg",
+        "File:Müller, Leer (2018).jpg",
+        "File:Candle products sold at Rossmann, Leer (2018).jpg",
+        "File:Public flower bed, Leer (2018).jpg",
+        "File:Sign with old photograph and notes in German and East-Frisian, Leer (2018).jpg",
+        "File:Reisbüro im Ceka, Leer (2018).jpg"
+      ]
     },
     {
       "id": "de-lippstadt",
@@ -1145,8 +641,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Marienkirche Lippstadt 5.jpeg",
+        "File:Marienkirche Lippstadt 6.jpg",
+        "File:Marienkirche Lippstadt 7.jpg",
+        "File:Marienkirche Lippstadt 8.jpg",
+        "File:Rathausstraße 8 Lippstadt.jpg",
+        "File:Rathausstraße 7 Lippstadt.jpg",
+        "File:Fleischhauerstraße 16 Lippstadt.jpg",
+        "File:Lippstadt, Heimatmuseum - geo.hlipp.de - 29579.jpg",
+        "File:Bushaltestelle Am Bernhardbrunnen, 1, Lippstadt, Kreis Soest.jpg",
+        "File:Bushaltestelle Bustreff Bahnhof, 2, Lippstadt, Kreis Soest.jpg",
+        "File:Bushaltestelle Spielplatzstraße, 1, Lippstadt, Kreis Soest.jpg",
+        "File:Cappelstraße 31, 1, Lippstadt, Landkreis Soest.jpg",
+        "File:Cappelstraße 32, 1, Lippstadt, Landkreis Soest.jpg",
+        "File:Cappelstraße 60, 1, Lippstadt, Landkreis Soest.jpg",
+        "File:Cappelstraße 31, 2, Lippstadt, Landkreis Soest.jpg",
+        "File:Lange Straße 80, 1, Lippstadt, Landkreis Soest.jpg",
+        "File:Lange Straße 76, 1, Lippstadt, Landkreis Soest.jpg",
+        "File:Bushaltestelle Nicolaiweg, 1, Lippstadt, Landkreis Soest.jpg",
+        "File:Spielplatzstraße, 1, Lippstadt, Landkreis Soest.jpg",
+        "File:Spielplatzstraße, 2, Lippstadt, Landkreis Soest.jpg"
+      ]
     },
     {
       "id": "de-luebbenau-spreewald",
@@ -1163,8 +680,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Lübbenau Ehm-Welk-Strasse 17.jpg",
+        "File:Lübbenau Ehm-Welk-Strasse 15.jpg",
+        "File:Lübbenau - Wegweiser Spreeradweg (01-2).jpg",
+        "File:Lübbenau - Ehm-Welk-Straße 0001.jpg",
+        "File:Lübbenau - Nikolaikirche 0001.jpg",
+        "File:Ehm-Welk-Straße 15 Touristinformation Lübbenau.jpg",
+        "File:Ehm-Welk-Straße 19 Lübbenau.jpg",
+        "File:Ehm-Welk-Straße 34 Lübbenau.jpg",
+        "File:Poststraße Denkmal OdF Lübbenau.jpg",
+        "File:Luebbenau Spreewald Cafe Zeitlos.jpg",
+        "File:Spreewald 04-2016 img10 Nikolaikirche Luebbenau.jpg",
+        "File:2016 Lübbenau 04.jpg",
+        "File:2016 Lübbenau 05.jpg",
+        "File:2016 Lübbenau 03.jpg",
+        "File:2016 Lübbenau 09.jpg",
+        "File:2016 Lübbenau 10.jpg",
+        "File:2016-08-16 Hortiboletus engelii.jpg",
+        "File:2016-08-16 Russula amoenolens Romagn 648377.jpg",
+        "File:2016-08-16 Russula amoenolens Romagn 648379.jpg",
+        "File:Luebbenau - Poststrasse - geo.hlipp.de - 41137.jpg"
+      ]
     },
     {
       "id": "de-luedenscheid",
@@ -1177,12 +715,21 @@
         "lat": 51.2197,
         "lon": 7.6278
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Luedenscheid-Rathaus1-Bubo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Luedenscheid-Rathaus1-Bubo.JPG",
+        "author": "Bubo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Luedenscheid-Rathaus1-Bubo.JPG",
+      "dimensions": {
+        "width": 1890,
+        "height": 1188
+      },
+      "uncertain": null,
+      "details": "Lüdenscheid"
     },
     {
       "id": "de-luenen",
@@ -1199,8 +746,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Luenen-Rathaus-Lippe.jpg",
+        "File:St Marien Lünen mit Lippe.jpg",
+        "File:Lünen-Rathaus.jpg",
+        "File:Lünen-Blumenmädchen-Anselm Treese.jpg",
+        "File:Lünen-Felsen und Stahl-Walter Hellenthal.jpg",
+        "File:Lünen-Drei Klangspiralen-Christof Schläger.jpg",
+        "File:Lünen-Hoch am Wind-Gereon Lepper.jpg",
+        "File:Lünen-Rostiger Elefant-Herbert Bernhardt.jpg",
+        "File:Lünen-Marktfiguren-Andrzej Irzykowski 02.jpg",
+        "File:Lünen-Marktfiguren-Andrzej Irzykowski 01.jpg",
+        "File:Sascha Grosser - lueratlip2 g2 f1024 hdr collyx2.jpg",
+        "File:Altstadtstraße 5, 1, Lünen, Kreis Unna.jpg",
+        "File:Altstadtstraße 5, 3, Lünen, Kreis Unna.jpg",
+        "File:Altstadtstraße 5, 2, Lünen, Kreis Unna.jpg",
+        "File:Altstadtstraße 5, 4, Lünen, Kreis Unna.jpg",
+        "File:Erzbergerstraße 2, 1, Lünen, Kreis Unna.jpg",
+        "File:Erzbergerstraße 8, 1, Lünen, Kreis Unna.jpg",
+        "File:Erzbergerstraße 8, 2, Lünen, Kreis Unna.jpg",
+        "File:Erzbergerstraße 8, 3, Lünen, Kreis Unna.jpg",
+        "File:Erzbergerstraße 8, 4, Lünen, Kreis Unna.jpg"
+      ]
     },
     {
       "id": "de-magdeburg",
@@ -1217,8 +785,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Gedenkmarsch Magdeburg 2011 (24).jpg",
+        "File:Otto-von-Guericke-Straße 53 (Magdeburg-Altstadt).ajb.jpg",
+        "File:Otto-von-Guericke-Straße 54 (Magdeburg-Altstadt).ajb.jpg",
+        "File:Otto-von-Guericke-Straße 54a (Magdeburg-Altstadt).ajb.jpg",
+        "File:Otto-von-Guericke-Straße 55 (Magdeburg-Altstadt).ajb.jpg",
+        "File:Otto-von-Guericke-Straße 55a (Magdeburg-Altstadt).ajb.jpg",
+        "File:Otto-von-Guericke-Straße 56 (Magdeburg-Altstadt).ajb.jpg",
+        "File:Otto-von-Guericke-Straße 56a (Magdeburg-Altstadt).ajb.jpg",
+        "File:Breiter Weg 230 (Magdeburg-Altstadt).2.ajb.jpg",
+        "File:Breiter Weg 231 (Magdeburg-Altstadt).2.ajb.jpg",
+        "File:Breiter Weg 232 (Magdeburg-Altstadt).ajb.jpg",
+        "File:Breiter Weg 232a (Magdeburg-Altstadt).1.ajb.jpg",
+        "File:Breiter Weg 232a (Magdeburg-Altstadt).2.ajb.jpg",
+        "File:Breiter Weg 250 (Magdeburg-Altstadt).ajb.jpg",
+        "File:Breiter Weg 252 (Magdeburg-Altstadt).1.ajb.jpg",
+        "File:Bölschestraße (Magdeburg-Altstadt).ajb.jpg",
+        "File:Bölschestraße 1b (Magdeburg-Altstadt).ajb.jpg",
+        "File:Bölschestraße 3 (Magdeburg-Altstadt).1.ajb.jpg",
+        "File:Hallische Straße 3 (Magdeburg-Altstadt).ajb.jpg",
+        "File:Hasselbachplatz (Magdeburg-Altstadt).ajb.jpg"
+      ]
     },
     {
       "id": "de-meiningen",
@@ -1235,8 +824,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "noncanonical-image-url",
+      "details": [
+        "File:Post in Meiningen.jpg",
+        "File:Kirche in Meiningen.jpg",
+        "File:Gegen das Vergessen (Lest we forget) - geo.hlipp.de - 14506.jpg",
+        "File:Markt12W.jpg",
+        "File:Deutschland Tour 2022 Meiningen 5.jpg",
+        "File:Deutschland Tour 2022 Meiningen BoraHansgrohe.jpg",
+        "File:Meiningen, die Liebfrauenkirche.jpg",
+        "File:Meiningen, das Postamt.jpg",
+        "File:Meiningen, Georgstraße und Haus Markt 6.jpg",
+        "File:Meiningen, der Heinrichsbrunnen und Haus Markt 12.jpg",
+        "File:Meiningen, die Liebfrauenkirche (Teilansicht).jpg",
+        "File:Post 14W.JPG",
+        "File:2025-06-22 Radsport, Abschiedsveranstaltung Lotto Thüringen Ladies Tour in Meiningen STP 01.jpg",
+        "File:2025-06-22 Radsport, Abschiedsveranstaltung Lotto Thüringen Ladies Tour in Meiningen STP 02.jpg",
+        "File:2025-06-22 Radsport, Abschiedsveranstaltung Lotto Thüringen Ladies Tour in Meiningen STP 03.jpg",
+        "File:2025-06-22 Radsport, Abschiedsveranstaltung Lotto Thüringen Ladies Tour in Meiningen STP 04.jpg",
+        "File:2025-06-22 Radsport, Abschiedsveranstaltung Lotto Thüringen Ladies Tour in Meiningen STP 05.jpg",
+        "File:2025-06-22 Radsport, Abschiedsveranstaltung Lotto Thüringen Ladies Tour in Meiningen STP 06.jpg",
+        "File:2025-06-22 Radsport, Abschiedsveranstaltung Lotto Thüringen Ladies Tour in Meiningen STP 07.jpg",
+        "File:2025-06-22 Radsport, Abschiedsveranstaltung Lotto Thüringen Ladies Tour in Meiningen STP 08.jpg"
+      ]
     },
     {
       "id": "de-meissen",
@@ -1253,8 +863,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Stolperstein Elbstr 28 (Meißen) Leo Mosszizki.jpg",
+        "File:Stolperstein Elbstr 28 (Meißen) Regina Mosszizki.jpg",
+        "File:Gedenktafel Heinrichsplatz 3 (Meißen) St Peter und Paul.jpg",
+        "File:MEI-Elbstr10.JPG",
+        "File:MEI-Elbstraße.JPG",
+        "File:Meissen, Germany - panoramio - Michal Gorski (3).jpg",
+        "File:Commercial Premises, Meissen - geo.hlipp.de - 1578.jpg",
+        "File:Meissen - Gerbergasse - geo.hlipp.de - 32505.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 11.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 14.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 15.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 26.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 31.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 34.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 35.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 37.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 42.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 41.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 48.jpg",
+        "File:Stadtmuseum Meißen Sonderausstellung Brück & Sohn 2018 Bild 50.jpg"
+      ]
     },
     {
       "id": "de-meppen",
@@ -1271,8 +902,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "noncanonical-image-url",
+      "details": [
+        "File:Propsteikirche Sankt Vitus in Meppen.jpg",
+        "File:Stolpersteinlage Meppen Markt 18.jpg",
+        "File:Stolpersteinlage Meppen Schützenstraße-Hafenstraße.jpg",
+        "File:Stolpersteinlage Meppen Markt 31.jpg",
+        "File:Stolpersteinlage Meppen Markt 14.jpg",
+        "File:Stolpersteinlage Meppen Hasestraße 3.jpg",
+        "File:Stolperstein Meppen Schützenstraße-Hafenstraße Sigmund Cohen.jpg",
+        "File:Stolpersteine Meppen Hasestraße 3.jpg",
+        "File:Stolpersteine Meppen Schützenstraße-Hafenstraße.jpg",
+        "File:Stolperstein Meppen Schützenstraße-Hafenstraße Philipp Cohen.jpg",
+        "File:Stolperstein Meppen Schützenstraße-Hafenstraße Clara Cohen.jpg",
+        "File:Stolperstein Meppen Schützenstraße-Hafenstraße Günter Cohen.jpg",
+        "File:Stolperstein Meppen Hasestraße 3 Paula Alexander.jpg",
+        "File:Stolperstein Meppen Hasestraße 3 Julius Alexander.jpg",
+        "File:Stolpersteine Meppen Markt 14.jpg",
+        "File:Stolperstein Meppen Markt 31 Betty Fryda.jpg",
+        "File:Stolperstein Meppen Markt 18 Grete Herz.jpg",
+        "File:Stolperstein Meppen Markt 14 Richard Gerhard Cohen.jpg",
+        "File:Stolperstein Meppen Markt 14 Julie Cohen.jpg",
+        "File:Stolperstein Meppen Markt 14 Herta Berta Cohen.jpg"
+      ]
     },
     {
       "id": "de-meschede",
@@ -1285,11 +937,20 @@
         "lat": 51.3502,
         "lon": 8.283
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/DB928517-Meschede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:DB928517-Meschede.jpg",
+        "author": "Pimvantend",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:DB928517-Meschede.jpg",
+      "dimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "uncertain": null,
       "details": null
     },
     {
@@ -1307,8 +968,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Neermoor, Reformierte Kirche, Orgel (01).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (07).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (09).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (02).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (05).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (08).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (04).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (06).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (03).jpg",
+        "File:Neermoor, Reformierte Kirche (10).jpg",
+        "File:Neermoor, Reformierte Kirche (09).jpg",
+        "File:Neermoor, Reformierte Kirche (08).jpg",
+        "File:Neermoor, Reformierte Kirche (06).jpg",
+        "File:Neermoor, Reformierte Kirche (02).jpg",
+        "File:Neermoor, Reformierte Kirche (01).jpg",
+        "File:Neermoor, Reformierte Kirche (04).jpg",
+        "File:Neermoor, Reformierte Kirche (05).jpg",
+        "File:Neermoor, Reformierte Kirche (03).jpg",
+        "File:Neermoor, Reformierte Kirche (07).jpg",
+        "File:Neermoor, Reformierte Kirche (02) (retouched).jpg"
+      ]
     },
     {
       "id": "de-neckarsulm",
@@ -1325,8 +1007,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:2001 BMW R 1100 S Boxer Cup - Flickr - KlausNahr.jpg",
+        "File:Deutsches Zweirad- und NSU-Museum Neckarsulm - Flickr - KlausNahr.jpg",
+        "File:Deutsches Zweirad- und NSU-Museum Neckarsulm - Flickr - KlausNahr (1).jpg",
+        "File:1963 Kreidler Straßenrennmaschine - Flickr - KlausNahr.jpg",
+        "File:1974 Münch 4 - Flickr - KlausNahr.jpg",
+        "File:1951 NSU OSL 601 Gespann - Flickr - KlausNahr.jpg",
+        "File:1937 Bianchi ES 250 - Flickr - KlausNahr.jpg",
+        "File:1936 NSU Quick - Flickr - KlausNahr.jpg",
+        "File:1935 Indian Four - Flickr - KlausNahr.jpg",
+        "File:1928 Wanderer - Flickr - KlausNahr.jpg",
+        "File:1928 Böhmerland - Flickr - KlausNahr.jpg",
+        "File:1919 Harley-Davidson - Flickr - KlausNahr.jpg",
+        "File:1911 NSU Tourenmotorrad 2 PS - Flickr - KlausNahr.jpg",
+        "File:Deutsches Zweirad- und NSU-Museum Neckarsulm - Flickr - KlausNahr (2).jpg",
+        "File:Deutsches Zweirad- und NSU-Museum Neckarsulm - Flickr - KlausNahr (4).jpg",
+        "File:Deutsches Zweirad- und NSU-Museum Neckarsulm - Flickr - KlausNahr (6).jpg",
+        "File:Deutsches Zweirad- und NSU-Museum Neckarsulm - Flickr - KlausNahr (7).jpg",
+        "File:1816 Drais Laufrad - Flickr - KlausNahr.jpg",
+        "File:Deutsches Zweirad- und NSU-Museum Neckarsulm - Flickr - KlausNahr (8).jpg",
+        "File:Deutsches Zweirad- und NSU-Museum Neckarsulm - Flickr - KlausNahr (9).jpg"
+      ]
     },
     {
       "id": "de-nienburg-weser",
@@ -1343,8 +1046,29 @@
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:St.Martin Nienburg.jpg",
+        "File:Nienburg Marktplatz 3 180201.jpg",
+        "File:Nienburg Marktplatz 2 180201.jpg",
+        "File:Widukind (Volker Neuhoff) 0974.jpg",
+        "File:Nienburg Wikivoyage Banner.jpg",
+        "File:Nienburg Weser Innenstadt1.jpg",
+        "File:Nienburg Weser Martinskirche.jpg",
+        "File:Nienburg Gemeindehaus St.Martin 2301232130.jpg",
+        "File:Deutscher Bundestag Informationstour 2024 Nienburg 2403080924.jpg",
+        "File:Nienburg Winterzauber.jpg",
+        "File:Bürgermeister Jan Wendorf.jpg",
+        "File:Manhole cover in Nienburg, 2025 dec 19.jpg",
+        "File:Manhole cover in Nienburg, 2025 dec 20.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 64.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 65.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 66.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 68.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 67.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 69.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 71.jpg"
+      ]
     },
     {
       "id": "de-norden",
@@ -1357,12 +1081,21 @@
         "lat": 53.595,
         "lon": 7.205
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Ludgerikirche-20070922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ludgerikirche-20070922.jpg",
+        "author": "BangertNo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Ludgerikirche-20070922.jpg",
+      "dimensions": {
+        "width": 1593,
+        "height": 1146
+      },
+      "uncertain": null,
+      "details": "Norden"
     },
     {
       "id": "de-nordhausen",
@@ -1375,480 +1108,21 @@
         "lat": 51.5018,
         "lon": 10.7956
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-nordhorn",
-      "name": "Nordhorn",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/nordhorn.js",
-      "coordinates": {
-        "lat": 52.4319,
-        "lon": 7.0678
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nordhausen_Dom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Nordhausen_Dom.jpg",
+        "author": "No machine-readable author provided.  Dabbelju  assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-ochsenfurt",
-      "name": "Ochsenfurt",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/ochsenfurt.js",
-      "coordinates": {
-        "lat": 49.6647,
-        "lon": 10.0623
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Nordhausen Dom.jpg",
+      "dimensions": {
+        "width": 1600,
+        "height": 1200
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-offenburg",
-      "name": "Offenburg",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/offenburg.js",
-      "coordinates": {
-        "lat": 48.4694,
-        "lon": 7.943
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-olpe",
-      "name": "Olpe",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/olpe.js",
-      "coordinates": {
-        "lat": 51.0292,
-        "lon": 7.8449
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-papenburg",
-      "name": "Papenburg",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/papenburg.js",
-      "coordinates": {
-        "lat": 53.0785,
-        "lon": 7.3943
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-pirna",
-      "name": "Pirna",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/pirna.js",
-      "coordinates": {
-        "lat": 50.9625,
-        "lon": 13.9408
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-poessneck",
-      "name": "Pößneck",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/poessneck.js",
-      "coordinates": {
-        "lat": 50.6936,
-        "lon": 11.5929
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-remscheid",
-      "name": "Remscheid",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/remscheid.js",
-      "coordinates": {
-        "lat": 51.179,
-        "lon": 7.189
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-ruhla",
-      "name": "Ruhla",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/ruhla.js",
-      "coordinates": {
-        "lat": 50.8941,
-        "lon": 10.3662
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-seevetal",
-      "name": "Seevetal",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/seevetal.js",
-      "coordinates": {
-        "lat": 53.3847,
-        "lon": 9.9803
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-soest",
-      "name": "Soest",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/soest.js",
-      "coordinates": {
-        "lat": 51.5717,
-        "lon": 8.107
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-stadtoldendorf",
-      "name": "Stadtoldendorf",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/stadtoldendorf.js",
-      "coordinates": {
-        "lat": 51.88535,
-        "lon": 9.62753
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-stadtroda",
-      "name": "Stadtroda",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/stadtroda.js",
-      "coordinates": {
-        "lat": 50.8572,
-        "lon": 11.7276
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-storkow-mark",
-      "name": "Storkow (Mark)",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/storkow-mark.js",
-      "coordinates": {
-        "lat": 52.2544,
-        "lon": 13.9315
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-syke",
-      "name": "Syke",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/syke.js",
-      "coordinates": {
-        "lat": 52.915,
-        "lon": 8.833
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-uelzen",
-      "name": "Uelzen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/uelzen.js",
-      "coordinates": {
-        "lat": 52.96572,
-        "lon": 10.56111
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-unna",
-      "name": "Unna",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/unna.js",
-      "coordinates": {
-        "lat": 51.5347,
-        "lon": 7.6903
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-varel",
-      "name": "Varel",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/varel.js",
-      "coordinates": {
-        "lat": 53.3969,
-        "lon": 8.1362
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-warendorf",
-      "name": "Warendorf",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/warendorf.js",
-      "coordinates": {
-        "lat": 51.9526,
-        "lon": 7.9878
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-westerstede",
-      "name": "Westerstede",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/westerstede.js",
-      "coordinates": {
-        "lat": 53.2569,
-        "lon": 7.9278
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-wildeshausen",
-      "name": "Wildeshausen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/wildeshausen.js",
-      "coordinates": {
-        "lat": 52.8949,
-        "lon": 8.4339
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-witten",
-      "name": "Witten",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/witten.js",
-      "coordinates": {
-        "lat": 51.4291,
-        "lon": 7.3143
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-wittingen",
-      "name": "Wittingen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/wittingen.js",
-      "coordinates": {
-        "lat": 52.7286,
-        "lon": 10.7403
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-wittmund",
-      "name": "Wittmund",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/wittmund.js",
-      "coordinates": {
-        "lat": 53.5753,
-        "lon": 7.7786
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-witzenhausen",
-      "name": "Witzenhausen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/witzenhausen.js",
-      "coordinates": {
-        "lat": 51.3419,
-        "lon": 9.8554
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
-    },
-    {
-      "id": "de-elmshorn",
-      "name": "Elmshorn",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/elmshorn.js",
-      "coordinates": {
-        "lat": 53.7537,
-        "lon": 9.6538
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "api-error:API HTTP 429",
-      "details": null
+      "uncertain": null,
+      "details": "Nordhausen"
     }
   ]
 }

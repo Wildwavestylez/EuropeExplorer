@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/norden', DESTINATION_ID='de-norden'
 const CENTER={lat:'53.5950',lon:'7.2050',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Am%20Markt%2037%28a%29%2C%20Ludgeri-Kirche%20in%20Norden%20%28Ostfriesland%29.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Am_Markt_37%28a%29,_Ludgeri-Kirche_in_Norden_%28Ostfriesland%29.jpg',author:'JoachimKohler-HB',license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'}
+const IMAGE="https://upload.wikimedia.org/wikipedia/commons/b/b2/Ludgerikirche-20070922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/b2/Ludgerikirche-20070922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",filePage:"https://commons.wikimedia.org/wiki/File:Ludgerikirche-20070922.jpg",author:"BangertNo",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

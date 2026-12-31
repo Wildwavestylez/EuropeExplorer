@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/jever', DESTINATION_ID='de-jever'
 const CENTER={lat:'53.5742',lon:'7.9003',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Jever.JPG'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Schloss_Jever.JPG',author:'Wikimedia Commons contributors',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
+const IMAGE="https://upload.wikimedia.org/wikipedia/commons/0/00/Friesischesbrauhauszujever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/0/00/Friesischesbrauhauszujever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",filePage:"https://commons.wikimedia.org/wiki/File:Friesischesbrauhauszujever.jpg",author:"Christoph Wilhelms ( Christoph73 )",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
