@@ -45,15 +45,15 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const css='<style>.ee-breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px clamp(22px,5.5vw,90px);font:11px system-ui,sans-serif;color:#9aabb7;background:#101c2b}.ee-breadcrumbs a{color:#e5a45f;text-decoration:none}.ee-breadcrumbs a:hover{text-decoration:underline}</style>';
  // Plzeň standard: exactly one visible upper breadcrumb immediately before H1.
  // Remove only breadcrumb-like source markup above H1; retain any lower breadcrumb trails.
- const h1Index=html.search(/<h1\\b/i);
+ const h1Index=html.search(/<h1\b/i);
  if(h1Index>=0){
   const before=html.slice(0,h1Index),after=html.slice(h1Index);
-  const cleaned=before.replace(/<nav\\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\\s\\S]*?<\\/nav>/gi,'')
-   .replace(/<(?:div|p|section)\\b[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\\s\\S]*?<\\/(?:div|p|section)>/gi,'')
-   .replace(/<(?:div|p)\\b[^>]*>\\s*(?:Europe|Europa|Evropa)\\s*›[^<]*<\\/(?:div|p)>/gi,'');
+  const cleaned=before.replace(/<nav\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\s\S]*?<\/nav>/gi,'')
+   .replace(/<(?:div|p|section)\b[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?<\/(?:div|p|section)>/gi,'')
+   .replace(/<(?:div|p)\b[^>]*>\s*(?:Europe|Europa|Evropa)\s*›[^<]*<\/(?:div|p)>/gi,'');
   html=cleaned+css+crumb+after;
  }else{
-  html=html.replace(/<main\\b[^>]*>/i,m=>m+css+crumb);
+  html=html.replace(/<main\b[^>]*>/i,m=>m+css+crumb);
  }
  // Dormant Stay22 CTA remains the reserved slot between "Did you know?" and Nearest 8.
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
