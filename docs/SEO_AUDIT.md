@@ -4,14 +4,14 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T11:56:01.741Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T11:56:12.713Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
 | photo-missing-registry | 195 |
-| duplicate-intro | 94 |
+| duplicate-intro | 96 |
 | duplicate-photo | 4 |
 
 ## Findings by country / area
@@ -27,7 +27,7 @@ Generated: 2026-12-31T11:56:01.741Z | Registry active published/source_implement
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 1 |
-| DE/— | 89 |
+| DE/— | 91 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -144,6 +144,8 @@ Generated: 2026-12-31T11:56:01.741Z | Registry active published/source_implement
 - **de-iserlohn — Iserlohn** [*] photo-missing-registry
 - **de-jever — Jever** [*] photo-missing-registry
 - **de-kerpen — Kerpen** [*] photo-missing-registry
+- **de-koethen-anhalt — Köthen (Anhalt)** [es] duplicate-intro — matches de-berlin/es
+- **de-koethen-anhalt — Köthen (Anhalt)** [nl] duplicate-intro — matches de-berlin/nl
 - **de-korbach — Korbach** [*] duplicate-photo — de-frankenberg-eder
 - **de-krefeld — Krefeld** [*] photo-missing-registry
 - **de-kreuztal — Kreuztal** [*] photo-missing-registry
