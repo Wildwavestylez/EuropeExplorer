@@ -1,6 +1,6 @@
 {
   "mode": "dry-run",
-  "batch": "Germany scored slice offset 0 size 10 retry smaller after long Wikimedia discovery",
+  "batch": "Germany scored photo slice offset 10 size 15",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
   "previousDryRunWorkflowRun": null,
@@ -8,7 +8,7 @@
   "completedApplyCommit": null,
   "applyAfterReview": false,
   "scriptRevision": "872d66fae1e9fed47743c397a90a9e8fc33b2042",
-  "batchOffset": 0,
-  "batchSize": 10,
-  "runNote": "Retry slice 0-29 as smaller 10-target batch after original 30-target Wikimedia discovery exceeded 45 minutes; keep candidate scoring and strict license/author/size checks."
+  "batchOffset": 10,
+  "batchSize": 15,
+  "runNote": "Run next 15 audit-derived Germany photo targets (offset 10-24); strict scoring, Commons licensing/author/size filters; report safe versus uncertain without auto-applying."
 }
