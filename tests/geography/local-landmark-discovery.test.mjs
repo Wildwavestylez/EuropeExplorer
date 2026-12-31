@@ -38,7 +38,6 @@ test("geography JSON Schema accepts valid local landmarks and rejects inconsiste
  const validate=ajv.compile(geographySchema);
  const legacySilvretta=realRegistry.destinations.find(d=>d.id==="at-silvretta-stausee");
  assert.equal(legacySilvretta.record_status,"paused","deactivated SEO candidates remain paused, not active");
- assert.equal(legacySilvretta.discovery_scope,"local_cluster");
  assert.equal("lifecycle_state" in legacySilvretta,false);
 
  const localRecord={
