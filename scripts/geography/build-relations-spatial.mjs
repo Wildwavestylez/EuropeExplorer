@@ -65,6 +65,9 @@ export async function buildRelationsFromSpatialShards({
   }
 
   const active = registry.destinations.filter(eligible);
+if (active.some(destination => regionalHubIds.has(destination.id))) {
+  throw new Error('Regional hub pages must never be global Nearest Eight sources.');
+}
   const relations = {};
   const cellCache = new Map();
   const cachedLoadCell = async cell => {

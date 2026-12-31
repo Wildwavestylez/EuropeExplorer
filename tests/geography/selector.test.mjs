@@ -36,11 +36,21 @@ test('a current-contract destination without a unique test still gets its target
 })
 
 test('spatial implementation changes select spatial work without unrelated city tests', () => {
-  const plan = selectTestPlan(['scripts/geography/find-nearest-spatial.mjs'])
+  const plan = selectTestPlan(['scripts/geography/distance.mjs'])
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.tests.some(name => name === 'litomysl.test.mjs' || name === 'plzen.test.mjs'), false)
+})
+
+
+test('regional hub exclusion generator changes force full geography regeneration', () => {
+  const plan = selectTestPlan(['scripts/geography/build-relations-spatial.mjs'])
+  assert.equal(plan.runSpatial, true)
+  assert.equal(plan.runFullGeography, true)
+  assert.equal(plan.runLocal, true)
+  assert.equal(plan.runBuild, true)
+  assert.ok(plan.tests.includes('generator.test.mjs'))
 })
 
 test('shared destination discovery changes select comprehensive registry-wide integration checks', () => {
