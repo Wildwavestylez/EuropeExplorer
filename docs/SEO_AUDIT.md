@@ -4,13 +4,13 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T16:51:22.084Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T16:53:55.640Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 141 |
+| photo-missing-registry | 134 |
 | duplicate-intro | 88 |
 | duplicate-photo | 2 |
 
@@ -34,12 +34,10 @@ Generated: 2026-12-31T16:51:22.084Z | Registry active published/source_implement
 | IT/it-abruzzo | 4 |
 | IT/it-calabria | 3 |
 | IT/it-campania | 3 |
-| IT/it-emilia-romagna | 1 |
 | IT/it-lazio | 1 |
-| IT/it-liguria | 8 |
+| IT/it-liguria | 4 |
 | IT/it-marche | 1 |
-| IT/it-molise | 3 |
-| IT/it-sicilia | 1 |
+| IT/it-molise | 2 |
 | IT/it-toscana | 14 |
 | IT/it-trentino-alto-adige | 32 |
 | IT/it-valle-daosta | 1 |
@@ -192,22 +190,14 @@ Generated: 2026-12-31T16:51:22.084Z | Registry active published/source_implement
 - **it-salerno — Salerno** [*] photo-missing-registry
 - **it-caserta — Caserta** [*] photo-missing-registry
 
-### IT/it-emilia-romagna
-
-- **it-carpi — Carpi** [*] photo-missing-registry
-
 ### IT/it-lazio
 
 - **it-frosinone — Frosinone** [*] photo-missing-registry
 
 ### IT/it-liguria
 
-- **it-genova — Genova** [*] photo-missing-registry
-- **it-rapallo — Rapallo** [*] photo-missing-registry
 - **it-imperia — Imperia** [*] photo-missing-registry
 - **it-sanremo — Sanremo** [*] photo-missing-registry
-- **it-la-spezia — La Spezia** [*] photo-missing-registry
-- **it-sarzana — Sarzana** [*] photo-missing-registry
 - **it-savona — Savona** [*] photo-missing-registry
 - **it-albenga — Albenga** [*] photo-missing-registry
 
@@ -217,13 +207,8 @@ Generated: 2026-12-31T16:51:22.084Z | Registry active published/source_implement
 
 ### IT/it-molise
 
-- **it-campobasso — Campobasso** [*] photo-missing-registry
 - **it-isernia — Isernia** [*] photo-missing-registry
 - **it-venafro — Venafro** [*] photo-missing-registry
-
-### IT/it-sicilia
-
-- **it-sciacca — Sciacca** [*] photo-missing-registry
 
 ### IT/it-toscana
 
