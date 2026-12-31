@@ -1,0 +1,36 @@
+name: SEO bulk deactivation candidate mapping (dry-run)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/seo-bulk-deactivate.mjs"
+      - ".github/workflows/seo-bulk-deactivate.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mapping-dry-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run conservative mapping dry-run
+        run: node scripts/seo-bulk-deactivate.mjs
+      - name: Upload mapping report
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-bulk-deactivate-dry-run
+          path: |
+            artifacts/seo-bulk-deactivate-dry-run.json
+            artifacts/seo-bulk-deactivate-dry-run.log
+          if-no-files-found: error
+          retention-days: 30
