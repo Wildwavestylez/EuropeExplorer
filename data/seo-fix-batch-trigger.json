@@ -1,14 +1,14 @@
 {
   "mode": "dry-run",
-  "batch": "Germany scored photo slice offset 10 size 15",
+  "batch": "Germany normalized-URL/strong-match dry-run offset 0 size 10",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
   "previousDryRunWorkflowRun": null,
   "completedApplyWorkflowRun": null,
   "completedApplyCommit": null,
   "applyAfterReview": false,
-  "scriptRevision": "872d66fae1e9fed47743c397a90a9e8fc33b2042",
-  "batchOffset": 10,
-  "batchSize": 15,
-  "runNote": "Run next 15 audit-derived Germany photo targets (offset 10-24); strict scoring, Commons licensing/author/size filters; report safe versus uncertain without auto-applying."
+  "scriptRevision": "7b589ff586b9e31197c1ec23e2cf735bec6974b1",
+  "batchOffset": 0,
+  "batchSize": 10,
+  "runNote": "Rerun Germany photo dry-run 0-9 with canonical upload.wikimedia.org HTTPS URLs, tracking query removal, and score-margin exception only for exact place-name/file-or-category match plus coordinates within 5 km; strict license, author and dimensions retained."
 }
