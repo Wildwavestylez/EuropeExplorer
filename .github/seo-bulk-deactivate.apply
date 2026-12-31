@@ -14,3 +14,5 @@ Retry after validating and removing stale destination-discovery relation shard i
 Retry after adding generic stale relation import/map cleanup in apply script; remove only imports and map entries whose relation shard is absent or whose destination ID is paused, preserve existing active shards, and keep all checker guards strict.
 
 Retry after fixing syntax in generic stale relation cleanup matcher; preserve strict guards and approved 599-ID apply.
+
+Retry after moving generic stale relation import/map cleanup to run immediately before prerender, after relation generation has removed paused-ID shards; keep strict checks unchanged.
