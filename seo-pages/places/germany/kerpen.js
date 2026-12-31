@@ -5,7 +5,7 @@ const SLUG='/places/germany/kerpen'
 const DESTINATION_ID='de-kerpen'
 const CENTER={lat:'50.87194',lon:'6.69611',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/bc/Burg_Bergerhausen_Nordostseite.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Burg_Bergerhausen_Nordostseite.jpg",author:"Tohma",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/bc/Burg_Bergerhausen_Nordostseite.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Burg_Bergerhausen_Nordostseite.jpg",author:"Tohma",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
