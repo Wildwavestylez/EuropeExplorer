@@ -2646,7 +2646,7 @@ První společně potvrzené destinace v pořadí výroby:
 2622. Trogir – historické pobřežní město UNESCO u Splitu s marinami, plážemi a ostrovním zázemím — HOTOVO
 2623. Omiš – dalmatské letovisko u ústí Cetiny s plážemi, kaňonem, raftingem a horskou krajinou — HOTOVO
 2624. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem — HOTOVO
-2625. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo
+2625. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo — HOTOVO
 2626. Hvar – ostrovní město a letovisko s historickým centrem, pevností, přístavem a plážovými zátokami
 2627. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami
 2628. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi
