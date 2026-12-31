@@ -525,7 +525,9 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     reasons.push('unclassified changed path; using shared runtime smoke tests: ' + file)
   }
 
-  if (runFullGeography) {
+  if (runFullGeography && !runSpatial) {
+    // Full geography generation/audit is distinct from the full city editorial suite.
+    // Spatial implementation changes keep their dedicated spatial validation group.
     for (const name of fs.readdirSync(TESTS).filter(name => name.endsWith('.test.mjs'))) tests.add(name)
     contractSlugs.clear()
   }
