@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-rab",
+      "name": "Rab",
+      "route": "/places/croatia/rab",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.756,
+        "lon": 14.76
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rab",
+        "de": "Rab",
+        "en": "Rab",
+        "es": "Rab",
+        "fr": "Rab",
+        "it": "Rab",
+        "nl": "Rab"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-senj",
       "name": "Senj",
       "route": "/places/croatia/senj",
