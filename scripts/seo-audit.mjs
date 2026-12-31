@@ -8,7 +8,7 @@ const photos=JSON.parse(fs.readFileSync(path.join(ROOT,'data/geography/destinati
 const active=registry.destinations.filter(d=>d.record_status==='active'&&['source_implemented','published'].includes(d.publication_status)&&d.source_file&&d.route);
 const findings=[];
 const add=(d,lang,type,detail='')=>findings.push({id:d.id,name:d.name,country:d.country_code||'??',area:d.area||regions.find(r=>r.destination_ids?.includes(d.id))?.name||d.parent_id||'—',lang,type,detail});
-const norm=s=>String(s||'').replace(/&amp;/g,'&').replace(/&quot;/g,'\"').replace(/&#39;/g,\"'\").replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/<[^>]*>/g,' ').normalize('NFKC').toLowerCase().replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();
+const norm=s=>String(s||'').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/<[^>]*>/g,' ').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const hash=s=>crypto.createHash('sha256').update(norm(s)).digest('hex');
 const intros=new Map(), photoOwners=new Map();
 for(const d of active){
