@@ -1,0 +1,56 @@
+name: SEO photo repair batch (Germany)
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/seo-fix-batch-trigger.json
+      - scripts/seo-fix-batch.mjs
+      - .github/workflows/seo-fix-batch.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: seo-fix-batch-\${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  photo-repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Read batch mode
+        id: mode
+        run: |
+          MODE="$(node -e "const x=require('./data/seo-fix-batch-trigger.json');console.log(x.mode||'dry-run')")"
+          if [ "$MODE" != "dry-run" ] && [ "$MODE" != "apply" ]; then echo "Invalid batch mode: $MODE"; exit 1; fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+      - name: Discover and verify Germany photo candidates
+        run: node scripts/seo-fix-batch.mjs \${{ steps.mode.outputs.mode == 'apply' && '--apply' || '--dry-run' }}
+      - name: Upload full decision report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-fix-batch-germany-\${{ steps.mode.outputs.mode }}
+          path: artifacts/seo-fix-batch-de-report.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Rebuild destination photo index and SEO audit
+        if: steps.mode.outputs.mode == 'apply'
+        run: |
+          npm ci
+          npm run geography:photos:generate
+          node scripts/seo-audit.mjs
+      - name: Commit verified source photos, index and audit
+        if: steps.mode.outputs.mode == 'apply'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seo-pages/places/germany data/geography/destination-photos.json artifacts/seo-fix-batch-de-report.json docs/SEO_AUDIT.md
+          if git diff --cached --quiet; then echo "No verified photo changes to commit."; exit 0; fi
+          git commit -m "seo: apply verified Germany photo batch"
+          git push origin main
