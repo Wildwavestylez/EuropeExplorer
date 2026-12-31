@@ -81,6 +81,27 @@ function blockUnconsentedPartnerScripts(html){
 }
 
 
+function enforceDisclosureAndLanguagePlacement(html){
+ const disclosures=[];
+ html=html.replace(/<(?:div|p|section)[^>]*class=["'][^"']*affiliate-disclosure[^"']*["'][^>]*>[\s\S]*?<\/(?:div|p|section)>/gi,match=>{disclosures.push(match);return '';});
+ if(disclosures.length){
+  const footer=html.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/i);
+  if(footer){
+   const existing=footer[0];
+   const clean=existing.replace(/<(?:div|p|section)[^>]*class=["'][^"']*affiliate-disclosure[^"']*["'][^>]*>[\s\S]*?<\/(?:div|p|section)>/gi,'');
+   html=html.replace(existing,clean+disclosures.join(''));
+  }else html=html.replace(/<\/main>/i,disclosures.join('')+'</main>');
+ }
+ const misplaced=[];
+ html=html.replace(/<(?:nav|p|div|section)[^>]*(?:class=["'][^"']*(?:language-links|langs|language-selector|language-switcher)[^"']*["']|(?:aria-label|class)=["'][^"']*(?:language|locale|lang)[^"']*["'])[^>]*>[\s\S]*?<\/(?:nav|p|div|section)>/gi,match=>{
+  const headerEnd=html.search(/<\/header\s*>/i),position=html.indexOf(match);
+  if(headerEnd>=0&&position>headerEnd){misplaced.push(match);return '';}
+  return match;
+ });
+ if(misplaced.length){const close=html.search(/<\/header\s*>/i);if(close>=0)html=html.slice(0,close)+misplaced.join('')+html.slice(close);}
+ return html;
+}
+
 function stripInactiveDestinationLinks(html){
  const pausedRoutes=new Set(registry.destinations.filter(d=>d.record_status!=="active"&&d.route).map(d=>d.route.replace(/\/$/,'')));
  return html.replace(/<a\b([^>]*?)href=(["'])(\/[a-z]{2}\/places\/[^"']+|https?:\/\/europe-explorer\.org\/[a-z]{2}\/places\/[^"']+)\2([^>]*)>([\s\S]*?)<\/a>/gi,(tag,before,quote,href,after,inner)=>{
@@ -100,7 +121,7 @@ export async function onRequest(context){
  const regionalHub=(regionRegistry.regions||[]).find(item=>item.route===route&&item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status));
  const page=destination||regionalHub;
  if(!page||!page.supported_languages?.includes(lang))return response;
- let html=blockUnconsentedPartnerScripts(stripDestinationCharacterizingPlaces(stripInactiveDestinationLinks(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page))));if(!html.includes("</main>"))return htmlResponse(html,response);
+ let html=enforceDisclosureAndLanguagePlacement(blockUnconsentedPartnerScripts(stripDestinationCharacterizingPlaces(stripInactiveDestinationLinks(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page)))));if(!html.includes("</main>"))return htmlResponse(html,response);
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
