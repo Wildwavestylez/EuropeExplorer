@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 103 |
+| photo-missing-registry | 100 |
 | duplicate-intro | 85 |
 | duplicate-photo | 2 |
 
@@ -39,7 +39,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-toscana | 9 |
 | IT/it-trentino-alto-adige | 28 |
 | IT/it-valle-daosta | 1 |
-| IT/— | 48 |
+| IT/— | 45 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -282,9 +282,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-toscana — Toscana** [nl] duplicate-intro — matches it-veneto/nl
 - **it-toscana — Toscana** [*] photo-missing-registry
 - **it-fara-in-sabina — Fara in Sabina** [*] photo-missing-registry
-- **it-tarquinia — Tarquinia** [*] photo-missing-registry
-- **it-chieti — Chieti** [*] photo-missing-registry
-- **it-lanciano — Lanciano** [*] photo-missing-registry
 - **it-campania — Campania** [*] photo-missing-registry
 
 ### SI/Posavska
