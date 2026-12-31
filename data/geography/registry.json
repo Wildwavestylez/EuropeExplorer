@@ -1,5 +1,5 @@
 {
-  "registry_version": 1931,
+  "registry_version": 1932,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102474,6 +102474,56 @@
         "https://commons.wikimedia.org/wiki/File:The_harbor_of_Funtana_(93278354).jpg"
       ],
       "editorial_notes": "Samostatná pobřežní obec Funtana-Fontane mezi Porečí a Vrsarem. Název od pramenů Šterna a Perila, oba u moře; historické využití vody pro místní a římské sídlo v Zelené laguně. Kaštel Bernardo Borisi z počátku 17. století, farní kostel sv. Bernarda postaven 1621, zvonice 34 m. Dříve rybářství a zemědělství, později turistika a marina otevřená v roce 2003 (200 míst). Souřadnice mariny/centra 45.1776,13.5972 zoom 16. Foto harbour of Funtana (93278354), Commons, CC BY-SA 3.0."
+    },
+    {
+      "id": "hr-medulin",
+      "name": "Medulin",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/medulin",
+      "source_file": "seo-pages/places/croatia/medulin.js",
+      "coordinates": {
+        "lat": 44.8222,
+        "lon": 13.935
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Medulin",
+        "de": "Medulin",
+        "en": "Medulin",
+        "es": "Medulin",
+        "fr": "Medulin",
+        "it": "Medulin",
+        "nl": "Medulin"
+      },
+      "aliases": [
+        "Medulin",
+        "Medulin Croatia",
+        "Medulin Istria"
+      ],
+      "sources": [
+        "https://www.medulin.hr/",
+        "https://www.istra.hr/en/destinations/medulin",
+        "https://www.istra.hr/en/destinations/medulin/experience/highlights/",
+        "https://www.park-kamenjak.hr/en/",
+        "https://commons.wikimedia.org/wiki/File:Medulin_panorama.jpg"
+      ],
+      "editorial_notes": "Medulin, südliche Istrienküste; Bijeca sand beach, Vižula archaeological peninsula with Roman villa remains, harbour and proximity to protected Cape Kamenjak. Coordinates 44.8222,13.9350. Verify photo file/licensing during CI if needed."
     }
   ],
   "version": 1751

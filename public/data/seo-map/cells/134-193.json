@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-medulin",
+      "name": "Medulin",
+      "localized_names": {
+        "cs": "Medulin",
+        "de": "Medulin",
+        "en": "Medulin",
+        "es": "Medulin",
+        "fr": "Medulin",
+        "it": "Medulin",
+        "nl": "Medulin"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.8222,
+        "lon": 13.935
+      },
+      "route": "/places/croatia/medulin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-pula",
       "name": "Pula",
       "localized_names": {
