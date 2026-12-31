@@ -1,3 +1,4 @@
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/c/cf/Aerial_view_of_Magdeburg.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Aerial_view_of_Magdeburg.jpg",author:"Olivier Cleynen",license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by/4.0"};
 const PAGE = {
   id: "de-magdeburg",
   slug: "magdeburg",

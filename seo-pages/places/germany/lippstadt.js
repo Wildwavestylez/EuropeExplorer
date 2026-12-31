@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-const SITE='https://europe-explorer.org', SLUG='/places/germany/lippstadt', ID='de-lippstadt', CENTER={lat:'51.6739',lon:'8.3447',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Lippstadt_-_Jakobikirche_-_1.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Lippstadt_-_Jakobikirche_-_1.jpg',author:'Ath',license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const SITE='https://europe-explorer.org', SLUG='/places/germany/lippstadt', ID='de-lippstadt', CENTER={lat:'51.6739',lon:'8.3447',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl']; const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/8/80/Lippstadt%2C_Germany_-_panoramio_%2835%29.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Lippstadt,_Germany_-_panoramio_(35).jpg",author:"Foto Fitti",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
 const T={

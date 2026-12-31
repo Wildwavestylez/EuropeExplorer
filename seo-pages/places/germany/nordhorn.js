@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/nordhorn', DESTINATION_ID='de-nordhorn'
 const CENTER={lat:'52.4319',lon:'7.0678',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Gracht_in_the_centre_of_watertown_Nordhorn.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Gracht_in_the_centre_of_watertown_Nordhorn.jpg',author:'NordhornerII',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
+const IMAGE="https://upload.wikimedia.org/wikipedia/commons/6/67/Nordhorn_Ev.ref.Kirche_Am_Markt.jpg"
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/6/67/Nordhorn_Ev.ref.Kirche_Am_Markt.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Nordhorn_Ev.ref.Kirche_Am_Markt.jpg",author:"Heribert Duling (Famduling)",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

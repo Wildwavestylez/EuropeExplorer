@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:13:46.596Z",
+  "generatedAt": "2026-12-31T15:53:57.752Z",
   "mode": "apply",
   "scope": "Germany photo audit in bounded 30-target slices; current audit-derived target scope",
   "criteria": {
@@ -38,422 +38,458 @@
     "mismatch": true
   },
   "batch": {
-    "offset": 10,
+    "offset": 25,
     "size": 15,
-    "total": 75,
+    "total": 64,
     "hasNext": true
   },
   "summary": {
     "targets": 15,
-    "found": 15,
-    "uncertain": 0,
-    "applied": 15
+    "found": 12,
+    "uncertain": 3,
+    "applied": 12
   },
   "items": [
     {
-      "id": "de-cuxhaven",
-      "name": "Cuxhaven",
+      "id": "de-kreuztal",
+      "name": "Kreuztal",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/cuxhaven.js",
+      "sourceFile": "seo-pages/places/germany/kreuztal.js",
       "coordinates": {
-        "lat": 53.8617,
-        "lon": 8.6947
+        "lat": 50.96083,
+        "lon": 7.99889
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Kugelbake2010.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Kugelbake2010.jpg",
-        "author": "Unukorno",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Kugelbake2010.jpg",
-      "dimensions": {
-        "width": 4316,
-        "height": 2877
-      },
-      "uncertain": null,
-      "details": "Cuxhaven"
-    },
-    {
-      "id": "de-delmenhorst",
-      "name": "Delmenhorst",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/delmenhorst.js",
-      "coordinates": {
-        "lat": 53.0511,
-        "lon": 8.6309
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Westdelme%2C_Delmenhorst_1334.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Westdelme,_Delmenhorst_1334.jpg",
-        "author": "Gerd Fahrenhorst",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Westdelme, Delmenhorst 1334.jpg",
-      "dimensions": {
-        "width": 4896,
-        "height": 3672
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-diepholz",
-      "name": "Diepholz",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/diepholz.js",
-      "coordinates": {
-        "lat": 52.604,
-        "lon": 8.372
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/AOK-Geb%C3%A4ude_in_Diepholz_0326.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:AOK-Gebäude_in_Diepholz_0326.jpg",
-        "author": "Gerd Fahrenhorst",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:AOK-Gebäude in Diepholz 0326.jpg",
-      "dimensions": {
-        "width": 4553,
-        "height": 3067
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-dingolfing",
-      "name": "Dingolfing",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/dingolfing.js",
-      "coordinates": {
-        "lat": 48.6312,
-        "lon": 12.4965
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Dingolfing_-_Marienpl_m_Mariens%C3%A4ule_v_SO.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Dingolfing_-_Marienpl_m_Mariensäule_v_SO.JPG",
-        "author": "Flodur63",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Rathaus_Kreuztal.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Rathaus_Kreuztal.jpg",
+        "author": "Stefan Flöper",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Dingolfing - Marienpl m Mariensäule v SO.JPG",
-      "dimensions": {
-        "width": 4000,
-        "height": 3000
-      },
-      "uncertain": null,
-      "details": "Dingolfing"
-    },
-    {
-      "id": "de-dortmund",
-      "name": "Dortmund",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/dortmund.js",
-      "coordinates": {
-        "lat": 51.5136,
-        "lon": 7.4653
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Dortmund_-_Altes_Stadthaus%2C_Dortmund_-_20180305155944.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Dortmund_-_Altes_Stadthaus,_Dortmund_-_20180305155944.jpg",
-        "author": "Alexandra Fakiri",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Dortmund - Altes Stadthaus, Dortmund - 20180305155944.jpg",
-      "dimensions": {
-        "width": 6016,
-        "height": 4000
-      },
-      "uncertain": null,
-      "details": "Dortmund"
-    },
-    {
-      "id": "de-eisenach",
-      "name": "Eisenach",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/eisenach.js",
-      "coordinates": {
-        "lat": 50.9747,
-        "lon": 10.3161
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Eisenach_von_G%C3%B6pelskuppe.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Eisenach_von_Göpelskuppe.jpg",
-        "author": "Westerdam",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Eisenach von Göpelskuppe.jpg",
-      "dimensions": {
-        "width": 5616,
-        "height": 3744
-      },
-      "uncertain": null,
-      "details": "Eisenach"
-    },
-    {
-      "id": "de-emden",
-      "name": "Emden",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/emden.js",
-      "coordinates": {
-        "lat": 53.3667,
-        "lon": 7.2059
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Emden_city_hall.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Emden_city_hall.jpg",
-        "author": "Tim Rademacher",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Emden city hall.jpg",
-      "dimensions": {
-        "width": 1890,
-        "height": 2519
-      },
-      "uncertain": null,
-      "details": "Emden"
-    },
-    {
-      "id": "de-eschwege",
-      "name": "Eschwege",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/eschwege.js",
-      "coordinates": {
-        "lat": 51.1881,
-        "lon": 10.0539
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lagerhaus_in_der_Schildgasse_-_Eschwege_-_panoramio.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Lagerhaus_in_der_Schildgasse_-_Eschwege_-_panoramio.jpg",
-        "author": "Gunther Falchner",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Lagerhaus in der Schildgasse - Eschwege - panoramio.jpg",
-      "dimensions": {
-        "width": 2832,
-        "height": 2429
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-frankfurt-am-main",
-      "name": "Frankfurt am Main",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/frankfurt-am-main.js",
-      "coordinates": {
-        "lat": 50.1106,
-        "lon": 8.6821
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Frankfurt_am_Main%2C_Skyline_von_der_Alten_Br%C3%BCcke.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Skyline_von_der_Alten_Brücke.jpg",
-        "author": "Dr. Thomas Liptak",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Frankfurt am Main, Skyline von der Alten Brücke.jpg",
-      "dimensions": {
-        "width": 6000,
-        "height": 3375
-      },
-      "uncertain": null,
-      "details": "Frankfurt nad Mohanem"
-    },
-    {
-      "id": "de-friesoythe",
-      "name": "Friesoythe",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/friesoythe.js",
-      "coordinates": {
-        "lat": 53.02,
-        "lon": 7.855
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Friesoythe_Kirche.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Friesoythe_Kirche.JPG",
-        "author": "T. E. Ryen",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Friesoythe Kirche.JPG",
-      "dimensions": {
-        "width": 3000,
-        "height": 4000
-      },
-      "uncertain": null,
-      "details": "Friesoythe"
-    },
-    {
-      "id": "de-fuerstenwalde-spree",
-      "name": "Fürstenwalde/Spree",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/fuerstenwalde-spree.js",
-      "coordinates": {
-        "lat": 52.3583,
-        "lon": 14.0639
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Am_Bahnhof_%28Nordseite%29%2C_F%C3%BCrstenwalde_%28Spree%29%2C_Deutschland_-_panoramio.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Am_Bahnhof_(Nordseite),_Fürstenwalde_(Spree),_Deutschland_-_panoramio.jpg",
-        "author": "Peter Dargatz",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Am Bahnhof (Nordseite), Fürstenwalde (Spree), Deutschland - panoramio.jpg",
-      "dimensions": {
-        "width": 2816,
-        "height": 1773
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-garbsen",
-      "name": "Garbsen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/garbsen.js",
-      "coordinates": {
-        "lat": 52.425,
-        "lon": 9.598
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Schnee_-_2005.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Schnee_-_2005.JPG",
-        "author": "Ingo Rickmann  Ricki",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Schnee - 2005.JPG",
-      "dimensions": {
-        "width": 2048,
-        "height": 1536
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-gotha",
-      "name": "Gotha",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/gotha.js",
-      "coordinates": {
-        "lat": 50.9481,
-        "lon": 10.7017
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Gotha_Rathaus_%2B_oberer_Hauptmarkt_PICT1184.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Gotha_Rathaus_+_oberer_Hauptmarkt_PICT1184.JPG",
-        "author": "Marco Andreas ( MarcoA )",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Gotha Rathaus + oberer Hauptmarkt PICT1184.JPG",
+      "fileTitle": "File:Rathaus Kreuztal.jpg",
       "dimensions": {
         "width": 2560,
         "height": 1920
       },
       "uncertain": null,
-      "details": "Gotha"
+      "details": "Kreuztal"
     },
     {
-      "id": "de-hagen",
-      "name": "Hagen",
+      "id": "de-leer",
+      "name": "Leer",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/hagen.js",
+      "sourceFile": "seo-pages/places/germany/leer.js",
       "coordinates": {
-        "lat": 51.3584,
-        "lon": 7.4738
+        "lat": 53.2312,
+        "lon": 7.4613
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hagen_Rathausplatz.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Hagen_Rathausplatz.jpg",
-        "author": "Klaus Ehlers",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Public_flower_bed%2C_Leer_%282018%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Public_flower_bed,_Leer_(2018).jpg",
+        "author": "Donald_Trung",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Public flower bed, Leer (2018).jpg",
+      "dimensions": {
+        "width": 3840,
+        "height": 2160
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-lippstadt",
+      "name": "Lippstadt",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/lippstadt.js",
+      "coordinates": {
+        "lat": 51.6739,
+        "lon": 8.3447
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Lippstadt%2C_Germany_-_panoramio_%2835%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Lippstadt,_Germany_-_panoramio_(35).jpg",
+        "author": "Foto Fitti",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Lippstadt, Germany - panoramio (35).jpg",
+      "dimensions": {
+        "width": 4608,
+        "height": 3456
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-luebbenau-spreewald",
+      "name": "Lübbenau/Spreewald",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/luebbenau-spreewald.js",
+      "coordinates": {
+        "lat": 51.8667,
+        "lon": 13.9667
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Brandenburg Kr Calau.png",
+        "File:De Ortslexikon (Neumann) 0620.jpg",
+        "File:Bundesarchiv Bild 183-30187-0006, Dampflok 43 022 (BR 43).jpg",
+        "File:Grassi, Josef Mathias - Auguste Charlotte Gräfin von Kielmannsegge.jpg",
+        "File:Spreewald 2009 023 (RaBoe).jpg",
+        "File:Lübbenau Spreewald (Lubnjow) - canal.JPG",
+        "File:Lübbenau, Kaupen 6.jpg",
+        "File:Spreewaldkanal near Lübbenau.jpg",
+        "File:2016-08-16 Hortiboletus engelii.jpg",
+        "File:2016-08-16 Russula amoenolens Romagn 648377.jpg",
+        "File:2016-08-16 Russula amoenolens Romagn 648379.jpg",
+        "File:Spreewald im Winter - panoramio (1).jpg",
+        "File:Henska-Tschummi - panoramio.jpg",
+        "File:Spreewald im Winter - panoramio (6).jpg",
+        "File:Spreewald im Winter - panoramio (7).jpg",
+        "File:Lübbenau Hafen - panoramio.jpg",
+        "File:Spreewald - panoramio.jpg",
+        "File:Spreewald - panoramio (2).jpg",
+        "File:Spreewald - panoramio (3).jpg",
+        "File:Gurkenfass - panoramio.jpg"
+      ]
+    },
+    {
+      "id": "de-luenen",
+      "name": "Lünen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/luenen.js",
+      "coordinates": {
+        "lat": 51.6167,
+        "lon": 7.5167
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Erzbergerstra%C3%9Fe_2%2C_1%2C_L%C3%BCnen%2C_Kreis_Unna.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Erzbergerstraße_2,_1,_Lünen,_Kreis_Unna.jpg",
+        "author": "GeorgDerReisende",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Erzbergerstraße 2, 1, Lünen, Kreis Unna.jpg",
+      "dimensions": {
+        "width": 4320,
+        "height": 3240
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-magdeburg",
+      "name": "Magdeburg",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/magdeburg.js",
+      "coordinates": {
+        "lat": 52.1205,
+        "lon": 11.6276
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Aerial_view_of_Magdeburg.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Magdeburg.jpg",
+        "author": "Olivier Cleynen",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Aerial view of Magdeburg.jpg",
+      "dimensions": {
+        "width": 3970,
+        "height": 2820
+      },
+      "uncertain": null,
+      "details": "Magdeburg"
+    },
+    {
+      "id": "de-meiningen",
+      "name": "Meiningen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/meiningen.js",
+      "coordinates": {
+        "lat": 50.5678,
+        "lon": 10.4155
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Stadtkirche_St._Marien_in_Meiningen%2C_2015.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Stadtkirche_St._Marien_in_Meiningen,_2015.jpg",
+        "author": "Kramer96",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Stadtkirche St. Marien in Meiningen, 2015.jpg",
+      "dimensions": {
+        "width": 3372,
+        "height": 2244
+      },
+      "uncertain": null,
+      "details": "Meiningen"
+    },
+    {
+      "id": "de-meissen",
+      "name": "Meißen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/meissen.js",
+      "coordinates": {
+        "lat": 51.1632,
+        "lon": 13.4737
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Meissen_-_Albrechtsburg_und_Dom_-_2017.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Meissen_-_Albrechtsburg_und_Dom_-_2017.jpg",
+        "author": "Avda",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Meissen - Albrechtsburg und Dom - 2017.jpg",
+      "dimensions": {
+        "width": 5064,
+        "height": 3376
+      },
+      "uncertain": null,
+      "details": "Meissen"
+    },
+    {
+      "id": "de-meppen",
+      "name": "Meppen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/meppen.js",
+      "coordinates": {
+        "lat": 52.6947,
+        "lon": 7.291
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Historia_urbodomo_Meppen_4.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Historia_urbodomo_Meppen_4.jpg",
+        "author": "Thomas Pusch",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Historia urbodomo Meppen 4.jpg",
+      "dimensions": {
+        "width": 3216,
+        "height": 4288
+      },
+      "uncertain": null,
+      "details": "Meppen"
+    },
+    {
+      "id": "de-moormerland",
+      "name": "Moormerland",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/moormerland.js",
+      "coordinates": {
+        "lat": 53.31972,
+        "lon": 7.42278
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Neermoor, Reformierte Kirche, Orgel (01).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (07).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (09).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (02).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (05).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (08).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (04).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (06).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (03).jpg",
+        "File:Neermoor, Reformierte Kirche (10).jpg",
+        "File:Neermoor, Reformierte Kirche (09).jpg",
+        "File:Neermoor, Reformierte Kirche (08).jpg",
+        "File:Neermoor, Reformierte Kirche (06).jpg",
+        "File:Neermoor, Reformierte Kirche (02).jpg",
+        "File:Neermoor, Reformierte Kirche (01).jpg",
+        "File:Neermoor, Reformierte Kirche (04).jpg",
+        "File:Neermoor, Reformierte Kirche (05).jpg",
+        "File:Neermoor, Reformierte Kirche (03).jpg",
+        "File:Neermoor, Reformierte Kirche (07).jpg",
+        "File:Neermoor, Reformierte Kirche (02) (retouched).jpg"
+      ]
+    },
+    {
+      "id": "de-neckarsulm",
+      "name": "Neckarsulm",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/neckarsulm.js",
+      "coordinates": {
+        "lat": 49.1916,
+        "lon": 9.225
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Neckarsulm_Rathaus01.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Neckarsulm_Rathaus01.JPG",
+        "author": "Joachim Köhler",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
       },
       "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Hagen Rathausplatz.jpg",
+      "fileTitle": "File:Neckarsulm Rathaus01.JPG",
       "dimensions": {
-        "width": 1500,
-        "height": 1050
+        "width": 2050,
+        "height": 1896
       },
       "uncertain": null,
-      "details": "Hagen"
+      "details": "Neckarsulm"
     },
     {
-      "id": "de-hamm",
-      "name": "Hamm",
+      "id": "de-nienburg-weser",
+      "name": "Nienburg/Weser",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/hamm.js",
+      "sourceFile": "seo-pages/places/germany/nienburg-weser.js",
       "coordinates": {
-        "lat": 51.6803,
-        "lon": 7.8209
+        "lat": 52.6384,
+        "lon": 9.2058
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:St.Martin Nienburg.jpg",
+        "File:Nienburg Marktplatz 3 180201.jpg",
+        "File:Nienburg Marktplatz 2 180201.jpg",
+        "File:Widukind (Volker Neuhoff) 0974.jpg",
+        "File:Nienburg Wikivoyage Banner.jpg",
+        "File:Nienburg Weser Innenstadt1.jpg",
+        "File:Nienburg Weser Martinskirche.jpg",
+        "File:Nienburg Gemeindehaus St.Martin 2301232130.jpg",
+        "File:Deutscher Bundestag Informationstour 2024 Nienburg 2403080924.jpg",
+        "File:Nienburg Winterzauber.jpg",
+        "File:Bürgermeister Jan Wendorf.jpg",
+        "File:Manhole cover in Nienburg, 2025 dec 19.jpg",
+        "File:Manhole cover in Nienburg, 2025 dec 20.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 64.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 65.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 66.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 68.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 67.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 69.jpg",
+        "File:Polizeigeschichtliche Sammlung Niedersachsen in Nienburg 71.jpg"
+      ]
+    },
+    {
+      "id": "de-nordhausen",
+      "name": "Nordhausen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/nordhausen.js",
+      "coordinates": {
+        "lat": 51.5018,
+        "lon": 10.7956
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hamm_Luftbild_Innenstadt_2007.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Hamm_Luftbild_Innenstadt_2007.jpg",
-        "author": "Reckmann",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nordhausen_Dom.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Nordhausen_Dom.jpg",
+        "author": "No machine-readable author provided.  Dabbelju  assumed (based on copyright claims).",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
       },
       "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Hamm Luftbild Innenstadt 2007.jpg",
+      "fileTitle": "File:Nordhausen Dom.jpg",
       "dimensions": {
-        "width": 2000,
-        "height": 1165
+        "width": 1600,
+        "height": 1200
       },
       "uncertain": null,
-      "details": "Hamm"
+      "details": "Nordhausen"
+    },
+    {
+      "id": "de-nordhorn",
+      "name": "Nordhorn",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/nordhorn.js",
+      "coordinates": {
+        "lat": 52.4319,
+        "lon": 7.0678
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Nordhorn_Ev.ref.Kirche_Am_Markt.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Nordhorn_Ev.ref.Kirche_Am_Markt.jpg",
+        "author": "Heribert Duling (Famduling)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Nordhorn Ev.ref.Kirche Am Markt.jpg",
+      "dimensions": {
+        "width": 1536,
+        "height": 2048
+      },
+      "uncertain": null,
+      "details": "Nordhorn"
+    },
+    {
+      "id": "de-ochsenfurt",
+      "name": "Ochsenfurt",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/ochsenfurt.js",
+      "coordinates": {
+        "lat": 49.6647,
+        "lon": 10.0623
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/20080510-Ochsenfurt_Rathaus.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:20080510-Ochsenfurt_Rathaus.jpg",
+        "author": "Luidger",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:20080510-Ochsenfurt Rathaus.jpg",
+      "dimensions": {
+        "width": 2592,
+        "height": 1944
+      },
+      "uncertain": null,
+      "details": "Ochsenfurt"
     }
   ]
 }

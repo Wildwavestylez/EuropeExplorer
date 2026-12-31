@@ -5,7 +5,7 @@ const SLUG='/places/germany/neckarsulm'
 const DESTINATION_ID='de-neckarsulm'
 const CENTER={lat:'49.1916',lon:'9.2250',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Neckarsulm_DtOrdensSchloss01.JPG?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Neckarsulm_DtOrdensSchloss01.JPG","author":"Joachim Köhler","license":"GFDL 1.2 or later","licenseUrl":"https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/6/69/Neckarsulm_Rathaus01.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Neckarsulm_Rathaus01.JPG",author:"Joachim Köhler",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

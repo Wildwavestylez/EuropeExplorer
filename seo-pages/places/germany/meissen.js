@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/meissen', DESTINATION_ID='de-meissen'
 const CENTER={lat:'51.1632',lon:'13.4737',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Meissen_-_Albrechtsburg_und_Dom_-_2017.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Meissen_-_Albrechtsburg_und_Dom_-_2017.jpg',author:'Wikimedia Commons contributors',license:'Verify file license before publication',licenseUrl:'https://commons.wikimedia.org/wiki/File:Albrechtsburg_Meissen.jpg'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/f/f2/Meissen_-_Albrechtsburg_und_Dom_-_2017.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Meissen_-_Albrechtsburg_und_Dom_-_2017.jpg",author:"Avda",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/sachsen', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

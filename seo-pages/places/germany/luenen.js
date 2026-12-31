@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-const SITE='https://europe-explorer.org', SLUG='/places/germany/luenen', ID='de-luenen', CENTER={lat:'51.6167',lon:'7.5167',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Mauerstrasse_L%C3%BCnen.jpeg',filePage:'https://commons.wikimedia.org/wiki/File:Mauerstrasse_L%C3%BCnen.jpeg',author:'Riessdo from Dortmund-Husen',license:'CC BY 2.0',licenseUrl:'https://creativecommons.org/licenses/by/2.0'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const SITE='https://europe-explorer.org', SLUG='/places/germany/luenen', ID='de-luenen', CENTER={lat:'51.6167',lon:'7.5167',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl']; const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/1/14/Erzbergerstra%C3%9Fe_2%2C_1%2C_L%C3%BCnen%2C_Kreis_Unna.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Erzbergerstraße_2,_1,_Lünen,_Kreis_Unna.jpg",author:"GeorgDerReisende",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
 const T={

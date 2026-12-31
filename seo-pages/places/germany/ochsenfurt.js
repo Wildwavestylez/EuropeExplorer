@@ -5,7 +5,7 @@ const SLUG='/places/germany/ochsenfurt'
 const DESTINATION_ID='de-ochsenfurt'
 const CENTER={lat:'49.6647',lon:'10.0623',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ochsenfurt-rathaus.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Ochsenfurt-rathaus.jpg',author:'Bronstein',license:'GFDL 1.2 or later',licenseUrl:'https://www.gnu.org/licenses/old-licenses/fdl-1.2.html'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/bf/20080510-Ochsenfurt_Rathaus.jpg",filePage:"https://commons.wikimedia.org/wiki/File:20080510-Ochsenfurt_Rathaus.jpg",author:"Luidger",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const COUNTRY_PATH='/places/germany'
 const REGION_PATH='/places/germany/unterfranken'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
