@@ -109,6 +109,19 @@ function enforceDisclosureAndLanguagePlacement(html,lang,destination){
  }
  return html;
 }
+function removeDuplicateEditorialHeadings(html){
+ const discovery=["continue exploring europe","pokračujte v objevování evropy","europa weiter entdecken","sigue descubriendo europa","continuez à découvrir l’europe","continua a scoprire l’europa","ontdek verder in europa"];
+ return html.replace(/<main\\b[^>]*>[\\s\\S]*?<\\/main>/i,main=>{
+  const seen=new Set();
+  return main.replace(/<h([2-4])\\b([^>]*)>([\\s\\S]*?)<\\/h\\1>/gi,(heading,level,attrs,inner)=>{
+   const key=inner.replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").replace(/&#39;/g,"'").replace(/&quot;/g,'"').normalize("NFKC").toLowerCase().replace(/[^\\p{L}\\p{N}]+/gu," ").trim();
+   if(!key)return heading;
+   if(seen.has(key))return "";
+   seen.add(key);return heading;
+  });
+ });
+}
+
 function stripInactiveDestinationLinks(html){
  const pausedRoutes=new Set(registry.destinations.filter(d=>d.record_status!=="active"&&d.route).map(d=>d.route.replace(/\/$/,'')));
  return html.replace(/<a\b([^>]*?)href=(["'])(\/[a-z]{2}\/places\/[^"']+|https?:\/\/europe-explorer\.org\/[a-z]{2}\/places\/[^"']+)\2([^>]*)>([\s\S]*?)<\/a>/gi,(tag,before,quote,href,after,inner)=>{
@@ -165,6 +178,6 @@ export async function onRequest(context){
  // Local-cluster pages must never inherit an SSR/global Nearest Eight section.
  if(destination&&destination.discovery_scope==="local_cluster")html=html.replace(/<section\b[^>]*\bid="destination-discovery"[^>]*>([\s\S]*?)<\/section>/g,(section,inner)=>inner.includes('class="destination-discovery-card"')?'':section);
  if(dormantDisclosure){html=html.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/i,footer=>footer.includes("affiliate-disclosure")?footer:footer.replace(/<\/footer>/i,dormantDisclosure+"</footer>"));if(!/<footer\b[^>]*>[\s\S]*?affiliate-disclosure[\s\S]*?<\/footer>/i.test(html))html=html.replace(/<\/main>/i,dormantDisclosure+"</main>");}
- if(!sections.length)return htmlResponse(html,response);
- html=html.replace("</main>",sections.join("")+"</main>");return htmlResponse(html,response);
+ if(!sections.length)return htmlResponse(removeDuplicateEditorialHeadings(html),response);
+ html=html.replace("</main>",sections.join("")+"</main>");html=removeDuplicateEditorialHeadings(html);return htmlResponse(html,response);
 }
