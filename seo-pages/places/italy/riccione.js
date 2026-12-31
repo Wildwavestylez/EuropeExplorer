@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/riccione',ID='it-riccione',CENTER={lat:'43.9992',lon:'12.6556',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Riccione%20spiaggia.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/Category:Riccione","author":"Wikimedia Commons contributors","license":"See file page","licenseUrl":"https://commons.wikimedia.org/wiki/Category:Riccione","width":1600,"height":900}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/6/68/La_costa_di_Riccione.jpg",filePage:"https://commons.wikimedia.org/wiki/File:La_costa_di_Riccione.jpg",author:"Euphoria65",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const COUNTRY={cs:'Itálie',de:'Italien',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const T={

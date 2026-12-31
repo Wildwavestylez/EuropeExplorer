@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
 
 const SITE="https://europe-explorer.org",SLUG="/places/italy/aprilia",ID="it-aprilia",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"41.5908",lon:"12.6542",zoom:"16"};
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Aprilia%20-%20Piazza%20Roma.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Aprilia_-_Piazza_Roma.jpg","author":"unknown","license":"verify before publication","licenseUrl":"https://commons.wikimedia.org/wiki/File:Aprilia_-_Piazza_Roma.jpg","width":1600,"height":1200};
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/4/4d/Piazza_Roma%2C_Aprilia_LT%2C_Lazio%2C_Italy_-_panoramio.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Piazza_Roma,_Aprilia_LT,_Lazio,_Italy_-_panoramio.jpg",author:"trolvag",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"};
 const N={cs:"Aprilia",de:"Aprilia",en:"Aprilia",es:"Aprilia",fr:"Aprilia",it:"Aprilia",nl:"Aprilia"};
 const COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"};
 const REGION={cs:"Lazio",de:"Latium",en:"Lazio",es:"Lacio",fr:"Latium",it:"Lazio",nl:"Latium"};
