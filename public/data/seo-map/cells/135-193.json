@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-novigrad-istria",
+      "name": "Novigrad",
+      "localized_names": {
+        "cs": "Novigrad",
+        "de": "Novigrad",
+        "en": "Novigrad",
+        "es": "Novigrad",
+        "fr": "Novigrad",
+        "it": "Novigrad",
+        "nl": "Novigrad"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.3165,
+        "lon": 13.5585
+      },
+      "route": "/places/croatia/novigrad",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-pazin",
       "name": "Pazin",
       "localized_names": {

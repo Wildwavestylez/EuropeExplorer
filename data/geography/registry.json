@@ -1,5 +1,5 @@
 {
-  "registry_version": 1928,
+  "registry_version": 1929,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102318,6 +102318,57 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
       },
       "editorial_notes": "Umag/Umago, northwestern Istrian port and tourist town near Slovenia. Old centre on narrow peninsula once island; Roman-era settlement roots; medieval town walls/gate/towers, some preserved by Town Museum. Venetian old-town architecture and lanes. Parish church of Assumption of Mary and St Peregrine with 1651 bell tower, Trg Slobode; 404 m breakwater construction began 1825. Modern marina, beaches, sports resorts, Croatia Open ATP tournament at Stella Maris. Focus coordinates 45.4338,13.5183 zoom16 old-town square/harbour. Global Nearest 8. Sources: Istria Tourist Board history and destination pages, City of Umag tourism history, Visit Croatia. Representative Wikimedia Commons photo of Trg Slobode and church/bell tower by Dguendel, CC BY 3.0."
+    },
+    {
+      "id": "hr-novigrad-istria",
+      "name": "Novigrad",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/novigrad",
+      "source_file": "seo-pages/places/croatia/novigrad.js",
+      "coordinates": {
+        "lat": 45.3165,
+        "lon": 13.5585
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Novigrad",
+        "de": "Novigrad",
+        "en": "Novigrad",
+        "es": "Novigrad",
+        "fr": "Novigrad",
+        "it": "Novigrad",
+        "nl": "Novigrad"
+      },
+      "aliases": [
+        "Novigrad-Cittanova",
+        "Cittanova",
+        "Novigrad, Istria",
+        "Novigrad, Croatia"
+      ],
+      "sources": [
+        "https://coloursofistria.com/en/activities/novigrad-s-old-town",
+        "https://www.istria-culture.com/en/explore-s45?g=22",
+        "https://www.istra.hr/en/destinations/novigrad/do-not-miss/culture/cultural-sights/bell-tower-in-novigrad",
+        "https://www.istra.hr/pbdownloadf/Novigrad_Culture_History_2024_new.pdf",
+        "https://commons.wikimedia.org/wiki/File:Novigrad_(Istria).jpg"
+      ],
+      "editorial_notes": "Historické město na západním pobřeží Istrie, původně na malém ostrově později spojeném s pevninou. Staré jádro obklopují části benátských hradeb z 13. století, dochovala se mořská lodžie, rybářský přístav Mandrač a historické kamenné domy. Bazilika sv. Pelagia a sv. Maxima má raně křesťanské počátky a pod presbytářem vzácnou raně románskou kryptu, jedinečnou v Istrii. Samostatná zvonice byla vystavěna roku 1883 a na vrcholu má sochu sv. Pelagia. Lapidarium vystavuje kamenné památky z mnoha staletí. Reprezentativní bod historického centra: 45.3165,13.5585, zoom 16. Hero fotografie Novigrad (Istria).jpg, Petar Milošević, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Colours of Istria, Istria Culture, Istria Tourist Board, Novigrad cultural and historical guide 2024, Wikimedia Commons."
     }
   ],
   "version": 1751
