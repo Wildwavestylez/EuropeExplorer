@@ -1,5 +1,6 @@
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import regionRegistry from "../../data/geography/regions.json" with { type: "json" };
+import breadcrumbAreas from "../../data/geography/breadcrumb-areas.json" with { type: "json" };
 import {destinationDiscoveryHtml} from "../_lib/destination-discovery.js";
 import {localClusterDiscoveryHtml,localLandmarkDiscoveryHtml} from "../_lib/local-cluster-discovery.js";
 import {stay22HotelCtaHtml,affiliateDisclosureHtml,partnerScriptsAllowed} from "../_lib/affiliate-dormant.js";
@@ -46,19 +47,20 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const sourceRegionLabel=sourceCrumbSegments.length===3?sourceCrumbSegments[1]:"";
  const sourceRegionAnchors=[...sourceCrumb.matchAll(/<a[^>]*href=["']([^"']+)["'][^>]*>[\s\S]*?<\/a>/gi)];
  const sourceRegionLink=sourceRegionAnchors[1]?.[1]||"";
- const registeredRegion=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
+ const registeredRegion=destination.type==="region"?null:(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
  const countryCode=String(destination.country_code||destination.id?.split("-")[0]||"").toUpperCase();
  const pageMeta=(html.match(/<meta\s+name=["']description["']\s+content=["']([^"']+)["']/i)||[])[1]||"";
  const pageKicker=(html.match(/<p[^>]*class=["'][^"']*\bkicker\b[^"']*["'][^>]*>([\s\S]*?)<\/p>/i)||[])[1]||"";
  const pageText=html.replace(/<script\b[\s\S]*?<\/script>/gi," ").replace(/<style\b[\s\S]*?<\/style>/gi," ").replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").slice(0,6000);
  const regionEvidence=[destination.editorial_notes||"",...(destination.aliases||[]),sourceCrumb,pageMeta,pageKicker,pageText].join(" ").replace(/<[^>]*>/g," ").normalize("NFKD").replace(/\p{Diacritic}/gu,"").toLowerCase();
  const regionalCandidates=[...(regionRegistry.regions||[]),...registry.destinations.filter(r=>r.type==="region"&&r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route)].filter(r=>String(r.id||"").split("-")[0].toUpperCase()===countryCode||r.country_codes?.includes(countryCode)||String(r.country_code||"").toUpperCase()===countryCode);
- const inferredRegion=regionalCandidates.filter(r=>r.id!==destination.id&&r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&(!r.country_codes?.length||r.country_codes.includes(countryCode))&&(!r.country_code||String(r.country_code).toUpperCase()===countryCode)).map(r=>{
+ const inferredRegion=destination.type==="region"?null:regionalCandidates.filter(r=>r.id!==destination.id&&r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&(!r.country_codes?.length||r.country_codes.includes(countryCode))&&(!r.country_code||String(r.country_code).toUpperCase()===countryCode)).map(r=>{
   const labels=[r.name,...Object.values(r.localized_names||{}),...(r.aliases||[])].filter(Boolean).map(label=>({label,key:String(label).normalize("NFKD").replace(/\p{Diacritic}/gu,"").toLowerCase()})).filter(x=>x.key.length>=4&&regionEvidence.includes(x.key));
   return labels.length?{region:r,score:Math.max(...labels.map(x=>x.key.length))}:null;
  }).filter(Boolean).sort((a,b)=>b.score-a.score)[0]?.region;
- const parentDestination=destination.parent_id?registry.destinations.find(p=>p.id===destination.parent_id&&p.record_status==="active"&&["source_implemented","published"].includes(p.publication_status)&&p.route&&p.supported_languages?.includes(lang)):null;
- const region=registeredRegion||inferredRegion||parentDestination;
+ const parentDestination=destination.type!=="region"&&destination.parent_id?registry.destinations.find(p=>p.id===destination.parent_id&&p.record_status==="active"&&["source_implemented","published"].includes(p.publication_status)&&p.route&&p.supported_languages?.includes(lang)):null;
+ const region=registeredRegion||parentDestination||inferredRegion;
+ const explicitArea=breadcrumbAreas.areas[breadcrumbAreas.destinations[destination.id]];
  const countryLabels={
   cs:{CZ:"Česko",IT:"Itálie",DE:"Německo",AT:"Rakousko",HR:"Chorvatsko",SI:"Slovinsko",SK:"Slovensko",CH:"Švýcarsko",LI:"Lichtenštejnsko",FR:"Francie",NL:"Nizozemsko",BE:"Belgie",ES:"Španělsko",PT:"Portugalsko",GB:"Spojené království",VA:"Vatikán",SM:"San Marino",MT:"Malta"},
   de:{CZ:"Tschechien",IT:"Italien",DE:"Deutschland",AT:"Österreich",HR:"Kroatien",SI:"Slowenien",SK:"Slowakei",CH:"Schweiz",LI:"Liechtenstein",FR:"Frankreich",NL:"Niederlande",BE:"Belgien",ES:"Spanien",PT:"Portugal",GB:"Vereinigtes Königreich",VA:"Vatikan",SM:"San Marino",MT:"Malta"},
@@ -73,9 +75,9 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const countryName=countryLabels[lang]?.[code]||destination.country_name||destination.country_code||"";
  const countryRoute=countryRoutes[code];
  const country=countryName?(countryRoute?'<a href="/'+lang+'/places/'+countryRoute+'">'+escapeHtml(countryName)+'</a>':'<span>'+escapeHtml(countryName)+'</span>'):"";
- const regionName=region?.localized_names?.[lang]||region?.name||sourceRegionLabel||"";
+ const regionName=destination.type==="region"?"":registeredRegion?.localized_names?.[lang]||parentDestination?.localized_names?.[lang]||explicitArea?.[lang]||inferredRegion?.localized_names?.[lang]||inferredRegion?.name||sourceRegionLabel||"";
  const sourceRegionPath=(sourceRegionLink.match(/^\/[a-z]{2}(\/places\/[^?#]+)\/?$/i)||[])[1]||"";
- const regionRoute=region?.route||sourceRegionPath;
+ const regionRoute=registeredRegion?.route||parentDestination?.route||inferredRegion?.route||sourceRegionPath;
  const parts=[country];
  // A regional hub is itself the current area, not a city beneath an area.
  // Keep its breadcrumb at country › region; destination pages use country › area › city.
