@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
-  "batch": "Germany missing-photo repair — batch 2; next 15 unreviewed stable audit targets",
+  "mode": "dry-run",
+  "batch": "Germany missing-photo repair — batch 3; next 15 unreviewed stable audit targets",
   "countryCode": "DE",
   "batchSize": 15,
   "batchOffset": 0,
-  "expectedMissing": 37,
+  "expectedMissing": 45,
   "expectedDuplicatePhotos": 2,
-  "applyAfterReview": true,
+  "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Manual review of dry-run #53044811973: approve 14 candidates with exact destination/place match, allowed CC BY/CC BY-SA license and named creator, dimensions meeting the 1200x700 minimum. Leave Moormerland unchanged: Commons results are clustered around Neermoor church and best-candidate margin is too small. Apply only the 14 approved items from this exact stable target snapshot; do not touch duplicate-photo findings.",
+  "runNote": "Dry-run only after batch 2 apply and HTTPS license metadata/index correction. Expected current audit: 45 total photo-missing findings, 23 in Germany; 2 duplicate-photo findings remain untouched. Exclude all previously reviewed/rejected German candidates, including Moormerland. Review the next 15 unreviewed targets from the stable audit snapshot; no apply until manual review.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -29,67 +29,68 @@
     "de-garbsen",
     "de-kz-gedenkstaette-dachau",
     "de-maintal",
-    "de-bad-belzig"
+    "de-bad-belzig",
+    "de-moormerland"
   ],
   "targetSnapshot": [
     {
-      "id": "de-gotha",
+      "id": "de-neckarsulm",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-hagen",
+      "id": "de-nienburg-weser",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-hamm",
+      "id": "de-nordhausen",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-hannover",
+      "id": "de-nordhorn",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-herne",
+      "id": "de-remscheid",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-hildesheim",
+      "id": "de-storkow-mark",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-holzminden",
+      "id": "de-varel",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-horb-am-neckar",
+      "id": "de-warendorf",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-ingolstadt",
+      "id": "de-westerstede",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-iserlohn",
+      "id": "de-wildeshausen",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-jever",
+      "id": "de-witten",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-kerpen",
+      "id": "de-wittingen",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-krefeld",
+      "id": "de-wittmund",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-luebbenau-spreewald",
+      "id": "de-witzenhausen",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-moormerland",
+      "id": "de-elmshorn",
       "type": "photo-missing-registry"
     }
   ],
