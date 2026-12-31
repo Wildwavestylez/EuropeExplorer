@@ -447,3 +447,20 @@ The long-term implementation target is `functions/_lib/destination-page-renderer
 - Proveď kontrolu také po produkčním renderu: ověř skutečné vygenerované HTML ve všech sedmi locale a potvrď, že H1/title/OG title/breadcrumb/strukturovaná data mají správnou identitu. Samotná kontrola zdrojového JS nestačí.
 - Povinný automatický audit: `scripts/geography/audit-destination-headings.mjs` se spouští v CI pro každou změněnou destination page source. Pro všech 7 locale kontroluje H1 proti lokalizované identitě z title, SEO title, OG title, breadcrumb a Schema.org `City`/destination name. Jakýkoli nesoulad nebo chybějící titulkové pole znamená CI FAIL.
 - Před commitem spusť audit lokálně pro každou stránku, kterou vytváříš nebo opravuješ; po CI PASS ověř i deployovaný/renderovaný výstup. V závěrečném reportu uveď počet ověřených destinací × 7 locale a případné legitimní zmínky o jiných místech ponechané v textu/Nearest 8.
+
+
+## FUTURE-READY COLOR THEMES — PRODUCTION CONTRACT (FRANCE AND LATER)
+
+**Preparation only. Keep the currently published pages and all current production output visually unchanged in Europe Explorer Dark. Do not implement or expose a theme switcher, Light palette, system detection, or theme persistence as part of ordinary destination production.**
+
+The approved visual authority is `docs/PLZEN_VISUAL_REFERENCE.md` and the verified Plzeň landing page. Trello card “Europe Explorer: uživatelská barevná témata (theme switcher)” defines the future behavior. Treat the visual standard as the binding design/layout baseline and Trello as the functional feature specification; neither authorizes a redesign of current live pages.
+
+For new destination pages beginning with France and onward:
+- Keep the approved Plzeň shared page frame, section order, responsive behavior, typography, spacing, logo/brand identity, navigation, and component hierarchy. Future themes are palettes of this same system, never separate templates or layouts.
+- Structure shared presentation styles so interface colors can be mapped to centralized CSS custom properties/design tokens (page/shell background, hero surfaces, text and muted text, borders, panels/cards, links, focus states, primary and secondary actions, and accent). Avoid introducing new scattered literal color values in new shared components; retain a clear Dark token mapping matching the current approved navy + amber/orange appearance exactly.
+- Keep theme scope limited to the landing-page shared frame and its styles. Do not touch the interactive map application, map controls, map data, map behavior, SEO copy, canonical/hreflang, URLs, locale generation, or Nearest 8/geography logic.
+- Do not add theme UI or runtime switching now. Do not claim Light, device preference, local persistence, or other palettes are implemented. The future runtime contract is: Automatic uses `prefers-color-scheme`; explicit manual selection overrides it and is saved locally (e.g. `localStorage`); Automatic restores device behavior; theme changes apply without reload; unavailable themes safely fall back to Dark.
+- Future palette names are planned as Automatic, Europe Explorer Dark, Europe Explorer Light, and later coordinated accent palettes (e.g. teal/green/violet). Light and other palettes must preserve layout and brand identity and pass contrast, keyboard focus, menu/dialog, map-adjacent panel, mobile/desktop, and seven-locale checks before release.
+- Keep existing destination files untouched unless a separate corrective/implementation task explicitly scopes them. This is a forward-compatible production/documentation contract, not a bulk migration or visual change.
+
+Before finishing a new page, confirm its structure follows Plzeň and its shared colors are theme-token-ready while the rendered default remains the approved Dark appearance. CI must validate the changed page and shared production contract without weakening existing checks.
