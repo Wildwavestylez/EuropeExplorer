@@ -5,7 +5,7 @@ const ROOT=process.cwd(), AUDIT=path.join(ROOT,'docs/SEO_AUDIT.md'), REG=path.jo
 const mode=process.argv.includes('--apply')||process.argv.includes('--apply-report')?'apply':'dry-run', expectedMissing=87, expectedDuplicates=3, radius=2000, wikiRadius=15000, minWidth=1200, minHeight=700, batchSize=Number(process.env.SEO_FIX_BATCH_SIZE||30), batchOffset=Number(process.env.SEO_FIX_BATCH_OFFSET||0), CACHE=path.join(ROOT,'artifacts/seo-fix-batch-api-cache.json');
 const apiCache=fs.existsSync(CACHE)?JSON.parse(fs.readFileSync(CACHE,'utf8')):{};
 const allowed=/^(CC0(?: 1\.0)?|Public domain(?: dedication)?|CC BY(?: 3\.0| 4\.0)?|CC BY-SA(?: 3\.0| 4\.0)?)$/i;
-const licenseUrlAllowed=/^(https:\/\/creativecommons\.org\/(?:publicdomain\/zero\/1\.0|licenses\/(?:by|by-sa)\/(?:3\.0|4\.0))|https:\/\/creativecommons\.org\/publicdomain\/mark\/1\.0|https:\/\/commons\.wikimedia\.org\/wiki\/Commons:Licensing(?:#Public_domain)?|https:\/\/www\.wikidata\.org\/wiki\/Q[0-9]+)$/i;
+const licenseUrlAllowed=/^(https:\/\/creativecommons\.org\/(?:publicdomain\/zero\/1\.0|licenses\/(?:by|by-sa)\/(?:3\.0|4\.0))\/?|https:\/\/creativecommons\.org\/publicdomain\/mark\/1\.0\/?|https:\/\/commons\.wikimedia\.org\/wiki\/Commons:Licensing(?:#Public_domain)?|https:\/\/www\.wikidata\.org\/wiki\/Q[0-9]+)$/i;
 const blocked=/\b(map|karte|plan|plano|logo|logotype|icon|flag|coat of arms|wappen|seal|diagram|schematic|blueprint|sketch|zeichnung)\b/i;
 const headers={'User-Agent':'EuropeExplorer-SEOFixBatch/1.0 (https://europe-explorer.org)','Accept':'application/json'};
 const norm=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
