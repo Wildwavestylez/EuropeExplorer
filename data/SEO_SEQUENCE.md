@@ -2630,7 +2630,7 @@ První společně potvrzené destinace v pořadí výroby:
 2606. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty — HOTOVO
 2607. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem — HOTOVO
 2608. Novigrad (Istrie) – malebné pobřežní letovisko s přístavem, starým městem a rodinnými plážemi — HOTOVO
-2609. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem
+2609. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem — HOTOVO
 2610. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou
 2611. Medulin – jižní istrijské letovisko s písečnou pláží Bijeca, zátokami a blízkostí mysu Kamenjak
 2612. Rabac – letovisko na východním pobřeží Istrie s tyrkysovými zátokami, plážemi a výhledy na ostrov Cres
