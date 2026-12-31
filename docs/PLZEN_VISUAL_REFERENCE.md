@@ -342,3 +342,12 @@ Implementation note (2026-12-31): shared middleware recognizes source breadcrumb
 CI trigger note (2026-12-31): middleware regex literals corrected in commit `40e59d9` after static SEO render reported `Invalid regular expression flags`. This note is a small main-branch trigger commit; follow-up CI must confirm one Plzeň-style upper breadcrumb, no Europe-prefix upper/middle row, lower breadcrumb intact, and production deploy SUCCESS. Do not weaken audit checks to make the run pass.
 
 Audit follow-up: fixed malformed escape sequences in the Europe-prefix breadcrumb assertions (`scripts/seo-audit.mjs`, commit `dbcec1d`). Checker criteria unchanged; trigger a fresh main CI to validate.
+
+
+## Deferred PSČ characteristic-place list (2026-12-31)
+
+- Temporarily remove the full section titled like “Místa, která vystihují [destinaci]” / “Orte, die [destinaci] prägen” / “Places that define [destination]” and localized equivalents from all active destination pages.
+- Remove the entire section, including intro copy and map-linked POI list; do not replace it with filler or another section.
+- This is a future PSČ-layer feature. Rebuild later using postal-code/POI data, correct Europe Explorer map deep links, and the Plzeň palette (amber/gold links, not default dark-blue links). Trello spec: https://trello.com/c/TU8B0vj7/34-seo-landing-pages-m%C3%ADsta-kter%C3%A1-vystihuj%C3%AD-destinaci-p%C5%99es-pr%C5%AFchod-ps%C4%8D-vrstvy
+- Keep the fact panel, Nearest 8, upper Plzeň-standard breadcrumb, and lower breadcrumbs untouched. The dormant Stay22 CTA slot remains empty while feature flag is OFF.
+- Shared middleware strips the full matching section from rendered active pages; SEO audit flags any remaining localized heading. Check Seekirchen plus pages across countries/locales and verify Nearest 8 and breadcrumbs remain.
