@@ -72,6 +72,8 @@ function cleanupStaleRelationImports(){
  console.log("Stale relation import cleanup: removed "+removedImports+" imports and "+removedEntries+" matching map entries from "+edited.length+" files; retained all existing active shard imports. Files: "+edited.join(", "));
 }
 function preparePrerender(){
+ // Relation generation may remove shards for paused IDs; clean static imports/maps immediately before the prerender module graph loads.
+ cleanupStaleRelationImports();
  const registry=readJson(REGISTRY_PATH),regions=readJson(path.join(ROOT,"data/geography/regions.json"));
  const targets=resolveStaticSeoTargets(registry,regions,ROOT);
  const before=readJson(SNAPSHOT),relationDir=path.join(ROOT,"data/geography/relations");
