@@ -163,9 +163,12 @@ test('spatial implementation changes select their dedicated validation group wit
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, true)
   assert.equal(plan.runBuild, true)
-  assert.equal(plan.runFullGeography, true)
-  assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
-  assert.equal(plan.tests.includes('plzen.test.mjs'), false)
+  assert.equal(plan.runFullGeography, true, 'spatial changes still request full geography generation/audit')
+  assert.ok(plan.tests.includes('find-nearest-spatial.test.mjs'), 'dedicated spatial validation must be selected')
+  assert.ok(plan.tests.includes('generator.test.mjs'), 'generator invariants remain blocking')
+  assert.equal(plan.tests.includes('litomysl.test.mjs'), false, 'city editorial tests are not part of spatial validation')
+  assert.equal(plan.tests.includes('plzen.test.mjs'), false, 'city editorial tests are not part of spatial validation')
+  assert.equal(plan.tests.some(name => name.endsWith('.test.mjs') && !['spatial-shards.test.mjs', 'build-spatial-shards.test.mjs', 'find-nearest-spatial.test.mjs', 'build-source-index.test.mjs', 'source-index-data-parity.test.mjs', 'litomysl-spatial-parity.test.mjs', 'plan-incremental-update.test.mjs', 'real-data-incremental-plan.test.mjs', 'write-incremental-plan.test.mjs', 'spatial-full-generation.test.mjs', 'generator.test.mjs'].includes(name)), false, 'spatial validation must stay in the dedicated group')
 })
 
 test('destination registry changes regenerate geography without re-testing unrelated city pages', () => {
