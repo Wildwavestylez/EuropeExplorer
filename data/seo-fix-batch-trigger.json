@@ -1,17 +1,14 @@
 {
-  "mode": "apply",
+  "mode": "dry-run",
   "batch": "Italy photo slice offset 0: manual review rejects non-destination images for Giugliano and Imperia",
   "countryCode": "IT",
   "batchSize": 15,
-  "batchOffset": 0,
+  "batchOffset": 15,
   "expectedMissing": 56,
   "expectedDuplicatePhotos": 0,
-  "previousDryRunWorkflowRun": 53021314745,
+  "previousDryRunWorkflowRun": null,
   "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Apply exactly the 10 photo-bearing entries in reviewed successful dry-run #53021314745; leave all 5 uncertain entries unchanged.",
-  "reviewedRejectIds": [
-    "it-giugliano-in-campania",
-    "it-imperia"
-  ]
+  "runNote": "Italy photo slice offset 15, 15 audit targets. Dry-run only; manually review license, author and exact location before applying safe candidates.",
+  "reviewedRejectIds": []
 }
