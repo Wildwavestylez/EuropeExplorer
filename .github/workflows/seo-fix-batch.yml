@@ -63,6 +63,9 @@ jobs:
           git add seo-pages/places/germany data/geography/destination-photos.json artifacts/seo-fix-batch-de-report.json
           if git diff --cached --quiet; then echo "No verified photo changes to commit."; exit 0; fi
           git commit -m "seo: apply verified Germany photo batch"
+          git status --short
+          git reset --hard HEAD
+          git clean -fd
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
