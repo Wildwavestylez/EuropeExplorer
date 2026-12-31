@@ -1,0 +1,291 @@
+{
+  "generatedAt": "2026-12-31T23:06:21.894Z",
+  "mode": "apply",
+  "scope": "SK photo audit in bounded 7-target slices; current audit-derived target scope",
+  "criteria": {
+    "wikiPageimagePriority": [
+      "de",
+      "cs",
+      "en"
+    ],
+    "redirectMustResolveToExactRegistryNameOrAlias": true,
+    "commonsGeosearchRadiusMeters": 2000,
+    "filenameMustContainPlaceName": true,
+    "licenses": [
+      "CC0",
+      "Public domain",
+      "CC BY",
+      "CC BY-SA"
+    ],
+    "minimum": {
+      "width": 1200,
+      "height": 700
+    },
+    "excludedFilenameTypes": [
+      "maps",
+      "logos",
+      "icons",
+      "plans",
+      "diagrams",
+      "schematics"
+    ]
+  },
+  "auditCounts": {
+    "missing": 7,
+    "duplicatePhoto": 0,
+    "mismatch": false
+  },
+  "batch": {
+    "offset": 0,
+    "size": 7,
+    "total": 7,
+    "hasNext": false
+  },
+  "targetSnapshot": [
+    {
+      "id": "sk-stara-lubovna",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "sk-stropkov",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "sk-svidnik",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "sk-bojnice",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "sk-myjava",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "sk-partizanske",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "sk-prievidza",
+      "type": "photo-missing-registry"
+    }
+  ],
+  "summary": {
+    "targets": 7,
+    "found": 5,
+    "uncertain": 2,
+    "applied": 5
+  },
+  "items": [
+    {
+      "id": "sk-stara-lubovna",
+      "name": "Stará Ľubovňa",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "Prešovský kraj",
+      "sourceFile": "seo-pages/places/slovakia/stara-lubovna.js",
+      "coordinates": {
+        "lat": 49.3025,
+        "lon": 20.69056
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Stara_Lubovna_castle_ID_710-9750.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Stara_Lubovna_castle_ID_710-9750.JPG",
+        "author": "Miro Svorc",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Stara Lubovna castle ID 710-9750.JPG",
+      "dimensions": {
+        "width": 3008,
+        "height": 2000
+      },
+      "uncertain": null,
+      "details": "Stará Ľubovňa"
+    },
+    {
+      "id": "sk-stropkov",
+      "name": "Stropkov",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "Prešovský kraj",
+      "sourceFile": "seo-pages/places/slovakia/stropkov.js",
+      "coordinates": {
+        "lat": 49.20178,
+        "lon": 21.65316
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Stropkov_17_Slovakia24.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Stropkov_17_Slovakia24.jpg",
+        "author": "Ing.Mgr.Jozef Kotulič",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Stropkov 17 Slovakia24.jpg",
+      "dimensions": {
+        "width": 4288,
+        "height": 3216
+      },
+      "uncertain": null,
+      "details": "Stropkov"
+    },
+    {
+      "id": "sk-svidnik",
+      "name": "Svidník",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "Prešovský kraj",
+      "sourceFile": "seo-pages/places/slovakia/svidnik.js",
+      "coordinates": {
+        "lat": 49.30666,
+        "lon": 21.569222
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/089_01_Svidn%C3%ADk%2C_Slovakia_-_panoramio.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:089_01_Svidník,_Slovakia_-_panoramio.jpg",
+        "author": "Szodorai Imre [Hun ]",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:089 01 Svidník, Slovakia - panoramio.jpg",
+      "dimensions": {
+        "width": 4096,
+        "height": 2304
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "sk-bojnice",
+      "name": "Bojnice",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "Trenčianský kraj",
+      "sourceFile": "seo-pages/places/slovakia/bojnice.js",
+      "coordinates": {
+        "lat": 48.781129,
+        "lon": 18.57772
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ivy-Covered_Outer_Walls_of_Bojnice_%28Bajm%C3%B3c%29_Castle%2C_Slovakia.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ivy-Covered_Outer_Walls_of_Bojnice_(Bajmóc)_Castle,_Slovakia.jpg",
+        "author": "Noemi Alzayadi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Ivy-Covered Outer Walls of Bojnice (Bajmóc) Castle, Slovakia.jpg",
+      "dimensions": {
+        "width": 1439,
+        "height": 1919
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "sk-myjava",
+      "name": "Myjava",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "Trenčianský kraj",
+      "sourceFile": "seo-pages/places/slovakia/myjava.js",
+      "coordinates": {
+        "lat": 48.75056,
+        "lon": 17.56528
+      },
+      "photo": null,
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Mestomyjava.jpg",
+      "dimensions": {
+        "width": 1632,
+        "height": 1232
+      },
+      "uncertain": "manual-review-rejected-non-destination-subject",
+      "details": "Myjava"
+    },
+    {
+      "id": "sk-partizanske",
+      "name": "Partizánske",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "Trenčianský kraj",
+      "sourceFile": "seo-pages/places/slovakia/partizanske.js",
+      "coordinates": {
+        "lat": 48.622758,
+        "lon": 18.37944
+      },
+      "photo": null,
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Partizánske - cintorín.jpg",
+      "dimensions": {
+        "width": 2048,
+        "height": 1536
+      },
+      "uncertain": "manual-review-rejected-non-destination-subject",
+      "details": null
+    },
+    {
+      "id": "sk-prievidza",
+      "name": "Prievidza",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "Trenčianský kraj",
+      "sourceFile": "seo-pages/places/slovakia/prievidza.js",
+      "coordinates": {
+        "lat": 48.772653,
+        "lon": 18.621214
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Saint_Bartholomew_church_in_Prievidza_03.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Saint_Bartholomew_church_in_Prievidza_03.jpg",
+        "author": "Doronenko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Saint Bartholomew church in Prievidza 03.jpg",
+      "dimensions": {
+        "width": 2884,
+        "height": 1911
+      },
+      "uncertain": null,
+      "details": "Prievidza"
+    }
+  ],
+  "manualReviewRejectedIds": [
+    "it-sarre",
+    "it-pordenone",
+    "it-forli",
+    "it-fara-in-sabina",
+    "it-campania",
+    "it-giugliano-in-campania",
+    "it-imperia",
+    "it-firenze",
+    "it-giulianova",
+    "it-porto-sant-elpidio",
+    "it-venafro",
+    "it-friuli-venezia-giulia",
+    "it-codroipo",
+    "de-geestland",
+    "de-alfeld-leine",
+    "de-celle",
+    "de-garbsen",
+    "de-kz-gedenkstaette-dachau",
+    "de-maintal",
+    "de-bad-belzig",
+    "de-moormerland",
+    "de-nordhausen",
+    "de-remscheid",
+    "de-storkow-mark",
+    "de-witten",
+    "de-wittmund",
+    "de-witzenhausen",
+    "de-elmshorn",
+    "sk-myjava",
+    "sk-partizanske"
+  ]
+}
