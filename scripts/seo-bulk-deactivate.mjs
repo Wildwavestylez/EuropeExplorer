@@ -108,6 +108,36 @@ function metadataIndex(records) {
   }
   return index;
 }
+// Explicit reviewed overrides from dry-run #8. Keys are exact candidate labels (SEO numbers
+// included where same-name entries need distinct targets); values are registry IDs.
+const explicitOverrides = new Map([
+  ["Baden (Aargau)", "ch-baden-aargau"],
+  ["[SEO 1119] Tegernsee", "de-tegernsee"],
+  ["[SEO 1125] Tegernsee – alpské jezero", "de-tegernsee-lake"],
+  ["[SEO 1180] Wendelstein", "de-wendelstein"],
+  ["Roháče a Roháčske plesá", "sk-rohace-rohacske-plesa"],
+  ["Vigľašský zámok", "sk-viglassky-zamok"],
+  ["Kláštor Bzovík", "sk-klastor-bzovik"],
+  ["Drevený kostol v Hervartove", "sk-dreveny-kostol-hervartov"],
+  ["Dřevěný chrám sv. Mikuláše v Ruskej Bystrej", "sk-dreveny-chram-ruska-bystra"],
+  ["Semmeringská železnice", "at-semmeringbahn-unesco"],
+  ["[SEO 589] Schloss Mirabell a Mirabellgarten", "at-mirabell"],
+  ["[SEO 616] Krimmler Wasserfälle a Krimmler Achental", "at-krimmler-wasserfaelle"],
+  ["[SEO 632] Pitztal a Pitztaler Gletscher", "at-pitztal-pitztaler-gletscher"],
+  ["[SEO 901] Lac de Neuchâtel a vinařská krajina", "ch-lac-neuchatel-vineyards"],
+  ["[SEO 965] Schöllenenschlucht a Teufelsbrücke", "ch-schoellenenschlucht-teufelsbruecke"],
+  ["[SEO 966] Gotthardpass a Tremola", "ch-gotthardpass-tremola"],
+  ["[SEO 1144] Marienplatz a Neues Rathaus", "de-marienplatz-neues-rathaus"],
+  ["[SEO 1430] Stiftsbasilika und Kloster Waldsassen", "de-waldsassen"]
+]);
+const explicitNoPage = new Set([
+  "Drevený kostol Všetkých svätých",
+  "Sankt Margareten in Burgenland",
+  "Loreto",
+  "Mickenkogel a Hinteralm",
+  "Aschau im Chiemgau"
+]);
+
 function classify(item, records, nameIndex, aliasIndex, slugIndex, titleIndex, seq, country) {
   const candidate=item.value, core=candidateCore(candidate), seoTitle=core.replace(/^\[SEO\s+\d+\]\s*/i,"").split(/\s+[—–]\s+/)[0].split(/\s+—\s+/)[0].trim(), attempts=[];
   const scope=countryFilter(records,country), n=normalize(core), slug=slugify(core);
@@ -192,8 +222,19 @@ for(const r of records){
   for(const v of [r.id,r.route,(r.source_file||"").replace(/^seo-pages\/places\//,"").replace(/\.js$/,"")])addIndex(slugIndex,slugify(v),r);
 }
 const titleIndex=sourceTitleIndex(records);
-const results=unique.map(item=>({candidate:item.value,section:item.section,country_filter:item.country,...classify(item,records,nameIndex,aliasIndex,slugIndex,titleIndex,seq,item.country)}));
-const categories=["exact","alias","slug","source-title","sequence-number","country-prefix","unmatched","ambiguous"];
+const results=unique.map(item=>{
+  const mapped=classify(item,records,nameIndex,aliasIndex,slugIndex,titleIndex,seq,item.country);
+  const override=explicitOverrides.get(item.value);
+  if(override){
+    const record=records.find(r=>r.id===override);
+    if(!record)throw new Error(`Explicit override target missing from registry: ${item.value} → ${override}`);
+    return {candidate:item.value,section:item.section,country_filter:item.country,category:"explicit-override",record,evidence:[`reviewed dry-run #8 explicit override → registry ID ${override}`],candidates:[]};
+  }
+  if(explicitNoPage.has(candidateCore(item.value)))
+    return {candidate:item.value,section:item.section,country_filter:item.country,category:"no-page",record:null,evidence:["reviewed dry-run #8 explicit no-page"],candidates:[]};
+  return {candidate:item.value,section:item.section,country_filter:item.country,...mapped};
+});
+const categories=["exact","alias","slug","source-title","sequence-number","country-prefix","explicit-override","no-page","unmatched","ambiguous"];
 const counts=Object.fromEntries(categories.map(k=>[k,results.filter(x=>x.category===k).length]));
 const unresolved=results.filter(x=>["unmatched","ambiguous"].includes(x.category)).map(x=>({...x,diagnostics:x.category==="unmatched"?diagnosticFor(x,records):undefined,ambiguous_details:x.category==="ambiguous"?x.candidates.map(c=>{const r=records.find(z=>z.id===c.id);return r?{id:r.id,name:r.name,type:r.type,country:r.country_code,source:r.source_file,route:r.route}:c;}):undefined}));
 const report={generatedAt:new Date().toISOString(),source:{candidates:CANDIDATES,registry:REGISTRY,sequence:SEQUENCE,source_pages:"seo-pages/places"},totals:{entries:entries.length,unique:unique.length,duplicateEntries:entries.length-unique.length,registryRecords:records.length},counts,mapped:results.filter(x=>x.record).map(x=>({candidate:x.candidate,category:x.category,id:x.record.id,name:x.record.name,country_code:x.record.country_code,record_status:x.record.record_status,evidence:x.evidence})),unresolved,safety:"DRY RUN ONLY. No registry status or generated files changed. No apply mode exists in this script."};
