@@ -231,6 +231,26 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
+    if ([
+      'scripts/geography/build-source-index.mjs',
+      'scripts/geography/build-spatial-shards.mjs',
+      'scripts/geography/build-seo-map-export.mjs',
+      'scripts/geography/generate-relations.mjs',
+      'scripts/geography/find-nearest-spatial.mjs',
+      'scripts/geography/plan-incremental-update.mjs',
+      'scripts/geography/required-audit.mjs',
+    ].includes(file)) {
+      runSpatial = true
+      runSpatialTests = true
+      runLocal = true
+      runFullGeography = true
+      runBuild = true
+      hasApplicationChange = true
+      add('generator.test.mjs')
+      reasons.push('regional hub exclusion changed in spatial, map or nearest-eight generation; rebuild and audit all geography outputs')
+      continue
+    }
+
     if (file.startsWith('scripts/geography/') || file.startsWith('data/geography/spatial/')) {
       runSpatial = true
       runBuild = true
