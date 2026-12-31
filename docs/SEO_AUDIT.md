@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 93 |
+| photo-missing-registry | 91 |
 | duplicate-intro | 14 |
 | duplicate-photo | 2 |
 
@@ -19,7 +19,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | Country / area | Findings |
 |---|---:|
 | AT/— | 1 |
-| CZ/cz-prague | 2 |
 | DE/de-dachau | 1 |
 | DE/de-frankfurt-am-main | 1 |
 | DE/de-hessen | 1 |
@@ -54,11 +53,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 ### AT/—
 
 - **at-kufstein — Kufstein** [*] duplicate-photo — at-kitzbuehel
-
-### CZ/cz-prague
-
-- **cz-prague-national-theatre — Národní divadlo** [*] photo-missing-registry
-- **cz-prague-powder-gate — Prašná brána** [*] photo-missing-registry
 
 ### DE/de-dachau
 
