@@ -96,4 +96,18 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - Left unchanged: Giulianova, Imperia, Porto Sant’Elpidio, Friuli-Venezia Giulia, Codroipo, Fara in Sabina and Campania (candidate-score margin too small); Venafro (CC BY 2.0 outside the allowlist); Giugliano in Campania, Firenze, Sarre, Pordenone and Forlì (candidate subject did not establish the destination match).
 - Apply report confirms 15 targets, 2 found, 13 uncertain and 2 applied. Apply bot commit: `c7d1a950bde1cce08a63594060b4e80d2f4b82fd`.
 - The first generated photo index did not include the two new entries because their metadata URLs used HTTP. Both page metadata URLs were normalized to HTTPS and the exact records were synchronized into `data/geography/destination-photos.json` in commit `747149cca7e666c21a319322cc97f91fa8d47384`. The strict checker was not changed.
-- Expected photo-missing count after the index correction: 39 → 37; Italy 15 → 13. Both duplicate-photo findings remain untouched. Fresh audit, Validate and Cloudflare canonical deployment are pending for the corrected index commit.
+- Fresh SEO audit #53051630650 confirmed photo-missing-registry 39 → 37; Italy 15 → 13. Both duplicate-photo findings remained unchanged at that checkpoint. Validate #53051630601 completed SUCCESS; Cloudflare deployment for commit `406377ef` completed SUCCESS with both canonical aliases.
+
+## Slovakia remaining batch — apply #53052920993
+
+- Fresh dry-run #53052170415 reviewed all seven remaining Slovak targets: seven candidate records, zero automatically uncertain. Manual review approved five exact destination photos and rejected two.
+- Applied: Stará Ľubovňa (Miro Svorc, CC BY-SA 3.0; castle/monument), Stropkov (Ing.Mgr.Jozef Kotulič, CC BY-SA 4.0; SNP square), Svidník (Szodorai Imre [Hun], CC BY 3.0; image caption identifies Svidník), Bojnice (Noemi Alzayadi, CC BY-SA 4.0; Bojnice Castle), Prievidza (Doronenko, CC BY-SA 4.0; St Bartholomew church).
+- Left unchanged: Myjava (Commons metadata did not provide a distinct creator name; the uploader/file name was not accepted as author) and Partizánske (candidate depicts a cemetery, not a representative destination view).
+- Apply report confirms 7 targets, 5 found/applied, 2 uncertain left unchanged. Initial apply attempt failed only at `git add seo-pages/places/undefined` because the workflow country-slug map omitted SK. Added the explicit `SK:'slovakia'` mapping in workflow commit `89d966ea561efe2181aaf2ccf7bdf2f8f45220ec`; checker and selection criteria unchanged. Successful apply bot commit: `6d387fbca9e3c58305e570f3f469126a23923d51`.
+- Slovakia photo-missing count is expected to fall 7 → 2; total photo-missing 37 → 32. Fresh audit and production validation are pending after the final deduplication corrections below.
+
+## Duplicate-photo corrections — Kufstein and Frankenberg (Eder)
+
+- Kufstein had been using `Kitzbuehel07.JPG`, which Commons identifies as the historic town centre of Kitzbühel; the Kitzbühel page correctly retains it. Replaced only Kufstein with `Kufstein Altstadt 1.jpg` (old town of Kufstein), author Zairon, CC BY-SA 4.0, 4,536×2,885. Commons: https://commons.wikimedia.org/wiki/File:Kufstein_Altstadt_1.jpg.
+- Korbach correctly uses `Korbach_St.Killian_von_Südosten.jpg` (St Kilian in Korbach), author An-d, CC BY-SA 3.0. Frankenberg (Eder) had the wrong Korbach image URL while its file-page metadata already named the correct `Rathaus_Frankenberg_vom_Untermarkt.jpg`; corrected its image URL to that town hall image, author Stefan Flöper, CC BY-SA 4.0, 1,920×2,560. Commons: https://commons.wikimedia.org/wiki/File:Rathaus_Frankenberg_vom_Untermarkt.jpg.
+- Updated both SEO source pages and `data/geography/destination-photos.json`. The index now has no duplicate source URLs across all entries; Kufstein and Korbach findings are expected to clear on the fresh audit. No other photos or design files changed.
