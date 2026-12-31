@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
-  "batch": "Germany scoring slice offset 30 size 30 retry thumbnail path fix",
+  "mode": "apply",
+  "batch": "Germany scored slice offset 30 size 30 apply reviewed Wikimedia candidates",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
-  "previousDryRunWorkflowRun": 52965459688,
-  "completedApplyWorkflowRun": 52958025096,
-  "completedApplyCommit": "2d41bb441",
+  "previousDryRunWorkflowRun": 52968346693,
+  "completedApplyWorkflowRun": null,
+  "completedApplyCommit": null,
   "applyAfterReview": true,
   "scriptRevision": "872d66fae1e9fed47743c397a90a9e8fc33b2042",
   "batchOffset": 30,
   "batchSize": 30,
-  "runNote": "dry-run after thumbnail path fix 052c1a"
+  "runNote": "Apply dry-run report 52968346693: 8 verified candidates, 22 uncertain; no 429 reported; generated report is artifact seo-fix-batch-germany-dry-run"
 }
