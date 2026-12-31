@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-rovinj",
+      "name": "Rovinj",
+      "route": "/places/croatia/rovinj",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.0812,
+        "lon": 13.6387
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rovinj",
+        "de": "Rovinj",
+        "en": "Rovinj",
+        "es": "Rovinj",
+        "fr": "Rovinj",
+        "it": "Rovinj",
+        "nl": "Rovinj"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-gorizia",
       "name": "Gorizia",
       "route": "/places/italy/gorizia",

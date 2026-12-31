@@ -1,5 +1,5 @@
 {
-  "registry_version": 1925,
+  "registry_version": 1926,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102129,6 +102129,69 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       "editorial_notes": "Independent City of Zagreb with county-level status, Croatia's capital and largest city. Seven-language SSR destination page; map focal point Ban Jelačić Square at 45.8131,15.9775, zoom 15. Historic Kaptol and Gradec/Upper Town, Gradec chartered as free royal town in 1242, Kaptol diocese established 1094, Stone Gate, St Mark's Square and church, Cathedral of the Assumption, Lower Town, Dolac market, museums, theatres, university and parks under Medvednica. Global Europe-wide Nearest 8 discovery. Hero image Katedrala (Zagreb).jpg, Croativ, Wikimedia Commons, CC BY-SA 4.0. Sources: Infozagreb basic facts and Ban Jelačić Square; Visit Croatia Zagreb; Wikimedia Commons image file."
+    },
+    {
+      "id": "hr-rovinj",
+      "name": "Rovinj",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/rovinj",
+      "source_file": "seo-pages/places/croatia/rovinj.js",
+      "coordinates": {
+        "lat": 45.0812,
+        "lon": 13.6387
+      },
+      "parent_id": "hr-istria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rovinj",
+        "de": "Rovinj",
+        "en": "Rovinj",
+        "es": "Rovinj",
+        "fr": "Rovinj",
+        "it": "Rovinj",
+        "nl": "Rovinj"
+      },
+      "aliases": [
+        "Rovigno",
+        "Rovinj Croatia",
+        "Rovinj Istria",
+        "Rovinj-Rovigno"
+      ],
+      "sources": [
+        "https://www.rovinj-tourism.com/en/discover/culture-and-art/cultural-and-historical-sights/477",
+        "https://www.rovinj-tourism.com/en/discover/art-and-culture/cultural-and-historical-sights/497",
+        "https://www.istra.hr/en/destinations/rovinj/experience/highlights/601",
+        "https://www.istra.hr/en/destinations/cities-and-towns/662",
+        "https://commons.wikimedia.org/wiki/File:Rovinj_IMG_8846_Sveta_Eufemija.jpg"
+      ],
+      "official_sources": [
+        "https://www.rovinj-tourism.com/en/discover/culture-and-art/cultural-and-historical-sights/477",
+        "https://www.rovinj-tourism.com/en/discover/art-and-culture/cultural-and-historical-sights/497",
+        "https://www.istra.hr/en/destinations/rovinj/experience/highlights/601"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rovinj%20IMG%208846%20Sveta%20Eufemija.jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Rovinj_IMG_8846_Sveta_Eufemija.jpg",
+        "author": "Bjoertvedt",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Rovinj (Rovigno), Istrian Adriatic town and tourist destination. Historic centre on rocky promontory/island until 1763 when channel was filled and joined to mainland. Dense medieval street plan, old gates, Balbi Arch, Grisia, harbour and waterfront promenade. Church of St Euphemia is landmark; present Baroque church built in first half 18th c., bell tower topped with copper statue turning with wind; local legend links saint with sarcophagus drifting ashore. Coast has 22 islands / protected natural heritage (Istria tourist board says 22; use cautiously). Coordinates 45.0812,13.6387, zoom 16 focused on old town/St Euphemia and harbour; global Europe-wide Nearest 8. Hero photo Rovinj IMG 8846 Sveta Eufemija.jpg by Bjoertvedt, Wikimedia Commons, CC BY-SA 4.0. Sources: Rovinj Tourist Board sights and historic island-peninsula page; Istria Tourist Board Rovinj history/highlights; Wikimedia Commons image file."
     }
   ],
   "version": 1751
