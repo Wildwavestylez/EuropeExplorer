@@ -32,7 +32,7 @@ function nameMatch(title,d){const t=norm(title),names=placeNames(d);return names
 function scoreCandidate(title,info,d,source,extra={}){
  const ext=info.extmetadata||{},text=norm([title,clean(ext.ObjectName?.value),clean(ext.ImageDescription?.value),clean(ext.Categories?.value),clean(ext.Source?.value)].join(' ')),names=placeNames(d);
  let score=0,matched=[];for(const n of names){if(text.includes(n)){score+=n.split(' ').length>1?45:24;matched.push(n);}}
- let distance=extra.distanceMeters??Infinity;const parseGPS=v=>{const raw=clean(v),m=raw.match(/(-?\\d+(?:\\.\\d+)?)(?:°|\\s)+(\\d+(?:\\.\\d+)?)(?:′|\\s)+(\\d+(?:\\.\\d+)?)(?:″|\\s)*([NSEW])?/i);if(!m)return Number(raw);let n=Math.abs(Number(m[1]))+Number(m[2])/60+Number(m[3])/3600;if(Number(m[1])<0||/[SW]/i.test(m[4]||''))n=-n;return n;};const gpsLat=parseGPS(ext.GPSLatitude?.value),gpsLon=parseGPS(ext.GPSLongitude?.value);
+ let distance=extra.distanceMeters??Infinity;const parseGPS=v=>{const raw=clean(v),m=raw.match(/(-?\d+(?:\.\d+)?)(?:°|\s)+(\d+(?:\.\d+)?)(?:′|\s)+(\d+(?:\.\d+)?)(?:″|\s)*([NSEW])?/i);if(!m)return Number(raw);let n=Math.abs(Number(m[1]))+Number(m[2])/60+Number(m[3])/3600;if(Number(m[1])<0||/[SW]/i.test(m[4]||''))n=-n;return n;};const gpsLat=parseGPS(ext.GPSLatitude?.value),gpsLon=parseGPS(ext.GPSLongitude?.value);
  if(Number.isFinite(gpsLat)&&Number.isFinite(gpsLon)&&d.coordinates){distance=distanceMeters(Number(d.coordinates.lat),Number(d.coordinates.lon),gpsLat,gpsLon);}
  if(distance<=2000)score+=35;else if(distance<=10000)score+=20;else if(distance<=25000)score+=8;else if(Number.isFinite(distance))score-=25;
  const w=Number(info.width||0),h=Number(info.height||0);if(w>=2400&&h>=1500)score+=18;else if(w>=1600&&h>=1000)score+=12;else if(w>=minWidth&&h>=minHeight)score+=5;
