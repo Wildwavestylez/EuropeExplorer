@@ -179,7 +179,7 @@ function enforceDisclosureAndLanguagePlacement(html,lang,destination){
    html=html.replace(header[0],clean);
   }else{
    const route=destination?.route||'';
-   const selector='<nav class="ee-language-switcher" aria-label="Languages">'+['cs','de','en','es','fr','it','nl'].map(locale=>'<a href="/'+locale+route+'" lang="'+locale+'">'+locale.toUpperCase()+'</a>').join(' · ')+'</nav>';
+   const selector='<nav class="ee-language-switcher" aria-label="Languages">'+['cs','de','en','es','fr','it','nl'].map(locale=>'<a href="/'+locale+route+'" lang="'+locale+'"'+(locale===lang?' aria-current="page" class="active"':'')+'>'+locale.toUpperCase()+'</a>').join(' · ')+'</nav>';
    html=html.replace(header[0],header[0].replace(/<\/header>/i,selector+'</header>'));
   }
  }
