@@ -5,7 +5,7 @@ const SLUG='/places/germany/wittingen'
 const DESTINATION_ID='de-wittingen'
 const CENTER={lat:'52.7286',lon:'10.7403',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO=null
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/b4/Am_Markt_in_der_Altstadt_von_Wittingen_IMG_9239.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Am_Markt_in_der_Altstadt_von_Wittingen_IMG_9239.jpg",author:"Losch",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
