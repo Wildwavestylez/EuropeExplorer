@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/5/55/Lanciano_panorama_del_centro_01.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Lanciano_panorama_del_centro_01.JPG",author:"Luca Aless",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE="https://europe-explorer.org",SLUG="/places/italy/lanciano",ID="it-lanciano",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"42.2278",lon:"14.3908",zoom:"13"};
 const N={cs:"Lanciano",de:"Lanciano",en:"Lanciano",es:"Lanciano",fr:"Lanciano",it:"Lanciano",nl:"Lanciano"},COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"},REGION={cs:"Abruzzo",de:"Abruzzen",en:"Abruzzo",es:"Abruzos",fr:"Abruzzes",it:"Abruzzo",nl:"Abruzzo"};
 const T={

@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/f/f0/Buonanotte_Teate.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Buonanotte_Teate.jpg",author:"Valentina Bevilacqua / Minnowola",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE="https://europe-explorer.org",SLUG="/places/italy/chieti",ID="it-chieti",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"42.3516",lon:"14.1673",zoom:"13"};
 const N={cs:"Chieti",de:"Chieti",en:"Chieti",es:"Chieti",fr:"Chieti",it:"Chieti",nl:"Chieti"},COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"},REGION={cs:"Abruzzo",de:"Abruzzen",en:"Abruzzo",es:"Abruzos",fr:"Abruzzes",it:"Abruzzo",nl:"Abruzzo"};
 const T={

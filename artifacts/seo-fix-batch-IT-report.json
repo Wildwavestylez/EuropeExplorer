@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:38:48.809Z",
+  "generatedAt": "2026-12-31T19:46:52.654Z",
   "mode": "apply",
   "scope": "Italy photo audit in bounded 15-target slices; current audit-derived target scope",
   "criteria": {
@@ -31,15 +31,15 @@
     ]
   },
   "auditCounts": {
-    "missing": 35,
+    "missing": 25,
     "duplicatePhoto": 0,
     "mismatch": false
   },
   "batch": {
-    "offset": 15,
+    "offset": 30,
     "size": 15,
     "total": 35,
-    "hasNext": true
+    "hasNext": false
   },
   "targetSnapshot": [
     {
@@ -184,49 +184,22 @@
     }
   ],
   "summary": {
-    "targets": 15,
-    "found": 10,
-    "uncertain": 5,
-    "applied": 10
+    "targets": 5,
+    "found": 3,
+    "uncertain": 2,
+    "applied": 3
   },
   "items": [
     {
-      "id": "it-trentino-alto-adige",
-      "name": "Trentino-Alto Adige/Südtirol",
+      "id": "it-fara-in-sabina",
+      "name": "Fara in Sabina",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/italy/trentino-alto-adige.js",
+      "sourceFile": "seo-pages/places/italy/fara-in-sabina.js",
       "coordinates": {
-        "lat": 46.0679,
-        "lon": 11.1211
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Sexten_Blick_von_den_Drei_Zinnen_15.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Sexten_Blick_von_den_Drei_Zinnen_15.jpg",
-        "author": "Zairon",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Sexten Blick von den Drei Zinnen 15.jpg",
-      "dimensions": {
-        "width": 4523,
-        "height": 2237
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "it-friuli-venezia-giulia",
-      "name": "Friuli-Venezia Giulia",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/friuli-venezia-giulia.js",
-      "coordinates": {
-        "lat": 46.07,
-        "lon": 13.2
+        "lat": 42.2085,
+        "lon": 12.7306
       },
       "photo": null,
       "source": null,
@@ -234,390 +207,139 @@
       "dimensions": null,
       "uncertain": "best-candidate-margin-too-small",
       "details": [
-        "File:Stadio Friuli, Udine - panoramio.jpg",
-        "File:Stadio Friuli, Udine - panoramio - Iwonka rd.jpg",
-        "File:Stadio Friuli, Udine - panoramio - Iwonka rd (1).jpg",
-        "File:Slovenia 2 (36005241453).jpg",
-        "File:Physcia adscendens 169621546.jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-15-Migliorato-NR (54141930355).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-3 (54140617082).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-5-Migliorato-NR (54141929970).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-8-Migliorato-NR (54140618052).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-28-Migliorato-NR (54141797004).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-57-Migliorato-NR (54141798449).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-66-Migliorato-NR (54141474711).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-69-Migliorato-NR (54141932700).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-70-Migliorato-NR (54141753253).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-104-Migliorato-NR (54141475631).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-73-Migliorato-NR (54141933165).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-143-Migliorato-NR (54141477181).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-212-Migliorato-NR (54140622957).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-216-Migliorato-NR (54141755598).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-223-Migliorato-NR (54141756403).jpg"
+        "File:Abbazia di Farfa (Rieti, Italy) outlook from monte Acuziano.JPG",
+        "File:Abbazia di Farfa.JPG",
+        "File:Abbazia di Farfa campanile.JPG",
+        "File:431 Fara di Sabina, Eingang des Klosters (3909844306).jpg",
+        "File:Italy 2018-04-22 (42612947962).jpg",
+        "File:Italy 2018-04-22 (41944975414).jpg",
+        "File:Italy 2018-04-22 (41944976304).jpg",
+        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (28845282588).jpg",
+        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (42670106812).jpg",
+        "File:Italy 2018-04-22 (28845280528).jpg",
+        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (28845279918).jpg",
+        "File:Toffia - view on the village 2018-04-22 (42727396631).jpg",
+        "File:Italy 2018-04-22 (40916967310).jpg",
+        "File:Italy 2018-04-22 (40916967870).jpg",
+        "File:Italy 2018-04-22 (42021023654).jpg",
+        "File:Toffia - in the streets of the village 2018-04-22 (42021022644).jpg",
+        "File:Toffia - view on the village 2018-04-22 (42697583172).jpg",
+        "File:Toffia - view on the village 2018-04-22 (40936090180).jpg",
+        "File:Toffia - view on the village 2018-04-22 (40936090910).jpg",
+        "File:Italy 2018-04-22 (28884761418).jpg"
       ]
     },
     {
-      "id": "it-codroipo",
-      "name": "Codroipo",
+      "id": "it-tarquinia",
+      "name": "Tarquinia",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/italy/codroipo.js",
+      "sourceFile": "seo-pages/places/italy/tarquinia.js",
       "coordinates": {
-        "lat": 45.9635,
-        "lon": 12.9797
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
-      "details": [
-        "File:Goricizza nevicata 2009 - panoramio.jpg",
-        "File:Goricizza nevicata 2009 - panoramio (1).jpg",
-        "File:Goricizza nevicata 2009 - panoramio (2).jpg",
-        "File:Goricizza nevicata 2009 - panoramio (3).jpg",
-        "File:Bisturi Swann Morton model 3.jpg",
-        "File:Bisturi righello.jpg",
-        "File:Treno storico a Codroipo.jpg",
-        "File:Vista stazione dal binario 2.jpg",
-        "File:I-UD-Tagliamento.JPG",
-        "File:Gianna codroipo2.jpg",
-        "File:Map of comune of Codroipo (province of Udine, region Friuli-Venezia Giulia, Italy).svg",
-        "File:Codroipo, Province of Udine, Italy - panoramio.jpg",
-        "File:Dal ingrès principâl.jpg",
-        "File:Italien. Stellungen am Tagliamento bei Codroipo 22.-4.18. (BildID 15617669).jpg",
-        "File:Codroipo, balaustra con puttini in un giardino, 1850-1950 ca.jpg",
-        "File:Villa Manin Passariano (185619361).jpeg",
-        "File:Villa Manin Passariano (185619367).jpeg",
-        "File:Ponte della Delizia - vista da imbocco est 2021.12.04b.jpg",
-        "File:Ponte della Delizia - 1920 - costruzione ponte stradale calcestruzzo.png",
-        "File:Codroipo-Stemma.svg"
-      ]
-    },
-    {
-      "id": "it-pordenone",
-      "name": "Pordenone",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/pordenone.js",
-      "coordinates": {
-        "lat": 45.956,
-        "lon": 12.6605
-      },
-      "photo": null,
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Linux Day 2023 - Free software event city billboard in Pordenone by PNLUG.jpg",
-      "dimensions": {
-        "width": 4096,
-        "height": 3072
-      },
-      "uncertain": "manual-review-rejected-non-destination-subject",
-      "details": null
-    },
-    {
-      "id": "it-sacile",
-      "name": "Sacile",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/sacile.js",
-      "coordinates": {
-        "lat": 45.9549,
-        "lon": 12.5028
+        "lat": 42.2542,
+        "lon": 11.7569
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Sacile%2C_vista_su_Livenza_e_campanile.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Sacile,_vista_su_Livenza_e_campanile.jpg",
-        "author": "Stefano Travasci",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Sacile, vista su Livenza e campanile.jpg",
-      "dimensions": {
-        "width": 3648,
-        "height": 2736
-      },
-      "uncertain": null,
-      "details": "Sacile"
-    },
-    {
-      "id": "it-gorizia",
-      "name": "Gorizia",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/gorizia.js",
-      "coordinates": {
-        "lat": 45.9413,
-        "lon": 13.6217
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Gorizia-Gorica.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Gorizia-Gorica.JPG",
-        "author": "Viator slovenicus",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Gorizia-Gorica.JPG",
-      "dimensions": {
-        "width": 2816,
-        "height": 2112
-      },
-      "uncertain": null,
-      "details": "Gorizia"
-    },
-    {
-      "id": "it-adria",
-      "name": "Adria",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/adria.js",
-      "coordinates": {
-        "lat": 45.0588,
-        "lon": 12.0565
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Corso_Vittorio_Emanuele_II_%28Adria%2C_Italia%29.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Corso_Vittorio_Emanuele_II_(Adria,_Italia).jpg",
-        "author": "Threecharlie",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Corso Vittorio Emanuele II (Adria, Italia).jpg",
-      "dimensions": {
-        "width": 4096,
-        "height": 2304
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "it-cento",
-      "name": "Cento",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/cento.js",
-      "coordinates": {
-        "lat": 44.7272,
-        "lon": 11.2901
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/SBIAGIO_003.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:SBIAGIO_003.jpg",
-        "author": "Agnos56",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tarquinia_town_square_AvL.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Tarquinia_town_square_AvL.JPG",
+        "author": "AlexanderVanLoon",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:SBIAGIO 003.jpg",
+      "fileTitle": "File:Tarquinia town square AvL.JPG",
       "dimensions": {
-        "width": 2500,
-        "height": 1406
+        "width": 4896,
+        "height": 3264
       },
       "uncertain": null,
-      "details": "Cento"
+      "details": "Tarquinia"
     },
     {
-      "id": "it-cesena",
-      "name": "Cesena",
+      "id": "it-chieti",
+      "name": "Chieti",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/italy/cesena.js",
+      "sourceFile": "seo-pages/places/italy/chieti.js",
       "coordinates": {
-        "lat": 44.1391,
-        "lon": 12.2431
+        "lat": 42.3516,
+        "lon": 14.1673
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cesena%2C_Piazza_Giovanni_Paolo_II%C2%B0.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Cesena,_Piazza_Giovanni_Paolo_II°.jpg",
-        "author": "de:user:Kontrollstellekundl",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Buonanotte_Teate.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Buonanotte_Teate.jpg",
+        "author": "Valentina Bevilacqua / Minnowola",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "source": "commons-scored-geosearch",
-      "fileTitle": "File:Cesena, Piazza Giovanni Paolo II°.jpg",
+      "fileTitle": "File:Buonanotte Teate.jpg",
       "dimensions": {
-        "width": 3500,
-        "height": 1750
+        "width": 3024,
+        "height": 4032
       },
       "uncertain": null,
       "details": null
     },
     {
-      "id": "it-ferrara",
-      "name": "Ferrara",
+      "id": "it-lanciano",
+      "name": "Lanciano",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/italy/ferrara.js",
+      "sourceFile": "seo-pages/places/italy/lanciano.js",
       "coordinates": {
-        "lat": 44.8381,
-        "lon": 11.6198
+        "lat": 42.2278,
+        "lon": 14.3908
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Castello_dall%27alto.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Castello_dall'alto.jpg",
-        "author": "Nbisi",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Castello dall'alto.jpg",
-      "dimensions": {
-        "width": 4460,
-        "height": 2973
-      },
-      "uncertain": null,
-      "details": "Ferrara"
-    },
-    {
-      "id": "it-forli",
-      "name": "Forlì",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/forli.js",
-      "coordinates": {
-        "lat": 44.2227,
-        "lon": 12.0407
-      },
-      "photo": null,
-      "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:Collage Forlì.jpg",
-      "dimensions": {
-        "width": 1610,
-        "height": 1820
-      },
-      "uncertain": "manual-review-rejected-non-destination-subject",
-      "details": "Forlì"
-    },
-    {
-      "id": "it-imola",
-      "name": "Imola",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/imola.js",
-      "coordinates": {
-        "lat": 44.3559,
-        "lon": 11.716
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Emerson_Eduardo_Rodrigues_-_Imola_-_It%C3%A1lia.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Emerson_Eduardo_Rodrigues_-_Imola_-_Itália.jpg",
-        "author": "Emersoneduardorodrigues1978",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Emerson Eduardo Rodrigues - Imola - Itália.jpg",
-      "dimensions": {
-        "width": 4032,
-        "height": 3024
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "it-riccione",
-      "name": "Riccione",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/riccione.js",
-      "coordinates": {
-        "lat": 43.9992,
-        "lon": 12.6556
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/La_costa_di_Riccione.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:La_costa_di_Riccione.jpg",
-        "author": "Euphoria65",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Lanciano_panorama_del_centro_01.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Lanciano_panorama_del_centro_01.JPG",
+        "author": "Luca Aless",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:La costa di Riccione.jpg",
+      "fileTitle": "File:Lanciano panorama del centro 01.JPG",
       "dimensions": {
-        "width": 1920,
-        "height": 933
+        "width": 3888,
+        "height": 2592
       },
       "uncertain": null,
-      "details": "Riccione"
+      "details": "Lanciano"
     },
     {
-      "id": "it-toscana",
-      "name": "Toscana",
+      "id": "it-campania",
+      "name": "Campania",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/italy/toscana.js",
+      "sourceFile": "seo-pages/places/italy/campania.js",
       "coordinates": {
-        "lat": 43.4,
-        "lon": 11
+        "lat": 40.7,
+        "lon": 14.8
       },
       "photo": null,
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
+      "uncertain": "license-not-allowed:CC BY-SA 2.0",
       "details": [
-        "File:Hay hook 2.JPG",
-        "File:Hay hook 1.JPG",
-        "File:Two hay hooks 1.JPG",
-        "File:Two hay hooks with scale 2.JPG",
-        "File:Two hay hooks with scale 1.JPG",
-        "File:Two hay hooks 2.JPG",
-        "File:Italy Tuscany location map 2.svg",
-        "File:Italy Tuscany location map 3.svg",
-        "File:STS126-E-20447 - View of Earth.jpg",
-        "File:ISS053-E-388231 - View of Earth.jpg",
-        "File:ISS053-E-388230 - View of Earth.jpg",
-        "File:ISS053-E-417793 - View of Earth.jpg",
-        "File:ISS053-E-417794 - View of Earth.jpg",
-        "File:ISS053-E-437421 - View of Earth.jpg",
-        "File:ISS053-E-437422 - View of Earth.jpg",
-        "File:ISS053-E-437420 - View of Earth.jpg",
-        "File:ISS053-E-440659 - View of Earth.jpg",
-        "File:ISS053-E-440660 - View of Earth.jpg",
-        "File:ISS053-E-440658 - View of Earth.jpg",
-        "File:ISS053-E-440661 - View of Earth.jpg"
+        "File:On the road to Paestum (6120750806).jpg",
+        "File:ISS053-E-50131 - View of Earth.jpg",
+        "File:ISS053-E-52358 - View of Earth.jpg",
+        "File:ISS053-E-54408 - View of Earth.jpg",
+        "File:ISS041-E-109456 - View of Earth.jpg",
+        "File:ISS042-E-255728 - View of Earth.jpg",
+        "File:ISS042-E-255729 - View of Earth.jpg",
+        "File:ISS042-E-269248 - View of Earth.jpg",
+        "File:ISS042-E-269249 - View of Earth.jpg",
+        "File:ISS064-E-40708 - View of Earth.jpg",
+        "File:Blasone Ruggiero.jpg",
+        "File:Proposed Arms of Campania (1910).svg"
       ]
-    },
-    {
-      "id": "it-aprilia",
-      "name": "Aprilia",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/aprilia.js",
-      "coordinates": {
-        "lat": 41.5908,
-        "lon": 12.6542
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Piazza_Roma%2C_Aprilia_LT%2C_Lazio%2C_Italy_-_panoramio.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Piazza_Roma,_Aprilia_LT,_Lazio,_Italy_-_panoramio.jpg",
-        "author": "trolvag",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Piazza Roma, Aprilia LT, Lazio, Italy - panoramio.jpg",
-      "dimensions": {
-        "width": 1654,
-        "height": 1102
-      },
-      "uncertain": null,
-      "details": null
     }
   ],
   "manualReviewRejectedIds": [
