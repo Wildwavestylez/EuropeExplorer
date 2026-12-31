@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-bol",
+      "name": "Bol",
+      "localized_names": {
+        "cs": "Bol",
+        "de": "Bol",
+        "en": "Bol",
+        "es": "Bol",
+        "fr": "Bol",
+        "it": "Bol",
+        "nl": "Bol"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.2858,
+        "lon": 16.6547
+      },
+      "route": "/places/croatia/bol",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-brela",
       "name": "Brela",
       "localized_names": {

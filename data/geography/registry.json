@@ -1,5 +1,5 @@
 {
-  "registry_version": 1947,
+  "registry_version": 1948,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -103370,6 +103370,72 @@
       "updated_at": "2026-12-31",
       "version": 1,
       "editorial_notes": "Hvar Town, island town on the eastern Adriatic in Split-Dalmatia County. Venetian stone-built old town and harbour; St Stephen's Square is the largest town square in Dalmatia, with cathedral and Renaissance bell tower. Arsenal houses public theatre opened 1612, described by Hvar Tourist Board as among Europe's oldest public theatres. Fortica / Španjola is 16th-century fortress, with earlier fortifications dating to Venetian rule after 1278; later repairs and bastions. Franciscan monastery, Benedictine convent with UNESCO-recognized agave-fibre lace tradition, waterfront and nearby Pakleni Islands coves. Map centre 43.1729,16.4411 zoom 16 focused historic square and harbour. Global Europe-wide Nearest 8. Hero photo Hvar Town - Fortress and Town main square.jpg by Shawabunga, Wikimedia Commons, CC BY-SA 4.0. Editorial facts based on Hvar Tourist Board and Split-Dalmatia County tourism board."
+    },
+    {
+      "id": "hr-bol",
+      "name": "Bol",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/bol",
+      "source_file": "seo-pages/places/croatia/bol.js",
+      "coordinates": {
+        "lat": 43.2858,
+        "lon": 16.6547
+      },
+      "parent_id": "hr-central-dalmatia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bol",
+        "de": "Bol",
+        "en": "Bol",
+        "es": "Bol",
+        "fr": "Bol",
+        "it": "Bol",
+        "nl": "Bol"
+      },
+      "aliases": [
+        "Bol Brač",
+        "Bol Croatia",
+        "Bol Dalmatia",
+        "Zlatni Rat Bol",
+        "Bol harbour"
+      ],
+      "sources": [
+        "https://bol.hr/en/about-bol-2/about-bol/",
+        "https://bol.hr/en/about-bol-2/tourism/",
+        "https://www.dalmatia.hr/destination/bol/",
+        "https://commons.wikimedia.org/wiki/File:Bol_Croatia.jpg"
+      ],
+      "official_sources": [
+        "https://bol.hr/en/about-bol-2/about-bol/",
+        "https://bol.hr/en/about-bol-2/tourism/",
+        "https://www.dalmatia.hr/destination/bol/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bol_Croatia.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Bol_Croatia.jpg",
+        "author": "Marin0110",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "created_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "version": 1,
+      "editorial_notes": "Bol is among the oldest coastal settlements on Brač, on the island's open southern shore beneath Vidova Gora (778 m, highest Adriatic island peak). Historic harbour centre with stone lanes, Loža, small squares and traditional architecture; Dominican monastery on Glavica peninsula with archaeological and art museum. West of town Zlatni Rat is a nearly half-kilometre pebble spit formed around an underwater reef; its tip changes with wind, waves and currents. Bol is known for clear water, beaches, windsurfing/watersports and coastal promenade. Map centre 43.2858,16.6547 zoom 16 focused on harbour/old town and Zlatni Rat. Hero aerial photo Bol Croatia.jpg by Marin0110, Wikimedia Commons, CC BY-SA 4.0. Editorial facts from Bol Tourist Board and Split-Dalmatia County tourism board."
     }
   ],
   "version": 1751
