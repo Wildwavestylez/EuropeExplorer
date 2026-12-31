@@ -55,7 +55,8 @@ for(const r of regionalHubs){
  const sourcePath=path.join(ROOT,r.source_file);
  if(fs.existsSync(sourcePath)){const regionSource=fs.readFileSync(sourcePath,'utf8');if(/destination-discovery|nearest-eight|nearest\\s*8/i.test(regionSource))add(fake,'*','regional-nearest8-source','Regional hub source contains Nearest 8 integration');}
 }
-\nconst counts={};for(const f of findings)counts[f.type]=(counts[f.type]||0)+1;
+
+const counts={};for(const f of findings)counts[f.type]=(counts[f.type]||0)+1;
 const byCountry={};for(const f of findings){const k=f.country+'/'+f.area;(byCountry[k]??={});byCountry[k][f.type]=(byCountry[k][f.type]||0)+1}
 const groups={};for(const f of findings){const k=f.country+'/'+f.area;(groups[k]??=[]).push(f)}
 const report=['# SEO audit Europe Explorer','',`Generated: ${new Date().toISOString()} | Registry active published/source_implemented pages: ${active.length} | Expected locale pages: ${active.length*langs.length}`,'','## Findings by type','', '| Type | Count |','|---|---:|',...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`| ${k} | ${v} |`),'','## Findings by country / area','', '| Country / area | Findings |','|---|---:|',...Object.entries(groups).sort().map(([k,v])=>`| ${k} | ${v.length} |`),'','## Page-level findings',''];
