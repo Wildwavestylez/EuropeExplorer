@@ -21,7 +21,7 @@ for(const d of active)for(const lang of LANGS){
  if(light.length)add(d,lang,'light-or-off-template-colors',light.map(x=>x.selector+': '+x.value).join('; '));
  // Only concrete structural regressions absent from Plzen's approved layout.
  if(/<(?:div|section|article)[^>]*class=["'][^"']*\b(?:fact-grid|fact-card|attraction-grid|place-card|poi-card|landmark-card|sight-card|tourist-card)\b/i.test(html))add(d,lang,'nonstandard-place-cards','destination-specific landmark/POI card grid');
- if(/(?:Europe|Europa|Evropa)\s*[›»/]\s*(?:<[^>]+>)*[\s\S]{0,80}(?:<h1|Starnberg)/i.test(html)&&!/<nav[^>]*class=["'][^"']*\b(?:crumb|breadcrumb)\b/i.test(html))add(d,lang,'legacy-europe-breadcrumb','old Europe › destination navigation outside standard breadcrumb');
+ if(/(?:Europe|Europa|Evropa)\s*[›»\\/]\s*(?:<[^>]+>)*[\s\S]{0,80}(?:<h1|Starnberg)/i.test(html)&&!/<nav[^>]*class=["'][^"']*\b(?:crumb|breadcrumb)\b/i.test(html))add(d,lang,'legacy-europe-breadcrumb','old Europe › destination navigation outside standard breadcrumb');
  if(/Europe Explorer\s*\/\s*(?:Bayern|Bavaria|Oberbayern)\s*\/\s*/i.test(html))add(d,lang,'legacy-brand-region-destination-nav');
  const headings=[...html.matchAll(/<h[1-4]\b[^>]*>([\s\S]*?)<\/h[1-4]>/gi)].map(m=>norm(m[1])).filter(Boolean),dup=[];
  headings.forEach((h,i)=>{if(headings.indexOf(h)!==i)dup.push(h)});
