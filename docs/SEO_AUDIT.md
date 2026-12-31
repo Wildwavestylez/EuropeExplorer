@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 67 |
+| photo-missing-registry | 59 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -19,10 +19,9 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 |---|---:|
 | AT/— | 1 |
 | DE/de-dachau | 1 |
-| DE/de-frankfurt-am-main | 1 |
 | DE/de-hessen | 1 |
-| DE/de-niedersachsen | 2 |
-| DE/— | 41 |
+| DE/de-niedersachsen | 1 |
+| DE/— | 35 |
 | IT/it-abruzzo | 1 |
 | IT/it-campania | 1 |
 | IT/it-liguria | 1 |
@@ -44,30 +43,19 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 - **de-kz-gedenkstaette-dachau — KZ-Gedenkstätte Dachau** [*] photo-missing-registry
 
-### DE/de-frankfurt-am-main
-
-- **de-frankfurt-altstadt — Frankfurt Altstadt** [*] photo-missing-registry
-
 ### DE/de-hessen
 
 - **de-maintal — Maintal** [*] photo-missing-registry
 
 ### DE/de-niedersachsen
 
-- **de-bergen — Bergen** [*] photo-missing-registry
 - **de-geestland — Geestland** [*] photo-missing-registry
 
 ### DE/—
 
 - **de-alfeld-leine — Alfeld (Leine)** [*] photo-missing-registry
 - **de-bad-belzig — Bad Belzig** [*] photo-missing-registry
-- **de-bielefeld — Bielefeld** [*] photo-missing-registry
-- **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [*] photo-missing-registry
-- **de-bleicherode — Bleicherode** [*] photo-missing-registry
-- **de-bochum — Bochum** [*] photo-missing-registry
 - **de-celle — Celle** [*] photo-missing-registry
-- **de-chemnitz — Chemnitz** [*] photo-missing-registry
-- **de-cloppenburg — Cloppenburg** [*] photo-missing-registry
 - **de-garbsen — Garbsen** [*] photo-missing-registry
 - **de-gotha — Gotha** [*] photo-missing-registry
 - **de-hagen — Hagen** [*] photo-missing-registry
