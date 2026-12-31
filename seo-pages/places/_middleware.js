@@ -65,8 +65,8 @@ function stripLegacyPlaceCardGrids(html){
  return html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,main=>{
   let match;
   while((match=pattern.exec(main))){
-   const tag=match[1].toLowerCase(),start=match.index,openEnd=start+match[0].length;
-   const tokens=new RegExp("<"+tag+"\\\\b[^>]*>|</"+tag+">","gi");tokens.lastIndex=start;
+   const tag=match[1].toLowerCase(),start=match.index;
+   const tokens=new RegExp("<"+tag+"\\b[^>]*>|</"+tag+">","gi");tokens.lastIndex=start;
    let depth=0,end=-1,token;
    while((token=tokens.exec(main))){
     if(token[0].startsWith("</"))depth--;
