@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 45 |
+| photo-missing-registry | 39 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -21,7 +21,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | DE/de-dachau | 1 |
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 1 |
-| DE/— | 21 |
+| DE/— | 15 |
 | IT/it-abruzzo | 1 |
 | IT/it-campania | 1 |
 | IT/it-liguria | 1 |
@@ -59,18 +59,12 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **de-garbsen — Garbsen** [*] photo-missing-registry
 - **de-korbach — Korbach** [*] duplicate-photo — de-frankenberg-eder
 - **de-moormerland — Moormerland** [*] photo-missing-registry
-- **de-neckarsulm — Neckarsulm** [*] photo-missing-registry
 - **de-nienburg-weser — Nienburg/Weser** [*] photo-missing-registry
 - **de-nordhausen — Nordhausen** [*] photo-missing-registry
-- **de-nordhorn — Nordhorn** [*] photo-missing-registry
 - **de-remscheid — Remscheid** [*] photo-missing-registry
 - **de-storkow-mark — Storkow (Mark)** [*] photo-missing-registry
-- **de-varel — Varel** [*] photo-missing-registry
 - **de-warendorf — Warendorf** [*] photo-missing-registry
-- **de-westerstede — Westerstede** [*] photo-missing-registry
-- **de-wildeshausen — Wildeshausen** [*] photo-missing-registry
 - **de-witten — Witten** [*] photo-missing-registry
-- **de-wittingen — Wittingen** [*] photo-missing-registry
 - **de-wittmund — Wittmund** [*] photo-missing-registry
 - **de-witzenhausen — Witzenhausen** [*] photo-missing-registry
 - **de-elmshorn — Elmshorn** [*] photo-missing-registry
