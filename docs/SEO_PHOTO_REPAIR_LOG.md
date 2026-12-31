@@ -57,3 +57,25 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - Validate #53044187295 on ba47a6eb completed PASS. Its production deploy step succeeded; Cloudflare deployment f4a94350 for ba47a6eb is SUCCESS and has both aliases https://europe-explorer.org and https://www.europe-explorer.org.
 - Bot refresh commit 73cf58ab subsequently refreshed the same audit report; it did not alter the photo repair set.
 - Batch 1 closed. Batch 2 is based on the fresh audit, excludes all previously rejected targets and duplicate-photo findings.
+
+
+
+## Germany batch 2 — apply #53045494753, final index correction and audit
+
+- Fresh dry-run #53044811973 reviewed the next 15 German targets from the stable snapshot: 14 photo candidates found, Moormerland left uncertain because the Commons results clustered around Neermoor church and the best-candidate margin was too small.
+- The six initial candidate metadata records with HTTP license URLs were accepted by the repair script but rejected by the strict reusable-photo index generator. The source metadata was corrected to HTTPS and the generated index synchronized; no validation rule was weakened.
+- Applied destinations: Gotha, Hagen, Hamm, Hannover, Herne, Hildesheim, Holzminden, Horb am Neckar, Ingolstadt, Iserlohn, Jever, Kerpen, Krefeld and Lübbenau/Spreewald.
+- Left unchanged: Moormerland. Previously rejected batch 1 candidates and the Korbach duplicate remained untouched.
+- Apply source commit: `450ef0a5ee81a5937bab5d296ed287527bbcc66a`; final HTTPS/index correction commit: `897b51f31e18c3b9633fcad1f2ce941c9d2039c5`.
+- Fresh audit after index correction: photo-missing-registry 59 → 45; German photo-missing 37 → 23. Both duplicate-photo findings remain unchanged.
+- Validate #53046424562 completed SUCCESS. Cloudflare deployment for the audit refresh commit `be9895ff7ca81c1b84882ea2d2d4a2c08351864e` completed SUCCESS with both canonical aliases.
+
+## Germany batch 3 — apply #53048061934 and final validation
+
+- Fresh dry-run #53047099232 used the refreshed German audit snapshot (23 photo-missing, 1 German duplicate) and reviewed 15 targets: 13 candidates found, 2 uncertain by score margin.
+- Applied only six manually approved destinations: Neckarsulm, Nordhorn, Varel, Westerstede, Wildeshausen and Wittingen.
+- Left unchanged / rejected: Nienburg/Weser and Warendorf (best-candidate margin too small); Nordhausen (creator metadata only assumed); Remscheid (Commons file license does not match the reported allowed CC BY-SA license); Storkow (creator field falls back to filename); Witten (river-name sign photo, not a town view); Wittmund (generic unnamed-road image); Witzenhausen (candy vending machine); Elmshorn (generic Panoramio candidate without a clear destination landmark).
+- The first apply attempt exposed a pre-existing `PHOTO=null` placeholder in Wittingen; that source was corrected to one valid PHOTO object before retry. The successful apply report confirms `targets: 15`, `found: 6`, `uncertain: 9`, `applied: 6`.
+- Apply commit: `9e75010405dc08e39dcce71382afc44980c5d704`. Two approved Commons license URLs initially used HTTP; both were normalized to HTTPS and the index synchronized in commit `60e69648516ffffd1475424166e081ef78d2d935`. The strict photo-index checker remained unchanged.
+- Final fresh audit #53048347460: photo-missing-registry 45 → 39; German photo-missing 23 → 17. The two duplicate-photo findings remain unchanged (including Korbach).
+- Validate #53048347441 completed SUCCESS. Cloudflare deployment for the latest audit refresh commit `93118404d327cdc0e4555e7d3c0c3d39159d2091` completed SUCCESS with both canonical aliases.
