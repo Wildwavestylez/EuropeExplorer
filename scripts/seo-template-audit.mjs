@@ -65,8 +65,12 @@ for(const d of active)for(const lang of LANGS){
   if(!/aria-current\s*=\s*["']page["']/i.test(row))add(d,lang,'breadcrumb-current-item','current destination must use aria-current="page"');
   if((row.match(/aria-current\s*=\s*["']page["']/gi)||[]).length!==1)add(d,lang,'breadcrumb-current-count','expected exactly one aria-current="page"');
   if(/(?:Europe|Europa|Evropa)\s*[›»/]/i.test(row))add(d,lang,'breadcrumb-europe-first','breadcrumb must start with country, not Europe');
-  // Read the actual shared/page CSS rules, not a special injected style ID.
-  const cssRules=[...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map(m=>({selector:m[1].trim(),declarations:m[2]}));
+  // Validate the active shared Plzen override after the original page styles;
+  // the middleware CSS is injected last and uses !important to neutralize legacy rules.
+  const standardStyle=(html.match(/<style\\s+id=[\"']ee-plzen-breadcrumb-standard[\"'][^>]*>([\\s\\S]*?)<\\/style>/i)||[])[1]||'';
+  if(!standardStyle)add(d,lang,'breadcrumb-standard-css-missing','shared Plzen breadcrumb override is absent from rendered HTML');
+  const effectiveBreadcrumbCss=standardStyle||css;
+  const cssRules=[...effectiveBreadcrumbCss.matchAll(/([^{}]+)\\{([^{}]*)\\}/g)].map(m=>({selector:m[1].trim(),declarations:m[2]}));
   const declarations=selector=>cssRules.filter(r=>selector.test(r.selector)).map(r=>r.declarations).join(';');
   const crumbCss=declarations(/(?:^|,)\s*(?:\.crumb|\.crumb\s*>\s*nav\.eyebrow)(?:\s|$|,|>)/i);
   const eyebrowCss=declarations(/\.eyebrow(?:\b|[.:#\s])/i);
