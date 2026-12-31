@@ -384,8 +384,3 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 ## Audit limitations
 
 This static audit parses source locale objects and the checked-in static SEO cache. It flags photo URL presence and reuse, but does not perform live HTTP image checks or subjective image-content relevance classification. Visible breadcrumb markup is heuristically detected; page source/template confirmation remains a separate review. Sitemap route parity is compared by CI sitemap checker, not by this report.
-
-
-## Final render verification request (2026-12-31)
-
-A documentation-only commit was made to trigger a fresh Validate workflow on current main. Required acceptance checks after the workflow completes: Validate PASS, Cloudflare production deploy SUCCESS, and inspect the resulting build artifact for Plzeň (cs/de/en), Aichach, Hallstatt, representative pages from additional countries, and mobile viewport behavior where artifact/browser tooling permits. Do not treat source-only inspection as proof of deployed rendering. Keep the existing SEO checkers strict; no design changes beyond documentation.
