@@ -111,31 +111,31 @@ function metadataIndex(records) {
 // Explicit reviewed overrides from dry-run #8. Keys are exact candidate labels (SEO numbers
 // included where same-name entries need distinct targets); values are registry IDs.
 const explicitOverrides = new Map([
-  ["Baden (Aargau)", "ch-baden-aargau"],
-  ["[SEO 1119] Tegernsee", "de-tegernsee"],
-  ["[SEO 1125] Tegernsee – alpské jezero", "de-tegernsee-lake"],
-  ["[SEO 1180] Wendelstein", "de-wendelstein"],
+  ["SEO:737", "ch-baden-aargau"],
+  ["SEO:1119", "de-tegernsee"],
+  ["SEO:1125", "de-tegernsee-lake"],
+  ["SEO:1180", "de-wendelstein"],
   ["Roháče a Roháčske plesá", "sk-rohace-rohacske-plesa"],
   ["Vigľašský zámok", "sk-viglassky-zamok"],
   ["Kláštor Bzovík", "sk-klastor-bzovik"],
   ["Drevený kostol v Hervartove", "sk-dreveny-kostol-hervartov"],
-  ["Dřevěný chrám sv. Mikuláše v Ruskej Bystrej", "sk-dreveny-chram-ruska-bystra"],
+  ["Dřevěný chrám sv. Mikuláše v Ruskej Bystrej", "sk-dreveny-chram-ruska-bystra"],\n  ["SEO:542", "cz-schwarzenbersky-plavebni-kanal"],
   ["Semmeringská železnice", "at-semmeringbahn-unesco"],
-  ["[SEO 589] Schloss Mirabell a Mirabellgarten", "at-mirabell"],
-  ["[SEO 616] Krimmler Wasserfälle a Krimmler Achental", "at-krimmler-wasserfaelle"],
-  ["[SEO 632] Pitztal a Pitztaler Gletscher", "at-pitztal-pitztaler-gletscher"],
-  ["[SEO 901] Lac de Neuchâtel a vinařská krajina", "ch-lac-neuchatel-vineyards"],
-  ["[SEO 965] Schöllenenschlucht a Teufelsbrücke", "ch-schoellenenschlucht-teufelsbruecke"],
-  ["[SEO 966] Gotthardpass a Tremola", "ch-gotthardpass-tremola"],
-  ["[SEO 1144] Marienplatz a Neues Rathaus", "de-marienplatz-neues-rathaus"],
-  ["[SEO 1430] Stiftsbasilika und Kloster Waldsassen", "de-waldsassen"]
+  ["SEO:589", "at-mirabell"],
+  ["SEO:616", "at-krimmler-wasserfaelle"],
+  ["SEO:632", "at-pitztal-pitztaler-gletscher"],
+  ["SEO:901", "ch-lac-neuchatel-vineyards"],
+  ["SEO:965", "ch-schoellenenschlucht-teufelsbruecke"],
+  ["SEO:966", "ch-gotthardpass-tremola"],
+  ["SEO:1144", "de-marienplatz-neues-rathaus"],
+  ["SEO:1430", "de-waldsassen"]
 ]);
 const explicitNoPage = new Set([
   "Drevený kostol Všetkých svätých",
   "Sankt Margareten in Burgenland",
   "Loreto",
   "Mickenkogel a Hinteralm",
-  "Aschau im Chiemgau"
+  "SEO:1174"
 ]);
 
 function classify(item, records, nameIndex, aliasIndex, slugIndex, titleIndex, seq, country) {
@@ -224,13 +224,13 @@ for(const r of records){
 const titleIndex=sourceTitleIndex(records);
 const results=unique.map(item=>{
   const mapped=classify(item,records,nameIndex,aliasIndex,slugIndex,titleIndex,seq,item.country);
-  const override=explicitOverrides.get(item.value);
+  const override=explicitOverrides.get(explicitSeoNumber(item.value)!==null?`SEO:${explicitSeoNumber(item.value)}`:candidateCore(item.value));
   if(override){
     const record=records.find(r=>r.id===override);
     if(!record)throw new Error(`Explicit override target missing from registry: ${item.value} → ${override}`);
     return {candidate:item.value,section:item.section,country_filter:item.country,category:"explicit-override",record,evidence:[`reviewed dry-run #8 explicit override → registry ID ${override}`],candidates:[]};
   }
-  if(explicitNoPage.has(candidateCore(item.value)))
+  if(explicitNoPage.has(candidateCore(item.value)) || explicitNoPage.has(`SEO:${explicitSeoNumber(item.value)}`))
     return {candidate:item.value,section:item.section,country_filter:item.country,category:"no-page",record:null,evidence:["reviewed dry-run #8 explicit no-page"],candidates:[]};
   return {candidate:item.value,section:item.section,country_filter:item.country,...mapped};
 });
