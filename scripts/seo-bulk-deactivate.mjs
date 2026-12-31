@@ -142,6 +142,38 @@ function classify(item, records, nameIndex, aliasIndex, slugIndex, titleIndex, s
 }
 
 
+
+// Diagnostic pass for unresolved candidates: search registry metadata and source-page
+// filenames by controlled accent-insensitive keyword tokens. This is report-only.
+const diagnosticTokens = [
+ ["Mirabell",["mirabell"]],["Krimmler",["krimml"]],["Pitztal",["pitztal"]],
+ ["Neuchâtel",["neuchatel"]],["Schöllenen/Teufelsbrücke",["schollenen","teufelsbrucke"]],
+ ["Gotthard/Tremola",["gotthard","tremola"]],["Marienplatz",["marienplatz"]],
+ ["Aschau",["aschau"]],["Waldsassen",["waldsassen"]],
+ ["Schwarzenberg canal",["schwarzenberg"]],["Roháče",["rohac"]],
+ ["Vigľaš",["viglas"]],["Bzovík",["bzovik"]],["Hervartov",["hervartov"]],
+ ["Ruská Bystrá",["ruska-bystra","ruskabystra"]],["Sankt Margareten",["margareten"]],
+ ["Loreto",["loreto"]],["Semmering",["semmering"]],["Mickenkogel",["mickenkogel"]],
+ ["Drevený kostol Všetkých svätých",["dreveny-kostol","vsetkych-svatych"]]
+];
+function candidateTokens(value) {
+  const n=normalize(value).replace(/\s+/g,"-");
+  return n.split("-").filter(t=>t.length>=4);
+}
+function diagnosticFor(item, records) {
+  const tokens=diagnosticTokens.find(([label])=>normalize(item.value).includes(normalize(label)))?.[1]||candidateTokens(candidateCore(item.value));
+  const hasToken=(value)=>tokens.some(t=>normalize(value).replace(/\s+/g,"-").includes(normalize(t)));
+  const registryHits=records.filter(r=>[r.id,r.name,r.route,r.source_file,...Object.values(r.localized_names||{}),...(r.aliases||[])].some(hasToken))
+    .filter(r=>!item.country_filter||r.country_code===item.country_filter)
+    .map(r=>({id:r.id,name:r.name,country:r.country_code,type:r.type,source:r.source_file,route:r.route,matched_tokens:tokens.filter(t=>[r.id,r.name,r.route,r.source_file,...Object.values(r.localized_names||{}),...(r.aliases||[])].some(v=>normalize(v).replace(/\s+/g,"-").includes(normalize(t))))}));
+  const files=[];
+  scanFiles(path.join(ROOT,"seo-pages/places"),file=>{
+    const rel=path.relative(ROOT,file), normalized=normalize(rel).replace(/\s+/g,"-");
+    if(tokens.some(t=>normalized.includes(normalize(t))))files.push(rel);
+  });
+  return {tokens_searched:tokens,registry_hits:registryHits,source_filename_hits:files};
+}
+
 const candidateText=fs.readFileSync(path.join(ROOT,CANDIDATES),"utf8");
 const registry=readJson(path.join(ROOT,REGISTRY)),records=registry.destinations||[];
 const sequenceText=fs.existsSync(path.join(ROOT,SEQUENCE))?fs.readFileSync(path.join(ROOT,SEQUENCE),"utf8"):"";
@@ -163,10 +195,10 @@ const titleIndex=sourceTitleIndex(records);
 const results=unique.map(item=>({candidate:item.value,section:item.section,country_filter:item.country,...classify(item,records,nameIndex,aliasIndex,slugIndex,titleIndex,seq,item.country)}));
 const categories=["exact","alias","slug","source-title","sequence-number","country-prefix","unmatched","ambiguous"];
 const counts=Object.fromEntries(categories.map(k=>[k,results.filter(x=>x.category===k).length]));
-const unresolved=results.filter(x=>["unmatched","ambiguous"].includes(x.category));
+const unresolved=results.filter(x=>["unmatched","ambiguous"].includes(x.category)).map(x=>({...x,diagnostics:x.category==="unmatched"?diagnosticFor(x,records):undefined,ambiguous_details:x.category==="ambiguous"?x.candidates.map(c=>{const r=records.find(z=>z.id===c.id);return r?{id:r.id,name:r.name,type:r.type,country:r.country_code,source:r.source_file,route:r.route}:c;}):undefined}));
 const report={generatedAt:new Date().toISOString(),source:{candidates:CANDIDATES,registry:REGISTRY,sequence:SEQUENCE,source_pages:"seo-pages/places"},totals:{entries:entries.length,unique:unique.length,duplicateEntries:entries.length-unique.length,registryRecords:records.length},counts,mapped:results.filter(x=>x.record).map(x=>({candidate:x.candidate,category:x.category,id:x.record.id,name:x.record.name,country_code:x.record.country_code,record_status:x.record.record_status,evidence:x.evidence})),unresolved,safety:"DRY RUN ONLY. No registry status or generated files changed. No apply mode exists in this script."};
 fs.mkdirSync(path.join(ROOT,OUTPUT_DIR),{recursive:true});
 fs.writeFileSync(path.join(ROOT,OUTPUT_JSON),JSON.stringify(report,null,2)+"\\n");
-const log=["SEO bulk deactivation candidate mapping — DRY RUN ONLY",`Entries: ${entries.length}; unique: ${unique.length}; duplicate entries: ${entries.length-unique.length}`,...categories.map(k=>`${k}: ${counts[k]}`),"","UNMATCHED:",...unresolved.filter(x=>x.category==="unmatched").map(x=>"- "+x.candidate+" ["+(x.country_filter||"country not specified")+"; "+(x.section||"section n/a")+"]"),"","AMBIGUOUS:",...unresolved.filter(x=>x.category==="ambiguous").map(x=>"- "+x.candidate+" => "+x.candidates.map(c=>c.id+" ("+c.name+", "+c.country_code+")").join("; ")),"","No deactivation performed."].join("\\n");
+const log=["SEO bulk deactivation candidate mapping — DRY RUN ONLY",`Entries: ${entries.length}; unique: ${unique.length}; duplicate entries: ${entries.length-unique.length}`,...categories.map(k=>`${k}: ${counts[k]}`),"","UNMATCHED:",...unresolved.filter(x=>x.category==="unmatched").map(x=>"- "+x.candidate+" ["+(x.country_filter||"country not specified")+"; "+(x.section||"section n/a")+"]"),"","AMBIGUOUS:",...unresolved.filter(x=>x.category==="ambiguous").map(x=>"- "+x.candidate+" => "+JSON.stringify(x.ambiguous_details)),"","UNMATCHED DIAGNOSTICS:",...unresolved.filter(x=>x.category==="unmatched").map(x=>"- "+x.candidate+" ["+(x.country_filter||"country not specified")+"; "+(x.section||"section n/a")+"] tokens="+x.diagnostics.tokens_searched+" registry="+JSON.stringify(x.diagnostics.registry_hits)+" source_files="+JSON.stringify(x.diagnostics.source_filename_hits)),"","No deactivation performed."].join("\\n");
 fs.writeFileSync(path.join(ROOT,OUTPUT_LOG),log+"\\n");
 console.log(log);console.log("JSON artifact: "+OUTPUT_JSON);console.log("Log artifact: "+OUTPUT_LOG);
