@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
-  "batch": "Italy missing-photo repair — remaining 15 targets",
-  "countryCode": "IT",
-  "batchSize": 15,
+  "mode": "dry-run",
+  "batch": "Slovakia remaining 7 photo-missing targets",
+  "countryCode": "SK",
+  "batchSize": 7,
   "batchOffset": 0,
-  "expectedMissing": 39,
+  "expectedMissing": 37,
   "expectedDuplicatePhotos": 2,
-  "applyAfterReview": true,
+  "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Manual review of dry-run #53050378242: approve only Montevarchi (File:Panoramamontevarchi.jpg; city panorama explicitly described as Montevarchi, author Elio Rossi, CC BY-SA 3.0, 3072x2304) and Toscana regional hub (File:Moonfeld_toscana.jpg; field of poppies in Toscana, author Jürgen Kofler, CC BY-SA 3.0, 1600x1200). Normalize both Commons license URLs to HTTPS before apply/index sync. Keep the other 13 unchanged: Giugliano/Firenze/Sarre/Pordenone/Forlì are rejected non-destination subjects; Giulianova, Imperia, Porto Sant'Elpidio, Friuli-Venezia Giulia, Codroipo, Fara in Sabina and Campania have insufficient candidate-score margin; Venafro's candidate is CC BY 2.0, outside the allowlist. No duplicate-photo findings may be touched.",
+  "runNote": "Dry-run only against the latest refreshed audit after Italy batch. Review the exact seven remaining Slovak targets. Preserve all prior manual rejections; apply only exact destination matches with explicit creator, allowed Wikimedia license and minimum 1200x700 dimensions after manual review. Do not touch Kufstein/Korbach duplicate-photo findings.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -41,65 +41,33 @@
   ],
   "targetSnapshot": [
     {
-      "id": "it-giulianova",
+      "id": "sk-stara-lubovna",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-giugliano-in-campania",
+      "id": "sk-stropkov",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-imperia",
+      "id": "sk-svidnik",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-porto-sant-elpidio",
+      "id": "sk-bojnice",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-venafro",
+      "id": "sk-myjava",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-firenze",
+      "id": "sk-partizanske",
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-montevarchi",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-sarre",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-friuli-venezia-giulia",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-codroipo",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-pordenone",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-forli",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-toscana",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-fara-in-sabina",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-campania",
+      "id": "sk-prievidza",
       "type": "photo-missing-registry"
     }
   ],
-  "previousDryRunWorkflowRun": 53050378242
+  "previousDryRunWorkflowRun": null
 }
