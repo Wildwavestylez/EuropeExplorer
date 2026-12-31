@@ -33,30 +33,42 @@ function repairBreadcrumbJsonLd(html){
 
 function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));}
 function applySEOIdentityAndBreadcrumbs(html,lang,destination){
- const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
- const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+ const h1=html.match(/<h1\\b[^>]*>([\\s\\S]*?)<\\/h1>/i);
+ const title=html.match(/<title[^>]*>([\\s\\S]*?)<\\/title>/i);
  const cleanH1=destination.localized_names?.[lang]||destination.name;
- if(h1){const opening=h1[0].match(/^<h1\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
- if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
+ if(h1){const opening=h1[0].match(/^<h1\\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
+ if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
  const localized=destination.localized_names?.[lang]||destination.name;
  const region=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
- const countryLabels={cs:"Evropa",de:"Europa",en:"Europe",es:"Europa",fr:"Europe",it:"Europa",nl:"Europa"};
- const crumb='<nav class="ee-breadcrumbs" aria-label="Breadcrumb"><a href="/'+lang+'/">'+countryLabels[lang]+'</a> '+(region?'<span aria-hidden="true">›</span> <a href="/'+lang+escapeHtml(region.route)+'">'+escapeHtml(region.localized_names?.[lang]||region.name)+'</a> ':'')+'<span aria-hidden="true">›</span> <span aria-current="page">'+escapeHtml(localized)+'</span></nav>';
- const css='<style>.ee-breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px clamp(22px,5.5vw,90px);font:11px system-ui,sans-serif;color:#9aabb7;background:#101c2b}.ee-breadcrumbs a{color:#e5a45f;text-decoration:none}.ee-breadcrumbs a:hover{text-decoration:underline}</style>';
- // Plzeň standard: exactly one visible upper breadcrumb immediately before H1.
- // Remove only breadcrumb-like source markup above H1; retain any lower breadcrumb trails.
- const h1Index=html.search(/<h1\b/i);
+ const countryLabels={
+  cs:{CZ:"Česko",IT:"Itálie",DE:"Německo",AT:"Rakousko",HR:"Chorvatsko",SI:"Slovinsko",SK:"Slovensko",CH:"Švýcarsko",LI:"Lichtenštejnsko",FR:"Francie",NL:"Nizozemsko",BE:"Belgie",ES:"Španělsko",PT:"Portugalsko",GB:"Spojené království",VA:"Vatikán",SM:"San Marino",MT:"Malta"},
+  de:{CZ:"Tschechien",IT:"Italien",DE:"Deutschland",AT:"Österreich",HR:"Kroatien",SI:"Slowenien",SK:"Slowakei",CH:"Schweiz",LI:"Liechtenstein",FR:"Frankreich",NL:"Niederlande",BE:"Belgien",ES:"Spanien",PT:"Portugal",GB:"Vereinigtes Königreich",VA:"Vatikan",SM:"San Marino",MT:"Malta"},
+  en:{CZ:"Czechia",IT:"Italy",DE:"Germany",AT:"Austria",HR:"Croatia",SI:"Slovenia",SK:"Slovakia",CH:"Switzerland",LI:"Liechtenstein",FR:"France",NL:"Netherlands",BE:"Belgium",ES:"Spain",PT:"Portugal",GB:"United Kingdom",VA:"Vatican City",SM:"San Marino",MT:"Malta"},
+  es:{CZ:"Chequia",IT:"Italia",DE:"Alemania",AT:"Austria",HR:"Croacia",SI:"Eslovenia",SK:"Eslovaquia",CH:"Suiza",LI:"Liechtenstein",FR:"Francia",NL:"Países Bajos",BE:"Bélgica",ES:"España",PT:"Portugal",GB:"Reino Unido",VA:"Ciudad del Vaticano",SM:"San Marino",MT:"Malta"},
+  fr:{CZ:"Tchéquie",IT:"Italie",DE:"Allemagne",AT:"Autriche",HR:"Croatie",SI:"Slovénie",SK:"Slovaquie",CH:"Suisse",LI:"Liechtenstein",FR:"France",NL:"Pays-Bas",BE:"Belgique",ES:"Espagne",PT:"Portugal",GB:"Royaume-Uni",VA:"Cité du Vatican",SM:"Saint-Marin",MT:"Malte"},
+  it:{CZ:"Cechia",IT:"Italia",DE:"Germania",AT:"Austria",HR:"Croazia",SI:"Slovenia",SK:"Slovacchia",CH:"Svizzera",LI:"Liechtenstein",FR:"Francia",NL:"Paesi Bassi",BE:"Belgio",ES:"Spagna",PT:"Portogallo",GB:"Regno Unito",VA:"Città del Vaticano",SM:"San Marino",MT:"Malta"},
+  nl:{CZ:"Tsjechië",IT:"Italië",DE:"Duitsland",AT:"Oostenrijk",HR:"Kroatië",SI:"Slovenië",SK:"Slowakije",CH:"Zwitserland",LI:"Liechtenstein",FR:"Frankrijk",NL:"Nederland",BE:"België",ES:"Spanje",PT:"Portugal",GB:"Verenigd Koninkrijk",VA:"Vaticaanstad",SM:"San Marino",MT:"Malta"}
+ };
+ const countryRoutes={CZ:"czechia",IT:"italy",DE:"germany",AT:"austria",HR:"croatia",SI:"slovenia",SK:"slovakia",CH:"switzerland",LI:"liechtenstein",SM:"san-marino"};
+ const code=String(destination.country_code||destination.id?.split("-")[0]||"").toUpperCase();
+ const countryName=countryLabels[lang]?.[code]||destination.country_name||destination.country_code||"";
+ const countryRoute=countryRoutes[code];
+ const country=countryName?(countryRoute?'<a href="/'+lang+'/places/'+countryRoute+'">'+escapeHtml(countryName)+'</a>':'<span>'+escapeHtml(countryName)+'</span>'):"";
+ const regionName=region?.localized_names?.[lang]||region?.name||"";
+ const parts=[country];
+ if(regionName)parts.push('<a href="/'+lang+escapeHtml(region.route)+'">'+escapeHtml(regionName)+'</a>');
+ parts.push('<span aria-current="page">'+escapeHtml(localized)+'</span>');
+ const crumb='<div class="crumb"><nav class="eyebrow" aria-label="Breadcrumb">'+parts.join('<span aria-hidden="true">›</span>')+'</nav></div>';
+ // Approved Plzeň breadcrumb: use existing .crumb/.eyebrow styling, no injected CSS band.
+ const h1Index=html.search(/<h1\\b/i);
  if(h1Index>=0){
   const before=html.slice(0,h1Index),after=html.slice(h1Index);
-  const cleaned=before.replace(/<nav\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\s\S]*?<\/nav>/gi,'')
-   .replace(/<(?:div|p|section)\b[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?<\/(?:div|p|section)>/gi,'')
-   .replace(/<(?:div|p)\b[^>]*>\s*(?:Europe|Europa|Evropa)\s*›[^<]*<\/(?:div|p)>/gi,'');
-  html=cleaned+css+crumb+after;
- }else{
-  html=html.replace(/<main\b[^>]*>/i,m=>m+css+crumb);
- }
- // Dormant Stay22 CTA remains the reserved slot between "Did you know?" and Nearest 8.
- html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
+  const cleaned=before.replace(/<nav\\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\\s\\S]*?<\\/nav>/gi,'')
+   .replace(/<(?:div|p|section)\\b[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\\s\\S]*?<\\/(?:div|p|section)>/gi,'')
+   .replace(/<(?:div|p)\\b[^>]*>\\s*(?:Europe|Europa|Evropa)\\s*›[^<]*<\\/(?:div|p)>/gi,'');
+  html=cleaned+crumb+after;
+ }else html=html.replace(/<main\\b[^>]*>/i,m=>m+crumb);
+ html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
 }
 function stripLegacyPlaceCardGrids(html){
