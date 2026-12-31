@@ -4,7 +4,7 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T10:47:20.937Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T10:48:47.994Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
@@ -12,7 +12,6 @@ Generated: 2026-12-31T10:47:20.937Z | Registry active published/source_implement
 |---|---:|
 | photo-missing-registry | 199 |
 | duplicate-intro | 110 |
-| nearest8-missing | 7 |
 | duplicate-photo | 5 |
 
 ## Findings by country / area
@@ -21,7 +20,7 @@ Generated: 2026-12-31T10:47:20.937Z | Registry active published/source_implement
 |---|---:|
 | AT/— | 1 |
 | CH/— | 5 |
-| CZ/cz-prague | 9 |
+| CZ/cz-prague | 2 |
 | DE/de-bayreuth | 1 |
 | DE/de-coburg | 1 |
 | DE/de-dachau | 1 |
@@ -77,13 +76,6 @@ Generated: 2026-12-31T10:47:20.937Z | Registry active published/source_implement
 
 ### CZ/cz-prague
 
-- **cz-prague-castle — Pražský hrad** [cs] nearest8-missing
-- **cz-prague-castle — Pražský hrad** [de] nearest8-missing
-- **cz-prague-castle — Pražský hrad** [en] nearest8-missing
-- **cz-prague-castle — Pražský hrad** [es] nearest8-missing
-- **cz-prague-castle — Pražský hrad** [fr] nearest8-missing
-- **cz-prague-castle — Pražský hrad** [it] nearest8-missing
-- **cz-prague-castle — Pražský hrad** [nl] nearest8-missing
 - **cz-prague-national-theatre — Národní divadlo** [*] photo-missing-registry
 - **cz-prague-powder-gate — Prašná brána** [*] photo-missing-registry
 
