@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
-  "batch": "Germany missing-photo repair — first stable audit slice; duplicates excluded",
+  "mode": "dry-run",
+  "batch": "Germany missing-photo repair — batch 2; next 15 unreviewed stable audit targets",
   "countryCode": "DE",
   "batchSize": 15,
   "batchOffset": 0,
-  "expectedMissing": 45,
+  "expectedMissing": 37,
   "expectedDuplicatePhotos": 2,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Apply only 8 manually approved candidates from dry-run #53042739456. Seven candidates remain unchanged and are documented in SEO_PHOTO_REPAIR_LOG.md. Audit currently contains 67 photo-missing findings: Germany 45, Italy 15, Slovakia 7; summary total is consistent. No duplicate-photo targets included.",
+  "runNote": "Dry-run only: fresh audit after batch 1 confirms 37 German photo-missing findings (59 total across all countries). Select the next 15 unreviewed German photo-missing IDs from the current audit, excluding all reviewedRejectIds and duplicate-photo findings. Do not apply until candidate report is manually reviewed.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -34,59 +34,11 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-frankfurt-altstadt",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "de-maintal",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-bergen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-geestland",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-alfeld-leine",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "de-bad-belzig",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bielefeld",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bitterfeld-wolfen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bleicherode",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bochum",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-celle",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-chemnitz",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-cloppenburg",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-garbsen",
       "type": "photo-missing-registry"
     },
     {
@@ -135,78 +87,6 @@
     },
     {
       "id": "de-kerpen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-krefeld",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-luebbenau-spreewald",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-moormerland",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-neckarsulm",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-nienburg-weser",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-nordhausen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-nordhorn",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-remscheid",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-storkow-mark",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-varel",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-warendorf",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-westerstede",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-wildeshausen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-witten",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-wittingen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-wittmund",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-witzenhausen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-elmshorn",
       "type": "photo-missing-registry"
     }
   ],
