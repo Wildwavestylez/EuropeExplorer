@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:14:17.455Z",
+  "generatedAt": "2026-12-31T22:51:22.584Z",
   "mode": "apply",
   "scope": "Italy photo audit in bounded 15-target slices; current audit-derived target scope",
   "criteria": {
@@ -31,19 +31,27 @@
     ]
   },
   "auditCounts": {
-    "missing": 22,
+    "missing": 15,
     "duplicatePhoto": 0,
     "mismatch": false
   },
   "batch": {
     "offset": 0,
     "size": 15,
-    "total": 14,
+    "total": 15,
     "hasNext": false
   },
   "targetSnapshot": [
     {
       "id": "it-giulianova",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-giugliano-in-campania",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-imperia",
       "type": "photo-missing-registry"
     },
     {
@@ -55,11 +63,7 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-empoli",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-arezzo",
+      "id": "it-firenze",
       "type": "photo-missing-registry"
     },
     {
@@ -67,23 +71,7 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-grosseto",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-follonica",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-livorno",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-piombino",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-lucca",
+      "id": "it-sarre",
       "type": "photo-missing-registry"
     },
     {
@@ -95,15 +83,31 @@
       "type": "photo-missing-registry"
     },
     {
+      "id": "it-pordenone",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-forli",
+      "type": "photo-missing-registry"
+    },
+    {
       "id": "it-toscana",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-fara-in-sabina",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-campania",
       "type": "photo-missing-registry"
     }
   ],
   "summary": {
-    "targets": 14,
-    "found": 9,
-    "uncertain": 5,
-    "applied": 9
+    "targets": 15,
+    "found": 2,
+    "uncertain": 13,
+    "applied": 2
   },
   "items": [
     {
@@ -143,6 +147,63 @@
         "File:Giulianova - Antico lavatoio pubblico 08.jpg",
         "File:Giulianova - Antico lavatoio pubblico 06.jpg",
         "File:Giulianova - Antico lavatoio pubblico 09.jpg"
+      ]
+    },
+    {
+      "id": "it-giugliano-in-campania",
+      "name": "Giugliano in Campania",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-campania",
+      "sourceFile": "seo-pages/places/italy/giugliano-in-campania.js",
+      "coordinates": {
+        "lat": 40.9285,
+        "lon": 14.202
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "manual-review-rejected-non-destination-subject",
+      "details": null
+    },
+    {
+      "id": "it-imperia",
+      "name": "Imperia",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-liguria",
+      "sourceFile": "seo-pages/places/italy/imperia.js",
+      "coordinates": {
+        "lat": 43.887,
+        "lon": 8.03
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Tramonto Imperia-Oneglia.jpg",
+        "File:Antirrhinum Oneglia.JPG",
+        "File:Imperia (Ligurien) mit Porto Maurizio und Oneglia rechts.jpg",
+        "File:Porto Maurizio Imperia, Ligurien.jpg",
+        "File:Imperia (Ligurien) mit Porto Maurizio und Oneglia rechts Panorama.jpg",
+        "File:Ficus microcarpa Oneglia.jpg",
+        "File:Paolo Monti - Serie fotografica - BEIC 6364187.jpg",
+        "File:Via della Repubblica - panoramio.jpg",
+        "File:Via Silvio Bonfante - panoramio.jpg",
+        "File:IMPERIA PORTO MAURIZIO 25.09.2009. - panoramio.jpg",
+        "File:18100 Imperia, Province of Imperia, Italy - panoramio.jpg",
+        "File:18100 Imperia, Province of Imperia, Italy - panoramio (1).jpg",
+        "File:Oneglia - panoramio.jpg",
+        "File:18100 Imperia, Province of Imperia, Italy - panoramio (6).jpg",
+        "File:Stazione di Imperia Porto Maurizio.jpg",
+        "File:Wv Imperia banner.jpg",
+        "File:Vele d'Epoca di Imperia - 2004 (1).jpg",
+        "File:Ex staz. FS Imperia Oneglia.jpg",
+        "File:Imperia 2.jpg",
+        "File:Imperia linea ex FS.jpg"
       ]
     },
     {
@@ -208,58 +269,22 @@
       ]
     },
     {
-      "id": "it-empoli",
-      "name": "Empoli",
+      "id": "it-firenze",
+      "name": "Firenze",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "it-toscana",
-      "sourceFile": "seo-pages/places/italy/empoli.js",
+      "sourceFile": "seo-pages/places/italy/firenze.js",
       "coordinates": {
-        "lat": 43.7176,
-        "lon": 10.9477
+        "lat": 43.7696,
+        "lon": 11.2558
       },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Campanile_di_S._Andrea_08-07-2010_014.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Campanile_di_S._Andrea_08-07-2010_014.jpg",
-        "author": "Walter Maiuri",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:Campanile di S. Andrea 08-07-2010 014.jpg",
-      "dimensions": {
-        "width": 2592,
-        "height": 1944
-      },
-      "uncertain": null,
-      "details": "Empoli"
-    },
-    {
-      "id": "it-arezzo",
-      "name": "Arezzo",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "it-toscana",
-      "sourceFile": "seo-pages/places/italy/arezzo.js",
-      "coordinates": {
-        "lat": 43.4633,
-        "lon": 11.8796
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Piazza_Grande%2C_Arezzo.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Piazza_Grande,_Arezzo.JPG",
-        "author": "Andrewrabbott",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:Piazza Grande, Arezzo.JPG",
-      "dimensions": {
-        "width": 3264,
-        "height": 2448
-      },
-      "uncertain": null,
-      "details": "Arezzo"
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "manual-review-rejected-non-destination-subject",
+      "details": null
     },
     {
       "id": "it-montevarchi",
@@ -289,139 +314,22 @@
       "details": "Montevarchi"
     },
     {
-      "id": "it-grosseto",
-      "name": "Grosseto",
+      "id": "it-sarre",
+      "name": "Sarre",
       "type": "photo-missing-registry",
       "duplicateOf": null,
-      "area": "it-toscana",
-      "sourceFile": "seo-pages/places/italy/grosseto.js",
+      "area": "it-valle-daosta",
+      "sourceFile": "seo-pages/places/italy/sarre.js",
       "coordinates": {
-        "lat": 42.7635,
-        "lon": 11.1124
+        "lat": 45.7409,
+        "lon": 7.2574
       },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Campanile_del_Duomo%2C_Grosseto%2C_Italy_-_panoramio.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Campanile_del_Duomo,_Grosseto,_Italy_-_panoramio.jpg",
-        "author": "trolvag",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Campanile del Duomo, Grosseto, Italy - panoramio.jpg",
-      "dimensions": {
-        "width": 4135,
-        "height": 2756
-      },
-      "uncertain": null,
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "manual-review-rejected-non-destination-subject",
       "details": null
-    },
-    {
-      "id": "it-follonica",
-      "name": "Follonica",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "it-toscana",
-      "sourceFile": "seo-pages/places/italy/follonica.js",
-      "coordinates": {
-        "lat": 42.9236,
-        "lon": 10.7603
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FollonicaSenzuno.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:FollonicaSenzuno.jpg",
-        "author": "Francesco Babboni",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
-      },
-      "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:FollonicaSenzuno.jpg",
-      "dimensions": {
-        "width": 3072,
-        "height": 2304
-      },
-      "uncertain": null,
-      "details": "Follonica"
-    },
-    {
-      "id": "it-livorno",
-      "name": "Livorno",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "it-toscana",
-      "sourceFile": "seo-pages/places/italy/livorno.js",
-      "coordinates": {
-        "lat": 43.5485,
-        "lon": 10.3106
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Livorno_dall%27aereo_1.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Livorno_dall'aereo_1.JPG",
-        "author": "Luca Aless",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:Livorno dall'aereo 1.JPG",
-      "dimensions": {
-        "width": 2112,
-        "height": 1669
-      },
-      "uncertain": null,
-      "details": "Livorno"
-    },
-    {
-      "id": "it-piombino",
-      "name": "Piombino",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "it-toscana",
-      "sourceFile": "seo-pages/places/italy/piombino.js",
-      "coordinates": {
-        "lat": 42.9256,
-        "lon": 10.5259
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Piombino_-_Campanile_della_Chiesa_della_Misercicordia_e_scorcio_delle_Mura_Leonardesche.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Piombino_-_Campanile_della_Chiesa_della_Misercicordia_e_scorcio_delle_Mura_Leonardesche.jpg",
-        "author": "Stefano Benucci",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Piombino - Campanile della Chiesa della Misercicordia e scorcio delle Mura Leonardesche.jpg",
-      "dimensions": {
-        "width": 4885,
-        "height": 3257
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "it-lucca",
-      "name": "Lucca",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "it-toscana",
-      "sourceFile": "seo-pages/places/italy/lucca.js",
-      "coordinates": {
-        "lat": 43.843,
-        "lon": 10.5079
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/V%C3%BDhled_z_v%C4%9B%C5%BEe_Guinigi.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Výhled_z_věže_Guinigi.jpg",
-        "author": "Aqalexor",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Výhled z věže Guinigi.jpg",
-      "dimensions": {
-        "width": 4608,
-        "height": 2592
-      },
-      "uncertain": null,
-      "details": "Lucca"
     },
     {
       "id": "it-friuli-venezia-giulia",
@@ -502,6 +410,42 @@
       ]
     },
     {
+      "id": "it-pordenone",
+      "name": "Pordenone",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/pordenone.js",
+      "coordinates": {
+        "lat": 45.956,
+        "lon": 12.6605
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "manual-review-rejected-non-destination-subject",
+      "details": null
+    },
+    {
+      "id": "it-forli",
+      "name": "Forlì",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/forli.js",
+      "coordinates": {
+        "lat": 44.2227,
+        "lon": 12.0407
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "manual-review-rejected-non-destination-subject",
+      "details": null
+    },
+    {
       "id": "it-toscana",
       "name": "Toscana",
       "type": "photo-missing-registry",
@@ -527,6 +471,84 @@
       },
       "uncertain": null,
       "details": null
+    },
+    {
+      "id": "it-fara-in-sabina",
+      "name": "Fara in Sabina",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/fara-in-sabina.js",
+      "coordinates": {
+        "lat": 42.2085,
+        "lon": 12.7306
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Abbazia di Farfa (Rieti, Italy) outlook from monte Acuziano.JPG",
+        "File:Abbazia di Farfa.JPG",
+        "File:Abbazia di Farfa campanile.JPG",
+        "File:431 Fara di Sabina, Eingang des Klosters (3909844306).jpg",
+        "File:Italy 2018-04-22 (42612947962).jpg",
+        "File:Italy 2018-04-22 (41944975414).jpg",
+        "File:Italy 2018-04-22 (41944976304).jpg",
+        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (28845282588).jpg",
+        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (42670106812).jpg",
+        "File:Italy 2018-04-22 (28845280528).jpg",
+        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (28845279918).jpg",
+        "File:Toffia - view on the village 2018-04-22 (42727396631).jpg",
+        "File:Italy 2018-04-22 (40916967310).jpg",
+        "File:Italy 2018-04-22 (40916967870).jpg",
+        "File:Italy 2018-04-22 (42021023654).jpg",
+        "File:Toffia - in the streets of the village 2018-04-22 (42021022644).jpg",
+        "File:Toffia - view on the village 2018-04-22 (42697583172).jpg",
+        "File:Toffia - view on the village 2018-04-22 (40936090180).jpg",
+        "File:Toffia - view on the village 2018-04-22 (40936090910).jpg",
+        "File:Italy 2018-04-22 (28884761418).jpg"
+      ]
+    },
+    {
+      "id": "it-campania",
+      "name": "Campania",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/campania.js",
+      "coordinates": {
+        "lat": 40.7,
+        "lon": 14.8
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:On the road to Paestum (6120750806).jpg",
+        "File:ISS053-E-50131 - View of Earth.jpg",
+        "File:ISS053-E-52358 - View of Earth.jpg",
+        "File:ISS053-E-54408 - View of Earth.jpg",
+        "File:ISS041-E-109456 - View of Earth.jpg",
+        "File:ISS042-E-255728 - View of Earth.jpg",
+        "File:ISS042-E-255729 - View of Earth.jpg",
+        "File:ISS042-E-269248 - View of Earth.jpg",
+        "File:ISS042-E-269249 - View of Earth.jpg",
+        "File:ISS064-E-40708 - View of Earth.jpg",
+        "File:Blasone Ruggiero.jpg",
+        "File:Proposed Arms of Campania (1910).svg",
+        "File:Latium et Campania.png",
+        "File:Sant'Angelo-in-Formis-basilika-apsides.jpg",
+        "File:Sant'Angelo-in-Formis-basilika-portal.jpg",
+        "File:Sant'Angelo-in-Formis-roof-and-columns.jpg",
+        "File:Sant'Angelo-in-Formis-Main-fresco.jpg",
+        "File:SalernoViewFromMontestella.jpg",
+        "File:Campania in Italy.svg",
+        "File:Napoli - Negozio di prodotti tipici Campani.jpg"
+      ]
     }
   ],
   "manualReviewRejectedIds": [
@@ -542,6 +564,21 @@
     "it-porto-sant-elpidio",
     "it-venafro",
     "it-friuli-venezia-giulia",
-    "it-codroipo"
+    "it-codroipo",
+    "de-geestland",
+    "de-alfeld-leine",
+    "de-celle",
+    "de-garbsen",
+    "de-kz-gedenkstaette-dachau",
+    "de-maintal",
+    "de-bad-belzig",
+    "de-moormerland",
+    "de-nordhausen",
+    "de-remscheid",
+    "de-storkow-mark",
+    "de-witten",
+    "de-wittmund",
+    "de-witzenhausen",
+    "de-elmshorn"
   ]
 }
