@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-prelog",
+      "name": "Prelog",
+      "route": "/places/croatia/prelog",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.3339,
+        "lon": 16.6179
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prelog",
+        "de": "Prelog",
+        "en": "Prelog",
+        "es": "Prelog",
+        "fr": "Prelog",
+        "it": "Prelog",
+        "nl": "Prelog"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-varazdin",
       "name": "Varaždin",
       "route": "/places/croatia/varazdin",

@@ -1,5 +1,5 @@
 {
-  "registry_version": 1923,
+  "registry_version": 1924,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102003,6 +102003,71 @@
         "https://commons.wikimedia.org/wiki/File:Stari_grad_Zrinskih,_Čakovec_(2021).JPG"
       ],
       "editorial_notes": "Samostatná městská SEO destinace: Čakovec, správní a kulturní centrum Međimurje v severním Chorvatsku. Historické Staré město (Zrinski Old Town) je podle Visit Međimurje tradičně datováno do druhé poloviny 13. století a jeho pojmenování se spojuje s Dimitrijem Čakem; komplex byl postupně rozšiřován a opevňován. Rod Zrinských zde sídlil od roku 1546 do 1670 a zanechal výraznou stopu v dějinách i kulturní identitě města. Dnes komplex hostí Muzeum Međimurje Čakovec s archeologickými, historickými a etnografickými sbírkami a galerií; hradní park je Perivoj Zrinskih. K místní tradici patří Zrinska garda a folklorní legenda o drakovi Pozojovi pod Starým městem. Reprezentativní mapový bod: historický hradní komplex, 46.3890,16.4320, zoom 16. Hero fotografie: Stari grad Zrinskih, Čakovec (2021).JPG, Silverije, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Visit Međimurje, Croatia.hr tourist portal, Međimurje Museum guide, Wikimedia Commons."
+    },
+    {
+      "id": "hr-prelog",
+      "name": "Prelog",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/prelog",
+      "source_file": "seo-pages/places/croatia/prelog.js",
+      "coordinates": {
+        "lat": 46.3339,
+        "lon": 16.6179
+      },
+      "parent_id": "hr-central-croatia-slavonia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prelog",
+        "de": "Prelog",
+        "en": "Prelog",
+        "es": "Prelog",
+        "fr": "Prelog",
+        "it": "Prelog",
+        "nl": "Prelog"
+      },
+      "aliases": [
+        "Prelog",
+        "Grad Prelog",
+        "Perlak",
+        "Prilok",
+        "Prelog Croatia",
+        "Prelog Međimurje"
+      ],
+      "sources": [
+        "https://www.prelog.hr/o-prelogu/a2237",
+        "https://visitmedimurje.com/en/visit/prelog/",
+        "https://visitprelog.croatia.hr/",
+        "https://prelog.tzm.hr/wp-content/uploads/sites/8/2024/01/TZ-Prelog-digitalna-brosuraengleski1412_compressed.pdf",
+        "https://commons.wikimedia.org/wiki/File:Marina_Prelog.jpg"
+      ],
+      "official_sources": [
+        "https://www.prelog.hr/",
+        "https://visitprelog.croatia.hr/",
+        "https://visitmedimurje.com/en/visit/prelog/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marina_Prelog.jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Marina_Prelog.jpg",
+        "author": "Silverije",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "editorial_notes": "Samostatná městská SEO destinace: Prelog v jižní části Međimurje na Drávě a u nádrže Dubrava. První písemná zmínka 6. 12. 1264; tradiční historické obchodní sídlo spojené s přechodem přes Drávu a regionálními obchodními cestami. V centru barokní kostel sv. Jakuba, muzeum Croata Insulanus s regionálními a archeologickými sbírkami. Současný charakter tvoří také Jezero Dubrava, velká drávská nádrž přezdívaná místními „Priločko more“, Marina Prelog a sportovně-rekreační zóna s cyklistikou a vodními aktivitami. Mapový bod městského centra 46.3339,16.6179, zoom 16; global discovery scope. Hero fotografie Marina Prelog.jpg, Silverije, Wikimedia Commons, CC0 1.0. Zdroje: město Prelog, Visit Prelog, Visit Međimurje, turistická brožura TZ Prelog."
     }
   ],
   "version": 1751

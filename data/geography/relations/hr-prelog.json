@@ -1,0 +1,467 @@
+{
+  "destination_id": "hr-prelog",
+  "locales": {
+    "cs": [
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "hr-koprivnica",
+        "name": "Koprivnica",
+        "route": "/places/croatia/koprivnica",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "hr-krizevci",
+        "name": "Križevci",
+        "route": "/places/croatia/krizevci",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "hr-ivanec",
+        "name": "Ivanec",
+        "route": "/places/croatia/ivanec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "hr-bjelovar",
+        "name": "Bjelovar",
+        "route": "/places/croatia/bjelovar",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "de": [
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "hr-koprivnica",
+        "name": "Koprivnica",
+        "route": "/places/croatia/koprivnica",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "hr-krizevci",
+        "name": "Križevci",
+        "route": "/places/croatia/krizevci",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "hr-ivanec",
+        "name": "Ivanec",
+        "route": "/places/croatia/ivanec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "hr-bjelovar",
+        "name": "Bjelovar",
+        "route": "/places/croatia/bjelovar",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "en": [
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "hr-koprivnica",
+        "name": "Koprivnica",
+        "route": "/places/croatia/koprivnica",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "hr-krizevci",
+        "name": "Križevci",
+        "route": "/places/croatia/krizevci",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "hr-ivanec",
+        "name": "Ivanec",
+        "route": "/places/croatia/ivanec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "hr-bjelovar",
+        "name": "Bjelovar",
+        "route": "/places/croatia/bjelovar",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "es": [
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "hr-koprivnica",
+        "name": "Koprivnica",
+        "route": "/places/croatia/koprivnica",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "hr-krizevci",
+        "name": "Križevci",
+        "route": "/places/croatia/krizevci",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "hr-ivanec",
+        "name": "Ivanec",
+        "route": "/places/croatia/ivanec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "hr-bjelovar",
+        "name": "Bjelovar",
+        "route": "/places/croatia/bjelovar",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "fr": [
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "hr-koprivnica",
+        "name": "Koprivnica",
+        "route": "/places/croatia/koprivnica",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "hr-krizevci",
+        "name": "Križevci",
+        "route": "/places/croatia/krizevci",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "hr-ivanec",
+        "name": "Ivanec",
+        "route": "/places/croatia/ivanec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "hr-bjelovar",
+        "name": "Bjelovar",
+        "route": "/places/croatia/bjelovar",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "it": [
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "hr-koprivnica",
+        "name": "Koprivnica",
+        "route": "/places/croatia/koprivnica",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "hr-krizevci",
+        "name": "Križevci",
+        "route": "/places/croatia/krizevci",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "hr-ivanec",
+        "name": "Ivanec",
+        "route": "/places/croatia/ivanec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "hr-bjelovar",
+        "name": "Bjelovar",
+        "route": "/places/croatia/bjelovar",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 51
+      }
+    ],
+    "nl": [
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "hr-koprivnica",
+        "name": "Koprivnica",
+        "route": "/places/croatia/koprivnica",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "si-lendava",
+        "name": "Lendava",
+        "route": "/places/slovenia/lendava",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "hr-krizevci",
+        "name": "Križevci",
+        "route": "/places/croatia/krizevci",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "hr-ivanec",
+        "name": "Ivanec",
+        "route": "/places/croatia/ivanec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "hr-bjelovar",
+        "name": "Bjelovar",
+        "route": "/places/croatia/bjelovar",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 51
+      }
+    ]
+  }
+}
