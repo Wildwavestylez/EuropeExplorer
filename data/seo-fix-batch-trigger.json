@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Germany missing-photo repair — batch 2; next 15 unreviewed stable audit targets",
   "countryCode": "DE",
   "batchSize": 15,
   "batchOffset": 0,
   "expectedMissing": 37,
   "expectedDuplicatePhotos": 2,
-  "applyAfterReview": false,
+  "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Dry-run only: fresh audit after batch 1 confirms 37 German photo-missing findings (59 total across all countries). Exclude all 7 uncertain/rejected targets from batch 1 and duplicate-photo findings. Review next 15 unreviewed German missing-photo targets; no apply until manually reviewed.",
+  "runNote": "Manual review of dry-run #53044811973: approve 14 candidates with exact destination/place match, allowed CC BY/CC BY-SA license and named creator, dimensions meeting the 1200x700 minimum. Leave Moormerland unchanged: Commons results are clustered around Neermoor church and best-candidate margin is too small. Apply only the 14 approved items from this exact stable target snapshot; do not touch duplicate-photo findings.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -93,5 +93,5 @@
       "type": "photo-missing-registry"
     }
   ],
-  "previousDryRunWorkflowRun": 53042739456
+  "previousDryRunWorkflowRun": 53044811973
 }
