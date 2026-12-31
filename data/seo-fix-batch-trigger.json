@@ -1,6 +1,6 @@
 {
   "mode": "dry-run",
-  "batch": "Germany scored slice offset 0 size 30 dry-run to recover/review slice #27 candidates",
+  "batch": "Germany scored slice offset 0 size 10 retry smaller after long Wikimedia discovery",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
   "previousDryRunWorkflowRun": null,
@@ -9,6 +9,6 @@
   "applyAfterReview": false,
   "scriptRevision": "872d66fae1e9fed47743c397a90a9e8fc33b2042",
   "batchOffset": 0,
-  "batchSize": 30,
-  "runNote": "Fresh dry-run for Germany slice offset 0 size 30; inspect safe Wikimedia candidates before apply."
+  "batchSize": 10,
+  "runNote": "Retry slice 0-29 as smaller 10-target batch after original 30-target Wikimedia discovery exceeded 45 minutes; keep candidate scoring and strict license/author/size checks."
 }
