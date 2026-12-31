@@ -16,3 +16,5 @@ Retry after adding generic stale relation import/map cleanup in apply script; re
 Retry after fixing syntax in generic stale relation cleanup matcher; preserve strict guards and approved 599-ID apply.
 
 Retry after moving generic stale relation import/map cleanup to run immediately before prerender, after relation generation has removed paused-ID shards; keep strict checks unchanged.
+
+Retry after fixing sitemap generation so paused destination routes cannot be re-added through region entries; keep all existing strict exclusion checks and checker guards unchanged.
