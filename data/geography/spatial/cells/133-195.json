@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "hr-vodice",
+      "name": "Vodice",
+      "route": "/places/croatia/vodice",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.7608,
+        "lon": 15.7827
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vodice",
+        "de": "Vodice",
+        "en": "Vodice",
+        "es": "Vodice",
+        "fr": "Vodice",
+        "it": "Vodice",
+        "nl": "Vodice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

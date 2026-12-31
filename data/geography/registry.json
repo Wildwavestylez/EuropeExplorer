@@ -1,5 +1,5 @@
 {
-  "registry_version": 1941,
+  "registry_version": 1942,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102989,6 +102989,69 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
       },
       "editorial_notes": "Historické dalmatské pobřežní městečko na poloostrově, původně ostrově propojeném s pevninou mostem; staré kamenné jádro a kostel sv. Jiří, rybářská tradice, pláže Raduča a okolní vinice Babić. Krajina Bucavac Veliki tvořená drobnými parcelami a suchými kamennými zídkami je na předběžném seznamu UNESCO. Reprezentativní mapový bod starého města 43.5866,15.9230, zoom 16. Zdroje: Visit Šibenik, Visit Primošten official guide, UNESCO Tentative List and Wikimedia Commons image."
+    },
+    {
+      "id": "hr-vodice",
+      "name": "Vodice",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/vodice",
+      "source_file": "seo-pages/places/croatia/vodice.js",
+      "coordinates": {
+        "lat": 43.7608,
+        "lon": 15.7827
+      },
+      "parent_id": "hr-northern-dalmatia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vodice",
+        "de": "Vodice",
+        "en": "Vodice",
+        "es": "Vodice",
+        "fr": "Vodice",
+        "it": "Vodice",
+        "nl": "Vodice"
+      },
+      "aliases": [
+        "Vodice Croatia",
+        "Vodice near Šibenik",
+        "Vodice resort",
+        "Vodice Adriatic"
+      ],
+      "sources": [
+        "https://www.visitsibenik.hr/en/destinacije/vodice",
+        "https://www.visitsibenik.hr/en/poslovni-subjekti/vodice",
+        "https://aci-marinas.com/marina/aci-vodice/",
+        "https://visit-vodice.eu/en/explore/vodice/",
+        "https://commons.wikimedia.org/wiki/File:Vodice_(Croatia)_-_riva_(zapad).jpg"
+      ],
+      "official_sources": [
+        "https://www.visitsibenik.hr/en/destinacije/vodice",
+        "https://www.visitsibenik.hr/en/poslovni-subjekti/vodice",
+        "https://aci-marinas.com/marina/aci-vodice/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodice%20%28Croatia%29%20-%20riva%20%28zapad%29.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Vodice_(Croatia)_-_riva_(zapad).jpg",
+        "author": "Silverije",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Vodice jsou živé dalmatské letovisko na Šibenické riviéře přibližně 12 km severozápadně od Šibeniku. Historické centrum s úzkými kamennými ulicemi, věží Ćorić z roku 1646 a barokním kostelem sv. Kříže; název se pojí s četnými prameny a studnami, které zásobovaly vodou také okolní ostrovy. ACI marina, pobřežní promenáda, pláže a letní kulturní program. Lodní spojení na Prvić (Šepurine a Luka), ostrovní dědictví Fausta Vrančiće; blízko Šibenik, NP Krka a souostroví Kornati. Mapový bod historického přístavu/centra 43.7608,15.7827 zoom 16. Hero photo: Vodice west waterfront promenade, Silverije, Wikimedia Commons, CC BY-SA 4.0. Sources: Visit Šibenik official destination profile, local tourism board, ACI Marina and Wikimedia Commons."
     }
   ],
   "version": 1751
