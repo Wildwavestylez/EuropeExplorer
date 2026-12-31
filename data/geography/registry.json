@@ -1,5 +1,5 @@
 {
-  "registry_version": 1944,
+  "registry_version": 1945,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -103175,6 +103175,68 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
       },
       "editorial_notes": "Omiš at the mouth of the Cetina near Split, ancient Oneum. Famous 12th-13th century pirate history under Kačić family, coastal tolls and protected harbour. Mirabela tower fortress from 13th century above old town; Fortica (Starigrad) high above Cetina canyon, defensive lookout. Venetian-era narrow stone old town. Current appeal: Cetina canyon rafting, river trips, beaches, mountain views and Adriatic coastal resort. Coordinates 43.4448,16.6932 zoom 16. Photo panorama Omiš and Cetina by Sergei Gussev, Wikimedia Commons, CC BY 2.0."
+    },
+    {
+      "id": "hr-brela",
+      "name": "Brela",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/brela",
+      "source_file": "seo-pages/places/croatia/brela.js",
+      "coordinates": {
+        "lat": 43.3697,
+        "lon": 16.9306
+      },
+      "parent_id": "hr-central-dalmatia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brela",
+        "de": "Brela",
+        "en": "Brela",
+        "es": "Brela",
+        "fr": "Brela",
+        "it": "Brela",
+        "nl": "Brela"
+      },
+      "aliases": [
+        "Brela Croatia",
+        "Brela Makarska Riviera",
+        "Brela Stone",
+        "Punta Rata Brela"
+      ],
+      "sources": [
+        "https://www.dalmatia.hr/destination/brela/",
+        "https://brela.hr/en",
+        "https://visitbrela.croatia.hr/",
+        "https://commons.wikimedia.org/wiki/File:Kamen_Brela.jpg"
+      ],
+      "official_sources": [
+        "https://www.dalmatia.hr/destination/brela/",
+        "https://brela.hr/en",
+        "https://visitbrela.croatia.hr/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamen_Brela.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Kamen_Brela.jpg",
+        "author": "Silverije",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Brela is a Makarska Riviera resort beneath the Biokovo massif, with around 7 km of natural pebble beaches, clear Adriatic water and protected pine forest reaching the shoreline. Punta Rata is the best-known beach; Kamen Brela, a pine-covered offshore rock, is the village symbol and protected natural landmark. Coastal paths, old hamlets, hiking toward Biokovo and traditional Dalmatian food are central local character. Focus map on Punta Rata/Brela Stone, coordinates 43.3697,16.9306 zoom 16. Hero photo Kamen Brela by Silverije, Wikimedia Commons, CC BY-SA 4.0. Sources: Split-Dalmatia County tourism board, official Brela tourist board, Croatian tourism portal, Commons file page."
     }
   ],
   "version": 1751

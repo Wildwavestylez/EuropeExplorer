@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "hr-brela",
+      "name": "Brela",
+      "route": "/places/croatia/brela",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.3697,
+        "lon": 16.9306
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brela",
+        "de": "Brela",
+        "en": "Brela",
+        "es": "Brela",
+        "fr": "Brela",
+        "it": "Brela",
+        "nl": "Brela"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-omis",
       "name": "Omiš",
       "route": "/places/croatia/omis",
