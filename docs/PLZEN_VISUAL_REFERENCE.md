@@ -318,6 +318,13 @@ Destination pages may later include a shared, localized accommodation-search CTA
 Do not claim hotel search, Stay22 integration, affiliate tracking, or commission functionality is live until implemented and verified.
 
 
+## 19. Geographic breadcrumb levels
+
+- City and destination pages use exactly `country › region › destination` when the region is supported by active geography data.
+- Regional hub pages use exactly `country › region`; never append the region name a second time as a current destination segment.
+- Resolve the area from active regional-hub membership, a valid regional parent, or a real localized source breadcrumb. Do not invent a region from generic page prose or use the country as a substitute.
+- Keep the same hierarchy in all seven locales and preserve existing Plzeň layout, separator, color and typography rules. This is a data/navigation correction, not a new visual design.
+
 ## 18. Single upper breadcrumb rule — shared middleware
 
 - The hero must show exactly one visible upper breadcrumb row, localized as Europe/country → region → current destination, consistent with the Plzeň reference.
