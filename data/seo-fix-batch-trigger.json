@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Italy missing-photo repair — remaining 15 targets",
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 0,
   "expectedMissing": 39,
   "expectedDuplicatePhotos": 2,
-  "applyAfterReview": false,
+  "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Dry-run only against the latest refreshed audit. Review the 15 remaining Italian photo-missing targets in the exact stable snapshot. Preserve all prior manual rejections in reviewedRejectIds; never apply a previously rejected candidate unless a new candidate independently passes exact destination, explicit creator, allowed Wikimedia license, dimensions and manual subject review. Do not touch duplicate-photo findings.",
+  "runNote": "Manual review of dry-run #53050378242: approve only Montevarchi (File:Panoramamontevarchi.jpg; city panorama explicitly described as Montevarchi, author Elio Rossi, CC BY-SA 3.0, 3072x2304) and Toscana regional hub (File:Moonfeld_toscana.jpg; field of poppies in Toscana, author Jürgen Kofler, CC BY-SA 3.0, 1600x1200). Normalize both Commons license URLs to HTTPS before apply/index sync. Keep the other 13 unchanged: Giugliano/Firenze/Sarre/Pordenone/Forlì are rejected non-destination subjects; Giulianova, Imperia, Porto Sant'Elpidio, Friuli-Venezia Giulia, Codroipo, Fara in Sabina and Campania have insufficient candidate-score margin; Venafro's candidate is CC BY 2.0, outside the allowlist. No duplicate-photo findings may be touched.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -101,5 +101,5 @@
       "type": "photo-missing-registry"
     }
   ],
-  "previousDryRunWorkflowRun": null
+  "previousDryRunWorkflowRun": 53050378242
 }
