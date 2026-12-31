@@ -46,7 +46,14 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const sourceRegionLabel=sourceCrumbSegments.length===3?sourceCrumbSegments[1]:"";
  const sourceRegionAnchors=[...sourceCrumb.matchAll(/<a[^>]*href=["']([^"']+)["'][^>]*>[\s\S]*?<\/a>/gi)];
  const sourceRegionLink=sourceRegionAnchors[1]?.[1]||"";
- const region=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
+ const registeredRegion=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
+ const countryCode=String(destination.country_code||destination.id?.split("-")[0]||"").toUpperCase();
+ const regionEvidence=[destination.editorial_notes||"",...(destination.aliases||[]),sourceCrumb,html].join(" ").normalize("NFKD").replace(/\p{Diacritic}/gu,"").toLowerCase();
+ const inferredRegion=(regionRegistry.regions||[]).filter(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&(!r.country_codes?.length||r.country_codes.includes(countryCode))).map(r=>{
+  const labels=[r.name,...Object.values(r.localized_names||{}),...(r.aliases||[])].filter(Boolean).map(label=>({label,key:String(label).normalize("NFKD").replace(/\p{Diacritic}/gu,"").toLowerCase()})).filter(x=>x.key.length>=4&&regionEvidence.includes(x.key));
+  return labels.length?{region:r,score:Math.max(...labels.map(x=>x.key.length))}:null;
+ }).filter(Boolean).sort((a,b)=>b.score-a.score)[0]?.region;
+ const region=registeredRegion||inferredRegion;
  const countryLabels={
   cs:{CZ:"Česko",IT:"Itálie",DE:"Německo",AT:"Rakousko",HR:"Chorvatsko",SI:"Slovinsko",SK:"Slovensko",CH:"Švýcarsko",LI:"Lichtenštejnsko",FR:"Francie",NL:"Nizozemsko",BE:"Belgie",ES:"Španělsko",PT:"Portugalsko",GB:"Spojené království",VA:"Vatikán",SM:"San Marino",MT:"Malta"},
   de:{CZ:"Tschechien",IT:"Italien",DE:"Deutschland",AT:"Österreich",HR:"Kroatien",SI:"Slowenien",SK:"Slowakei",CH:"Schweiz",LI:"Liechtenstein",FR:"Frankreich",NL:"Niederlande",BE:"Belgien",ES:"Spanien",PT:"Portugal",GB:"Vereinigtes Königreich",VA:"Vatikan",SM:"San Marino",MT:"Malta"},
