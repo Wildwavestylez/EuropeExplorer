@@ -11,7 +11,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | Type | Count |
 |---|---:|
 | photo-missing-registry | 100 |
-| duplicate-intro | 85 |
+| duplicate-intro | 50 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -37,9 +37,8 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-marche | 1 |
 | IT/it-molise | 1 |
 | IT/it-toscana | 9 |
-| IT/it-trentino-alto-adige | 28 |
 | IT/it-valle-daosta | 1 |
-| IT/— | 45 |
+| IT/— | 38 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -201,50 +200,12 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-piombino — Piombino** [*] photo-missing-registry
 - **it-lucca — Lucca** [*] photo-missing-registry
 
-### IT/it-trentino-alto-adige
-
-- **it-bolzano — Bolzano** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
-- **it-bolzano — Bolzano** [de] duplicate-intro — matches it-trentino-alto-adige/de
-- **it-bolzano — Bolzano** [en] duplicate-intro — matches it-trentino-alto-adige/en
-- **it-bolzano — Bolzano** [es] duplicate-intro — matches it-trentino-alto-adige/es
-- **it-bolzano — Bolzano** [fr] duplicate-intro — matches it-trentino-alto-adige/fr
-- **it-bolzano — Bolzano** [it] duplicate-intro — matches it-trentino-alto-adige/it
-- **it-bolzano — Bolzano** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
-- **it-merano — Merano** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
-- **it-merano — Merano** [de] duplicate-intro — matches it-trentino-alto-adige/de
-- **it-merano — Merano** [en] duplicate-intro — matches it-trentino-alto-adige/en
-- **it-merano — Merano** [es] duplicate-intro — matches it-trentino-alto-adige/es
-- **it-merano — Merano** [fr] duplicate-intro — matches it-trentino-alto-adige/fr
-- **it-merano — Merano** [it] duplicate-intro — matches it-trentino-alto-adige/it
-- **it-merano — Merano** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
-- **it-trento — Trento** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
-- **it-trento — Trento** [de] duplicate-intro — matches it-trentino-alto-adige/de
-- **it-trento — Trento** [en] duplicate-intro — matches it-trentino-alto-adige/en
-- **it-trento — Trento** [es] duplicate-intro — matches it-trentino-alto-adige/es
-- **it-trento — Trento** [fr] duplicate-intro — matches it-trentino-alto-adige/fr
-- **it-trento — Trento** [it] duplicate-intro — matches it-trentino-alto-adige/it
-- **it-trento — Trento** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
-- **it-rovereto — Rovereto** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
-- **it-rovereto — Rovereto** [de] duplicate-intro — matches it-trentino-alto-adige/de
-- **it-rovereto — Rovereto** [en] duplicate-intro — matches it-trentino-alto-adige/en
-- **it-rovereto — Rovereto** [es] duplicate-intro — matches it-trentino-alto-adige/es
-- **it-rovereto — Rovereto** [fr] duplicate-intro — matches it-trentino-alto-adige/fr
-- **it-rovereto — Rovereto** [it] duplicate-intro — matches it-trentino-alto-adige/it
-- **it-rovereto — Rovereto** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
-
 ### IT/it-valle-daosta
 
 - **it-sarre — Sarre** [*] photo-missing-registry
 
 ### IT/—
 
-- **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
-- **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [de] duplicate-intro — matches it-trentino-alto-adige/de
-- **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [en] duplicate-intro — matches it-trentino-alto-adige/en
-- **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [es] duplicate-intro — matches it-trentino-alto-adige/es
-- **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [fr] duplicate-intro — matches it-trentino-alto-adige/fr
-- **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [it] duplicate-intro — matches it-trentino-alto-adige/it
-- **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [*] photo-missing-registry
 - **it-codroipo — Codroipo** [*] photo-missing-registry
 - **it-pordenone — Pordenone** [*] photo-missing-registry
