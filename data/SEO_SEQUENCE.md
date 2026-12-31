@@ -2648,7 +2648,7 @@ První společně potvrzené destinace v pořadí výroby:
 2624. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem — HOTOVO
 2625. Tučepi – letovisko Makarské riviéry s dlouhou pláží, promenádou a kulisou pohoří Biokovo — HOTOVO
 2626. Hvar – ostrovní město a letovisko s historickým centrem, pevností, přístavem a plážovými zátokami — HOTOVO
-2627. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami
+2627. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami — HOTOVO
 2628. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi
 2629. Orebić – pobřežní letovisko na Pelješaci s plážemi, výhledy na Korčulu a možnostmi výletů na ostrovy
 2630. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
