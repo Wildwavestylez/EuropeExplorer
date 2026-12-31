@@ -340,3 +340,5 @@ Implementation note (2026-12-31): shared middleware recognizes source breadcrumb
 
 
 CI trigger note (2026-12-31): middleware regex literals corrected in commit `40e59d9` after static SEO render reported `Invalid regular expression flags`. This note is a small main-branch trigger commit; follow-up CI must confirm one Plzeň-style upper breadcrumb, no Europe-prefix upper/middle row, lower breadcrumb intact, and production deploy SUCCESS. Do not weaken audit checks to make the run pass.
+
+Audit follow-up: fixed malformed escape sequences in the Europe-prefix breadcrumb assertions (`scripts/seo-audit.mjs`, commit `dbcec1d`). Checker criteria unchanged; trigger a fresh main CI to validate.
