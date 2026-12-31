@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
-  "batch": "Germany second-pass reviewed photo apply offset 10 size 15",
+  "mode": "dry-run",
+  "batch": "Germany photo audit slice offset 25 size 15",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
-  "previousDryRunWorkflowRun": 52984548227,
+  "previousDryRunWorkflowRun": null,
   "completedApplyWorkflowRun": null,
   "completedApplyCommit": null,
   "applyAfterReview": true,
   "scriptRevision": "3bd2a09265542ba552cd19416e851abc72b01b22",
-  "batchOffset": 10,
+  "batchOffset": 25,
   "batchSize": 15,
-  "runNote": "Apply the previously reviewed dry-run artifact for offset 10, size 15. Strict validation remains active; uncertain candidates stay unchanged."
+  "runNote": "Dry-run candidate selection for Germany photo audit offset 25, size 15; no source changes applied."
 }
