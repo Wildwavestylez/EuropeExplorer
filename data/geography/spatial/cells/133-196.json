@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "hr-trogir",
+      "name": "Trogir",
+      "route": "/places/croatia/trogir",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.5164,
+        "lon": 16.2502
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trogir",
+        "de": "Trogir",
+        "en": "Trogir",
+        "es": "Trogir",
+        "fr": "Trogir",
+        "it": "Trogir",
+        "nl": "Trogir"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
