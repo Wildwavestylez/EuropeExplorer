@@ -71,4 +71,4 @@ if (errors.length) {
   console.error(errors.join('\\n'))
   process.exit(1)
 }
-console.log('Required geography audit PASS: '+eligible.length+' active completed destinations, seven-locale sitemap, map export, registry-derived country list, eight valid global nearest relations per locale and isolated local landmark peers, and active regional hubs excluded from map and both nearest-eight graphs.')
+console.log('Required geography audit PASS: '+eligible.length+' active completed destinations, '+regionalHubIds.size+' active regional hubs excluded from map and global/local nearest-eight graphs, seven-locale sitemap, registry-derived country list, eight valid global nearest relations per locale and isolated local landmark peers.')
