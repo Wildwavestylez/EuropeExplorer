@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/5/5f/Livorno_dall%27aereo_1.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Livorno_dall'aereo_1.JPG",author:"Luca Aless",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/livorno',ID='it-livorno',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'43.5485',lon:'10.3106',zoom:'15'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')

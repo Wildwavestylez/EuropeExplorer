@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/e/e1/FollonicaSenzuno.jpg",filePage:"https://commons.wikimedia.org/wiki/File:FollonicaSenzuno.jpg",author:"Francesco Babboni",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/follonica',ID='it-follonica',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'42.9236',lon:'10.7603',zoom:'15'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')

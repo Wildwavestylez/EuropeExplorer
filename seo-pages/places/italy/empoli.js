@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/3/35/Campanile_di_S._Andrea_08-07-2010_014.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Campanile_di_S._Andrea_08-07-2010_014.jpg",author:"Walter Maiuri",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/empoli',ID='it-empoli',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'43.7176',lon:'10.9477',zoom:'13'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=lang=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')

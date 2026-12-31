@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/9/94/V%C3%BDhled_z_v%C4%9B%C5%BEe_Guinigi.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Výhled_z_věže_Guinigi.jpg",author:"Aqalexor",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/lucca',ID='it-lucca',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'43.8430',lon:'10.5079',zoom:'14'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')

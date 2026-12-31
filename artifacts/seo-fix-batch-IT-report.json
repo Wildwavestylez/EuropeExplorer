@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:46:52.654Z",
+  "generatedAt": "2026-12-31T20:14:17.455Z",
   "mode": "apply",
   "scope": "Italy photo audit in bounded 15-target slices; current audit-derived target scope",
   "criteria": {
@@ -31,14 +31,14 @@
     ]
   },
   "auditCounts": {
-    "missing": 25,
+    "missing": 22,
     "duplicatePhoto": 0,
     "mismatch": false
   },
   "batch": {
-    "offset": 30,
+    "offset": 0,
     "size": 15,
-    "total": 35,
+    "total": 14,
     "hasNext": false
   },
   "targetSnapshot": [
@@ -47,23 +47,11 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-giugliano-in-campania",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-imperia",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "it-porto-sant-elpidio",
       "type": "photo-missing-registry"
     },
     {
       "id": "it-venafro",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-firenze",
       "type": "photo-missing-registry"
     },
     {
@@ -99,14 +87,6 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-sarre",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-trentino-alto-adige",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "it-friuli-venezia-giulia",
       "type": "photo-missing-registry"
     },
@@ -115,91 +95,27 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-pordenone",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-sacile",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-gorizia",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-adria",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-cento",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-cesena",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-ferrara",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-forli",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-imola",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-riccione",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "it-toscana",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-aprilia",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-fara-in-sabina",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-tarquinia",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-chieti",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-lanciano",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-campania",
       "type": "photo-missing-registry"
     }
   ],
   "summary": {
-    "targets": 5,
-    "found": 3,
-    "uncertain": 2,
-    "applied": 3
+    "targets": 14,
+    "found": 9,
+    "uncertain": 5,
+    "applied": 9
   },
   "items": [
     {
-      "id": "it-fara-in-sabina",
-      "name": "Fara in Sabina",
+      "id": "it-giulianova",
+      "name": "Giulianova",
       "type": "photo-missing-registry",
       "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/fara-in-sabina.js",
+      "area": "it-abruzzo",
+      "sourceFile": "seo-pages/places/italy/giulianova.js",
       "coordinates": {
-        "lat": 42.2085,
-        "lon": 12.7306
+        "lat": 42.75,
+        "lon": 13.9667
       },
       "photo": null,
       "source": null,
@@ -207,144 +123,425 @@
       "dimensions": null,
       "uncertain": "best-candidate-margin-too-small",
       "details": [
-        "File:Abbazia di Farfa (Rieti, Italy) outlook from monte Acuziano.JPG",
-        "File:Abbazia di Farfa.JPG",
-        "File:Abbazia di Farfa campanile.JPG",
-        "File:431 Fara di Sabina, Eingang des Klosters (3909844306).jpg",
-        "File:Italy 2018-04-22 (42612947962).jpg",
-        "File:Italy 2018-04-22 (41944975414).jpg",
-        "File:Italy 2018-04-22 (41944976304).jpg",
-        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (28845282588).jpg",
-        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (42670106812).jpg",
-        "File:Italy 2018-04-22 (28845280528).jpg",
-        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (28845279918).jpg",
-        "File:Toffia - view on the village 2018-04-22 (42727396631).jpg",
-        "File:Italy 2018-04-22 (40916967310).jpg",
-        "File:Italy 2018-04-22 (40916967870).jpg",
-        "File:Italy 2018-04-22 (42021023654).jpg",
-        "File:Toffia - in the streets of the village 2018-04-22 (42021022644).jpg",
-        "File:Toffia - view on the village 2018-04-22 (42697583172).jpg",
-        "File:Toffia - view on the village 2018-04-22 (40936090180).jpg",
-        "File:Toffia - view on the village 2018-04-22 (40936090910).jpg",
-        "File:Italy 2018-04-22 (28884761418).jpg"
+        "File:Giulianova - alaggio.jpg",
+        "File:Giulianova porto 02.jpg",
+        "File:Giulianova porto 02bis.jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (3).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (4).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (5).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (6).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (9).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (11).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (12).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (17).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (18).jpg",
+        "File:Via Napoli, 50, 64021 Giulianova TE, Italy - panoramio.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 01.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 04.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 05.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 07.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 08.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 06.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 09.jpg"
       ]
     },
     {
-      "id": "it-tarquinia",
-      "name": "Tarquinia",
+      "id": "it-porto-sant-elpidio",
+      "name": "Porto Sant’Elpidio",
       "type": "photo-missing-registry",
       "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/tarquinia.js",
+      "area": "it-marche",
+      "sourceFile": "seo-pages/places/italy/porto-sant-elpidio.js",
       "coordinates": {
-        "lat": 42.2542,
-        "lon": 11.7569
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tarquinia_town_square_AvL.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Tarquinia_town_square_AvL.JPG",
-        "author": "AlexanderVanLoon",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Tarquinia town square AvL.JPG",
-      "dimensions": {
-        "width": 4896,
-        "height": 3264
-      },
-      "uncertain": null,
-      "details": "Tarquinia"
-    },
-    {
-      "id": "it-chieti",
-      "name": "Chieti",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/chieti.js",
-      "coordinates": {
-        "lat": 42.3516,
-        "lon": 14.1673
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Buonanotte_Teate.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Buonanotte_Teate.jpg",
-        "author": "Valentina Bevilacqua / Minnowola",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Buonanotte Teate.jpg",
-      "dimensions": {
-        "width": 3024,
-        "height": 4032
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "it-lanciano",
-      "name": "Lanciano",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/lanciano.js",
-      "coordinates": {
-        "lat": 42.2278,
-        "lon": 14.3908
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Lanciano_panorama_del_centro_01.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Lanciano_panorama_del_centro_01.JPG",
-        "author": "Luca Aless",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:Lanciano panorama del centro 01.JPG",
-      "dimensions": {
-        "width": 3888,
-        "height": 2592
-      },
-      "uncertain": null,
-      "details": "Lanciano"
-    },
-    {
-      "id": "it-campania",
-      "name": "Campania",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/campania.js",
-      "coordinates": {
-        "lat": 40.7,
-        "lon": 14.8
+        "lat": 43.258987,
+        "lon": 13.758662
       },
       "photo": null,
       "source": null,
       "fileTitle": null,
       "dimensions": null,
-      "uncertain": "license-not-allowed:CC BY-SA 2.0",
+      "uncertain": "best-candidate-margin-too-small",
       "details": [
-        "File:On the road to Paestum (6120750806).jpg",
-        "File:ISS053-E-50131 - View of Earth.jpg",
-        "File:ISS053-E-52358 - View of Earth.jpg",
-        "File:ISS053-E-54408 - View of Earth.jpg",
-        "File:ISS041-E-109456 - View of Earth.jpg",
-        "File:ISS042-E-255728 - View of Earth.jpg",
-        "File:ISS042-E-255729 - View of Earth.jpg",
-        "File:ISS042-E-269248 - View of Earth.jpg",
-        "File:ISS042-E-269249 - View of Earth.jpg",
-        "File:ISS064-E-40708 - View of Earth.jpg",
-        "File:Blasone Ruggiero.jpg",
-        "File:Proposed Arms of Campania (1910).svg"
+        "File:Simona Rolandi.jpg",
+        "File:Santuario di Santa Maria Addolorata.jpg",
+        "File:Atlante delle spiagge italiane - Foglio 125 - Fermo.jpg",
+        "File:Ex Cineteatro Beniamino Gigli.jpg"
       ]
+    },
+    {
+      "id": "it-venafro",
+      "name": "Venafro",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-molise",
+      "sourceFile": "seo-pages/places/italy/venafro.js",
+      "coordinates": {
+        "lat": 41.483,
+        "lon": 14.045
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "license-not-allowed:CC BY 2.0",
+      "details": [
+        "File:Venafro -Santi Nicandro, Marciano e Daria- 2012 by-RaBoe 01.jpg",
+        "File:Venafro -Santi Nicandro, Marciano e Daria- 2012 by-RaBoe 02.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 01.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 02.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 03.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 04.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 05.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 06.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 07.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 08.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 09.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 10.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 11.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 12.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 13.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 14.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 15.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 16.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 17.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 18.jpg"
+      ]
+    },
+    {
+      "id": "it-empoli",
+      "name": "Empoli",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/empoli.js",
+      "coordinates": {
+        "lat": 43.7176,
+        "lon": 10.9477
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Campanile_di_S._Andrea_08-07-2010_014.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Campanile_di_S._Andrea_08-07-2010_014.jpg",
+        "author": "Walter Maiuri",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Campanile di S. Andrea 08-07-2010 014.jpg",
+      "dimensions": {
+        "width": 2592,
+        "height": 1944
+      },
+      "uncertain": null,
+      "details": "Empoli"
+    },
+    {
+      "id": "it-arezzo",
+      "name": "Arezzo",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/arezzo.js",
+      "coordinates": {
+        "lat": 43.4633,
+        "lon": 11.8796
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Piazza_Grande%2C_Arezzo.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Piazza_Grande,_Arezzo.JPG",
+        "author": "Andrewrabbott",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Piazza Grande, Arezzo.JPG",
+      "dimensions": {
+        "width": 3264,
+        "height": 2448
+      },
+      "uncertain": null,
+      "details": "Arezzo"
+    },
+    {
+      "id": "it-montevarchi",
+      "name": "Montevarchi",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/montevarchi.js",
+      "coordinates": {
+        "lat": 43.5256,
+        "lon": 11.5728
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Panoramamontevarchi.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Panoramamontevarchi.jpg",
+        "author": "Elio Rossi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Panoramamontevarchi.jpg",
+      "dimensions": {
+        "width": 3072,
+        "height": 2304
+      },
+      "uncertain": null,
+      "details": "Montevarchi"
+    },
+    {
+      "id": "it-grosseto",
+      "name": "Grosseto",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/grosseto.js",
+      "coordinates": {
+        "lat": 42.7635,
+        "lon": 11.1124
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Campanile_del_Duomo%2C_Grosseto%2C_Italy_-_panoramio.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Campanile_del_Duomo,_Grosseto,_Italy_-_panoramio.jpg",
+        "author": "trolvag",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Campanile del Duomo, Grosseto, Italy - panoramio.jpg",
+      "dimensions": {
+        "width": 4135,
+        "height": 2756
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "it-follonica",
+      "name": "Follonica",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/follonica.js",
+      "coordinates": {
+        "lat": 42.9236,
+        "lon": 10.7603
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FollonicaSenzuno.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:FollonicaSenzuno.jpg",
+        "author": "Francesco Babboni",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:FollonicaSenzuno.jpg",
+      "dimensions": {
+        "width": 3072,
+        "height": 2304
+      },
+      "uncertain": null,
+      "details": "Follonica"
+    },
+    {
+      "id": "it-livorno",
+      "name": "Livorno",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/livorno.js",
+      "coordinates": {
+        "lat": 43.5485,
+        "lon": 10.3106
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Livorno_dall%27aereo_1.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Livorno_dall'aereo_1.JPG",
+        "author": "Luca Aless",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Livorno dall'aereo 1.JPG",
+      "dimensions": {
+        "width": 2112,
+        "height": 1669
+      },
+      "uncertain": null,
+      "details": "Livorno"
+    },
+    {
+      "id": "it-piombino",
+      "name": "Piombino",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/piombino.js",
+      "coordinates": {
+        "lat": 42.9256,
+        "lon": 10.5259
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Piombino_-_Campanile_della_Chiesa_della_Misercicordia_e_scorcio_delle_Mura_Leonardesche.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Piombino_-_Campanile_della_Chiesa_della_Misercicordia_e_scorcio_delle_Mura_Leonardesche.jpg",
+        "author": "Stefano Benucci",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Piombino - Campanile della Chiesa della Misercicordia e scorcio delle Mura Leonardesche.jpg",
+      "dimensions": {
+        "width": 4885,
+        "height": 3257
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "it-lucca",
+      "name": "Lucca",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/lucca.js",
+      "coordinates": {
+        "lat": 43.843,
+        "lon": 10.5079
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/V%C3%BDhled_z_v%C4%9B%C5%BEe_Guinigi.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Výhled_z_věže_Guinigi.jpg",
+        "author": "Aqalexor",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Výhled z věže Guinigi.jpg",
+      "dimensions": {
+        "width": 4608,
+        "height": 2592
+      },
+      "uncertain": null,
+      "details": "Lucca"
+    },
+    {
+      "id": "it-friuli-venezia-giulia",
+      "name": "Friuli-Venezia Giulia",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/friuli-venezia-giulia.js",
+      "coordinates": {
+        "lat": 46.07,
+        "lon": 13.2
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Stadio Friuli, Udine - panoramio.jpg",
+        "File:Stadio Friuli, Udine - panoramio - Iwonka rd.jpg",
+        "File:Stadio Friuli, Udine - panoramio - Iwonka rd (1).jpg",
+        "File:Slovenia 2 (36005241453).jpg",
+        "File:Physcia adscendens 169621546.jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-15-Migliorato-NR (54141930355).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-3 (54140617082).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-5-Migliorato-NR (54141929970).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-8-Migliorato-NR (54140618052).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-28-Migliorato-NR (54141797004).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-57-Migliorato-NR (54141798449).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-66-Migliorato-NR (54141474711).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-69-Migliorato-NR (54141932700).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-70-Migliorato-NR (54141753253).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-104-Migliorato-NR (54141475631).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-73-Migliorato-NR (54141933165).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-143-Migliorato-NR (54141477181).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-212-Migliorato-NR (54140622957).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-216-Migliorato-NR (54141755598).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-223-Migliorato-NR (54141756403).jpg"
+      ]
+    },
+    {
+      "id": "it-codroipo",
+      "name": "Codroipo",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/codroipo.js",
+      "coordinates": {
+        "lat": 45.9635,
+        "lon": 12.9797
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Goricizza nevicata 2009 - panoramio.jpg",
+        "File:Goricizza nevicata 2009 - panoramio (1).jpg",
+        "File:Goricizza nevicata 2009 - panoramio (2).jpg",
+        "File:Goricizza nevicata 2009 - panoramio (3).jpg",
+        "File:Bisturi Swann Morton model 3.jpg",
+        "File:Bisturi righello.jpg",
+        "File:Treno storico a Codroipo.jpg",
+        "File:Vista stazione dal binario 2.jpg",
+        "File:I-UD-Tagliamento.JPG",
+        "File:Gianna codroipo2.jpg",
+        "File:Map of comune of Codroipo (province of Udine, region Friuli-Venezia Giulia, Italy).svg",
+        "File:Codroipo, Province of Udine, Italy - panoramio.jpg",
+        "File:Dal ingrès principâl.jpg",
+        "File:Italien. Stellungen am Tagliamento bei Codroipo 22.-4.18. (BildID 15617669).jpg",
+        "File:Codroipo, balaustra con puttini in un giardino, 1850-1950 ca.jpg",
+        "File:Villa Manin Passariano (185619361).jpeg",
+        "File:Villa Manin Passariano (185619367).jpeg",
+        "File:Ponte della Delizia - vista da imbocco est 2021.12.04b.jpg",
+        "File:Ponte della Delizia - 1920 - costruzione ponte stradale calcestruzzo.png",
+        "File:Codroipo-Stemma.svg"
+      ]
+    },
+    {
+      "id": "it-toscana",
+      "name": "Toscana",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/toscana.js",
+      "coordinates": {
+        "lat": 43.4,
+        "lon": 11
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Moonfeld_toscana.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Moonfeld_toscana.jpg",
+        "author": "Jürgen Kofler",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Moonfeld toscana.jpg",
+      "dimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "uncertain": null,
+      "details": null
     }
   ],
   "manualReviewRejectedIds": [
     "it-sarre",
     "it-pordenone",
-    "it-forli"
+    "it-forli",
+    "it-fara-in-sabina",
+    "it-campania",
+    "it-giugliano-in-campania",
+    "it-imperia",
+    "it-firenze",
+    "it-giulianova",
+    "it-porto-sant-elpidio",
+    "it-venafro",
+    "it-friuli-venezia-giulia",
+    "it-codroipo"
   ]
 }

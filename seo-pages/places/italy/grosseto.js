@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/7/7a/Campanile_del_Duomo%2C_Grosseto%2C_Italy_-_panoramio.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Campanile_del_Duomo,_Grosseto,_Italy_-_panoramio.jpg",author:"trolvag",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/grosseto',ID='it-grosseto',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'42.7635',lon:'11.1124',zoom:'15'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')

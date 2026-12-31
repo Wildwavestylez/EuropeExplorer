@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/0/0a/Panoramamontevarchi.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Panoramamontevarchi.jpg",author:"Elio Rossi",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/montevarchi',ID='it-montevarchi',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'43.5256',lon:'11.5728',zoom:'16'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')

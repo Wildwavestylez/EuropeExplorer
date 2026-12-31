@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/3/3f/Piazza_Grande%2C_Arezzo.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Piazza_Grande,_Arezzo.JPG",author:"Andrewrabbott",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/arezzo',ID='it-arezzo',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'43.4633',lon:'11.8796',zoom:'16'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')

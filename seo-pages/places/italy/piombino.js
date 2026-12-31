@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/8/84/Piombino_-_Campanile_della_Chiesa_della_Misercicordia_e_scorcio_delle_Mura_Leonardesche.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Piombino_-_Campanile_della_Chiesa_della_Misercicordia_e_scorcio_delle_Mura_Leonardesche.jpg",author:"Stefano Benucci",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/piombino',ID='it-piombino',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'42.9256',lon:'10.5259',zoom:'14'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')
