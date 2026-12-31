@@ -98,7 +98,7 @@ function enforceDisclosureAndLanguagePlacement(html,lang,destination){
  if(disclosure){
   const footer=html.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/i);
   if(footer){if(!disclosureText.test(footer[0]))html=html.replace(footer[0],footer[0].replace(/<\/footer>/i,disclosure+'</footer>'));}
-  else html=html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,main=>main.replace(/<\/main>/i,disclosure+'</main>'));
+  else html=html.replace(/<\/body>/i,'<footer class="ee-affiliate-footer">'+disclosure+'</footer></body>');
  }
  // Add one canonical language selector to header when a header exists and lacks one.
  const header=html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i);
