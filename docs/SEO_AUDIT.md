@@ -11,7 +11,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | Type | Count |
 |---|---:|
 | photo-missing-registry | 100 |
-| duplicate-intro | 50 |
+| duplicate-intro | 19 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -38,7 +38,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-molise | 1 |
 | IT/it-toscana | 9 |
 | IT/it-valle-daosta | 1 |
-| IT/— | 38 |
+| IT/— | 7 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -209,38 +209,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [*] photo-missing-registry
 - **it-codroipo — Codroipo** [*] photo-missing-registry
 - **it-pordenone — Pordenone** [*] photo-missing-registry
-- **it-cento — Cento** [de] duplicate-intro — matches it-cento/cs
-- **it-cento — Cento** [en] duplicate-intro — matches it-cento/cs
-- **it-cento — Cento** [es] duplicate-intro — matches it-cento/cs
-- **it-cento — Cento** [fr] duplicate-intro — matches it-cento/cs
-- **it-cento — Cento** [it] duplicate-intro — matches it-cento/cs
-- **it-cento — Cento** [nl] duplicate-intro — matches it-cento/cs
-- **it-cesena — Cesena** [de] duplicate-intro — matches it-cesena/cs
-- **it-cesena — Cesena** [en] duplicate-intro — matches it-cesena/cs
-- **it-cesena — Cesena** [es] duplicate-intro — matches it-cesena/cs
-- **it-cesena — Cesena** [fr] duplicate-intro — matches it-cesena/cs
-- **it-cesena — Cesena** [it] duplicate-intro — matches it-cesena/cs
-- **it-cesena — Cesena** [nl] duplicate-intro — matches it-cesena/cs
-- **it-ferrara — Ferrara** [de] duplicate-intro — matches it-ferrara/cs
-- **it-ferrara — Ferrara** [en] duplicate-intro — matches it-ferrara/cs
-- **it-ferrara — Ferrara** [es] duplicate-intro — matches it-ferrara/cs
-- **it-ferrara — Ferrara** [fr] duplicate-intro — matches it-ferrara/cs
-- **it-ferrara — Ferrara** [it] duplicate-intro — matches it-ferrara/cs
-- **it-ferrara — Ferrara** [nl] duplicate-intro — matches it-ferrara/cs
-- **it-forli — Forlì** [de] duplicate-intro — matches it-forli/cs
-- **it-forli — Forlì** [en] duplicate-intro — matches it-forli/cs
-- **it-forli — Forlì** [es] duplicate-intro — matches it-forli/cs
-- **it-forli — Forlì** [fr] duplicate-intro — matches it-forli/cs
-- **it-forli — Forlì** [it] duplicate-intro — matches it-forli/cs
-- **it-forli — Forlì** [nl] duplicate-intro — matches it-forli/cs
 - **it-forli — Forlì** [*] photo-missing-registry
-- **it-toscana — Toscana** [cs] duplicate-intro — matches it-veneto/cs
-- **it-toscana — Toscana** [de] duplicate-intro — matches it-veneto/de
-- **it-toscana — Toscana** [en] duplicate-intro — matches it-veneto/en
-- **it-toscana — Toscana** [es] duplicate-intro — matches it-veneto/es
-- **it-toscana — Toscana** [fr] duplicate-intro — matches it-veneto/fr
-- **it-toscana — Toscana** [it] duplicate-intro — matches it-veneto/it
-- **it-toscana — Toscana** [nl] duplicate-intro — matches it-veneto/nl
 - **it-toscana — Toscana** [*] photo-missing-registry
 - **it-fara-in-sabina — Fara in Sabina** [*] photo-missing-registry
 - **it-campania — Campania** [*] photo-missing-registry
