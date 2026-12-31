@@ -4,13 +4,13 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T11:41:07.157Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T11:43:17.106Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 197 |
+| photo-missing-registry | 195 |
 | duplicate-intro | 110 |
 | duplicate-photo | 4 |
 
@@ -27,7 +27,7 @@ Generated: 2026-12-31T11:41:07.157Z | Registry active published/source_implement
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 1 |
-| DE/— | 107 |
+| DE/— | 105 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -106,8 +106,6 @@ Generated: 2026-12-31T11:41:07.157Z | Registry active published/source_implement
 ### DE/—
 
 - **de-alfeld-leine — Alfeld (Leine)** [*] photo-missing-registry
-- **de-arnsberg — Arnsberg** [*] photo-missing-registry
-- **de-attendorn — Attendorn** [*] photo-missing-registry
 - **de-bad-belzig — Bad Belzig** [*] photo-missing-registry
 - **de-bad-bentheim — Bad Bentheim** [*] photo-missing-registry
 - **de-bad-harzburg — Bad Harzburg** [*] photo-missing-registry
