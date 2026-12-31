@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "hr-funtana",
+      "name": "Funtana",
+      "route": "/places/croatia/funtana",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.1776,
+        "lon": 13.5972
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Funtana",
+        "de": "Funtana",
+        "en": "Funtana",
+        "es": "Funtana",
+        "fr": "Funtana",
+        "it": "Funtana",
+        "nl": "Funtana"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-novigrad-istria",
       "name": "Novigrad",
       "route": "/places/croatia/novigrad",
