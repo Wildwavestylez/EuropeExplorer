@@ -178,6 +178,21 @@ function routeFile(destination) {
 }
 
 const validationWarnings = []
+
+function escapeSEOText(value){return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));}
+function normalizeSEOIdentity(html,destination,lang){
+ const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+ const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+ const localized=destination.localized_names?.[lang]||destination.name;
+ const identity=(h1?.[1]||title?.[1]||localized).replace(/<[^>]*>/g," ").trim()||localized;
+ if(h1)html=html.replace(h1[0],h1[0].replace(h1[1],escapeSEOText(identity)));
+ else html=html.replace(/<main\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeSEOText(identity)+'</h1>');
+ if(title)html=html.replace(title[0],'<title>'+escapeSEOText(identity)+'</title>');
+ else html=html.replace(/<head\b[^>]*>/i,match=>match+'<title>'+escapeSEOText(identity)+'</title>');
+ html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeSEOText(localized)+'">');
+ return html;
+}
+
 function validateHtml(html, destination, lang, route) {
   const errors = []
   const canonical = ORIGIN + '/' + lang + route
@@ -321,7 +336,7 @@ for (const destination of renderTargets) {
     })
 
     const renderedHtml = await response.text()
-    const html = normalizeRegionalGuideLinks(renderedHtml, regionRegistry, lang)
+    const html = normalizeSEOIdentity(normalizeRegionalGuideLinks(renderedHtml, regionRegistry, lang), destination, lang)
     for (const error of validateHtml(html, destination, lang, destination.route)) {
       validationErrors.push(destination.id + ' [' + lang + ']: ' + error)
     }
