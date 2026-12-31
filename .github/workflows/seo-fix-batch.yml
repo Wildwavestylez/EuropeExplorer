@@ -28,7 +28,7 @@ jobs:
         run: |
           MODE="$(node -e "const x=require('./data/seo-fix-batch-trigger.json');console.log(x.mode||'dry-run')")"
           if [ "$MODE" != "dry-run" ] && [ "$MODE" != "apply" ]; then echo "Invalid batch mode: $MODE"; exit 1; fi
-          node -e "const x=require('./data/seo-fix-batch-trigger.json');console.log('batch_size='+(x.batchSize||15));console.log('batch_offset='+(x.batchOffset||0));console.log('country_code='+(x.countryCode||'DE'));console.log('country_slug='+({DE:'germany',IT:'italy',CH:'switzerland',CZ:'czechia',SI:'slovenia',HR:'croatia'})[x.countryCode||'DE']);console.log('report_run='+(x.previousDryRunWorkflowRun||52960490905))" >> "$GITHUB_OUTPUT"
+          node -e "const x=require('./data/seo-fix-batch-trigger.json');console.log('batch_size='+(x.batchSize||15));console.log('batch_offset='+(x.batchOffset||0));console.log('country_code='+(x.countryCode||'DE'));console.log('country_slug='+({DE:'germany',IT:'italy',CH:'switzerland',CZ:'czechia',SI:'slovenia',HR:'croatia',SK:'slovakia'})[x.countryCode||'DE']);console.log('report_run='+(x.previousDryRunWorkflowRun||52960490905))" >> "$GITHUB_OUTPUT"
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
       - name: Reuse reviewed dry-run report for apply
         if: steps.mode.outputs.mode == 'apply'
