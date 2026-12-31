@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Germany missing-photo repair — batch 3; next 15 unreviewed stable audit targets",
   "countryCode": "DE",
   "batchSize": 15,
   "batchOffset": 0,
   "expectedMissing": 23,
   "expectedDuplicatePhotos": 1,
-  "applyAfterReview": false,
+  "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Fresh batch 3 dry-run after audit refresh commit be9895ff and successful HTTPS photo-index validation. Current DE audit snapshot: 23 photo-missing-registry and 1 duplicate-photo (Korbach; leave untouched). Review the exact next 15 unreviewed German photo-missing targets; apply nothing until manual review.",
+  "runNote": "Manual review of fresh dry-run #53047099232 against DE audit 23 missing / 1 duplicate: approve only Neckarsulm (town hall), Nordhorn (market church), Varel (Amtsgericht), Westerstede (St Petri church), Wildeshausen (former town hall), Wittingen (old town market). Leave Nienburg/Weser and Warendorf unchanged (score margin too small). Reject Nordhausen (creator metadata only assumed), Remscheid (Commons file license does not match allowed CC BY-SA claim), Storkow (creator field falls back to filename), Witten (river-name sign photo, not town view), Wittmund (generic unnamed road photo), Witzenhausen (candy vending machine), Elmshorn (generic Panoramio candidate without clear landmark). Apply only the six approved photos; do not touch Korbach duplicate.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -30,7 +30,14 @@
     "de-kz-gedenkstaette-dachau",
     "de-maintal",
     "de-bad-belzig",
-    "de-moormerland"
+    "de-moormerland",
+    "de-nordhausen",
+    "de-remscheid",
+    "de-storkow-mark",
+    "de-witten",
+    "de-wittmund",
+    "de-witzenhausen",
+    "de-elmshorn"
   ],
   "targetSnapshot": [
     {
@@ -94,5 +101,5 @@
       "type": "photo-missing-registry"
     }
   ],
-  "previousDryRunWorkflowRun": 53044811973
+  "previousDryRunWorkflowRun": 53047099232
 }
