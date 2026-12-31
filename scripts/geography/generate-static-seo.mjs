@@ -31,16 +31,15 @@ const sharedSignature = crypto.createHash('sha256').update([
   fs.readFileSync(path.join(ROOT, 'data/geography/regions.json'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'data/geography/breadcrumb-areas.json'), 'utf8')
 ].join('\\n')).digest('hex')
-if (previousCache.shared_signature !== sharedSignature) {
-  console.log('Incremental static SEO disabled: shared render signature changed or missing; refreshing the complete HTML baseline.')
-  incrementalMode = false
-}
+const sharedRenderChanged = previousCache.shared_signature !== sharedSignature
+if (sharedRenderChanged) console.log('Incremental static SEO disabled: shared render signature changed or missing; refreshing the complete HTML baseline.')
 fs.mkdirSync(CACHE_PAGES, { recursive: true })
 const PUBLIC = path.join(ROOT, 'public')
 const ORIGIN = 'https://europe-explorer.org'
 const RELATIONS = path.join(ROOT, 'data/geography/relations')
 const TARGETS = resolveStaticSeoTargets(registry, regionRegistry)
 let incrementalMode = process.env.EE_STATIC_SEO_INCREMENTAL === 'true'
+if (sharedRenderChanged) incrementalMode = false
 const incrementalIds = new Set((process.env.EE_STATIC_SEO_TARGET_IDS || '').split(',').filter(Boolean))
 if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
   let changedFiles = []
