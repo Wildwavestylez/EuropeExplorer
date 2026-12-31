@@ -4,13 +4,13 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T10:27:03.878Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T10:29:31.122Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
-| missing-language | 357 |
+| missing-language | 336 |
 | photo-missing-registry | 199 |
 | duplicate-intro | 110 |
 | nearest8-missing | 98 |
@@ -32,7 +32,7 @@ Generated: 2026-12-31T10:27:03.878Z | Registry active published/source_implement
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 1 |
-| DE/— | 137 |
+| DE/— | 130 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -52,7 +52,7 @@ Generated: 2026-12-31T10:27:03.878Z | Registry active published/source_implement
 | IT/it-toscana | 14 |
 | IT/it-trentino-alto-adige | 32 |
 | IT/it-valle-daosta | 2 |
-| IT/— | 107 |
+| IT/— | 93 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -192,13 +192,6 @@ Generated: 2026-12-31T10:27:03.878Z | Registry active published/source_implement
 - **de-bad-pyrmont — Bad Pyrmont** [*] photo-missing-registry
 - **de-bad-salzungen — Bad Salzungen** [*] photo-missing-registry
 - **de-bad-zwischenahn — Bad Zwischenahn** [*] photo-missing-registry
-- **de-bielefeld — Bielefeld** [cs] missing-language
-- **de-bielefeld — Bielefeld** [de] missing-language
-- **de-bielefeld — Bielefeld** [en] missing-language
-- **de-bielefeld — Bielefeld** [es] missing-language
-- **de-bielefeld — Bielefeld** [fr] missing-language
-- **de-bielefeld — Bielefeld** [it] missing-language
-- **de-bielefeld — Bielefeld** [nl] missing-language
 - **de-bielefeld — Bielefeld** [*] photo-missing-registry
 - **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [*] photo-missing-registry
 - **de-bleicherode — Bleicherode** [*] photo-missing-registry
@@ -580,20 +573,6 @@ Generated: 2026-12-31T10:27:03.878Z | Registry active published/source_implement
 - **it-chieti — Chieti** [*] photo-missing-registry
 - **it-lanciano — Lanciano** [*] photo-missing-registry
 - **it-campania — Campania** [*] photo-missing-registry
-- **it-ariano-irpino — Ariano Irpino** [cs] missing-language
-- **it-ariano-irpino — Ariano Irpino** [de] missing-language
-- **it-ariano-irpino — Ariano Irpino** [en] missing-language
-- **it-ariano-irpino — Ariano Irpino** [es] missing-language
-- **it-ariano-irpino — Ariano Irpino** [fr] missing-language
-- **it-ariano-irpino — Ariano Irpino** [it] missing-language
-- **it-ariano-irpino — Ariano Irpino** [nl] missing-language
-- **it-benevento — Benevento** [cs] missing-language
-- **it-benevento — Benevento** [de] missing-language
-- **it-benevento — Benevento** [en] missing-language
-- **it-benevento — Benevento** [es] missing-language
-- **it-benevento — Benevento** [fr] missing-language
-- **it-benevento — Benevento** [it] missing-language
-- **it-benevento — Benevento** [nl] missing-language
 - **it-sicilia — Sicilia** [cs] nearest8-missing
 - **it-sicilia — Sicilia** [de] nearest8-missing
 - **it-sicilia — Sicilia** [en] nearest8-missing
