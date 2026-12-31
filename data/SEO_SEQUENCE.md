@@ -3328,3 +3328,273 @@ První společně potvrzené destinace v pořadí výroby:
 3246. Ahtopol – malé historické pobřežní město
 3247. Sinemorets – jižní letovisko u ústí řeky Veleky
 3248. Rezovo – nejjižnější pobřežní vesnice u turecké hranice
+
+
+3249. ## Rumunsko
+3250. România – přehled země, Karpat, historických regionů, měst a černomořského pobřeží
+3251. București
+3252. Alba Iulia
+3253. Arad
+3254. Pitești
+3255. Bacău
+3256. Oradea
+3257. Bistrița
+3258. Botoșani
+3259. Brașov
+3260. Brăila
+3261. Buzău
+3262. Reșița
+3263. Călărași
+3264. Cluj-Napoca
+3265. Constanța
+3266. Sfântu Gheorghe
+3267. Târgoviște
+3268. Craiova
+3269. Galați
+3270. Giurgiu
+3271. Târgu Jiu
+3272. Miercurea Ciuc
+3273. Deva
+3274. Slobozia
+3275. Iași
+3276. Baia Mare
+3277. Drobeta-Turnu Severin
+3278. Târgu Mureș
+3279. Piatra Neamț
+3280. Slatina
+3281. Ploiești
+3282. Satu Mare
+3283. Zalău
+3284. Sibiu
+3285. Suceava
+3286. Alexandria
+3287. Timișoara
+3288. Tulcea
+3289. Vaslui
+3290. Râmnicu Vâlcea
+3291. Focșani
+3292. București (municipiu – hlavní město mimo județ)
+3293. Mamaia – největší černomořské letovisko u Constanțy
+3294. Eforie Nord – lázeňské a plážové letovisko
+3295. Eforie Sud – klidnější přímořské lázně
+3296. Costinești – živé letovisko s plážemi a letní scénou
+3297. Olimp – pobřežní resort v oblasti Neptun–Olimp
+3298. Neptun – zelené letovisko s plážemi a rekreačními areály
+3299. Jupiter – rodinné plážové letovisko
+3300. Venus – letovisko s plážemi a lázeňským zázemím
+3301. Saturn – jižní letovisko u Mangalia
+3302. Mangalia – přístavní město a přímořské lázně
+3303. Vama Veche – bohémské letovisko u bulharské hranice
+3304. 2 Mai – menší plážová obec jižně od Mangalia
+
+3305. ## Lucembursko
+3306. Luxembursko – přehled země, hlavního města, historických měst a údolí Mosely
+3307. Luxembourg
+3308. Esch-sur-Alzette
+3309. Differdange
+3310. Dudelange
+
+3311. ## Nizozemsko
+3312. Nederland – přehled země, dvanácti provincií, historických měst, kanálů a pobřeží
+3313. Drenthe
+3314. Assen
+3315. Emmen
+3316. Hoogeveen
+3317. Flevoland
+3318. Lelystad
+3319. Almere
+3320. Dronten
+3321. Friesland
+3322. Leeuwarden
+3323. Sneek
+3324. Heerenveen
+3325. Gelderland
+3326. Arnhem
+3327. Nijmegen
+3328. Apeldoorn
+3329. Groningen
+3330. Groningen (město)
+3331. Delfzijl
+3332. Stadskanaal
+3333. Limburg
+3334. Maastricht
+3335. Venlo
+3336. Heerlen
+3337. Noord-Brabant
+3338. 's-Hertogenbosch
+3339. Eindhoven
+3340. Breda
+3341. Noord-Holland
+3342. Haarlem
+3343. Amsterdam
+3344. Alkmaar
+3345. Overijssel
+3346. Zwolle
+3347. Enschede
+3348. Deventer
+3349. Utrecht
+3350. Utrecht (město)
+3351. Amersfoort
+3352. Veenendaal
+3353. Zeeland
+3354. Middelburg
+3355. Vlissingen
+3356. Goes
+3357. Zuid-Holland
+3358. Den Haag
+3359. Rotterdam
+3360. Leiden
+3361. Dordrecht
+
+3362. ## Belgie
+3363. België – přehled země, tří regionů, historických měst a kulturních oblastí
+3364. Vlaanderen – přehled Vlámska
+3365. Wallonië – přehled Valonska
+3366. Brussels Hoofdstedelijk Gewest – přehled Bruselského regionu
+3367. Antwerpen
+3368. Mechelen
+3369. Turnhout
+3370. Gent
+3371. Aalst
+3372. Sint-Niklaas
+3373. Brugge
+3374. Oostende
+3375. Kortrijk
+3376. Leuven
+3377. Hasselt
+3378. Genk
+3379. Tongeren
+3380. Liège
+3381. Verviers
+3382. Huy
+3383. Namur
+3384. Dinant
+3385. Charleroi
+3386. Mons
+3387. Tournai
+3388. La Louvière
+3389. Arlon
+3390. Bastogne
+3391. Marche-en-Famenne
+3392. Wavre
+3393. Nivelles
+3394. Ottignies-Louvain-la-Neuve
+
+3395. ## Británie
+3396. Verenigd Koninkrijk / Velká Británie – přehled země, čtyř částí, historických hrabství, měst a pobřeží
+3397. England – přehled Anglie
+3398. Scotland – přehled Skotska
+3399. Wales – přehled Walesu
+3400. Northern Ireland – přehled Severního Irska
+3401. London
+3402. Bedford
+3403. Aylesbury
+3404. Oxford
+3405. Reading
+3406. Cambridge
+3407. Peterborough
+3408. Norwich
+3409. Ipswich
+3410. Chelmsford
+3411. Colchester
+3412. Canterbury
+3413. Maidstone
+3414. Dover
+3415. Brighton
+3416. Chichester
+3417. Guildford
+3418. Lewes
+3419. Winchester
+3420. Southampton
+3421. Portsmouth
+3422. Newport (Isle of Wight)
+3423. Dorchester
+3424. Exeter
+3425. Plymouth
+3426. Truro
+3427. Taunton
+3428. Bath
+3429. Bristol
+3430. Gloucester
+3431. Worcester
+3432. Hereford
+3433. Shrewsbury
+3434. Stafford
+3435. Stoke-on-Trent
+3436. Derby
+3437. Nottingham
+3438. Leicester
+3439. Lincoln
+3440. Northampton
+3441. Coventry
+3442. Birmingham
+3443. Warwick
+3444. Manchester
+3445. Liverpool
+3446. Preston
+3447. Lancaster
+3448. Carlisle
+3449. Chester
+3450. Blackburn
+3451. Burnley
+3452. Bolton
+3453. Wigan
+3454. Huddersfield
+3455. Leeds
+3456. Bradford
+3457. Wakefield
+3458. Sheffield
+3459. Doncaster
+3460. Barnsley
+3461. York
+3462. Hull
+3463. Beverley
+3464. Newcastle upon Tyne
+3465. Sunderland
+3466. Durham
+3467. Middlesbrough
+3468. Northallerton
+3469. Darlington
+3470. Kendal
+3471. Penrith
+3472. Alnwick
+3473. Berwick-upon-Tweed
+3474. Edinburgh
+3475. Glasgow
+3476. Aberdeen
+3477. Dundee
+3478. Inverness
+3479. Perth
+3480. Stirling
+3481. Dumfries
+3482. Ayr
+3483. Oban
+3484. Fort William
+3485. Kirkwall
+3486. Lerwick
+3487. Cardiff
+3488. Swansea
+3489. Newport
+3490. Wrexham
+3491. Mold
+3492. Ruthin
+3493. Caernarfon
+3494. Bangor
+3495. Llandudno
+3496. Carmarthen
+3497. Haverfordwest
+3498. Llandrindod Wells
+3499. Merthyr Tydfil
+3500. Aberystwyth
+3501. Belfast
+3502. Derry / Londonderry
+3503. Lisburn
+3504. Newry
+3505. Armagh
+3506. Enniskillen
+3507. Omagh
+3508. Coleraine
+3509. Ballymena
+3510. Downpatrick
+3511. Larne
+3512. Cookstown
