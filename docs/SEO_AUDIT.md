@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 59 |
+| photo-missing-registry | 45 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -21,7 +21,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | DE/de-dachau | 1 |
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 1 |
-| DE/— | 35 |
+| DE/— | 21 |
 | IT/it-abruzzo | 1 |
 | IT/it-campania | 1 |
 | IT/it-liguria | 1 |
@@ -57,21 +57,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **de-bad-belzig — Bad Belzig** [*] photo-missing-registry
 - **de-celle — Celle** [*] photo-missing-registry
 - **de-garbsen — Garbsen** [*] photo-missing-registry
-- **de-gotha — Gotha** [*] photo-missing-registry
-- **de-hagen — Hagen** [*] photo-missing-registry
-- **de-hamm — Hamm** [*] photo-missing-registry
-- **de-hannover — Hannover** [*] photo-missing-registry
-- **de-herne — Herne** [*] photo-missing-registry
-- **de-hildesheim — Hildesheim** [*] photo-missing-registry
-- **de-holzminden — Holzminden** [*] photo-missing-registry
-- **de-horb-am-neckar — Horb am Neckar** [*] photo-missing-registry
-- **de-ingolstadt — Ingolstadt** [*] photo-missing-registry
-- **de-iserlohn — Iserlohn** [*] photo-missing-registry
-- **de-jever — Jever** [*] photo-missing-registry
-- **de-kerpen — Kerpen** [*] photo-missing-registry
 - **de-korbach — Korbach** [*] duplicate-photo — de-frankenberg-eder
-- **de-krefeld — Krefeld** [*] photo-missing-registry
-- **de-luebbenau-spreewald — Lübbenau/Spreewald** [*] photo-missing-registry
 - **de-moormerland — Moormerland** [*] photo-missing-registry
 - **de-neckarsulm — Neckarsulm** [*] photo-missing-registry
 - **de-nienburg-weser — Nienburg/Weser** [*] photo-missing-registry
