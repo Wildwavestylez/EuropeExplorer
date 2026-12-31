@@ -77,7 +77,7 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const crumb='<div class="crumb"><nav class="eyebrow" aria-label="Breadcrumb">'+parts.join('<span aria-hidden="true">›</span>')+'</nav></div>';
  // Shared Plzeň-standard breadcrumb CSS. Scoped override only; keep page design unchanged.
  const approvedBreadcrumbCss='<style id="ee-plzen-breadcrumb-standard">.crumb{margin-bottom:26px!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}.crumb>nav.eyebrow{display:flex!important;align-items:center!important;gap:10px!important;flex-wrap:wrap!important;color:#f2a65a!important;font:10px \'DM Mono\',monospace!important;letter-spacing:1.2px!important;text-transform:uppercase!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}.crumb>nav.eyebrow a{color:inherit!important;text-decoration:none!important;border-bottom:1px solid #f2a65a66!important;background:transparent!important;box-shadow:none!important;padding:0!important}.crumb>nav.eyebrow [aria-current=page]{color:#aab7c0!important}.crumb>nav.eyebrow:before{content:\'\';display:inline-block!important;width:25px!important;height:1px!important;background:#f2a65a!important;border:0!important;box-shadow:none!important;padding:0!important;flex:0 0 25px!important}</style>';
- html=html.replace(/<\\/head>/i,approvedBreadcrumbCss+'</head>');
+ html=html.replace(/<\/head>/i,approvedBreadcrumbCss+'</head>');
  // Approved Plzeň breadcrumb: use existing .crumb/.eyebrow styling, no injected CSS band.
  const h1Index=html.search(/<h1\b/i);
  if(h1Index>=0){
