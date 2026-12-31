@@ -29,17 +29,17 @@ for(const d of active)for(const lang of LANGS){
  const discoveryTitles=['continue exploring europe','pokračujte v objevování evropy','europa weiter entdecken','sigue descubriendo europa','continuez à découvrir l’europe','continua a scoprire l’europa','ontdek verder in europa'];
  if(headings.filter(h=>discoveryTitles.some(t=>h.includes(norm(t)))).length>1)add(d,lang,'duplicate-discovery-section','repeated discovery heading');
  // Breadcrumb shape/style must match Plzeň .crumb > nav.eyebrow, without injected band styles.
- const crumbs=[...html.matchAll(/<nav\\b[^>]*aria-label=["']Breadcrumb["'][^>]*>[\\s\\S]*?<\\/nav>/gi)];
+ const crumbs=[...html.matchAll(/<nav\b[^>]*aria-label=["']Breadcrumb["'][^>]*>[\s\S]*?<\/nav>/gi)];
  if(crumbs.length!==1)add(d,lang,'breadcrumb-count','expected one visible breadcrumb; found '+crumbs.length);
  else{
   const row=crumbs[0][0],cls=row.match(/class=["']([^"']*)["']/i)?.[1]||'';
-  if(!/\\beyebrow\\b/.test(cls)||!html.includes('<div class="crumb">'))add(d,lang,'breadcrumb-shape','expected Plzeň .crumb > nav.eyebrow');
+  if(!/\beyebrow\b/.test(cls)||!html.includes('<div class="crumb">'))add(d,lang,'breadcrumb-shape','expected Plzeň .crumb > nav.eyebrow');
   if(/Europe|Europa|Evropa/i.test(row)&&!/(?:Italia|Italy|Italien|Italië|Česko|Czechia|Tschechien|Deutschland|Germany|Německo)/i.test(row))add(d,lang,'breadcrumb-europe-first','breadcrumb must start with country');
   if(/style=["'][^"']*(?:background|font|padding)/i.test(row)||html.includes('ee-breadcrumbs'))add(d,lang,'breadcrumb-off-template-style','custom breadcrumb background/font/padding');
-  const crumbRules=[...css.matchAll(/([^{}]+)\\{([^{}]*)\\}/g)].filter(x=>/\\.ee-breadcrumbs|\\.breadcrumb/i.test(x[1]));
-  if(crumbRules.some(x=>/background|font-family|font:|padding|color\\s*:/i.test(x[2])))add(d,lang,'breadcrumb-off-template-css','non-Plzeň breadcrumb CSS treatment');
+  const crumbRules=[...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].filter(x=>/\.ee-breadcrumbs|\.breadcrumb/i.test(x[1]));
+  if(crumbRules.some(x=>/background|font-family|font:|padding|color\s*:/i.test(x[2])))add(d,lang,'breadcrumb-off-template-css','non-Plzeň breadcrumb CSS treatment');
   if(!/DM Mono/i.test(css))add(d,lang,'breadcrumb-font-mismatch','approved Plzeň breadcrumb font DM Mono missing');
-  if(/<(?:span|a)[^>]*>\\s*(?:Europe|Europa|Evropa)\\s*›\\s*(?:<[^>]+>)*[^<]+/i.test(row))add(d,lang,'breadcrumb-europe-city-row','forbidden Europe › city row');
+  if(/<(?:span|a)[^>]*>\s*(?:Europe|Europa|Evropa)\s*›\s*(?:<[^>]+>)*[^<]+/i.test(row))add(d,lang,'breadcrumb-europe-city-row','forbidden Europe › city row');
  }
  const headerHtml=html.match(/<header\b[\s\S]*?<\/header>/i)?.[0]||'';
  const headerLocaleAnchors=[...headerHtml.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)].filter(m=>['CS','DE','EN','ES','FR','IT','NL'].includes(norm(m[1]).toUpperCase()));
