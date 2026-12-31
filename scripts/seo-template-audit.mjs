@@ -62,7 +62,7 @@ for(const d of active)for(const lang of LANGS){
   if(!/font[^;]*DM Mono/i.test(eyebrowCss)||!/DM Mono/i.test(css))add(d,lang,'breadcrumb-font-mismatch','breadcrumb must use DM Mono');
   if(!/text-transform\s*:\s*uppercase/i.test(eyebrowCss))add(d,lang,'breadcrumb-uppercase-missing','eyebrow must be uppercase');
   if(!/letter-spacing\s*:\s*(?:1(?:\.2|\.5)?px|1\.2px)/i.test(eyebrowCss))add(d,lang,'breadcrumb-letter-spacing','expected Plzeň eyebrow tracking around 1.2–1.5px');
-  if(!/color\\s*:\\s*#f2a65a/i.test(eyebrowCss)||!/(?:color\\s*:\\s*#f2a65a|color\\s*:\\s*inherit)/i.test(linkCss))add(d,lang,'breadcrumb-amber-links','breadcrumb links inherit or use Plzeň amber #F2A65A');
+  if(!/color\s*:\s*#f2a65a/i.test(eyebrowCss)||!/(?:color\s*:\s*#f2a65a|color\s*:\s*inherit)/i.test(linkCss))add(d,lang,'breadcrumb-amber-links','breadcrumb links inherit or use Plzeň amber #F2A65A');
   if(!/color\s*:\s*#(?:aab7c0|81919d|9aabb7|b9c6cf)/i.test(currentCss))add(d,lang,'breadcrumb-current-muted','current destination must be subdued gray-blue');
   if(!/content\s*:\s*['"]['"]/.test(lineCss)&&!(/content\s*:\s*['"]['"]/.test(lineCss))&&!/width\s*:\s*25px/i.test(lineCss))add(d,lang,'breadcrumb-decorative-line','short amber ::before line is missing');
   if(!/background\s*:\s*#f2a65a/i.test(lineCss))add(d,lang,'breadcrumb-decorative-line-color','decorative line must be amber');
