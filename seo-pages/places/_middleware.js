@@ -60,6 +60,21 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
 }
+function stripDestinationCharacterizingPlaces(html){
+ // This experimental PSČ-layer feature is deferred. Remove its complete section only;
+ // do not replace it with generic text or another list. Nearest 8 and breadcrumbs are independent.
+ const headingPatterns=[
+  /Místa, která vystihují/i,/Orte, die .* prägen/i,/Places that define/i,
+  /Lugares que caracterizan/i,/Les lieux qui définissent/i,/I luoghi simbolo di/i,
+  /Plekken die .* kenmerken/i
+ ];
+ return html.replace(/<section\\b[^>]*>[\\s\\S]*?<\\/section>/gi,section=>{
+  const heading=section.match(/<h[2-4]\\b[^>]*>([\\s\\S]*?)<\\/h[2-4]>/i)?.[1]||"";
+  const text=heading.replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").trim();
+  return headingPatterns.some(pattern=>pattern.test(text))?"":section;
+ });
+}
+
 function blockUnconsentedPartnerScripts(html){
  if(partnerScriptsAllowed(false))return html;
  return html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,script=>/stay22|affiliate|partner-widget/i.test(script)?'':script);
@@ -85,7 +100,7 @@ export async function onRequest(context){
  const regionalHub=(regionRegistry.regions||[]).find(item=>item.route===route&&item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status));
  const page=destination||regionalHub;
  if(!page||!page.supported_languages?.includes(lang))return response;
- let html=blockUnconsentedPartnerScripts(stripInactiveDestinationLinks(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page)));if(!html.includes("</main>"))return htmlResponse(html,response);
+ let html=blockUnconsentedPartnerScripts(stripDestinationCharacterizingPlaces(stripInactiveDestinationLinks(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page))));if(!html.includes("</main>"))return htmlResponse(html,response);
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
