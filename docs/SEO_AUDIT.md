@@ -4,14 +4,14 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T15:14:07.118Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T15:17:03.686Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
 | breadcrumbs-missing-html | 924 |
-| photo-missing-registry | 186 |
+| photo-missing-registry | 175 |
 | duplicate-intro | 88 |
 | breadcrumbs-visible-missing | 55 |
 | upper-breadcrumb-count | 55 |
@@ -32,7 +32,7 @@ Generated: 2026-12-31T15:14:07.118Z | Registry active published/source_implement
 | DE/de-hessen | 22 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 7 |
-| DE/— | 515 |
+| DE/— | 504 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -268,7 +268,6 @@ Generated: 2026-12-31T15:14:07.118Z | Registry active published/source_implement
 - **de-celle — Celle** [*] photo-missing-registry
 - **de-chemnitz — Chemnitz** [*] photo-missing-registry
 - **de-cloppenburg — Cloppenburg** [*] photo-missing-registry
-- **de-cuxhaven — Cuxhaven** [*] photo-missing-registry
 - **de-delbrueck — Delbrück** [cs] breadcrumbs-missing-html
 - **de-delbrueck — Delbrück** [de] breadcrumbs-missing-html
 - **de-delbrueck — Delbrück** [en] breadcrumbs-missing-html
@@ -283,9 +282,6 @@ Generated: 2026-12-31T15:14:07.118Z | Registry active published/source_implement
 - **de-delitzsch — Delitzsch** [fr] breadcrumbs-missing-html
 - **de-delitzsch — Delitzsch** [it] breadcrumbs-missing-html
 - **de-delitzsch — Delitzsch** [nl] breadcrumbs-missing-html
-- **de-delmenhorst — Delmenhorst** [*] photo-missing-registry
-- **de-diepholz — Diepholz** [*] photo-missing-registry
-- **de-dingolfing — Dingolfing** [*] photo-missing-registry
 - **de-doebeln — Döbeln** [cs] breadcrumbs-missing-html
 - **de-doebeln — Döbeln** [de] breadcrumbs-missing-html
 - **de-doebeln — Döbeln** [en] breadcrumbs-missing-html
@@ -293,11 +289,6 @@ Generated: 2026-12-31T15:14:07.118Z | Registry active published/source_implement
 - **de-doebeln — Döbeln** [fr] breadcrumbs-missing-html
 - **de-doebeln — Döbeln** [it] breadcrumbs-missing-html
 - **de-doebeln — Döbeln** [nl] breadcrumbs-missing-html
-- **de-dortmund — Dortmund** [*] photo-missing-registry
-- **de-eisenach — Eisenach** [*] photo-missing-registry
-- **de-emden — Emden** [*] photo-missing-registry
-- **de-eschwege — Eschwege** [*] photo-missing-registry
-- **de-frankfurt-am-main — Frankfurt am Main** [*] photo-missing-registry
 - **de-freiberg — Freiberg** [cs] breadcrumbs-missing-html
 - **de-freiberg — Freiberg** [de] breadcrumbs-missing-html
 - **de-freiberg — Freiberg** [en] breadcrumbs-missing-html
@@ -319,8 +310,6 @@ Generated: 2026-12-31T15:14:07.118Z | Registry active published/source_implement
 - **de-freudenstadt — Freudenstadt** [fr] breadcrumbs-missing-html
 - **de-freudenstadt — Freudenstadt** [it] breadcrumbs-missing-html
 - **de-freudenstadt — Freudenstadt** [nl] breadcrumbs-missing-html
-- **de-friesoythe — Friesoythe** [*] photo-missing-registry
-- **de-fuerstenwalde-spree — Fürstenwalde/Spree** [*] photo-missing-registry
 - **de-garbsen — Garbsen** [*] photo-missing-registry
 - **de-glauchau — Glauchau** [cs] breadcrumbs-missing-html
 - **de-glauchau — Glauchau** [de] breadcrumbs-missing-html
