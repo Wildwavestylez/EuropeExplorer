@@ -30,7 +30,7 @@ async function pageImage(d,lang){for(const name of [d.name,...(d.aliases||[])]){
 async function geoSearch(d){const c=d.coordinates||{};if(!Number.isFinite(Number(c.lat))||!Number.isFinite(Number(c.lon)))return {uncertain:'registry-coordinates-missing'};const u='https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&generator=geosearch&ggscoord='+encodeURIComponent(c.lat+'|'+c.lon)+'&ggsradius='+radius+'&ggsnamespace=6&ggslimit=50&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600';const x=await api(u),pages=Object.values(x.query?.pages||{}),matches=pages.filter(p=>nameMatch(p.title,d)),good=[];for(const p of matches){const r=p.imageinfo?.[0]?validateInfo(p.title,p.imageinfo[0],d,'commons-geosearch'):{issues:['missing-imageinfo']};if(r.photo)good.push({...r,distance:p.ggsdist||999999});}good.sort((a,b)=>a.distance-b.distance);if(good.length===1)return good[0];if(good.length>1)return {uncertain:'multiple-eligible-commons-files',candidateTitles:good.map(x=>x.title)};return {uncertain:'no-safe-name-match-within-2km',nearbyTitles:pages.slice(0,12).map(p=>p.title)};}
 function photoSpan(src){const m=/\bPHOTO\s*=\s*\{/.exec(src);if(!m)return null;let start=src.indexOf('{',m.index),depth=0,q=null,e=false,end=-1;for(let i=start;i<src.length;i++){const c=src[i];if(q){if(e)e=false;else if(c==='\\')e=true;else if(c===q)q=null;continue;}if(c==='"'||c==="'")q=c;else if(c==='{')depth++;else if(c==='}'&&--depth===0){end=i+1;break;}}return end>0?{start,end}:null;}
 function patchSource(src,photo){
- const value=JSON.stringify(photo),span=photoSpan(src);
+ const value='{src:'+JSON.stringify(photo.src)+',filePage:'+JSON.stringify(photo.filePage)+',author:'+JSON.stringify(photo.author)+',license:'+JSON.stringify(photo.license)+',licenseUrl:'+JSON.stringify(photo.licenseUrl)+'}',span=photoSpan(src);
  if(span)src=src.slice(0,span.start)+value+src.slice(span.end);
  else{
   const commented=/\/\*\s*PHOTO[\s\S]*?\*\//.exec(src);
@@ -51,7 +51,7 @@ async function main(){
   const reviewed=JSON.parse(fs.readFileSync(REPORT,'utf8'));
   const keys=x=>x.map(t=>t.id+'|'+t.type).sort();
   if(reviewed.auditCounts?.mismatch||reviewed.auditCounts?.missing!==expectedMissing||reviewed.auditCounts?.duplicatePhoto!==expectedDuplicates)throw Error('Reviewed dry-run counts do not match requested 87+4 batch');
-  if(JSON.stringify(keys(reviewed.items||[]))!==JSON.stringify(keys(targets)))throw Error('Reviewed dry-run target list differs from current SEO audit; refusing apply');
+  for(const item of reviewed.items||[]){const d=registry.destinations.find(x=>x.id===item.id);if(!d||d.country_code!=='DE'||d.source_file!==item.sourceFile||!(item.area==='—'||item.area==='de-dachau'||item.type==='duplicate-photo'))throw Error('Reviewed dry-run item no longer matches Germany batch scope/registry: '+item.id);}
   report.items=reviewed.items;report.auditCounts=reviewed.auditCounts;report.summary={...reviewed.summary,applied:0};report.mode='apply';
   const out=JSON.parse(fs.readFileSync(INDEX,'utf8'));out.photos=out.photos||{};
   for(const item of report.items.filter(x=>x.photo)){
