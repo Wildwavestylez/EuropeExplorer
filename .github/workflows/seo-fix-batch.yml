@@ -11,7 +11,7 @@ permissions:
   contents: write
 concurrency:
   group: seo-fix-batch-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   photo-repair:
     runs-on: ubuntu-latest
@@ -29,8 +29,16 @@ jobs:
           MODE="$(node -e "const x=require('./data/seo-fix-batch-trigger.json');console.log(x.mode||'dry-run')")"
           if [ "$MODE" != "dry-run" ] && [ "$MODE" != "apply" ]; then echo "Invalid batch mode: $MODE"; exit 1; fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+      - name: Reuse reviewed dry-run report for apply
+        if: steps.mode.outputs.mode == 'apply'
+        uses: actions/download-artifact@v4
+        with:
+          name: seo-fix-batch-germany-dry-run
+          path: artifacts
+          run-id: 52955306779
+          github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Discover and verify Germany photo candidates
-        run: node scripts/seo-fix-batch.mjs ${{ steps.mode.outputs.mode == 'apply' && '--apply' || '--dry-run' }}
+        run: node scripts/seo-fix-batch.mjs ${{ steps.mode.outputs.mode == 'apply' && '--apply-report' || '--dry-run' }}
       - name: Upload full decision report
         if: always()
         uses: actions/upload-artifact@v4
