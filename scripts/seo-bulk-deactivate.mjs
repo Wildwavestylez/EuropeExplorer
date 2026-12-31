@@ -114,7 +114,7 @@ const explicitOverrides = new Map([
   ["SEO:737", "ch-baden-aargau"],
   ["SEO:1119", "de-tegernsee"],
   ["SEO:1125", "de-tegernsee-lake"],
-  ["SEO:1180", "de-wendelstein"],
+  ["SEO:562", "at-mondsee-lake"],\n  ["SEO:1180", "de-wendelstein"],
   ["Roháče a Roháčske plesá", "sk-rohace-rohacske-plesa"],
   ["Vigľašský zámok", "sk-viglassky-zamok"],
   ["Kláštor Bzovík", "sk-klastor-bzovik"],
