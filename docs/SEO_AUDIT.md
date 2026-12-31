@@ -4,14 +4,14 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T16:37:39.473Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T16:37:42.225Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
 | breadcrumbs-missing-html | 924 |
-| photo-missing-registry | 153 |
+| photo-missing-registry | 141 |
 | duplicate-intro | 88 |
 | breadcrumbs-visible-missing | 55 |
 | upper-breadcrumb-count | 55 |
@@ -49,15 +49,13 @@ Generated: 2026-12-31T16:37:39.473Z | Registry active published/source_implement
 | IT/it-marche | 64 |
 | IT/it-matera | 7 |
 | IT/it-molise | 3 |
-| IT/it-piemonte | 5 |
 | IT/it-puglia | 28 |
 | IT/it-sicilia | 29 |
-| IT/it-torino | 1 |
 | IT/it-toscana | 133 |
 | IT/it-trentino-alto-adige | 32 |
 | IT/it-umbria | 28 |
-| IT/it-valle-daosta | 2 |
-| IT/— | 145 |
+| IT/it-valle-daosta | 1 |
+| IT/— | 140 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -1007,14 +1005,6 @@ Generated: 2026-12-31T16:37:39.473Z | Registry active published/source_implement
 - **it-isernia — Isernia** [*] photo-missing-registry
 - **it-venafro — Venafro** [*] photo-missing-registry
 
-### IT/it-piemonte
-
-- **it-borgomanero — Borgomanero** [*] photo-missing-registry
-- **it-torino — Torino** [*] photo-missing-registry
-- **it-verbania — Verbania** [*] photo-missing-registry
-- **it-vercelli — Vercelli** [*] photo-missing-registry
-- **it-borgosesia — Borgosesia** [*] photo-missing-registry
-
 ### IT/it-puglia
 
 - **it-lecce — Lecce** [cs] breadcrumbs-missing-html
@@ -1077,10 +1067,6 @@ Generated: 2026-12-31T16:37:39.473Z | Registry active published/source_implement
 - **it-gela — Gela** [fr] breadcrumbs-missing-html
 - **it-gela — Gela** [it] breadcrumbs-missing-html
 - **it-gela — Gela** [nl] breadcrumbs-missing-html
-
-### IT/it-torino
-
-- **it-moncalieri — Moncalieri** [*] photo-missing-registry
 
 ### IT/it-toscana
 
@@ -1286,17 +1272,11 @@ Generated: 2026-12-31T16:37:39.473Z | Registry active published/source_implement
 
 ### IT/it-valle-daosta
 
-- **it-aosta — Aosta** [*] photo-missing-registry
 - **it-sarre — Sarre** [*] photo-missing-registry
 
 ### IT/—
 
-- **it-mantova — Mantova** [*] photo-missing-registry
 - **it-lissone — Lissone** [*] photo-missing-registry
-- **it-piemonte — Piemonte** [*] photo-missing-registry
-- **it-domodossola — Domodossola** [*] photo-missing-registry
-- **it-valle-daosta — Valle d’Aosta** [*] photo-missing-registry
-- **it-liguria — Liguria** [*] photo-missing-registry
 - **it-trentino-alto-adige — Trentino-Alto Adige/Südtirol** [*] photo-missing-registry
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [de] duplicate-intro — matches it-trentino-alto-adige/de
