@@ -65,6 +65,7 @@ export async function buildRelationsFromSpatialShards({
   }
 
   // This file is selected for full geography regeneration when regional exclusion changes.
+// Regional hubs are filtered from source and candidate sets before any global graph build.
 const active = registry.destinations.filter(eligible);
 if (active.some(destination => regionalHubIds.has(destination.id))) {
   throw new Error('Regional hub pages must never be global Nearest Eight sources.');
