@@ -328,3 +328,12 @@ Do not claim hotel search, Stay22 integration, affiliate tracking, or commission
 
 
 Implementation note (2026-12-31): shared middleware recognizes source breadcrumb classes `eyebrow`, `breadcrumb`, and `crumb`, plus localized `aria-label="Breadcrumb"`, so it reuses the page's upper trail and only appends the lower trail.
+
+
+## 19. Breadcrumb duplication cleanup (2026-12-31)
+
+- Keep exactly the Plzeň-standard upper breadcrumb rendered by the destination page (for example `AUSTRIA › UPPER AUSTRIA › HALLSTATT`).
+- Remove the redundant generated/page-source row that begins `Europe / Europa / Evropa › …`, whether it appears at the top or inside the story between “Did you know?” and Nearest 8.
+- Preserve the standard lower breadcrumbs/footer trail.
+- The space between the “Did you know?” panel and Nearest 8 remains reserved for the dormant Stay22 CTA; affiliate feature flag stays OFF, so no visible CTA/widget is rendered.
+- Shared middleware applies the cleanup to all active destination pages and seven locales. Audit rendered output in multiple countries/locales and assert one Plzeň-standard upper breadcrumb, no Europe-prefix middle row, and intact lower breadcrumb.
