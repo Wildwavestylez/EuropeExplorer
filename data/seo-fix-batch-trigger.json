@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
-  "batch": "Germany normalized-URL/strong-match dry-run offset 0 size 10",
+  "mode": "apply",
+  "batch": "Germany reviewed dry-run #59 offset 0 size 10; apply 8 validated photos, retain 2 uncertain",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
-  "previousDryRunWorkflowRun": null,
+  "previousDryRunWorkflowRun": 52975216061,
   "completedApplyWorkflowRun": null,
   "completedApplyCommit": null,
-  "applyAfterReview": false,
+  "applyAfterReview": true,
   "scriptRevision": "7b589ff586b9e31197c1ec23e2cf735bec6974b1",
   "batchOffset": 0,
   "batchSize": 10,
-  "runNote": "Rerun Germany photo dry-run 0-9 with canonical upload.wikimedia.org HTTPS URLs, tracking query removal, and score-margin exception only for exact place-name/file-or-category match plus coordinates within 5 km; strict license, author and dimensions retained. (retrigger)"
+  "runNote": "Apply only 8 photo-bearing items from successful reviewed dry-run #52975216061 (offset 0 size 10): Markgräfliches Opernhaus Bayreuth duplicate-photo, Passau Dom St. Stephan duplicate-photo, Alfeld (Leine), Bad Bentheim, Bad Harzburg, Bad Liebenstein, Bad Pyrmont, Bad Zwischenahn. Leave KZ-Gedenkstätte Dachau (best-candidate-margin-too-small) and Bad Belzig (license-not-allowed:FAL) untouched. Regenerate photo index/build/audit and verify production CI+deploy."
 }
