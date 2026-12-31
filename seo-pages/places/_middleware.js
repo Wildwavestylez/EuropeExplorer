@@ -121,12 +121,20 @@ function enforceDisclosureAndLanguagePlacement(html,lang,destination){
   if(footer){if(!disclosureText.test(footer[0]))html=html.replace(footer[0],footer[0].replace(/<\/footer>/i,disclosure+'</footer>'));}
   else html=html.replace(/<\/body>/i,'<footer class="ee-affiliate-footer">'+disclosure+'</footer></body>');
  }
- // Add one canonical language selector to header when a header exists and lacks one.
+ // Avoid duplicating a source renderer's header language row. If source already has
+ // a complete locale set, remove the middleware-injected selector and keep source row.
  const header=html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i);
- if(header&&!/(?:language-switcher|lang-selector|locale-selector|class=["'][^"']*\blangs)/i.test(header[0])){
-  const route=destination?.route||'';
-  const selector='<nav class="ee-language-switcher" aria-label="Languages">'+['cs','de','en','es','fr','it','nl'].map(locale=>'<a href="/'+locale+route+'" lang="'+locale+'">'+locale.toUpperCase()+'</a>').join(' · ')+'</nav>';
-  html=html.replace(header[0],header[0].replace(/<\/header>/i,selector+'</header>'));
+ if(header){
+  const localeLinks=(header[0].match(/<a\b[^>]*>(?:\s|<[^>]*>)*(?:CS|DE|EN|ES|FR|IT|NL)(?:\s|<[^>]*>)*<\/a>/gi)||[]).length;
+  const sourceHasLocaleSet=localeLinks>=5||/(?:language|locale|lang|langs)[-_ ]?(?:switcher|selector|links)?/i.test(header[0])&&localeLinks>=3;
+  if(sourceHasLocaleSet){
+   const clean=header[0].replace(/<nav\b[^>]*class=["'][^"']*\bee-language-switcher\b[^"']*["'][^>]*>[\s\S]*?<\/nav>/gi,'');
+   html=html.replace(header[0],clean);
+  }else{
+   const route=destination?.route||'';
+   const selector='<nav class="ee-language-switcher" aria-label="Languages">'+['cs','de','en','es','fr','it','nl'].map(locale=>'<a href="/'+locale+route+'" lang="'+locale+'">'+locale.toUpperCase()+'</a>').join(' · ')+'</nav>';
+   html=html.replace(header[0],header[0].replace(/<\/header>/i,selector+'</header>'));
+  }
  }
  return html;
 }
