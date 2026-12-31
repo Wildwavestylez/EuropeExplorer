@@ -1,5 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/f/ff/ZwischenahnerMeer.jpg",filePage:"https://commons.wikimedia.org/wiki/File:ZwischenahnerMeer.jpg",author:"SebMe",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"};
 const SITE='https://europe-explorer.org', SLUG='/places/germany/bad-zwischenahn', DESTINATION_ID='de-bad-zwischenahn'
 const CENTER={lat:'53.1833',lon:'8.0167',zoom:'15'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'

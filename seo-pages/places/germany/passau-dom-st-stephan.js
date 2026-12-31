@@ -5,7 +5,7 @@ const SLUG='/places/germany/passau-dom-st-stephan'
 const ID='de-passau-dom-st-stephan'
 const CENTER={lat:'48.57478',lon:'13.46335',zoom:'17'}
 const LANGS=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Passau-Rathaus-Dom-02-2017-gje.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Passau-Rathaus-Dom-02-2017-gje.jpg',author:'Gerd Eichmann',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/6/60/Passauer_Dom.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Passauer_Dom.jpg",author:"Aconcagua",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const N={cs:'Pasovský dóm sv. Štěpána',de:'Dom St. Stephan',en:'St Stephen’s Cathedral',es:'Catedral de San Esteban',fr:'Cathédrale Saint-Étienne',it:'Duomo di Santo Stefano',nl:'Dom van Sint-Stefanus'}
 const CITY={cs:'Pasov',de:'Passau',en:'Passau',es:'Passau',fr:'Passau',it:'Passau',nl:'Passau'}
 const T={

@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/bad-bentheim', DESTINATION_ID='de-bad-bentheim'
 const CENTER={lat:'52.3025',lon:'7.1570',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bentheim,_Burg_Bentheim_--_2014_--_9524.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Bad_Bentheim,_Burg_Bentheim_--_2014_--_9524.jpg',author:'Dietmar Rabich',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const IMAGE="https://upload.wikimedia.org/wikipedia/commons/6/61/Kanon_Kasteel_Bentheim.JPG"
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/6/61/Kanon_Kasteel_Bentheim.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Kanon_Kasteel_Bentheim.JPG",author:"Tubantia",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

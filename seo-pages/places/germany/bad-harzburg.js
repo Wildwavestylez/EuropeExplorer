@@ -5,7 +5,7 @@ const SLUG='/places/germany/bad-harzburg'
 const DESTINATION_ID='de-bad-harzburg'
 const CENTER={lat:'51.8827',lon:'10.5595',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/8/8b/Bad_Harzburg_asv2022-06_img08_Harzburg.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Bad_Harzburg_asv2022-06_img08_Harzburg.jpg',author:'A.Savin',license:'Free Art License',licenseUrl:'http://artlibre.org/licence/lal/en'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/3/31/HarzburgKlBurgberg.jpg",filePage:"https://commons.wikimedia.org/wiki/File:HarzburgKlBurgberg.jpg",author:"Kassandro",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

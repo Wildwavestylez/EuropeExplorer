@@ -1,7 +1,7 @@
 import { localLandmarkDiscoveryHtml } from '../../_lib/local-cluster-discovery.js'
 
 const SITE='https://europe-explorer.org',SLUG='/places/germany/markgraefliches-opernhaus-bayreuth',ID='de-markgraefliches-opernhaus-bayreuth',CENTER={lat:'49.944267',lon:'11.578863',zoom:'17'},LANGS=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Bayreuth%2C_Markgr%C3%A4fliches%20Opernhaus%20%281%29.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Bayreuth,_Markgr%C3%A4fliches_Opernhaus_(1).jpg',author:'Palickap',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/d0/Markgr%C3%A4fliches_Opernhaus_Bayreuth_001.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Markgräfliches_Opernhaus_Bayreuth_001.jpg",author:"DALIBRI",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const N={cs:'Markgräfliches Opernhaus Bayreuth',de:'Markgräfliches Opernhaus Bayreuth',en:'Bayreuth Margravial Opera House',es:'Ópera de los Margraves de Bayreuth',fr:'Opéra des Margraves de Bayreuth',it:'Teatro dell’Opera dei Margravi di Bayreuth',nl:'Markgrafelijk Operahuis Bayreuth'}
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'}
 const T={
