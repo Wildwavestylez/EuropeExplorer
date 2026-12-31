@@ -65,7 +65,7 @@ async function pageImage(d,lang){
   const pc=p.coordinates?.[0],dc=d.coordinates||{},distance=pc?distanceMeters(Number(dc.lat),Number(dc.lon),Number(pc.lat),Number(pc.lon)):Infinity;
   const qid=p.pageprops?.wikibase_item||null;
   const titleRelated=exact||names.some(n=>titleNorm.includes(n)&&(titleNorm.includes('(')||/district|county|kreis|landkreis|gemeinde|city|town/.test(titleNorm)));
-  const qidMatches=Boolean(qid&&(d.wikidata_qid||d.wikidata||d.wikidata_id)&&qid===String(d.wikidata_qid||d.wikidata||d.wikidata_id).replace(/^https?:\\/\\/www\\.wikidata\\.org\\/wiki\\//,''));const coordinateRelated=distance<=wikiRadius;
+  const qidMatches=Boolean(qid&&(d.wikidata_qid||d.wikidata||d.wikidata_id)&&qid===String(d.wikidata_qid||d.wikidata||d.wikidata_id).replace('https://www.wikidata.org/wiki/',''));const coordinateRelated=distance<=wikiRadius;
   if(!((titleRelated&&coordinateRelated)||qidMatches))continue;
   const f=p.thumbnail.source.match(/\\/commons\\/thumb\\/[^/]+\\/[^/]+\\/([^/]+)\\//)?.[1]||p.thumbnail.source.match(/\\/commons\\/([^/]+)$/)?.[1];if(!f)continue;
   const file='File:'+decodeURIComponent(f).replace(/_/g,' '),r=await commonsInfo(file,d,'wikipedia-pageimage:'+lang,false);
