@@ -176,7 +176,7 @@ const LANGS = {
 const SUPPORTED = Object.keys(LANGS)
 const PHOTO = {
   src:'https://commons.wikimedia.org/wiki/Special:FilePath/National_Theatre_Prague_2026.JPG?width=1280',
-  file:'https://commons.wikimedia.org/wiki/File:National_Theatre_Prague_2026.JPG',
+  filePage:'https://commons.wikimedia.org/wiki/File:National_Theatre_Prague_2026.JPG',
   author:'Mike is Michi', license:'CC BY-SA 4.0', licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 function esc(value='') { return String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])) }
