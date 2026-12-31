@@ -81,24 +81,40 @@ function blockUnconsentedPartnerScripts(html){
 }
 
 
-function enforceDisclosureAndLanguagePlacement(html){
- const disclosures=[];
- html=html.replace(/<(?:div|p|section)[^>]*class=["'][^"']*affiliate-disclosure[^"']*["'][^>]*>[\s\S]*?<\/(?:div|p|section)>/gi,match=>{disclosures.push(match);return '';});
- if(disclosures.length){
-  const footer=html.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/i);
-  if(footer)html=html.replace(footer[0],footer[0].replace(/<\/footer>/i,disclosures.join('')+'</footer>'));
-  else html=html.replace(/<\/main>/i,disclosures.join('')+'</main>');
+function enforceDisclosureAndLanguagePlacement(html,lang,destination){
+ // Remove disclosure markup and disclosure copy from editorial/main content regardless
+ // of wrapper class or whether it came from a legacy source renderer.
+ const disclosureText=/(?:affiliate disclosure|affiliate links? (?:may|might)|we earn commission|we may earn a commission|werbehinweis|affiliat(?:e|en)?[- ](?:hinweis|links?)|divulgation d’affiliation|enlaces de afiliados|link di affiliazione|partner links?)/i;
+ html=html.replace(/<main\\b[^>]*>[\\s\\S]*?<\\/main>/i,main=>{
+  main=main.replace(/<(div|p|section|aside|small|span)[^>]*>([\\s\\S]*?)<\\/\\1>/gi,(block,tag,inner)=>disclosureText.test(inner.replace(/<[^>]*>/g,' '))?'':block);
+  main=main.replace(/<(?:div|p|section|aside|small)[^>]*class=["'][^"']*(?:affiliate|disclosure|partner[-_ ]?notice)[^"']*["'][^>]*>[\\s\\S]*?<\\/(?:div|p|section|aside|small)>/gi,'');
+  // Strip any remaining bare disclosure paragraph/text block from main.
+  main=main.replace(/<p\\b[^>]*>[\\s\\S]*?(?:affiliate disclosure|affiliate links? (?:may|might)|we earn commission|we may earn a commission|werbehinweis|divulgation d’affiliation|enlaces de afiliados|link di affiliazione)[\\s\\S]*?<\\/p>/gi,'');
+  // Legacy language selectors in main are removed; the canonical selector lives in header.
+  main=main.replace(/<(?:nav|p|div|section)[^>]*class=["'][^"']*(?:\\blangs\\b|language-links|language-switcher|lang-selector|locale-selector)[^"']*["'][^>]*>[\\s\\S]*?<\\/(?:nav|p|div|section)>/gi,'');
+  main=main.replace(/<nav\\b[^>]*(?:aria-label=["'][^"']*(?:language|locale)[^"']*["']|class=["'][^"']*(?:language|locale)[^"']*["'])[^>]*>[\\s\\S]*?<\\/nav>/gi,'');
+  return main;
+ });
+ // Ensure disclosure is in footer only. If a source footer contains one, preserve it;
+ // otherwise append the approved localized disclosure.
+ const disclosure=affiliateDisclosureHtml(lang);
+ if(disclosure){
+  const footer=html.match(/<footer\\b[^>]*>[\\s\\S]*?<\\/footer>/i);
+  if(footer){
+   if(!disclosureText.test(footer[0]))html=html.replace(footer[0],footer[0].replace(/<\\/footer>/i,disclosure+'<\\/footer>'));
+  }else{
+   html=html.replace(/<main\\b[^>]*>[\\s\\S]*?<\\/main>/i,main=>main.replace(/<\\/main>/i,disclosure+'<\\/main>'));
+  }
  }
- const headerEnd=html.search(/<\/header\s*>/i);
- if(headerEnd>=0){
-  const moved=[];
-  html=html.replace(/<nav\b[^>]*(?:language|lang|locale)[^>]*>[\s\S]*?<\/nav>/gi,match=>{const pos=html.indexOf(match);if(pos>headerEnd){moved.push(match);return '';}return match;});
-  html=html.replace(/<p\b[^>]*class=["'][^"']*\b(?:langs|language-links)\b[^"']*["'][^>]*>[\s\S]*?(?:CS|DE|EN|ES|FR|IT|NL)[\s\S]*?<\/p>/gi,match=>{moved.push(match);return '';});
-  if(moved.length){const close=html.search(/<\/header\s*>/i);html=html.slice(0,close)+moved.join('')+html.slice(close);}
+ // Normalize legacy language switchers into the header; header selector is allowed.
+ const header=html.match(/<header\\b[^>]*>[\\s\\S]*?<\\/header>/i);
+ if(header&&!/(?:language-switcher|lang-selector|locale-selector|class=["'][^"']*langs)/i.test(header[0])){
+  const route=destination?.route||'';
+  const selector='<nav class="ee-language-switcher" aria-label="Languages">'+['cs','de','en','es','fr','it','nl'].map(locale=>'<a href="/'+locale+route+'" lang="'+locale+'">'+locale.toUpperCase()+'</a>').join(' · ')+'</nav>';
+  html=html.replace(header[0],header[0].replace(/<\\/header>/i,selector+'<\\/header>'));
  }
  return html;
 }
-
 function stripInactiveDestinationLinks(html){
  const pausedRoutes=new Set(registry.destinations.filter(d=>d.record_status!=="active"&&d.route).map(d=>d.route.replace(/\/$/,'')));
  return html.replace(/<a\b([^>]*?)href=(["'])(\/[a-z]{2}\/places\/[^"']+|https?:\/\/europe-explorer\.org\/[a-z]{2}\/places\/[^"']+)\2([^>]*)>([\s\S]*?)<\/a>/gi,(tag,before,quote,href,after,inner)=>{
