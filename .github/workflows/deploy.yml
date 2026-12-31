@@ -600,7 +600,7 @@ jobs:
             console.log('Fallback Nearest 8 PASS: ' + slug + ' registry/source/artifact exists and renders exactly 8 discovery cards.')
           }
           for (const item of [
-            { route: '/places/austria/admont', country: 'AT', slug: 'admont' },
+            { route: '/places/austria/salzburg', country: 'AT', slug: 'salzburg' },
             { route: '/places/germany/weimar', country: 'DE', slug: 'weimar' },
             { route: '/places/czechia/prague', country: 'CZ', slug: 'prague' }
           ]) {
