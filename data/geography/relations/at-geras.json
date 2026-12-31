@@ -3,30 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-drosendorf-zissersdorf",
-        "name": "Drosendorf-Zissersdorf",
-        "route": "/places/austria/drosendorf-zissersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-raabs-an-der-thaya",
-        "name": "Raabs an der Thaya",
-        "route": "/places/austria/raabs-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-hardegg",
-        "name": "Hardegg",
-        "route": "/places/austria/hardegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-horn",
         "name": "Horn",
         "route": "/places/austria/horn",
@@ -35,64 +11,64 @@
         "distance_km": 15
       },
       {
-        "id": "at-pulkau",
-        "name": "Pulkau",
-        "route": "/places/austria/pulkau",
-        "country_code": "AT",
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 17
+        "distance_km": 28
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 28
       },
       {
-        "id": "at-eggenburg",
-        "name": "Eggenburg",
-        "route": "/places/austria/eggenburg",
-        "country_code": "AT",
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 30
       },
       {
-        "id": "at-retz",
-        "name": "Retz",
-        "route": "/places/austria/retz",
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 21
+        "distance_km": 40
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "de": [
       {
-        "id": "at-drosendorf-zissersdorf",
-        "name": "Drosendorf-Zissersdorf",
-        "route": "/places/austria/drosendorf-zissersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-raabs-an-der-thaya",
-        "name": "Raabs an der Thaya",
-        "route": "/places/austria/raabs-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-hardegg",
-        "name": "Hardegg",
-        "route": "/places/austria/hardegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-horn",
         "name": "Horn",
         "route": "/places/austria/horn",
@@ -101,64 +77,64 @@
         "distance_km": 15
       },
       {
-        "id": "at-pulkau",
-        "name": "Pulkau",
-        "route": "/places/austria/pulkau",
-        "country_code": "AT",
+        "id": "cz-znojmo",
+        "name": "Znaim",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 17
+        "distance_km": 28
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 28
       },
       {
-        "id": "at-eggenburg",
-        "name": "Eggenburg",
-        "route": "/places/austria/eggenburg",
-        "country_code": "AT",
+        "id": "cz-moravske-budejovice",
+        "name": "Mährisch-Budwitz",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 30
       },
       {
-        "id": "at-retz",
-        "name": "Retz",
-        "route": "/places/austria/retz",
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Datschitz",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 21
+        "distance_km": 40
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "en": [
       {
-        "id": "at-drosendorf-zissersdorf",
-        "name": "Drosendorf-Zissersdorf",
-        "route": "/places/austria/drosendorf-zissersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-raabs-an-der-thaya",
-        "name": "Raabs an der Thaya",
-        "route": "/places/austria/raabs-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-hardegg",
-        "name": "Hardegg",
-        "route": "/places/austria/hardegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-horn",
         "name": "Horn",
         "route": "/places/austria/horn",
@@ -167,64 +143,64 @@
         "distance_km": 15
       },
       {
-        "id": "at-pulkau",
-        "name": "Pulkau",
-        "route": "/places/austria/pulkau",
-        "country_code": "AT",
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 17
+        "distance_km": 28
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 28
       },
       {
-        "id": "at-eggenburg",
-        "name": "Eggenburg",
-        "route": "/places/austria/eggenburg",
-        "country_code": "AT",
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 30
       },
       {
-        "id": "at-retz",
-        "name": "Retz",
-        "route": "/places/austria/retz",
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 21
+        "distance_km": 40
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "es": [
       {
-        "id": "at-drosendorf-zissersdorf",
-        "name": "Drosendorf-Zissersdorf",
-        "route": "/places/austria/drosendorf-zissersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-raabs-an-der-thaya",
-        "name": "Raabs an der Thaya",
-        "route": "/places/austria/raabs-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-hardegg",
-        "name": "Hardegg",
-        "route": "/places/austria/hardegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-horn",
         "name": "Horn",
         "route": "/places/austria/horn",
@@ -233,64 +209,64 @@
         "distance_km": 15
       },
       {
-        "id": "at-pulkau",
-        "name": "Pulkau",
-        "route": "/places/austria/pulkau",
-        "country_code": "AT",
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 17
+        "distance_km": 28
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 28
       },
       {
-        "id": "at-eggenburg",
-        "name": "Eggenburg",
-        "route": "/places/austria/eggenburg",
-        "country_code": "AT",
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 30
       },
       {
-        "id": "at-retz",
-        "name": "Retz",
-        "route": "/places/austria/retz",
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 21
+        "distance_km": 40
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "fr": [
       {
-        "id": "at-drosendorf-zissersdorf",
-        "name": "Drosendorf-Zissersdorf",
-        "route": "/places/austria/drosendorf-zissersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-raabs-an-der-thaya",
-        "name": "Raabs an der Thaya",
-        "route": "/places/austria/raabs-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-hardegg",
-        "name": "Hardegg",
-        "route": "/places/austria/hardegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-horn",
         "name": "Horn",
         "route": "/places/austria/horn",
@@ -299,64 +275,64 @@
         "distance_km": 15
       },
       {
-        "id": "at-pulkau",
-        "name": "Pulkau",
-        "route": "/places/austria/pulkau",
-        "country_code": "AT",
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 17
+        "distance_km": 28
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 28
       },
       {
-        "id": "at-eggenburg",
-        "name": "Eggenburg",
-        "route": "/places/austria/eggenburg",
-        "country_code": "AT",
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 30
       },
       {
-        "id": "at-retz",
-        "name": "Retz",
-        "route": "/places/austria/retz",
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 21
+        "distance_km": 40
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "it": [
       {
-        "id": "at-drosendorf-zissersdorf",
-        "name": "Drosendorf-Zissersdorf",
-        "route": "/places/austria/drosendorf-zissersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-raabs-an-der-thaya",
-        "name": "Raabs an der Thaya",
-        "route": "/places/austria/raabs-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-hardegg",
-        "name": "Hardegg",
-        "route": "/places/austria/hardegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-horn",
         "name": "Horn",
         "route": "/places/austria/horn",
@@ -365,64 +341,64 @@
         "distance_km": 15
       },
       {
-        "id": "at-pulkau",
-        "name": "Pulkau",
-        "route": "/places/austria/pulkau",
-        "country_code": "AT",
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 17
+        "distance_km": 28
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 28
       },
       {
-        "id": "at-eggenburg",
-        "name": "Eggenburg",
-        "route": "/places/austria/eggenburg",
-        "country_code": "AT",
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 30
       },
       {
-        "id": "at-retz",
-        "name": "Retz",
-        "route": "/places/austria/retz",
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 21
+        "distance_km": 40
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "nl": [
       {
-        "id": "at-drosendorf-zissersdorf",
-        "name": "Drosendorf-Zissersdorf",
-        "route": "/places/austria/drosendorf-zissersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-raabs-an-der-thaya",
-        "name": "Raabs an der Thaya",
-        "route": "/places/austria/raabs-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-hardegg",
-        "name": "Hardegg",
-        "route": "/places/austria/hardegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-horn",
         "name": "Horn",
         "route": "/places/austria/horn",
@@ -431,36 +407,60 @@
         "distance_km": 15
       },
       {
-        "id": "at-pulkau",
-        "name": "Pulkau",
-        "route": "/places/austria/pulkau",
-        "country_code": "AT",
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 17
+        "distance_km": 28
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 28
       },
       {
-        "id": "at-eggenburg",
-        "name": "Eggenburg",
-        "route": "/places/austria/eggenburg",
-        "country_code": "AT",
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 30
       },
       {
-        "id": "at-retz",
-        "name": "Retz",
-        "route": "/places/austria/retz",
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 21
+        "distance_km": 40
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ]
   }

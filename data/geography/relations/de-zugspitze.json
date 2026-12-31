@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 4
-      },
-      {
         "id": "de-garmisch-partenkirchen",
         "name": "Garmisch-Partenkirchen",
         "route": "/places/germany/garmisch-partenkirchen",
@@ -19,64 +11,64 @@
         "distance_km": 11
       },
       {
-        "id": "de-partnachklamm",
-        "name": "Partnachklamm",
-        "route": "/places/germany/partnachklamm",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-schloss-linderhof",
-        "name": "Schloss Linderhof",
-        "route": "/places/germany/schloss-linderhof",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "de-kloster-ettal",
-        "name": "Kloster Ettal",
-        "route": "/places/germany/kloster-ettal",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
-        "id": "de-oberammergau",
-        "name": "Oberammergau",
-        "route": "/places/germany/oberammergau",
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "de": [
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 4
-      },
-      {
         "id": "de-garmisch-partenkirchen",
         "name": "Garmisch-Partenkirchen",
         "route": "/places/germany/garmisch-partenkirchen",
@@ -85,64 +77,64 @@
         "distance_km": 11
       },
       {
-        "id": "de-partnachklamm",
-        "name": "Partnachklamm",
-        "route": "/places/germany/partnachklamm",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-schloss-linderhof",
-        "name": "Schloss Linderhof",
-        "route": "/places/germany/schloss-linderhof",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "de-kloster-ettal",
-        "name": "Kloster Ettal",
-        "route": "/places/germany/kloster-ettal",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
-        "id": "de-oberammergau",
-        "name": "Oberammergau",
-        "route": "/places/germany/oberammergau",
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "en": [
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 4
-      },
-      {
         "id": "de-garmisch-partenkirchen",
         "name": "Garmisch-Partenkirchen",
         "route": "/places/germany/garmisch-partenkirchen",
@@ -151,64 +143,64 @@
         "distance_km": 11
       },
       {
-        "id": "de-partnachklamm",
-        "name": "Partnach Gorge",
-        "route": "/places/germany/partnachklamm",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-schloss-linderhof",
-        "name": "Linderhof Palace",
-        "route": "/places/germany/schloss-linderhof",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "de-kloster-ettal",
-        "name": "Ettal Abbey",
-        "route": "/places/germany/kloster-ettal",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
-        "id": "de-oberammergau",
-        "name": "Oberammergau",
-        "route": "/places/germany/oberammergau",
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "es": [
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 4
-      },
-      {
         "id": "de-garmisch-partenkirchen",
         "name": "Garmisch-Partenkirchen",
         "route": "/places/germany/garmisch-partenkirchen",
@@ -217,64 +209,64 @@
         "distance_km": 11
       },
       {
-        "id": "de-partnachklamm",
-        "name": "Garganta de Partnach",
-        "route": "/places/germany/partnachklamm",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-schloss-linderhof",
-        "name": "Palacio de Linderhof",
-        "route": "/places/germany/schloss-linderhof",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "de-kloster-ettal",
-        "name": "Abadía de Ettal",
-        "route": "/places/germany/kloster-ettal",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
-        "id": "de-oberammergau",
-        "name": "Oberammergau",
-        "route": "/places/germany/oberammergau",
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "fr": [
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 4
-      },
-      {
         "id": "de-garmisch-partenkirchen",
         "name": "Garmisch-Partenkirchen",
         "route": "/places/germany/garmisch-partenkirchen",
@@ -283,64 +275,64 @@
         "distance_km": 11
       },
       {
-        "id": "de-partnachklamm",
-        "name": "Gorge de la Partnach",
-        "route": "/places/germany/partnachklamm",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-schloss-linderhof",
-        "name": "Château de Linderhof",
-        "route": "/places/germany/schloss-linderhof",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "de-kloster-ettal",
-        "name": "Abbaye d’Ettal",
-        "route": "/places/germany/kloster-ettal",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
-        "id": "de-oberammergau",
-        "name": "Oberammergau",
-        "route": "/places/germany/oberammergau",
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "it": [
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 4
-      },
-      {
         "id": "de-garmisch-partenkirchen",
         "name": "Garmisch-Partenkirchen",
         "route": "/places/germany/garmisch-partenkirchen",
@@ -349,64 +341,64 @@
         "distance_km": 11
       },
       {
-        "id": "de-partnachklamm",
-        "name": "Gola della Partnach",
-        "route": "/places/germany/partnachklamm",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-schloss-linderhof",
-        "name": "Castello di Linderhof",
-        "route": "/places/germany/schloss-linderhof",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "de-kloster-ettal",
-        "name": "Abbazia di Ettal",
-        "route": "/places/germany/kloster-ettal",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
-        "id": "de-oberammergau",
-        "name": "Oberammergau",
-        "route": "/places/germany/oberammergau",
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "nl": [
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 4
-      },
-      {
         "id": "de-garmisch-partenkirchen",
         "name": "Garmisch-Partenkirchen",
         "route": "/places/germany/garmisch-partenkirchen",
@@ -415,52 +407,60 @@
         "distance_km": 11
       },
       {
-        "id": "de-partnachklamm",
-        "name": "Partnachklamm",
-        "route": "/places/germany/partnachklamm",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-schloss-linderhof",
-        "name": "Slot Linderhof",
-        "route": "/places/germany/schloss-linderhof",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "de-kloster-ettal",
-        "name": "Abdij Ettal",
-        "route": "/places/germany/kloster-ettal",
-        "country_code": "DE",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
-        "id": "de-oberammergau",
-        "name": "Oberammergau",
-        "route": "/places/germany/oberammergau",
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
         "country_code": "DE",
         "type": "city",
         "distance_km": 21
+      },
+      {
+        "id": "at-reutte",
+        "name": "Reutte",
+        "route": "/places/austria/reutte",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-imst",
+        "name": "Imst",
+        "route": "/places/austria/imst",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-landeck",
+        "name": "Landeck",
+        "route": "/places/austria/landeck",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-weilheim-in-oberbayern",
+        "name": "Weilheim in Oberbayern",
+        "route": "/places/germany/weilheim-in-oberbayern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
       }
     ]
   }

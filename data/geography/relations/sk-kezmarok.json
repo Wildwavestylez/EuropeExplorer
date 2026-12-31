@@ -3,28 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "sk-poprad",
         "name": "Poprad",
         "route": "/places/slovakia/poprad",
         "country_code": "SK",
         "type": "city",
         "distance_km": 13
-      },
-      {
-        "id": "sk-belianska-jaskyna",
-        "name": "Belianská jeskyně",
-        "route": "/places/slovakia/belianska-jaskyna",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 14
       },
       {
         "id": "sk-vysoke-tatry",
@@ -35,22 +19,6 @@
         "distance_km": 15
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-podolinec",
-        "name": "Podolínec",
-        "route": "/places/slovakia/podolinec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
         "id": "sk-levoca",
         "name": "Levoča",
         "route": "/places/slovakia/levoca",
@@ -59,23 +27,47 @@
         "distance_km": 17
       },
       {
-        "id": "sk-lomnicky-stit",
-        "name": "Lomnický štít",
-        "route": "/places/slovakia/lomnicky-stit",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "de": [
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "sk-poprad",
         "name": "Poprad",
@@ -83,14 +75,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 13
-      },
-      {
-        "id": "sk-belianska-jaskyna",
-        "name": "Belaer Tropfsteinhöhle",
-        "route": "/places/slovakia/belianska-jaskyna",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 14
       },
       {
         "id": "sk-vysoke-tatry",
@@ -101,22 +85,6 @@
         "distance_km": 15
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-podolinec",
-        "name": "Podolínec",
-        "route": "/places/slovakia/podolinec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
         "id": "sk-levoca",
         "name": "Levoča",
         "route": "/places/slovakia/levoca",
@@ -125,23 +93,47 @@
         "distance_km": 17
       },
       {
-        "id": "sk-lomnicky-stit",
-        "name": "Lomnický štít",
-        "route": "/places/slovakia/lomnicky-stit",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "en": [
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "sk-poprad",
         "name": "Poprad",
@@ -149,14 +141,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 13
-      },
-      {
-        "id": "sk-belianska-jaskyna",
-        "name": "Belianska Cave",
-        "route": "/places/slovakia/belianska-jaskyna",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 14
       },
       {
         "id": "sk-vysoke-tatry",
@@ -167,22 +151,6 @@
         "distance_km": 15
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-podolinec",
-        "name": "Podolínec",
-        "route": "/places/slovakia/podolinec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
         "id": "sk-levoca",
         "name": "Levoča",
         "route": "/places/slovakia/levoca",
@@ -191,23 +159,47 @@
         "distance_km": 17
       },
       {
-        "id": "sk-lomnicky-stit",
-        "name": "Lomnický Peak",
-        "route": "/places/slovakia/lomnicky-stit",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "es": [
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "sk-poprad",
         "name": "Poprad",
@@ -215,14 +207,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 13
-      },
-      {
-        "id": "sk-belianska-jaskyna",
-        "name": "Cueva de Belianska",
-        "route": "/places/slovakia/belianska-jaskyna",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 14
       },
       {
         "id": "sk-vysoke-tatry",
@@ -233,22 +217,6 @@
         "distance_km": 15
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-podolinec",
-        "name": "Podolínec",
-        "route": "/places/slovakia/podolinec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
         "id": "sk-levoca",
         "name": "Levoča",
         "route": "/places/slovakia/levoca",
@@ -257,23 +225,47 @@
         "distance_km": 17
       },
       {
-        "id": "sk-lomnicky-stit",
-        "name": "Pico Lomnický",
-        "route": "/places/slovakia/lomnicky-stit",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "fr": [
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "sk-poprad",
         "name": "Poprad",
@@ -281,14 +273,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 13
-      },
-      {
-        "id": "sk-belianska-jaskyna",
-        "name": "Grotte de Belianska",
-        "route": "/places/slovakia/belianska-jaskyna",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 14
       },
       {
         "id": "sk-vysoke-tatry",
@@ -299,22 +283,6 @@
         "distance_km": 15
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-podolinec",
-        "name": "Podolínec",
-        "route": "/places/slovakia/podolinec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
         "id": "sk-levoca",
         "name": "Levoča",
         "route": "/places/slovakia/levoca",
@@ -323,23 +291,47 @@
         "distance_km": 17
       },
       {
-        "id": "sk-lomnicky-stit",
-        "name": "Pic Lomnický",
-        "route": "/places/slovakia/lomnicky-stit",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "it": [
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "sk-poprad",
         "name": "Poprad",
@@ -347,14 +339,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 13
-      },
-      {
-        "id": "sk-belianska-jaskyna",
-        "name": "Grotta di Belianska",
-        "route": "/places/slovakia/belianska-jaskyna",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 14
       },
       {
         "id": "sk-vysoke-tatry",
@@ -365,22 +349,6 @@
         "distance_km": 15
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-podolinec",
-        "name": "Podolínec",
-        "route": "/places/slovakia/podolinec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
         "id": "sk-levoca",
         "name": "Levoča",
         "route": "/places/slovakia/levoca",
@@ -389,23 +357,47 @@
         "distance_km": 17
       },
       {
-        "id": "sk-lomnicky-stit",
-        "name": "Cima Lomnický",
-        "route": "/places/slovakia/lomnicky-stit",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
       }
     ],
     "nl": [
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "sk-poprad",
         "name": "Poprad",
@@ -413,14 +405,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 13
-      },
-      {
-        "id": "sk-belianska-jaskyna",
-        "name": "Belianska-grot",
-        "route": "/places/slovakia/belianska-jaskyna",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 14
       },
       {
         "id": "sk-vysoke-tatry",
@@ -431,22 +415,6 @@
         "distance_km": 15
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-podolinec",
-        "name": "Podolínec",
-        "route": "/places/slovakia/podolinec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
         "id": "sk-levoca",
         "name": "Levoča",
         "route": "/places/slovakia/levoca",
@@ -455,12 +423,44 @@
         "distance_km": 17
       },
       {
-        "id": "sk-lomnicky-stit",
-        "name": "Lomnický-berg",
-        "route": "/places/slovakia/lomnicky-stit",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-gelnica",
+        "name": "Gelnica",
+        "route": "/places/slovakia/gelnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
       }
     ]
   }

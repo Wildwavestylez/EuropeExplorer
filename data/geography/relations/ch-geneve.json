@@ -19,36 +19,12 @@
         "distance_km": 61
       },
       {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
         "id": "ch-martigny",
         "name": "Martigny",
         "route": "/places/switzerland/martigny",
         "country_code": "CH",
         "type": "city",
         "distance_km": 72
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 83
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 92
       },
       {
         "id": "ch-sion",
@@ -59,12 +35,36 @@
         "distance_km": 94
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
+        "id": "it-sarre",
+        "name": "Sarre",
+        "route": "/places/italy/sarre",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 100
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 97
+        "type": "city",
+        "distance_km": 103
+      },
+      {
+        "id": "it-aosta",
+        "name": "Aosta",
+        "route": "/places/italy/aosta",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 106
       }
     ],
     "de": [
@@ -85,36 +85,12 @@
         "distance_km": 61
       },
       {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
         "id": "ch-martigny",
         "name": "Martigny",
         "route": "/places/switzerland/martigny",
         "country_code": "CH",
         "type": "city",
         "distance_km": 72
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères / Greyerz",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 83
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 92
       },
       {
         "id": "ch-sion",
@@ -125,12 +101,36 @@
         "distance_km": 94
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Areuse-Schlucht",
-        "route": "/places/switzerland/gorges-de-l-areuse",
+        "id": "it-sarre",
+        "name": "Sarre",
+        "route": "/places/italy/sarre",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 100
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Freiburg im Üechtland",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 97
+        "type": "city",
+        "distance_km": 103
+      },
+      {
+        "id": "it-aosta",
+        "name": "Aosta",
+        "route": "/places/italy/aosta",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuenburg",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 106
       }
     ],
     "en": [
@@ -151,36 +151,12 @@
         "distance_km": 61
       },
       {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
         "id": "ch-martigny",
         "name": "Martigny",
         "route": "/places/switzerland/martigny",
         "country_code": "CH",
         "type": "city",
         "distance_km": 72
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 83
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 92
       },
       {
         "id": "ch-sion",
@@ -191,12 +167,36 @@
         "distance_km": 94
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
+        "id": "it-sarre",
+        "name": "Sarre",
+        "route": "/places/italy/sarre",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 100
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 97
+        "type": "city",
+        "distance_km": 103
+      },
+      {
+        "id": "it-aosta",
+        "name": "Aosta",
+        "route": "/places/italy/aosta",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 106
       }
     ],
     "es": [
@@ -217,36 +217,12 @@
         "distance_km": 61
       },
       {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
         "id": "ch-martigny",
         "name": "Martigny",
         "route": "/places/switzerland/martigny",
         "country_code": "CH",
         "type": "city",
         "distance_km": 72
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 83
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 92
       },
       {
         "id": "ch-sion",
@@ -257,12 +233,36 @@
         "distance_km": 94
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gargantas del Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
+        "id": "it-sarre",
+        "name": "Sarre",
+        "route": "/places/italy/sarre",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 100
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 97
+        "type": "city",
+        "distance_km": 103
+      },
+      {
+        "id": "it-aosta",
+        "name": "Aosta",
+        "route": "/places/italy/aosta",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 106
       }
     ],
     "fr": [
@@ -283,36 +283,12 @@
         "distance_km": 61
       },
       {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
         "id": "ch-martigny",
         "name": "Martigny",
         "route": "/places/switzerland/martigny",
         "country_code": "CH",
         "type": "city",
         "distance_km": 72
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 83
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 92
       },
       {
         "id": "ch-sion",
@@ -323,12 +299,36 @@
         "distance_km": 94
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
+        "id": "it-sarre",
+        "name": "Sarre",
+        "route": "/places/italy/sarre",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 100
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 97
+        "type": "city",
+        "distance_km": 103
+      },
+      {
+        "id": "it-aosta",
+        "name": "Aosta",
+        "route": "/places/italy/aosta",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 106
       }
     ],
     "it": [
@@ -349,36 +349,12 @@
         "distance_km": 61
       },
       {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
         "id": "ch-martigny",
         "name": "Martigny",
         "route": "/places/switzerland/martigny",
         "country_code": "CH",
         "type": "city",
         "distance_km": 72
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 83
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 92
       },
       {
         "id": "ch-sion",
@@ -389,12 +365,36 @@
         "distance_km": 94
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
+        "id": "it-sarre",
+        "name": "Sarre",
+        "route": "/places/italy/sarre",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 100
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 97
+        "type": "city",
+        "distance_km": 103
+      },
+      {
+        "id": "it-aosta",
+        "name": "Aosta",
+        "route": "/places/italy/aosta",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 106
       }
     ],
     "nl": [
@@ -415,36 +415,12 @@
         "distance_km": 61
       },
       {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 64
-      },
-      {
         "id": "ch-martigny",
         "name": "Martigny",
         "route": "/places/switzerland/martigny",
         "country_code": "CH",
         "type": "city",
         "distance_km": 72
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 83
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 92
       },
       {
         "id": "ch-sion",
@@ -455,12 +431,36 @@
         "distance_km": 94
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
+        "id": "it-sarre",
+        "name": "Sarre",
+        "route": "/places/italy/sarre",
+        "country_code": "IT",
+        "type": "municipality",
+        "distance_km": 100
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 97
+        "type": "city",
+        "distance_km": 103
+      },
+      {
+        "id": "it-aosta",
+        "name": "Aosta",
+        "route": "/places/italy/aosta",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 105
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 106
       }
     ]
   }

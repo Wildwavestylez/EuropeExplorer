@@ -3,38 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-burg-rappottenstein",
-        "name": "Hrad Rappottenstein",
-        "route": "/places/austria/burg-rappottenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 12
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-gmuend",
         "name": "Gmünd",
         "route": "/places/austria/gmuend",
@@ -51,56 +19,56 @@
         "distance_km": 25
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – kulturní krajina UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
+        "type": "historic_area",
+        "distance_km": 33
       },
       {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "de": [
       {
-        "id": "at-burg-rappottenstein",
-        "name": "Burg Rappottenstein",
-        "route": "/places/austria/burg-rappottenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 12
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-gmuend",
         "name": "Gmünd",
         "route": "/places/austria/gmuend",
@@ -117,56 +85,56 @@
         "distance_km": 25
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – Kulturlandschaft und UNESCO-Welterbe",
+        "route": "/places/austria/wachau-cultural-landscape",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
+        "type": "historic_area",
+        "distance_km": 33
       },
       {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "en": [
       {
-        "id": "at-burg-rappottenstein",
-        "name": "Rappottenstein Castle",
-        "route": "/places/austria/burg-rappottenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 12
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-gmuend",
         "name": "Gmünd",
         "route": "/places/austria/gmuend",
@@ -183,56 +151,56 @@
         "distance_km": 25
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – UNESCO Cultural Landscape",
+        "route": "/places/austria/wachau-cultural-landscape",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
+        "type": "historic_area",
+        "distance_km": 33
       },
       {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "es": [
       {
-        "id": "at-burg-rappottenstein",
-        "name": "Castillo de Rappottenstein",
-        "route": "/places/austria/burg-rappottenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 12
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-gmuend",
         "name": "Gmünd",
         "route": "/places/austria/gmuend",
@@ -249,56 +217,56 @@
         "distance_km": 25
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – paisaje cultural de la UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
+        "type": "historic_area",
+        "distance_km": 33
       },
       {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "fr": [
       {
-        "id": "at-burg-rappottenstein",
-        "name": "Château de Rappottenstein",
-        "route": "/places/austria/burg-rappottenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 12
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-gmuend",
         "name": "Gmünd",
         "route": "/places/austria/gmuend",
@@ -315,56 +283,56 @@
         "distance_km": 25
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – paysage culturel UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
+        "type": "historic_area",
+        "distance_km": 33
       },
       {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "it": [
       {
-        "id": "at-burg-rappottenstein",
-        "name": "Castello di Rappottenstein",
-        "route": "/places/austria/burg-rappottenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 12
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-gmuend",
         "name": "Gmünd",
         "route": "/places/austria/gmuend",
@@ -381,56 +349,56 @@
         "distance_km": 25
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – paesaggio culturale UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
+        "type": "historic_area",
+        "distance_km": 33
       },
       {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "nl": [
       {
-        "id": "at-burg-rappottenstein",
-        "name": "Kasteel Rappottenstein",
-        "route": "/places/austria/burg-rappottenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 12
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-gmuend",
         "name": "Gmünd",
         "route": "/places/austria/gmuend",
@@ -447,20 +415,52 @@
         "distance_km": 25
       },
       {
-        "id": "at-gross-siegharts",
-        "name": "Groß-Siegharts",
-        "route": "/places/austria/gross-siegharts",
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – UNESCO-cultuurlandschap",
+        "route": "/places/austria/wachau-cultural-landscape",
         "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
+        "type": "historic_area",
+        "distance_km": 33
       },
       {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
+        "id": "at-horn",
+        "name": "Horn",
+        "route": "/places/austria/horn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 37
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-geras",
+        "name": "Geras",
+        "route": "/places/austria/geras",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "at-melk",
+        "name": "Melk",
+        "route": "/places/austria/melk",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
       }
     ]
   }

@@ -11,38 +11,6 @@
         "distance_km": 10
       },
       {
-        "id": "at-lavamund",
-        "name": "Lavamünd",
-        "route": "/places/austria/lavamund",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-bleiburg",
-        "name": "Bleiburg",
-        "route": "/places/austria/bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-feistritz-ob-bleiburg",
-        "name": "Feistritz ob Bleiburg",
-        "route": "/places/austria/feistritz-ob-bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-st-paul-im-lavanttal",
-        "name": "St. Paul im Lavanttal",
-        "route": "/places/austria/st-paul-im-lavanttal",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "si-velenje",
         "name": "Velenje",
         "route": "/places/slovenia/velenje",
@@ -51,20 +19,52 @@
         "distance_km": 24
       },
       {
-        "id": "at-griffen",
-        "name": "Griffen",
-        "route": "/places/austria/griffen",
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 28
       },
       {
-        "id": "at-eberndorf",
-        "name": "Eberndorf",
-        "route": "/places/austria/eberndorf",
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 34
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "de": [
@@ -77,38 +77,6 @@
         "distance_km": 10
       },
       {
-        "id": "at-lavamund",
-        "name": "Lavamünd",
-        "route": "/places/austria/lavamund",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-bleiburg",
-        "name": "Bleiburg",
-        "route": "/places/austria/bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-feistritz-ob-bleiburg",
-        "name": "Feistritz ob Bleiburg",
-        "route": "/places/austria/feistritz-ob-bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-st-paul-im-lavanttal",
-        "name": "St. Paul im Lavanttal",
-        "route": "/places/austria/st-paul-im-lavanttal",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "si-velenje",
         "name": "Velenje",
         "route": "/places/slovenia/velenje",
@@ -117,20 +85,52 @@
         "distance_km": 24
       },
       {
-        "id": "at-griffen",
-        "name": "Griffen",
-        "route": "/places/austria/griffen",
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 28
       },
       {
-        "id": "at-eberndorf",
-        "name": "Eberndorf",
-        "route": "/places/austria/eberndorf",
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 34
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "en": [
@@ -143,38 +143,6 @@
         "distance_km": 10
       },
       {
-        "id": "at-lavamund",
-        "name": "Lavamünd",
-        "route": "/places/austria/lavamund",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-bleiburg",
-        "name": "Bleiburg",
-        "route": "/places/austria/bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-feistritz-ob-bleiburg",
-        "name": "Feistritz ob Bleiburg",
-        "route": "/places/austria/feistritz-ob-bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-st-paul-im-lavanttal",
-        "name": "St. Paul im Lavanttal",
-        "route": "/places/austria/st-paul-im-lavanttal",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "si-velenje",
         "name": "Velenje",
         "route": "/places/slovenia/velenje",
@@ -183,20 +151,52 @@
         "distance_km": 24
       },
       {
-        "id": "at-griffen",
-        "name": "Griffen",
-        "route": "/places/austria/griffen",
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 28
       },
       {
-        "id": "at-eberndorf",
-        "name": "Eberndorf",
-        "route": "/places/austria/eberndorf",
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 34
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "es": [
@@ -209,38 +209,6 @@
         "distance_km": 10
       },
       {
-        "id": "at-lavamund",
-        "name": "Lavamünd",
-        "route": "/places/austria/lavamund",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-bleiburg",
-        "name": "Bleiburg",
-        "route": "/places/austria/bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-feistritz-ob-bleiburg",
-        "name": "Feistritz ob Bleiburg",
-        "route": "/places/austria/feistritz-ob-bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-st-paul-im-lavanttal",
-        "name": "St. Paul im Lavanttal",
-        "route": "/places/austria/st-paul-im-lavanttal",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "si-velenje",
         "name": "Velenje",
         "route": "/places/slovenia/velenje",
@@ -249,20 +217,52 @@
         "distance_km": 24
       },
       {
-        "id": "at-griffen",
-        "name": "Griffen",
-        "route": "/places/austria/griffen",
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 28
       },
       {
-        "id": "at-eberndorf",
-        "name": "Eberndorf",
-        "route": "/places/austria/eberndorf",
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 34
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "fr": [
@@ -275,38 +275,6 @@
         "distance_km": 10
       },
       {
-        "id": "at-lavamund",
-        "name": "Lavamünd",
-        "route": "/places/austria/lavamund",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-bleiburg",
-        "name": "Bleiburg",
-        "route": "/places/austria/bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-feistritz-ob-bleiburg",
-        "name": "Feistritz ob Bleiburg",
-        "route": "/places/austria/feistritz-ob-bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-st-paul-im-lavanttal",
-        "name": "St. Paul im Lavanttal",
-        "route": "/places/austria/st-paul-im-lavanttal",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "si-velenje",
         "name": "Velenje",
         "route": "/places/slovenia/velenje",
@@ -315,20 +283,52 @@
         "distance_km": 24
       },
       {
-        "id": "at-griffen",
-        "name": "Griffen",
-        "route": "/places/austria/griffen",
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 28
       },
       {
-        "id": "at-eberndorf",
-        "name": "Eberndorf",
-        "route": "/places/austria/eberndorf",
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 34
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "it": [
@@ -341,38 +341,6 @@
         "distance_km": 10
       },
       {
-        "id": "at-lavamund",
-        "name": "Lavamünd",
-        "route": "/places/austria/lavamund",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-bleiburg",
-        "name": "Bleiburg",
-        "route": "/places/austria/bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-feistritz-ob-bleiburg",
-        "name": "Feistritz ob Bleiburg",
-        "route": "/places/austria/feistritz-ob-bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-st-paul-im-lavanttal",
-        "name": "St. Paul im Lavanttal",
-        "route": "/places/austria/st-paul-im-lavanttal",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "si-velenje",
         "name": "Velenje",
         "route": "/places/slovenia/velenje",
@@ -381,20 +349,52 @@
         "distance_km": 24
       },
       {
-        "id": "at-griffen",
-        "name": "Griffen",
-        "route": "/places/austria/griffen",
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 28
       },
       {
-        "id": "at-eberndorf",
-        "name": "Eberndorf",
-        "route": "/places/austria/eberndorf",
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 34
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
       }
     ],
     "nl": [
@@ -407,38 +407,6 @@
         "distance_km": 10
       },
       {
-        "id": "at-lavamund",
-        "name": "Lavamünd",
-        "route": "/places/austria/lavamund",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-bleiburg",
-        "name": "Bleiburg",
-        "route": "/places/austria/bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-feistritz-ob-bleiburg",
-        "name": "Feistritz ob Bleiburg",
-        "route": "/places/austria/feistritz-ob-bleiburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-st-paul-im-lavanttal",
-        "name": "St. Paul im Lavanttal",
-        "route": "/places/austria/st-paul-im-lavanttal",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "si-velenje",
         "name": "Velenje",
         "route": "/places/slovenia/velenje",
@@ -447,20 +415,52 @@
         "distance_km": 24
       },
       {
-        "id": "at-griffen",
-        "name": "Griffen",
-        "route": "/places/austria/griffen",
+        "id": "at-volkermarkt",
+        "name": "Völkermarkt",
+        "route": "/places/austria/volkermarkt",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 28
       },
       {
-        "id": "at-eberndorf",
-        "name": "Eberndorf",
-        "route": "/places/austria/eberndorf",
+        "id": "at-wolfsberg",
+        "name": "Wolfsberg",
+        "route": "/places/austria/wolfsberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 34
+      },
+      {
+        "id": "at-deutschlandsberg",
+        "name": "Deutschlandsberg",
+        "route": "/places/austria/deutschlandsberg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "si-celje",
+        "name": "Celje",
+        "route": "/places/slovenia/celje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "si-trbovlje",
+        "name": "Trbovlje",
+        "route": "/places/slovenia/trbovlje",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "si-zagorje-ob-savi",
+        "name": "Zagorje ob Savi",
+        "route": "/places/slovenia/zagorje-ob-savi",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
       }
     ]
   }

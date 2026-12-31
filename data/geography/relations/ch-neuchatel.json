@@ -3,46 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
         "id": "ch-chasseral",
         "name": "Chasseral",
         "route": "/places/switzerland/chasseral",
@@ -59,55 +19,55 @@
         "distance_km": 27
       },
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 40
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilej",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 80
       }
     ],
     "de": [
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Areuse-Schlucht",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 17
-      },
       {
         "id": "ch-chasseral",
         "name": "Chasseral",
@@ -125,56 +85,56 @@
         "distance_km": 27
       },
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 40
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 80
       }
     ],
     "en": [
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
         "id": "ch-chasseral",
         "name": "Chasseral",
         "route": "/places/switzerland/chasseral",
@@ -191,56 +151,56 @@
         "distance_km": 27
       },
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 40
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 80
       }
     ],
     "es": [
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gargantas del Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
         "id": "ch-chasseral",
         "name": "Chasseral",
         "route": "/places/switzerland/chasseral",
@@ -257,56 +217,56 @@
         "distance_km": 27
       },
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 40
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausana",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilea",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 80
       }
     ],
     "fr": [
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-murten-morat",
-        "name": "Morat / Murten",
-        "route": "/places/switzerland/murten-morat",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
         "id": "ch-chasseral",
         "name": "Chasseral",
         "route": "/places/switzerland/chasseral",
@@ -323,55 +283,55 @@
         "distance_km": 27
       },
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
+        "id": "ch-bern",
+        "name": "Berne",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 40
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Soleure",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-basel",
+        "name": "Bâle",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 80
       }
     ],
     "it": [
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 17
-      },
       {
         "id": "ch-chasseral",
         "name": "Chasseral",
@@ -389,55 +349,55 @@
         "distance_km": 27
       },
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 40
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Soletta",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Losanna",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilea",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 80
       }
     ],
     "nl": [
-      {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 17
-      },
       {
         "id": "ch-chasseral",
         "name": "Chasseral",
@@ -455,12 +415,52 @@
         "distance_km": 27
       },
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 40
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 80
       }
     ]
   }

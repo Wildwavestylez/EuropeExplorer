@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 7
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
@@ -65,17 +57,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "de": [
-      {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 7
-      },
       {
         "id": "cz-jaromer",
         "name": "Jaroměř",
@@ -131,17 +123,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Neustadt an der Mettau",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
       }
     ],
     "en": [
-      {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 7
-      },
       {
         "id": "cz-jaromer",
         "name": "Jaroměř",
@@ -194,6 +186,14 @@
         "id": "cz-vrchlabi",
         "name": "Vrchlabí",
         "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
@@ -201,14 +201,6 @@
     ],
     "es": [
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 7
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
@@ -260,6 +252,14 @@
         "id": "cz-vrchlabi",
         "name": "Vrchlabí",
         "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
@@ -267,14 +267,6 @@
     ],
     "fr": [
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 7
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
@@ -326,6 +318,14 @@
         "id": "cz-vrchlabi",
         "name": "Vrchlabí",
         "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
@@ -333,13 +333,71 @@
     ],
     "it": [
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 7
+        "distance_km": 12
       },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "nl": [
       {
         "id": "cz-jaromer",
         "name": "Jaroměř",
@@ -395,69 +453,11 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 7
       },
       {
-        "id": "cz-jaromer",
-        "name": "Jaroměř",
-        "route": "/places/czechia/jaromer",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "cz-horice",
-        "name": "Hořice",
-        "route": "/places/czechia/horice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-trutnov",
-        "name": "Trutnov",
-        "route": "/places/czechia/trutnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "cz-nova-paka",
-        "name": "Nová Paka",
-        "route": "/places/czechia/nova-paka",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "cz-nachod",
-        "name": "Náchod",
-        "route": "/places/czechia/nachod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "cz-hradec-kralove",
-        "name": "Hradec Králové",
-        "route": "/places/czechia/hradec-kralove",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "cz-vrchlabi",
-        "name": "Vrchlabí",
-        "route": "/places/czechia/vrchlabi",
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26

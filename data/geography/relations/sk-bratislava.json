@@ -3,52 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "at-hainburg-an-der-donau",
-        "name": "Hainburg an der Donau",
-        "route": "/places/austria/hainburg-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-stupava",
-        "name": "Stupava",
-        "route": "/places/slovakia/stupava",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-carnuntum",
-        "name": "Římské město Carnuntum",
-        "route": "/places/austria/carnuntum",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 19
-      },
-      {
         "id": "sk-pezinok",
         "name": "Pezinok",
         "route": "/places/slovakia/pezinok",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "at-marchegg",
-        "name": "Marchegg",
-        "route": "/places/austria/marchegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-senec",
@@ -59,47 +19,55 @@
         "distance_km": 23
       },
       {
-        "id": "sk-modra",
-        "name": "Modra",
-        "route": "/places/slovakia/modra",
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 33
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "de": [
-      {
-        "id": "at-hainburg-an-der-donau",
-        "name": "Hainburg an der Donau",
-        "route": "/places/austria/hainburg-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-stupava",
-        "name": "Stupava",
-        "route": "/places/slovakia/stupava",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-carnuntum",
-        "name": "Römerstadt Carnuntum",
-        "route": "/places/austria/carnuntum",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 19
-      },
       {
         "id": "sk-pezinok",
         "name": "Bösing",
@@ -109,14 +77,6 @@
         "distance_km": 20
       },
       {
-        "id": "at-marchegg",
-        "name": "Marchegg",
-        "route": "/places/austria/marchegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "sk-senec",
         "name": "Senec",
         "route": "/places/slovakia/senec",
@@ -125,62 +85,62 @@
         "distance_km": 23
       },
       {
-        "id": "sk-modra",
-        "name": "Modra",
-        "route": "/places/slovakia/modra",
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 33
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Tyrnau",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "en": [
       {
-        "id": "at-hainburg-an-der-donau",
-        "name": "Hainburg an der Donau",
-        "route": "/places/austria/hainburg-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-stupava",
-        "name": "Stupava",
-        "route": "/places/slovakia/stupava",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-carnuntum",
-        "name": "Roman City of Carnuntum",
-        "route": "/places/austria/carnuntum",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 19
-      },
-      {
         "id": "sk-pezinok",
         "name": "Pezinok",
         "route": "/places/slovakia/pezinok",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "at-marchegg",
-        "name": "Marchegg",
-        "route": "/places/austria/marchegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-senec",
@@ -191,62 +151,62 @@
         "distance_km": 23
       },
       {
-        "id": "sk-modra",
-        "name": "Modra",
-        "route": "/places/slovakia/modra",
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 33
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "es": [
       {
-        "id": "at-hainburg-an-der-donau",
-        "name": "Hainburg an der Donau",
-        "route": "/places/austria/hainburg-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-stupava",
-        "name": "Stupava",
-        "route": "/places/slovakia/stupava",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-carnuntum",
-        "name": "Ciudad romana de Carnuntum",
-        "route": "/places/austria/carnuntum",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 19
-      },
-      {
         "id": "sk-pezinok",
         "name": "Pezinok",
         "route": "/places/slovakia/pezinok",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "at-marchegg",
-        "name": "Marchegg",
-        "route": "/places/austria/marchegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-senec",
@@ -257,62 +217,62 @@
         "distance_km": 23
       },
       {
-        "id": "sk-modra",
-        "name": "Modra",
-        "route": "/places/slovakia/modra",
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 33
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "fr": [
       {
-        "id": "at-hainburg-an-der-donau",
-        "name": "Hainburg an der Donau",
-        "route": "/places/austria/hainburg-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-stupava",
-        "name": "Stupava",
-        "route": "/places/slovakia/stupava",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-carnuntum",
-        "name": "Ville romaine de Carnuntum",
-        "route": "/places/austria/carnuntum",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 19
-      },
-      {
         "id": "sk-pezinok",
         "name": "Pezinok",
         "route": "/places/slovakia/pezinok",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "at-marchegg",
-        "name": "Marchegg",
-        "route": "/places/austria/marchegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-senec",
@@ -323,62 +283,62 @@
         "distance_km": 23
       },
       {
-        "id": "sk-modra",
-        "name": "Modra",
-        "route": "/places/slovakia/modra",
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 33
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "it": [
       {
-        "id": "at-hainburg-an-der-donau",
-        "name": "Hainburg an der Donau",
-        "route": "/places/austria/hainburg-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-stupava",
-        "name": "Stupava",
-        "route": "/places/slovakia/stupava",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-carnuntum",
-        "name": "Città romana di Carnuntum",
-        "route": "/places/austria/carnuntum",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 19
-      },
-      {
         "id": "sk-pezinok",
         "name": "Pezinok",
         "route": "/places/slovakia/pezinok",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "at-marchegg",
-        "name": "Marchegg",
-        "route": "/places/austria/marchegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-senec",
@@ -389,62 +349,62 @@
         "distance_km": 23
       },
       {
-        "id": "sk-modra",
-        "name": "Modra",
-        "route": "/places/slovakia/modra",
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 33
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "nl": [
       {
-        "id": "at-hainburg-an-der-donau",
-        "name": "Hainburg an der Donau",
-        "route": "/places/austria/hainburg-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-stupava",
-        "name": "Stupava",
-        "route": "/places/slovakia/stupava",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-carnuntum",
-        "name": "Romeinse stad Carnuntum",
-        "route": "/places/austria/carnuntum",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 19
-      },
-      {
         "id": "sk-pezinok",
         "name": "Pezinok",
         "route": "/places/slovakia/pezinok",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "at-marchegg",
-        "name": "Marchegg",
-        "route": "/places/austria/marchegg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-senec",
@@ -455,12 +415,52 @@
         "distance_km": 23
       },
       {
-        "id": "sk-modra",
-        "name": "Modra",
-        "route": "/places/slovakia/modra",
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "route": "/places/austria/neusiedl-am-see",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 33
+      },
+      {
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
       }
     ]
   }

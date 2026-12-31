@@ -3,36 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "de-ruhpolding",
-        "name": "Ruhpolding",
-        "route": "/places/germany/ruhpolding",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
         "id": "de-chiemsee",
         "name": "Chiemsee",
         "route": "/places/germany/chiemsee",
         "country_code": "DE",
         "type": "natural_place",
         "distance_km": 18
-      },
-      {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
       },
       {
         "id": "de-bad-reichenhall",
@@ -43,62 +19,62 @@
         "distance_km": 24
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 24
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 35
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salcburské muzeum v přírodě",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
         "country_code": "AT",
-        "type": "museum",
-        "distance_km": 26
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "de": [
       {
-        "id": "de-ruhpolding",
-        "name": "Ruhpolding",
-        "route": "/places/germany/ruhpolding",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
         "id": "de-chiemsee",
         "name": "Chiemsee",
         "route": "/places/germany/chiemsee",
         "country_code": "DE",
         "type": "natural_place",
         "distance_km": 18
-      },
-      {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
       },
       {
         "id": "de-bad-reichenhall",
@@ -109,39 +85,55 @@
         "distance_km": 24
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 24
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 35
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburger Freilichtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
         "country_code": "AT",
-        "type": "museum",
-        "distance_km": 26
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "en": [
-      {
-        "id": "de-ruhpolding",
-        "name": "Ruhpolding",
-        "route": "/places/germany/ruhpolding",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "de-chiemsee",
         "name": "Lake Chiemsee",
@@ -151,22 +143,6 @@
         "distance_km": 18
       },
       {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -175,39 +151,55 @@
         "distance_km": 24
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 24
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 35
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburg Open-Air Museum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
         "country_code": "AT",
-        "type": "museum",
-        "distance_km": 26
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "es": [
-      {
-        "id": "de-ruhpolding",
-        "name": "Ruhpolding",
-        "route": "/places/germany/ruhpolding",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "de-chiemsee",
         "name": "Lago Chiemsee",
@@ -217,22 +209,6 @@
         "distance_km": 18
       },
       {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -241,39 +217,55 @@
         "distance_km": 24
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 24
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 35
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo al Aire Libre de Salzburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
         "country_code": "AT",
-        "type": "museum",
-        "distance_km": 26
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "fr": [
-      {
-        "id": "de-ruhpolding",
-        "name": "Ruhpolding",
-        "route": "/places/germany/ruhpolding",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "de-chiemsee",
         "name": "Lac Chiemsee",
@@ -283,22 +275,6 @@
         "distance_km": 18
       },
       {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -307,39 +283,55 @@
         "distance_km": 24
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 24
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 35
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Musée en plein air de Salzbourg",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
         "country_code": "AT",
-        "type": "museum",
-        "distance_km": 26
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "it": [
-      {
-        "id": "de-ruhpolding",
-        "name": "Ruhpolding",
-        "route": "/places/germany/ruhpolding",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "de-chiemsee",
         "name": "Lago Chiemsee",
@@ -349,22 +341,6 @@
         "distance_km": 18
       },
       {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -373,39 +349,55 @@
         "distance_km": 24
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 24
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 35
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo all’aperto di Salisburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
         "country_code": "AT",
-        "type": "museum",
-        "distance_km": 26
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "nl": [
-      {
-        "id": "de-ruhpolding",
-        "name": "Ruhpolding",
-        "route": "/places/germany/ruhpolding",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "de-chiemsee",
         "name": "Chiemsee",
@@ -415,22 +407,6 @@
         "distance_km": 18
       },
       {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -439,28 +415,52 @@
         "distance_km": 24
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 24
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
         "country_code": "DE",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 35
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburgs openluchtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
         "country_code": "AT",
-        "type": "museum",
-        "distance_km": 26
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ]
   }

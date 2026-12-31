@@ -3,36 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz a Piburger See – historická obec a horské jezero",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 13
-      },
-      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall a Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
       },
       {
         "id": "de-zugspitze",
@@ -51,54 +27,54 @@
         "distance_km": 28
       },
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
         "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 31
+        "type": "city",
+        "distance_km": 37
       },
       {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 50
       }
     ],
     "de": [
       {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz und Piburger See – historischer Ort und Bergsee",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 13
-      },
-      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall und Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
       },
       {
         "id": "de-zugspitze",
@@ -117,54 +93,54 @@
         "distance_km": 28
       },
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
         "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 31
+        "type": "city",
+        "distance_km": 37
       },
       {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 50
       }
     ],
     "en": [
       {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz and Lake Piburger See – historic village and mountain lake",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 13
-      },
-      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall and Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
       },
       {
         "id": "de-zugspitze",
@@ -183,54 +159,54 @@
         "distance_km": 28
       },
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
         "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 31
+        "type": "city",
+        "distance_km": 37
       },
       {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 50
       }
     ],
     "es": [
       {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz y Piburger See – pueblo histórico y lago alpino",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 13
-      },
-      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall y Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
       },
       {
         "id": "de-zugspitze",
@@ -249,54 +225,54 @@
         "distance_km": 28
       },
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
         "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 31
+        "type": "city",
+        "distance_km": 37
       },
       {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 50
       }
     ],
     "fr": [
       {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz et Piburger See – village historique et lac alpin",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 13
-      },
-      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall et Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
       },
       {
         "id": "de-zugspitze",
@@ -315,54 +291,54 @@
         "distance_km": 28
       },
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
         "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 31
+        "type": "city",
+        "distance_km": 37
       },
       {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 50
       }
     ],
     "it": [
       {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz e Piburger See – borgo storico e lago alpino",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 13
-      },
-      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall e Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
       },
       {
         "id": "de-zugspitze",
@@ -381,54 +357,54 @@
         "distance_km": 28
       },
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
         "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 31
+        "type": "city",
+        "distance_km": 37
       },
       {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 50
       }
     ],
     "nl": [
       {
-        "id": "at-nassereith",
-        "name": "Nassereith",
-        "route": "/places/austria/nassereith",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-oetz-piburger-see",
-        "name": "Oetz en Piburger See – historisch dorp en bergmeer",
-        "route": "/places/austria/oetz-piburger-see",
-        "country_code": "AT",
-        "type": "destination_cluster",
-        "distance_km": 13
-      },
-      {
         "id": "at-landeck",
         "name": "Landeck",
         "route": "/places/austria/landeck",
         "country_code": "AT",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "at-stuibenfall-umhausen",
-        "name": "Stuibenfall en Umhausen",
-        "route": "/places/austria/stuibenfall-umhausen",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
       },
       {
         "id": "de-zugspitze",
@@ -447,20 +423,44 @@
         "distance_km": 28
       },
       {
-        "id": "de-eibsee",
-        "name": "Eibsee",
-        "route": "/places/germany/eibsee",
+        "id": "de-fuessen",
+        "name": "Füssen",
+        "route": "/places/germany/fuessen",
         "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 31
+        "type": "city",
+        "distance_km": 37
       },
       {
-        "id": "at-seefeld-in-tirol",
-        "name": "Seefeld in Tirol",
-        "route": "/places/austria/seefeld-in-tirol",
+        "id": "de-garmisch-partenkirchen",
+        "name": "Garmisch-Partenkirchen",
+        "route": "/places/germany/garmisch-partenkirchen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-mittenwald",
+        "name": "Mittenwald",
+        "route": "/places/germany/mittenwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "de-sonthofen",
+        "name": "Sonthofen",
+        "route": "/places/germany/sonthofen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-innsbruck",
+        "name": "Innsbruck",
+        "route": "/places/austria/innsbruck",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 35
+        "distance_km": 50
       }
     ]
   }

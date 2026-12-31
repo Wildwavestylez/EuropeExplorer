@@ -3,36 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "de-kehlsteinhaus-obersalzberg",
-        "name": "Kehlsteinhaus a Obersalzberg",
-        "route": "/places/germany/kehlsteinhaus-obersalzberg",
-        "country_code": "DE",
-        "type": "historic_area",
-        "distance_km": 7
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
         "id": "de-berchtesgaden",
         "name": "Berchtesgaden",
         "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
         "type": "city",
         "distance_km": 9
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
       },
       {
         "id": "at-salzburg",
@@ -43,14 +19,6 @@
         "distance_km": 13
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salcburské muzeum v přírodě",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 14
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -59,46 +27,54 @@
         "distance_km": 17
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee a St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Národní park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
+        "type": "natural_place",
         "distance_km": 18
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "de": [
       {
-        "id": "de-kehlsteinhaus-obersalzberg",
-        "name": "Kehlsteinhaus und Obersalzberg",
-        "route": "/places/germany/kehlsteinhaus-obersalzberg",
-        "country_code": "DE",
-        "type": "historic_area",
-        "distance_km": 7
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
         "id": "de-berchtesgaden",
         "name": "Berchtesgaden",
         "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
         "type": "city",
         "distance_km": 9
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
       },
       {
         "id": "at-salzburg",
@@ -109,14 +85,6 @@
         "distance_km": 13
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburger Freilichtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 14
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -125,46 +93,54 @@
         "distance_km": 17
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee und St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationalpark Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
+        "type": "natural_place",
         "distance_km": 18
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "en": [
       {
-        "id": "de-kehlsteinhaus-obersalzberg",
-        "name": "Kehlsteinhaus and Obersalzberg",
-        "route": "/places/germany/kehlsteinhaus-obersalzberg",
-        "country_code": "DE",
-        "type": "historic_area",
-        "distance_km": 7
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
         "id": "de-berchtesgaden",
         "name": "Berchtesgaden",
         "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
         "type": "city",
         "distance_km": 9
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
       },
       {
         "id": "at-salzburg",
@@ -175,14 +151,6 @@
         "distance_km": 13
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburg Open-Air Museum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 14
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -191,31 +159,47 @@
         "distance_km": 17
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee and St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Berchtesgaden National Park",
+        "route": "/places/germany/nationalpark-berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
+        "type": "natural_place",
         "distance_km": 18
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "es": [
-      {
-        "id": "de-kehlsteinhaus-obersalzberg",
-        "name": "Kehlsteinhaus y Obersalzberg",
-        "route": "/places/germany/kehlsteinhaus-obersalzberg",
-        "country_code": "DE",
-        "type": "historic_area",
-        "distance_km": 7
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
       {
         "id": "de-berchtesgaden",
         "name": "Berchtesgaden",
@@ -223,14 +207,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 9
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
       },
       {
         "id": "at-salzburg",
@@ -241,14 +217,6 @@
         "distance_km": 13
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo al Aire Libre de Salzburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 14
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -257,31 +225,47 @@
         "distance_km": 17
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee y St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parque Nacional de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
+        "type": "natural_place",
         "distance_km": 18
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "fr": [
-      {
-        "id": "de-kehlsteinhaus-obersalzberg",
-        "name": "Kehlsteinhaus et Obersalzberg",
-        "route": "/places/germany/kehlsteinhaus-obersalzberg",
-        "country_code": "DE",
-        "type": "historic_area",
-        "distance_km": 7
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
       {
         "id": "de-berchtesgaden",
         "name": "Berchtesgaden",
@@ -289,14 +273,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 9
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
       },
       {
         "id": "at-salzburg",
@@ -307,14 +283,6 @@
         "distance_km": 13
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Musée en plein air de Salzbourg",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 14
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -323,31 +291,47 @@
         "distance_km": 17
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee et St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parc national de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
+        "type": "natural_place",
         "distance_km": 18
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "it": [
-      {
-        "id": "de-kehlsteinhaus-obersalzberg",
-        "name": "Kehlsteinhaus e Obersalzberg",
-        "route": "/places/germany/kehlsteinhaus-obersalzberg",
-        "country_code": "DE",
-        "type": "historic_area",
-        "distance_km": 7
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
       {
         "id": "de-berchtesgaden",
         "name": "Berchtesgaden",
@@ -355,14 +339,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 9
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
       },
       {
         "id": "at-salzburg",
@@ -373,14 +349,6 @@
         "distance_km": 13
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo all’aperto di Salisburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 14
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -389,31 +357,47 @@
         "distance_km": 17
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee e St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parco nazionale di Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
+        "type": "natural_place",
         "distance_km": 18
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "nl": [
-      {
-        "id": "de-kehlsteinhaus-obersalzberg",
-        "name": "Kehlsteinhaus en Obersalzberg",
-        "route": "/places/germany/kehlsteinhaus-obersalzberg",
-        "country_code": "DE",
-        "type": "historic_area",
-        "distance_km": 7
-      },
-      {
-        "id": "at-untersberg",
-        "name": "Untersberg",
-        "route": "/places/austria/untersberg",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
       {
         "id": "de-berchtesgaden",
         "name": "Berchtesgaden",
@@ -421,14 +405,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 9
-      },
-      {
-        "id": "at-golling-an-der-salzach",
-        "name": "Golling an der Salzach",
-        "route": "/places/austria/golling-an-der-salzach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
       },
       {
         "id": "at-salzburg",
@@ -439,14 +415,6 @@
         "distance_km": 13
       },
       {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburgs openluchtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 14
-      },
-      {
         "id": "de-bad-reichenhall",
         "name": "Bad Reichenhall",
         "route": "/places/germany/bad-reichenhall",
@@ -455,12 +423,44 @@
         "distance_km": 17
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee en St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationaal park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
+        "type": "natural_place",
         "distance_km": 18
+      },
+      {
+        "id": "at-seekirchen-am-wallersee",
+        "name": "Seekirchen am Wallersee",
+        "route": "/places/austria/seekirchen-am-wallersee",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "at-hallstatt",
+        "name": "Hallstatt",
+        "route": "/places/austria/hallstatt",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ]
   }

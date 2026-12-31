@@ -3,30 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-laa-an-der-thaya",
-        "name": "Laa an der Thaya",
-        "route": "/places/austria/laa-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "cz-mikulov",
         "name": "Mikulov",
         "route": "/places/czechia/mikulov",
@@ -43,55 +19,55 @@
         "distance_km": 28
       },
       {
-        "id": "at-strasshof-an-der-nordbahn",
-        "name": "Strasshof an der Nordbahn",
-        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 31
       },
       {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednicko-valtický areál",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 30
+        "distance_km": 36
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "de": [
-      {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-laa-an-der-thaya",
-        "name": "Laa an der Thaya",
-        "route": "/places/austria/laa-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
       {
         "id": "cz-mikulov",
         "name": "Nikolsburg",
@@ -109,56 +85,56 @@
         "distance_km": 28
       },
       {
-        "id": "at-strasshof-an-der-nordbahn",
-        "name": "Strasshof an der Nordbahn",
-        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 31
       },
       {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Kulturlandschaft Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
+        "id": "cz-breclav",
+        "name": "Lundenburg",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 30
+        "distance_km": 36
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "en": [
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-laa-an-der-thaya",
-        "name": "Laa an der Thaya",
-        "route": "/places/austria/laa-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "cz-mikulov",
         "name": "Mikulov",
         "route": "/places/czechia/mikulov",
@@ -175,56 +151,56 @@
         "distance_km": 28
       },
       {
-        "id": "at-strasshof-an-der-nordbahn",
-        "name": "Strasshof an der Nordbahn",
-        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 31
       },
       {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednice-Valtice Cultural Landscape",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 30
+        "distance_km": 36
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "es": [
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-laa-an-der-thaya",
-        "name": "Laa an der Thaya",
-        "route": "/places/austria/laa-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "cz-mikulov",
         "name": "Mikulov",
         "route": "/places/czechia/mikulov",
@@ -241,56 +217,56 @@
         "distance_km": 28
       },
       {
-        "id": "at-strasshof-an-der-nordbahn",
-        "name": "Strasshof an der Nordbahn",
-        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 31
       },
       {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paisaje cultural de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 30
+        "distance_km": 36
+      },
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "fr": [
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-laa-an-der-thaya",
-        "name": "Laa an der Thaya",
-        "route": "/places/austria/laa-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "cz-mikulov",
         "name": "Mikulov",
         "route": "/places/czechia/mikulov",
@@ -307,56 +283,56 @@
         "distance_km": 28
       },
       {
-        "id": "at-strasshof-an-der-nordbahn",
-        "name": "Strasshof an der Nordbahn",
-        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 31
       },
       {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paysage culturel de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 30
+        "distance_km": 36
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "it": [
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-laa-an-der-thaya",
-        "name": "Laa an der Thaya",
-        "route": "/places/austria/laa-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "cz-mikulov",
         "name": "Mikulov",
         "route": "/places/czechia/mikulov",
@@ -373,56 +349,56 @@
         "distance_km": 28
       },
       {
-        "id": "at-strasshof-an-der-nordbahn",
-        "name": "Strasshof an der Nordbahn",
-        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 31
       },
       {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paesaggio culturale di Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 30
+        "distance_km": 36
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "nl": [
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-laa-an-der-thaya",
-        "name": "Laa an der Thaya",
-        "route": "/places/austria/laa-an-der-thaya",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "cz-mikulov",
         "name": "Mikulov",
         "route": "/places/czechia/mikulov",
@@ -439,28 +415,52 @@
         "distance_km": 28
       },
       {
-        "id": "at-strasshof-an-der-nordbahn",
-        "name": "Strasshof an der Nordbahn",
-        "route": "/places/austria/strasshof-an-der-nordbahn",
+        "id": "at-korneuburg",
+        "name": "Korneuburg",
+        "route": "/places/austria/korneuburg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 31
       },
       {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 30
+        "distance_km": 36
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 43
       }
     ]
   }

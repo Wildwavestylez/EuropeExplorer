@@ -3,30 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-maly-dunaj-vodne-mlyny",
-        "name": "Malý Dunaj a vodní mlýny",
-        "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
-        "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-vodne-dielo-gabcikovo",
-        "name": "Vodní dílo Gabčíkovo",
-        "route": "/places/slovakia/vodne-dielo-gabcikovo",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 14
-      },
-      {
-        "id": "sk-velky-meder",
-        "name": "Veľký Meder",
-        "route": "/places/slovakia/velky-meder",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-galanta",
         "name": "Galanta",
         "route": "/places/slovakia/galanta",
@@ -43,14 +19,6 @@
         "distance_km": 26
       },
       {
-        "id": "sk-kolarovo",
-        "name": "Kolárovo",
-        "route": "/places/slovakia/kolarovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
         "id": "sk-senec",
         "name": "Senec",
         "route": "/places/slovakia/senec",
@@ -65,34 +33,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 41
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-surany",
+        "name": "Šurany",
+        "route": "/places/slovakia/surany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "de": [
       {
-        "id": "sk-maly-dunaj-vodne-mlyny",
-        "name": "Kleine Donau und Wassermühlen",
-        "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
-        "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-vodne-dielo-gabcikovo",
-        "name": "Wasserkraftwerk Gabčíkovo",
-        "route": "/places/slovakia/vodne-dielo-gabcikovo",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 14
-      },
-      {
-        "id": "sk-velky-meder",
-        "name": "Veľký Meder",
-        "route": "/places/slovakia/velky-meder",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-galanta",
         "name": "Galanta",
         "route": "/places/slovakia/galanta",
@@ -109,14 +85,6 @@
         "distance_km": 26
       },
       {
-        "id": "sk-kolarovo",
-        "name": "Kolárovo",
-        "route": "/places/slovakia/kolarovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
         "id": "sk-senec",
         "name": "Senec",
         "route": "/places/slovakia/senec",
@@ -131,34 +99,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 41
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Bösing",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Tyrnau",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-surany",
+        "name": "Šurany",
+        "route": "/places/slovakia/surany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "en": [
       {
-        "id": "sk-maly-dunaj-vodne-mlyny",
-        "name": "Little Danube and its Watermills",
-        "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
-        "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-vodne-dielo-gabcikovo",
-        "name": "Gabčíkovo Waterworks",
-        "route": "/places/slovakia/vodne-dielo-gabcikovo",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 14
-      },
-      {
-        "id": "sk-velky-meder",
-        "name": "Veľký Meder",
-        "route": "/places/slovakia/velky-meder",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-galanta",
         "name": "Galanta",
         "route": "/places/slovakia/galanta",
@@ -175,14 +151,6 @@
         "distance_km": 26
       },
       {
-        "id": "sk-kolarovo",
-        "name": "Kolárovo",
-        "route": "/places/slovakia/kolarovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
         "id": "sk-senec",
         "name": "Senec",
         "route": "/places/slovakia/senec",
@@ -197,34 +165,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 41
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-surany",
+        "name": "Šurany",
+        "route": "/places/slovakia/surany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "es": [
       {
-        "id": "sk-maly-dunaj-vodne-mlyny",
-        "name": "Pequeño Danubio y sus molinos de agua",
-        "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
-        "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-vodne-dielo-gabcikovo",
-        "name": "Complejo hidráulico de Gabčíkovo",
-        "route": "/places/slovakia/vodne-dielo-gabcikovo",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 14
-      },
-      {
-        "id": "sk-velky-meder",
-        "name": "Veľký Meder",
-        "route": "/places/slovakia/velky-meder",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-galanta",
         "name": "Galanta",
         "route": "/places/slovakia/galanta",
@@ -241,14 +217,6 @@
         "distance_km": 26
       },
       {
-        "id": "sk-kolarovo",
-        "name": "Kolárovo",
-        "route": "/places/slovakia/kolarovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
         "id": "sk-senec",
         "name": "Senec",
         "route": "/places/slovakia/senec",
@@ -263,34 +231,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 41
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-surany",
+        "name": "Šurany",
+        "route": "/places/slovakia/surany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "fr": [
       {
-        "id": "sk-maly-dunaj-vodne-mlyny",
-        "name": "Petit Danube et ses moulins à eau",
-        "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
-        "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-vodne-dielo-gabcikovo",
-        "name": "Aménagement hydroélectrique de Gabčíkovo",
-        "route": "/places/slovakia/vodne-dielo-gabcikovo",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 14
-      },
-      {
-        "id": "sk-velky-meder",
-        "name": "Veľký Meder",
-        "route": "/places/slovakia/velky-meder",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-galanta",
         "name": "Galanta",
         "route": "/places/slovakia/galanta",
@@ -307,14 +283,6 @@
         "distance_km": 26
       },
       {
-        "id": "sk-kolarovo",
-        "name": "Kolárovo",
-        "route": "/places/slovakia/kolarovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
         "id": "sk-senec",
         "name": "Senec",
         "route": "/places/slovakia/senec",
@@ -329,34 +297,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 41
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-surany",
+        "name": "Šurany",
+        "route": "/places/slovakia/surany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "it": [
       {
-        "id": "sk-maly-dunaj-vodne-mlyny",
-        "name": "Piccolo Danubio e i suoi mulini ad acqua",
-        "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
-        "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-vodne-dielo-gabcikovo",
-        "name": "Impianto idroelettrico di Gabčíkovo",
-        "route": "/places/slovakia/vodne-dielo-gabcikovo",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 14
-      },
-      {
-        "id": "sk-velky-meder",
-        "name": "Veľký Meder",
-        "route": "/places/slovakia/velky-meder",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-galanta",
         "name": "Galanta",
         "route": "/places/slovakia/galanta",
@@ -373,14 +349,6 @@
         "distance_km": 26
       },
       {
-        "id": "sk-kolarovo",
-        "name": "Kolárovo",
-        "route": "/places/slovakia/kolarovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
         "id": "sk-senec",
         "name": "Senec",
         "route": "/places/slovakia/senec",
@@ -395,34 +363,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 41
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-surany",
+        "name": "Šurany",
+        "route": "/places/slovakia/surany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "nl": [
       {
-        "id": "sk-maly-dunaj-vodne-mlyny",
-        "name": "Kleine Donau en zijn watermolens",
-        "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
-        "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-vodne-dielo-gabcikovo",
-        "name": "Waterwerken van Gabčíkovo",
-        "route": "/places/slovakia/vodne-dielo-gabcikovo",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 14
-      },
-      {
-        "id": "sk-velky-meder",
-        "name": "Veľký Meder",
-        "route": "/places/slovakia/velky-meder",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-galanta",
         "name": "Galanta",
         "route": "/places/slovakia/galanta",
@@ -439,14 +415,6 @@
         "distance_km": 26
       },
       {
-        "id": "sk-kolarovo",
-        "name": "Kolárovo",
-        "route": "/places/slovakia/kolarovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
         "id": "sk-senec",
         "name": "Senec",
         "route": "/places/slovakia/senec",
@@ -461,6 +429,38 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 41
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-surany",
+        "name": "Šurany",
+        "route": "/places/slovakia/surany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
       }
     ]
   }

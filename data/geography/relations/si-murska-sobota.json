@@ -19,30 +19,6 @@
         "distance_km": 24
       },
       {
-        "id": "at-straden",
-        "name": "Straden",
-        "route": "/places/austria/straden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-mureck",
-        "name": "Mureck",
-        "route": "/places/austria/mureck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "at-bad-gleichenberg",
-        "name": "Bad Gleichenberg",
-        "route": "/places/austria/bad-gleichenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
         "id": "at-jennersdorf",
         "name": "Jennersdorf",
         "route": "/places/austria/jennersdorf",
@@ -51,20 +27,44 @@
         "distance_km": 31
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
         "id": "si-ptuj",
         "name": "Ptuj",
         "route": "/places/slovenia/ptuj",
         "country_code": "SI",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "de": [
@@ -85,30 +85,6 @@
         "distance_km": 24
       },
       {
-        "id": "at-straden",
-        "name": "Straden",
-        "route": "/places/austria/straden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-mureck",
-        "name": "Mureck",
-        "route": "/places/austria/mureck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "at-bad-gleichenberg",
-        "name": "Bad Gleichenberg",
-        "route": "/places/austria/bad-gleichenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
         "id": "at-jennersdorf",
         "name": "Jennersdorf",
         "route": "/places/austria/jennersdorf",
@@ -117,20 +93,44 @@
         "distance_km": 31
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
         "id": "si-ptuj",
         "name": "Ptuj",
         "route": "/places/slovenia/ptuj",
         "country_code": "SI",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "en": [
@@ -151,30 +151,6 @@
         "distance_km": 24
       },
       {
-        "id": "at-straden",
-        "name": "Straden",
-        "route": "/places/austria/straden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-mureck",
-        "name": "Mureck",
-        "route": "/places/austria/mureck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "at-bad-gleichenberg",
-        "name": "Bad Gleichenberg",
-        "route": "/places/austria/bad-gleichenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
         "id": "at-jennersdorf",
         "name": "Jennersdorf",
         "route": "/places/austria/jennersdorf",
@@ -183,20 +159,44 @@
         "distance_km": 31
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
         "id": "si-ptuj",
         "name": "Ptuj",
         "route": "/places/slovenia/ptuj",
         "country_code": "SI",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "es": [
@@ -217,30 +217,6 @@
         "distance_km": 24
       },
       {
-        "id": "at-straden",
-        "name": "Straden",
-        "route": "/places/austria/straden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-mureck",
-        "name": "Mureck",
-        "route": "/places/austria/mureck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "at-bad-gleichenberg",
-        "name": "Bad Gleichenberg",
-        "route": "/places/austria/bad-gleichenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
         "id": "at-jennersdorf",
         "name": "Jennersdorf",
         "route": "/places/austria/jennersdorf",
@@ -249,20 +225,44 @@
         "distance_km": 31
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
         "id": "si-ptuj",
         "name": "Ptuj",
         "route": "/places/slovenia/ptuj",
         "country_code": "SI",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "fr": [
@@ -283,30 +283,6 @@
         "distance_km": 24
       },
       {
-        "id": "at-straden",
-        "name": "Straden",
-        "route": "/places/austria/straden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-mureck",
-        "name": "Mureck",
-        "route": "/places/austria/mureck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "at-bad-gleichenberg",
-        "name": "Bad Gleichenberg",
-        "route": "/places/austria/bad-gleichenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
         "id": "at-jennersdorf",
         "name": "Jennersdorf",
         "route": "/places/austria/jennersdorf",
@@ -315,20 +291,44 @@
         "distance_km": 31
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
         "id": "si-ptuj",
         "name": "Ptuj",
         "route": "/places/slovenia/ptuj",
         "country_code": "SI",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "it": [
@@ -349,30 +349,6 @@
         "distance_km": 24
       },
       {
-        "id": "at-straden",
-        "name": "Straden",
-        "route": "/places/austria/straden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-mureck",
-        "name": "Mureck",
-        "route": "/places/austria/mureck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "at-bad-gleichenberg",
-        "name": "Bad Gleichenberg",
-        "route": "/places/austria/bad-gleichenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
         "id": "at-jennersdorf",
         "name": "Jennersdorf",
         "route": "/places/austria/jennersdorf",
@@ -381,20 +357,44 @@
         "distance_km": 31
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
         "id": "si-ptuj",
         "name": "Ptuj",
         "route": "/places/slovenia/ptuj",
         "country_code": "SI",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "nl": [
@@ -415,30 +415,6 @@
         "distance_km": 24
       },
       {
-        "id": "at-straden",
-        "name": "Straden",
-        "route": "/places/austria/straden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
-        "id": "at-mureck",
-        "name": "Mureck",
-        "route": "/places/austria/mureck",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "at-bad-gleichenberg",
-        "name": "Bad Gleichenberg",
-        "route": "/places/austria/bad-gleichenberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
         "id": "at-jennersdorf",
         "name": "Jennersdorf",
         "route": "/places/austria/jennersdorf",
@@ -447,20 +423,44 @@
         "distance_km": 31
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
         "id": "si-ptuj",
         "name": "Ptuj",
         "route": "/places/slovenia/ptuj",
         "country_code": "SI",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "hr-cakovec",
+        "name": "Čakovec",
+        "route": "/places/croatia/cakovec",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "hr-varazdin",
+        "name": "Varaždin",
+        "route": "/places/croatia/varazdin",
+        "country_code": "HR",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "si-maribor",
+        "name": "Maribor",
+        "route": "/places/slovenia/maribor",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 41
       }
     ]
   }

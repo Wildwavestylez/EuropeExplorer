@@ -3,22 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-burg-forchtenstein",
-        "name": "Hrad Forchtenstein",
-        "route": "/places/austria/burg-forchtenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 6
-      },
-      {
-        "id": "at-neufeld-an-der-leitha",
-        "name": "Neufeld an der Leitha",
-        "route": "/places/austria/neufeld-an-der-leitha",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-wiener-neustadt",
         "name": "Wiener Neustadt",
         "route": "/places/austria/wiener-neustadt",
@@ -35,14 +19,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-ebenfurth",
-        "name": "Ebenfurth",
-        "route": "/places/austria/ebenfurth",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-sankt-margarethen-im-burgenland",
         "name": "Sankt Margarethen im Burgenland",
         "route": "/places/austria/sankt-margarethen-im-burgenland",
@@ -51,40 +27,48 @@
         "distance_km": 17
       },
       {
-        "id": "at-moerbisch-am-see",
-        "name": "Mörbisch am See",
-        "route": "/places/austria/moerbisch-am-see",
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 21
       },
       {
-        "id": "at-bad-fischau-brunn",
-        "name": "Bad Fischau-Brunn",
-        "route": "/places/austria/bad-fischau-brunn",
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "de": [
       {
-        "id": "at-burg-forchtenstein",
-        "name": "Burg Forchtenstein",
-        "route": "/places/austria/burg-forchtenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 6
-      },
-      {
-        "id": "at-neufeld-an-der-leitha",
-        "name": "Neufeld an der Leitha",
-        "route": "/places/austria/neufeld-an-der-leitha",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-wiener-neustadt",
         "name": "Wiener Neustadt",
         "route": "/places/austria/wiener-neustadt",
@@ -101,14 +85,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-ebenfurth",
-        "name": "Ebenfurth",
-        "route": "/places/austria/ebenfurth",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-sankt-margarethen-im-burgenland",
         "name": "Sankt Margarethen im Burgenland",
         "route": "/places/austria/sankt-margarethen-im-burgenland",
@@ -117,40 +93,48 @@
         "distance_km": 17
       },
       {
-        "id": "at-moerbisch-am-see",
-        "name": "Mörbisch am See",
-        "route": "/places/austria/moerbisch-am-see",
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 21
       },
       {
-        "id": "at-bad-fischau-brunn",
-        "name": "Bad Fischau-Brunn",
-        "route": "/places/austria/bad-fischau-brunn",
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Wien",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "en": [
       {
-        "id": "at-burg-forchtenstein",
-        "name": "Forchtenstein Castle",
-        "route": "/places/austria/burg-forchtenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 6
-      },
-      {
-        "id": "at-neufeld-an-der-leitha",
-        "name": "Neufeld an der Leitha",
-        "route": "/places/austria/neufeld-an-der-leitha",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-wiener-neustadt",
         "name": "Wiener Neustadt",
         "route": "/places/austria/wiener-neustadt",
@@ -167,14 +151,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-ebenfurth",
-        "name": "Ebenfurth",
-        "route": "/places/austria/ebenfurth",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-sankt-margarethen-im-burgenland",
         "name": "Sankt Margarethen im Burgenland",
         "route": "/places/austria/sankt-margarethen-im-burgenland",
@@ -183,40 +159,48 @@
         "distance_km": 17
       },
       {
-        "id": "at-moerbisch-am-see",
-        "name": "Mörbisch am See",
-        "route": "/places/austria/moerbisch-am-see",
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 21
       },
       {
-        "id": "at-bad-fischau-brunn",
-        "name": "Bad Fischau-Brunn",
-        "route": "/places/austria/bad-fischau-brunn",
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "es": [
       {
-        "id": "at-burg-forchtenstein",
-        "name": "Castillo de Forchtenstein",
-        "route": "/places/austria/burg-forchtenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 6
-      },
-      {
-        "id": "at-neufeld-an-der-leitha",
-        "name": "Neufeld an der Leitha",
-        "route": "/places/austria/neufeld-an-der-leitha",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-wiener-neustadt",
         "name": "Wiener Neustadt",
         "route": "/places/austria/wiener-neustadt",
@@ -233,14 +217,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-ebenfurth",
-        "name": "Ebenfurth",
-        "route": "/places/austria/ebenfurth",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-sankt-margarethen-im-burgenland",
         "name": "Sankt Margarethen im Burgenland",
         "route": "/places/austria/sankt-margarethen-im-burgenland",
@@ -249,40 +225,48 @@
         "distance_km": 17
       },
       {
-        "id": "at-moerbisch-am-see",
-        "name": "Mörbisch am See",
-        "route": "/places/austria/moerbisch-am-see",
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 21
       },
       {
-        "id": "at-bad-fischau-brunn",
-        "name": "Bad Fischau-Brunn",
-        "route": "/places/austria/bad-fischau-brunn",
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Viena",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "fr": [
       {
-        "id": "at-burg-forchtenstein",
-        "name": "Château de Forchtenstein",
-        "route": "/places/austria/burg-forchtenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 6
-      },
-      {
-        "id": "at-neufeld-an-der-leitha",
-        "name": "Neufeld an der Leitha",
-        "route": "/places/austria/neufeld-an-der-leitha",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-wiener-neustadt",
         "name": "Wiener Neustadt",
         "route": "/places/austria/wiener-neustadt",
@@ -299,14 +283,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-ebenfurth",
-        "name": "Ebenfurth",
-        "route": "/places/austria/ebenfurth",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-sankt-margarethen-im-burgenland",
         "name": "Sankt Margarethen im Burgenland",
         "route": "/places/austria/sankt-margarethen-im-burgenland",
@@ -315,40 +291,48 @@
         "distance_km": 17
       },
       {
-        "id": "at-moerbisch-am-see",
-        "name": "Mörbisch am See",
-        "route": "/places/austria/moerbisch-am-see",
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 21
       },
       {
-        "id": "at-bad-fischau-brunn",
-        "name": "Bad Fischau-Brunn",
-        "route": "/places/austria/bad-fischau-brunn",
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden près de Vienne",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "it": [
       {
-        "id": "at-burg-forchtenstein",
-        "name": "Castello di Forchtenstein",
-        "route": "/places/austria/burg-forchtenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 6
-      },
-      {
-        "id": "at-neufeld-an-der-leitha",
-        "name": "Neufeld an der Leitha",
-        "route": "/places/austria/neufeld-an-der-leitha",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-wiener-neustadt",
         "name": "Wiener Neustadt",
         "route": "/places/austria/wiener-neustadt",
@@ -365,14 +349,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-ebenfurth",
-        "name": "Ebenfurth",
-        "route": "/places/austria/ebenfurth",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-sankt-margarethen-im-burgenland",
         "name": "Sankt Margarethen im Burgenland",
         "route": "/places/austria/sankt-margarethen-im-burgenland",
@@ -381,40 +357,48 @@
         "distance_km": 17
       },
       {
-        "id": "at-moerbisch-am-see",
-        "name": "Mörbisch am See",
-        "route": "/places/austria/moerbisch-am-see",
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 21
       },
       {
-        "id": "at-bad-fischau-brunn",
-        "name": "Bad Fischau-Brunn",
-        "route": "/places/austria/bad-fischau-brunn",
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden presso Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "nl": [
       {
-        "id": "at-burg-forchtenstein",
-        "name": "Kasteel Forchtenstein",
-        "route": "/places/austria/burg-forchtenstein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 6
-      },
-      {
-        "id": "at-neufeld-an-der-leitha",
-        "name": "Neufeld an der Leitha",
-        "route": "/places/austria/neufeld-an-der-leitha",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-wiener-neustadt",
         "name": "Wiener Neustadt",
         "route": "/places/austria/wiener-neustadt",
@@ -431,14 +415,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-ebenfurth",
-        "name": "Ebenfurth",
-        "route": "/places/austria/ebenfurth",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
         "id": "at-sankt-margarethen-im-burgenland",
         "name": "Sankt Margarethen im Burgenland",
         "route": "/places/austria/sankt-margarethen-im-burgenland",
@@ -447,20 +423,44 @@
         "distance_km": 17
       },
       {
-        "id": "at-moerbisch-am-see",
-        "name": "Mörbisch am See",
-        "route": "/places/austria/moerbisch-am-see",
+        "id": "at-loretto",
+        "name": "Loretto",
+        "route": "/places/austria/loretto",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 21
       },
       {
-        "id": "at-bad-fischau-brunn",
-        "name": "Bad Fischau-Brunn",
-        "route": "/places/austria/bad-fischau-brunn",
+        "id": "at-neunkirchen",
+        "name": "Neunkirchen",
+        "route": "/places/austria/neunkirchen",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 20
+        "distance_km": 24
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bij Wenen",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 40
       }
     ]
   }

@@ -1,17 +1,14 @@
 import {getDestinationRelations} from "../../functions/_lib/relations-loader.js";
 import litvinovRelations from "../../data/geography/relations/cz-litvinov.json" with { type: "json" };
 import terezínRelations from "../../data/geography/relations/cz-terezin.json" with { type: "json" };
-import radmerRelations from "../../data/geography/relations/at-radmer.json" with { type: "json" };
-import vordernbergRelations from "../../data/geography/relations/at-vordernberg.json" with { type: "json" };
-import trofaiachRelations from "../../data/geography/relations/at-trofaiach.json" with { type: "json" };
+
+
+
 import gummersbachRelations from "../../data/geography/relations/de-gummersbach.json" with { type: "json" };
 
 const LOCAL_RELATIONS = {
  "cz-litvinov": litvinovRelations.locales,
  "cz-terezin": terezínRelations.locales,
- "at-radmer": radmerRelations.locales,
- "at-vordernberg": vordernbergRelations.locales,
- "at-trofaiach": trofaiachRelations.locales,
  "de-gummersbach": gummersbachRelations.locales
 };
 import regionRegistry from "../../data/geography/regions.json" with { type: "json" };

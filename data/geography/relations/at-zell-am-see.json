@@ -3,54 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-kaprun",
-        "name": "Kaprun",
-        "route": "/places/austria/kaprun",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-saalfelden",
-        "name": "Saalfelden am Steinernen Meer",
-        "route": "/places/austria/saalfelden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-maria-alm-am-steinernen-meer",
-        "name": "Maria Alm am Steinernen Meer",
-        "route": "/places/austria/maria-alm-am-steinernen-meer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Vysokohorské přehrady Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-watzmann",
-        "name": "Watzmann",
-        "route": "/places/germany/watzmann",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 27
-      },
-      {
         "id": "de-nationalpark-berchtesgaden",
         "name": "Národní park Berchtesgaden",
         "route": "/places/germany/nationalpark-berchtesgaden",
@@ -59,63 +11,63 @@
         "distance_km": 28
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee a St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
-        "distance_km": 28
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
       }
     ],
     "de": [
-      {
-        "id": "at-kaprun",
-        "name": "Kaprun",
-        "route": "/places/austria/kaprun",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-saalfelden",
-        "name": "Saalfelden am Steinernen Meer",
-        "route": "/places/austria/saalfelden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-maria-alm-am-steinernen-meer",
-        "name": "Maria Alm am Steinernen Meer",
-        "route": "/places/austria/maria-alm-am-steinernen-meer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Kapruner Hochgebirgsstauseen",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-watzmann",
-        "name": "Watzmann",
-        "route": "/places/germany/watzmann",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 27
-      },
       {
         "id": "de-nationalpark-berchtesgaden",
         "name": "Nationalpark Berchtesgaden",
@@ -125,63 +77,63 @@
         "distance_km": 28
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee und St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
-        "distance_km": 28
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
       }
     ],
     "en": [
-      {
-        "id": "at-kaprun",
-        "name": "Kaprun",
-        "route": "/places/austria/kaprun",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-saalfelden",
-        "name": "Saalfelden am Steinernen Meer",
-        "route": "/places/austria/saalfelden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-maria-alm-am-steinernen-meer",
-        "name": "Maria Alm am Steinernen Meer",
-        "route": "/places/austria/maria-alm-am-steinernen-meer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Kaprun High Alpine Reservoirs",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-watzmann",
-        "name": "Watzmann",
-        "route": "/places/germany/watzmann",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 27
-      },
       {
         "id": "de-nationalpark-berchtesgaden",
         "name": "Berchtesgaden National Park",
@@ -191,63 +143,63 @@
         "distance_km": 28
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee and St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
-        "distance_km": 28
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
       }
     ],
     "es": [
-      {
-        "id": "at-kaprun",
-        "name": "Kaprun",
-        "route": "/places/austria/kaprun",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-saalfelden",
-        "name": "Saalfelden am Steinernen Meer",
-        "route": "/places/austria/saalfelden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-maria-alm-am-steinernen-meer",
-        "name": "Maria Alm am Steinernen Meer",
-        "route": "/places/austria/maria-alm-am-steinernen-meer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Embalses alpinos de Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-watzmann",
-        "name": "Watzmann",
-        "route": "/places/germany/watzmann",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 27
-      },
       {
         "id": "de-nationalpark-berchtesgaden",
         "name": "Parque Nacional de Berchtesgaden",
@@ -257,63 +209,63 @@
         "distance_km": 28
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee y St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
-        "distance_km": 28
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
       }
     ],
     "fr": [
-      {
-        "id": "at-kaprun",
-        "name": "Kaprun",
-        "route": "/places/austria/kaprun",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-saalfelden",
-        "name": "Saalfelden am Steinernen Meer",
-        "route": "/places/austria/saalfelden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-maria-alm-am-steinernen-meer",
-        "name": "Maria Alm am Steinernen Meer",
-        "route": "/places/austria/maria-alm-am-steinernen-meer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Retenues alpines de Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-watzmann",
-        "name": "Watzmann",
-        "route": "/places/germany/watzmann",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 27
-      },
       {
         "id": "de-nationalpark-berchtesgaden",
         "name": "Parc national de Berchtesgaden",
@@ -323,63 +275,63 @@
         "distance_km": 28
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee et St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
-        "distance_km": 28
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
       }
     ],
     "it": [
-      {
-        "id": "at-kaprun",
-        "name": "Kaprun",
-        "route": "/places/austria/kaprun",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-saalfelden",
-        "name": "Saalfelden am Steinernen Meer",
-        "route": "/places/austria/saalfelden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-maria-alm-am-steinernen-meer",
-        "name": "Maria Alm am Steinernen Meer",
-        "route": "/places/austria/maria-alm-am-steinernen-meer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Bacini alpini di Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-watzmann",
-        "name": "Watzmann",
-        "route": "/places/germany/watzmann",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 27
-      },
       {
         "id": "de-nationalpark-berchtesgaden",
         "name": "Parco nazionale di Berchtesgaden",
@@ -389,63 +341,63 @@
         "distance_km": 28
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee e St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
-        "distance_km": 28
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
       }
     ],
     "nl": [
-      {
-        "id": "at-kaprun",
-        "name": "Kaprun",
-        "route": "/places/austria/kaprun",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-saalfelden",
-        "name": "Saalfelden am Steinernen Meer",
-        "route": "/places/austria/saalfelden",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-maria-alm-am-steinernen-meer",
-        "name": "Maria Alm am Steinernen Meer",
-        "route": "/places/austria/maria-alm-am-steinernen-meer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "at-hochgebirgsstauseen-kaprun",
-        "name": "Hoogalpiene stuwmeren van Kaprun",
-        "route": "/places/austria/hochgebirgsstauseen-kaprun",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-watzmann",
-        "name": "Watzmann",
-        "route": "/places/germany/watzmann",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 27
-      },
       {
         "id": "de-nationalpark-berchtesgaden",
         "name": "Nationaal park Berchtesgaden",
@@ -455,12 +407,60 @@
         "distance_km": 28
       },
       {
-        "id": "de-koenigssee-st-bartholomae",
-        "name": "Königssee en St. Bartholomä",
-        "route": "/places/germany/koenigssee-st-bartholomae",
+        "id": "at-st-johann-im-pongau",
+        "name": "St. Johann im Pongau",
+        "route": "/places/austria/st-johann-im-pongau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
         "country_code": "DE",
-        "type": "destination_cluster",
-        "distance_km": 28
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-lienz",
+        "name": "Lienz",
+        "route": "/places/austria/lienz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 56
       }
     ]
   }

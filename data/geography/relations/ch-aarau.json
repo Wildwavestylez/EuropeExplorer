@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "ch-olten",
         "name": "Olten",
         "route": "/places/switzerland/olten",
@@ -25,14 +17,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "ch-liestal",
@@ -51,32 +35,40 @@
         "distance_km": 26
       },
       {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 29
-      },
-      {
         "id": "de-waldshut-tiengen",
         "name": "Waldshut-Tiengen",
         "route": "/places/germany/waldshut-tiengen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-loerrach",
+        "name": "Lörrach",
+        "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilej",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       }
     ],
     "de": [
       {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "ch-olten",
         "name": "Olten",
         "route": "/places/switzerland/olten",
@@ -91,14 +83,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "ch-liestal",
@@ -117,32 +101,40 @@
         "distance_km": 26
       },
       {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 29
-      },
-      {
         "id": "de-waldshut-tiengen",
         "name": "Waldshut-Tiengen",
         "route": "/places/germany/waldshut-tiengen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-loerrach",
+        "name": "Lörrach",
+        "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       }
     ],
     "en": [
       {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "ch-olten",
         "name": "Olten",
         "route": "/places/switzerland/olten",
@@ -157,14 +149,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "ch-liestal",
@@ -183,32 +167,40 @@
         "distance_km": 26
       },
       {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 29
-      },
-      {
         "id": "de-waldshut-tiengen",
         "name": "Waldshut-Tiengen",
         "route": "/places/germany/waldshut-tiengen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-loerrach",
+        "name": "Lörrach",
+        "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       }
     ],
     "es": [
       {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "ch-olten",
         "name": "Olten",
         "route": "/places/switzerland/olten",
@@ -223,14 +215,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovia)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "ch-liestal",
@@ -249,32 +233,40 @@
         "distance_km": 26
       },
       {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 29
-      },
-      {
         "id": "de-waldshut-tiengen",
         "name": "Waldshut-Tiengen",
         "route": "/places/germany/waldshut-tiengen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zúrich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-loerrach",
+        "name": "Lörrach",
+        "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilea",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       }
     ],
     "fr": [
       {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "ch-olten",
         "name": "Olten",
         "route": "/places/switzerland/olten",
@@ -289,14 +281,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovie)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "ch-liestal",
@@ -315,32 +299,40 @@
         "distance_km": 26
       },
       {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 29
-      },
-      {
         "id": "de-waldshut-tiengen",
         "name": "Waldshut-Tiengen",
         "route": "/places/germany/waldshut-tiengen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zurich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-loerrach",
+        "name": "Lörrach",
+        "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-basel",
+        "name": "Bâle",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       }
     ],
     "it": [
       {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "ch-olten",
         "name": "Olten",
         "route": "/places/switzerland/olten",
@@ -355,14 +347,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovia)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "ch-liestal",
@@ -381,32 +365,40 @@
         "distance_km": 26
       },
       {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 29
-      },
-      {
         "id": "de-waldshut-tiengen",
         "name": "Waldshut-Tiengen",
         "route": "/places/germany/waldshut-tiengen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zurigo",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-loerrach",
+        "name": "Lörrach",
+        "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilea",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       }
     ],
     "nl": [
       {
-        "id": "ch-lenzburg",
-        "name": "Lenzburg",
-        "route": "/places/switzerland/lenzburg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "ch-olten",
         "name": "Olten",
         "route": "/places/switzerland/olten",
@@ -421,14 +413,6 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "ch-liestal",
@@ -447,20 +431,36 @@
         "distance_km": 26
       },
       {
-        "id": "ch-augusta-raurica",
-        "name": "Augusta Raurica",
-        "route": "/places/switzerland/augusta-raurica",
-        "country_code": "CH",
-        "type": "archaeological_site",
-        "distance_km": 29
-      },
-      {
         "id": "de-waldshut-tiengen",
         "name": "Waldshut-Tiengen",
         "route": "/places/germany/waldshut-tiengen",
         "country_code": "DE",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "ch-zurich",
+        "name": "Zürich",
+        "route": "/places/switzerland/zurich",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "de-loerrach",
+        "name": "Lörrach",
+        "route": "/places/germany/loerrach",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 39
       }
     ]
   }

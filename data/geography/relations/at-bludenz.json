@@ -3,22 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee a pohoří Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "at-grosses-walsertal",
-        "name": "Großes Walsertal",
-        "route": "/places/austria/grosses-walsertal",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
         "id": "at-feldkirch",
         "name": "Feldkirch",
         "route": "/places/austria/feldkirch",
@@ -33,14 +17,6 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "at-lech-am-arlberg",
-        "name": "Lech am Arlberg",
-        "route": "/places/austria/lech-am-arlberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 25
       },
       {
         "id": "li-burg-gutenberg",
@@ -59,31 +35,39 @@
         "distance_km": 29
       },
       {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta a Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
         "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 33
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
       }
     ],
     "de": [
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee und Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "at-grosses-walsertal",
-        "name": "Großes Walsertal",
-        "route": "/places/austria/grosses-walsertal",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
       {
         "id": "at-feldkirch",
         "name": "Feldkirch",
@@ -99,14 +83,6 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "at-lech-am-arlberg",
-        "name": "Lech am Arlberg",
-        "route": "/places/austria/lech-am-arlberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 25
       },
       {
         "id": "li-burg-gutenberg",
@@ -125,31 +101,39 @@
         "distance_km": 29
       },
       {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta und Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
         "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 33
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
       }
     ],
     "en": [
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee and the Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "at-grosses-walsertal",
-        "name": "Großes Walsertal",
-        "route": "/places/austria/grosses-walsertal",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
       {
         "id": "at-feldkirch",
         "name": "Feldkirch",
@@ -165,14 +149,6 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "at-lech-am-arlberg",
-        "name": "Lech am Arlberg",
-        "route": "/places/austria/lech-am-arlberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 25
       },
       {
         "id": "li-burg-gutenberg",
@@ -191,31 +167,39 @@
         "distance_km": 29
       },
       {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta and Silvretta Reservoir",
-        "route": "/places/austria/silvretta-stausee",
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
         "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 33
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau on Lake Constance",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
       }
     ],
     "es": [
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee y el Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "at-grosses-walsertal",
-        "name": "Großes Walsertal",
-        "route": "/places/austria/grosses-walsertal",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
       {
         "id": "at-feldkirch",
         "name": "Feldkirch",
@@ -231,14 +215,6 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "at-lech-am-arlberg",
-        "name": "Lech am Arlberg",
-        "route": "/places/austria/lech-am-arlberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 25
       },
       {
         "id": "li-burg-gutenberg",
@@ -257,31 +233,39 @@
         "distance_km": 29
       },
       {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta y Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
         "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 33
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago de Constanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
       }
     ],
     "fr": [
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee et le Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "at-grosses-walsertal",
-        "name": "Großes Walsertal",
-        "route": "/places/austria/grosses-walsertal",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
       {
         "id": "at-feldkirch",
         "name": "Feldkirch",
@@ -297,14 +281,6 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "at-lech-am-arlberg",
-        "name": "Lech am Arlberg",
-        "route": "/places/austria/lech-am-arlberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 25
       },
       {
         "id": "li-burg-gutenberg",
@@ -323,31 +299,39 @@
         "distance_km": 29
       },
       {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta et Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
         "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 33
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lac de Constance)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
       }
     ],
     "it": [
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee e Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "at-grosses-walsertal",
-        "name": "Großes Walsertal",
-        "route": "/places/austria/grosses-walsertal",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
       {
         "id": "at-feldkirch",
         "name": "Feldkirch",
@@ -363,14 +347,6 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "at-lech-am-arlberg",
-        "name": "Lech am Arlberg",
-        "route": "/places/austria/lech-am-arlberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 25
       },
       {
         "id": "li-burg-gutenberg",
@@ -389,31 +365,39 @@
         "distance_km": 29
       },
       {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta e Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
         "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 33
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago di Costanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
       }
     ],
     "nl": [
-      {
-        "id": "at-luenersee-raetikon",
-        "name": "Lünersee en het Rätikon",
-        "route": "/places/austria/luenersee-raetikon",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
-      {
-        "id": "at-grosses-walsertal",
-        "name": "Großes Walsertal",
-        "route": "/places/austria/grosses-walsertal",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 12
-      },
       {
         "id": "at-feldkirch",
         "name": "Feldkirch",
@@ -429,14 +413,6 @@
         "country_code": "LI",
         "type": "city",
         "distance_km": 23
-      },
-      {
-        "id": "at-lech-am-arlberg",
-        "name": "Lech am Arlberg",
-        "route": "/places/austria/lech-am-arlberg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 25
       },
       {
         "id": "li-burg-gutenberg",
@@ -455,12 +431,36 @@
         "distance_km": 29
       },
       {
-        "id": "at-silvretta-stausee",
-        "name": "Silvretta en Silvretta-Stausee",
-        "route": "/places/austria/silvretta-stausee",
+        "id": "ch-appenzell",
+        "name": "Appenzell",
+        "route": "/places/switzerland/appenzell",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
         "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 33
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "ch-chur",
+        "name": "Chur",
+        "route": "/places/switzerland/chur",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 45
       }
     ]
   }

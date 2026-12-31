@@ -3,36 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-saas-fee",
-        "name": "Saas-Fee",
-        "route": "/places/switzerland/saas-fee",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
         "id": "ch-sion",
         "name": "Sion (Sitten)",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-domodossola",
@@ -59,31 +35,39 @@
         "distance_km": 49
       },
       {
-        "id": "ch-aletschgletscher",
-        "name": "Aletschgletscher",
-        "route": "/places/switzerland/aletschgletscher",
+        "id": "it-borgosesia",
+        "name": "Borgosesia",
+        "route": "/places/italy/borgosesia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 51
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
       }
     ],
     "de": [
-      {
-        "id": "ch-saas-fee",
-        "name": "Saas-Fee",
-        "route": "/places/switzerland/saas-fee",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 27
-      },
       {
         "id": "ch-sion",
         "name": "Sitten",
@@ -93,14 +77,6 @@
         "distance_km": 38
       },
       {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
         "id": "it-domodossola",
         "name": "Domodossola",
         "route": "/places/italy/domodossola",
@@ -125,46 +101,46 @@
         "distance_km": 49
       },
       {
-        "id": "ch-aletschgletscher",
-        "name": "Aletschgletscher",
-        "route": "/places/switzerland/aletschgletscher",
+        "id": "it-borgosesia",
+        "name": "Borgosesia",
+        "route": "/places/italy/borgosesia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 51
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
       }
     ],
     "en": [
       {
-        "id": "ch-saas-fee",
-        "name": "Saas-Fee",
-        "route": "/places/switzerland/saas-fee",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-domodossola",
@@ -191,46 +167,46 @@
         "distance_km": 49
       },
       {
-        "id": "ch-aletschgletscher",
-        "name": "Aletsch Glacier",
-        "route": "/places/switzerland/aletschgletscher",
+        "id": "it-borgosesia",
+        "name": "Borgosesia",
+        "route": "/places/italy/borgosesia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 51
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
       }
     ],
     "es": [
       {
-        "id": "ch-saas-fee",
-        "name": "Saas-Fee",
-        "route": "/places/switzerland/saas-fee",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-domodossola",
@@ -257,46 +233,46 @@
         "distance_km": 49
       },
       {
-        "id": "ch-aletschgletscher",
-        "name": "Glaciar Aletsch",
-        "route": "/places/switzerland/aletschgletscher",
+        "id": "it-borgosesia",
+        "name": "Borgosesia",
+        "route": "/places/italy/borgosesia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 51
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
       }
     ],
     "fr": [
       {
-        "id": "ch-saas-fee",
-        "name": "Saas-Fee",
-        "route": "/places/switzerland/saas-fee",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-domodossola",
@@ -323,46 +299,46 @@
         "distance_km": 49
       },
       {
-        "id": "ch-aletschgletscher",
-        "name": "Glacier d’Aletsch",
-        "route": "/places/switzerland/aletschgletscher",
+        "id": "it-borgosesia",
+        "name": "Borgosesia",
+        "route": "/places/italy/borgosesia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 51
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
       }
     ],
     "it": [
       {
-        "id": "ch-saas-fee",
-        "name": "Saas-Fee",
-        "route": "/places/switzerland/saas-fee",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-domodossola",
@@ -389,46 +365,46 @@
         "distance_km": 49
       },
       {
-        "id": "ch-aletschgletscher",
-        "name": "Ghiacciaio dell’Aletsch",
-        "route": "/places/switzerland/aletschgletscher",
+        "id": "it-borgosesia",
+        "name": "Borgosesia",
+        "route": "/places/italy/borgosesia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 51
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
       }
     ],
     "nl": [
       {
-        "id": "ch-saas-fee",
-        "name": "Saas-Fee",
-        "route": "/places/switzerland/saas-fee",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-domodossola",
@@ -455,12 +431,36 @@
         "distance_km": 49
       },
       {
-        "id": "ch-aletschgletscher",
-        "name": "Aletschgletsjer",
-        "route": "/places/switzerland/aletschgletscher",
+        "id": "it-borgosesia",
+        "name": "Borgosesia",
+        "route": "/places/italy/borgosesia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "ch-martigny",
+        "name": "Martigny",
+        "route": "/places/switzerland/martigny",
         "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 51
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-biella",
+        "name": "Biella",
+        "route": "/places/italy/biella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-cossato",
+        "name": "Cossato",
+        "route": "/places/italy/cossato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
       }
     ]
   }

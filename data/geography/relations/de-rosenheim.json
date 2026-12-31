@@ -3,33 +3,9 @@
   "locales": {
     "cs": [
       {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 19
-      },
-      {
         "id": "de-chiemsee",
         "name": "Chiemsee",
         "route": "/places/germany/chiemsee",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 21
-      },
-      {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
         "country_code": "DE",
         "type": "natural_place",
         "distance_km": 21
@@ -43,59 +19,59 @@
         "distance_km": 23
       },
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-wasserburg-am-inn",
-        "name": "Wasserburg am Inn",
-        "route": "/places/germany/wasserburg-am-inn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "de-ebersberg",
         "name": "Ebersberg",
         "route": "/places/germany/ebersberg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-waldkraiburg",
+        "name": "Waldkraiburg",
+        "route": "/places/germany/waldkraiburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "de": [
       {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 19
-      },
-      {
         "id": "de-chiemsee",
         "name": "Chiemsee",
         "route": "/places/germany/chiemsee",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 21
-      },
-      {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
         "country_code": "DE",
         "type": "natural_place",
         "distance_km": 21
@@ -109,47 +85,55 @@
         "distance_km": 23
       },
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-wasserburg-am-inn",
-        "name": "Wasserburg am Inn",
-        "route": "/places/germany/wasserburg-am-inn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "de-ebersberg",
         "name": "Ebersberg",
         "route": "/places/germany/ebersberg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-waldkraiburg",
+        "name": "Waldkraiburg",
+        "route": "/places/germany/waldkraiburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "en": [
-      {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 19
-      },
       {
         "id": "de-chiemsee",
         "name": "Lake Chiemsee",
@@ -159,14 +143,6 @@
         "distance_km": 21
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 21
-      },
-      {
         "id": "de-miesbach",
         "name": "Miesbach",
         "route": "/places/germany/miesbach",
@@ -175,47 +151,55 @@
         "distance_km": 23
       },
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-wasserburg-am-inn",
-        "name": "Wasserburg am Inn",
-        "route": "/places/germany/wasserburg-am-inn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "de-ebersberg",
         "name": "Ebersberg",
         "route": "/places/germany/ebersberg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-waldkraiburg",
+        "name": "Waldkraiburg",
+        "route": "/places/germany/waldkraiburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "es": [
-      {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 19
-      },
       {
         "id": "de-chiemsee",
         "name": "Lago Chiemsee",
@@ -225,14 +209,6 @@
         "distance_km": 21
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 21
-      },
-      {
         "id": "de-miesbach",
         "name": "Miesbach",
         "route": "/places/germany/miesbach",
@@ -241,47 +217,55 @@
         "distance_km": 23
       },
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-wasserburg-am-inn",
-        "name": "Wasserburg am Inn",
-        "route": "/places/germany/wasserburg-am-inn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "de-ebersberg",
         "name": "Ebersberg",
         "route": "/places/germany/ebersberg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-waldkraiburg",
+        "name": "Waldkraiburg",
+        "route": "/places/germany/waldkraiburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "fr": [
-      {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 19
-      },
       {
         "id": "de-chiemsee",
         "name": "Lac Chiemsee",
@@ -291,14 +275,6 @@
         "distance_km": 21
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 21
-      },
-      {
         "id": "de-miesbach",
         "name": "Miesbach",
         "route": "/places/germany/miesbach",
@@ -307,47 +283,55 @@
         "distance_km": 23
       },
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-wasserburg-am-inn",
-        "name": "Wasserburg am Inn",
-        "route": "/places/germany/wasserburg-am-inn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "de-ebersberg",
         "name": "Ebersberg",
         "route": "/places/germany/ebersberg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-waldkraiburg",
+        "name": "Waldkraiburg",
+        "route": "/places/germany/waldkraiburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "it": [
-      {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 19
-      },
       {
         "id": "de-chiemsee",
         "name": "Lago Chiemsee",
@@ -357,14 +341,6 @@
         "distance_km": 21
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 21
-      },
-      {
         "id": "de-miesbach",
         "name": "Miesbach",
         "route": "/places/germany/miesbach",
@@ -373,47 +349,55 @@
         "distance_km": 23
       },
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-wasserburg-am-inn",
-        "name": "Wasserburg am Inn",
-        "route": "/places/germany/wasserburg-am-inn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "de-ebersberg",
         "name": "Ebersberg",
         "route": "/places/germany/ebersberg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-waldkraiburg",
+        "name": "Waldkraiburg",
+        "route": "/places/germany/waldkraiburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "nl": [
-      {
-        "id": "de-prien-am-chiemsee",
-        "name": "Prien am Chiemsee",
-        "route": "/places/germany/prien-am-chiemsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 19
-      },
       {
         "id": "de-chiemsee",
         "name": "Chiemsee",
@@ -423,14 +407,6 @@
         "distance_km": 21
       },
       {
-        "id": "de-kampenwand",
-        "name": "Kampenwand",
-        "route": "/places/germany/kampenwand",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 21
-      },
-      {
         "id": "de-miesbach",
         "name": "Miesbach",
         "route": "/places/germany/miesbach",
@@ -439,28 +415,52 @@
         "distance_km": 23
       },
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "de-wasserburg-am-inn",
-        "name": "Wasserburg am Inn",
-        "route": "/places/germany/wasserburg-am-inn",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "de-ebersberg",
         "name": "Ebersberg",
         "route": "/places/germany/ebersberg",
         "country_code": "DE",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-bad-toelz",
+        "name": "Bad Tölz",
+        "route": "/places/germany/bad-toelz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "de-waldkraiburg",
+        "name": "Waldkraiburg",
+        "route": "/places/germany/waldkraiburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "at-kitzbuehel",
+        "name": "Kitzbühel",
+        "route": "/places/austria/kitzbuehel",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 50
       }
     ]
   }

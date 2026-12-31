@@ -3,28 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-svit",
-        "name": "Svit",
-        "route": "/places/slovakia/svit",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
         "id": "sk-vysoke-tatry",
         "name": "Vysoké Tatry",
         "route": "/places/slovakia/vysoke-tatry",
         "country_code": "SK",
         "type": "city",
         "distance_km": 11
-      },
-      {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 13
       },
       {
         "id": "sk-kezmarok",
@@ -35,47 +19,55 @@
         "distance_km": 13
       },
       {
-        "id": "sk-slovensky-raj",
-        "name": "Slovenský ráj",
-        "route": "/places/slovakia/slovensky-raj",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-lomnicky-stit",
-        "name": "Lomnický štít",
-        "route": "/places/slovakia/lomnicky-stit",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 19
+        "distance_km": 21
       },
       {
-        "id": "sk-strbske-pleso",
-        "name": "Štrbské pleso",
-        "route": "/places/slovakia/strbske-pleso",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "de": [
-      {
-        "id": "sk-svit",
-        "name": "Svit",
-        "route": "/places/slovakia/svit",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
       {
         "id": "sk-vysoke-tatry",
         "name": "Hohe Tatra",
@@ -85,14 +77,6 @@
         "distance_km": 11
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 13
-      },
-      {
         "id": "sk-kezmarok",
         "name": "Kežmarok",
         "route": "/places/slovakia/kezmarok",
@@ -101,47 +85,55 @@
         "distance_km": 13
       },
       {
-        "id": "sk-slovensky-raj",
-        "name": "Slowakisches Paradies",
-        "route": "/places/slovakia/slovensky-raj",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-lomnicky-stit",
-        "name": "Lomnický štít",
-        "route": "/places/slovakia/lomnicky-stit",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 19
+        "distance_km": 21
       },
       {
-        "id": "sk-strbske-pleso",
-        "name": "Štrbské pleso",
-        "route": "/places/slovakia/strbske-pleso",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "en": [
-      {
-        "id": "sk-svit",
-        "name": "Svit",
-        "route": "/places/slovakia/svit",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
       {
         "id": "sk-vysoke-tatry",
         "name": "High Tatras",
@@ -151,14 +143,6 @@
         "distance_km": 11
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 13
-      },
-      {
         "id": "sk-kezmarok",
         "name": "Kežmarok",
         "route": "/places/slovakia/kezmarok",
@@ -167,47 +151,55 @@
         "distance_km": 13
       },
       {
-        "id": "sk-slovensky-raj",
-        "name": "Slovak Paradise National Park",
-        "route": "/places/slovakia/slovensky-raj",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-lomnicky-stit",
-        "name": "Lomnický Peak",
-        "route": "/places/slovakia/lomnicky-stit",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 19
+        "distance_km": 21
       },
       {
-        "id": "sk-strbske-pleso",
-        "name": "Štrbské pleso",
-        "route": "/places/slovakia/strbske-pleso",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "es": [
-      {
-        "id": "sk-svit",
-        "name": "Svit",
-        "route": "/places/slovakia/svit",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
       {
         "id": "sk-vysoke-tatry",
         "name": "Altos Tatras",
@@ -217,14 +209,6 @@
         "distance_km": 11
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 13
-      },
-      {
         "id": "sk-kezmarok",
         "name": "Kežmarok",
         "route": "/places/slovakia/kezmarok",
@@ -233,47 +217,55 @@
         "distance_km": 13
       },
       {
-        "id": "sk-slovensky-raj",
-        "name": "Parque nacional del Paraíso Eslovaco",
-        "route": "/places/slovakia/slovensky-raj",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-lomnicky-stit",
-        "name": "Pico Lomnický",
-        "route": "/places/slovakia/lomnicky-stit",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 19
+        "distance_km": 21
       },
       {
-        "id": "sk-strbske-pleso",
-        "name": "Lago Štrbské pleso",
-        "route": "/places/slovakia/strbske-pleso",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "fr": [
-      {
-        "id": "sk-svit",
-        "name": "Svit",
-        "route": "/places/slovakia/svit",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
       {
         "id": "sk-vysoke-tatry",
         "name": "Hautes Tatras",
@@ -283,14 +275,6 @@
         "distance_km": 11
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 13
-      },
-      {
         "id": "sk-kezmarok",
         "name": "Kežmarok",
         "route": "/places/slovakia/kezmarok",
@@ -299,47 +283,55 @@
         "distance_km": 13
       },
       {
-        "id": "sk-slovensky-raj",
-        "name": "Parc national du Paradis slovaque",
-        "route": "/places/slovakia/slovensky-raj",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-lomnicky-stit",
-        "name": "Pic Lomnický",
-        "route": "/places/slovakia/lomnicky-stit",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 19
+        "distance_km": 21
       },
       {
-        "id": "sk-strbske-pleso",
-        "name": "Lac Štrbské pleso",
-        "route": "/places/slovakia/strbske-pleso",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "it": [
-      {
-        "id": "sk-svit",
-        "name": "Svit",
-        "route": "/places/slovakia/svit",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
       {
         "id": "sk-vysoke-tatry",
         "name": "Alti Tatra",
@@ -349,14 +341,6 @@
         "distance_km": 11
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 13
-      },
-      {
         "id": "sk-kezmarok",
         "name": "Kežmarok",
         "route": "/places/slovakia/kezmarok",
@@ -365,47 +349,55 @@
         "distance_km": 13
       },
       {
-        "id": "sk-slovensky-raj",
-        "name": "Parco nazionale del Paradiso slovacco",
-        "route": "/places/slovakia/slovensky-raj",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-lomnicky-stit",
-        "name": "Cima Lomnický",
-        "route": "/places/slovakia/lomnicky-stit",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 19
+        "distance_km": 21
       },
       {
-        "id": "sk-strbske-pleso",
-        "name": "Lago Štrbské pleso",
-        "route": "/places/slovakia/strbske-pleso",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
       }
     ],
     "nl": [
-      {
-        "id": "sk-svit",
-        "name": "Svit",
-        "route": "/places/slovakia/svit",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
       {
         "id": "sk-vysoke-tatry",
         "name": "Hoge Tatra",
@@ -415,14 +407,6 @@
         "distance_km": 11
       },
       {
-        "id": "sk-hrebienok",
-        "name": "Hrebienok",
-        "route": "/places/slovakia/hrebienok",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 13
-      },
-      {
         "id": "sk-kezmarok",
         "name": "Kežmarok",
         "route": "/places/slovakia/kezmarok",
@@ -431,36 +415,52 @@
         "distance_km": 13
       },
       {
-        "id": "sk-slovensky-raj",
-        "name": "Nationaal park Slowaaks Paradijs",
-        "route": "/places/slovakia/slovensky-raj",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-lomnicky-stit",
-        "name": "Lomnický-berg",
-        "route": "/places/slovakia/lomnicky-stit",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 19
+        "distance_km": 21
       },
       {
-        "id": "sk-strbske-pleso",
-        "name": "Meer van Štrbské pleso",
-        "route": "/places/slovakia/strbske-pleso",
+        "id": "sk-spisska-nova-ves",
+        "name": "Spišská Nová Ves",
+        "route": "/places/slovakia/spisska-nova-ves",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-roznava",
+        "name": "Rožňava",
+        "route": "/places/slovakia/roznava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
       }
     ]
   }

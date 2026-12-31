@@ -8,35 +8,6 @@
   },
   "destinations": [
     {
-      "id": "ch-augusta-raurica",
-      "name": "Augusta Raurica",
-      "localized_names": {
-        "cs": "Augusta Raurica",
-        "de": "Augusta Raurica",
-        "en": "Augusta Raurica",
-        "es": "Augusta Raurica",
-        "fr": "Augusta Raurica",
-        "it": "Augusta Raurica",
-        "nl": "Augusta Raurica"
-      },
-      "country_code": "CH",
-      "type": "archaeological_site",
-      "coordinates": {
-        "lat": 47.532,
-        "lon": 7.722
-      },
-      "route": "/places/switzerland/augusta-raurica",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
       "id": "ch-basel",
       "name": "Basel",
       "localized_names": {
@@ -55,64 +26,6 @@
         "lon": 7.5886
       },
       "route": "/places/switzerland/basel",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "ch-basler-muenster",
-      "name": "Basler Münster",
-      "localized_names": {
-        "cs": "Basilejský Münster",
-        "de": "Basler Münster",
-        "en": "Basel Minster",
-        "es": "Catedral de Basilea",
-        "fr": "Cathédrale de Bâle",
-        "it": "Cattedrale di Basilea",
-        "nl": "Basler Münster"
-      },
-      "country_code": "CH",
-      "type": "landmark",
-      "coordinates": {
-        "lat": 47.5636,
-        "lon": 7.5904
-      },
-      "route": "/places/switzerland/basler-muenster",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "ch-biel-bienne",
-      "name": "Biel/Bienne",
-      "localized_names": {
-        "cs": "Biel/Bienne",
-        "de": "Biel/Bienne",
-        "en": "Biel/Bienne",
-        "es": "Biel/Bienne",
-        "fr": "Biel/Bienne",
-        "it": "Biel/Bienne",
-        "nl": "Biel/Bienne"
-      },
-      "country_code": "CH",
-      "type": "city",
-      "coordinates": {
-        "lat": 47.1368,
-        "lon": 7.2467
-      },
-      "route": "/places/switzerland/biel-bienne",
       "supported_languages": [
         "cs",
         "de",
@@ -182,64 +95,6 @@
       ]
     },
     {
-      "id": "ch-fondation-beyeler",
-      "name": "Fondation Beyeler",
-      "localized_names": {
-        "cs": "Fondation Beyeler",
-        "de": "Fondation Beyeler",
-        "en": "Fondation Beyeler",
-        "es": "Fondation Beyeler",
-        "fr": "Fondation Beyeler",
-        "it": "Fondation Beyeler",
-        "nl": "Fondation Beyeler"
-      },
-      "country_code": "CH",
-      "type": "museum",
-      "coordinates": {
-        "lat": 47.5898,
-        "lon": 7.6512
-      },
-      "route": "/places/switzerland/fondation-beyeler",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "ch-kunstmuseum-basel",
-      "name": "Kunstmuseum Basel",
-      "localized_names": {
-        "cs": "Kunstmuseum Basel",
-        "de": "Kunstmuseum Basel",
-        "en": "Kunstmuseum Basel",
-        "es": "Kunstmuseum Basel",
-        "fr": "Kunstmuseum Basel",
-        "it": "Kunstmuseum Basel",
-        "nl": "Kunstmuseum Basel"
-      },
-      "country_code": "CH",
-      "type": "museum",
-      "coordinates": {
-        "lat": 47.5548,
-        "lon": 7.594
-      },
-      "route": "/places/switzerland/kunstmuseum-basel",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
       "id": "ch-liestal",
       "name": "Liestal",
       "localized_names": {
@@ -269,35 +124,6 @@
       ]
     },
     {
-      "id": "ch-museum-tinguely",
-      "name": "Museum Tinguely",
-      "localized_names": {
-        "cs": "Museum Tinguely",
-        "de": "Museum Tinguely",
-        "en": "Museum Tinguely",
-        "es": "Museum Tinguely",
-        "fr": "Museum Tinguely",
-        "it": "Museum Tinguely",
-        "nl": "Museum Tinguely"
-      },
-      "country_code": "CH",
-      "type": "museum",
-      "coordinates": {
-        "lat": 47.5597,
-        "lon": 7.6096
-      },
-      "route": "/places/switzerland/museum-tinguely",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
       "id": "ch-olten",
       "name": "Olten",
       "localized_names": {
@@ -316,64 +142,6 @@
         "lon": 7.9062
       },
       "route": "/places/switzerland/olten",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "ch-porrentruy",
-      "name": "Porrentruy",
-      "localized_names": {
-        "cs": "Porrentruy",
-        "de": "Porrentruy (Pruntrut)",
-        "en": "Porrentruy",
-        "es": "Porrentruy",
-        "fr": "Porrentruy",
-        "it": "Porrentruy",
-        "nl": "Porrentruy"
-      },
-      "country_code": "CH",
-      "type": "city",
-      "coordinates": {
-        "lat": 47.4197,
-        "lon": 7.0741
-      },
-      "route": "/places/switzerland/porrentruy",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "ch-saint-ursanne",
-      "name": "Saint-Ursanne",
-      "localized_names": {
-        "cs": "Saint-Ursanne",
-        "de": "Saint-Ursanne",
-        "en": "Saint-Ursanne",
-        "es": "Saint-Ursanne",
-        "fr": "Saint-Ursanne",
-        "it": "Saint-Ursanne",
-        "nl": "Saint-Ursanne"
-      },
-      "country_code": "CH",
-      "type": "city",
-      "coordinates": {
-        "lat": 47.3637,
-        "lon": 7.1546
-      },
-      "route": "/places/switzerland/saint-ursanne",
       "supported_languages": [
         "cs",
         "de",

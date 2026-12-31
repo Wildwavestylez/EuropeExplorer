@@ -27,14 +27,6 @@
         "distance_km": 13
       },
       {
-        "id": "cz-krkonose",
-        "name": "Krkonoše",
-        "route": "/places/czechia/krkonose",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-zelezny-brod",
         "name": "Železný Brod",
         "route": "/places/czechia/zelezny-brod",
@@ -59,12 +51,20 @@
         "distance_km": 20
       },
       {
-        "id": "cz-snezka",
-        "name": "Sněžka",
-        "route": "/places/czechia/snezka",
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
         "country_code": "CZ",
-        "type": "natural_place",
+        "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
       }
     ],
     "de": [
@@ -93,14 +93,6 @@
         "distance_km": 13
       },
       {
-        "id": "cz-krkonose",
-        "name": "Riesengebirge",
-        "route": "/places/czechia/krkonose",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-zelezny-brod",
         "name": "Eisenbrod",
         "route": "/places/czechia/zelezny-brod",
@@ -125,12 +117,20 @@
         "distance_km": 20
       },
       {
-        "id": "cz-snezka",
-        "name": "Schneekoppe",
-        "route": "/places/czechia/snezka",
+        "id": "cz-jicin",
+        "name": "Gitschin",
+        "route": "/places/czechia/jicin",
         "country_code": "CZ",
-        "type": "natural_place",
+        "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnau",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
       }
     ],
     "en": [
@@ -159,14 +159,6 @@
         "distance_km": 13
       },
       {
-        "id": "cz-krkonose",
-        "name": "Krkonoše Mountains",
-        "route": "/places/czechia/krkonose",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-zelezny-brod",
         "name": "Železný Brod",
         "route": "/places/czechia/zelezny-brod",
@@ -191,12 +183,20 @@
         "distance_km": 20
       },
       {
-        "id": "cz-snezka",
-        "name": "Sněžka",
-        "route": "/places/czechia/snezka",
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
         "country_code": "CZ",
-        "type": "natural_place",
+        "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
       }
     ],
     "es": [
@@ -225,14 +225,6 @@
         "distance_km": 13
       },
       {
-        "id": "cz-krkonose",
-        "name": "Montes Krkonoše",
-        "route": "/places/czechia/krkonose",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-zelezny-brod",
         "name": "Železný Brod",
         "route": "/places/czechia/zelezny-brod",
@@ -257,12 +249,20 @@
         "distance_km": 20
       },
       {
-        "id": "cz-snezka",
-        "name": "Monte Sněžka",
-        "route": "/places/czechia/snezka",
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
         "country_code": "CZ",
-        "type": "natural_place",
+        "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
       }
     ],
     "fr": [
@@ -291,14 +291,6 @@
         "distance_km": 13
       },
       {
-        "id": "cz-krkonose",
-        "name": "Monts des Krkonoše",
-        "route": "/places/czechia/krkonose",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-zelezny-brod",
         "name": "Železný Brod",
         "route": "/places/czechia/zelezny-brod",
@@ -323,12 +315,20 @@
         "distance_km": 20
       },
       {
-        "id": "cz-snezka",
-        "name": "Mont Sněžka",
-        "route": "/places/czechia/snezka",
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
         "country_code": "CZ",
-        "type": "natural_place",
+        "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
       }
     ],
     "it": [
@@ -357,14 +357,6 @@
         "distance_km": 13
       },
       {
-        "id": "cz-krkonose",
-        "name": "Monti Krkonoše",
-        "route": "/places/czechia/krkonose",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-zelezny-brod",
         "name": "Železný Brod",
         "route": "/places/czechia/zelezny-brod",
@@ -389,12 +381,20 @@
         "distance_km": 20
       },
       {
-        "id": "cz-snezka",
-        "name": "Monte Sněžka",
-        "route": "/places/czechia/snezka",
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
         "country_code": "CZ",
-        "type": "natural_place",
+        "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
       }
     ],
     "nl": [
@@ -423,14 +423,6 @@
         "distance_km": 13
       },
       {
-        "id": "cz-krkonose",
-        "name": "Reuzengebergte",
-        "route": "/places/czechia/krkonose",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-zelezny-brod",
         "name": "Železný Brod",
         "route": "/places/czechia/zelezny-brod",
@@ -455,12 +447,20 @@
         "distance_km": 20
       },
       {
-        "id": "cz-snezka",
-        "name": "Sněžka",
-        "route": "/places/czechia/snezka",
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
         "country_code": "CZ",
-        "type": "natural_place",
+        "type": "city",
         "distance_km": 22
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
       }
     ]
   }

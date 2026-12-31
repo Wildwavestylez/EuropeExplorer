@@ -11,14 +11,6 @@
         "distance_km": 20
       },
       {
-        "id": "ch-stein-am-rhein",
-        "name": "Stein am Rhein",
-        "route": "/places/switzerland/stein-am-rhein",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
         "id": "ch-schaffhausen",
         "name": "Schaffhausen",
         "route": "/places/switzerland/schaffhausen",
@@ -35,22 +27,6 @@
         "distance_km": 30
       },
       {
-        "id": "ch-rapperswil-jona",
-        "name": "Rapperswil-Jona",
-        "route": "/places/switzerland/rapperswil-jona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -65,6 +41,30 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-waldshut-tiengen",
+        "name": "Waldshut-Tiengen",
+        "route": "/places/germany/waldshut-tiengen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "de": [
@@ -77,14 +77,6 @@
         "distance_km": 20
       },
       {
-        "id": "ch-stein-am-rhein",
-        "name": "Stein am Rhein",
-        "route": "/places/switzerland/stein-am-rhein",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
         "id": "ch-schaffhausen",
         "name": "Schaffhausen",
         "route": "/places/switzerland/schaffhausen",
@@ -101,22 +93,6 @@
         "distance_km": 30
       },
       {
-        "id": "ch-rapperswil-jona",
-        "name": "Rapperswil-Jona",
-        "route": "/places/switzerland/rapperswil-jona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -131,6 +107,30 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-waldshut-tiengen",
+        "name": "Waldshut-Tiengen",
+        "route": "/places/germany/waldshut-tiengen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "en": [
@@ -143,14 +143,6 @@
         "distance_km": 20
       },
       {
-        "id": "ch-stein-am-rhein",
-        "name": "Stein am Rhein",
-        "route": "/places/switzerland/stein-am-rhein",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
         "id": "ch-schaffhausen",
         "name": "Schaffhausen",
         "route": "/places/switzerland/schaffhausen",
@@ -167,22 +159,6 @@
         "distance_km": 30
       },
       {
-        "id": "ch-rapperswil-jona",
-        "name": "Rapperswil-Jona",
-        "route": "/places/switzerland/rapperswil-jona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -197,6 +173,30 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-waldshut-tiengen",
+        "name": "Waldshut-Tiengen",
+        "route": "/places/germany/waldshut-tiengen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "es": [
@@ -209,14 +209,6 @@
         "distance_km": 20
       },
       {
-        "id": "ch-stein-am-rhein",
-        "name": "Stein am Rhein",
-        "route": "/places/switzerland/stein-am-rhein",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
         "id": "ch-schaffhausen",
         "name": "Schaffhausen",
         "route": "/places/switzerland/schaffhausen",
@@ -233,22 +225,6 @@
         "distance_km": 30
       },
       {
-        "id": "ch-rapperswil-jona",
-        "name": "Rapperswil-Jona",
-        "route": "/places/switzerland/rapperswil-jona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovia)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -263,6 +239,30 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-waldshut-tiengen",
+        "name": "Waldshut-Tiengen",
+        "route": "/places/germany/waldshut-tiengen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "fr": [
@@ -270,14 +270,6 @@
         "id": "ch-zurich",
         "name": "Zurich",
         "route": "/places/switzerland/zurich",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "ch-stein-am-rhein",
-        "name": "Stein am Rhein",
-        "route": "/places/switzerland/stein-am-rhein",
         "country_code": "CH",
         "type": "city",
         "distance_km": 20
@@ -299,22 +291,6 @@
         "distance_km": 30
       },
       {
-        "id": "ch-rapperswil-jona",
-        "name": "Rapperswil-Jona",
-        "route": "/places/switzerland/rapperswil-jona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovie)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -329,6 +305,30 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zoug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-waldshut-tiengen",
+        "name": "Waldshut-Tiengen",
+        "route": "/places/germany/waldshut-tiengen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "it": [
@@ -336,14 +336,6 @@
         "id": "ch-zurich",
         "name": "Zurigo",
         "route": "/places/switzerland/zurich",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "ch-stein-am-rhein",
-        "name": "Stein am Rhein",
-        "route": "/places/switzerland/stein-am-rhein",
         "country_code": "CH",
         "type": "city",
         "distance_km": 20
@@ -365,22 +357,6 @@
         "distance_km": 30
       },
       {
-        "id": "ch-rapperswil-jona",
-        "name": "Rapperswil-Jona",
-        "route": "/places/switzerland/rapperswil-jona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Argovia)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -395,6 +371,30 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zugo",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-waldshut-tiengen",
+        "name": "Waldshut-Tiengen",
+        "route": "/places/germany/waldshut-tiengen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
       }
     ],
     "nl": [
@@ -402,14 +402,6 @@
         "id": "ch-zurich",
         "name": "Zürich",
         "route": "/places/switzerland/zurich",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "ch-stein-am-rhein",
-        "name": "Stein am Rhein",
-        "route": "/places/switzerland/stein-am-rhein",
         "country_code": "CH",
         "type": "city",
         "distance_km": 20
@@ -431,22 +423,6 @@
         "distance_km": 30
       },
       {
-        "id": "ch-rapperswil-jona",
-        "name": "Rapperswil-Jona",
-        "route": "/places/switzerland/rapperswil-jona",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 31
-      },
-      {
-        "id": "ch-baden-aargau",
-        "name": "Baden (Aargau)",
-        "route": "/places/switzerland/baden-aargau",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
         "id": "de-radolfzell-am-bodensee",
         "name": "Radolfzell am Bodensee",
         "route": "/places/germany/radolfzell-am-bodensee",
@@ -461,6 +437,30 @@
         "country_code": "DE",
         "type": "city",
         "distance_km": 38
+      },
+      {
+        "id": "ch-zug",
+        "name": "Zug",
+        "route": "/places/switzerland/zug",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-waldshut-tiengen",
+        "name": "Waldshut-Tiengen",
+        "route": "/places/germany/waldshut-tiengen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "ch-herisau",
+        "name": "Herisau",
+        "route": "/places/switzerland/herisau",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 43
       }
     ]
   }

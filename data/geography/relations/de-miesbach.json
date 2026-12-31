@@ -3,38 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "de-tegernsee-lake",
-        "name": "Tegernsee – alpské jezero",
-        "route": "/places/germany/tegernsee-lake",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
-        "id": "de-tegernsee",
-        "name": "Tegernsee",
-        "route": "/places/germany/tegernsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 16
-      },
-      {
         "id": "de-bad-toelz",
         "name": "Bad Tölz",
         "route": "/places/germany/bad-toelz",
@@ -59,48 +27,48 @@
         "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
         "country_code": "AT",
-        "type": "landmark",
+        "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "de-munich",
+        "name": "Mnichov",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-starnberg",
+        "name": "Starnberg",
+        "route": "/places/germany/starnberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
       }
     ],
     "de": [
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "de-tegernsee-lake",
-        "name": "Tegernsee",
-        "route": "/places/germany/tegernsee-lake",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
-        "id": "de-tegernsee",
-        "name": "Tegernsee",
-        "route": "/places/germany/tegernsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 16
-      },
-      {
         "id": "de-bad-toelz",
         "name": "Bad Tölz",
         "route": "/places/germany/bad-toelz",
@@ -125,48 +93,48 @@
         "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
         "country_code": "AT",
-        "type": "landmark",
+        "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "de-munich",
+        "name": "München",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-starnberg",
+        "name": "Starnberg",
+        "route": "/places/germany/starnberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
       }
     ],
     "en": [
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "de-tegernsee-lake",
-        "name": "Lake Tegernsee",
-        "route": "/places/germany/tegernsee-lake",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
-        "id": "de-tegernsee",
-        "name": "Tegernsee",
-        "route": "/places/germany/tegernsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 16
-      },
-      {
         "id": "de-bad-toelz",
         "name": "Bad Tölz",
         "route": "/places/germany/bad-toelz",
@@ -191,48 +159,48 @@
         "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
         "country_code": "AT",
-        "type": "landmark",
+        "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "de-munich",
+        "name": "Munich",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-starnberg",
+        "name": "Starnberg",
+        "route": "/places/germany/starnberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lake Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
       }
     ],
     "es": [
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "de-tegernsee-lake",
-        "name": "Lago Tegernsee",
-        "route": "/places/germany/tegernsee-lake",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
-        "id": "de-tegernsee",
-        "name": "Tegernsee",
-        "route": "/places/germany/tegernsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 16
-      },
-      {
         "id": "de-bad-toelz",
         "name": "Bad Tölz",
         "route": "/places/germany/bad-toelz",
@@ -257,48 +225,48 @@
         "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
         "country_code": "AT",
-        "type": "landmark",
+        "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "de-munich",
+        "name": "Múnich",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-starnberg",
+        "name": "Starnberg",
+        "route": "/places/germany/starnberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lago Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
       }
     ],
     "fr": [
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "de-tegernsee-lake",
-        "name": "Lac Tegernsee",
-        "route": "/places/germany/tegernsee-lake",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
-        "id": "de-tegernsee",
-        "name": "Tegernsee",
-        "route": "/places/germany/tegernsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 16
-      },
-      {
         "id": "de-bad-toelz",
         "name": "Bad Tölz",
         "route": "/places/germany/bad-toelz",
@@ -323,48 +291,48 @@
         "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
         "country_code": "AT",
-        "type": "landmark",
+        "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "de-munich",
+        "name": "Munich",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-starnberg",
+        "name": "Starnberg",
+        "route": "/places/germany/starnberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lac Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
       }
     ],
     "it": [
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "de-tegernsee-lake",
-        "name": "Lago Tegernsee",
-        "route": "/places/germany/tegernsee-lake",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
-        "id": "de-tegernsee",
-        "name": "Tegernsee",
-        "route": "/places/germany/tegernsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 16
-      },
-      {
         "id": "de-bad-toelz",
         "name": "Bad Tölz",
         "route": "/places/germany/bad-toelz",
@@ -389,48 +357,48 @@
         "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
         "country_code": "AT",
-        "type": "landmark",
+        "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "de-munich",
+        "name": "Monaco di Baviera",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-starnberg",
+        "name": "Starnberg",
+        "route": "/places/germany/starnberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lago Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
       }
     ],
     "nl": [
       {
-        "id": "de-schliersee",
-        "name": "Schliersee",
-        "route": "/places/germany/schliersee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "de-tegernsee-lake",
-        "name": "Tegernsee",
-        "route": "/places/germany/tegernsee-lake",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
-        "id": "de-tegernsee",
-        "name": "Tegernsee",
-        "route": "/places/germany/tegernsee",
-        "country_code": "DE",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "de-wendelstein",
-        "name": "Wendelstein",
-        "route": "/places/germany/wendelstein",
-        "country_code": "DE",
-        "type": "natural_place",
-        "distance_km": 16
-      },
-      {
         "id": "de-bad-toelz",
         "name": "Bad Tölz",
         "route": "/places/germany/bad-toelz",
@@ -455,12 +423,44 @@
         "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
+        "id": "at-kufstein",
+        "name": "Kufstein",
+        "route": "/places/austria/kufstein",
         "country_code": "AT",
-        "type": "landmark",
+        "type": "city",
         "distance_km": 34
+      },
+      {
+        "id": "de-munich",
+        "name": "München",
+        "route": "/places/germany/munich",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-starnberg",
+        "name": "Starnberg",
+        "route": "/places/germany/starnberg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "at-schwaz",
+        "name": "Schwaz",
+        "route": "/places/austria/schwaz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
       }
     ]
   }

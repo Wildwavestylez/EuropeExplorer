@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-valle-verzasca",
-        "name": "Valle Verzasca",
-        "route": "/places/switzerland/valle-verzasca",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 18
-      },
-      {
         "id": "ch-locarno",
         "name": "Locarno",
         "route": "/places/switzerland/locarno",
@@ -62,6 +54,14 @@
         "id": "it-lecco",
         "name": "Lecco",
         "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
         "country_code": "IT",
         "type": "city",
         "distance_km": 47
@@ -69,14 +69,6 @@
     ],
     "de": [
       {
-        "id": "ch-valle-verzasca",
-        "name": "Verzascatal",
-        "route": "/places/switzerland/valle-verzasca",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 18
-      },
-      {
         "id": "ch-locarno",
         "name": "Locarno",
         "route": "/places/switzerland/locarno",
@@ -128,6 +120,14 @@
         "id": "it-lecco",
         "name": "Lecco",
         "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
         "country_code": "IT",
         "type": "city",
         "distance_km": 47
@@ -135,14 +135,6 @@
     ],
     "en": [
       {
-        "id": "ch-valle-verzasca",
-        "name": "Verzasca Valley",
-        "route": "/places/switzerland/valle-verzasca",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 18
-      },
-      {
         "id": "ch-locarno",
         "name": "Locarno",
         "route": "/places/switzerland/locarno",
@@ -194,6 +186,14 @@
         "id": "it-lecco",
         "name": "Lecco",
         "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
         "country_code": "IT",
         "type": "city",
         "distance_km": 47
@@ -201,14 +201,6 @@
     ],
     "es": [
       {
-        "id": "ch-valle-verzasca",
-        "name": "Valle Verzasca",
-        "route": "/places/switzerland/valle-verzasca",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 18
-      },
-      {
         "id": "ch-locarno",
         "name": "Locarno",
         "route": "/places/switzerland/locarno",
@@ -263,17 +255,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 47
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "fr": [
-      {
-        "id": "ch-valle-verzasca",
-        "name": "Vallée de la Verzasca",
-        "route": "/places/switzerland/valle-verzasca",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 18
-      },
       {
         "id": "ch-locarno",
         "name": "Locarno",
@@ -329,17 +321,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 47
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "it": [
-      {
-        "id": "ch-valle-verzasca",
-        "name": "Valle Verzasca",
-        "route": "/places/switzerland/valle-verzasca",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 18
-      },
       {
         "id": "ch-locarno",
         "name": "Locarno",
@@ -395,17 +387,17 @@
         "country_code": "IT",
         "type": "city",
         "distance_km": 47
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
       }
     ],
     "nl": [
-      {
-        "id": "ch-valle-verzasca",
-        "name": "Verzasca-dal",
-        "route": "/places/switzerland/valle-verzasca",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 18
-      },
       {
         "id": "ch-locarno",
         "name": "Locarno",
@@ -458,6 +450,14 @@
         "id": "it-lecco",
         "name": "Lecco",
         "route": "/places/italy/lecco",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "it-verbania",
+        "name": "Verbania",
+        "route": "/places/italy/verbania",
         "country_code": "IT",
         "type": "city",
         "distance_km": 47

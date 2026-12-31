@@ -3,28 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "sk-prievidza",
         "name": "Prievidza",
         "route": "/places/slovakia/prievidza",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 21
       },
       {
         "id": "sk-bojnice",
@@ -51,31 +35,39 @@
         "distance_km": 26
       },
       {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 31
       },
       {
-        "id": "sk-vrutky",
-        "name": "Vrútky",
-        "route": "/places/slovakia/vrutky",
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 38
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "de": [
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnitz",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 18
-      },
       {
         "id": "sk-prievidza",
         "name": "Prievidza",
@@ -83,14 +75,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 21
       },
       {
         "id": "sk-bojnice",
@@ -117,46 +101,46 @@
         "distance_km": 26
       },
       {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 31
       },
       {
-        "id": "sk-vrutky",
-        "name": "Vrútky",
-        "route": "/places/slovakia/vrutky",
+        "id": "sk-zvolen",
+        "name": "Altsohl",
+        "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 38
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Waagbistritz",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "en": [
       {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "sk-prievidza",
         "name": "Prievidza",
         "route": "/places/slovakia/prievidza",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 21
       },
       {
         "id": "sk-bojnice",
@@ -183,46 +167,46 @@
         "distance_km": 26
       },
       {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 31
       },
       {
-        "id": "sk-vrutky",
-        "name": "Vrútky",
-        "route": "/places/slovakia/vrutky",
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 38
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "es": [
       {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "sk-prievidza",
         "name": "Prievidza",
         "route": "/places/slovakia/prievidza",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 21
       },
       {
         "id": "sk-bojnice",
@@ -249,46 +233,46 @@
         "distance_km": 26
       },
       {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 31
       },
       {
-        "id": "sk-vrutky",
-        "name": "Vrútky",
-        "route": "/places/slovakia/vrutky",
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 38
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "fr": [
       {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "sk-prievidza",
         "name": "Prievidza",
         "route": "/places/slovakia/prievidza",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 21
       },
       {
         "id": "sk-bojnice",
@@ -315,46 +299,46 @@
         "distance_km": 26
       },
       {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 31
       },
       {
-        "id": "sk-vrutky",
-        "name": "Vrútky",
-        "route": "/places/slovakia/vrutky",
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 38
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "it": [
       {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "sk-prievidza",
         "name": "Prievidza",
         "route": "/places/slovakia/prievidza",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 21
       },
       {
         "id": "sk-bojnice",
@@ -381,46 +365,46 @@
         "distance_km": 26
       },
       {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 31
       },
       {
-        "id": "sk-vrutky",
-        "name": "Vrútky",
-        "route": "/places/slovakia/vrutky",
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 38
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
       }
     ],
     "nl": [
       {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "sk-prievidza",
         "name": "Prievidza",
         "route": "/places/slovakia/prievidza",
         "country_code": "SK",
         "type": "city",
         "distance_km": 20
-      },
-      {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 21
       },
       {
         "id": "sk-bojnice",
@@ -447,20 +431,36 @@
         "distance_km": 26
       },
       {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 31
       },
       {
-        "id": "sk-vrutky",
-        "name": "Vrútky",
-        "route": "/places/slovakia/vrutky",
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 28
+        "distance_km": 38
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
       }
     ]
   }

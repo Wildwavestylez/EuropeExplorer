@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-trencianske-teplice",
-        "name": "Trenčianske Teplice",
-        "route": "/places/slovakia/trencianske-teplice",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "sk-dubnica-nad-vahom",
         "name": "Dubnica nad Váhom",
         "route": "/places/slovakia/dubnica-nad-vahom",
@@ -19,28 +11,12 @@
         "distance_km": 12
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Hrad Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-ilava",
         "name": "Ilava",
         "route": "/places/slovakia/ilava",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-hrad-vrsatec",
-        "name": "Hrad Vršatec",
-        "route": "/places/slovakia/hrad-vrsatec",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 21
       },
       {
         "id": "sk-nove-mesto-nad-vahom",
@@ -59,23 +35,39 @@
         "distance_km": 25
       },
       {
-        "id": "sk-hrad-tematin",
-        "name": "Hrad Tematín",
-        "route": "/places/slovakia/hrad-tematin",
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "de": [
-      {
-        "id": "sk-trencianske-teplice",
-        "name": "Trenčianske Teplice",
-        "route": "/places/slovakia/trencianske-teplice",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 10
-      },
       {
         "id": "sk-dubnica-nad-vahom",
         "name": "Dubnica nad Váhom",
@@ -85,28 +77,12 @@
         "distance_km": 12
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Burg Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-ilava",
         "name": "Illau",
         "route": "/places/slovakia/ilava",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-hrad-vrsatec",
-        "name": "Burg Vršatec",
-        "route": "/places/slovakia/hrad-vrsatec",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 21
       },
       {
         "id": "sk-nove-mesto-nad-vahom",
@@ -125,24 +101,40 @@
         "distance_km": 25
       },
       {
-        "id": "sk-hrad-tematin",
-        "name": "Burg Tematín",
-        "route": "/places/slovakia/hrad-tematin",
+        "id": "cz-valasske-klobouky",
+        "name": "Walachisch Klobouk",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Ungarisch Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "en": [
       {
-        "id": "sk-trencianske-teplice",
-        "name": "Trenčianske Teplice",
-        "route": "/places/slovakia/trencianske-teplice",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "sk-dubnica-nad-vahom",
         "name": "Dubnica nad Váhom",
         "route": "/places/slovakia/dubnica-nad-vahom",
@@ -151,28 +143,12 @@
         "distance_km": 12
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Beckov Castle",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-ilava",
         "name": "Ilava",
         "route": "/places/slovakia/ilava",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-hrad-vrsatec",
-        "name": "Vršatec Castle",
-        "route": "/places/slovakia/hrad-vrsatec",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 21
       },
       {
         "id": "sk-nove-mesto-nad-vahom",
@@ -191,24 +167,40 @@
         "distance_km": 25
       },
       {
-        "id": "sk-hrad-tematin",
-        "name": "Tematín Castle",
-        "route": "/places/slovakia/hrad-tematin",
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "es": [
       {
-        "id": "sk-trencianske-teplice",
-        "name": "Trenčianske Teplice",
-        "route": "/places/slovakia/trencianske-teplice",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "sk-dubnica-nad-vahom",
         "name": "Dubnica nad Váhom",
         "route": "/places/slovakia/dubnica-nad-vahom",
@@ -217,28 +209,12 @@
         "distance_km": 12
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Castillo de Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-ilava",
         "name": "Ilava",
         "route": "/places/slovakia/ilava",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-hrad-vrsatec",
-        "name": "Castillo de Vršatec",
-        "route": "/places/slovakia/hrad-vrsatec",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 21
       },
       {
         "id": "sk-nove-mesto-nad-vahom",
@@ -257,24 +233,40 @@
         "distance_km": 25
       },
       {
-        "id": "sk-hrad-tematin",
-        "name": "Castillo de Tematín",
-        "route": "/places/slovakia/hrad-tematin",
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "fr": [
       {
-        "id": "sk-trencianske-teplice",
-        "name": "Trenčianske Teplice",
-        "route": "/places/slovakia/trencianske-teplice",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "sk-dubnica-nad-vahom",
         "name": "Dubnica nad Váhom",
         "route": "/places/slovakia/dubnica-nad-vahom",
@@ -283,28 +275,12 @@
         "distance_km": 12
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Château de Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-ilava",
         "name": "Ilava",
         "route": "/places/slovakia/ilava",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-hrad-vrsatec",
-        "name": "Château de Vršatec",
-        "route": "/places/slovakia/hrad-vrsatec",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 21
       },
       {
         "id": "sk-nove-mesto-nad-vahom",
@@ -323,24 +299,40 @@
         "distance_km": 25
       },
       {
-        "id": "sk-hrad-tematin",
-        "name": "Château de Tematín",
-        "route": "/places/slovakia/hrad-tematin",
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "it": [
       {
-        "id": "sk-trencianske-teplice",
-        "name": "Trenčianske Teplice",
-        "route": "/places/slovakia/trencianske-teplice",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "sk-dubnica-nad-vahom",
         "name": "Dubnica nad Váhom",
         "route": "/places/slovakia/dubnica-nad-vahom",
@@ -349,28 +341,12 @@
         "distance_km": 12
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Castello di Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-ilava",
         "name": "Ilava",
         "route": "/places/slovakia/ilava",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-hrad-vrsatec",
-        "name": "Castello di Vršatec",
-        "route": "/places/slovakia/hrad-vrsatec",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 21
       },
       {
         "id": "sk-nove-mesto-nad-vahom",
@@ -389,24 +365,40 @@
         "distance_km": 25
       },
       {
-        "id": "sk-hrad-tematin",
-        "name": "Castello di Tematín",
-        "route": "/places/slovakia/hrad-tematin",
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
+        "type": "city",
+        "distance_km": 33
       }
     ],
     "nl": [
       {
-        "id": "sk-trencianske-teplice",
-        "name": "Trenčianske Teplice",
-        "route": "/places/slovakia/trencianske-teplice",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
         "id": "sk-dubnica-nad-vahom",
         "name": "Dubnica nad Váhom",
         "route": "/places/slovakia/dubnica-nad-vahom",
@@ -415,28 +407,12 @@
         "distance_km": 12
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Kasteel Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-ilava",
         "name": "Ilava",
         "route": "/places/slovakia/ilava",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-hrad-vrsatec",
-        "name": "Kasteel Vršatec",
-        "route": "/places/slovakia/hrad-vrsatec",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 21
       },
       {
         "id": "sk-nove-mesto-nad-vahom",
@@ -455,12 +431,36 @@
         "distance_km": 25
       },
       {
-        "id": "sk-hrad-tematin",
-        "name": "Kasteel Tematín",
-        "route": "/places/slovakia/hrad-tematin",
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
+        "type": "city",
+        "distance_km": 33
       }
     ]
   }

@@ -27,14 +27,6 @@
         "distance_km": 17
       },
       {
-        "id": "sk-nova-bana",
-        "name": "Nová Baňa",
-        "route": "/places/slovakia/nova-bana",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
@@ -43,28 +35,36 @@
         "distance_km": 21
       },
       {
-        "id": "sk-klastor-bzovik",
-        "name": "Klášter Bzovík",
-        "route": "/places/slovakia/klastor-bzovik",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 22
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 34
       },
       {
-        "id": "sk-viglassky-zamok",
-        "name": "Vígľašský zámek",
-        "route": "/places/slovakia/viglassky-zamok",
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 32
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "de": [
@@ -93,14 +93,6 @@
         "distance_km": 17
       },
       {
-        "id": "sk-nova-bana",
-        "name": "Königsberg (Nová Baňa)",
-        "route": "/places/slovakia/nova-bana",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-zvolen",
         "name": "Altsohl",
         "route": "/places/slovakia/zvolen",
@@ -109,28 +101,36 @@
         "distance_km": 21
       },
       {
-        "id": "sk-klastor-bzovik",
-        "name": "Kloster Bzovík",
-        "route": "/places/slovakia/klastor-bzovik",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 22
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnitz",
-        "route": "/places/slovakia/kremnica",
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 34
       },
       {
-        "id": "sk-viglassky-zamok",
-        "name": "Schloss Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
+        "id": "sk-banska-bystrica",
+        "name": "Neusohl",
+        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 32
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "en": [
@@ -159,14 +159,6 @@
         "distance_km": 17
       },
       {
-        "id": "sk-nova-bana",
-        "name": "Nová Baňa",
-        "route": "/places/slovakia/nova-bana",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
@@ -175,28 +167,36 @@
         "distance_km": 21
       },
       {
-        "id": "sk-klastor-bzovik",
-        "name": "Bzovík Monastery",
-        "route": "/places/slovakia/klastor-bzovik",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 22
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 34
       },
       {
-        "id": "sk-viglassky-zamok",
-        "name": "Vígľaš Castle",
-        "route": "/places/slovakia/viglassky-zamok",
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 32
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "es": [
@@ -225,14 +225,6 @@
         "distance_km": 17
       },
       {
-        "id": "sk-nova-bana",
-        "name": "Nová Baňa",
-        "route": "/places/slovakia/nova-bana",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
@@ -241,28 +233,36 @@
         "distance_km": 21
       },
       {
-        "id": "sk-klastor-bzovik",
-        "name": "Monasterio de Bzovík",
-        "route": "/places/slovakia/klastor-bzovik",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 22
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 34
       },
       {
-        "id": "sk-viglassky-zamok",
-        "name": "Castillo de Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 32
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "fr": [
@@ -291,14 +291,6 @@
         "distance_km": 17
       },
       {
-        "id": "sk-nova-bana",
-        "name": "Nová Baňa",
-        "route": "/places/slovakia/nova-bana",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
@@ -307,28 +299,36 @@
         "distance_km": 21
       },
       {
-        "id": "sk-klastor-bzovik",
-        "name": "Monastère de Bzovík",
-        "route": "/places/slovakia/klastor-bzovik",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 22
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 34
       },
       {
-        "id": "sk-viglassky-zamok",
-        "name": "Château de Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 32
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "it": [
@@ -357,14 +357,6 @@
         "distance_km": 17
       },
       {
-        "id": "sk-nova-bana",
-        "name": "Nová Baňa",
-        "route": "/places/slovakia/nova-bana",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
@@ -373,28 +365,36 @@
         "distance_km": 21
       },
       {
-        "id": "sk-klastor-bzovik",
-        "name": "Monastero di Bzovík",
-        "route": "/places/slovakia/klastor-bzovik",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 22
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 34
       },
       {
-        "id": "sk-viglassky-zamok",
-        "name": "Castello di Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 32
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "nl": [
@@ -423,14 +423,6 @@
         "distance_km": 17
       },
       {
-        "id": "sk-nova-bana",
-        "name": "Nová Baňa",
-        "route": "/places/slovakia/nova-bana",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
@@ -439,28 +431,36 @@
         "distance_km": 21
       },
       {
-        "id": "sk-klastor-bzovik",
-        "name": "Klooster van Bzovík",
-        "route": "/places/slovakia/klastor-bzovik",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 22
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
+        "id": "sk-levice",
+        "name": "Levice",
+        "route": "/places/slovakia/levice",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 34
       },
       {
-        "id": "sk-viglassky-zamok",
-        "name": "Kasteel Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 32
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ]
   }

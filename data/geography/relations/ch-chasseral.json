@@ -3,22 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "ch-neuchatel",
         "name": "Neuchâtel",
         "route": "/places/switzerland/neuchatel",
@@ -27,63 +11,63 @@
         "distance_km": 18
       },
       {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 34
       },
       {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 36
       },
       {
-        "id": "ch-saint-ursanne",
-        "name": "Saint-Ursanne",
-        "route": "/places/switzerland/saint-ursanne",
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 37
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-porrentruy",
-        "name": "Porrentruy",
-        "route": "/places/switzerland/porrentruy",
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 32
+        "distance_km": 37
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilej",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-liestal",
+        "name": "Liestal",
+        "route": "/places/switzerland/liestal",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       }
     ],
     "de": [
-      {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 18
-      },
       {
         "id": "ch-neuchatel",
         "name": "Neuenburg",
@@ -93,64 +77,64 @@
         "distance_km": 18
       },
       {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 34
       },
       {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 36
       },
       {
-        "id": "ch-saint-ursanne",
-        "name": "Saint-Ursanne",
-        "route": "/places/switzerland/saint-ursanne",
+        "id": "ch-fribourg",
+        "name": "Freiburg im Üechtland",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 37
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Areuse-Schlucht",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-porrentruy",
-        "name": "Porrentruy (Pruntrut)",
-        "route": "/places/switzerland/porrentruy",
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 32
+        "distance_km": 37
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-liestal",
+        "name": "Liestal",
+        "route": "/places/switzerland/liestal",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       }
     ],
     "en": [
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "ch-neuchatel",
         "name": "Neuchâtel",
         "route": "/places/switzerland/neuchatel",
@@ -159,64 +143,64 @@
         "distance_km": 18
       },
       {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 34
       },
       {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 36
       },
       {
-        "id": "ch-saint-ursanne",
-        "name": "Saint-Ursanne",
-        "route": "/places/switzerland/saint-ursanne",
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 37
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-porrentruy",
-        "name": "Porrentruy",
-        "route": "/places/switzerland/porrentruy",
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 32
+        "distance_km": 37
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-liestal",
+        "name": "Liestal",
+        "route": "/places/switzerland/liestal",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       }
     ],
     "es": [
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "ch-neuchatel",
         "name": "Neuchâtel",
         "route": "/places/switzerland/neuchatel",
@@ -225,64 +209,64 @@
         "distance_km": 18
       },
       {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 34
       },
       {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 36
       },
       {
-        "id": "ch-saint-ursanne",
-        "name": "Saint-Ursanne",
-        "route": "/places/switzerland/saint-ursanne",
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 37
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gargantas del Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-porrentruy",
-        "name": "Porrentruy",
-        "route": "/places/switzerland/porrentruy",
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 32
+        "distance_km": 37
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilea",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-liestal",
+        "name": "Liestal",
+        "route": "/places/switzerland/liestal",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       }
     ],
     "fr": [
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "ch-neuchatel",
         "name": "Neuchâtel",
         "route": "/places/switzerland/neuchatel",
@@ -291,64 +275,64 @@
         "distance_km": 18
       },
       {
-        "id": "ch-murten-morat",
-        "name": "Morat / Murten",
-        "route": "/places/switzerland/murten-morat",
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 34
       },
       {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
+        "id": "ch-bern",
+        "name": "Berne",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 36
       },
       {
-        "id": "ch-saint-ursanne",
-        "name": "Saint-Ursanne",
-        "route": "/places/switzerland/saint-ursanne",
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 37
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-porrentruy",
-        "name": "Porrentruy",
-        "route": "/places/switzerland/porrentruy",
+        "id": "ch-solothurn",
+        "name": "Soleure",
+        "route": "/places/switzerland/solothurn",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 32
+        "distance_km": 37
+      },
+      {
+        "id": "ch-basel",
+        "name": "Bâle",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-liestal",
+        "name": "Liestal",
+        "route": "/places/switzerland/liestal",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       }
     ],
     "it": [
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "ch-neuchatel",
         "name": "Neuchâtel",
         "route": "/places/switzerland/neuchatel",
@@ -357,64 +341,64 @@
         "distance_km": 18
       },
       {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 34
       },
       {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 36
       },
       {
-        "id": "ch-saint-ursanne",
-        "name": "Saint-Ursanne",
-        "route": "/places/switzerland/saint-ursanne",
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 37
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-porrentruy",
-        "name": "Porrentruy",
-        "route": "/places/switzerland/porrentruy",
+        "id": "ch-solothurn",
+        "name": "Soletta",
+        "route": "/places/switzerland/solothurn",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 32
+        "distance_km": 37
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilea",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-liestal",
+        "name": "Liestal",
+        "route": "/places/switzerland/liestal",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       }
     ],
     "nl": [
       {
-        "id": "ch-biel-bienne",
-        "name": "Biel/Bienne",
-        "route": "/places/switzerland/biel-bienne",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "ch-la-chaux-de-fonds",
-        "name": "La Chaux-de-Fonds",
-        "route": "/places/switzerland/la-chaux-de-fonds",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
         "id": "ch-neuchatel",
         "name": "Neuchâtel",
         "route": "/places/switzerland/neuchatel",
@@ -423,44 +407,60 @@
         "distance_km": 18
       },
       {
-        "id": "ch-murten-morat",
-        "name": "Murten / Morat",
-        "route": "/places/switzerland/murten-morat",
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 34
       },
       {
-        "id": "ch-le-locle",
-        "name": "Le Locle",
-        "route": "/places/switzerland/le-locle",
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 36
       },
       {
-        "id": "ch-saint-ursanne",
-        "name": "Saint-Ursanne",
-        "route": "/places/switzerland/saint-ursanne",
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 37
       },
       {
-        "id": "ch-gorges-de-l-areuse",
-        "name": "Gorges de l’Areuse",
-        "route": "/places/switzerland/gorges-de-l-areuse",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
-        "id": "ch-porrentruy",
-        "name": "Porrentruy",
-        "route": "/places/switzerland/porrentruy",
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 32
+        "distance_km": 37
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-liestal",
+        "name": "Liestal",
+        "route": "/places/switzerland/liestal",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 66
       }
     ]
   }

@@ -3,44 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Vígľašský zámek",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 23
       },
       {
         "id": "sk-turcianske-teplice",
@@ -59,39 +27,47 @@
         "distance_km": 27
       },
       {
-        "id": "sk-polana",
-        "name": "Poľana",
-        "route": "/places/slovakia/polana",
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 27
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "de": [
-      {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnitz",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
       {
         "id": "sk-zvolen",
         "name": "Altsohl",
@@ -101,14 +77,6 @@
         "distance_km": 18
       },
       {
-        "id": "sk-viglassky-zamok",
-        "name": "Schloss Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 23
-      },
-      {
         "id": "sk-turcianske-teplice",
         "name": "Turčianske Teplice",
         "route": "/places/slovakia/turcianske-teplice",
@@ -125,54 +93,54 @@
         "distance_km": 27
       },
       {
-        "id": "sk-polana",
-        "name": "Landschaftsschutzgebiet Poľana",
-        "route": "/places/slovakia/polana",
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 27
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Schemnitz",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "en": [
       {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Vígľaš Castle",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 23
       },
       {
         "id": "sk-turcianske-teplice",
@@ -191,54 +159,54 @@
         "distance_km": 27
       },
       {
-        "id": "sk-polana",
-        "name": "Poľana Protected Landscape Area",
-        "route": "/places/slovakia/polana",
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 27
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "es": [
       {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Castillo de Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 23
       },
       {
         "id": "sk-turcianske-teplice",
@@ -257,54 +225,54 @@
         "distance_km": 27
       },
       {
-        "id": "sk-polana",
-        "name": "Área paisajística protegida de Poľana",
-        "route": "/places/slovakia/polana",
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 27
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "fr": [
       {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Château de Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 23
       },
       {
         "id": "sk-turcianske-teplice",
@@ -323,54 +291,54 @@
         "distance_km": 27
       },
       {
-        "id": "sk-polana",
-        "name": "Espace paysager protégé de Poľana",
-        "route": "/places/slovakia/polana",
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 27
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "it": [
       {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Castello di Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 23
       },
       {
         "id": "sk-turcianske-teplice",
@@ -389,54 +357,54 @@
         "distance_km": 27
       },
       {
-        "id": "sk-polana",
-        "name": "Area paesaggistica protetta di Poľana",
-        "route": "/places/slovakia/polana",
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 27
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "nl": [
       {
-        "id": "sk-spania-dolina",
-        "name": "Špania Dolina",
-        "route": "/places/slovakia/spania-dolina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-donovaly",
-        "name": "Donovaly",
-        "route": "/places/slovakia/donovaly",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-kremnica",
-        "name": "Kremnica",
-        "route": "/places/slovakia/kremnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 18
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Kasteel Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 23
       },
       {
         "id": "sk-turcianske-teplice",
@@ -455,12 +423,44 @@
         "distance_km": 27
       },
       {
-        "id": "sk-polana",
-        "name": "Beschermd landschapsgebied Poľana",
-        "route": "/places/slovakia/polana",
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
         "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 27
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ]
   }

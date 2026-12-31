@@ -3,46 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-st-johann-in-tirol",
-        "name": "St. Johann in Tirol",
-        "route": "/places/austria/st-johann-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-brixen-im-thale",
-        "name": "Brixen im Thale",
-        "route": "/places/austria/brixen-im-thale",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-hopfgarten-im-brixental",
-        "name": "Hopfgarten im Brixental",
-        "route": "/places/austria/hopfgarten-im-brixental",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal a Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
-      },
-      {
         "id": "at-kufstein",
         "name": "Kufstein",
         "route": "/places/austria/kufstein",
@@ -51,64 +11,64 @@
         "distance_km": 23
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
-        "country_code": "DE",
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 27
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Národní park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "de": [
       {
-        "id": "at-st-johann-in-tirol",
-        "name": "St. Johann in Tirol",
-        "route": "/places/austria/st-johann-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-brixen-im-thale",
-        "name": "Brixen im Thale",
-        "route": "/places/austria/brixen-im-thale",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-hopfgarten-im-brixental",
-        "name": "Hopfgarten im Brixental",
-        "route": "/places/austria/hopfgarten-im-brixental",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal und Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
-      },
-      {
         "id": "at-kufstein",
         "name": "Kufstein",
         "route": "/places/austria/kufstein",
@@ -117,64 +77,64 @@
         "distance_km": 23
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
-        "country_code": "DE",
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 27
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationalpark Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "en": [
       {
-        "id": "at-st-johann-in-tirol",
-        "name": "St. Johann in Tirol",
-        "route": "/places/austria/st-johann-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-brixen-im-thale",
-        "name": "Brixen im Thale",
-        "route": "/places/austria/brixen-im-thale",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-hopfgarten-im-brixental",
-        "name": "Hopfgarten im Brixental",
-        "route": "/places/austria/hopfgarten-im-brixental",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal and Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
-      },
-      {
         "id": "at-kufstein",
         "name": "Kufstein",
         "route": "/places/austria/kufstein",
@@ -183,64 +143,64 @@
         "distance_km": 23
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
-        "country_code": "DE",
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 27
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Berchtesgaden National Park",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lake Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "es": [
       {
-        "id": "at-st-johann-in-tirol",
-        "name": "St. Johann in Tirol",
-        "route": "/places/austria/st-johann-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-brixen-im-thale",
-        "name": "Brixen im Thale",
-        "route": "/places/austria/brixen-im-thale",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-hopfgarten-im-brixental",
-        "name": "Hopfgarten im Brixental",
-        "route": "/places/austria/hopfgarten-im-brixental",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal y Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
-      },
-      {
         "id": "at-kufstein",
         "name": "Kufstein",
         "route": "/places/austria/kufstein",
@@ -249,64 +209,64 @@
         "distance_km": 23
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
-        "country_code": "DE",
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 27
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parque Nacional de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lago Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "fr": [
       {
-        "id": "at-st-johann-in-tirol",
-        "name": "St. Johann in Tirol",
-        "route": "/places/austria/st-johann-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-brixen-im-thale",
-        "name": "Brixen im Thale",
-        "route": "/places/austria/brixen-im-thale",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-hopfgarten-im-brixental",
-        "name": "Hopfgarten im Brixental",
-        "route": "/places/austria/hopfgarten-im-brixental",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal et Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
-      },
-      {
         "id": "at-kufstein",
         "name": "Kufstein",
         "route": "/places/austria/kufstein",
@@ -315,64 +275,64 @@
         "distance_km": 23
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
-        "country_code": "DE",
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 27
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parc national de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lac Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "it": [
       {
-        "id": "at-st-johann-in-tirol",
-        "name": "St. Johann in Tirol",
-        "route": "/places/austria/st-johann-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-brixen-im-thale",
-        "name": "Brixen im Thale",
-        "route": "/places/austria/brixen-im-thale",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-hopfgarten-im-brixental",
-        "name": "Hopfgarten im Brixental",
-        "route": "/places/austria/hopfgarten-im-brixental",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal e Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
-      },
-      {
         "id": "at-kufstein",
         "name": "Kufstein",
         "route": "/places/austria/kufstein",
@@ -381,64 +341,64 @@
         "distance_km": 23
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
-        "country_code": "DE",
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 27
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parco nazionale di Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Lago Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "nl": [
       {
-        "id": "at-st-johann-in-tirol",
-        "name": "St. Johann in Tirol",
-        "route": "/places/austria/st-johann-in-tirol",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-brixen-im-thale",
-        "name": "Brixen im Thale",
-        "route": "/places/austria/brixen-im-thale",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "at-hopfgarten-im-brixental",
-        "name": "Hopfgarten im Brixental",
-        "route": "/places/austria/hopfgarten-im-brixental",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "at-mittersill",
-        "name": "Mittersill",
-        "route": "/places/austria/mittersill",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-kaisertal-kaisergebirge",
-        "name": "Kaisertal en Kaisergebirge",
-        "route": "/places/austria/kaisertal-kaisergebirge",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 20
-      },
-      {
         "id": "at-kufstein",
         "name": "Kufstein",
         "route": "/places/austria/kufstein",
@@ -447,20 +407,60 @@
         "distance_km": 23
       },
       {
-        "id": "de-reit-im-winkl",
-        "name": "Reit im Winkl",
-        "route": "/places/germany/reit-im-winkl",
-        "country_code": "DE",
+        "id": "at-zell-am-see",
+        "name": "Zell am See",
+        "route": "/places/austria/zell-am-see",
+        "country_code": "AT",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 34
       },
       {
-        "id": "at-mariastein",
-        "name": "Mariastein",
-        "route": "/places/austria/mariastein",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 27
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationaal park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 44
+      },
+      {
+        "id": "de-chiemsee",
+        "name": "Chiemsee",
+        "route": "/places/germany/chiemsee",
+        "country_code": "DE",
+        "type": "natural_place",
+        "distance_km": 47
+      },
+      {
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "de-rosenheim",
+        "name": "Rosenheim",
+        "route": "/places/germany/rosenheim",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 51
       }
     ]
   }

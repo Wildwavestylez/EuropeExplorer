@@ -3,52 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-gerasdorf-bei-wien",
-        "name": "Gerasdorf bei Wien",
-        "route": "/places/austria/gerasdorf-bei-wien",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
         "id": "at-vienna",
         "name": "Vídeň",
         "route": "/places/austria/vienna",
         "country_code": "AT",
         "type": "city",
         "distance_km": 15
-      },
-      {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
       },
       {
         "id": "at-tulln-an-der-donau",
@@ -59,47 +19,55 @@
         "distance_km": 21
       },
       {
-        "id": "at-gross-enzersdorf",
-        "name": "Groß-Enzersdorf",
-        "route": "/places/austria/gross-enzersdorf",
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 22
+        "distance_km": 28
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "de": [
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-gerasdorf-bei-wien",
-        "name": "Gerasdorf bei Wien",
-        "route": "/places/austria/gerasdorf-bei-wien",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "at-vienna",
         "name": "Wien",
@@ -109,14 +77,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-tulln-an-der-donau",
         "name": "Tulln an der Donau",
         "route": "/places/austria/tulln-an-der-donau",
@@ -125,47 +85,55 @@
         "distance_km": 21
       },
       {
-        "id": "at-gross-enzersdorf",
-        "name": "Groß-Enzersdorf",
-        "route": "/places/austria/gross-enzersdorf",
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 22
+        "distance_km": 28
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Wien",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "en": [
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-gerasdorf-bei-wien",
-        "name": "Gerasdorf bei Wien",
-        "route": "/places/austria/gerasdorf-bei-wien",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "at-vienna",
         "name": "Vienna",
@@ -175,14 +143,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-tulln-an-der-donau",
         "name": "Tulln an der Donau",
         "route": "/places/austria/tulln-an-der-donau",
@@ -191,47 +151,55 @@
         "distance_km": 21
       },
       {
-        "id": "at-gross-enzersdorf",
-        "name": "Groß-Enzersdorf",
-        "route": "/places/austria/gross-enzersdorf",
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 22
+        "distance_km": 28
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "es": [
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-gerasdorf-bei-wien",
-        "name": "Gerasdorf bei Wien",
-        "route": "/places/austria/gerasdorf-bei-wien",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "at-vienna",
         "name": "Viena",
@@ -241,14 +209,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-tulln-an-der-donau",
         "name": "Tulln an der Donau",
         "route": "/places/austria/tulln-an-der-donau",
@@ -257,47 +217,55 @@
         "distance_km": 21
       },
       {
-        "id": "at-gross-enzersdorf",
-        "name": "Groß-Enzersdorf",
-        "route": "/places/austria/gross-enzersdorf",
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 22
+        "distance_km": 28
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Viena",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "fr": [
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-gerasdorf-bei-wien",
-        "name": "Gerasdorf bei Wien",
-        "route": "/places/austria/gerasdorf-bei-wien",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "at-vienna",
         "name": "Vienne",
@@ -307,14 +275,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-tulln-an-der-donau",
         "name": "Tulln an der Donau",
         "route": "/places/austria/tulln-an-der-donau",
@@ -323,47 +283,55 @@
         "distance_km": 21
       },
       {
-        "id": "at-gross-enzersdorf",
-        "name": "Groß-Enzersdorf",
-        "route": "/places/austria/gross-enzersdorf",
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 22
+        "distance_km": 28
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden près de Vienne",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "it": [
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-gerasdorf-bei-wien",
-        "name": "Gerasdorf bei Wien",
-        "route": "/places/austria/gerasdorf-bei-wien",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "at-vienna",
         "name": "Vienna",
@@ -373,14 +341,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-tulln-an-der-donau",
         "name": "Tulln an der Donau",
         "route": "/places/austria/tulln-an-der-donau",
@@ -389,47 +349,55 @@
         "distance_km": 21
       },
       {
-        "id": "at-gross-enzersdorf",
-        "name": "Groß-Enzersdorf",
-        "route": "/places/austria/gross-enzersdorf",
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 22
+        "distance_km": 28
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden presso Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
       }
     ],
     "nl": [
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 4
-      },
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-gerasdorf-bei-wien",
-        "name": "Gerasdorf bei Wien",
-        "route": "/places/austria/gerasdorf-bei-wien",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "at-vienna",
         "name": "Wenen",
@@ -439,14 +407,6 @@
         "distance_km": 15
       },
       {
-        "id": "at-deutsch-wagram",
-        "name": "Deutsch-Wagram",
-        "route": "/places/austria/deutsch-wagram",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-tulln-an-der-donau",
         "name": "Tulln an der Donau",
         "route": "/places/austria/tulln-an-der-donau",
@@ -455,12 +415,52 @@
         "distance_km": 21
       },
       {
-        "id": "at-gross-enzersdorf",
-        "name": "Groß-Enzersdorf",
-        "route": "/places/austria/gross-enzersdorf",
+        "id": "at-ganserndorf",
+        "name": "Gänserndorf",
+        "route": "/places/austria/gaenserndorf",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 22
+        "distance_km": 28
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-hollabrunn",
+        "name": "Hollabrunn",
+        "route": "/places/austria/hollabrunn",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bij Wenen",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-bruck-an-der-leitha",
+        "name": "Bruck an der Leitha",
+        "route": "/places/austria/bruck-an-der-leitha",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 48
       }
     ]
   }

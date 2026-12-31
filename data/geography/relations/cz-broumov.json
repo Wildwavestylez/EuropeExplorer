@@ -3,22 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "cz-teplicke-skaly",
-        "name": "Teplické skály",
-        "route": "/places/czechia/teplicke-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-adrspasske-skaly",
-        "name": "Adršpašské skály",
-        "route": "/places/czechia/adrspasske-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
         "id": "cz-nachod",
         "name": "Náchod",
         "route": "/places/czechia/nachod",
@@ -51,39 +35,39 @@
         "distance_km": 35
       },
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "de": [
-      {
-        "id": "cz-teplicke-skaly",
-        "name": "Teplické Felsen",
-        "route": "/places/czechia/teplicke-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-adrspasske-skaly",
-        "name": "Adersbacher Felsen",
-        "route": "/places/czechia/adrspasske-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
       {
         "id": "cz-nachod",
         "name": "Nachod",
@@ -117,40 +101,40 @@
         "distance_km": 35
       },
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Königinhof an der Elbe",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Reichenau an der Knieschna",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Hohenelbe",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "en": [
       {
-        "id": "cz-teplicke-skaly",
-        "name": "Teplice Rocks",
-        "route": "/places/czechia/teplicke-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-adrspasske-skaly",
-        "name": "Adršpach Rocks",
-        "route": "/places/czechia/adrspasske-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
         "id": "cz-nachod",
         "name": "Náchod",
         "route": "/places/czechia/nachod",
@@ -183,40 +167,40 @@
         "distance_km": 35
       },
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "es": [
       {
-        "id": "cz-teplicke-skaly",
-        "name": "Rocas de Teplice",
-        "route": "/places/czechia/teplicke-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-adrspasske-skaly",
-        "name": "Rocas de Adršpach",
-        "route": "/places/czechia/adrspasske-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
         "id": "cz-nachod",
         "name": "Náchod",
         "route": "/places/czechia/nachod",
@@ -249,40 +233,40 @@
         "distance_km": 35
       },
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "fr": [
       {
-        "id": "cz-teplicke-skaly",
-        "name": "Rochers de Teplice",
-        "route": "/places/czechia/teplicke-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-adrspasske-skaly",
-        "name": "Rochers d’Adršpach",
-        "route": "/places/czechia/adrspasske-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
         "id": "cz-nachod",
         "name": "Náchod",
         "route": "/places/czechia/nachod",
@@ -315,40 +299,40 @@
         "distance_km": 35
       },
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "it": [
       {
-        "id": "cz-teplicke-skaly",
-        "name": "Rocce di Teplice",
-        "route": "/places/czechia/teplicke-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-adrspasske-skaly",
-        "name": "Rocce di Adršpach",
-        "route": "/places/czechia/adrspasske-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
         "id": "cz-nachod",
         "name": "Náchod",
         "route": "/places/czechia/nachod",
@@ -381,40 +365,40 @@
         "distance_km": 35
       },
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "nl": [
       {
-        "id": "cz-teplicke-skaly",
-        "name": "Rotsen van Teplice",
-        "route": "/places/czechia/teplicke-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-adrspasske-skaly",
-        "name": "Rotsen van Adršpach",
-        "route": "/places/czechia/adrspasske-skaly",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 15
-      },
-      {
         "id": "cz-nachod",
         "name": "Náchod",
         "route": "/places/czechia/nachod",
@@ -447,20 +431,36 @@
         "distance_km": 35
       },
       {
-        "id": "cz-kuks",
-        "name": "Kuks",
-        "route": "/places/czechia/kuks",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
         "id": "cz-jaromer",
         "name": "Jaroměř",
         "route": "/places/czechia/jaromer",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 39
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 51
       }
     ]
   }

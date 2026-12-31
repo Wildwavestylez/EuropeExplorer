@@ -27,14 +27,6 @@
         "distance_km": 16
       },
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -43,28 +35,36 @@
         "distance_km": 24
       },
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
         "id": "cz-pohorelice",
         "name": "Pohořelice",
         "route": "/places/czechia/pohorelice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "de": [
@@ -93,14 +93,6 @@
         "distance_km": 16
       },
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "cz-hodonin",
         "name": "Göding",
         "route": "/places/czechia/hodonin",
@@ -109,28 +101,36 @@
         "distance_km": 24
       },
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
         "id": "cz-pohorelice",
         "name": "Pohrlitz",
         "route": "/places/czechia/pohorelice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Seelowitz",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "en": [
@@ -159,14 +159,6 @@
         "distance_km": 16
       },
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -175,28 +167,36 @@
         "distance_km": 24
       },
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
         "id": "cz-pohorelice",
         "name": "Pohořelice",
         "route": "/places/czechia/pohorelice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "es": [
@@ -225,14 +225,6 @@
         "distance_km": 16
       },
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -241,28 +233,36 @@
         "distance_km": 24
       },
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
         "id": "cz-pohorelice",
         "name": "Pohořelice",
         "route": "/places/czechia/pohorelice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "fr": [
@@ -291,14 +291,6 @@
         "distance_km": 16
       },
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -307,28 +299,36 @@
         "distance_km": 24
       },
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
         "id": "cz-pohorelice",
         "name": "Pohořelice",
         "route": "/places/czechia/pohorelice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "it": [
@@ -357,14 +357,6 @@
         "distance_km": 16
       },
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -373,28 +365,36 @@
         "distance_km": 24
       },
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
         "id": "cz-pohorelice",
         "name": "Pohořelice",
         "route": "/places/czechia/pohorelice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "nl": [
@@ -423,14 +423,6 @@
         "distance_km": 16
       },
       {
-        "id": "at-poysdorf",
-        "name": "Poysdorf",
-        "route": "/places/austria/poysdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -439,28 +431,36 @@
         "distance_km": 24
       },
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "at-zistersdorf",
-        "name": "Zistersdorf",
-        "route": "/places/austria/zistersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 28
-      },
-      {
         "id": "cz-pohorelice",
         "name": "Pohořelice",
         "route": "/places/czechia/pohorelice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "at-mistelbach",
+        "name": "Mistelbach",
+        "route": "/places/austria/mistelbach",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
       }
     ]
   }

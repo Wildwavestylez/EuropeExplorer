@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -43,14 +35,6 @@
         "distance_km": 21
       },
       {
-        "id": "sk-sastin-straze",
-        "name": "Šaštín-Stráže",
-        "route": "/places/slovakia/sastin-straze",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "sk-myjava",
         "name": "Myjava",
         "route": "/places/slovakia/myjava",
@@ -65,17 +49,25 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednicko-valtický areál",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       }
     ],
     "de": [
-      {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "cz-hodonin",
         "name": "Göding",
@@ -109,14 +101,6 @@
         "distance_km": 21
       },
       {
-        "id": "sk-sastin-straze",
-        "name": "Šaštín-Stráže",
-        "route": "/places/slovakia/sastin-straze",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "sk-myjava",
         "name": "Myjava",
         "route": "/places/slovakia/myjava",
@@ -131,18 +115,26 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Kulturlandschaft Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       }
     ],
     "en": [
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -175,14 +167,6 @@
         "distance_km": 21
       },
       {
-        "id": "sk-sastin-straze",
-        "name": "Šaštín-Stráže",
-        "route": "/places/slovakia/sastin-straze",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "sk-myjava",
         "name": "Myjava",
         "route": "/places/slovakia/myjava",
@@ -197,18 +181,26 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednice-Valtice Cultural Landscape",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       }
     ],
     "es": [
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -241,14 +233,6 @@
         "distance_km": 21
       },
       {
-        "id": "sk-sastin-straze",
-        "name": "Šaštín-Stráže",
-        "route": "/places/slovakia/sastin-straze",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "sk-myjava",
         "name": "Myjava",
         "route": "/places/slovakia/myjava",
@@ -263,18 +247,26 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paisaje cultural de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       }
     ],
     "fr": [
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -307,14 +299,6 @@
         "distance_km": 21
       },
       {
-        "id": "sk-sastin-straze",
-        "name": "Šaštín-Stráže",
-        "route": "/places/slovakia/sastin-straze",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "sk-myjava",
         "name": "Myjava",
         "route": "/places/slovakia/myjava",
@@ -329,18 +313,26 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paysage culturel de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       }
     ],
     "it": [
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -373,14 +365,6 @@
         "distance_km": 21
       },
       {
-        "id": "sk-sastin-straze",
-        "name": "Šaštín-Stráže",
-        "route": "/places/slovakia/sastin-straze",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "sk-myjava",
         "name": "Myjava",
         "route": "/places/slovakia/myjava",
@@ -395,18 +379,26 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paesaggio culturale di Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       }
     ],
     "nl": [
       {
-        "id": "sk-holic",
-        "name": "Holíč",
-        "route": "/places/slovakia/holic",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "cz-hodonin",
         "name": "Hodonín",
         "route": "/places/czechia/hodonin",
@@ -439,14 +431,6 @@
         "distance_km": 21
       },
       {
-        "id": "sk-sastin-straze",
-        "name": "Šaštín-Stráže",
-        "route": "/places/slovakia/sastin-straze",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
         "id": "sk-myjava",
         "name": "Myjava",
         "route": "/places/slovakia/myjava",
@@ -461,6 +445,22 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
       }
     ]
   }

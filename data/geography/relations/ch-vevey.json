@@ -3,28 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
         "id": "ch-lausanne",
         "name": "Lausanne",
         "route": "/places/switzerland/lausanne",
         "country_code": "CH",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 23
       },
       {
         "id": "ch-martigny",
@@ -51,31 +35,39 @@
         "distance_km": 47
       },
       {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 51
+        "distance_km": 60
       },
       {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 53
+        "distance_km": 77
       }
     ],
     "de": [
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausanne",
@@ -83,14 +75,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères / Greyerz",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 23
       },
       {
         "id": "ch-martigny",
@@ -117,31 +101,39 @@
         "distance_km": 47
       },
       {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
+        "id": "ch-neuchatel",
+        "name": "Neuenburg",
+        "route": "/places/switzerland/neuchatel",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 51
+        "distance_km": 60
       },
       {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
+        "id": "ch-geneve",
+        "name": "Genf",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 53
+        "distance_km": 77
       }
     ],
     "en": [
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausanne",
@@ -149,14 +141,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 23
       },
       {
         "id": "ch-martigny",
@@ -183,31 +167,39 @@
         "distance_km": 47
       },
       {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 51
+        "distance_km": 60
       },
       {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
+        "id": "ch-geneve",
+        "name": "Geneva",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 53
+        "distance_km": 77
       }
     ],
     "es": [
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausana",
@@ -217,14 +209,6 @@
         "distance_km": 17
       },
       {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "ch-martigny",
         "name": "Martigny",
         "route": "/places/switzerland/martigny",
@@ -249,31 +233,39 @@
         "distance_km": 47
       },
       {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 51
+        "distance_km": 60
       },
       {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
+        "id": "ch-geneve",
+        "name": "Ginebra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 53
+        "distance_km": 77
       }
     ],
     "fr": [
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausanne",
@@ -281,14 +273,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 23
       },
       {
         "id": "ch-martigny",
@@ -315,31 +299,39 @@
         "distance_km": 47
       },
       {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 51
+        "distance_km": 60
       },
       {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berne",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 53
+        "distance_km": 77
       }
     ],
     "it": [
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "ch-lausanne",
         "name": "Losanna",
@@ -349,14 +341,6 @@
         "distance_km": 17
       },
       {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "ch-martigny",
         "name": "Martigny",
         "route": "/places/switzerland/martigny",
@@ -381,31 +365,39 @@
         "distance_km": 47
       },
       {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 51
+        "distance_km": 60
       },
       {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
+        "id": "ch-geneve",
+        "name": "Ginevra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-bern",
+        "name": "Berna",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 53
+        "distance_km": 77
       }
     ],
     "nl": [
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 6
-      },
       {
         "id": "ch-lausanne",
         "name": "Lausanne",
@@ -413,14 +405,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 17
-      },
-      {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 23
       },
       {
         "id": "ch-martigny",
@@ -447,20 +431,36 @@
         "distance_km": 47
       },
       {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 51
+        "distance_km": 60
       },
       {
-        "id": "ch-creux-du-van",
-        "name": "Creux du Van",
-        "route": "/places/switzerland/creux-du-van",
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "ch-bern",
+        "name": "Bern",
+        "route": "/places/switzerland/bern",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 71
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
         "country_code": "CH",
         "type": "natural_place",
-        "distance_km": 53
+        "distance_km": 77
       }
     ]
   }

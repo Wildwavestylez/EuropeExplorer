@@ -3,46 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-litschau",
-        "name": "Litschau",
-        "route": "/places/austria/litschau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-waidhofen-an-der-thaya",
         "name": "Waidhofen an der Thaya",
         "route": "/places/austria/waidhofen-an-der-thaya",
@@ -65,50 +25,50 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "de": [
       {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-litschau",
-        "name": "Litschau",
-        "route": "/places/austria/litschau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-waidhofen-an-der-thaya",
         "name": "Waidhofen an der Thaya",
         "route": "/places/austria/waidhofen-an-der-thaya",
@@ -131,50 +91,50 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "en": [
       {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-litschau",
-        "name": "Litschau",
-        "route": "/places/austria/litschau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-waidhofen-an-der-thaya",
         "name": "Waidhofen an der Thaya",
         "route": "/places/austria/waidhofen-an-der-thaya",
@@ -197,50 +157,50 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "es": [
       {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-litschau",
-        "name": "Litschau",
-        "route": "/places/austria/litschau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-waidhofen-an-der-thaya",
         "name": "Waidhofen an der Thaya",
         "route": "/places/austria/waidhofen-an-der-thaya",
@@ -263,50 +223,50 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "fr": [
       {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-litschau",
-        "name": "Litschau",
-        "route": "/places/austria/litschau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-waidhofen-an-der-thaya",
         "name": "Waidhofen an der Thaya",
         "route": "/places/austria/waidhofen-an-der-thaya",
@@ -329,50 +289,50 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "it": [
       {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-litschau",
-        "name": "Litschau",
-        "route": "/places/austria/litschau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-waidhofen-an-der-thaya",
         "name": "Waidhofen an der Thaya",
         "route": "/places/austria/waidhofen-an-der-thaya",
@@ -395,50 +355,50 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "nl": [
       {
-        "id": "at-schrems",
-        "name": "Schrems",
-        "route": "/places/austria/schrems",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "at-weitra",
-        "name": "Weitra",
-        "route": "/places/austria/weitra",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "at-heidenreichstein",
-        "name": "Heidenreichstein",
-        "route": "/places/austria/heidenreichstein",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "at-litschau",
-        "name": "Litschau",
-        "route": "/places/austria/litschau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-gross-gerungs",
-        "name": "Groß Gerungs",
-        "route": "/places/austria/gross-gerungs",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-waidhofen-an-der-thaya",
         "name": "Waidhofen an der Thaya",
         "route": "/places/austria/waidhofen-an-der-thaya",
@@ -461,6 +421,46 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
       }
     ]
   }

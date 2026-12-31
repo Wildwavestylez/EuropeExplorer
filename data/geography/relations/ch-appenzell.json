@@ -3,35 +3,11 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "ch-st-gallen",
         "name": "St. Gallen",
         "route": "/places/switzerland/st-gallen",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "ch-stiftsbezirk-st-gallen",
-        "name": "Stiftsbezirk St. Gallen",
-        "route": "/places/switzerland/st-gallen/stiftsbezirk",
-        "country_code": "CH",
-        "type": "landmark",
         "distance_km": 11
       },
       {
@@ -65,39 +41,39 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Hrad Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "de": [
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "ch-st-gallen",
         "name": "St. Gallen",
         "route": "/places/switzerland/st-gallen",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "ch-stiftsbezirk-st-gallen",
-        "name": "Stiftsbezirk St. Gallen",
-        "route": "/places/switzerland/st-gallen/stiftsbezirk",
-        "country_code": "CH",
-        "type": "landmark",
         "distance_km": 11
       },
       {
@@ -131,39 +107,39 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burg Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "en": [
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "ch-st-gallen",
         "name": "St. Gallen",
         "route": "/places/switzerland/st-gallen",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "ch-stiftsbezirk-st-gallen",
-        "name": "Stiftsbezirk St. Gallen",
-        "route": "/places/switzerland/st-gallen/stiftsbezirk",
-        "country_code": "CH",
-        "type": "landmark",
         "distance_km": 11
       },
       {
@@ -197,39 +173,39 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Gutenberg Castle",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau on Lake Constance",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "es": [
       {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "ch-st-gallen",
         "name": "St. Gallen",
         "route": "/places/switzerland/st-gallen",
         "country_code": "CH",
         "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "ch-stiftsbezirk-st-gallen",
-        "name": "Stiftsbezirk St. Gallen",
-        "route": "/places/switzerland/st-gallen/stiftsbezirk",
-        "country_code": "CH",
-        "type": "landmark",
         "distance_km": 11
       },
       {
@@ -263,25 +239,33 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castillo de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago de Constanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "fr": [
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 10
-      },
       {
         "id": "ch-st-gallen",
         "name": "Saint-Gall",
@@ -291,14 +275,6 @@
         "distance_km": 11
       },
       {
-        "id": "ch-stiftsbezirk-st-gallen",
-        "name": "Stiftsbezirk St. Gallen",
-        "route": "/places/switzerland/st-gallen/stiftsbezirk",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
         "id": "ch-herisau",
         "name": "Herisau",
         "route": "/places/switzerland/herisau",
@@ -329,25 +305,33 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Château de Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lac de Constance)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "it": [
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 10
-      },
       {
         "id": "ch-st-gallen",
         "name": "San Gallo",
@@ -357,14 +341,6 @@
         "distance_km": 11
       },
       {
-        "id": "ch-stiftsbezirk-st-gallen",
-        "name": "Stiftsbezirk St. Gallen",
-        "route": "/places/switzerland/st-gallen/stiftsbezirk",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
         "id": "ch-herisau",
         "name": "Herisau",
         "route": "/places/switzerland/herisau",
@@ -395,25 +371,33 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Castello di Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (lago di Costanza)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ],
     "nl": [
-      {
-        "id": "ch-seealpsee",
-        "name": "Seealpsee",
-        "route": "/places/switzerland/seealpsee",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 7
-      },
-      {
-        "id": "ch-saentis",
-        "name": "Säntis",
-        "route": "/places/switzerland/saentis",
-        "country_code": "CH",
-        "type": "natural_place",
-        "distance_km": 10
-      },
       {
         "id": "ch-st-gallen",
         "name": "St. Gallen",
@@ -423,14 +407,6 @@
         "distance_km": 11
       },
       {
-        "id": "ch-stiftsbezirk-st-gallen",
-        "name": "Stiftsbezirk St. Gallen",
-        "route": "/places/switzerland/st-gallen/stiftsbezirk",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 11
-      },
-      {
         "id": "ch-herisau",
         "name": "Herisau",
         "route": "/places/switzerland/herisau",
@@ -461,6 +437,30 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "li-burg-gutenberg",
+        "name": "Burcht Gutenberg",
+        "route": "/places/liechtenstein/burg-gutenberg",
+        "country_code": "LI",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "de-lindau-bodensee",
+        "name": "Lindau (Bodensee)",
+        "route": "/places/germany/lindau-bodensee",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-bregenz",
+        "name": "Bregenz",
+        "route": "/places/austria/bregenz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
       }
     ]
   }

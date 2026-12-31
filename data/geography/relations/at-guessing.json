@@ -3,22 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-stegersbach",
-        "name": "Stegersbach",
-        "route": "/places/austria/stegersbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-bad-loipersdorf",
-        "name": "Bad Loipersdorf",
-        "route": "/places/austria/bad-loipersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-fuerstenfeld",
         "name": "Fürstenfeld",
         "route": "/places/austria/fuerstenfeld",
@@ -35,14 +19,6 @@
         "distance_km": 19
       },
       {
-        "id": "at-bad-blumau",
-        "name": "Bad Blumau",
-        "route": "/places/austria/bad-blumau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-oberwart",
         "name": "Oberwart",
         "route": "/places/austria/oberwart",
@@ -51,40 +27,48 @@
         "distance_km": 27
       },
       {
-        "id": "at-bad-waltersdorf",
-        "name": "Bad Waltersdorf",
-        "route": "/places/austria/bad-waltersdorf",
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 35
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 36
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "de": [
       {
-        "id": "at-stegersbach",
-        "name": "Stegersbach",
-        "route": "/places/austria/stegersbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-bad-loipersdorf",
-        "name": "Bad Loipersdorf",
-        "route": "/places/austria/bad-loipersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-fuerstenfeld",
         "name": "Fürstenfeld",
         "route": "/places/austria/fuerstenfeld",
@@ -101,14 +85,6 @@
         "distance_km": 19
       },
       {
-        "id": "at-bad-blumau",
-        "name": "Bad Blumau",
-        "route": "/places/austria/bad-blumau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-oberwart",
         "name": "Oberwart",
         "route": "/places/austria/oberwart",
@@ -117,40 +93,48 @@
         "distance_km": 27
       },
       {
-        "id": "at-bad-waltersdorf",
-        "name": "Bad Waltersdorf",
-        "route": "/places/austria/bad-waltersdorf",
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 35
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 36
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "en": [
       {
-        "id": "at-stegersbach",
-        "name": "Stegersbach",
-        "route": "/places/austria/stegersbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-bad-loipersdorf",
-        "name": "Bad Loipersdorf",
-        "route": "/places/austria/bad-loipersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-fuerstenfeld",
         "name": "Fürstenfeld",
         "route": "/places/austria/fuerstenfeld",
@@ -167,14 +151,6 @@
         "distance_km": 19
       },
       {
-        "id": "at-bad-blumau",
-        "name": "Bad Blumau",
-        "route": "/places/austria/bad-blumau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-oberwart",
         "name": "Oberwart",
         "route": "/places/austria/oberwart",
@@ -183,40 +159,48 @@
         "distance_km": 27
       },
       {
-        "id": "at-bad-waltersdorf",
-        "name": "Bad Waltersdorf",
-        "route": "/places/austria/bad-waltersdorf",
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 35
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 36
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "es": [
       {
-        "id": "at-stegersbach",
-        "name": "Stegersbach",
-        "route": "/places/austria/stegersbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-bad-loipersdorf",
-        "name": "Bad Loipersdorf",
-        "route": "/places/austria/bad-loipersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-fuerstenfeld",
         "name": "Fürstenfeld",
         "route": "/places/austria/fuerstenfeld",
@@ -233,14 +217,6 @@
         "distance_km": 19
       },
       {
-        "id": "at-bad-blumau",
-        "name": "Bad Blumau",
-        "route": "/places/austria/bad-blumau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-oberwart",
         "name": "Oberwart",
         "route": "/places/austria/oberwart",
@@ -249,40 +225,48 @@
         "distance_km": 27
       },
       {
-        "id": "at-bad-waltersdorf",
-        "name": "Bad Waltersdorf",
-        "route": "/places/austria/bad-waltersdorf",
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 35
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 36
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "fr": [
       {
-        "id": "at-stegersbach",
-        "name": "Stegersbach",
-        "route": "/places/austria/stegersbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-bad-loipersdorf",
-        "name": "Bad Loipersdorf",
-        "route": "/places/austria/bad-loipersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-fuerstenfeld",
         "name": "Fürstenfeld",
         "route": "/places/austria/fuerstenfeld",
@@ -299,14 +283,6 @@
         "distance_km": 19
       },
       {
-        "id": "at-bad-blumau",
-        "name": "Bad Blumau",
-        "route": "/places/austria/bad-blumau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-oberwart",
         "name": "Oberwart",
         "route": "/places/austria/oberwart",
@@ -315,40 +291,48 @@
         "distance_km": 27
       },
       {
-        "id": "at-bad-waltersdorf",
-        "name": "Bad Waltersdorf",
-        "route": "/places/austria/bad-waltersdorf",
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 35
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 36
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "it": [
       {
-        "id": "at-stegersbach",
-        "name": "Stegersbach",
-        "route": "/places/austria/stegersbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-bad-loipersdorf",
-        "name": "Bad Loipersdorf",
-        "route": "/places/austria/bad-loipersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-fuerstenfeld",
         "name": "Fürstenfeld",
         "route": "/places/austria/fuerstenfeld",
@@ -365,14 +349,6 @@
         "distance_km": 19
       },
       {
-        "id": "at-bad-blumau",
-        "name": "Bad Blumau",
-        "route": "/places/austria/bad-blumau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-oberwart",
         "name": "Oberwart",
         "route": "/places/austria/oberwart",
@@ -381,40 +357,48 @@
         "distance_km": 27
       },
       {
-        "id": "at-bad-waltersdorf",
-        "name": "Bad Waltersdorf",
-        "route": "/places/austria/bad-waltersdorf",
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 35
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 36
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
       }
     ],
     "nl": [
       {
-        "id": "at-stegersbach",
-        "name": "Stegersbach",
-        "route": "/places/austria/stegersbach",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "at-bad-loipersdorf",
-        "name": "Bad Loipersdorf",
-        "route": "/places/austria/bad-loipersdorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-fuerstenfeld",
         "name": "Fürstenfeld",
         "route": "/places/austria/fuerstenfeld",
@@ -431,14 +415,6 @@
         "distance_km": 19
       },
       {
-        "id": "at-bad-blumau",
-        "name": "Bad Blumau",
-        "route": "/places/austria/bad-blumau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-oberwart",
         "name": "Oberwart",
         "route": "/places/austria/oberwart",
@@ -447,20 +423,44 @@
         "distance_km": 27
       },
       {
-        "id": "at-bad-waltersdorf",
-        "name": "Bad Waltersdorf",
-        "route": "/places/austria/bad-waltersdorf",
+        "id": "at-feldbach",
+        "name": "Feldbach",
+        "route": "/places/austria/feldbach",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 35
       },
       {
-        "id": "at-fehring",
-        "name": "Fehring",
-        "route": "/places/austria/fehring",
+        "id": "at-hartberg",
+        "name": "Hartberg",
+        "route": "/places/austria/hartberg",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 36
+      },
+      {
+        "id": "si-murska-sobota",
+        "name": "Murska Sobota",
+        "route": "/places/slovenia/murska-sobota",
+        "country_code": "SI",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "at-bad-radkersburg",
+        "name": "Bad Radkersburg",
+        "route": "/places/austria/bad-radkersburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "at-oberpullendorf",
+        "name": "Oberpullendorf",
+        "route": "/places/austria/oberpullendorf",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 51
       }
     ]
   }

@@ -3,30 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-mohyla-milana-rastislava-stefanika",
-        "name": "Mohyla Milana Rastislava Štefánika",
-        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-hrad-cachtice",
-        "name": "Hrad Čachtice",
-        "route": "/places/slovakia/hrad-cachtice",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-hrad-dobra-voda",
-        "name": "Hrad Dobrá Voda",
-        "route": "/places/slovakia/hrad-dobra-voda",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-senica",
         "name": "Senica",
         "route": "/places/slovakia/senica",
@@ -43,14 +19,6 @@
         "distance_km": 20
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Hrad Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
-      },
-      {
         "id": "cz-veseli-nad-moravou",
         "name": "Veselí nad Moravou",
         "route": "/places/czechia/veseli-nad-moravou",
@@ -65,33 +33,41 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "de": [
-      {
-        "id": "sk-mohyla-milana-rastislava-stefanika",
-        "name": "Mausoleum von Milan Rastislav Štefánik",
-        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-hrad-cachtice",
-        "name": "Burg Čachtice",
-        "route": "/places/slovakia/hrad-cachtice",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-hrad-dobra-voda",
-        "name": "Burg Dobrá Voda",
-        "route": "/places/slovakia/hrad-dobra-voda",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
       {
         "id": "sk-senica",
         "name": "Senica",
@@ -109,14 +85,6 @@
         "distance_km": 20
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Burg Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
-      },
-      {
         "id": "cz-veseli-nad-moravou",
         "name": "Wessely an der March",
         "route": "/places/czechia/veseli-nad-moravou",
@@ -131,34 +99,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Ungarisch Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Göding",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "en": [
       {
-        "id": "sk-mohyla-milana-rastislava-stefanika",
-        "name": "Milan Rastislav Štefánik Mausoleum",
-        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-hrad-cachtice",
-        "name": "Čachtice Castle",
-        "route": "/places/slovakia/hrad-cachtice",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-hrad-dobra-voda",
-        "name": "Dobrá Voda Castle",
-        "route": "/places/slovakia/hrad-dobra-voda",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-senica",
         "name": "Senica",
         "route": "/places/slovakia/senica",
@@ -175,14 +151,6 @@
         "distance_km": 20
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Beckov Castle",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
-      },
-      {
         "id": "cz-veseli-nad-moravou",
         "name": "Veselí nad Moravou",
         "route": "/places/czechia/veseli-nad-moravou",
@@ -197,34 +165,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "es": [
       {
-        "id": "sk-mohyla-milana-rastislava-stefanika",
-        "name": "Mausoleo de Milan Rastislav Štefánik",
-        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-hrad-cachtice",
-        "name": "Castillo de Čachtice",
-        "route": "/places/slovakia/hrad-cachtice",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-hrad-dobra-voda",
-        "name": "Castillo de Dobrá Voda",
-        "route": "/places/slovakia/hrad-dobra-voda",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-senica",
         "name": "Senica",
         "route": "/places/slovakia/senica",
@@ -241,14 +217,6 @@
         "distance_km": 20
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Castillo de Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
-      },
-      {
         "id": "cz-veseli-nad-moravou",
         "name": "Veselí nad Moravou",
         "route": "/places/czechia/veseli-nad-moravou",
@@ -263,34 +231,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "fr": [
       {
-        "id": "sk-mohyla-milana-rastislava-stefanika",
-        "name": "Mausolée de Milan Rastislav Štefánik",
-        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-hrad-cachtice",
-        "name": "Château de Čachtice",
-        "route": "/places/slovakia/hrad-cachtice",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-hrad-dobra-voda",
-        "name": "Château de Dobrá Voda",
-        "route": "/places/slovakia/hrad-dobra-voda",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-senica",
         "name": "Senica",
         "route": "/places/slovakia/senica",
@@ -307,14 +283,6 @@
         "distance_km": 20
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Château de Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
-      },
-      {
         "id": "cz-veseli-nad-moravou",
         "name": "Veselí nad Moravou",
         "route": "/places/czechia/veseli-nad-moravou",
@@ -329,34 +297,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "it": [
       {
-        "id": "sk-mohyla-milana-rastislava-stefanika",
-        "name": "Mausoleo di Milan Rastislav Štefánik",
-        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-hrad-cachtice",
-        "name": "Castello di Čachtice",
-        "route": "/places/slovakia/hrad-cachtice",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-hrad-dobra-voda",
-        "name": "Castello di Dobrá Voda",
-        "route": "/places/slovakia/hrad-dobra-voda",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-senica",
         "name": "Senica",
         "route": "/places/slovakia/senica",
@@ -373,14 +349,6 @@
         "distance_km": 20
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Castello di Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
-      },
-      {
         "id": "cz-veseli-nad-moravou",
         "name": "Veselí nad Moravou",
         "route": "/places/czechia/veseli-nad-moravou",
@@ -395,34 +363,42 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "nl": [
       {
-        "id": "sk-mohyla-milana-rastislava-stefanika",
-        "name": "Mausoleum van Milan Rastislav Štefánik",
-        "route": "/places/slovakia/mohyla-milana-rastislava-stefanika",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-hrad-cachtice",
-        "name": "Kasteel Čachtice",
-        "route": "/places/slovakia/hrad-cachtice",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-hrad-dobra-voda",
-        "name": "Kasteel Dobrá Voda",
-        "route": "/places/slovakia/hrad-dobra-voda",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 16
-      },
-      {
         "id": "sk-senica",
         "name": "Senica",
         "route": "/places/slovakia/senica",
@@ -439,14 +415,6 @@
         "distance_km": 20
       },
       {
-        "id": "sk-hrad-beckov",
-        "name": "Kasteel Beckov",
-        "route": "/places/slovakia/hrad-beckov",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 25
-      },
-      {
         "id": "cz-veseli-nad-moravou",
         "name": "Veselí nad Moravou",
         "route": "/places/czechia/veseli-nad-moravou",
@@ -461,6 +429,38 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
       }
     ]
   }

@@ -19,14 +19,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-lysa-hora",
-        "name": "Lysá hora",
-        "route": "/places/czechia/lysa-hora",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
         "id": "cz-koprivnice",
         "name": "Kopřivnice",
         "route": "/places/czechia/koprivnice",
@@ -65,6 +57,14 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
       }
     ],
     "de": [
@@ -82,14 +82,6 @@
         "route": "/places/czechia/ostrava",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "cz-lysa-hora",
-        "name": "Lysá hora",
-        "route": "/places/czechia/lysa-hora",
-        "country_code": "CZ",
-        "type": "natural_place",
         "distance_km": 17
       },
       {
@@ -131,6 +123,14 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Trzynietz",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
       }
     ],
     "en": [
@@ -148,14 +148,6 @@
         "route": "/places/czechia/ostrava",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "cz-lysa-hora",
-        "name": "Lysá hora",
-        "route": "/places/czechia/lysa-hora",
-        "country_code": "CZ",
-        "type": "natural_place",
         "distance_km": 17
       },
       {
@@ -194,6 +186,14 @@
         "id": "cz-karvina",
         "name": "Karviná",
         "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -217,14 +217,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-lysa-hora",
-        "name": "Lysá hora",
-        "route": "/places/czechia/lysa-hora",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
         "id": "cz-koprivnice",
         "name": "Kopřivnice",
         "route": "/places/czechia/koprivnice",
@@ -260,6 +252,14 @@
         "id": "cz-karvina",
         "name": "Karviná",
         "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -283,14 +283,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-lysa-hora",
-        "name": "Lysá hora",
-        "route": "/places/czechia/lysa-hora",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
         "id": "cz-koprivnice",
         "name": "Kopřivnice",
         "route": "/places/czechia/koprivnice",
@@ -326,6 +318,14 @@
         "id": "cz-karvina",
         "name": "Karviná",
         "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
@@ -349,11 +349,69 @@
         "distance_km": 17
       },
       {
-        "id": "cz-lysa-hora",
-        "name": "Lysá hora",
-        "route": "/places/czechia/lysa-hora",
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
         "country_code": "CZ",
-        "type": "natural_place",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-orlova",
+        "name": "Orlová",
+        "route": "/places/czechia/orlova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
         "distance_km": 17
       },
       {
@@ -395,69 +453,11 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-havirov",
-        "name": "Havířov",
-        "route": "/places/czechia/havirov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 12
       },
       {
-        "id": "cz-ostrava",
-        "name": "Ostrava",
-        "route": "/places/czechia/ostrava",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "cz-lysa-hora",
-        "name": "Lysá hora",
-        "route": "/places/czechia/lysa-hora",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "cz-koprivnice",
-        "name": "Kopřivnice",
-        "route": "/places/czechia/koprivnice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "cz-frenstat-pod-radhostem",
-        "name": "Frenštát pod Radhoštěm",
-        "route": "/places/czechia/frenstat-pod-radhostem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "cz-orlova",
-        "name": "Orlová",
-        "route": "/places/czechia/orlova",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "cz-cesky-tesin",
-        "name": "Český Těšín",
-        "route": "/places/czechia/cesky-tesin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "cz-karvina",
-        "name": "Karviná",
-        "route": "/places/czechia/karvina",
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 23

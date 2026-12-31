@@ -3,52 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "at-poechlarn",
-        "name": "Pöchlarn",
-        "route": "/places/austria/poechlarn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-maria-taferl",
-        "name": "Maria Taferl",
-        "route": "/places/austria/maria-taferl",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-spitz-an-der-donau",
-        "name": "Spitz an der Donau",
-        "route": "/places/austria/spitz-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
         "id": "at-wachau-cultural-landscape",
         "name": "Wachau – kulturní krajina UNESCO",
         "route": "/places/austria/wachau-cultural-landscape",
         "country_code": "AT",
         "type": "historic_area",
         "distance_km": 17
-      },
-      {
-        "id": "at-ybbs-an-der-donau",
-        "name": "Ybbs an der Donau",
-        "route": "/places/austria/ybbs-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-weissenkirchen-in-der-wachau",
-        "name": "Weißenkirchen in der Wachau",
-        "route": "/places/austria/weissenkirchen-in-der-wachau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "at-st-poelten",
@@ -59,39 +19,55 @@
         "distance_km": 22
       },
       {
-        "id": "at-durnstein",
-        "name": "Dürnstein",
-        "route": "/places/austria/durnstein",
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 28
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel a Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "de": [
-      {
-        "id": "at-poechlarn",
-        "name": "Pöchlarn",
-        "route": "/places/austria/poechlarn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-maria-taferl",
-        "name": "Maria Taferl",
-        "route": "/places/austria/maria-taferl",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-spitz-an-der-donau",
-        "name": "Spitz an der Donau",
-        "route": "/places/austria/spitz-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
       {
         "id": "at-wachau-cultural-landscape",
         "name": "Wachau – Kulturlandschaft und UNESCO-Welterbe",
@@ -101,22 +77,6 @@
         "distance_km": 17
       },
       {
-        "id": "at-ybbs-an-der-donau",
-        "name": "Ybbs an der Donau",
-        "route": "/places/austria/ybbs-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-weissenkirchen-in-der-wachau",
-        "name": "Weißenkirchen in der Wachau",
-        "route": "/places/austria/weissenkirchen-in-der-wachau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-st-poelten",
         "name": "St. Pölten",
         "route": "/places/austria/st-poelten",
@@ -125,39 +85,55 @@
         "distance_km": 22
       },
       {
-        "id": "at-durnstein",
-        "name": "Dürnstein",
-        "route": "/places/austria/durnstein",
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 28
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel und Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "en": [
-      {
-        "id": "at-poechlarn",
-        "name": "Pöchlarn",
-        "route": "/places/austria/poechlarn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-maria-taferl",
-        "name": "Maria Taferl",
-        "route": "/places/austria/maria-taferl",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-spitz-an-der-donau",
-        "name": "Spitz an der Donau",
-        "route": "/places/austria/spitz-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
       {
         "id": "at-wachau-cultural-landscape",
         "name": "Wachau – UNESCO Cultural Landscape",
@@ -167,22 +143,6 @@
         "distance_km": 17
       },
       {
-        "id": "at-ybbs-an-der-donau",
-        "name": "Ybbs an der Donau",
-        "route": "/places/austria/ybbs-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-weissenkirchen-in-der-wachau",
-        "name": "Weißenkirchen in der Wachau",
-        "route": "/places/austria/weissenkirchen-in-der-wachau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-st-poelten",
         "name": "St. Pölten",
         "route": "/places/austria/st-poelten",
@@ -191,39 +151,55 @@
         "distance_km": 22
       },
       {
-        "id": "at-durnstein",
-        "name": "Dürnstein",
-        "route": "/places/austria/durnstein",
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 28
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel and Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "es": [
-      {
-        "id": "at-poechlarn",
-        "name": "Pöchlarn",
-        "route": "/places/austria/poechlarn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-maria-taferl",
-        "name": "Maria Taferl",
-        "route": "/places/austria/maria-taferl",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-spitz-an-der-donau",
-        "name": "Spitz an der Donau",
-        "route": "/places/austria/spitz-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
       {
         "id": "at-wachau-cultural-landscape",
         "name": "Wachau – paisaje cultural de la UNESCO",
@@ -233,22 +209,6 @@
         "distance_km": 17
       },
       {
-        "id": "at-ybbs-an-der-donau",
-        "name": "Ybbs an der Donau",
-        "route": "/places/austria/ybbs-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-weissenkirchen-in-der-wachau",
-        "name": "Weißenkirchen in der Wachau",
-        "route": "/places/austria/weissenkirchen-in-der-wachau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-st-poelten",
         "name": "St. Pölten",
         "route": "/places/austria/st-poelten",
@@ -257,39 +217,55 @@
         "distance_km": 22
       },
       {
-        "id": "at-durnstein",
-        "name": "Dürnstein",
-        "route": "/places/austria/durnstein",
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 28
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel y Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "fr": [
-      {
-        "id": "at-poechlarn",
-        "name": "Pöchlarn",
-        "route": "/places/austria/poechlarn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-maria-taferl",
-        "name": "Maria Taferl",
-        "route": "/places/austria/maria-taferl",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-spitz-an-der-donau",
-        "name": "Spitz an der Donau",
-        "route": "/places/austria/spitz-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
       {
         "id": "at-wachau-cultural-landscape",
         "name": "Wachau – paysage culturel UNESCO",
@@ -299,22 +275,6 @@
         "distance_km": 17
       },
       {
-        "id": "at-ybbs-an-der-donau",
-        "name": "Ybbs an der Donau",
-        "route": "/places/austria/ybbs-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-weissenkirchen-in-der-wachau",
-        "name": "Weißenkirchen in der Wachau",
-        "route": "/places/austria/weissenkirchen-in-der-wachau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-st-poelten",
         "name": "St. Pölten",
         "route": "/places/austria/st-poelten",
@@ -323,39 +283,55 @@
         "distance_km": 22
       },
       {
-        "id": "at-durnstein",
-        "name": "Dürnstein",
-        "route": "/places/austria/durnstein",
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 28
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel et Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "it": [
-      {
-        "id": "at-poechlarn",
-        "name": "Pöchlarn",
-        "route": "/places/austria/poechlarn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-maria-taferl",
-        "name": "Maria Taferl",
-        "route": "/places/austria/maria-taferl",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-spitz-an-der-donau",
-        "name": "Spitz an der Donau",
-        "route": "/places/austria/spitz-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
       {
         "id": "at-wachau-cultural-landscape",
         "name": "Wachau – paesaggio culturale UNESCO",
@@ -365,22 +341,6 @@
         "distance_km": 17
       },
       {
-        "id": "at-ybbs-an-der-donau",
-        "name": "Ybbs an der Donau",
-        "route": "/places/austria/ybbs-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-weissenkirchen-in-der-wachau",
-        "name": "Weißenkirchen in der Wachau",
-        "route": "/places/austria/weissenkirchen-in-der-wachau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-st-poelten",
         "name": "St. Pölten",
         "route": "/places/austria/st-poelten",
@@ -389,39 +349,55 @@
         "distance_km": 22
       },
       {
-        "id": "at-durnstein",
-        "name": "Dürnstein",
-        "route": "/places/austria/durnstein",
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 28
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel e Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
       }
     ],
     "nl": [
-      {
-        "id": "at-poechlarn",
-        "name": "Pöchlarn",
-        "route": "/places/austria/poechlarn",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "at-maria-taferl",
-        "name": "Maria Taferl",
-        "route": "/places/austria/maria-taferl",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-spitz-an-der-donau",
-        "name": "Spitz an der Donau",
-        "route": "/places/austria/spitz-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 17
-      },
       {
         "id": "at-wachau-cultural-landscape",
         "name": "Wachau – UNESCO-cultuurlandschap",
@@ -431,22 +407,6 @@
         "distance_km": 17
       },
       {
-        "id": "at-ybbs-an-der-donau",
-        "name": "Ybbs an der Donau",
-        "route": "/places/austria/ybbs-an-der-donau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "at-weissenkirchen-in-der-wachau",
-        "name": "Weißenkirchen in der Wachau",
-        "route": "/places/austria/weissenkirchen-in-der-wachau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
         "id": "at-st-poelten",
         "name": "St. Pölten",
         "route": "/places/austria/st-poelten",
@@ -455,12 +415,52 @@
         "distance_km": 22
       },
       {
-        "id": "at-durnstein",
-        "name": "Dürnstein",
-        "route": "/places/austria/durnstein",
+        "id": "at-scheibbs",
+        "name": "Scheibbs",
+        "route": "/places/austria/scheibbs",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 23
+        "distance_km": 28
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "at-lilienfeld",
+        "name": "Lilienfeld",
+        "route": "/places/austria/lilienfeld",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "at-muckenkogel-hinteralm",
+        "name": "Muckenkogel en Hinteralm",
+        "route": "/places/austria/muckenkogel-hinteralm",
+        "country_code": "AT",
+        "type": "natural_place",
+        "distance_km": 35
+      },
+      {
+        "id": "at-amstetten",
+        "name": "Amstetten",
+        "route": "/places/austria/amstetten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 44
       }
     ]
   }

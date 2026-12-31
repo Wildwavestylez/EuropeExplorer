@@ -8,37 +8,6 @@
   },
   "destinations": [
     {
-      "id": "cz-bezdez",
-      "name": "Bezděz",
-      "route": "/places/czechia/bezdez",
-      "country_code": "CZ",
-      "type": "landmark",
-      "coordinates": {
-        "lat": 50.5390411,
-        "lon": 14.7198908
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Bezděz",
-        "de": "Burg Bezděz",
-        "en": "Bezděz Castle",
-        "es": "Castillo de Bezděz",
-        "fr": "Château de Bezděz",
-        "it": "Castello di Bezděz",
-        "nl": "Kasteel Bezděz"
-      },
-      "record_status": "active",
-      "publication_status": "source_implemented"
-    },
-    {
       "id": "cz-brandys-nad-labem-stara-boleslav",
       "name": "Brandýs nad Labem-Stará Boleslav",
       "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
@@ -96,37 +65,6 @@
         "fr": "Česká Lípa",
         "it": "Česká Lípa",
         "nl": "Česká Lípa"
-      },
-      "record_status": "active",
-      "publication_status": "source_implemented"
-    },
-    {
-      "id": "cz-ceske-svycarsko",
-      "name": "České Švýcarsko",
-      "route": "/places/czechia/ceske-svycarsko",
-      "country_code": "CZ",
-      "type": "natural_place",
-      "coordinates": {
-        "lat": 50.85865,
-        "lon": 14.348877
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "České Švýcarsko",
-        "de": "Böhmische Schweiz",
-        "en": "Bohemian Switzerland",
-        "es": "Suiza de Bohemia",
-        "fr": "Suisse bohémienne",
-        "it": "Svizzera Boema",
-        "nl": "Boheems Zwitserland"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
@@ -411,37 +349,6 @@
       "publication_status": "source_implemented"
     },
     {
-      "id": "cz-machovo-jezero",
-      "name": "Máchovo jezero",
-      "route": "/places/czechia/machovo-jezero",
-      "country_code": "CZ",
-      "type": "natural_place",
-      "coordinates": {
-        "lat": 50.582582625,
-        "lon": 14.650611877
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Máchovo jezero",
-        "de": "Mácha-See",
-        "en": "Lake Mácha",
-        "es": "Lago Mácha",
-        "fr": "Lac Mácha",
-        "it": "Lago Mácha",
-        "nl": "Mácha-meer"
-      },
-      "record_status": "active",
-      "publication_status": "source_implemented"
-    },
-    {
       "id": "cz-melnik",
       "name": "Mělník",
       "route": "/places/czechia/melnik",
@@ -623,68 +530,6 @@
         "fr": "Prague",
         "it": "Praga",
         "nl": "Praag"
-      },
-      "record_status": "active",
-      "publication_status": "source_implemented"
-    },
-    {
-      "id": "cz-pravcicka-brana",
-      "name": "Pravčická brána",
-      "route": "/places/czechia/pravcicka-brana",
-      "country_code": "CZ",
-      "type": "landmark",
-      "coordinates": {
-        "lat": 50.883978,
-        "lon": 14.281381
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pravčická brána",
-        "de": "Prebischtor",
-        "en": "Pravčická brána",
-        "es": "Pravčická brána",
-        "fr": "Pravčická brána",
-        "it": "Pravčická brána",
-        "nl": "Pravčická brána"
-      },
-      "record_status": "active",
-      "publication_status": "source_implemented"
-    },
-    {
-      "id": "cz-rip",
-      "name": "Hora Říp",
-      "route": "/places/czechia/rip",
-      "country_code": "CZ",
-      "type": "natural_place",
-      "coordinates": {
-        "lat": 50.3865364,
-        "lon": 14.2896234
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hora Říp",
-        "de": "Berg Říp",
-        "en": "Mount Říp",
-        "es": "Monte Říp",
-        "fr": "Mont Říp",
-        "it": "Monte Říp",
-        "nl": "Berg Říp"
       },
       "record_status": "active",
       "publication_status": "source_implemented"

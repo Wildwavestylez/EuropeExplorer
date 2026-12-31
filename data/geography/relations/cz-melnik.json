@@ -11,14 +11,6 @@
         "distance_km": 11
       },
       {
-        "id": "cz-rip",
-        "name": "Hora Říp",
-        "route": "/places/czechia/rip",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-kralupy-nad-vltavou",
         "name": "Kralupy nad Vltavou",
         "route": "/places/czechia/kralupy-nad-vltavou",
@@ -43,28 +35,36 @@
         "distance_km": 23
       },
       {
-        "id": "cz-bezdez",
-        "name": "Hrad Bezděz",
-        "route": "/places/czechia/bezdez",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-machovo-jezero",
-        "name": "Máchovo jezero",
-        "route": "/places/czechia/machovo-jezero",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
         "id": "cz-terezin",
         "name": "Terezín",
         "route": "/places/czechia/terezin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-prague",
+        "name": "Praha",
+        "route": "/places/czechia/prague",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Památník Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "de": [
@@ -75,14 +75,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 11
-      },
-      {
-        "id": "cz-rip",
-        "name": "Berg Říp",
-        "route": "/places/czechia/rip",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
       },
       {
         "id": "cz-kralupy-nad-vltavou",
@@ -109,28 +101,36 @@
         "distance_km": 23
       },
       {
-        "id": "cz-bezdez",
-        "name": "Burg Bezděz",
-        "route": "/places/czechia/bezdez",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-machovo-jezero",
-        "name": "Mácha-See",
-        "route": "/places/czechia/machovo-jezero",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
         "id": "cz-terezin",
         "name": "Theresienstadt",
         "route": "/places/czechia/terezin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-prague",
+        "name": "Prag",
+        "route": "/places/czechia/prague",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Gedenkstätte Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-slany",
+        "name": "Schlan",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "en": [
@@ -143,14 +143,6 @@
         "distance_km": 11
       },
       {
-        "id": "cz-rip",
-        "name": "Mount Říp",
-        "route": "/places/czechia/rip",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-kralupy-nad-vltavou",
         "name": "Kralupy nad Vltavou",
         "route": "/places/czechia/kralupy-nad-vltavou",
@@ -175,28 +167,36 @@
         "distance_km": 23
       },
       {
-        "id": "cz-bezdez",
-        "name": "Bezděz Castle",
-        "route": "/places/czechia/bezdez",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-machovo-jezero",
-        "name": "Lake Mácha",
-        "route": "/places/czechia/machovo-jezero",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
         "id": "cz-terezin",
         "name": "Terezín",
         "route": "/places/czechia/terezin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-prague",
+        "name": "Prague",
+        "route": "/places/czechia/prague",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Lidice Memorial",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "es": [
@@ -209,14 +209,6 @@
         "distance_km": 11
       },
       {
-        "id": "cz-rip",
-        "name": "Monte Říp",
-        "route": "/places/czechia/rip",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-kralupy-nad-vltavou",
         "name": "Kralupy nad Vltavou",
         "route": "/places/czechia/kralupy-nad-vltavou",
@@ -241,28 +233,36 @@
         "distance_km": 23
       },
       {
-        "id": "cz-bezdez",
-        "name": "Castillo de Bezděz",
-        "route": "/places/czechia/bezdez",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-machovo-jezero",
-        "name": "Lago Mácha",
-        "route": "/places/czechia/machovo-jezero",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
         "id": "cz-terezin",
         "name": "Terezín",
         "route": "/places/czechia/terezin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-prague",
+        "name": "Praga",
+        "route": "/places/czechia/prague",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Memorial de Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "fr": [
@@ -275,14 +275,6 @@
         "distance_km": 11
       },
       {
-        "id": "cz-rip",
-        "name": "Mont Říp",
-        "route": "/places/czechia/rip",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-kralupy-nad-vltavou",
         "name": "Kralupy nad Vltavou",
         "route": "/places/czechia/kralupy-nad-vltavou",
@@ -307,28 +299,36 @@
         "distance_km": 23
       },
       {
-        "id": "cz-bezdez",
-        "name": "Château de Bezděz",
-        "route": "/places/czechia/bezdez",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-machovo-jezero",
-        "name": "Lac Mácha",
-        "route": "/places/czechia/machovo-jezero",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
         "id": "cz-terezin",
         "name": "Terezín",
         "route": "/places/czechia/terezin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-prague",
+        "name": "Prague",
+        "route": "/places/czechia/prague",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Mémorial de Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "it": [
@@ -341,14 +341,6 @@
         "distance_km": 11
       },
       {
-        "id": "cz-rip",
-        "name": "Monte Říp",
-        "route": "/places/czechia/rip",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-kralupy-nad-vltavou",
         "name": "Kralupy nad Vltavou",
         "route": "/places/czechia/kralupy-nad-vltavou",
@@ -373,28 +365,36 @@
         "distance_km": 23
       },
       {
-        "id": "cz-bezdez",
-        "name": "Castello di Bezděz",
-        "route": "/places/czechia/bezdez",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-machovo-jezero",
-        "name": "Lago Mácha",
-        "route": "/places/czechia/machovo-jezero",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
         "id": "cz-terezin",
         "name": "Terezín",
         "route": "/places/czechia/terezin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-prague",
+        "name": "Praga",
+        "route": "/places/czechia/prague",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Memoriale di Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "nl": [
@@ -407,14 +407,6 @@
         "distance_km": 11
       },
       {
-        "id": "cz-rip",
-        "name": "Berg Říp",
-        "route": "/places/czechia/rip",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 14
-      },
-      {
         "id": "cz-kralupy-nad-vltavou",
         "name": "Kralupy nad Vltavou",
         "route": "/places/czechia/kralupy-nad-vltavou",
@@ -439,28 +431,36 @@
         "distance_km": 23
       },
       {
-        "id": "cz-bezdez",
-        "name": "Kasteel Bezděz",
-        "route": "/places/czechia/bezdez",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-machovo-jezero",
-        "name": "Mácha-meer",
-        "route": "/places/czechia/machovo-jezero",
-        "country_code": "CZ",
-        "type": "natural_place",
-        "distance_km": 29
-      },
-      {
         "id": "cz-terezin",
         "name": "Terezín",
         "route": "/places/czechia/terezin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 29
+      },
+      {
+        "id": "cz-prague",
+        "name": "Praag",
+        "route": "/places/czechia/prague",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Lidice-monument",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ]
   }

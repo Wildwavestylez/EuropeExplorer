@@ -3,36 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 26
-      },
-      {
         "id": "ch-sion",
         "name": "Sion (Sitten)",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-sarre",
@@ -59,23 +35,39 @@
         "distance_km": 45
       },
       {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
         "country_code": "CH",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 79
       }
     ],
     "de": [
-      {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 26
-      },
       {
         "id": "ch-sion",
         "name": "Sitten",
@@ -85,22 +77,6 @@
         "distance_km": 27
       },
       {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
         "id": "it-sarre",
         "name": "Sarre",
         "route": "/places/italy/sarre",
@@ -125,46 +101,46 @@
         "distance_km": 45
       },
       {
-        "id": "ch-gruyeres",
-        "name": "Gruyères / Greyerz",
-        "route": "/places/switzerland/gruyeres",
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
         "country_code": "CH",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genf",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Freiburg im Üechtland",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 79
       }
     ],
     "en": [
       {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 26
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-sarre",
@@ -191,46 +167,46 @@
         "distance_km": 45
       },
       {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
         "country_code": "CH",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Geneva",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 79
       }
     ],
     "es": [
       {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 26
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-sarre",
@@ -257,46 +233,46 @@
         "distance_km": 45
       },
       {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
         "country_code": "CH",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausana",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginebra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 79
       }
     ],
     "fr": [
       {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 26
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-sarre",
@@ -323,46 +299,46 @@
         "distance_km": 45
       },
       {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
         "country_code": "CH",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 79
       }
     ],
     "it": [
       {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 26
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-sarre",
@@ -389,46 +365,46 @@
         "distance_km": 45
       },
       {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
         "country_code": "CH",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Losanna",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginevra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Friburgo",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 79
       }
     ],
     "nl": [
       {
-        "id": "ch-grande-dixence",
-        "name": "Grande Dixence",
-        "route": "/places/switzerland/grande-dixence",
-        "country_code": "CH",
-        "type": "landmark",
-        "distance_km": 26
-      },
-      {
         "id": "ch-sion",
         "name": "Sion",
         "route": "/places/switzerland/sion-sitten",
         "country_code": "CH",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "ch-crans-montana",
-        "name": "Crans-Montana",
-        "route": "/places/switzerland/crans-montana",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "ch-montreux",
-        "name": "Montreux",
-        "route": "/places/switzerland/montreux",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 39
       },
       {
         "id": "it-sarre",
@@ -455,12 +431,36 @@
         "distance_km": 45
       },
       {
-        "id": "ch-gruyeres",
-        "name": "Gruyères",
-        "route": "/places/switzerland/gruyeres",
+        "id": "ch-zermatt",
+        "name": "Zermatt",
+        "route": "/places/switzerland/zermatt",
         "country_code": "CH",
         "type": "city",
         "distance_km": 53
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "ch-fribourg",
+        "name": "Fribourg",
+        "route": "/places/switzerland/fribourg",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 79
       }
     ]
   }

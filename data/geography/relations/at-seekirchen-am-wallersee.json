@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee a Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
         "id": "at-salzburg",
         "name": "Salcburk",
         "route": "/places/austria/salzburg",
@@ -19,64 +11,64 @@
         "distance_km": 12
       },
       {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 16
+        "distance_km": 24
       },
       {
-        "id": "at-benediktinerabtei-michaelbeuern",
-        "name": "Benediktinské opatství Michaelbeuern",
-        "route": "/places/austria/benediktinerabtei-michaelbeuern",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 16
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Národní park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 16
+        "distance_km": 41
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Mondsee – jezero a přírodní krajina",
-        "route": "/places/austria/mondsee-lake",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salcburské muzeum v přírodě",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
+        "distance_km": 41
       }
     ],
     "de": [
       {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee und Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
         "id": "at-salzburg",
         "name": "Salzburg",
         "route": "/places/austria/salzburg",
@@ -85,64 +77,64 @@
         "distance_km": 12
       },
       {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 16
+        "distance_km": 24
       },
       {
-        "id": "at-benediktinerabtei-michaelbeuern",
-        "name": "Benediktinerabtei Michaelbeuern",
-        "route": "/places/austria/benediktinerabtei-michaelbeuern",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 16
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationalpark Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 16
+        "distance_km": 41
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Mondsee – See und Naturlandschaft",
-        "route": "/places/austria/mondsee-lake",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburger Freilichtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
+        "distance_km": 41
       }
     ],
     "en": [
       {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Lake Mattsee and Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
-      {
         "id": "at-salzburg",
         "name": "Salzburg",
         "route": "/places/austria/salzburg",
@@ -151,63 +143,63 @@
         "distance_km": 12
       },
       {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 16
+        "distance_km": 24
       },
       {
-        "id": "at-benediktinerabtei-michaelbeuern",
-        "name": "Michaelbeuern Abbey",
-        "route": "/places/austria/benediktinerabtei-michaelbeuern",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 16
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Lake Fuschl",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Berchtesgaden National Park",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 16
+        "distance_km": 41
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Lake Mondsee and its natural landscape",
-        "route": "/places/austria/mondsee-lake",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburg Open-Air Museum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
+        "distance_km": 41
       }
     ],
     "es": [
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee y Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
       {
         "id": "at-salzburg",
         "name": "Salzburgo",
@@ -217,63 +209,63 @@
         "distance_km": 12
       },
       {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 16
+        "distance_km": 24
       },
       {
-        "id": "at-benediktinerabtei-michaelbeuern",
-        "name": "Abadía de Michaelbeuern",
-        "route": "/places/austria/benediktinerabtei-michaelbeuern",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 16
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parque Nacional de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 16
+        "distance_km": 41
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Lago Mondsee y su paisaje natural",
-        "route": "/places/austria/mondsee-lake",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo al Aire Libre de Salzburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
+        "distance_km": 41
       }
     ],
     "fr": [
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee et Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
       {
         "id": "at-salzburg",
         "name": "Salzbourg",
@@ -283,63 +275,63 @@
         "distance_km": 12
       },
       {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 16
+        "distance_km": 24
       },
       {
-        "id": "at-benediktinerabtei-michaelbeuern",
-        "name": "Abbaye de Michaelbeuern",
-        "route": "/places/austria/benediktinerabtei-michaelbeuern",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 16
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parc national de Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 16
+        "distance_km": 41
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Lac de Mondsee et paysage naturel",
-        "route": "/places/austria/mondsee-lake",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Musée en plein air de Salzbourg",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
+        "distance_km": 41
       }
     ],
     "it": [
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee e Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
       {
         "id": "at-salzburg",
         "name": "Salisburgo",
@@ -349,63 +341,63 @@
         "distance_km": 12
       },
       {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 16
+        "distance_km": 24
       },
       {
-        "id": "at-benediktinerabtei-michaelbeuern",
-        "name": "Abbazia di Michaelbeuern",
-        "route": "/places/austria/benediktinerabtei-michaelbeuern",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 16
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Parco nazionale di Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 16
+        "distance_km": 41
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Lago Mondsee e paesaggio naturale",
-        "route": "/places/austria/mondsee-lake",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Museo all’aperto di Salisburgo",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
+        "distance_km": 41
       }
     ],
     "nl": [
-      {
-        "id": "at-mattsee-obertrumer-see",
-        "name": "Mattsee en Obertrumer See",
-        "route": "/places/austria/mattsee-obertrumer-see",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 8
-      },
       {
         "id": "at-salzburg",
         "name": "Salzburg",
@@ -415,52 +407,60 @@
         "distance_km": 12
       },
       {
-        "id": "at-oberndorf-bei-salzburg",
-        "name": "Oberndorf bei Salzburg",
-        "route": "/places/austria/oberndorf-bei-salzburg",
+        "id": "at-hallein",
+        "name": "Hallein",
+        "route": "/places/austria/hallein",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 16
+        "distance_km": 24
       },
       {
-        "id": "at-benediktinerabtei-michaelbeuern",
-        "name": "Abdij Michaelbeuern",
-        "route": "/places/austria/benediktinerabtei-michaelbeuern",
-        "country_code": "AT",
-        "type": "landmark",
-        "distance_km": 16
+        "id": "de-bad-reichenhall",
+        "name": "Bad Reichenhall",
+        "route": "/places/germany/bad-reichenhall",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 27
       },
       {
-        "id": "at-fuschlsee",
-        "name": "Fuschlsee",
-        "route": "/places/austria/fuschlsee",
-        "country_code": "AT",
+        "id": "de-berchtesgaden",
+        "name": "Berchtesgaden",
+        "route": "/places/germany/berchtesgaden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-traunstein",
+        "name": "Traunstein",
+        "route": "/places/germany/traunstein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "de-burghausen",
+        "name": "Burghausen",
+        "route": "/places/germany/burghausen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-nationalpark-berchtesgaden",
+        "name": "Nationaal park Berchtesgaden",
+        "route": "/places/germany/nationalpark-berchtesgaden",
+        "country_code": "DE",
         "type": "natural_place",
-        "distance_km": 16
+        "distance_km": 41
       },
       {
-        "id": "at-mondsee-lake",
-        "name": "Mondsee en het natuurlijke landschap",
-        "route": "/places/austria/mondsee-lake",
-        "country_code": "AT",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "at-mondsee",
-        "name": "Mondsee",
-        "route": "/places/austria/mondsee",
+        "id": "at-braunau-am-inn",
+        "name": "Braunau am Inn",
+        "route": "/places/austria/braunau-am-inn",
         "country_code": "AT",
         "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "at-salzburger-freilichtmuseum-grossgmain",
-        "name": "Salzburgs openluchtmuseum",
-        "route": "/places/austria/salzburger-freilichtmuseum-grossgmain",
-        "country_code": "AT",
-        "type": "museum",
-        "distance_km": 21
+        "distance_km": 41
       }
     ]
   }

@@ -3,44 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-oravsky-hrad",
-        "name": "Oravský hrad",
-        "route": "/places/slovakia/oravsky-hrad",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 7
-      },
-      {
         "id": "sk-ruzomberok",
         "name": "Ružomberok",
         "route": "/places/slovakia/ruzomberok",
         "country_code": "SK",
         "type": "city",
         "distance_km": 14
-      },
-      {
-        "id": "sk-janosikove-diery",
-        "name": "Jánošíkovy diery",
-        "route": "/places/slovakia/janosikove-diery",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-liptovska-mara",
-        "name": "Liptovská Mara",
-        "route": "/places/slovakia/liptovska-mara",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
-      },
-      {
-        "id": "sk-turany",
-        "name": "Turany",
-        "route": "/places/slovakia/turany",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-tvrdosin",
@@ -65,17 +33,41 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
       }
     ],
     "de": [
-      {
-        "id": "sk-oravsky-hrad",
-        "name": "Burg Orava",
-        "route": "/places/slovakia/oravsky-hrad",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 7
-      },
       {
         "id": "sk-ruzomberok",
         "name": "Ružomberok",
@@ -83,30 +75,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 14
-      },
-      {
-        "id": "sk-janosikove-diery",
-        "name": "Jánošík-Schluchten",
-        "route": "/places/slovakia/janosikove-diery",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-liptovska-mara",
-        "name": "Stausee Liptovská Mara",
-        "route": "/places/slovakia/liptovska-mara",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
-      },
-      {
-        "id": "sk-turany",
-        "name": "Turany",
-        "route": "/places/slovakia/turany",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-tvrdosin",
@@ -131,17 +99,41 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
       }
     ],
     "en": [
-      {
-        "id": "sk-oravsky-hrad",
-        "name": "Orava Castle",
-        "route": "/places/slovakia/oravsky-hrad",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 7
-      },
       {
         "id": "sk-ruzomberok",
         "name": "Ružomberok",
@@ -149,30 +141,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 14
-      },
-      {
-        "id": "sk-janosikove-diery",
-        "name": "Jánošík’s Holes",
-        "route": "/places/slovakia/janosikove-diery",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-liptovska-mara",
-        "name": "Liptovská Mara Reservoir",
-        "route": "/places/slovakia/liptovska-mara",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
-      },
-      {
-        "id": "sk-turany",
-        "name": "Turany",
-        "route": "/places/slovakia/turany",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-tvrdosin",
@@ -197,17 +165,41 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
       }
     ],
     "es": [
-      {
-        "id": "sk-oravsky-hrad",
-        "name": "Castillo de Orava",
-        "route": "/places/slovakia/oravsky-hrad",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 7
-      },
       {
         "id": "sk-ruzomberok",
         "name": "Ružomberok",
@@ -215,30 +207,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 14
-      },
-      {
-        "id": "sk-janosikove-diery",
-        "name": "Gargantas de Jánošík",
-        "route": "/places/slovakia/janosikove-diery",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-liptovska-mara",
-        "name": "Embalse de Liptovská Mara",
-        "route": "/places/slovakia/liptovska-mara",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
-      },
-      {
-        "id": "sk-turany",
-        "name": "Turany",
-        "route": "/places/slovakia/turany",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-tvrdosin",
@@ -263,17 +231,41 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
       }
     ],
     "fr": [
-      {
-        "id": "sk-oravsky-hrad",
-        "name": "Château d’Orava",
-        "route": "/places/slovakia/oravsky-hrad",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 7
-      },
       {
         "id": "sk-ruzomberok",
         "name": "Ružomberok",
@@ -281,30 +273,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 14
-      },
-      {
-        "id": "sk-janosikove-diery",
-        "name": "Gorges de Jánošík",
-        "route": "/places/slovakia/janosikove-diery",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-liptovska-mara",
-        "name": "Réservoir de Liptovská Mara",
-        "route": "/places/slovakia/liptovska-mara",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
-      },
-      {
-        "id": "sk-turany",
-        "name": "Turany",
-        "route": "/places/slovakia/turany",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-tvrdosin",
@@ -329,17 +297,41 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
       }
     ],
     "it": [
-      {
-        "id": "sk-oravsky-hrad",
-        "name": "Castello di Orava",
-        "route": "/places/slovakia/oravsky-hrad",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 7
-      },
       {
         "id": "sk-ruzomberok",
         "name": "Ružomberok",
@@ -347,30 +339,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 14
-      },
-      {
-        "id": "sk-janosikove-diery",
-        "name": "Gole di Jánošík",
-        "route": "/places/slovakia/janosikove-diery",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-liptovska-mara",
-        "name": "Bacino di Liptovská Mara",
-        "route": "/places/slovakia/liptovska-mara",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
-      },
-      {
-        "id": "sk-turany",
-        "name": "Turany",
-        "route": "/places/slovakia/turany",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-tvrdosin",
@@ -395,17 +363,41 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
       }
     ],
     "nl": [
-      {
-        "id": "sk-oravsky-hrad",
-        "name": "Kasteel van Orava",
-        "route": "/places/slovakia/oravsky-hrad",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 7
-      },
       {
         "id": "sk-ruzomberok",
         "name": "Ružomberok",
@@ -413,30 +405,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 14
-      },
-      {
-        "id": "sk-janosikove-diery",
-        "name": "Jánošík-kloof",
-        "route": "/places/slovakia/janosikove-diery",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-liptovska-mara",
-        "name": "Stuwmeer Liptovská Mara",
-        "route": "/places/slovakia/liptovska-mara",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 19
-      },
-      {
-        "id": "sk-turany",
-        "name": "Turany",
-        "route": "/places/slovakia/turany",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 22
       },
       {
         "id": "sk-tvrdosin",
@@ -461,6 +429,38 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
       }
     ]
   }

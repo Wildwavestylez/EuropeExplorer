@@ -3,44 +3,12 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-hrinova",
-        "name": "Hriňová",
-        "route": "/places/slovakia/hrinova",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Vígľašský zámek",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-polana",
-        "name": "Poľana",
-        "route": "/places/slovakia/polana",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "sk-ciernohronska-zeleznica",
-        "name": "Čiernohronská železnice a lesnický skanzen",
-        "route": "/places/slovakia/ciernohronska-zeleznica",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 27
       },
       {
         "id": "sk-banska-bystrica",
@@ -65,33 +33,41 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 32
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "de": [
-      {
-        "id": "sk-hrinova",
-        "name": "Hriňová",
-        "route": "/places/slovakia/hrinova",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Schloss Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-polana",
-        "name": "Landschaftsschutzgebiet Poľana",
-        "route": "/places/slovakia/polana",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 10
-      },
       {
         "id": "sk-zvolen",
         "name": "Altsohl",
@@ -99,14 +75,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "sk-ciernohronska-zeleznica",
-        "name": "Čierny-Hron-Waldbahn und Forst-Freilichtmuseum",
-        "route": "/places/slovakia/ciernohronska-zeleznica",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 27
       },
       {
         "id": "sk-banska-bystrica",
@@ -131,48 +99,48 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 32
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Schemnitz",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "en": [
       {
-        "id": "sk-hrinova",
-        "name": "Hriňová",
-        "route": "/places/slovakia/hrinova",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Vígľaš Castle",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-polana",
-        "name": "Poľana Protected Landscape Area",
-        "route": "/places/slovakia/polana",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "sk-ciernohronska-zeleznica",
-        "name": "Čierny Hron Railway and Forestry Open-Air Museum",
-        "route": "/places/slovakia/ciernohronska-zeleznica",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 27
       },
       {
         "id": "sk-banska-bystrica",
@@ -197,48 +165,48 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 32
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "es": [
       {
-        "id": "sk-hrinova",
-        "name": "Hriňová",
-        "route": "/places/slovakia/hrinova",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Castillo de Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-polana",
-        "name": "Área paisajística protegida de Poľana",
-        "route": "/places/slovakia/polana",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "sk-ciernohronska-zeleznica",
-        "name": "Ferrocarril del Čierny Hron y museo forestal al aire libre",
-        "route": "/places/slovakia/ciernohronska-zeleznica",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 27
       },
       {
         "id": "sk-banska-bystrica",
@@ -263,48 +231,48 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 32
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "fr": [
       {
-        "id": "sk-hrinova",
-        "name": "Hriňová",
-        "route": "/places/slovakia/hrinova",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Château de Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-polana",
-        "name": "Espace paysager protégé de Poľana",
-        "route": "/places/slovakia/polana",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "sk-ciernohronska-zeleznica",
-        "name": "Chemin de fer du Čierny Hron et musée forestier de plein air",
-        "route": "/places/slovakia/ciernohronska-zeleznica",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 27
       },
       {
         "id": "sk-banska-bystrica",
@@ -329,48 +297,48 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 32
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "it": [
       {
-        "id": "sk-hrinova",
-        "name": "Hriňová",
-        "route": "/places/slovakia/hrinova",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Castello di Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-polana",
-        "name": "Area paesaggistica protetta di Poľana",
-        "route": "/places/slovakia/polana",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "sk-ciernohronska-zeleznica",
-        "name": "Ferrovia del Čierny Hron e museo forestale all’aperto",
-        "route": "/places/slovakia/ciernohronska-zeleznica",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 27
       },
       {
         "id": "sk-banska-bystrica",
@@ -395,48 +363,48 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 32
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ],
     "nl": [
       {
-        "id": "sk-hrinova",
-        "name": "Hriňová",
-        "route": "/places/slovakia/hrinova",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "sk-viglassky-zamok",
-        "name": "Kasteel Vígľaš",
-        "route": "/places/slovakia/viglassky-zamok",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-polana",
-        "name": "Beschermd landschapsgebied Poľana",
-        "route": "/places/slovakia/polana",
-        "country_code": "SK",
-        "type": "natural_place",
-        "distance_km": 10
-      },
-      {
         "id": "sk-zvolen",
         "name": "Zvolen",
         "route": "/places/slovakia/zvolen",
         "country_code": "SK",
         "type": "city",
         "distance_km": 22
-      },
-      {
-        "id": "sk-ciernohronska-zeleznica",
-        "name": "Bosspoorlijn van de Čierny Hron en openluchtmuseum",
-        "route": "/places/slovakia/ciernohronska-zeleznica",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 27
       },
       {
         "id": "sk-banska-bystrica",
@@ -461,6 +429,38 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 32
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
       }
     ]
   }

@@ -8,35 +8,6 @@
   },
   "destinations": [
     {
-      "id": "sk-demanovske-jaskyne",
-      "name": "Demänovské jeskyně",
-      "localized_names": {
-        "cs": "Demänovské jeskyně",
-        "de": "Demänová-Höhlen",
-        "en": "Demänová Caves",
-        "es": "Cuevas de Demänová",
-        "fr": "Grottes de Demänová",
-        "it": "Grotte di Demänová",
-        "nl": "Grotten van Demänová"
-      },
-      "country_code": "SK",
-      "type": "natural_place",
-      "coordinates": {
-        "lat": 49.00715065,
-        "lon": 19.58395005
-      },
-      "route": "/places/slovakia/demanovske-jaskyne",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
       "id": "sk-dolny-kubin",
       "name": "Dolný Kubín",
       "localized_names": {
@@ -84,93 +55,6 @@
         "lon": 19.5591667
       },
       "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "sk-janosikove-diery",
-      "name": "Jánošíkove diery",
-      "localized_names": {
-        "cs": "Jánošíkovy diery",
-        "de": "Jánošík-Schluchten",
-        "en": "Jánošík’s Holes",
-        "es": "Gargantas de Jánošík",
-        "fr": "Gorges de Jánošík",
-        "it": "Gole di Jánošík",
-        "nl": "Jánošík-kloof"
-      },
-      "country_code": "SK",
-      "type": "natural_place",
-      "coordinates": {
-        "lat": 49.25023,
-        "lon": 19.0733
-      },
-      "route": "/places/slovakia/janosikove-diery",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "sk-liptovska-mara",
-      "name": "Liptovská Mara",
-      "localized_names": {
-        "cs": "Liptovská Mara",
-        "de": "Stausee Liptovská Mara",
-        "en": "Liptovská Mara Reservoir",
-        "es": "Embalse de Liptovská Mara",
-        "fr": "Réservoir de Liptovská Mara",
-        "it": "Bacino di Liptovská Mara",
-        "nl": "Stuwmeer Liptovská Mara"
-      },
-      "country_code": "SK",
-      "type": "natural_place",
-      "coordinates": {
-        "lat": 49.103,
-        "lon": 19.5
-      },
-      "route": "/places/slovakia/liptovska-mara",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "sk-liptovsky-hradok",
-      "name": "Liptovský Hrádok",
-      "localized_names": {
-        "cs": "Liptovský Hrádok",
-        "de": "Liptovský Hrádok",
-        "en": "Liptovský Hrádok",
-        "es": "Liptovský Hrádok",
-        "fr": "Liptovský Hrádok",
-        "it": "Liptovský Hrádok",
-        "nl": "Liptovský Hrádok"
-      },
-      "country_code": "SK",
-      "type": "city",
-      "coordinates": {
-        "lat": 49.03725051879883,
-        "lon": 19.720985412597656
-      },
-      "route": "/places/slovakia/liptovsky-hradok",
       "supported_languages": [
         "cs",
         "de",
@@ -240,64 +124,6 @@
       ]
     },
     {
-      "id": "sk-oravsky-hrad",
-      "name": "Oravský hrad",
-      "localized_names": {
-        "cs": "Oravský hrad",
-        "de": "Burg Orava",
-        "en": "Orava Castle",
-        "es": "Castillo de Orava",
-        "fr": "Château d’Orava",
-        "it": "Castello di Orava",
-        "nl": "Kasteel van Orava"
-      },
-      "country_code": "SK",
-      "type": "landmark",
-      "coordinates": {
-        "lat": 49.261194,
-        "lon": 19.357833
-      },
-      "route": "/places/slovakia/oravsky-hrad",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "sk-rohace-rohacske-plesa",
-      "name": "Roháče a Roháčská plesa",
-      "localized_names": {
-        "cs": "Roháče a Roháčská plesa",
-        "de": "Roháče und Roháč-Seen",
-        "en": "Roháče and Roháč Tarns",
-        "es": "Roháče y lagos de Roháče",
-        "fr": "Roháče et lacs de Roháče",
-        "it": "Roháče e laghi di Roháče",
-        "nl": "Roháče en de Roháč-meren"
-      },
-      "country_code": "SK",
-      "type": "natural_place",
-      "coordinates": {
-        "lat": 49.20658056,
-        "lon": 19.74393056
-      },
-      "route": "/places/slovakia/rohace-rohacske-plesa",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
       "id": "sk-ruzomberok",
       "name": "Ružomberok",
       "localized_names": {
@@ -345,35 +171,6 @@
         "lon": 19.60861
       },
       "route": "/places/slovakia/trstena",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ]
-    },
-    {
-      "id": "sk-turany",
-      "name": "Turany",
-      "localized_names": {
-        "cs": "Turany",
-        "de": "Turany",
-        "en": "Turany",
-        "es": "Turany",
-        "fr": "Turany",
-        "it": "Turany",
-        "nl": "Turany"
-      },
-      "country_code": "SK",
-      "type": "city",
-      "coordinates": {
-        "lat": 49.1165672,
-        "lon": 19.0352604
-      },
-      "route": "/places/slovakia/turany",
       "supported_languages": [
         "cs",
         "de",

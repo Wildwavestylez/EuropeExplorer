@@ -3,30 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
         "id": "at-korneuburg",
         "name": "Korneuburg",
         "route": "/places/austria/korneuburg",
@@ -35,28 +11,12 @@
         "distance_km": 21
       },
       {
-        "id": "at-traismauer",
-        "name": "Traismauer",
-        "route": "/places/austria/traismauer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-hollabrunn",
         "name": "Hollabrunn",
         "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-herzogenburg",
-        "name": "Herzogenburg",
-        "route": "/places/austria/herzogenburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
       },
       {
         "id": "at-vienna",
@@ -65,33 +25,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – kulturní krajina UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 46
       }
     ],
     "de": [
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
       {
         "id": "at-korneuburg",
         "name": "Korneuburg",
@@ -101,28 +77,12 @@
         "distance_km": 21
       },
       {
-        "id": "at-traismauer",
-        "name": "Traismauer",
-        "route": "/places/austria/traismauer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-hollabrunn",
         "name": "Hollabrunn",
         "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-herzogenburg",
-        "name": "Herzogenburg",
-        "route": "/places/austria/herzogenburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
       },
       {
         "id": "at-vienna",
@@ -131,33 +91,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Wien",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – Kulturlandschaft und UNESCO-Welterbe",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 46
       }
     ],
     "en": [
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
       {
         "id": "at-korneuburg",
         "name": "Korneuburg",
@@ -167,28 +143,12 @@
         "distance_km": 21
       },
       {
-        "id": "at-traismauer",
-        "name": "Traismauer",
-        "route": "/places/austria/traismauer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-hollabrunn",
         "name": "Hollabrunn",
         "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-herzogenburg",
-        "name": "Herzogenburg",
-        "route": "/places/austria/herzogenburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
       },
       {
         "id": "at-vienna",
@@ -197,33 +157,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – UNESCO Cultural Landscape",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 46
       }
     ],
     "es": [
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
       {
         "id": "at-korneuburg",
         "name": "Korneuburg",
@@ -233,28 +209,12 @@
         "distance_km": 21
       },
       {
-        "id": "at-traismauer",
-        "name": "Traismauer",
-        "route": "/places/austria/traismauer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-hollabrunn",
         "name": "Hollabrunn",
         "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-herzogenburg",
-        "name": "Herzogenburg",
-        "route": "/places/austria/herzogenburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
       },
       {
         "id": "at-vienna",
@@ -263,33 +223,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bei Viena",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – paisaje cultural de la UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 46
       }
     ],
     "fr": [
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
       {
         "id": "at-korneuburg",
         "name": "Korneuburg",
@@ -299,28 +275,12 @@
         "distance_km": 21
       },
       {
-        "id": "at-traismauer",
-        "name": "Traismauer",
-        "route": "/places/austria/traismauer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-hollabrunn",
         "name": "Hollabrunn",
         "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-herzogenburg",
-        "name": "Herzogenburg",
-        "route": "/places/austria/herzogenburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
       },
       {
         "id": "at-vienna",
@@ -329,33 +289,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden près de Vienne",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – paysage culturel UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 46
       }
     ],
     "it": [
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
       {
         "id": "at-korneuburg",
         "name": "Korneuburg",
@@ -365,28 +341,12 @@
         "distance_km": 21
       },
       {
-        "id": "at-traismauer",
-        "name": "Traismauer",
-        "route": "/places/austria/traismauer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
         "id": "at-hollabrunn",
         "name": "Hollabrunn",
         "route": "/places/austria/hollabrunn",
         "country_code": "AT",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "at-herzogenburg",
-        "name": "Herzogenburg",
-        "route": "/places/austria/herzogenburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
       },
       {
         "id": "at-vienna",
@@ -395,33 +355,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden presso Vienna",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – paesaggio culturale UNESCO",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 46
       }
     ],
     "nl": [
-      {
-        "id": "at-stockerau",
-        "name": "Stockerau",
-        "route": "/places/austria/stockerau",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "at-leobendorf",
-        "name": "Leobendorf",
-        "route": "/places/austria/leobendorf",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "at-klosterneuburg",
-        "name": "Klosterneuburg",
-        "route": "/places/austria/klosterneuburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 20
-      },
       {
         "id": "at-korneuburg",
         "name": "Korneuburg",
@@ -429,14 +405,6 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 21
-      },
-      {
-        "id": "at-traismauer",
-        "name": "Traismauer",
-        "route": "/places/austria/traismauer",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 23
       },
       {
         "id": "at-hollabrunn",
@@ -447,20 +415,52 @@
         "distance_km": 26
       },
       {
-        "id": "at-herzogenburg",
-        "name": "Herzogenburg",
-        "route": "/places/austria/herzogenburg",
-        "country_code": "AT",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
         "id": "at-vienna",
         "name": "Wenen",
         "route": "/places/austria/vienna",
         "country_code": "AT",
         "type": "city",
         "distance_km": 27
+      },
+      {
+        "id": "at-moedling",
+        "name": "Mödling",
+        "route": "/places/austria/moedling",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "at-st-poelten",
+        "name": "St. Pölten",
+        "route": "/places/austria/st-poelten",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "route": "/places/austria/krems-an-der-donau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "at-baden",
+        "name": "Baden bij Wenen",
+        "route": "/places/austria/baden",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "at-wachau-cultural-landscape",
+        "name": "Wachau – UNESCO-cultuurlandschap",
+        "route": "/places/austria/wachau-cultural-landscape",
+        "country_code": "AT",
+        "type": "historic_area",
+        "distance_km": 46
       }
     ]
   }
