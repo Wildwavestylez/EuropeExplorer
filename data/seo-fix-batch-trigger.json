@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 1,
   "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Manual review of fresh dry-run #53047099232 against DE audit 23 missing / 1 duplicate: approve only Neckarsulm (town hall), Nordhorn (market church), Varel (Amtsgericht), Westerstede (St Petri church), Wildeshausen (former town hall), Wittingen (old town market). Leave Nienburg/Weser and Warendorf unchanged (score margin too small). Reject Nordhausen (creator metadata only assumed), Remscheid (Commons file license does not match allowed CC BY-SA claim), Storkow (creator field falls back to filename), Witten (river-name sign photo, not town view), Wittmund (generic unnamed road photo), Witzenhausen (candy vending machine), Elmshorn (generic Panoramio candidate without clear landmark). Apply only the six approved photos; do not touch Korbach duplicate.",
+  "runNote": "Retry apply of fresh reviewed dry-run #53047099232 after fixing a pre-existing PHOTO=null placeholder in Wittingen source to a single valid PHOTO object. Same six approved destinations and seven manual rejects; audit snapshot 23 DE missing / 1 duplicate unchanged. Do not weaken validation.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
