@@ -1,15 +1,15 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Italy photo slice offset 0: manual review rejects non-destination images for Giugliano and Imperia",
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 30,
   "expectedMissing": 25,
   "expectedDuplicatePhotos": 0,
-  "previousDryRunWorkflowRun": null,
+  "previousDryRunWorkflowRun": 53027488914,
   "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Fresh Italy offset 30 dry-run against latest SEO audit count 25. Continue using stable original 35-target snapshot; selected IDs 30-34 must still be active. Tarquinia, Chieti and Lanciano were previously verified candidates; confirm fresh report and only apply safe ones.",
+  "runNote": "Apply fresh Italy offset 30 dry-run #53027488914 against current audit count 25 and stable baseline snapshot 35. Apply only Tarquinia, Chieti and Lanciano (3 verified); leave Fara in Sabina and Campania unchanged.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
