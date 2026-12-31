@@ -77,7 +77,10 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const sourceRegionPath=(sourceRegionLink.match(/^\/[a-z]{2}(\/places\/[^?#]+)\/?$/i)||[])[1]||"";
  const regionRoute=region?.route||sourceRegionPath;
  const parts=[country];
- if(regionName)parts.push(regionRoute?'<a href="/'+lang+escapeHtml(regionRoute)+'">'+escapeHtml(regionName)+'</a>':'<span>'+escapeHtml(regionName)+'</span>');
+ // A regional hub is itself the current area, not a city beneath an area.
+ // Keep its breadcrumb at country › region; destination pages use country › area › city.
+ const isRegionalPage=destination.type==="region"||regionalHub?.id===destination.id;
+ if(regionName&&!isRegionalPage)parts.push(regionRoute?'<a href="/'+lang+escapeHtml(regionRoute)+'">'+escapeHtml(regionName)+'</a>':'<span>'+escapeHtml(regionName)+'</span>');
  parts.push('<span aria-current="page">'+escapeHtml(localized)+'</span>');
  const crumb='<div class="crumb"><nav class="eyebrow" aria-label="Breadcrumb">'+parts.join('<span aria-hidden="true">›</span>')+'</nav></div>';
  // Shared Plzeň-standard breadcrumb CSS. Scoped override only; keep page design unchanged.
