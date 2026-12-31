@@ -66,7 +66,7 @@ function sequenceEntries(markdown) {
   for(const line of markdown.split(/\r?\n/)){
     if(/^\s*#{1,4}\s+/.test(line))section=line.replace(/^\s*#{1,4}\s+/,"").trim();
     const m=line.match(/^\s*(\d+)\.\s+(.+?)\s*$/);
-    if(m){map.set(Number(m[1]),m[2].replace(/\s+[—–-]\s*(?:HOTOVO|PSČ|BLOCKED).*$/i,"").trim());sections.set(Number(m[1]),section);}
+    if(m){const raw=m[2].replace(/\s+[—–-]\s*(?:HOTOVO|PSČ|BLOCKED).*$/i,"").trim(); const title=raw.split(/\s+[—–]\s+/)[0].split(/\s+—\s+/)[0].trim(); map.set(Number(m[1]),title||raw);sections.set(Number(m[1]),section);}
   }
   return {map,sections};
 }
@@ -109,7 +109,7 @@ function metadataIndex(records) {
   return index;
 }
 function classify(item, records, nameIndex, aliasIndex, slugIndex, titleIndex, seq, country) {
-  const candidate=item.value, core=candidateCore(candidate), attempts=[];
+  const candidate=item.value, core=candidateCore(candidate), seoTitle=core.replace(/^\[SEO\s+\d+\]\s*/i,"").split(/\s+[—–]\s+/)[0].split(/\s+—\s+/)[0].trim(), attempts=[];
   const scope=countryFilter(records,country), n=normalize(core), slug=slugify(core);
   const resolve=(matches,category,evidence)=>{
     matches=dedupe(countryFilter(matches,country));
@@ -125,7 +125,7 @@ function classify(item, records, nameIndex, aliasIndex, slugIndex, titleIndex, s
   const seoNo=explicitSeoNumber(candidate);
   if(seoNo!==null&&seq.map.has(seoNo)){
     const seqName=seq.map.get(seoNo), key=normalize(seqName);
-    let seqMatches=dedupe([...(nameIndex.get(key)||[]),...(aliasIndex.get(key)||[]),...(slugIndex.get(slugify(seqName))||[])]);
+    let seqMatches=dedupe([...(nameIndex.get(key)||[]),...(aliasIndex.get(key)||[]),...(slugIndex.get(slugify(seqName))||[]),...(nameIndex.get(normalize(seoTitle))||[]),...(aliasIndex.get(normalize(seoTitle))||[]),...(slugIndex.get(slugify(seoTitle))||[])]);
     seqMatches=countryFilter(seqMatches,country);
     if(seqMatches.length===1)return {category:"sequence-number",record:seqMatches[0],evidence:[`[SEO ${seoNo}] → SEO_SEQUENCE title → registry name/alias/slug`],candidates:[]};
     if(seqMatches.length>1)attempts.push(...seqMatches.map(r=>({id:r.id,name:r.name,country_code:r.country_code,reason:"sequence number/title collision"})));
