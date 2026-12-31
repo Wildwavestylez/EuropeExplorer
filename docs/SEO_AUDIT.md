@@ -11,17 +11,15 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | Type | Count |
 |---|---:|
 | photo-missing-registry | 32 |
-| duplicate-photo | 2 |
 
 ## Findings by country / area
 
 | Country / area | Findings |
 |---|---:|
-| AT/— | 1 |
 | DE/de-dachau | 1 |
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 1 |
-| DE/— | 15 |
+| DE/— | 14 |
 | IT/it-abruzzo | 1 |
 | IT/it-campania | 1 |
 | IT/it-liguria | 1 |
@@ -33,10 +31,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | SK/Trenčianský kraj | 2 |
 
 ## Page-level findings
-
-### AT/—
-
-- **at-kufstein — Kufstein** [*] duplicate-photo — at-kitzbuehel
 
 ### DE/de-dachau
 
@@ -56,7 +50,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **de-bad-belzig — Bad Belzig** [*] photo-missing-registry
 - **de-celle — Celle** [*] photo-missing-registry
 - **de-garbsen — Garbsen** [*] photo-missing-registry
-- **de-korbach — Korbach** [*] duplicate-photo — de-frankenberg-eder
 - **de-moormerland — Moormerland** [*] photo-missing-registry
 - **de-nienburg-weser — Nienburg/Weser** [*] photo-missing-registry
 - **de-nordhausen — Nordhausen** [*] photo-missing-registry
