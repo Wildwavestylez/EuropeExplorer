@@ -111,10 +111,12 @@ jobs:
           const registry = read('data/geography/registry.json')
           const spatial = read('data/geography/spatial/manifest.json')
           const sourceIndex = read('data/geography/spatial/source-index/manifest.json')
+          const regionalHubIds = new Set((read('data/geography/regions.json').regions || []).filter(region => region.record_status === 'active' && ['source_implemented', 'published'].includes(region.publication_status)).map(region => region.id))
           const eligible = registry.destinations.filter(destination =>
             destination.record_status === 'active'
             && ['source_implemented', 'published'].includes(destination.publication_status)
             && destination.type !== 'region'
+            && !regionalHubIds.has(destination.id)
             && destination.discovery_scope !== 'local_cluster'
           )
 
