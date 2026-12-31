@@ -1,6 +1,6 @@
 {
   "mode": "dry-run",
-  "batch": "Germany scoring slice offset 30 size 30 retry QID regex fix",
+  "batch": "Germany scoring slice offset 30 size 30 retry thumbnail path fix",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
   "previousDryRunWorkflowRun": 52965459688,
@@ -10,5 +10,5 @@
   "scriptRevision": "872d66fae1e9fed47743c397a90a9e8fc33b2042",
   "batchOffset": 30,
   "batchSize": 30,
-  "runNote": "dry-run after QID regex fix 837f802"
+  "runNote": "dry-run after thumbnail path fix 052c1a"
 }
