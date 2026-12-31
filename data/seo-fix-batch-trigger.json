@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Slovakia remaining 7 photo-missing targets",
   "countryCode": "SK",
   "batchSize": 7,
   "batchOffset": 0,
   "expectedMissing": 37,
   "expectedDuplicatePhotos": 2,
-  "applyAfterReview": false,
+  "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Dry-run only against the latest refreshed audit after Italy batch. Review the exact seven remaining Slovak targets. Preserve all prior manual rejections; apply only exact destination matches with explicit creator, allowed Wikimedia license and minimum 1200x700 dimensions after manual review. Do not touch Kufstein/Korbach duplicate-photo findings.",
+  "runNote": "Manual review of dry-run #53052170415: approve five exact, named Wikimedia destination photos with allowed licenses and explicit authors: Stará Ľubovňa (Miro Svorc, CC BY-SA 3.0, castle/monument); Stropkov (Ing.Mgr.Jozef Kotulič, CC BY-SA 4.0, SNP square in Stropkov); Svidník (Szodorai Imre [Hun], CC BY 3.0, image explicitly labelled Svidník); Bojnice (Noemi Alzayadi, CC BY-SA 4.0, Bojnice Castle); Prievidza (Doronenko, CC BY-SA 4.0, St Bartholomew church in Prievidza). Leave Myjava unchanged because Commons file lacks a distinct creator name (Mestomyjava.jpg only) despite uploader; leave Partizánske unchanged because the only candidate depicts a cemetery, not a representative destination view. Apply only the five approved photos; do not touch duplicate-photo findings.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -37,7 +37,9 @@
     "de-witten",
     "de-wittmund",
     "de-witzenhausen",
-    "de-elmshorn"
+    "de-elmshorn",
+    "sk-myjava",
+    "sk-partizanske"
   ],
   "targetSnapshot": [
     {
@@ -69,5 +71,5 @@
       "type": "photo-missing-registry"
     }
   ],
-  "previousDryRunWorkflowRun": null
+  "previousDryRunWorkflowRun": 53052170415
 }
