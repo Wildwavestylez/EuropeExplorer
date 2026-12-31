@@ -5,7 +5,7 @@ const SLUG='/places/germany/remscheid'
 const DESTINATION_ID='de-remscheid'
 const CENTER={lat:'51.179',lon:'7.189',zoom:'15'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Remscheid_-_Theodor-Heuss-Platz_-_Rathaus_+_Allee-Center_01_ies.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Remscheid_-_Theodor-Heuss-Platz_-_Rathaus_+_Allee-Center_01_ies.jpg',author:'Frank Vincentz',license:'GFDL (self-made)',licenseUrl:'https://www.gnu.org/copyleft/fdl.html'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/9/95/Remscheid.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Remscheid.jpg",author:"Johannes1024",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

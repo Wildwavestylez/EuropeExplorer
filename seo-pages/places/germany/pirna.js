@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/pirna', DESTINATION_ID='de-pirna'
 const CENTER={lat:'50.9625',lon:'13.9408',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Pirna_Marktplatz.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/Category:Pirna',author:'Wikimedia Commons contributors',license:'Verify file license before publication',licenseUrl:'https://commons.wikimedia.org/wiki/Category:Pirna'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/7/7b/Human_rights_memorial_Castle-Fortress_Sonnenstein_117956973.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Human_rights_memorial_Castle-Fortress_Sonnenstein_117956973.jpg",author:"Kalispera Dell",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"}
 const REGION_PATH='/places/germany/sachsen', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

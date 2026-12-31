@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/papenburg', DESTINATION_ID='de-papenburg'
 const CENTER={lat:'53.0785',lon:'7.3943',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Brigg_Friederike_und_Rathaus_Papenburg.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Brigg_Friederike_und_Rathaus_Papenburg.jpg',author:'Kalleson',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const IMAGE="https://upload.wikimedia.org/wikipedia/commons/3/3e/Papenburg%2C_Germany_-_panoramio_%285%29.jpg"
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/3/3e/Papenburg%2C_Germany_-_panoramio_%285%29.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Papenburg,_Germany_-_panoramio_(5).jpg",author:"Foto Fitti",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

@@ -5,7 +5,7 @@ const SLUG='/places/germany/seevetal'
 const DESTINATION_ID='de-seevetal'
 const CENTER={lat:'53.3847',lon:'9.9803',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Burg_Hittfeld.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Burg_Hittfeld.jpg',author:'Gemeinde Seevetal',license:'Free use (municipality source)',licenseUrl:'https://commons.wikimedia.org/wiki/File:Burg_Hittfeld.jpg'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/0/08/St_Mauritius_Kirche_Hittfeld.JPG",filePage:"https://commons.wikimedia.org/wiki/File:St_Mauritius_Kirche_Hittfeld.JPG",author:"Schizoschaf",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/niedersachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

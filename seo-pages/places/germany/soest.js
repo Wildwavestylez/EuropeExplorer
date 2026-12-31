@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-const SITE='https://europe-explorer.org', SLUG='/places/germany/soest', ID='de-soest', CENTER={lat:'51.5717',lon:'8.1070',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl'], PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Kirche_St._Patrokli_Soest_20220612_0224.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Kirche_St._Patrokli_Soest_20220612_0224.jpg',author:'Tilman2007',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
+const SITE='https://europe-explorer.org', SLUG='/places/germany/soest', ID='de-soest', CENTER={lat:'51.5717',lon:'8.1070',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl']; const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/3/34/Soest_Rathaus_21.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Soest_Rathaus_21.jpg",author:"Jan-Herm Janßen",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}, REGION='/places/germany/nordrhein-westfalen', COUNTRY='/places/germany';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
 const T={

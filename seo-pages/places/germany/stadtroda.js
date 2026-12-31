@@ -5,7 +5,7 @@ const SLUG='/places/germany/stadtroda'
 const DESTINATION_ID='de-stadtroda'
 const CENTER={lat:'50.8572',lon:'11.7276',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Stadtroda.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Stadtroda.jpg',author:'ArtMechanic',license:'GFDL 1.2 or later',licenseUrl:'https://www.gnu.org/copyleft/fdl.html'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/f/fe/StadtrodaGeraer.JPG",filePage:"https://commons.wikimedia.org/wiki/File:StadtrodaGeraer.JPG",author:"Jwaller",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const REGION_PATH='/places/germany/thueringen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

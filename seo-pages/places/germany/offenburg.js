@@ -5,7 +5,7 @@ const SLUG='/places/germany/offenburg'
 const DESTINATION_ID='de-offenburg'
 const CENTER={lat:'48.4694',lon:'7.9430',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Offenburg_-_Innenstadt_-_Rathaus_und_Ursulas%C3%A4ule.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Offenburg_-_Innenstadt_-_Rathaus_und_Ursulas%C3%A4ule.jpg","author":"Wladyslaw Sojka","license":"Free Art License (FAL)","licenseUrl":"https://artlibre.org/licence/lal/en/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/1/11/Offenburg_Luftaufnahme_06.07.2014.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Offenburg_Luftaufnahme_06.07.2014.jpg",author:"Pascal-Oliver Horn",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

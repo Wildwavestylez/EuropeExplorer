@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/uelzen', DESTINATION_ID='de-uelzen'
 const CENTER={lat:'52.96572',lon:'10.56111',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Klosterkirche_Uelzen.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Klosterkirche_Uelzen.jpg',author:'',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/7/7b/Uelzen_-_Hundertwasserbahnhof_08_ies.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Uelzen_-_Hundertwasserbahnhof_08_ies.jpg",author:"Frank Vincentz",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
