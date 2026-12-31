@@ -6,7 +6,7 @@ import {stay22HotelCtaHtml,affiliateDisclosureHtml,partnerScriptsAllowed} from "
 
 // Normalize legacy landing-page colors to the Czech reference palette centrally.
 function normalizeLandingPalette(html){
- const palette={ '#101d2a':'#101c2b','#101d2b':'#101c2b','#101c2a':'#101c2b','#132333':'#142334','#132334':'#142334','#182a39':'#172b3e','#182a3a':'#172b3e','#e8c69f':'#f2a65a','#e8c69e':'#f2a65a','#e3ad72':'#f2a65a','#d8b080':'#f2a65a','#d4b080':'#f2a65a','#d4a875':'#f2a65a','#d4a66f':'#f2a65a','#d2a36f':'#f2a65a','#e8c69f':'#f2a65a','#f0c99e':'#f2a65a','#f0c69a':'#f2a65a','#e9c79d':'#f2a65a','#e4bd8e':'#f2a65a','#e2b783':'#f2a65a','#e0b27b':'#f2a65a' };
+ const palette={ '#101d2a':'#101c2b','#101d2b':'#101c2b','#101c2a':'#101c2b','#132333':'#142334','#132334':'#142334','#182a39':'#172b3e','#182a3a':'#172b3e','#e8c69f':'#f2a65a','#e8c69e':'#f2a65a','#e3ad72':'#f2a65a','#d8b080':'#f2a65a','#d4b080':'#f2a65a','#d4a875':'#f2a65a','#d4a66f':'#f2a65a','#d2a36f':'#f2a65a','#e8c69f':'#f2a65a','#f0c99e':'#f2a65a','#f0c69a':'#f2a65a','#e9c79d':'#f2a65a','#e4bd8e':'#f2a65a','#e2b783':'#f2a65a','#e0b27b':'#f2a65a','#e8efea':'#172b3e','#f6f4ef':'#101c2b','#edf3f2':'#172b3e','#f4f1e8':'#101c2b','#f2f5f0':'#172b3e' };
  return html.replace(/<style>([\s\S]*?)<\/style>/gi,(_,css)=>'<style>'+css.replace(/#[0-9a-f]{6}\b/gi,color=>palette[color.toLowerCase()]||color)+'</style>');
 }
 function repairBreadcrumbJsonLd(html){
@@ -60,6 +60,27 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
 }
+function stripLegacyPlaceCardGrids(html){
+ const pattern=/<(div|section|article)\b[^>]*class=["'][^"']*\b(?:fact-grid|fact-card|attraction-grid|place-card|poi-card|landmark-card|sight-card|tourist-card)\b[^"']*["'][^>]*>/i;
+ return html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,main=>{
+  let match;
+  while((match=pattern.exec(main))){
+   const tag=match[1].toLowerCase(),start=match.index,openEnd=start+match[0].length;
+   const tokens=new RegExp("<"+tag+"\\\\b[^>]*>|</"+tag+">","gi");tokens.lastIndex=start;
+   let depth=0,end=-1,token;
+   while((token=tokens.exec(main))){
+    if(token[0].startsWith("</"))depth--;
+    else if(!/\\/\\s*>$/.test(token[0]))depth++;
+    if(depth===0){end=tokens.lastIndex;break;}
+   }
+   if(end<0)break;
+   main=main.slice(0,start)+main.slice(end);
+   pattern.lastIndex=0;
+  }
+  return main;
+ });
+}
+
 function stripDestinationCharacterizingPlaces(html){
  // This experimental PSČ-layer feature is deferred. Remove its complete section only;
  // do not replace it with generic text or another list. Nearest 8 and breadcrumbs are independent.
@@ -142,7 +163,7 @@ export async function onRequest(context){
  const regionalHub=(regionRegistry.regions||[]).find(item=>item.route===route&&item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status));
  const page=destination||regionalHub;
  if(!page||!page.supported_languages?.includes(lang))return response;
- let html=enforceDisclosureAndLanguagePlacement(blockUnconsentedPartnerScripts(stripDestinationCharacterizingPlaces(stripInactiveDestinationLinks(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page)))),lang,page);if(!html.includes("</main>"))return htmlResponse(html,response);
+ let html=stripLegacyPlaceCardGrids(enforceDisclosureAndLanguagePlacement(blockUnconsentedPartnerScripts(stripDestinationCharacterizingPlaces(stripInactiveDestinationLinks(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page)))),lang,page);if(!html.includes("</main>"))return htmlResponse(html,response);
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
