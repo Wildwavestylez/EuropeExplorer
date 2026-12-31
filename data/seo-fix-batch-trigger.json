@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
-  "batch": "Germany reviewed dry-run #59 offset 0 size 10; apply 8 validated photos, retain 2 uncertain",
+  "mode": "dry-run",
+  "batch": "Germany second-pass reviewed dry-run offset 10 size 15 after template audit and successful validation/deploy",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
-  "previousDryRunWorkflowRun": 52975216061,
+  "previousDryRunWorkflowRun": 52960490905,
   "completedApplyWorkflowRun": null,
   "completedApplyCommit": null,
-  "applyAfterReview": true,
-  "scriptRevision": "7b589ff586b9e31197c1ec23e2cf735bec6974b1",
-  "batchOffset": 0,
-  "batchSize": 10,
-  "runNote": "Apply only 8 photo-bearing items from successful reviewed dry-run #52975216061 (offset 0 size 10): Markgräfliches Opernhaus Bayreuth duplicate-photo, Passau Dom St. Stephan duplicate-photo, Alfeld (Leine), Bad Bentheim, Bad Harzburg, Bad Liebenstein, Bad Pyrmont, Bad Zwischenahn. Leave KZ-Gedenkstätte Dachau (best-candidate-margin-too-small) and Bad Belzig (license-not-allowed:FAL) untouched. Regenerate photo index/build/audit and verify production CI+deploy."
+  "applyAfterReview": false,
+  "scriptRevision": "3bd2a09265542ba552cd19416e851abc72b01b22",
+  "batchOffset": 10,
+  "batchSize": 15,
+  "runNote": "Run a dry-run only for Germany SEO photo targets offset 10 size 15; inspect artifact candidate scores, Commons license/author/size and uncertainty; do not apply without reviewing report."
 }
