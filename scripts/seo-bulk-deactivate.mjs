@@ -161,7 +161,7 @@ function candidateTokens(value) {
   return n.split("-").filter(t=>t.length>=4);
 }
 function diagnosticFor(item, records) {
-  const tokens=diagnosticTokens.find(([label])=>normalize(item.value).includes(normalize(label)))?.[1]||candidateTokens(candidateCore(item.value));
+  const tokens=diagnosticTokens.find(([label])=>normalize(item.candidate).includes(normalize(label)))?.[1]||candidateTokens(candidateCore(item.candidate));
   const hasToken=(value)=>tokens.some(t=>normalize(value).replace(/\s+/g,"-").includes(normalize(t)));
   const registryHits=records.filter(r=>[r.id,r.name,r.route,r.source_file,...Object.values(r.localized_names||{}),...(r.aliases||[])].some(hasToken))
     .filter(r=>!item.country_filter||r.country_code===item.country_filter)
