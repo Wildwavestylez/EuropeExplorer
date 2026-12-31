@@ -82,36 +82,30 @@ function blockUnconsentedPartnerScripts(html){
 
 
 function enforceDisclosureAndLanguagePlacement(html,lang,destination){
- // Remove disclosure markup and disclosure copy from editorial/main content regardless
- // of wrapper class or whether it came from a legacy source renderer.
  const disclosureText=/(?:affiliate disclosure|affiliate links? (?:may|might)|we earn commission|we may earn a commission|werbehinweis|affiliat(?:e|en)?[- ](?:hinweis|links?)|divulgation d’affiliation|enlaces de afiliados|link di affiliazione|partner links?)/i;
- html=html.replace(/<main\\b[^>]*>[\\s\\S]*?<\\/main>/i,main=>{
-  main=main.replace(/<(div|p|section|aside|small|span)[^>]*>([\\s\\S]*?)<\\/\\1>/gi,(block,tag,inner)=>disclosureText.test(inner.replace(/<[^>]*>/g,' '))?'':block);
-  main=main.replace(/<(?:div|p|section|aside|small)[^>]*class=["'][^"']*(?:affiliate|disclosure|partner[-_ ]?notice)[^"']*["'][^>]*>[\\s\\S]*?<\\/(?:div|p|section|aside|small)>/gi,'');
-  // Strip any remaining bare disclosure paragraph/text block from main.
-  main=main.replace(/<p\\b[^>]*>[\\s\\S]*?(?:affiliate disclosure|affiliate links? (?:may|might)|we earn commission|we may earn a commission|werbehinweis|divulgation d’affiliation|enlaces de afiliados|link di affiliazione)[\\s\\S]*?<\\/p>/gi,'');
-  // Legacy language selectors in main are removed; the canonical selector lives in header.
-  main=main.replace(/<(?:nav|p|div|section)[^>]*class=["'][^"']*(?:\\blangs\\b|language-links|language-switcher|lang-selector|locale-selector)[^"']*["'][^>]*>[\\s\\S]*?<\\/(?:nav|p|div|section)>/gi,'');
-  main=main.replace(/<nav\\b[^>]*(?:aria-label=["'][^"']*(?:language|locale)[^"']*["']|class=["'][^"']*(?:language|locale)[^"']*["'])[^>]*>[\\s\\S]*?<\\/nav>/gi,'');
+ // Scrub all disclosure copy from main irrespective of wrapper/class.
+ html=html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,main=>{
+  main=main.replace(/<(div|p|section|aside|small|span)[^>]*>([\s\S]*?)<\/\1>/gi,(block,tag,inner)=>disclosureText.test(inner.replace(/<[^>]*>/g,' '))?'':block);
+  main=main.replace(/<(?:div|p|section|aside|small)[^>]*class=["'][^"']*(?:affiliate|disclosure|partner[-_ ]?notice)[^"']*["'][^>]*>[\s\S]*?<\/(?:div|p|section|aside|small)>/gi,'');
+  main=main.replace(/<p\b[^>]*>[\s\S]*?(?:affiliate disclosure|affiliate links? (?:may|might)|we earn commission|we may earn a commission|werbehinweis|divulgation d’affiliation|enlaces de afiliados|link di affiliazione)[\s\S]*?<\/p>/gi,'');
+  // Remove language-link blocks from main, regardless of legacy class or wrapper.
+  main=main.replace(/<(?:nav|p|div|section|aside)[^>]*(?:class=["'][^"']*(?:\blangs\b|language-links|language-switcher|lang-selector|locale-selector)[^"']*["']|aria-label=["'][^"']*(?:language|locale)[^"']*["'])[^>]*>[\s\S]*?<\/(?:nav|p|div|section|aside)>/gi,'');
+  main=main.replace(/<p\b[^>]*>\s*(?:<a\b[^>]*>\s*(?:CS|DE|EN|ES|FR|IT|NL)\s*<\/a>\s*[·|, ]*){2,}<\/p>/gi,'');
   return main;
  });
- // Ensure disclosure is in footer only. If a source footer contains one, preserve it;
- // otherwise append the approved localized disclosure.
+ // Disclosure is allowed only in footer; preserve a source footer disclosure or add approved localized copy.
  const disclosure=affiliateDisclosureHtml(lang);
  if(disclosure){
-  const footer=html.match(/<footer\\b[^>]*>[\\s\\S]*?<\\/footer>/i);
-  if(footer){
-   if(!disclosureText.test(footer[0]))html=html.replace(footer[0],footer[0].replace(/<\\/footer>/i,disclosure+'<\\/footer>'));
-  }else{
-   html=html.replace(/<main\\b[^>]*>[\\s\\S]*?<\\/main>/i,main=>main.replace(/<\\/main>/i,disclosure+'<\\/main>'));
-  }
+  const footer=html.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/i);
+  if(footer){if(!disclosureText.test(footer[0]))html=html.replace(footer[0],footer[0].replace(/<\/footer>/i,disclosure+'</footer>'));}
+  else html=html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,main=>main.replace(/<\/main>/i,disclosure+'</main>'));
  }
- // Normalize legacy language switchers into the header; header selector is allowed.
- const header=html.match(/<header\\b[^>]*>[\\s\\S]*?<\\/header>/i);
- if(header&&!/(?:language-switcher|lang-selector|locale-selector|class=["'][^"']*langs)/i.test(header[0])){
+ // Add one canonical language selector to header when a header exists and lacks one.
+ const header=html.match(/<header\b[^>]*>[\s\S]*?<\/header>/i);
+ if(header&&!/(?:language-switcher|lang-selector|locale-selector|class=["'][^"']*\blangs)/i.test(header[0])){
   const route=destination?.route||'';
   const selector='<nav class="ee-language-switcher" aria-label="Languages">'+['cs','de','en','es','fr','it','nl'].map(locale=>'<a href="/'+locale+route+'" lang="'+locale+'">'+locale.toUpperCase()+'</a>').join(' · ')+'</nav>';
-  html=html.replace(header[0],header[0].replace(/<\\/header>/i,selector+'<\\/header>'));
+  html=html.replace(header[0],header[0].replace(/<\/header>/i,selector+'</header>'));
  }
  return html;
 }
