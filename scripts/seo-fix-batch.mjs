@@ -27,7 +27,31 @@ async function api(url){
 }
 function targetsFromAudit(audit){let section=null;const out=[];for(const line of audit.split(/\r?\n/)){const h=line.match(/^### DE\/(.*)$/);if(h){section=h[1];continue;}if(/^### /.test(line)){section=null;continue;}const m=line.match(/^\- \*\*(de-[^ ]+) — ([^*]+)\*\* \[\*\] (photo-missing-registry|duplicate-photo)(?: — (de-[^\s]+))?/);if(section!==null&&m)out.push({id:m[1],name:m[2].trim(),type:m[3],duplicateOf:m[4]||null,area:section});}return out.filter(t=>t.type==='duplicate-photo'||t.area==='—'||t.area==='de-dachau');}
 function distanceMeters(lat1,lon1,lat2,lon2){const R=6371000,toRad=x=>x*Math.PI/180,a=toRad(lat2-lat1),b=toRad(lon2-lon1),h=Math.sin(a/2)**2+Math.cos(toRad(lat1))*Math.cos(toRad(lat2))*Math.sin(b/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
-function nameMatch(title,d){const t=norm(title),names=[d.name,...(d.aliases||[]),...Object.values(d.localized_names||{})].map(norm).filter(x=>x.length>3);return names.some(n=>t.includes(n));}
+function placeNames(d){return [d.name,...(d.aliases||[]),...Object.values(d.localized_names||{}),d.name+' '+(d.area||''),d.name+' '+(d.region||''),d.name+' '+(d.state||''),d.name+' Germany',d.name+' Deutschland'].map(norm).filter(x=>x.length>2);}
+function nameMatch(title,d){const t=norm(title),names=placeNames(d);return names.some(n=>t.includes(n)||t.split(' ').some(w=>w===n));}
+function scoreCandidate(title,info,d,source,extra={}){
+ const ext=info.extmetadata||{},text=norm([title,clean(ext.ObjectName?.value),clean(ext.ImageDescription?.value),clean(ext.Categories?.value),clean(ext.Source?.value)].join(' ')),names=placeNames(d);
+ let score=0,matched=[];for(const n of names){if(text.includes(n)){score+=n.split(' ').length>1?45:24;matched.push(n);}}
+ let distance=extra.distanceMeters??Infinity;const gpsLat=Number(ext.GPSLatitude?.value),gpsLon=Number(ext.GPSLongitude?.value);
+ if(Number.isFinite(gpsLat)&&Number.isFinite(gpsLon)&&d.coordinates){distance=distanceMeters(Number(d.coordinates.lat),Number(d.coordinates.lon),gpsLat,gpsLon);}
+ if(distance<=2000)score+=35;else if(distance<=10000)score+=20;else if(distance<=25000)score+=8;else if(Number.isFinite(distance))score-=25;
+ const w=Number(info.width||0),h=Number(info.height||0);if(w>=2400&&h>=1500)score+=18;else if(w>=1600&&h>=1000)score+=12;else if(w>=minWidth&&h>=minHeight)score+=5;
+ const titleNorm=norm(title),desc=norm(clean(ext.ImageDescription?.value));
+ if(/interior|innen|inside|interieur|innenraum/.test(titleNorm+' '+desc))score-=22;
+ if(blocked.test(title))score-=100;
+ if(/church|castle|town hall|city hall|landmark|historic|town|village|panorama|view|aerial|street|platz|markt|bahnhof|bruecke|bridge|museum|building|gebaeude/.test(text))score+=10;
+ if(licenseInfo(ext).ok)score+=8;
+ return {score,distanceMeters:Number.isFinite(distance)?Math.round(distance):null,matchedNames:matched,dimensions:{width:w,height:h},source};
+}
+function chooseBest(candidates,d,source){
+ const scored=candidates.map(x=>({...x,rank:scoreCandidate(x.title,x.info,d,source,x.extra||{})})).sort((a,b)=>b.rank.score-a.rank.score);
+ if(!scored.length)return {uncertain:'no-candidates'};
+ const first=scored[0],second=scored[1],margin=second?first.rank.score-second.rank.score:Infinity;
+ if(first.rank.score<55)return {uncertain:'best-candidate-below-score-threshold',candidates:scored.slice(0,5).map(x=>({title:x.title,score:x.rank.score,distanceMeters:x.rank.distanceMeters}))};
+ if(second&&margin<15)return {uncertain:'best-candidate-margin-too-small',candidates:scored.slice(0,5).map(x=>({title:x.title,score:x.rank.score,distanceMeters:x.rank.distanceMeters}))};
+ const result=validateInfo(first.title,first.info,d,source,false);if(result.photo)return {...result,rank:first.rank,alternatives:scored.slice(1,3).map(x=>({title:x.title,score:x.rank.score}))};
+ return result;
+}
 function licenseInfo(ext){const label=clean(ext.LicenseShortName?.value||ext.License?.value||'').replace(/\s+/g,' ').trim(),url=clean(ext.LicenseUrl?.value||'');const labelOK=allowed.test(label)||/public domain/i.test(label);const urlOK=/creativecommons\.org\/(publicdomain\/zero\/1\.0|licenses\/(by|by-sa)\/(3\.0|4\.0)|publicdomain\/mark\/1\.0)/i.test(url);return {label,url,ok:labelOK&&urlOK};}
 function validateInfo(title,info,d,source,requireFileNameMatch=true){const ext=info.extmetadata||{},lic=licenseInfo(ext),author=clean(ext.Artist?.value||ext.ImageDescription?.value||ext.Source?.value||'')||clean(title.replace(/^File:/,'')),w=Number(info.width||0),h=Number(info.height||0),src=info.thumburl||info.url;const issues=[];if(requireFileNameMatch&&!nameMatch(title,d))issues.push('file-title-does-not-contain-place-name');if(blocked.test(title))issues.push('map-logo-icon-plan-or-schematic-filter');if(!lic.ok)issues.push('license-not-allowed:'+lic.label);if(w<minWidth||h<minHeight)issues.push('dimensions-under-minimum:'+w+'x'+h);if(!src||!src.startsWith('https://upload.wikimedia.org/'))issues.push('noncanonical-image-url');return issues.length?{issues}:{photo:{src,filePage:'https://commons.wikimedia.org/wiki/'+title.replace(/ /g,'_'),author,license:lic.label,licenseUrl:lic.url},source,title,dimensions:{width:w,height:h}};}
 async function commonsInfo(title,d,source,requireFileNameMatch=true){const u='https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&titles='+encodeURIComponent(title)+'&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600';const x=await api(u),p=x.query?.pages?.[0],ii=p?.imageinfo?.[0];return ii?validateInfo(p.title,ii,d,source,requireFileNameMatch):{issues:['commons-imageinfo-not-found']};}
