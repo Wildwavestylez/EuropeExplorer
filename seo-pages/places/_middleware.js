@@ -70,7 +70,7 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
   it:{CZ:"Cechia",IT:"Italia",DE:"Germania",AT:"Austria",HR:"Croazia",SI:"Slovenia",SK:"Slovacchia",CH:"Svizzera",LI:"Liechtenstein",FR:"Francia",NL:"Paesi Bassi",BE:"Belgio",ES:"Spagna",PT:"Portogallo",GB:"Regno Unito",VA:"Città del Vaticano",SM:"San Marino",MT:"Malta"},
   nl:{CZ:"Tsjechië",IT:"Italië",DE:"Duitsland",AT:"Oostenrijk",HR:"Kroatië",SI:"Slovenië",SK:"Slowakije",CH:"Zwitserland",LI:"Liechtenstein",FR:"Frankrijk",NL:"Nederland",BE:"België",ES:"Spanje",PT:"Portugal",GB:"Verenigd Koninkrijk",VA:"Vaticaanstad",SM:"San Marino",MT:"Malta"}
  };
- const countryRoutes={CZ:"czechia",IT:"italy",DE:"germany",AT:"austria",HR:"croatia",SI:"slovenia",SK:"slovakia",CH:"switzerland",LI:"liechtenstein",SM:"san-marino"};
+ const countryRoutes={CZ:"czechia",IT:"italy",DE:"germany",AT:"austria",HR:"croatia",SI:"slovenia",SK:"slovakia",CH:"switzerland",SM:"san-marino"};
  const code=String(destination.country_code||destination.id?.split("-")[0]||"").toUpperCase();
  const countryName=countryLabels[lang]?.[code]||destination.country_name||destination.country_code||"";
  const countryRoute=countryRoutes[code];
