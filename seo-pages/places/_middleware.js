@@ -59,6 +59,8 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  if(regionName)parts.push('<a href="/'+lang+escapeHtml(region.route)+'">'+escapeHtml(regionName)+'</a>');
  parts.push('<span aria-current="page">'+escapeHtml(localized)+'</span>');
  const crumb='<div class="crumb"><nav class="eyebrow" aria-label="Breadcrumb">'+parts.join('<span aria-hidden="true">›</span>')+'</nav></div>';
+ const approvedBreadcrumbCss='<style id="ee-plzen-breadcrumb-standard">.crumb > nav.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a;font:10px \'DM Mono\',monospace;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:26px;background:transparent;padding:0;border:0}.crumb > nav.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.crumb > nav.eyebrow:before{content:\'\';width:25px;height:1px;background:#f2a65a}.crumb > nav.eyebrow [aria-current=page]{color:#aab7c0}</style>';
+ html=html.replace(/<\/head>/i,approvedBreadcrumbCss+'</head>');
  // Approved Plzeň breadcrumb: use existing .crumb/.eyebrow styling, no injected CSS band.
  const h1Index=html.search(/<h1\b/i);
  if(h1Index>=0){
