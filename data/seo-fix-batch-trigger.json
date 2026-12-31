@@ -10,5 +10,5 @@
   "scriptRevision": "872d66fae1e9fed47743c397a90a9e8fc33b2042",
   "batchOffset": 30,
   "batchSize": 30,
-  "runNote": "Retry apply report 52968346693 after minimal strict-validator fix: permit canonical trailing slash on CC license URL; preserve all other checks."
+  "runNote": "Retry reviewed Germany slice offset 30 size 30 after strict validator now accepts canonical HTTP or HTTPS Creative Commons license URLs; all remaining metadata checks retained."
 }
