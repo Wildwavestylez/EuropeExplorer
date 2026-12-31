@@ -1,19 +1,21 @@
 {
-  "mode": "apply",
-  "batch": "Italy photo slice offset 0: manual review rejects non-destination images for Giugliano and Imperia",
+  "mode": "dry-run",
+  "batch": "Italy photo repair – refreshed stable snapshot, safe targets only",
   "countryCode": "IT",
   "batchSize": 15,
-  "batchOffset": 30,
-  "expectedMissing": 25,
+  "batchOffset": 0,
+  "expectedMissing": 22,
   "expectedDuplicatePhotos": 0,
-  "previousDryRunWorkflowRun": 53027488914,
-  "applyAfterReview": true,
+  "previousDryRunWorkflowRun": 0,
+  "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Apply fresh Italy offset 30 dry-run #53027488914 against current audit count 25 and stable baseline snapshot 35. Apply only Tarquinia, Chieti and Lanciano (3 verified); leave Fara in Sabina and Campania unchanged.",
+  "runNote": "Fresh audit-derived snapshot. Excludes manually rejected/uncertain destination IDs: it-sarre, it-pordenone, it-forli, it-fara-in-sabina, it-campania. First dry-run slice offset 0, size 15. No apply until manual review.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
-    "it-forli"
+    "it-forli",
+    "it-fara-in-sabina",
+    "it-campania"
   ],
   "targetSnapshot": [
     {
@@ -73,14 +75,6 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-sarre",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-trentino-alto-adige",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "it-friuli-venezia-giulia",
       "type": "photo-missing-registry"
     },
@@ -89,71 +83,7 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-pordenone",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-sacile",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-gorizia",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-adria",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-cento",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-cesena",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-ferrara",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-forli",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-imola",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-riccione",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "it-toscana",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-aprilia",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-fara-in-sabina",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-tarquinia",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-chieti",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-lanciano",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-campania",
       "type": "photo-missing-registry"
     }
   ]
