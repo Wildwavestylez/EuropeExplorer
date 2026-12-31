@@ -1,0 +1,66 @@
+{
+  "id": "hr-ston",
+  "name": "Ston",
+  "country_code": "HR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/croatia/ston",
+  "source_file": "seo-pages/places/croatia/ston.js",
+  "coordinates": {
+    "lat": 42.8397,
+    "lon": 17.6964
+  },
+  "parent_id": "hr-south-dalmatia",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Ston",
+    "de": "Ston",
+    "en": "Ston",
+    "es": "Ston",
+    "fr": "Ston",
+    "it": "Ston",
+    "nl": "Ston"
+  },
+  "aliases": [
+    "Ston",
+    "Ston Croatia",
+    "Ston Pelješac",
+    "Ston walls",
+    "Mali Ston"
+  ],
+  "sources": [
+    "https://www.ston.hr/?u=ston/eng/st/43/43",
+    "https://www.ston.hr/?u=mali-ston-bay/en/st/463/231",
+    "https://whc.unesco.org/en/tentativelists/160",
+    "https://www.solanaston.hr/en/the-history"
+  ],
+  "official_sources": [
+    "https://www.ston.hr/?u=ston/eng/st/43/43",
+    "https://www.ston.hr/?u=mali-ston-bay/en/st/463/231",
+    "https://www.solanaston.hr/en/the-history"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ston%2C_Croatia.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Ston,_Croatia",
+    "author": "Wikimedia Commons contributors",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "created_at": "2026-12-31",
+  "updated_at": "2026-12-31",
+  "version": 1,
+  "editorial_notes": "Ston historical centre map point 42.8397,17.6964 zoom 16. Dubrovnik Republic acquired Ston/Pelješac in 1333; walls and planned towns protected isthmus and profitable salt pans, UNESCO tentative list describes historic planning complex; surviving wall system about 5.5 km; salt production remains traditional; Mali Ston Bay renowned European flat oyster/mussel farming. Hero image source should be replaced/verified exact Commons file attribution if the category placeholder does not resolve."
+}
