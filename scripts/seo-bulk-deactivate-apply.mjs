@@ -65,7 +65,10 @@ function preparePrerender(){
  const after={};for(const file of fs.readdirSync(relationDir).filter(x=>/^[a-z0-9-]+\\.json$/.test(x)))after[file]=fs.readFileSync(path.join(relationDir,file),"utf8");
  const changedRelations=new Set([...new Set([...Object.keys(before),...Object.keys(after)])].filter(file=>before[file]!==after[file]).map(file=>file.slice(0,-5)));
  const activeIds=new Set(targets.map(x=>x.id));
- const renderIds=[...changedRelations].filter(id=>activeIds.has(id)).sort();
+ const renderIdSet=new Set([...changedRelations].filter(id=>activeIds.has(id)));
+ // Repair absent public prerender baselines by rendering those active destinations too.
+ for(const destination of targets){for(const lang of LOCALES){const relative=path.join(lang,destination.route.slice(1),"index.html");if(!fs.existsSync(path.join(ROOT,"public",relative)))renderIdSet.add(destination.id);}}
+ const renderIds=[...renderIdSet].sort();
  const sharedSignature=crypto.createHash("sha256").update([
   fs.readFileSync(path.join(ROOT,"scripts/geography/generate-static-seo.mjs"),"utf8"),
   fs.readFileSync(path.join(ROOT,"scripts/geography/static-seo-targets.mjs"),"utf8"),
