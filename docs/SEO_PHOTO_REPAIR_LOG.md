@@ -28,3 +28,14 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - Second pass: 31 → 0 across Cento, Cesena, Ferrara, Forlì and Toscana. Each of the five pages received distinct lead and editorial story text in all seven locales (35 localized lead/story pairs).
 - Final SEO audit: 0 Italian `duplicate-intro` findings; 22 Italian `photo-missing-registry` findings remain for later photo review.
 - No design, template styling or Plzeň visual-standard changes were made.
+
+
+## Germany batch 0 — reviewed dry-run #53042739456
+
+- Stable audit snapshot: 45 German photo-missing targets; first 15 reviewed.
+- Dry-run candidates: 12 found, 3 uncertain.
+- Approved for apply after manual metadata/content review: Frankfurt Altstadt (Maksym Kozlenko, CC BY-SA 4.0), Bergen (Bermicourt, CC BY-SA 3.0), Bielefeld (INDALOMANIA, CC BY-SA 3.0), Bitterfeld-Wolfen (Bitterfeld-Wolfen, CC BY 3.0), Bleicherode (Michael Sander, CC BY-SA 3.0), Bochum (Zergy79, CC BY-SA 3.0), Chemnitz (Kora27, CC BY-SA 3.0), Cloppenburg (Krzysztof Golik, CC BY-SA 4.0).
+- Rejected / left unchanged: KZ-Gedenkstätte Dachau (candidate score margin too small); Maintal (Attribution license not allowed); Bad Belzig (FAL license not allowed); Geestland (SVG is a location map, not a destination photograph); Alfeld (artist metadata falls back to filename); Celle (artist metadata falls back to filename); Garbsen (generic snow photograph, no defensible destination match).
+- No duplicate-photo finding was changed. Kufstein and Korbach remain untouched.
+- Decision report artifact: workflow run #53042739456, artifact #18360734758.
+- Status at review: decisions recorded; apply pending.
