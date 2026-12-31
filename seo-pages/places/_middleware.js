@@ -33,11 +33,11 @@ function repairBreadcrumbJsonLd(html){
 
 function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));}
 function applySEOIdentityAndBreadcrumbs(html,lang,destination){
- const h1=html.match(/<h1\\b[^>]*>([\\s\\S]*?)<\\/h1>/i);
- const title=html.match(/<title[^>]*>([\\s\\S]*?)<\\/title>/i);
+ const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+ const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
  const cleanH1=destination.localized_names?.[lang]||destination.name;
- if(h1){const opening=h1[0].match(/^<h1\\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
- if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
+ if(h1){const opening=h1[0].match(/^<h1\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
+ if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
  const localized=destination.localized_names?.[lang]||destination.name;
  const region=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
  const countryLabels={
@@ -60,15 +60,15 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  parts.push('<span aria-current="page">'+escapeHtml(localized)+'</span>');
  const crumb='<div class="crumb"><nav class="eyebrow" aria-label="Breadcrumb">'+parts.join('<span aria-hidden="true">›</span>')+'</nav></div>';
  // Approved Plzeň breadcrumb: use existing .crumb/.eyebrow styling, no injected CSS band.
- const h1Index=html.search(/<h1\\b/i);
+ const h1Index=html.search(/<h1\b/i);
  if(h1Index>=0){
   const before=html.slice(0,h1Index),after=html.slice(h1Index);
-  const cleaned=before.replace(/<nav\\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\\s\\S]*?<\\/nav>/gi,'')
-   .replace(/<(?:div|p|section)\\b[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\\s\\S]*?<\\/(?:div|p|section)>/gi,'')
-   .replace(/<(?:div|p)\\b[^>]*>\\s*(?:Europe|Europa|Evropa)\\s*›[^<]*<\\/(?:div|p)>/gi,'');
+  const cleaned=before.replace(/<nav\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\s\S]*?<\/nav>/gi,'')
+   .replace(/<(?:div|p|section)\b[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?<\/(?:div|p|section)>/gi,'')
+   .replace(/<(?:div|p)\b[^>]*>\s*(?:Europe|Europa|Evropa)\s*›[^<]*<\/(?:div|p)>/gi,'');
   html=cleaned+crumb+after;
- }else html=html.replace(/<main\\b[^>]*>/i,m=>m+crumb);
- html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
+ }else html=html.replace(/<main\b[^>]*>/i,m=>m+crumb);
+ html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
 }
 function stripLegacyPlaceCardGrids(html){
