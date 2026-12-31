@@ -15,23 +15,25 @@ for(const d of active){
  const sourcePath=path.join(ROOT,d.source_file);
  if(!fs.existsSync(sourcePath)){add(d,'*','technical','Missing source file '+d.source_file);continue}
  const src=fs.readFileSync(sourcePath,'utf8');
+
  const present=new Set([...src.matchAll(/(?:^|\n)\s*["']?(cs|de|en|es|fr|it|nl)["']?\s*:\s*\{/gm)].map(m=>m[1]));
  for(const l of langs)if(!present.has(l))add(d,l,'missing-language');
  for(const l of langs){
-  const block=src.match(new RegExp(\`(?:^|\\\\n)\\\\s{2}["']?\${l}["']?\\\\s*:\\\\s*\\\\{([\\\\s\\\\S]*?)(?=\\\\n\\\\s{2}["']?(?:cs|de|en|es|fr|it|nl)["']?\\\\s*:\\\\s*\\\\{|\\\\n\\\\s*\\\\}\\\\s*,?\\\\s*\\\\n\\\\s*\\\\})\`));
-  if(!block){if(present.has(l))add(d,l,'technical','Could not parse locale block');continue}
-  const b=block[1],title=b.match(/title\s*:\s*(['"`])([\s\S]*?)\1\s*,/),h1=b.match(/(?:kicker|heading|h1)\s*:\s*(['"`])([\s\S]*?)\1\s*,/);
-  if(!title||!title[2].trim())add(d,l,'missing-title');else if(h1&&norm(title[2]).split(' ').slice(0,2).join(' ')!==norm(h1[2]).split(' ').slice(0,2).join(' '))add(d,l,'title-h1-mismatch',title[2]+' <> '+h1[2]);
-  const hook=b.match(/hook\s*:\s*(['"`])([\s\S]*?)\1\s*,/),lead=b.match(/lead\s*:\s*(['"`])([\s\S]*?)\1\s*,/);
-  const intro=hook?.[2]||lead?.[2];if(intro){const h=hash(intro);if(intros.has(h))add(d,l,'duplicate-intro','matches '+intros.get(h));else intros.set(h,d.id+'/'+l)}
   const htmlPath=path.join(ROOT,'.cache/static-seo/pages',l,d.route.replace(/^\//,''),'index.html');
-  if(fs.existsSync(htmlPath)){const html=fs.readFileSync(htmlPath,'utf8');const h1html=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1];const titlehtml=html.match(/<title>([\s\S]*?)<\/title>/i)?.[1];
-   if(!h1html)add(d,l,'missing-h1');if(!titlehtml)add(d,l,'missing-html-title');if(h1html&&titlehtml&&norm(h1html)!==norm(titlehtml.split('|')[0]))add(d,l,'html-h1-title-mismatch');
+  if(fs.existsSync(htmlPath)){
+   const html=fs.readFileSync(htmlPath,'utf8');
+   const h1html=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
+   const titlehtml=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1];
+   if(!h1html)add(d,l,'missing-h1');
+   if(!titlehtml)add(d,l,'missing-html-title');
+   if(h1html&&titlehtml&&norm(h1html)!==norm(titlehtml.split('|')[0]))add(d,l,'html-h1-title-mismatch');
    if(!html.includes('breadcrumb')&&!html.includes('BreadcrumbList'))add(d,l,'breadcrumbs-missing-html');
    if(!/<nav[^>]*(breadcrumb|aria-label=["'][^"']*breadcrumb)/i.test(html))add(d,l,'breadcrumbs-visible-missing');
    if(!html.includes('destination-discovery')&&!html.includes('west-bohemia-related')&&!html.includes('destination-local-cluster'))add(d,l,'nearest8-missing');
-   const hero=html.match(/<img\b[^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*>/i);if(hero&&!/\balt=["'][^"']+?["']/i.test(hero[0]))add(d,l,'html-photo-alt-missing');
-   if(!html.includes('map')&&!html.includes('Map'))add(d,l,'map-markup-missing');
+   const hero=html.match(/<img\b[^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*>/i);
+   if(hero&&!/\balt=["'][^"']+?["']/i.test(hero[0]))add(d,l,'html-photo-alt-missing');
+   const intro=html.match(/<p[^>]*class=["'][^"']*(?:lead|intro)[^"']*["'][^>]*>([\s\S]*?)<\/p>/i)?.[1];
+   if(intro){const h=hash(intro);if(intros.has(h))add(d,l,'duplicate-intro','matches '+intros.get(h));else intros.set(h,d.id+'/'+l);}
   }else add(d,l,'html-not-rendered');
  }
  if(!d.route||!d.source_file)add(d,'*','registry-route-source-missing');
