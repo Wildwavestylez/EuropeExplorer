@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 100 |
+| photo-missing-registry | 93 |
 | duplicate-intro | 19 |
 | duplicate-photo | 2 |
 
@@ -36,7 +36,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-liguria | 1 |
 | IT/it-marche | 1 |
 | IT/it-molise | 1 |
-| IT/it-toscana | 9 |
+| IT/it-toscana | 2 |
 | IT/it-valle-daosta | 1 |
 | IT/— | 7 |
 | SI/Posavska | 2 |
@@ -191,14 +191,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 ### IT/it-toscana
 
 - **it-firenze — Firenze** [*] photo-missing-registry
-- **it-empoli — Empoli** [*] photo-missing-registry
-- **it-arezzo — Arezzo** [*] photo-missing-registry
 - **it-montevarchi — Montevarchi** [*] photo-missing-registry
-- **it-grosseto — Grosseto** [*] photo-missing-registry
-- **it-follonica — Follonica** [*] photo-missing-registry
-- **it-livorno — Livorno** [*] photo-missing-registry
-- **it-piombino — Piombino** [*] photo-missing-registry
-- **it-lucca — Lucca** [*] photo-missing-registry
 
 ### IT/it-valle-daosta
 
