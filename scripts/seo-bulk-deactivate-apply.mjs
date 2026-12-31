@@ -15,7 +15,7 @@ const CACHE_ROOT=path.join(ROOT,".cache/static-seo");
 const CACHE_PAGES=path.join(CACHE_ROOT,"pages");
 const CACHE_MANIFEST=path.join(CACHE_ROOT,"manifest.json");
 const readJson=file=>JSON.parse(fs.readFileSync(file,"utf8"));
-const stable=value=>JSON.stringify(value,null,2)+"\\n";
+const stable=value=>JSON.stringify(value,null,2)+"\n";
 function countFiles(dir,exclude=new Set([".git","node_modules",".cache","artifacts"])){
  let n=0;if(!fs.existsSync(dir))return 0;
  for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
@@ -26,8 +26,7 @@ function countFiles(dir,exclude=new Set([".git","node_modules",".cache","artifac
 function assertReport(report){
  const counts=report.counts, mapped=report.mapped||[], unresolved=report.unresolved||[];
  if(report.totals.unique!==605||report.totals.entries!==606)throw Error("Candidate count guard failed.");
- const mappedCount=Object.values(counts).filter((_,i)=>false).length;
- const count=(counts.exact||0)+(counts.alias||0)+(counts.slug||0)+(counts["source-title"]||0)+(counts["sequence-number"]||0)+(counts["country-prefix"]||0)+(counts["explicit-override"]||0);
+  const count=(counts.exact||0)+(counts.alias||0)+(counts.slug||0)+(counts["source-title"]||0)+(counts["sequence-number"]||0)+(counts["country-prefix"]||0)+(counts["explicit-override"]||0);
  if(count!==600||counts["no-page"]!==5||unresolved.length!==0)throw Error("Apply guard expected mapped 600, no-page 5, unresolved 0; got mapped "+count+", no-page "+counts["no-page"]+", unresolved "+unresolved.length);
  const ids=mapped.map(x=>x.id);
  if(ids.length!==600||new Set(ids).size!==600)throw Error("Mapped registry IDs must be exactly 600 and unique.");
@@ -35,7 +34,7 @@ function assertReport(report){
 }
 function loadReport(){
  if(!fs.existsSync(REPORT))throw Error("Dry-run report missing; run mapper first.");
- const text=fs.readFileSync(REPORT,"utf8").replace(/\\n$/,"");
+ const text=fs.readFileSync(REPORT,"utf8").trim();
  return JSON.parse(text);
 }
 function snapshotRelations(){
@@ -56,7 +55,7 @@ function apply(){
  const beforeFiles=countFiles(ROOT);
  if(changed.length){registry.registry_version+=1;fs.writeFileSync(REGISTRY_PATH,stable(registry));}
  const plan={commitHead:process.env.GITHUB_SHA||null,registryVersionBefore:registry.registry_version-(changed.length?1:0),registryVersionAfter:registry.registry_version,mappedCount:ids.length,uniqueMappedIds:ids.length,alreadyPaused:alreadyPaused.length,changedToPaused:changed.length,ids,sourceFilesPreserved:true,fileCountBeforeGenerators:beforeFiles};
- fs.writeFileSync(path.join(ROOT,"artifacts/seo-bulk-deactivate-apply-plan.json"),JSON.stringify(plan,null,2)+"\\n");
+ fs.writeFileSync(path.join(ROOT,"artifacts/seo-bulk-deactivate-apply-plan.json"),JSON.stringify(plan,null,2)+"\n");
  console.log("Apply registry PASS: "+ids.length+" mapped IDs; "+changed.length+" changed to paused; "+alreadyPaused.length+" already paused. Registry version "+plan.registryVersionBefore+" → "+plan.registryVersionAfter+". Page source files untouched.");
 }
 function preparePrerender(){
@@ -76,7 +75,7 @@ function preparePrerender(){
   fs.readFileSync(path.join(ROOT,"seo-pages/_lib/local-cluster-discovery.js"),"utf8"),
   fs.readFileSync(path.join(ROOT,"seo-pages/_lib/country-guide-renderer.js"),"utf8"),
   fs.readFileSync(path.join(ROOT,"data/geography/regions.json"),"utf8")
- ].join("\\n")).digest("hex");
+ ].join("\n")).digest("hex");
  const entries={};
  fs.mkdirSync(CACHE_PAGES,{recursive:true});
  for(const destination of targets){
@@ -92,10 +91,10 @@ function preparePrerender(){
    entries[destination.id+"|"+lang]={signature,path:path.relative(CACHE_ROOT,cacheFile)};
   }
  }
- fs.writeFileSync(CACHE_MANIFEST,JSON.stringify({schema_version:1,entries},null,2)+"\\n");
+ fs.writeFileSync(CACHE_MANIFEST,JSON.stringify({schema_version:1,entries},null,2)+"\n");
  if(!renderIds.length)throw Error("No changed active relation sources selected for incremental prerender; fail closed.");
- const output=process.env.GITHUB_OUTPUT;if(output)fs.appendFileSync(output,"ids="+renderIds.join(",")+"\\n");
- fs.writeFileSync(path.join(ROOT,"artifacts/seo-bulk-deactivate-prerender-targets.json"),JSON.stringify({changedRelationIds:[...changedRelations].sort(),renderIds,targets:renderIds.length},null,2)+"\\n");
+ const output=process.env.GITHUB_OUTPUT;if(output)fs.appendFileSync(output,"ids="+renderIds.join(",")+"\n");
+ fs.writeFileSync(path.join(ROOT,"artifacts/seo-bulk-deactivate-prerender-targets.json"),JSON.stringify({changedRelationIds:[...changedRelations].sort(),renderIds,targets:renderIds.length},null,2)+"\n");
  console.log("Incremental prerender cache prepared: "+targets.length+" target pages baseline; only "+renderIds.length+" changed active relation sources will be rendered.");
 }
 function verify(){
@@ -115,7 +114,7 @@ function verify(){
  for(const cell of sourceIndex.cells){const shard=readJson(path.join(ROOT,cell.file));for(const source of shard.sources||[])if(ids.includes(source.id))throw Error("Paused destination remains in source index: "+source.id);}
  const before=readJson(path.join(ROOT,"artifacts/seo-bulk-deactivate-apply-plan.json"));
  before.fileCountAfterGenerators=countFiles(ROOT);before.pausedExclusionChecks="PASS";
- fs.writeFileSync(path.join(ROOT,"artifacts/seo-bulk-deactivate-apply-plan.json"),JSON.stringify(before,null,2)+"\\n");
+ fs.writeFileSync(path.join(ROOT,"artifacts/seo-bulk-deactivate-apply-plan.json"),JSON.stringify(before,null,2)+"\n");
  console.log("Paused exclusion verification PASS: sitemap, map, spatial/source indexes, and global/local relation outputs contain none of the 600 IDs. Files before generators: "+before.fileCountBeforeGenerators+"; after: "+before.fileCountAfterGenerators+".");
 }
 const mode=process.argv[2];if(mode==="--apply")apply();else if(mode==="--prepare-prerender")preparePrerender();else if(mode==="--verify")verify();else throw Error("Usage: node scripts/seo-bulk-deactivate-apply.mjs --apply|--prepare-prerender|--verify");
