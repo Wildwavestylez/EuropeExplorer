@@ -79,3 +79,11 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - Apply commit: `9e75010405dc08e39dcce71382afc44980c5d704`. Two approved Commons license URLs initially used HTTP; both were normalized to HTTPS and the index synchronized in commit `60e69648516ffffd1475424166e081ef78d2d935`. The strict photo-index checker remained unchanged.
 - Final fresh audit #53048347460: photo-missing-registry 45 → 39; German photo-missing 23 → 17. The two duplicate-photo findings remain unchanged (including Korbach).
 - Validate #53048347441 completed SUCCESS. Cloudflare deployment for the latest audit refresh commit `93118404d327cdc0e4555e7d3c0c3d39159d2091` completed SUCCESS with both canonical aliases.
+
+## Germany batch 4 — final 15-target recheck (dry-run #53049539873)
+
+- Fresh audit snapshot: 17 German photo-missing findings; 1 German duplicate-photo finding. The bounded slice contained 15 targets.
+- Dry-run report: 15 targets, 0 safe candidates, 15 uncertain/rejected, 0 applied. Existing manual rejections and ambiguous candidates remained unchanged; no licence, author, subject-match or score-margin issue was overridden.
+- The 15 reviewed IDs were KZ-Gedenkstätte Dachau, Maintal, Geestland, Alfeld (Leine), Bad Belzig, Celle, Garbsen, Moormerland, Nienburg/Weser, Nordhausen, Remscheid, Storkow (Mark), Warendorf, Witten and Wittmund. The remaining two German findings, Witzenhausen and Elmshorn, were already rejected and recorded in batch 3.
+- Dry-run artifact: #18365550433. No apply was run because there were no safe candidates. German photo-missing count remains 17; global photo-missing remains 39; duplicate-photo findings remain 2.
+- Validate #53049539908 and SEO audit #53049539971 completed SUCCESS. Cloudflare deployment for `a8454ea2` completed SUCCESS with both canonical aliases.
