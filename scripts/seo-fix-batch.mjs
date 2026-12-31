@@ -17,7 +17,20 @@ async function commonsInfo(title,d,source,requireFileNameMatch=true){const u='ht
 async function pageImage(d,lang){for(const name of [d.name,...(d.aliases||[])]){const u='https://'+lang+'.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageimages&piprop=thumbnail&titles='+encodeURIComponent(name)+'&pithumbsize=1600';const x=await api(u),p=x.query?.pages?.[0];if(!p||p.missing||!p.thumbnail?.source)continue;const titleNorm=norm(p.title),accepted=[d.name,...(d.aliases||[]),...Object.values(d.localized_names||{})].map(norm);if(!accepted.includes(titleNorm))return {uncertain:'wikipedia-page-title-or-redirect-not-exact',pageTitle:p.title};const f=p.thumbnail.source.match(/\/commons\/thumb\/[^/]+\/[^/]+\/([^/]+)\//)?.[1]||p.thumbnail.source.match(/\/commons\/([^/]+)$/)?.[1];if(!f)continue;const file='File:'+decodeURIComponent(f).replace(/_/g,' '),r=await commonsInfo(file,d,'wikipedia-pageimage:'+lang);if(r.photo){r.pageTitle=p.title;return r;}}return null;}
 async function geoSearch(d){const c=d.coordinates||{};if(!Number.isFinite(Number(c.lat))||!Number.isFinite(Number(c.lon)))return {uncertain:'registry-coordinates-missing'};const u='https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&generator=geosearch&ggscoord='+encodeURIComponent(c.lat+'|'+c.lon)+'&ggsradius='+radius+'&ggsnamespace=6&ggslimit=50&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600';const x=await api(u),pages=Object.values(x.query?.pages||{}),matches=pages.filter(p=>nameMatch(p.title,d)),good=[];for(const p of matches){const r=p.imageinfo?.[0]?validateInfo(p.title,p.imageinfo[0],d,'commons-geosearch'):{issues:['missing-imageinfo']};if(r.photo)good.push({...r,distance:p.ggsdist||999999});}good.sort((a,b)=>a.distance-b.distance);if(good.length===1)return good[0];if(good.length>1)return {uncertain:'multiple-eligible-commons-files',candidateTitles:good.map(x=>x.title)};return {uncertain:'no-safe-name-match-within-2km',nearbyTitles:pages.slice(0,12).map(p=>p.title)};}
 function photoSpan(src){const m=/\bPHOTO\s*=\s*\{/.exec(src);if(!m)return null;let start=src.indexOf('{',m.index),depth=0,q=null,e=false,end=-1;for(let i=start;i<src.length;i++){const c=src[i];if(q){if(e)e=false;else if(c==='\\')e=true;else if(c===q)q=null;continue;}if(c==='"'||c==="'")q=c;else if(c==='{')depth++;else if(c==='}'&&--depth===0){end=i+1;break;}}return end>0?{start,end}:null;}
-function patchSource(src,photo){const span=photoSpan(src);if(!span)throw Error('no PHOTO object in source; cannot patch safely');return src.slice(0,span.start)+JSON.stringify(photo)+src.slice(span.end);}
+function patchSource(src,photo){
+ const value=JSON.stringify(photo),span=photoSpan(src);
+ if(span)src=src.slice(0,span.start)+value+src.slice(span.end);
+ else{
+  const commented=/\/\*\s*PHOTO[\s\S]*?\*\//.exec(src);
+  if(commented)src=src.replace(commented[0],'const PHOTO='+value+';');
+  else{const at=src.search(/\bconst\s+/);if(at<0)src='const PHOTO='+value+';\n'+src;else src=src.slice(0,at)+'const PHOTO='+value+';\n'+src.slice(at);}
+ }
+ src=src.replace(/\bconst\s+(IMAGE|photo)\s*=\s*(['"])[\s\S]*?\2/g,(whole,name)=>'const '+name+'='+JSON.stringify(photo.src));
+ const author=String(photo.author).replace(/&/g,'&amp;'),license=String(photo.license).replace(/&/g,'&amp;'),file=photo.filePage;
+ src=src.replace(/Bild: [^,]+, Wikimedia Commons, [^·]+ · <a href="[^"]+">Lizenz und Quelle<\/a>/g,'Bild: '+author+', Wikimedia Commons, '+license+' · <a href="'+file+'">Lizenz und Quelle</a>');
+ src=src.replace(/Foto: [^·]+ · Wikimedia Commons · <a href="[^"]+">[^<]+<\/a>/g,'Foto: '+author+' · Wikimedia Commons · <a href="'+file+'">'+license+'</a>');
+ return src;
+}
 async function main(){
  const audit=fs.readFileSync(AUDIT,'utf8'),registry=JSON.parse(fs.readFileSync(REG,'utf8')),index=JSON.parse(fs.readFileSync(INDEX,'utf8')),targets=targetsFromAudit(audit),missing=targets.filter(x=>x.type==='photo-missing-registry'),duplicates=targets.filter(x=>x.type==='duplicate-photo'),ids=new Set(targets.map(x=>x.id)),records=registry.destinations.filter(x=>ids.has(x.id));
  if(records.length!==targets.length)throw Error('Audit/registry target mismatch: '+targets.length+' vs '+records.length);
