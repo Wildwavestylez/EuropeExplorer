@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
-  "batch": "Germany missing-photo repair — batch 3; next 15 unreviewed stable audit targets",
+  "mode": "dry-run",
+  "batch": "Germany missing-photo repair — batch 4; final 15 unreviewed",
   "countryCode": "DE",
   "batchSize": 15,
   "batchOffset": 0,
-  "expectedMissing": 23,
+  "expectedMissing": 17,
   "expectedDuplicatePhotos": 1,
-  "applyAfterReview": true,
+  "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Retry apply of fresh reviewed dry-run #53047099232 after fixing a pre-existing PHOTO=null placeholder in Wittingen source to a single valid PHOTO object. Same six approved destinations and seven manual rejects; audit snapshot 23 DE missing / 1 duplicate unchanged. Do not weaken validation.",
+  "runNote": "Dry-run only against the latest refreshed audit. Germany has 17 photo-missing targets total; this first batch reviews 15, with the remaining two to be run as a separate final batch. Previously reviewed candidates stay excluded by reviewedRejectIds; duplicate-photo Korbach is not in this target list and must remain untouched. Approve only exact place matches with allowed Wikimedia license and explicit creator metadata.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -41,7 +41,35 @@
   ],
   "targetSnapshot": [
     {
-      "id": "de-neckarsulm",
+      "id": "de-kz-gedenkstaette-dachau",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-maintal",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-geestland",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-alfeld-leine",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-bad-belzig",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-celle",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-garbsen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-moormerland",
       "type": "photo-missing-registry"
     },
     {
@@ -53,10 +81,6 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-nordhorn",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "de-remscheid",
       "type": "photo-missing-registry"
     },
@@ -65,19 +89,7 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-varel",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "de-warendorf",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-westerstede",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-wildeshausen",
       "type": "photo-missing-registry"
     },
     {
@@ -85,21 +97,9 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-wittingen",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "de-wittmund",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-witzenhausen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-elmshorn",
       "type": "photo-missing-registry"
     }
   ],
-  "previousDryRunWorkflowRun": 53047099232
+  "previousDryRunWorkflowRun": null
 }
