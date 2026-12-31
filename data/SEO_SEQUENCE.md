@@ -2642,7 +2642,7 @@ První společně potvrzené destinace v pořadí výroby:
 2618. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem — HOTOVO
 2619. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány — HOTOVO
 2620. Primošten – dalmatské pobřežní letovisko na poloostrově s historickým jádrem, plážemi a vinicemi — HOTOVO
-2621. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy
+2621. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy — HOTOVO
 2622. Trogir – historické pobřežní město UNESCO u Splitu s marinami, plážemi a ostrovním zázemím
 2623. Omiš – dalmatské letovisko u ústí Cetiny s plážemi, kaňonem, raftingem a horskou krajinou
 2624. Brela – známé letovisko Makarské riviéry s oblázkovými plážemi, borovicemi a průzračným mořem
