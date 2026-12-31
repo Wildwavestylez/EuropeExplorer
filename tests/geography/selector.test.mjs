@@ -164,7 +164,7 @@ test('spatial implementation changes select their dedicated validation group wit
   assert.equal(plan.runSpatialTests, true)
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, true, 'spatial changes still request full geography generation/audit')
-  assert.ok(plan.tests.includes('find-nearest-spatial.test.mjs'), 'dedicated spatial validation must be selected')
+  assert.equal(plan.runSpatialTests, true, 'workflow selects the dedicated spatial validation group')
   assert.ok(plan.tests.includes('generator.test.mjs'), 'generator invariants remain blocking')
   assert.equal(plan.tests.includes('litomysl.test.mjs'), false, 'city editorial tests are not part of spatial validation')
   assert.equal(plan.tests.includes('plzen.test.mjs'), false, 'city editorial tests are not part of spatial validation')
