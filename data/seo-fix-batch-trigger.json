@@ -1,16 +1,160 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Italy photo slice offset 0: manual review rejects non-destination images for Giugliano and Imperia",
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 15,
   "expectedMissing": 35,
   "expectedDuplicatePhotos": 0,
-  "previousDryRunWorkflowRun": null,
+  "previousDryRunWorkflowRun": 53025981493,
   "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Fresh Italy slice offset 15 after completed SEO audit #53025734252 (35 photo findings). Reject it-sarre manually: candidate appears to be a falling-roof-slate warning image, not a destination photo. Apply only after successful dry-run and exact audit/offset match.",
+  "runNote": "Apply current Italy offset 15 dry-run #53025981493 against 35-item baseline snapshot. Manually reject Pordenone billboard and Forli collage; keep 3 uncertain candidates unchanged. Snapshot retained for exact original offset 30 continuation after this batch.",
   "reviewedRejectIds": [
-    "it-sarre"
+    "it-sarre",
+    "it-pordenone",
+    "it-forli"
+  ],
+  "targetSnapshot": [
+    {
+      "id": "it-giulianova",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-giugliano-in-campania",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-imperia",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-porto-sant-elpidio",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-venafro",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-firenze",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-empoli",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-arezzo",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-montevarchi",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-grosseto",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-follonica",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-livorno",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-piombino",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-lucca",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-sarre",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-trentino-alto-adige",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-friuli-venezia-giulia",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-codroipo",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-pordenone",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-sacile",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-gorizia",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-adria",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-cento",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-cesena",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-ferrara",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-forli",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-imola",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-riccione",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-toscana",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-aprilia",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-fara-in-sabina",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-tarquinia",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-chieti",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-lanciano",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "it-campania",
+      "type": "photo-missing-registry"
+    }
   ]
 }
