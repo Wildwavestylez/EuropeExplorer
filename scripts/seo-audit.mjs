@@ -15,12 +15,10 @@ for(const d of active){
  const sourcePath=path.join(ROOT,d.source_file);
  if(!fs.existsSync(sourcePath)){add(d,'*','technical','Missing source file '+d.source_file);continue}
  const src=fs.readFileSync(sourcePath,'utf8');
- const langBlock=src.match(/const\s+LANGS\s*=\s*\{([\s\S]*?)\n\s*\};/);
- const localeObject=langBlock?.[1]||'';
- const present=new Set([...localeObject.matchAll(/^\s*(?:['"])?(cs|de|en|es|fr|it|nl)(?:['"])?\s*:\s*\{/gm)].map(m=>m[1]));
+ const present=new Set([...src.matchAll(/(?:^|\n)\s*["']?(cs|de|en|es|fr|it|nl)["']?\s*:\s*\{/gm)].map(m=>m[1]));
  for(const l of langs)if(!present.has(l))add(d,l,'missing-language');
  for(const l of langs){
-  const block=src.match(new RegExp('(?:^|\\n)\\s{2}'+l+'\\s*:\\s*\\{([\\s\\S]*?)(?=\\n\\s{2}[a-z]{2}\\s*:\\s*\\{|\\n\\s*\\}\\s*,?\\s*\\n\\s*\\})'));
+  const block=src.match(new RegExp(\`(?:^|\\\\n)\\\\s{2}["']?\${l}["']?\\\\s*:\\\\s*\\\\{([\\\\s\\\\S]*?)(?=\\\\n\\\\s{2}["']?(?:cs|de|en|es|fr|it|nl)["']?\\\\s*:\\\\s*\\\\{|\\\\n\\\\s*\\\\}\\\\s*,?\\\\s*\\\\n\\\\s*\\\\})\`));
   if(!block){if(present.has(l))add(d,l,'technical','Could not parse locale block');continue}
   const b=block[1],title=b.match(/title\s*:\s*(['"`])([\s\S]*?)\1\s*,/),h1=b.match(/(?:kicker|heading|h1)\s*:\s*(['"`])([\s\S]*?)\1\s*,/);
   if(!title||!title[2].trim())add(d,l,'missing-title');else if(h1&&norm(title[2]).split(' ').slice(0,2).join(' ')!==norm(h1[2]).split(' ').slice(0,2).join(' '))add(d,l,'title-h1-mismatch',title[2]+' <> '+h1[2]);
@@ -32,13 +30,14 @@ for(const d of active){
    if(!html.includes('breadcrumb')&&!html.includes('BreadcrumbList'))add(d,l,'breadcrumbs-missing-html');
    if(!/<nav[^>]*(breadcrumb|aria-label=["'][^"']*breadcrumb)/i.test(html))add(d,l,'breadcrumbs-visible-missing');
    if(!html.includes('destination-discovery')&&!html.includes('west-bohemia-related')&&!html.includes('destination-local-cluster'))add(d,l,'nearest8-missing');
+   const hero=html.match(/<img\b[^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*>/i);if(hero&&!/\balt=["'][^"']+?["']/i.test(hero[0]))add(d,l,'html-photo-alt-missing');
    if(!html.includes('map')&&!html.includes('Map'))add(d,l,'map-markup-missing');
   }else add(d,l,'html-not-rendered');
  }
  if(!d.route||!d.source_file)add(d,'*','registry-route-source-missing');
  if(!d.supported_languages||langs.some(l=>!d.supported_languages.includes(l)))add(d,'*','registry-languages-incomplete');
  const photo=photos[d.id];if(!photo)add(d,'*','photo-missing-registry');
- else{if(!photo.src)add(d,'*','photo-url-missing');if(!photo.alt)add(d,'*','photo-alt-missing');if(photo.src){if(photoOwners.has(photo.src))add(d,'*','duplicate-photo',photoOwners.get(photo.src));else photoOwners.set(photo.src,d.id)}}
+ else{if(!photo.src)add(d,'*','photo-url-missing');if(photo.src){if(photoOwners.has(photo.src))add(d,'*','duplicate-photo',photoOwners.get(photo.src));else photoOwners.set(photo.src,d.id)}}
 }
 
 const regionalHubs=regions.filter(r=>r.record_status==='active'&&['source_implemented','published'].includes(r.publication_status)&&r.route&&r.source_file);

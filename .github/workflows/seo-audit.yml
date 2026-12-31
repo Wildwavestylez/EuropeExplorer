@@ -13,6 +13,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Install dependencies for shared SEO render
+        run: npm ci
+      - name: Regenerate static SEO cache through current template and middleware
+        run: node scripts/geography/generate-static-seo.mjs
       - name: Run active SEO page audit
         run: node scripts/seo-audit.mjs
       - name: Commit generated audit report to main
