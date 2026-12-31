@@ -49,18 +49,30 @@ if(fs.existsSync(mapManifestPath)){
  const mapManifest=JSON.parse(fs.readFileSync(mapManifestPath,'utf8'));
  for(const cell of mapManifest.cells||[]){const file=path.join(ROOT,'public/data/seo-map/cells',path.basename(cell.file||cell.id+'.json'));if(fs.existsSync(file)){const shard=JSON.parse(fs.readFileSync(file,'utf8'));for(const d of shard.destinations||[])mapIds.add(d.id);}}
 }
+const regionalById=new Map(regionalHubs.map(r=>[r.id,r]));
 for(const r of regionalHubs){
  const fake={id:r.id,name:r.name,country_code:(r.country_codes||[])[0]||'??',area:r.name};
  if(mapIds.has(r.id))add(fake,'*','regional-map-point','Regional hub must remain off the map');
  for(const rel of ['data/geography/relations/'+r.id+'.json','data/geography/local-relations/'+r.id+'.json'])if(fs.existsSync(path.join(ROOT,rel)))add(fake,'*','regional-nearest-shard','Regional hub must have no Nearest 8 shard: '+rel);
- const sourcePath=path.join(ROOT,r.source_file);
- if(fs.existsSync(sourcePath)){const regionSource=fs.readFileSync(sourcePath,'utf8');if(/destination-discovery|nearest-eight|nearest\\s*8/i.test(regionSource))add(fake,'*','regional-nearest8-source','Regional hub source contains Nearest 8 integration');}
+ for(const l of langs){const htmlPath=path.join(ROOT,'.cache/static-seo/pages',l,r.route.replace(/^\//,''),'index.html');if(fs.existsSync(htmlPath)){const html=fs.readFileSync(htmlPath,'utf8');if(html.includes('id="destination-discovery"')||html.includes('destination-discovery-card'))add(fake,l,'regional-nearest8-html','Regional hub HTML must not render Nearest 8');}}
 }
+let regionalIncomingRefs=0;
+for(const directory of ['data/geography/relations','data/geography/local-relations']){
+ const full=path.join(ROOT,directory);if(!fs.existsSync(full))continue;
+ for(const filename of fs.readdirSync(full).filter(name=>name.endsWith('.json'))){
+  const sourceId=filename.slice(0,-5),shard=JSON.parse(fs.readFileSync(path.join(full,filename),'utf8'));
+  for(const [locale,relations] of Object.entries(shard.locales||{}))for(const relation of relations||[])if(regionalById.has(relation.id)){
+   regionalIncomingRefs++;const r=regionalById.get(relation.id);add({id:r.id,name:r.name,country_code:(r.country_codes||[])[0]||'??',area:r.name},locale,'regional-nearest-reference',sourceId+' -> '+relation.id+' ('+directory+')');
+  }
+ }
+}
+
 
 const counts={};for(const f of findings)counts[f.type]=(counts[f.type]||0)+1;
 const byCountry={};for(const f of findings){const k=f.country+'/'+f.area;(byCountry[k]??={});byCountry[k][f.type]=(byCountry[k][f.type]||0)+1}
 const groups={};for(const f of findings){const k=f.country+'/'+f.area;(groups[k]??=[]).push(f)}
-const report=['# SEO audit Europe Explorer','',`Generated: ${new Date().toISOString()} | Registry active published/source_implemented pages: ${active.length} | Expected locale pages: ${active.length*langs.length}`,'','## Findings by type','', '| Type | Count |','|---|---:|',...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`| ${k} | ${v} |`),'','## Findings by country / area','', '| Country / area | Findings |','|---|---:|',...Object.entries(groups).sort().map(([k,v])=>`| ${k} | ${v.length} |`),'','## Page-level findings',''];
+const regionalMapCount=[...mapIds].filter(id=>regionalById.has(id)).length;const regionalOwnShardCount=regionalHubs.filter(r=>fs.existsSync(path.join(ROOT,'data/geography/relations',r.id+'.json'))||fs.existsSync(path.join(ROOT,'data/geography/local-relations',r.id+'.json'))).length;
+const report=['# SEO audit Europe Explorer','','## Regional hub isolation','',`Active regional hubs checked: ${regionalHubs.length} | Map points found: ${regionalMapCount} | Own Nearest 8 shards found: ${regionalOwnShardCount} | Incoming Nearest 8 references found: ${regionalIncomingRefs}`,'','`Generated: ${new Date().toISOString()} | Registry active published/source_implemented pages: ${active.length} | Expected locale pages: ${active.length*langs.length}`,'','## Findings by type','', '| Type | Count |','|---|---:|',...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`| ${k} | ${v} |`),'','## Findings by country / area','', '| Country / area | Findings |','|---|---:|',...Object.entries(groups).sort().map(([k,v])=>`| ${k} | ${v.length} |`),'','## Page-level findings',''];
 for(const [k,items] of Object.entries(groups).sort())report.push('### '+k,'',...items.map(f=>`- **${f.id} — ${f.name}** [${f.lang}] ${f.type}${f.detail?' — '+f.detail:''}`),'');
 report.push('## Audit limitations','','This static audit parses source locale objects and the checked-in static SEO cache. It flags photo URL presence and reuse, but does not perform live HTTP image checks or subjective image-content relevance classification. Visible breadcrumb markup is heuristically detected; page source/template confirmation remains a separate review. Sitemap route parity is compared by CI sitemap checker, not by this report.','');
 fs.writeFileSync(path.join(ROOT,'docs/SEO_AUDIT.md'),report.join('\n'));
