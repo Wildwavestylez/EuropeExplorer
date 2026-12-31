@@ -1,3 +1,6 @@
+import fs from "node:fs";
+import path from "node:path";
+import {fileURLToPath} from "node:url";
 import {findNearestFromSpatialShards} from "./find-nearest-spatial.mjs";
 import {findPotentiallyAffectedSources} from "./build-source-index.mjs";
 import {
@@ -8,6 +11,8 @@ import {
 } from "./spatial-shards.mjs";
 import {validateRegistry} from "./validate-registry.mjs";
 
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
+const readJson = file => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
 const regionalHubIds = new Set(readJson("data/geography/regions.json").regions.filter(r => r.record_status === "active" && ["source_implemented", "published"].includes(r.publication_status)).map(r => r.id));
 const eligible = destination =>
   destination.record_status === "active"
