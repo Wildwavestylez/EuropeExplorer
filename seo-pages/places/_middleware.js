@@ -151,13 +151,13 @@ export async function onRequest(context){
  if(destination&&!hasLocalCluster){const areaSection=localClusterDiscoveryHtml(lang,destination.id);if(areaSection)localSections.push(areaSection);}
  if(localSections.length){
   const globalSectionIndex=html.search(/<section\b[^>]*\bid="destination-discovery"/);
-  if(globalSectionIndex>=0)html=html.slice(0,globalSectionIndex)+dormantHotelCta+dormantDisclosure+localSections.join("")+html.slice(globalSectionIndex);
-  else sections.push(dormantHotelCta,dormantDisclosure,...localSections);
+  if(globalSectionIndex>=0)html=html.slice(0,globalSectionIndex)+dormantHotelCta+localSections.join("")+html.slice(globalSectionIndex);
+  else sections.push(dormantHotelCta,...localSections);
  }
  if(destination&&!hasGlobal&&destination.discovery_scope!=="local_cluster"){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
  // Local-cluster pages must never inherit an SSR/global Nearest Eight section.
  if(destination&&destination.discovery_scope==="local_cluster")html=html.replace(/<section\b[^>]*\bid="destination-discovery"[^>]*>([\s\S]*?)<\/section>/g,(section,inner)=>inner.includes('class="destination-discovery-card"')?'':section);
- if(dormantDisclosure&&!html.includes("affiliate-disclosure")){if(/<footer\b[^>]*>/i.test(html))html=html.replace(/<footer\b[^>]*>/i,match=>match+dormantDisclosure);else html=html.replace(/<\/main>/i,dormantDisclosure+"</main>");}
+ if(dormantDisclosure){html=html.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/i,footer=>footer.includes("affiliate-disclosure")?footer:footer.replace(/<\/footer>/i,dormantDisclosure+"</footer>"));if(!/<footer\b[^>]*>[\s\S]*?affiliate-disclosure[\s\S]*?<\/footer>/i.test(html))html=html.replace(/<\/main>/i,dormantDisclosure+"</main>");}
  if(!sections.length)return htmlResponse(html,response);
  html=html.replace("</main>",sections.join("")+"</main>");return htmlResponse(html,response);
 }
