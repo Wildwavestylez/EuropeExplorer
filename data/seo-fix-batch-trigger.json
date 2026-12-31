@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
-  "batch": "Germany scored slice offset 30 size 30 apply reviewed Wikimedia candidates",
+  "mode": "dry-run",
+  "batch": "Germany scored slice offset 0 size 30 dry-run to recover/review slice #27 candidates",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
-  "previousDryRunWorkflowRun": 52968346693,
+  "previousDryRunWorkflowRun": null,
   "completedApplyWorkflowRun": null,
   "completedApplyCommit": null,
-  "applyAfterReview": true,
+  "applyAfterReview": false,
   "scriptRevision": "872d66fae1e9fed47743c397a90a9e8fc33b2042",
-  "batchOffset": 30,
+  "batchOffset": 0,
   "batchSize": 30,
-  "runNote": "Retry reviewed Germany slice offset 30 size 30 after strict validator now accepts canonical HTTP or HTTPS Creative Commons license URLs; all remaining metadata checks retained."
+  "runNote": "Fresh dry-run for Germany slice offset 0 size 30; inspect safe Wikimedia candidates before apply."
 }
