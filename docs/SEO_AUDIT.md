@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 39 |
+| photo-missing-registry | 37 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -27,9 +27,9 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-liguria | 1 |
 | IT/it-marche | 1 |
 | IT/it-molise | 1 |
-| IT/it-toscana | 2 |
+| IT/it-toscana | 1 |
 | IT/it-valle-daosta | 1 |
-| IT/— | 7 |
+| IT/— | 6 |
 | SK/Prešovský kraj | 3 |
 | SK/Trenčianský kraj | 4 |
 
@@ -92,7 +92,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 ### IT/it-toscana
 
 - **it-firenze — Firenze** [*] photo-missing-registry
-- **it-montevarchi — Montevarchi** [*] photo-missing-registry
 
 ### IT/it-valle-daosta
 
@@ -104,7 +103,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-codroipo — Codroipo** [*] photo-missing-registry
 - **it-pordenone — Pordenone** [*] photo-missing-registry
 - **it-forli — Forlì** [*] photo-missing-registry
-- **it-toscana — Toscana** [*] photo-missing-registry
 - **it-fara-in-sabina — Fara in Sabina** [*] photo-missing-registry
 - **it-campania — Campania** [*] photo-missing-registry
 
