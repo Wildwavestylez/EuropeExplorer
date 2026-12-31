@@ -1,9 +1,9 @@
 {
-  "mode": "dry-run",
-  "batch": "Germany photo repair slice #27 retry after audit regex fix",
+  "mode": "apply",
+  "batch": "Germany photo slice #27 apply reviewed safe candidates",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
-  "previousDryRunWorkflowRun": 52960490905,
+  "previousDryRunWorkflowRun": 52965459688,
   "completedApplyWorkflowRun": 52958025096,
   "completedApplyCommit": "2d41bb441",
   "applyAfterReview": true,
