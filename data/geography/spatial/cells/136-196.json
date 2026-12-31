@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-cakovec",
+      "name": "Čakovec",
+      "route": "/places/croatia/cakovec",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.389,
+        "lon": 16.432
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Čakovec",
+        "de": "Čakovec",
+        "en": "Čakovec",
+        "es": "Čakovec",
+        "fr": "Čakovec",
+        "it": "Čakovec",
+        "nl": "Čakovec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-ivanec",
       "name": "Ivanec",
       "route": "/places/croatia/ivanec",

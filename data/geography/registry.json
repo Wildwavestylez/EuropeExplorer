@@ -1,5 +1,5 @@
 {
-  "registry_version": 1922,
+  "registry_version": 1923,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -101952,6 +101952,57 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
       },
       "editorial_notes": "Seven-language city landing page for Metković on the Neretva River in southern Dalmatia. Coordinates 43.0540,17.6480, zoom 16; global discovery scope. Known for the Neretva delta, riverfront, Narona archaeological museum in nearby Vid, traditional Neretva boat (lađa), birdwatching and wetlands, and local mandarin-growing landscape. Hero image Neretva_metkovic1.jpg by MaGa, CC BY-SA 3.0. Parent hr-central-dalmatia."
+    },
+    {
+      "id": "hr-cakovec",
+      "name": "Čakovec",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/cakovec",
+      "source_file": "seo-pages/places/croatia/cakovec.js",
+      "coordinates": {
+        "lat": 46.389,
+        "lon": 16.432
+      },
+      "parent_id": "hr-central-croatia-slavonia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Čakovec",
+        "de": "Čakovec",
+        "en": "Čakovec",
+        "es": "Čakovec",
+        "fr": "Čakovec",
+        "it": "Čakovec",
+        "nl": "Čakovec"
+      },
+      "aliases": [
+        "Čakovec",
+        "Csáktornya",
+        "Cakovec",
+        "Čakovec, Međimurje",
+        "Čakovec, Croatia"
+      ],
+      "sources": [
+        "https://visitmedimurje.com/en/visit/cakovec/",
+        "https://visitimota.croatia.hr/en-gb/special-projects/eden/cakovec-town-of-the-zrinski-family",
+        "https://tzm.hr/storage/2022/08/Muzejski-vodic-ENG.pdf",
+        "https://commons.wikimedia.org/wiki/File:Stari_grad_Zrinskih,_Čakovec_(2021).JPG"
+      ],
+      "editorial_notes": "Samostatná městská SEO destinace: Čakovec, správní a kulturní centrum Međimurje v severním Chorvatsku. Historické Staré město (Zrinski Old Town) je podle Visit Međimurje tradičně datováno do druhé poloviny 13. století a jeho pojmenování se spojuje s Dimitrijem Čakem; komplex byl postupně rozšiřován a opevňován. Rod Zrinských zde sídlil od roku 1546 do 1670 a zanechal výraznou stopu v dějinách i kulturní identitě města. Dnes komplex hostí Muzeum Međimurje Čakovec s archeologickými, historickými a etnografickými sbírkami a galerií; hradní park je Perivoj Zrinskih. K místní tradici patří Zrinska garda a folklorní legenda o drakovi Pozojovi pod Starým městem. Reprezentativní mapový bod: historický hradní komplex, 46.3890,16.4320, zoom 16. Hero fotografie: Stari grad Zrinskih, Čakovec (2021).JPG, Silverije, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Visit Međimurje, Croatia.hr tourist portal, Međimurje Museum guide, Wikimedia Commons."
     }
   ],
   "version": 1751
