@@ -119,7 +119,8 @@ const explicitOverrides = new Map([
   ["Vigľašský zámok", "sk-viglassky-zamok"],
   ["Kláštor Bzovík", "sk-klastor-bzovik"],
   ["Drevený kostol v Hervartove", "sk-dreveny-kostol-hervartov"],
-  ["Dřevěný chrám sv. Mikuláše v Ruskej Bystrej", "sk-dreveny-chram-ruska-bystra"],\n  ["SEO:542", "cz-schwarzenbersky-plavebni-kanal"],
+  ["Dřevěný chrám sv. Mikuláše v Ruskej Bystrej", "sk-dreveny-chram-ruska-bystra"]
+  ["SEO:542", "cz-schwarzenbersky-plavebni-kanal"],
   ["Semmeringská železnice", "at-semmeringbahn-unesco"],
   ["SEO:589", "at-mirabell"],
   ["SEO:616", "at-krimmler-wasserfaelle"],
