@@ -4,14 +4,14 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T15:54:35.136Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T15:57:08.653Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
 | breadcrumbs-missing-html | 924 |
-| photo-missing-registry | 175 |
+| photo-missing-registry | 166 |
 | duplicate-intro | 88 |
 | breadcrumbs-visible-missing | 55 |
 | upper-breadcrumb-count | 55 |
@@ -32,7 +32,7 @@ Generated: 2026-12-31T15:54:35.136Z | Registry active published/source_implement
 | DE/de-hessen | 22 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 7 |
-| DE/— | 504 |
+| DE/— | 495 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -395,9 +395,6 @@ Generated: 2026-12-31T15:54:35.136Z | Registry active published/source_implement
 - **de-kerpen — Kerpen** [*] photo-missing-registry
 - **de-korbach — Korbach** [*] duplicate-photo — de-frankenberg-eder
 - **de-krefeld — Krefeld** [*] photo-missing-registry
-- **de-kreuztal — Kreuztal** [*] photo-missing-registry
-- **de-leer — Leer** [*] photo-missing-registry
-- **de-lippstadt — Lippstadt** [*] photo-missing-registry
 - **de-ludwigslust — Ludwigslust** [cs] breadcrumbs-missing-html
 - **de-ludwigslust — Ludwigslust** [de] breadcrumbs-missing-html
 - **de-ludwigslust — Ludwigslust** [en] breadcrumbs-missing-html
@@ -406,8 +403,6 @@ Generated: 2026-12-31T15:54:35.136Z | Registry active published/source_implement
 - **de-ludwigslust — Ludwigslust** [it] breadcrumbs-missing-html
 - **de-ludwigslust — Ludwigslust** [nl] breadcrumbs-missing-html
 - **de-luebbenau-spreewald — Lübbenau/Spreewald** [*] photo-missing-registry
-- **de-luenen — Lünen** [*] photo-missing-registry
-- **de-magdeburg — Magdeburg** [*] photo-missing-registry
 - **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [cs] breadcrumbs-missing-html
 - **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [de] breadcrumbs-missing-html
 - **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [en] breadcrumbs-missing-html
@@ -415,7 +410,6 @@ Generated: 2026-12-31T15:54:35.136Z | Registry active published/source_implement
 - **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [fr] breadcrumbs-missing-html
 - **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [it] breadcrumbs-missing-html
 - **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [nl] breadcrumbs-missing-html
-- **de-meiningen — Meiningen** [*] photo-missing-registry
 - **de-meissen — Meißen** [cs] breadcrumbs-missing-html
 - **de-meissen — Meißen** [de] breadcrumbs-missing-html
 - **de-meissen — Meißen** [en] breadcrumbs-missing-html
@@ -423,8 +417,6 @@ Generated: 2026-12-31T15:54:35.136Z | Registry active published/source_implement
 - **de-meissen — Meißen** [fr] breadcrumbs-missing-html
 - **de-meissen — Meißen** [it] breadcrumbs-missing-html
 - **de-meissen — Meißen** [nl] breadcrumbs-missing-html
-- **de-meissen — Meißen** [*] photo-missing-registry
-- **de-meppen — Meppen** [*] photo-missing-registry
 - **de-merseburg — Merseburg** [cs] breadcrumbs-missing-html
 - **de-merseburg — Merseburg** [de] breadcrumbs-missing-html
 - **de-merseburg — Merseburg** [en] breadcrumbs-missing-html
@@ -472,7 +464,6 @@ Generated: 2026-12-31T15:54:35.136Z | Registry active published/source_implement
 - **de-nienburg-weser — Nienburg/Weser** [*] photo-missing-registry
 - **de-nordhausen — Nordhausen** [*] photo-missing-registry
 - **de-nordhorn — Nordhorn** [*] photo-missing-registry
-- **de-ochsenfurt — Ochsenfurt** [*] photo-missing-registry
 - **de-offenburg — Offenburg** [*] photo-missing-registry
 - **de-olpe — Olpe** [*] photo-missing-registry
 - **de-paderborn — Paderborn** [cs] breadcrumbs-missing-html
