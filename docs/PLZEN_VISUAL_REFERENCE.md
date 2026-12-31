@@ -325,3 +325,6 @@ Do not claim hotel search, Stay22 integration, affiliate tracking, or commission
 - Pages without a source-level breadcrumb receive the shared middleware breadcrumb at the top. Do not remove or suppress the standard lower breadcrumb trail added by middleware.
 - Avoid duplicate upper rows such as a sentence-case localized trail followed by a second uppercase country/region/destination trail. This is a shared rendering rule for all active destination and regional pages and all seven locales, not a per-page patch.
 - Validation should include rendered examples from several countries and locales and assert exactly one breadcrumb navigation before the H1/hero content, while confirming the lower breadcrumb still exists.
+
+
+Implementation note (2026-12-31): shared middleware recognizes source breadcrumb classes `eyebrow`, `breadcrumb`, and `crumb`, plus localized `aria-label="Breadcrumb"`, so it reuses the page's upper trail and only appends the lower trail.
