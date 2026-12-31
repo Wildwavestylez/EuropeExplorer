@@ -6,6 +6,7 @@ const registry=JSON.parse(fs.readFileSync(path.join(ROOT,'data/geography/registr
 const regions=JSON.parse(fs.readFileSync(path.join(ROOT,'data/geography/regions.json'),'utf8')).regions||[];
 const photos=JSON.parse(fs.readFileSync(path.join(ROOT,'data/geography/destination-photos.json'),'utf8')).photos||{};
 const active=registry.destinations.filter(d=>d.record_status==='active'&&['source_implemented','published'].includes(d.publication_status)&&d.source_file&&d.route);
+const activeRegionalHubIds=new Set(regions.filter(r=>r.record_status==='active'&&['source_implemented','published'].includes(r.publication_status)).map(r=>r.id));
 const findings=[];
 const add=(d,lang,type,detail='')=>findings.push({id:d.id,name:d.name,country:d.country_code||'??',area:d.area||regions.find(r=>r.destination_ids?.includes(d.id))?.name||d.parent_id||'—',lang,type,detail});
 const norm=s=>String(s||'').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/<[^>]*>/g,' ').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -29,7 +30,7 @@ for(const d of active){
    if(h1html&&titlehtml&&norm(h1html)!==norm(titlehtml.split('|')[0]))add(d,l,'html-h1-title-mismatch');
    if(!html.includes('breadcrumb')&&!html.includes('BreadcrumbList'))add(d,l,'breadcrumbs-missing-html');
    if(!/<nav[^>]*(breadcrumb|aria-label=["'][^"']*breadcrumb)/i.test(html))add(d,l,'breadcrumbs-visible-missing');
-   if(!html.includes('destination-discovery')&&!html.includes('west-bohemia-related')&&!html.includes('destination-local-cluster'))add(d,l,'nearest8-missing');
+   if(!activeRegionalHubIds.has(d.id)&&!html.includes('destination-discovery')&&!html.includes('west-bohemia-related')&&!html.includes('destination-local-cluster'))add(d,l,'nearest8-missing');
    const hero=html.match(/<img\b[^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*>/i);
    if(hero&&!/\balt=["'][^"']+?["']/i.test(hero[0]))add(d,l,'html-photo-alt-missing');
    const intro=html.match(/<p[^>]*class=["'][^"']*(?:lead|intro)[^"']*["'][^>]*>([\s\S]*?)<\/p>/i)?.[1];
