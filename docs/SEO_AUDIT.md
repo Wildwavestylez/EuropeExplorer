@@ -11,7 +11,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | Type | Count |
 |---|---:|
 | photo-missing-registry | 93 |
-| duplicate-intro | 19 |
+| duplicate-intro | 14 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -19,7 +19,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | Country / area | Findings |
 |---|---:|
 | AT/— | 1 |
-| CH/— | 5 |
 | CZ/cz-prague | 2 |
 | DE/de-dachau | 1 |
 | DE/de-frankfurt-am-main | 1 |
@@ -55,14 +54,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 ### AT/—
 
 - **at-kufstein — Kufstein** [*] duplicate-photo — at-kitzbuehel
-
-### CH/—
-
-- **ch-kanton-ticino — Kanton Ticino** [cs] duplicate-intro — matches ch-kanton-thurgau/cs
-- **ch-kanton-ticino — Kanton Ticino** [es] duplicate-intro — matches ch-kanton-thurgau/es
-- **ch-kanton-ticino — Kanton Ticino** [fr] duplicate-intro — matches ch-kanton-thurgau/fr
-- **ch-kanton-ticino — Kanton Ticino** [it] duplicate-intro — matches ch-kanton-thurgau/it
-- **ch-kanton-ticino — Kanton Ticino** [nl] duplicate-intro — matches ch-kanton-thurgau/nl
 
 ### CZ/cz-prague
 
