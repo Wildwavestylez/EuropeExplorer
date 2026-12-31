@@ -15,7 +15,7 @@ concurrency:
 jobs:
   photo-repair:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,7 +35,7 @@ jobs:
         with:
           name: seo-fix-batch-germany-dry-run
           path: artifacts
-          run-id: 52955306779
+          run-id: 52960000363
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Discover and verify Germany photo candidates
         run: node scripts/seo-fix-batch.mjs ${{ steps.mode.outputs.mode == 'apply' && '--apply-report' || '--dry-run' }}
