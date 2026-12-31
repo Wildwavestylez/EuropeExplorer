@@ -16,7 +16,7 @@ for(const d of active){
  if(!fs.existsSync(sourcePath)){add(d,'*','technical','Missing source file '+d.source_file);continue}
  const src=fs.readFileSync(sourcePath,'utf8');
 
- const present=new Set(langs.filter(l=>src.includes(l+': {')||src.includes(l+':{')||src.includes('"'+l+'": {')||src.includes('"'+l+'":{')||src.includes("'"+l+"': {")||src.includes("'"+l+"':{")));
+ const present=new Set(langs.filter(l=>[l+': {',l+':{',l+': [',l+':[','"'+l+'": {','"'+l+'":{','"'+l+'": [','"'+l+'":[',"'"+l+"': {","'"+l+"':{","'"+l+"': [","'"+l+"':["].some(key=>src.includes(key))));
  for(const l of langs)if(!present.has(l))add(d,l,'missing-language');
  for(const l of langs){
   const htmlPath=path.join(ROOT,'.cache/static-seo/pages',l,d.route.replace(/^\//,''),'index.html');
