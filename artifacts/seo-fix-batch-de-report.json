@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T16:02:21.839Z",
+  "generatedAt": "2026-12-31T19:05:46.827Z",
   "mode": "apply",
-  "scope": "Germany photo audit in bounded 30-target slices; current audit-derived target scope",
+  "scope": "Italy photo audit in bounded 15-target slices; current audit-derived target scope",
   "criteria": {
     "wikiPageimagePriority": [
       "de",
@@ -31,429 +31,450 @@
     ]
   },
   "auditCounts": {
-    "missing": 15,
+    "missing": 56,
     "duplicatePhoto": 0,
-    "expectedMissing": 87,
-    "expectedDuplicate": 3,
-    "mismatch": true
+    "mismatch": false
   },
   "batch": {
-    "offset": 40,
+    "offset": 0,
     "size": 15,
-    "total": 55,
-    "hasNext": false
+    "total": 56,
+    "hasNext": true
   },
   "summary": {
     "targets": 15,
-    "found": 15,
-    "uncertain": 0,
-    "applied": 15
+    "found": 10,
+    "uncertain": 5,
+    "applied": 10
   },
   "items": [
     {
-      "id": "de-offenburg",
-      "name": "Offenburg",
+      "id": "it-teramo",
+      "name": "Teramo",
       "type": "photo-missing-registry",
       "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/offenburg.js",
+      "area": "it-abruzzo",
+      "sourceFile": "seo-pages/places/italy/teramo.js",
       "coordinates": {
-        "lat": 48.4694,
-        "lon": 7.943
+        "lat": 42.6612,
+        "lon": 13.698
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Offenburg_Luftaufnahme_06.07.2014.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Offenburg_Luftaufnahme_06.07.2014.jpg",
-        "author": "Pascal-Oliver Horn",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Offenburg Luftaufnahme 06.07.2014.jpg",
-      "dimensions": {
-        "width": 1920,
-        "height": 1081
-      },
-      "uncertain": null,
-      "details": "Offenburg"
-    },
-    {
-      "id": "de-olpe",
-      "name": "Olpe",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/olpe.js",
-      "coordinates": {
-        "lat": 51.0292,
-        "lon": 7.8449
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Olpe_-_Kolpinghaus.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Olpe_-_Kolpinghaus.jpg",
-        "author": "Peperkorn",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Olpe - Kolpinghaus.jpg",
-      "dimensions": {
-        "width": 2592,
-        "height": 1944
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-papenburg",
-      "name": "Papenburg",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/papenburg.js",
-      "coordinates": {
-        "lat": 53.0785,
-        "lon": 7.3943
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Papenburg%2C_Germany_-_panoramio_%285%29.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Papenburg,_Germany_-_panoramio_(5).jpg",
-        "author": "Foto Fitti",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Papenburg, Germany - panoramio (5).jpg",
-      "dimensions": {
-        "width": 5015,
-        "height": 3722
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-pirna",
-      "name": "Pirna",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/pirna.js",
-      "coordinates": {
-        "lat": 50.9625,
-        "lon": 13.9408
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Human_rights_memorial_Castle-Fortress_Sonnenstein_117956973.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Human_rights_memorial_Castle-Fortress_Sonnenstein_117956973.jpg",
-        "author": "Kalispera Dell",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Human rights memorial Castle-Fortress Sonnenstein 117956973.jpg",
-      "dimensions": {
-        "width": 3424,
-        "height": 1920
-      },
-      "uncertain": null,
-      "details": "Pirna"
-    },
-    {
-      "id": "de-poessneck",
-      "name": "Pößneck",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/poessneck.js",
-      "coordinates": {
-        "lat": 50.6936,
-        "lon": 11.5929
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Fabriken_P%C3%B6%C3%9Fneck.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Fabriken_Pößneck.JPG",
-        "author": "Michael Sander",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Fabriken Pößneck.JPG",
-      "dimensions": {
-        "width": 1600,
-        "height": 1200
-      },
-      "uncertain": null,
-      "details": "Pößneck"
-    },
-    {
-      "id": "de-remscheid",
-      "name": "Remscheid",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/remscheid.js",
-      "coordinates": {
-        "lat": 51.179,
-        "lon": 7.189
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Remscheid.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Remscheid.jpg",
-        "author": "Johannes1024",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Teramo_dall%27alto.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Teramo_dall'alto.jpg",
+        "author": "The original uploader was  Luciodem  at  Italian Wikipedia .",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
       },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Remscheid.jpg",
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Teramo dall'alto.jpg",
       "dimensions": {
-        "width": 2288,
-        "height": 1712
+        "width": 1280,
+        "height": 960
       },
       "uncertain": null,
-      "details": "Remscheid"
+      "details": "Teramo"
     },
     {
-      "id": "de-ruhla",
-      "name": "Ruhla",
+      "id": "it-giulianova",
+      "name": "Giulianova",
       "type": "photo-missing-registry",
       "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/ruhla.js",
+      "area": "it-abruzzo",
+      "sourceFile": "seo-pages/places/italy/giulianova.js",
       "coordinates": {
-        "lat": 50.8941,
-        "lon": 10.3662
+        "lat": 42.75,
+        "lon": 13.9667
       },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Museum_Ruhla.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Museum_Ruhla.jpg",
-        "author": "Bølle",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Museum Ruhla.jpg",
-      "dimensions": {
-        "width": 2449,
-        "height": 1808
-      },
-      "uncertain": null,
-      "details": "Ruhla"
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Giulianova - alaggio.jpg",
+        "File:Giulianova porto 02.jpg",
+        "File:Giulianova porto 02bis.jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (3).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (4).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (5).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (6).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (9).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (11).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (12).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (17).jpg",
+        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (18).jpg",
+        "File:Via Napoli, 50, 64021 Giulianova TE, Italy - panoramio.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 01.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 04.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 05.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 07.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 08.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 06.jpg",
+        "File:Giulianova - Antico lavatoio pubblico 09.jpg"
+      ]
     },
     {
-      "id": "de-seevetal",
-      "name": "Seevetal",
+      "id": "it-pescara",
+      "name": "Pescara",
       "type": "photo-missing-registry",
       "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/seevetal.js",
+      "area": "it-abruzzo",
+      "sourceFile": "seo-pages/places/italy/pescara.js",
       "coordinates": {
-        "lat": 53.3847,
-        "lon": 9.9803
+        "lat": 42.4643,
+        "lon": 14.2142
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/St_Mauritius_Kirche_Hittfeld.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:St_Mauritius_Kirche_Hittfeld.JPG",
-        "author": "Schizoschaf",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:St Mauritius Kirche Hittfeld.JPG",
-      "dimensions": {
-        "width": 2520,
-        "height": 1680
-      },
-      "uncertain": null,
-      "details": "Seevetal"
-    },
-    {
-      "id": "de-soest",
-      "name": "Soest",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/soest.js",
-      "coordinates": {
-        "lat": 51.5717,
-        "lon": 8.107
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/Soest_Rathaus_21.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Soest_Rathaus_21.jpg",
-        "author": "Jan-Herm Janßen",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Pescara_-_foce_del_fiume_vista_dal_ponte_del_mare.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Pescara_-_foce_del_fiume_vista_dal_ponte_del_mare.JPG",
+        "author": "Luca Aless",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Soest Rathaus 21.jpg",
-      "dimensions": {
-        "width": 5370,
-        "height": 3362
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-stadtoldendorf",
-      "name": "Stadtoldendorf",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/stadtoldendorf.js",
-      "coordinates": {
-        "lat": 51.88535,
-        "lon": 9.62753
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Stadtoldendorf_Rathaus.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Stadtoldendorf_Rathaus.jpg",
-        "author": "Dehio",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Stadtoldendorf Rathaus.jpg",
-      "dimensions": {
-        "width": 3112,
-        "height": 1992
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-stadtroda",
-      "name": "Stadtroda",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/stadtroda.js",
-      "coordinates": {
-        "lat": 50.8572,
-        "lon": 11.7276
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/StadtrodaGeraer.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:StadtrodaGeraer.JPG",
-        "author": "Jwaller",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:StadtrodaGeraer.JPG",
-      "dimensions": {
-        "width": 3315,
-        "height": 2594
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-storkow-mark",
-      "name": "Storkow (Mark)",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/storkow-mark.js",
-      "coordinates": {
-        "lat": 52.2544,
-        "lon": 13.9315
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Storkow_Kirche.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Storkow_Kirche.jpg",
-        "author": "Storkow Kirche.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Storkow Kirche.jpg",
-      "dimensions": {
-        "width": 2048,
-        "height": 1536
-      },
-      "uncertain": null,
-      "details": "Storkow, Brandenburg"
-    },
-    {
-      "id": "de-syke",
-      "name": "Syke",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/syke.js",
-      "coordinates": {
-        "lat": 52.915,
-        "lon": 8.833
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/B%C3%A4rengruppe%2C_Syke_0245.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Bärengruppe,_Syke_0245.jpg",
-        "author": "Gerd Fahrenhorst",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Bärengruppe, Syke 0245.jpg",
-      "dimensions": {
-        "width": 4896,
-        "height": 3672
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-uelzen",
-      "name": "Uelzen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/uelzen.js",
-      "coordinates": {
-        "lat": 52.96572,
-        "lon": 10.56111
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Uelzen_-_Hundertwasserbahnhof_08_ies.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Uelzen_-_Hundertwasserbahnhof_08_ies.jpg",
-        "author": "Frank Vincentz",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
       "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Uelzen - Hundertwasserbahnhof 08 ies.jpg",
+      "fileTitle": "File:Pescara - foce del fiume vista dal ponte del mare.JPG",
       "dimensions": {
         "width": 3888,
         "height": 2592
       },
       "uncertain": null,
-      "details": "Uelzen"
+      "details": "Pescara"
     },
     {
-      "id": "de-unna",
-      "name": "Unna",
+      "id": "it-montesilvano",
+      "name": "Montesilvano",
       "type": "photo-missing-registry",
       "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/unna.js",
+      "area": "it-abruzzo",
+      "sourceFile": "seo-pages/places/italy/montesilvano.js",
       "coordinates": {
-        "lat": 51.5347,
-        "lon": 7.6903
+        "lat": 42.5085,
+        "lon": 14.1475
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Unna%2C_Germany_-_panoramio_%2811%29.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Unna,_Germany_-_panoramio_(11).jpg",
-        "author": "Foto Fitti",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Montesilvano%2C_Abruzzo%2C_Italy.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Montesilvano,_Abruzzo,_Italy.jpg",
+        "author": "Marek Ślusarczyk ( Tupungato )  Photo gallery",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Montesilvano, Abruzzo, Italy.jpg",
+      "dimensions": {
+        "width": 1600,
+        "height": 867
+      },
+      "uncertain": null,
+      "details": "Montesilvano"
+    },
+    {
+      "id": "it-giugliano-in-campania",
+      "name": "Giugliano in Campania",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-campania",
+      "sourceFile": "seo-pages/places/italy/giugliano-in-campania.js",
+      "coordinates": {
+        "lat": 40.9285,
+        "lon": 14.202
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "manual-review-rejected-non-destination-subject",
+      "details": null
+    },
+    {
+      "id": "it-salerno",
+      "name": "Salerno",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-campania",
+      "sourceFile": "seo-pages/places/italy/salerno.js",
+      "coordinates": {
+        "lat": 40.6824,
+        "lon": 14.7681
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Panorama_of_salerno_from_arechi.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Panorama_of_salerno_from_arechi.jpg",
+        "author": "Cabalist12",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Panorama of salerno from arechi.jpg",
+      "dimensions": {
+        "width": 4032,
+        "height": 1816
+      },
+      "uncertain": null,
+      "details": "Salerno"
+    },
+    {
+      "id": "it-caserta",
+      "name": "Caserta",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-campania",
+      "sourceFile": "seo-pages/places/italy/caserta.js",
+      "coordinates": {
+        "lat": 41.0732,
+        "lon": 14.3324
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Caserta_desde_Casertavecchia_03.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Caserta_desde_Casertavecchia_03.JPG",
+        "author": "Miguel Hermoso Cuesta",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Caserta desde Casertavecchia 03.JPG",
+      "dimensions": {
+        "width": 5184,
+        "height": 3456
+      },
+      "uncertain": null,
+      "details": "Caserta"
+    },
+    {
+      "id": "it-frosinone",
+      "name": "Frosinone",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-lazio",
+      "sourceFile": "seo-pages/places/italy/frosinone.js",
+      "coordinates": {
+        "lat": 41.6396,
+        "lon": 13.3426
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Panorama_Frosinone.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Panorama_Frosinone.jpg",
+        "author": "Syd00",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Panorama Frosinone.jpg",
+      "dimensions": {
+        "width": 3504,
+        "height": 2336
+      },
+      "uncertain": null,
+      "details": "Frosinone"
+    },
+    {
+      "id": "it-imperia",
+      "name": "Imperia",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-liguria",
+      "sourceFile": "seo-pages/places/italy/imperia.js",
+      "coordinates": {
+        "lat": 43.887,
+        "lon": 8.03
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Tramonto Imperia-Oneglia.jpg",
+        "File:Antirrhinum Oneglia.JPG",
+        "File:Imperia (Ligurien) mit Porto Maurizio und Oneglia rechts.jpg",
+        "File:Porto Maurizio Imperia, Ligurien.jpg",
+        "File:Imperia (Ligurien) mit Porto Maurizio und Oneglia rechts Panorama.jpg",
+        "File:Ficus microcarpa Oneglia.jpg",
+        "File:Paolo Monti - Serie fotografica - BEIC 6364187.jpg",
+        "File:Via della Repubblica - panoramio.jpg",
+        "File:Via Silvio Bonfante - panoramio.jpg",
+        "File:IMPERIA PORTO MAURIZIO 25.09.2009. - panoramio.jpg",
+        "File:18100 Imperia, Province of Imperia, Italy - panoramio.jpg",
+        "File:18100 Imperia, Province of Imperia, Italy - panoramio (1).jpg",
+        "File:Oneglia - panoramio.jpg",
+        "File:18100 Imperia, Province of Imperia, Italy - panoramio (6).jpg",
+        "File:Stazione di Imperia Porto Maurizio.jpg",
+        "File:Wv Imperia banner.jpg",
+        "File:Vele d'Epoca di Imperia - 2004 (1).jpg",
+        "File:Ex staz. FS Imperia Oneglia.jpg",
+        "File:Imperia 2.jpg",
+        "File:Imperia linea ex FS.jpg"
+      ]
+    },
+    {
+      "id": "it-sanremo",
+      "name": "Sanremo",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-liguria",
+      "sourceFile": "seo-pages/places/italy/sanremo.js",
+      "coordinates": {
+        "lat": 43.815,
+        "lon": 7.776
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Via_Francesco_Corradi_in_Sanremo_%281%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Via_Francesco_Corradi_in_Sanremo_(1).jpg",
+        "author": "Tournasol7",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
       },
       "source": "commons-scored-geosearch",
-      "fileTitle": "File:Unna, Germany - panoramio (11).jpg",
+      "fileTitle": "File:Via Francesco Corradi in Sanremo (1).jpg",
       "dimensions": {
-        "width": 3917,
-        "height": 2938
+        "width": 2097,
+        "height": 3338
       },
       "uncertain": null,
       "details": null
+    },
+    {
+      "id": "it-savona",
+      "name": "Savona",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-liguria",
+      "sourceFile": "seo-pages/places/italy/savona.js",
+      "coordinates": {
+        "lat": 44.3072,
+        "lon": 8.4811
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Savona_%28260099167%29.jpeg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Savona_(260099167).jpeg",
+        "author": "Roberta Salamone",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Savona (260099167).jpeg",
+      "dimensions": {
+        "width": 2048,
+        "height": 1264
+      },
+      "uncertain": null,
+      "details": "Savona"
+    },
+    {
+      "id": "it-albenga",
+      "name": "Albenga",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-liguria",
+      "sourceFile": "seo-pages/places/italy/albenga.js",
+      "coordinates": {
+        "lat": 44.0499,
+        "lon": 8.2137
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/PmAlbenga24.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:PmAlbenga24.jpg",
+        "author": "Ziegler175",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:PmAlbenga24.jpg",
+      "dimensions": {
+        "width": 4898,
+        "height": 3152
+      },
+      "uncertain": null,
+      "details": "Albenga"
+    },
+    {
+      "id": "it-porto-sant-elpidio",
+      "name": "Porto Sant’Elpidio",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-marche",
+      "sourceFile": "seo-pages/places/italy/porto-sant-elpidio.js",
+      "coordinates": {
+        "lat": 43.258987,
+        "lon": 13.758662
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Simona Rolandi.jpg",
+        "File:Santuario di Santa Maria Addolorata.jpg",
+        "File:Atlante delle spiagge italiane - Foglio 125 - Fermo.jpg",
+        "File:Ex Cineteatro Beniamino Gigli.jpg"
+      ]
+    },
+    {
+      "id": "it-isernia",
+      "name": "Isernia",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-molise",
+      "sourceFile": "seo-pages/places/italy/isernia.js",
+      "coordinates": {
+        "lat": 41.596,
+        "lon": 14.233
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Collage_Isernia.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Collage_Isernia.jpg",
+        "author": "TheFab4",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Collage Isernia.jpg",
+      "dimensions": {
+        "width": 5120,
+        "height": 3697
+      },
+      "uncertain": null,
+      "details": "Isernia"
+    },
+    {
+      "id": "it-venafro",
+      "name": "Venafro",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-molise",
+      "sourceFile": "seo-pages/places/italy/venafro.js",
+      "coordinates": {
+        "lat": 41.483,
+        "lon": 14.045
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "license-not-allowed:CC BY 2.0",
+      "details": [
+        "File:Venafro -Santi Nicandro, Marciano e Daria- 2012 by-RaBoe 01.jpg",
+        "File:Venafro -Santi Nicandro, Marciano e Daria- 2012 by-RaBoe 02.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 01.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 02.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 03.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 04.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 05.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 06.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 07.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 08.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 09.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 10.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 11.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 12.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 13.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 14.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 15.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 16.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 17.jpg",
+        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 18.jpg"
+      ]
     }
   ]
 }

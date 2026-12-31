@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org',SLUG='/places/italy/frosinone',ID='it-frosinone',CENTER={lat:'41.6396',lon:'13.3426',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Frosinone_-_panorama.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/Category:Frosinone',author:'Wikimedia Commons contributors',license:'See individual file license',licenseUrl:'https://commons.wikimedia.org/wiki/Category:Frosinone'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/c/c3/Panorama_Frosinone.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Panorama_Frosinone.jpg",author:"Syd00",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"}
 const COUNTRY={cs:'Itálie',de:'Italien',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const T={

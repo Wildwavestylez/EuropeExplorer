@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/d5/Montesilvano%2C_Abruzzo%2C_Italy.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Montesilvano,_Abruzzo,_Italy.jpg",author:"Marek Ślusarczyk ( Tupungato )  Photo gallery",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"};
 const SITE="https://europe-explorer.org",SLUG="/places/italy/montesilvano",ID="it-montesilvano",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"42.5085",lon:"14.1475",zoom:"14"};
 const N={cs:"Montesilvano",de:"Montesilvano",en:"Montesilvano",es:"Montesilvano",fr:"Montesilvano",it:"Montesilvano",nl:"Montesilvano"},COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"},REGION={cs:"Abruzzo",de:"Abruzzen",en:"Abruzzo",es:"Abruzos",fr:"Abruzzes",it:"Abruzzo",nl:"Abruzzo"};
 const T={

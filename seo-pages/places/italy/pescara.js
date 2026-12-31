@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/4/49/Pescara_-_foce_del_fiume_vista_dal_ponte_del_mare.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Pescara_-_foce_del_fiume_vista_dal_ponte_del_mare.JPG",author:"Luca Aless",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE="https://europe-explorer.org",SLUG="/places/italy/pescara",ID="it-pescara",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"42.4643",lon:"14.2142",zoom:"13"};
 const N={cs:"Pescara",de:"Pescara",en:"Pescara",es:"Pescara",fr:"Pescara",it:"Pescara",nl:"Pescara"},COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"},REGION={cs:"Abruzzo",de:"Abruzzen",en:"Abruzzo",es:"Abruzos",fr:"Abruzzes",it:"Abruzzo",nl:"Abruzzo"};
 const T={
