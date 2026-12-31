@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 125 |
+| photo-missing-registry | 124 |
 | duplicate-intro | 85 |
 | duplicate-photo | 2 |
 
@@ -31,7 +31,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | HR/hr-istria | 1 |
 | HR/hr-krapinsko-zagorska-zupanija | 2 |
 | HR/— | 9 |
-| IT/it-abruzzo | 2 |
+| IT/it-abruzzo | 1 |
 | IT/it-campania | 1 |
 | IT/it-liguria | 1 |
 | IT/it-marche | 1 |
@@ -171,7 +171,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 ### IT/it-abruzzo
 
-- **it-teramo — Teramo** [*] photo-missing-registry
 - **it-giulianova — Giulianova** [*] photo-missing-registry
 
 ### IT/it-campania
