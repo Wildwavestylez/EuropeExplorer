@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT=process.cwd(), AUDIT=path.join(ROOT,'docs/SEO_AUDIT.md'), REG=path.join(ROOT,'data/geography/registry.json'), INDEX=path.join(ROOT,'data/geography/destination-photos.json'), REPORT=path.join(ROOT,'artifacts/seo-fix-batch-de-report.json');
-const mode=process.argv.includes('--apply')?'apply':'dry-run', expectedMissing=87, expectedDuplicates=4, radius=2000, minWidth=1200, minHeight=700;
+const mode=process.argv.includes('--apply')||process.argv.includes('--apply-report')?'apply':'dry-run', expectedMissing=87, expectedDuplicates=4, radius=2000, minWidth=1200, minHeight=700;
 const allowed=/^(CC0(?: 1\.0)?|Public domain(?: dedication)?|CC BY(?: 3\.0| 4\.0)?|CC BY-SA(?: 3\.0| 4\.0)?)$/i;
 const blocked=/\b(map|karte|plan|plano|logo|logotype|icon|flag|coat of arms|wappen|seal|diagram|schematic|blueprint|sketch|zeichnung)\b/i;
 const headers={'User-Agent':'EuropeExplorer-SEOFixBatch/1.0 (https://europe-explorer.org)','Accept':'application/json'};
@@ -47,7 +47,26 @@ async function main(){
  const audit=fs.readFileSync(AUDIT,'utf8'),registry=JSON.parse(fs.readFileSync(REG,'utf8')),index=JSON.parse(fs.readFileSync(INDEX,'utf8')),targets=targetsFromAudit(audit),missing=targets.filter(x=>x.type==='photo-missing-registry'),duplicates=targets.filter(x=>x.type==='duplicate-photo'),ids=new Set(targets.map(x=>x.id)),records=registry.destinations.filter(x=>ids.has(x.id));
  if(records.length!==targets.length)throw Error('Audit/registry target mismatch: '+targets.length+' vs '+records.length);
  const report={generatedAt:new Date().toISOString(),mode,scope:'87 missing-photo targets from DE/— plus Dachau, and all 4 German duplicate-photo findings; other DE regional-area missing-photo findings intentionally excluded from this batch',criteria:{wikiPageimagePriority:['de','cs','en'],redirectMustResolveToExactRegistryNameOrAlias:true,commonsGeosearchRadiusMeters:radius,filenameMustContainPlaceName:true,licenses:['CC0','Public domain','CC BY','CC BY-SA'],minimum:{width:minWidth,height:minHeight},excludedFilenameTypes:['maps','logos','icons','plans','diagrams','schematics']},auditCounts:{missing:missing.length,duplicatePhoto:duplicates.length,expectedMissing,expectedDuplicate:expectedDuplicates,mismatch:missing.length!==expectedMissing||duplicates.length!==expectedDuplicates},summary:{targets:targets.length,found:0,uncertain:0,applied:0},items:[]};
- const used=new Set(Object.values(index.photos||{}).map(x=>x.src));
+ if(process.argv.includes('--apply-report')){
+  const reviewed=JSON.parse(fs.readFileSync(REPORT,'utf8'));
+  const keys=x=>x.map(t=>t.id+'|'+t.type).sort();
+  if(reviewed.auditCounts?.mismatch||reviewed.auditCounts?.missing!==expectedMissing||reviewed.auditCounts?.duplicatePhoto!==expectedDuplicates)throw Error('Reviewed dry-run counts do not match requested 87+4 batch');
+  if(JSON.stringify(keys(reviewed.items||[]))!==JSON.stringify(keys(targets)))throw Error('Reviewed dry-run target list differs from current SEO audit; refusing apply');
+  report.items=reviewed.items;report.auditCounts=reviewed.auditCounts;report.summary={...reviewed.summary,applied:0};report.mode='apply';
+  const out=JSON.parse(fs.readFileSync(INDEX,'utf8'));out.photos=out.photos||{};
+  for(const item of report.items.filter(x=>x.photo)){
+   const d=registry.destinations.find(x=>x.id===item.id),file=path.join(ROOT,d.source_file),p=item.photo;
+   if(!d||d.country_code!=='DE'||d.source_file!==item.sourceFile||!fs.existsSync(file))throw Error('Apply target source/registry mismatch: '+item.id);
+   if(!p.src?.startsWith('https://upload.wikimedia.org/')||!p.filePage?.startsWith('https://commons.wikimedia.org/wiki/File:')||!p.author||!allowed.test(p.license)||!p.licenseUrl?.startsWith('https://'))throw Error('Reviewed photo metadata failed strict validation: '+item.id);
+   if(!item.dimensions||item.dimensions.width<minWidth||item.dimensions.height<minHeight)throw Error('Reviewed photo dimensions failed: '+item.id);
+   fs.writeFileSync(file,patchSource(fs.readFileSync(file,'utf8'),p));out.photos[item.id]=p;report.summary.applied++;
+  }
+  fs.writeFileSync(INDEX,JSON.stringify(out,null,2)+'\n');fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');
+  console.log('Applied '+report.summary.applied+' reviewed safe photos; '+report.summary.uncertain+' uncertain cases remain unchanged.');
+  console.log('Applied IDs: '+report.items.filter(x=>x.photo).map(x=>x.id).join(', '));
+  return;
+}
+const used=new Set(Object.values(index.photos||{}).map(x=>x.src));
  for(const t of targets){const d=registry.destinations.find(x=>x.id===t.id);let r=null;try{for(const lang of ['de','cs','en']){r=await pageImage(d,lang);if(r?.photo)break;await new Promise(ok=>setTimeout(ok,150));}if(!r?.photo)r=await geoSearch(d);}catch(e){r={uncertain:'api-error:'+e.message};}
   if(r?.photo){const dup=index.photos?.[t.duplicateOf]?.src;if(dup&&r.photo.src===dup)r={uncertain:'image-is-duplicate-of-'+t.duplicateOf};else if(used.has(r.photo.src))r={uncertain:'image-already-used-by-another-destination'};}
   const item={...t,sourceFile:d.source_file,coordinates:d.coordinates,photo:r?.photo||null,source:r?.source||null,fileTitle:r?.title||null,dimensions:r?.dimensions||null,uncertain:r?.uncertain||r?.issues?.join(';')||null,details:r?.candidateTitles||r?.nearbyTitles||r?.pageTitle||null};if(item.photo){report.summary.found++;used.add(item.photo.src);}else report.summary.uncertain++;report.items.push(item);await new Promise(ok=>setTimeout(ok,250));
