@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 114 |
+| photo-missing-registry | 113 |
 | duplicate-intro | 85 |
 | duplicate-photo | 2 |
 
@@ -39,7 +39,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-toscana | 9 |
 | IT/it-trentino-alto-adige | 28 |
 | IT/it-valle-daosta | 1 |
-| IT/— | 59 |
+| IT/— | 58 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -247,7 +247,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [it] duplicate-intro — matches it-trentino-alto-adige/it
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [*] photo-missing-registry
-- **it-udine — Udine** [*] photo-missing-registry
 - **it-codroipo — Codroipo** [*] photo-missing-registry
 - **it-pordenone — Pordenone** [*] photo-missing-registry
 - **it-sacile — Sacile** [*] photo-missing-registry
