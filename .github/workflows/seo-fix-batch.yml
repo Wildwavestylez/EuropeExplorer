@@ -15,7 +15,7 @@ concurrency:
 jobs:
   photo-repair:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,9 +35,12 @@ jobs:
         with:
           name: seo-fix-batch-germany-dry-run
           path: artifacts
-          run-id: 52960000363
+          run-id: ${{ fromJSON(file('data/seo-fix-batch-trigger.json')).previousDryRunWorkflowRun }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Discover and verify Germany photo candidates
+        env:
+          SEO_FIX_BATCH_SIZE: ${{ fromJSON(file('data/seo-fix-batch-trigger.json')).batchSize || 30 }}
+          SEO_FIX_BATCH_OFFSET: ${{ fromJSON(file('data/seo-fix-batch-trigger.json')).batchOffset || 0 }}
         run: node scripts/seo-fix-batch.mjs ${{ steps.mode.outputs.mode == 'apply' && '--apply-report' || '--dry-run' }}
       - name: Upload full decision report
         if: always()
