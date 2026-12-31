@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 2,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Dry-run only: fresh audit after batch 1 confirms 37 German photo-missing findings (59 total across all countries). Select the next 15 unreviewed German photo-missing IDs from the current audit, excluding all reviewedRejectIds and duplicate-photo findings. Do not apply until candidate report is manually reviewed.",
+  "runNote": "Dry-run only: fresh audit after batch 1 confirms 37 German photo-missing findings (59 total across all countries). Exclude all 7 uncertain/rejected targets from batch 1 and duplicate-photo findings. Review next 15 unreviewed German missing-photo targets; no apply until manually reviewed.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -26,21 +26,12 @@
     "de-geestland",
     "de-alfeld-leine",
     "de-celle",
-    "de-garbsen"
+    "de-garbsen",
+    "de-kz-gedenkstaette-dachau",
+    "de-maintal",
+    "de-bad-belzig"
   ],
   "targetSnapshot": [
-    {
-      "id": "de-kz-gedenkstaette-dachau",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-maintal",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bad-belzig",
-      "type": "photo-missing-registry"
-    },
     {
       "id": "de-gotha",
       "type": "photo-missing-registry"
@@ -87,6 +78,18 @@
     },
     {
       "id": "de-kerpen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-krefeld",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-luebbenau-spreewald",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-moormerland",
       "type": "photo-missing-registry"
     }
   ],
