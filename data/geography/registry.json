@@ -1,5 +1,5 @@
 {
-  "registry_version": 1926,
+  "registry_version": 1927,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102192,6 +102192,69 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       "editorial_notes": "Rovinj (Rovigno), Istrian Adriatic town and tourist destination. Historic centre on rocky promontory/island until 1763 when channel was filled and joined to mainland. Dense medieval street plan, old gates, Balbi Arch, Grisia, harbour and waterfront promenade. Church of St Euphemia is landmark; present Baroque church built in first half 18th c., bell tower topped with copper statue turning with wind; local legend links saint with sarcophagus drifting ashore. Coast has 22 islands / protected natural heritage (Istria tourist board says 22; use cautiously). Coordinates 45.0812,13.6387, zoom 16 focused on old town/St Euphemia and harbour; global Europe-wide Nearest 8. Hero photo Rovinj IMG 8846 Sveta Eufemija.jpg by Bjoertvedt, Wikimedia Commons, CC BY-SA 4.0. Sources: Rovinj Tourist Board sights and historic island-peninsula page; Istria Tourist Board Rovinj history/highlights; Wikimedia Commons image file."
+    },
+    {
+      "id": "hr-porec",
+      "name": "Poreč",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/porec",
+      "source_file": "seo-pages/places/croatia/porec.js",
+      "coordinates": {
+        "lat": 45.227,
+        "lon": 13.5946
+      },
+      "parent_id": "hr-istria",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poreč",
+        "de": "Poreč",
+        "en": "Poreč",
+        "es": "Poreč",
+        "fr": "Poreč",
+        "it": "Parenzo",
+        "nl": "Poreč"
+      },
+      "aliases": [
+        "Parenzo",
+        "Parentium",
+        "Porec Croatia",
+        "Poreč Istria"
+      ],
+      "sources": [
+        "https://www.myporec.com/en/discover-porec/euphrasius-basilica/25",
+        "https://www.istra.hr/en/destinations/porec/experience/highlights/725",
+        "https://whc.unesco.org/en/list/809/",
+        "https://www.istria-culture.com/en/explore-s45?g=6",
+        "https://commons.wikimedia.org/wiki/File:Euphrasian_basilica_IMG_7797_Porec.jpg"
+      ],
+      "official_sources": [
+        "https://www.myporec.com/en/discover-porec/euphrasius-basilica/25",
+        "https://www.istra.hr/en/destinations/porec/experience/highlights/725",
+        "https://whc.unesco.org/en/list/809/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrasian%20basilica%20IMG%207797%20Porec.jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Euphrasian_basilica_IMG_7797_Porec.jpg",
+        "author": "Bjoertvedt",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Poreč (Italian Parenzo, ancient Parentium) coastal Istrian city, preserved Roman street plan Decumanus/Cardo Maximus and forum remains Marafor. Major landmark Episcopal complex of Euphrasian Basilica: 6th-century construction under Bishop Euphrasius, mosaics, atrium, baptistery, bishop palace; UNESCO inscription 1997. Additional old-town Romanesque/Gothic/Baroque buildings, harbour and coast. Representative coords 45.2270,13.5946 focus on basilica/old peninsula zoom16. Global Nearest 8. Hero image Wikimedia Commons file Euphrasian basilica IMG 7797 Porec.jpg by Bjoertvedt CC BY-SA 4.0. Sources: My Porec tourism, Istria Tourist Board, UNESCO World Heritage, Istria Culture and Commons."
     }
   ],
   "version": 1751
