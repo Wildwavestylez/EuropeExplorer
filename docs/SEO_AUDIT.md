@@ -10,8 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 76 |
-| duplicate-intro | 14 |
+| photo-missing-registry | 67 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -24,11 +23,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 2 |
 | DE/— | 41 |
-| HR/hr-central-croatia-slavonia | 10 |
-| HR/hr-central-dalmatia | 1 |
-| HR/hr-istria | 1 |
-| HR/hr-krapinsko-zagorska-zupanija | 2 |
-| HR/— | 9 |
 | IT/it-abruzzo | 1 |
 | IT/it-campania | 1 |
 | IT/it-liguria | 1 |
@@ -106,44 +100,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **de-wittmund — Wittmund** [*] photo-missing-registry
 - **de-witzenhausen — Witzenhausen** [*] photo-missing-registry
 - **de-elmshorn — Elmshorn** [*] photo-missing-registry
-
-### HR/hr-central-croatia-slavonia
-
-- **hr-sisak — Sisak** [cs] duplicate-intro — matches hr-zabok/cs
-- **hr-sisak — Sisak** [de] duplicate-intro — matches hr-zabok/de
-- **hr-sisak — Sisak** [en] duplicate-intro — matches hr-zabok/en
-- **hr-sisak — Sisak** [es] duplicate-intro — matches hr-zabok/es
-- **hr-sisak — Sisak** [fr] duplicate-intro — matches hr-zabok/fr
-- **hr-sisak — Sisak** [it] duplicate-intro — matches hr-zabok/it
-- **hr-sisak — Sisak** [nl] duplicate-intro — matches hr-zabok/nl
-- **hr-kutina — Kutina** [*] photo-missing-registry
-- **hr-karlovac — Karlovac** [*] photo-missing-registry
-- **hr-vukovar — Vukovar** [*] photo-missing-registry
-
-### HR/hr-central-dalmatia
-
-- **hr-trogir — Trogir** [*] photo-missing-registry
-
-### HR/hr-istria
-
-- **hr-pula — Pula** [*] photo-missing-registry
-
-### HR/hr-krapinsko-zagorska-zupanija
-
-- **hr-krapina — Krapina** [*] photo-missing-registry
-- **hr-zabok — Zabok** [*] photo-missing-registry
-
-### HR/—
-
-- **hr-knin — Knin** [*] photo-missing-registry
-- **hr-mali-losinj — Mali Lošinj** [*] photo-missing-registry
-- **hr-novalja — Novalja** [cs] duplicate-intro — matches hr-rab/cs
-- **hr-novalja — Novalja** [de] duplicate-intro — matches hr-rab/de
-- **hr-novalja — Novalja** [en] duplicate-intro — matches hr-rab/en
-- **hr-novalja — Novalja** [es] duplicate-intro — matches hr-rab/es
-- **hr-novalja — Novalja** [fr] duplicate-intro — matches hr-rab/fr
-- **hr-novalja — Novalja** [it] duplicate-intro — matches hr-rab/it
-- **hr-novalja — Novalja** [nl] duplicate-intro — matches hr-rab/nl
 
 ### IT/it-abruzzo
 
