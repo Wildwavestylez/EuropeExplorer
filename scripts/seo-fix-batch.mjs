@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const countryCode=String(process.env.SEO_FIX_COUNTRY||'DE').toUpperCase();
-const ROOT=process.cwd(), trigger=JSON.parse(fs.readFileSync(path.join(ROOT,'data/seo-fix-batch-trigger.json'),'utf8')), reviewedRejectIds=new Set(trigger.reviewedRejectIds||[]), AUDIT=path.join(ROOT,'docs/SEO_AUDIT.md'), REG=path.join(ROOT,'data/geography/registry.json'), INDEX=path.join(ROOT,'data/geography/destination-photos.json'), REPORT=path.join(ROOT,'artifacts/seo-fix-batch-'+countryCode.toLowerCase()+'-report.json');
+const ROOT=process.cwd(), trigger=JSON.parse(fs.readFileSync(path.join(ROOT,'data/seo-fix-batch-trigger.json'),'utf8')), reviewedRejectIds=new Set(trigger.reviewedRejectIds||[]), AUDIT=path.join(ROOT,'docs/SEO_AUDIT.md'), REG=path.join(ROOT,'data/geography/registry.json'), INDEX=path.join(ROOT,'data/geography/destination-photos.json'), REPORT=path.join(ROOT,'artifacts/seo-fix-batch-'+countryCode+'-report.json');
 const mode=process.argv.includes('--apply')||process.argv.includes('--apply-report')?'apply':'dry-run', countrySlug=countryCode.toLowerCase(), countryName=({DE:'Germany',IT:'Italy',CH:'Switzerland',CZ:'Czechia',SI:'Slovenia',HR:'Croatia'})[countryCode]||countryCode, radius=2000, wikiRadius=15000, minWidth=1200, minHeight=700, batchSize=Number(process.env.SEO_FIX_BATCH_SIZE||15), batchOffset=Number(process.env.SEO_FIX_BATCH_OFFSET||0), CACHE=path.join(ROOT,'artifacts/seo-fix-batch-api-cache.json');
 const apiCache=fs.existsSync(CACHE)?JSON.parse(fs.readFileSync(CACHE,'utf8')):{};
 const allowed=/^(CC0(?: 1\.0)?|Public domain(?: dedication)?|CC BY(?: 3\.0| 4\.0)?|CC BY-SA(?: 3\.0| 4\.0)?)$/i;
