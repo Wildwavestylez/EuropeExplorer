@@ -1,5 +1,5 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
-const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/d0/Teramo_dall%27alto.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Teramo_dall'alto.jpg",author:"The original uploader was  Luciodem  at  Italian Wikipedia .",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"};
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/d0/Teramo_dall%27alto.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Teramo_dall'alto.jpg",author:"The original uploader was  Luciodem  at  Italian Wikipedia .",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"};
 const SITE="https://europe-explorer.org",SLUG="/places/italy/teramo",ID="it-teramo",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"42.6612",lon:"13.6980",zoom:"13"};
 const N={cs:"Teramo",de:"Teramo",en:"Teramo",es:"Teramo",fr:"Teramo",it:"Teramo",nl:"Teramo"};
 const COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"};
