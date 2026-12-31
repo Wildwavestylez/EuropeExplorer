@@ -890,3 +890,17 @@ The existing global city network and local city navigation remain separate. This
 - The source implementation includes an isolated local generator, per-source relation shards and loader, localized server-rendered hub/member sections, and independent CI generation. The current registry has no eligible `nearest_eight` landmark records, so the real landmark graph is not yet populated. Do not mark it active until records are added, CI passes, and deployed pages are verified.
 
 The detailed data and generation contract is defined in [Destination discovery scopes](DESTINATION_DISCOVERY_SCOPES.md).
+
+
+## 3.8 Future-ready color themes — production preparation
+
+**This section prepares future production; it does not activate alternate themes or change the current live appearance.** The binding visual reference is `docs/PLZEN_VISUAL_REFERENCE.md` and the approved Plzeň implementation. The Trello card “Europe Explorer: uživatelská barevná témata (theme switcher)” is the future functional brief. The visual standard governs the look and structure; Trello governs planned theme-selection behavior.
+
+- Europe Explorer Dark (existing navy + warm amber/orange) remains the current production default and must render exactly as approved. Do not redesign, recolor, or bulk-migrate existing published pages in routine destination production.
+- New landing pages from France onward must preserve the shared Plzeň frame, typography, spacing, hierarchy, responsive behavior, navigation, brand and components. Themes are color palettes of one design system, not alternate layouts or page copies.
+- Prepare new/shared presentation styles around centralized CSS custom properties/design tokens for backgrounds and surfaces, primary/muted text, borders, cards/panels, links, focus states, buttons/actions, and accents. Keep a Dark token set matching the current approved output; avoid new scattered hard-coded UI colors in shared components.
+- Scope this preparation to the landing-page frame and its styling. The interactive map, map controls/data/behavior, SEO text and metadata, canonical/hreflang, URLs, language generation, map deep links and geographic/Nearest 8 logic are out of scope.
+- Do not add visible theme controls or implement switching, device detection, persistence, Light, or alternate palettes during ordinary page production. Do not describe them as live features.
+- Future implementation contract: Automatic follows `prefers-color-scheme`; a saved manual choice takes precedence; menu selection offers Automatic, Dark, and Light as available; preference persists locally (e.g. `localStorage`); switching is immediate without reload; unsupported themes fall back to Dark. Additional coordinated accent palettes may follow.
+- Future validation must include contrast, keyboard focus, menu/dialog/panel/button states, narrow mobile and desktop, and all seven locales. No theme may rely on color alone to convey meaning.
+- This is forward-compatible documentation and new-page structure only. Existing pages are not to be edited for theme readiness unless a separately scoped corrective pass explicitly authorizes it.
