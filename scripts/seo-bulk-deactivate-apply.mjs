@@ -45,10 +45,14 @@ function snapshotRelations(){
 }
 function apply(){
  const report=loadReport(),ids=assertReport(report),registry=readJson(REGISTRY_PATH);
+ const uniqueIds=[...new Set(ids)];
  const byId=new Map(registry.destinations.map(x=>[x.id,x]));
- for(const id of ids)if(!byId.has(id))throw Error("Dry-run mapped ID absent in registry: "+id);
- const alreadyPaused=ids.filter(id=>byId.get(id).record_status==="paused");
- const changed=ids.filter(id=>byId.get(id).record_status!=="paused");
+ for(const id of uniqueIds)if(!byId.has(id))throw Error("Dry-run mapped ID absent in registry: "+id);
+ // Count status only over the 599 unique candidate registry IDs; the 600th
+ // mapped row is a duplicate candidate mapping and must not inflate counts.
+ const alreadyPaused=uniqueIds.filter(id=>byId.get(id).record_status==="paused");
+ const changed=uniqueIds.filter(id=>byId.get(id).record_status!=="paused");
+ if(changed.length!==uniqueIds.length-alreadyPaused.length)throw Error("Paused count arithmetic failed.");
  for(const id of changed)byId.get(id).record_status="paused";
  if(changed.some(id=>byId.get(id).record_status!=="paused"))throw Error("Registry status update verification failed.");
  snapshotRelations();
