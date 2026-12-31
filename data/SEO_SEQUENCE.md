@@ -2651,7 +2651,7 @@ První společně potvrzené destinace v pořadí výroby:
 2627. Bol – letovisko na ostrově Brač s pláží Zlatni Rat, promenádou a sportovními aktivitami — HOTOVO
 2628. Korčula – historické ostrovní město s hradbami, dalmatskou architekturou, přístavem a plážemi — HOTOVO
 2629. Orebić – pobřežní letovisko na Pelješaci s plážemi, výhledy na Korčulu a možnostmi výletů na ostrovy — HOTOVO
-2630. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou
+2630. Cavtat – elegantní pobřežní letovisko jižně od Dubrovníku s historickým centrem, promenádou a marinou — HOTOVO
 2631. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií
 2632. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo
 
