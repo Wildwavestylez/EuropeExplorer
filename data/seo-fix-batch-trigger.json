@@ -1,7 +1,9 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Germany photo repair from SEO_AUDIT",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 4,
-  "applyAfterDryRun": true
+  "applyAfterDryRun": true,
+  "dryRunWorkflowRun": 52955306779,
+  "applyVerifiedOnly": true
 }
