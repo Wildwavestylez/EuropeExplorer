@@ -2639,7 +2639,7 @@ První společně potvrzené destinace v pořadí výroby:
 2615. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní — HOTOVO
 2616. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi — HOTOVO
 2617. Novalja – známé letovisko na ostrově Pag s plážemi, zátokami a živou letní scénou — HOTOVO
-2618. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem
+2618. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem — HOTOVO
 2619. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány
 2620. Primošten – dalmatské pobřežní letovisko na poloostrově s historickým jádrem, plážemi a vinicemi
 2621. Vodice – živé letovisko u Šibeniku s marinou, plážemi a výchozím bodem pro výlety na ostrovy
