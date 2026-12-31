@@ -157,7 +157,7 @@ const nameIndex=new Map(),aliasIndex=new Map(),slugIndex=new Map();
 for(const r of records){
   addIndex(nameIndex,r.name,r);
   for(const a of [...(r.aliases||[]),...Object.values(r.localized_names||{})])addIndex(aliasIndex,a,r);
-  for(const v of [r.id,r.route,(r.source_file||"").replace(/^seo-pages\\/places\\//,"").replace(/\\.js$/,"")])addIndex(slugIndex,slugify(v),r);
+  for(const v of [r.id,r.route,(r.source_file||"").replace(/^seo-pages\/places\//,"").replace(/\.js$/,"")])addIndex(slugIndex,slugify(v),r);
 }
 const titleIndex=sourceTitleIndex(records);
 const results=unique.map(item=>({candidate:item.value,section:item.section,country_filter:item.country,...classify(item,records,nameIndex,aliasIndex,slugIndex,titleIndex,seq,item.country)}));
