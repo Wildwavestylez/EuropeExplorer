@@ -2622,7 +2622,7 @@ První společně potvrzené destinace v pořadí výroby:
 2598. Pula – významné město župy, pobřežní centrum s římským amfiteátrem a historickým přístavem — HOTOVO
 2599. Jižní Dalmácie – jižní pobřeží, ostrovy, Dubrovník a údolí Neretvy — HOTOVO
 2600. Dubrovnik – správní centrum župy, opevněné historické město UNESCO s hradbami a přístavem — HOTOVO
-2601. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě
+2601. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě — HOTOVO
 2602. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem
 2603. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím
 2604. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
