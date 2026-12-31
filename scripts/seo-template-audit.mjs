@@ -28,6 +28,9 @@ for(const d of active)for(const lang of LANGS){
  if(dup.length)add(d,lang,'duplicate-heading-section',[...new Set(dup)].join(' | '));
  const discoveryTitles=['continue exploring europe','pokračujte v objevování evropy','europa weiter entdecken','sigue descubriendo europa','continuez à découvrir l’europe','continua a scoprire l’europa','ontdek verder in europa'];
  if(headings.filter(h=>discoveryTitles.some(t=>h.includes(norm(t)))).length>1)add(d,lang,'duplicate-discovery-section','repeated discovery heading');
+ const headerHtml=html.match(/<header\b[\s\S]*?<\/header>/i)?.[0]||'';
+ const headerLocaleAnchors=[...headerHtml.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)].filter(m=>['CS','DE','EN','ES','FR','IT','NL'].includes(norm(m[1]).toUpperCase()));
+ if(headerLocaleAnchors.length>=10)add(d,lang,'duplicate-header-language-row','multiple locale link rows detected in header');
  const editorial=html.replace(/<header\b[\s\S]*?<\/header>/i,'').replace(/<footer\b[\s\S]*?<\/footer>/i,'');
  if(/(?:affiliate disclosure|affiliate links? (?:may|might)|we earn commission|we may earn a commission|werbehinweis|affiliat|divulgation d’affiliation|enlaces de afiliados|link di affiliazione)/i.test(editorial))add(d,lang,'midpage-affiliate-disclosure');
  const langNav=[...html.matchAll(/<nav\b[^>]*(?:language|lang|locale)[^>]*>[\s\S]*?<\/nav>/gi)],mainClose=html.search(/<\/main>/i),footerOpen=html.search(/<footer\b/i);
