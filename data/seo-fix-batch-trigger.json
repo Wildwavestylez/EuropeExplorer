@@ -1,6 +1,6 @@
 {
-  "mode": "apply",
-  "batch": "Germany slice 27 safe-photo apply retry after Commons license validation fix",
+  "mode": "dry-run",
+  "batch": "Germany scoring slice offset 30 size 30",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
   "previousDryRunWorkflowRun": 52965459688,
@@ -8,7 +8,7 @@
   "completedApplyCommit": "2d41bb441",
   "applyAfterReview": true,
   "scriptRevision": "872d66fae1e9fed47743c397a90a9e8fc33b2042",
-  "batchOffset": 0,
+  "batchOffset": 30,
   "batchSize": 30,
-  "runNote": "apply retry with license validation syntax fix and Wikipedia scoring"
+  "runNote": "dry-run scoring revision a47200b"
 }
