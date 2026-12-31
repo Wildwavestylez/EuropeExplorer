@@ -1,5 +1,5 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Germany missing-photo repair — first stable audit slice; duplicates excluded",
   "countryCode": "DE",
   "batchSize": 15,
@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 2,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Dry-run only. Audit summary says 67 photo-missing, but page-level audit lists 66 total missing targets: DE 45, IT 14, SK 7. Germany slice excludes duplicate-photo targets (Korbach) and does not touch Kufstein/Korbach duplicates. Reconcile summary discrepancy before any apply.",
+  "runNote": "Apply only 8 manually approved candidates from dry-run #53042739456. Seven candidates remain unchanged and are documented in SEO_PHOTO_REPAIR_LOG.md. Audit currently contains 67 photo-missing findings: Germany 45, Italy 15, Slovakia 7; summary total is consistent. No duplicate-photo targets included.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -22,7 +22,11 @@
     "it-porto-sant-elpidio",
     "it-venafro",
     "it-friuli-venezia-giulia",
-    "it-codroipo"
+    "it-codroipo",
+    "de-geestland",
+    "de-alfeld-leine",
+    "de-celle",
+    "de-garbsen"
   ],
   "targetSnapshot": [
     {
@@ -205,5 +209,6 @@
       "id": "de-elmshorn",
       "type": "photo-missing-registry"
     }
-  ]
+  ],
+  "previousDryRunWorkflowRun": 53042739456
 }
