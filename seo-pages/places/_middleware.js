@@ -110,11 +110,10 @@ function enforceDisclosureAndLanguagePlacement(html,lang,destination){
  return html;
 }
 function removeDuplicateEditorialHeadings(html){
- const discovery=["continue exploring europe","pokračujte v objevování evropy","europa weiter entdecken","sigue descubriendo europa","continuez à découvrir l’europe","continua a scoprire l’europa","ontdek verder in europa"];
- return html.replace(/<main\\b[^>]*>[\\s\\S]*?<\\/main>/i,main=>{
+ return html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,main=>{
   const seen=new Set();
-  return main.replace(/<h([2-4])\\b([^>]*)>([\\s\\S]*?)<\\/h\\1>/gi,(heading,level,attrs,inner)=>{
-   const key=inner.replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").replace(/&#39;/g,"'").replace(/&quot;/g,'"').normalize("NFKC").toLowerCase().replace(/[^\\p{L}\\p{N}]+/gu," ").trim();
+  return main.replace(/<h([2-4])\b([^>]*)>([\s\S]*?)<\/h\1>/gi,(heading,level,attrs,inner)=>{
+   const key=inner.replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").replace(/&#39;/g,"'").replace(/&quot;/g,'"').normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
    if(!key)return heading;
    if(seen.has(key))return "";
    seen.add(key);return heading;
