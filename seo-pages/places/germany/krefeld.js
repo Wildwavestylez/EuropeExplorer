@@ -5,7 +5,7 @@ const SLUG='/places/germany/krefeld'
 const DESTINATION_ID='de-krefeld'
 const CENTER={lat:'51.3369',lon:'6.5619',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://d1c0wt3y8v1c0a.cloudfront.net/media/attachments/W1siZiIsIjVjNTQxYmQwN2EyNTM4MDAzNGQyYzViZSJdLFsicCIsInRodW1iIiwiMjU2MHg-Iix7ImZvcm1hdCI6ImpwZyIsIm91dHB1dF9vcHRpb25zIjp7IlEiOjc1fX1dXQ/KWM_Beuysplatz.jpg?sha=24b0671753712002',filePage:'https://kunstmuseenkrefeld.de/de/Museum/Kaiser-Wilhelm-Museum',author:'Kunstmuseen Krefeld',license:'Photo: Kunstmuseen Krefeld',licenseUrl:'https://kunstmuseenkrefeld.de/de/Museum/Kaiser-Wilhelm-Museum'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/c/c5/Krefeld%2C_2020-06_CN-02.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Krefeld,_2020-06_CN-02.jpg",author:"Steffen Schmitz   ( more photos )",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

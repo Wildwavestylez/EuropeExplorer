@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:48:10.152Z",
+  "generatedAt": "2026-12-31T22:04:05.783Z",
   "mode": "apply",
   "scope": "Germany photo audit in bounded 15-target slices; current audit-derived target scope",
   "criteria": {
@@ -31,77 +31,17 @@
     ]
   },
   "auditCounts": {
-    "missing": 45,
+    "missing": 37,
     "duplicatePhoto": 1,
     "mismatch": false
   },
   "batch": {
     "offset": 0,
     "size": 15,
-    "total": 45,
-    "hasNext": true
+    "total": 15,
+    "hasNext": false
   },
   "targetSnapshot": [
-    {
-      "id": "de-kz-gedenkstaette-dachau",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-frankfurt-altstadt",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-maintal",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bergen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-geestland",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-alfeld-leine",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bad-belzig",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bielefeld",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bitterfeld-wolfen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bleicherode",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bochum",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-celle",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-chemnitz",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-cloppenburg",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-garbsen",
-      "type": "photo-missing-registry"
-    },
     {
       "id": "de-gotha",
       "type": "photo-missing-registry"
@@ -161,85 +101,403 @@
     {
       "id": "de-moormerland",
       "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-neckarsulm",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-nienburg-weser",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-nordhausen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-nordhorn",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-remscheid",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-storkow-mark",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-varel",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-warendorf",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-westerstede",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-wildeshausen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-witten",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-wittingen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-wittmund",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-witzenhausen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-elmshorn",
-      "type": "photo-missing-registry"
     }
   ],
   "summary": {
     "targets": 15,
-    "found": 8,
-    "uncertain": 7,
-    "applied": 8
+    "found": 14,
+    "uncertain": 1,
+    "applied": 14
   },
   "items": [
     {
-      "id": "de-kz-gedenkstaette-dachau",
-      "name": "KZ-Gedenkstätte Dachau",
+      "id": "de-gotha",
+      "name": "Gotha",
       "type": "photo-missing-registry",
       "duplicateOf": null,
-      "area": "de-dachau",
-      "sourceFile": "seo-pages/places/germany/kz-gedenkstaette-dachau.js",
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/gotha.js",
       "coordinates": {
-        "lat": 48.2678,
-        "lon": 11.4677
+        "lat": 50.9481,
+        "lon": 10.7017
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Gotha_Rathaus_%2B_oberer_Hauptmarkt_PICT1184.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Gotha_Rathaus_+_oberer_Hauptmarkt_PICT1184.JPG",
+        "author": "Marco Andreas ( MarcoA )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Gotha Rathaus + oberer Hauptmarkt PICT1184.JPG",
+      "dimensions": {
+        "width": 2560,
+        "height": 1920
+      },
+      "uncertain": null,
+      "details": "Gotha"
+    },
+    {
+      "id": "de-hagen",
+      "name": "Hagen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hagen.js",
+      "coordinates": {
+        "lat": 51.3584,
+        "lon": 7.4738
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hagen_Rathausplatz.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hagen_Rathausplatz.jpg",
+        "author": "Klaus Ehlers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Hagen Rathausplatz.jpg",
+      "dimensions": {
+        "width": 1500,
+        "height": 1050
+      },
+      "uncertain": null,
+      "details": "Hagen"
+    },
+    {
+      "id": "de-hamm",
+      "name": "Hamm",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hamm.js",
+      "coordinates": {
+        "lat": 51.6803,
+        "lon": 7.8209
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hamm_Luftbild_Innenstadt_2007.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hamm_Luftbild_Innenstadt_2007.jpg",
+        "author": "Reckmann",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Hamm Luftbild Innenstadt 2007.jpg",
+      "dimensions": {
+        "width": 2000,
+        "height": 1165
+      },
+      "uncertain": null,
+      "details": "Hamm"
+    },
+    {
+      "id": "de-hannover",
+      "name": "Hannover",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hannover.js",
+      "coordinates": {
+        "lat": 52.3676,
+        "lon": 9.7373
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Hannover_Blick_Neues_Rathaus_01.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hannover_Blick_Neues_Rathaus_01.jpg",
+        "author": "H. Helmlechner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Hannover Blick Neues Rathaus 01.jpg",
+      "dimensions": {
+        "width": 2576,
+        "height": 1449
+      },
+      "uncertain": null,
+      "details": "Hanover"
+    },
+    {
+      "id": "de-herne",
+      "name": "Herne",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/herne.js",
+      "coordinates": {
+        "lat": 51.5383,
+        "lon": 7.219
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/HerneStadtmitteArch%C3%A4ologischesMuseum2018-07-21-12-29-50.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:HerneStadtmitteArchäologischesMuseum2018-07-21-12-29-50.jpg",
+        "author": "Rolf Kickuth",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:HerneStadtmitteArchäologischesMuseum2018-07-21-12-29-50.jpg",
+      "dimensions": {
+        "width": 5065,
+        "height": 3888
+      },
+      "uncertain": null,
+      "details": "Herne"
+    },
+    {
+      "id": "de-hildesheim",
+      "name": "Hildesheim",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hildesheim.js",
+      "coordinates": {
+        "lat": 52.1529,
+        "lon": 9.9431
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Hildesheim%2C_Dom_20171201_001.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hildesheim,_Dom_20171201_001.jpg",
+        "author": "Tilman2007",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Hildesheim, Dom 20171201 001.jpg",
+      "dimensions": {
+        "width": 5951,
+        "height": 3973
+      },
+      "uncertain": null,
+      "details": "Hildesheim"
+    },
+    {
+      "id": "de-holzminden",
+      "name": "Holzminden",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/holzminden.js",
+      "coordinates": {
+        "lat": 51.8277,
+        "lon": 9.445
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Holzminden_Herbst_2005.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Holzminden_Herbst_2005.JPG",
+        "author": "E. Belik",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Holzminden Herbst 2005.JPG",
+      "dimensions": {
+        "width": 2272,
+        "height": 1704
+      },
+      "uncertain": null,
+      "details": "Holzminden"
+    },
+    {
+      "id": "de-horb-am-neckar",
+      "name": "Horb am Neckar",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/horb-am-neckar.js",
+      "coordinates": {
+        "lat": 48.445,
+        "lon": 8.6914
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Horb_am_Neckar_2011.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Horb_am_Neckar_2011.jpg",
+        "author": "Felix König",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Horb am Neckar 2011.jpg",
+      "dimensions": {
+        "width": 2600,
+        "height": 1598
+      },
+      "uncertain": null,
+      "details": "Horb am Neckar"
+    },
+    {
+      "id": "de-ingolstadt",
+      "name": "Ingolstadt",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/ingolstadt.js",
+      "coordinates": {
+        "lat": 48.7636,
+        "lon": 11.425
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/GER_Ingolstadt_Theresienstra%C3%9Fe_017.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:GER_Ingolstadt_Theresienstraße_017.jpg",
+        "author": "-wuppertaler",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:GER Ingolstadt Theresienstraße 017.jpg",
+      "dimensions": {
+        "width": 4032,
+        "height": 3024
+      },
+      "uncertain": null,
+      "details": "Ingolstadt"
+    },
+    {
+      "id": "de-iserlohn",
+      "name": "Iserlohn",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/iserlohn.js",
+      "coordinates": {
+        "lat": 51.3743,
+        "lon": 7.6973
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Iserlohn-Stadtbahnhof_20080831.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Iserlohn-Stadtbahnhof_20080831.jpg",
+        "author": "Dr.G.Schmitz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Iserlohn-Stadtbahnhof 20080831.jpg",
+      "dimensions": {
+        "width": 4672,
+        "height": 3104
+      },
+      "uncertain": null,
+      "details": "Iserlohn"
+    },
+    {
+      "id": "de-jever",
+      "name": "Jever",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/jever.js",
+      "coordinates": {
+        "lat": 53.5742,
+        "lon": 7.9003
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Friesischesbrauhauszujever.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Friesischesbrauhauszujever.jpg",
+        "author": "Christoph Wilhelms ( Christoph73 )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Friesischesbrauhauszujever.jpg",
+      "dimensions": {
+        "width": 1704,
+        "height": 2272
+      },
+      "uncertain": null,
+      "details": "Jever"
+    },
+    {
+      "id": "de-kerpen",
+      "name": "Kerpen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/kerpen.js",
+      "coordinates": {
+        "lat": 50.87194,
+        "lon": 6.69611
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Burg_Bergerhausen_Nordostseite.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Burg_Bergerhausen_Nordostseite.jpg",
+        "author": "Tohma",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Burg Bergerhausen Nordostseite.jpg",
+      "dimensions": {
+        "width": 1225,
+        "height": 886
+      },
+      "uncertain": null,
+      "details": "Kerpen"
+    },
+    {
+      "id": "de-krefeld",
+      "name": "Krefeld",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/krefeld.js",
+      "coordinates": {
+        "lat": 51.3369,
+        "lon": 6.5619
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Krefeld%2C_2020-06_CN-02.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Krefeld,_2020-06_CN-02.jpg",
+        "author": "Steffen Schmitz   ( more photos )",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Krefeld, 2020-06 CN-02.jpg",
+      "dimensions": {
+        "width": 4073,
+        "height": 2307
+      },
+      "uncertain": null,
+      "details": "Krefeld"
+    },
+    {
+      "id": "de-luebbenau-spreewald",
+      "name": "Lübbenau/Spreewald",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/luebbenau-spreewald.js",
+      "coordinates": {
+        "lat": 51.8667,
+        "lon": 13.9667
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ehm-Welk-Stra%C3%9Fe_19_L%C3%BCbbenau.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ehm-Welk-Straße_19_Lübbenau.jpg",
+        "author": "Clemensfranz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Ehm-Welk-Straße 19 Lübbenau.jpg",
+      "dimensions": {
+        "width": 4928,
+        "height": 3264
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-moormerland",
+      "name": "Moormerland",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/moormerland.js",
+      "coordinates": {
+        "lat": 53.31972,
+        "lon": 7.42278
       },
       "photo": null,
       "source": null,
@@ -247,405 +505,27 @@
       "dimensions": null,
       "uncertain": "best-candidate-margin-too-small",
       "details": [
-        "File:Dachau-WM.jpg",
-        "File:2444 - KZ Dachau - Appellplatz.JPG",
-        "File:2460 - KZ Dachau - Schubraum.JPG",
-        "File:2464 - KZ Dachau - Das Häftlingsbad.JPG",
-        "File:Dachau - Appellplatz.png",
-        "File:16JUN2005 Munich 089.jpg",
-        "File:D-BY-Dachau - KZ-Gedenkstätte Dachau 3149.JPG",
-        "File:Monumento en Dachau.jpg",
-        "File:Ehemalige Häftlingsbaracken 5.jpg",
-        "File:KZ Dachau - 01.JPG",
-        "File:KZ-Gedenkstätte Dachau, Jourhaus, Innenseite, 6.jpeg",
-        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (2).jpg",
-        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (3).jpg",
-        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (4).jpg",
-        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (7).jpg",
-        "File:Dachau Cells - panoramio.jpg",
-        "File:Jourhaus - panoramio.jpg",
-        "File:Schubraum, KZ-Dachau (\"Shunt Room\") - geo.hlipp.de - 22272.jpg",
-        "File:Dachau concentration camp memorial buildings and location 08.jpg",
-        "File:Dachau concentration camp memorial buildings and location 07.jpg"
+        "File:Neermoor, Reformierte Kirche, Orgel (01).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (07).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (09).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (02).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (05).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (08).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (04).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (06).jpg",
+        "File:Neermoor, Reformierte Kirche, Orgel (03).jpg",
+        "File:Neermoor, Reformierte Kirche (10).jpg",
+        "File:Neermoor, Reformierte Kirche (09).jpg",
+        "File:Neermoor, Reformierte Kirche (08).jpg",
+        "File:Neermoor, Reformierte Kirche (06).jpg",
+        "File:Neermoor, Reformierte Kirche (02).jpg",
+        "File:Neermoor, Reformierte Kirche (01).jpg",
+        "File:Neermoor, Reformierte Kirche (04).jpg",
+        "File:Neermoor, Reformierte Kirche (05).jpg",
+        "File:Neermoor, Reformierte Kirche (03).jpg",
+        "File:Neermoor, Reformierte Kirche (07).jpg",
+        "File:Neermoor, Reformierte Kirche (02) (retouched).jpg"
       ]
-    },
-    {
-      "id": "de-frankfurt-altstadt",
-      "name": "Frankfurt Altstadt",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "de-frankfurt-am-main",
-      "sourceFile": "seo-pages/places/germany/frankfurt-altstadt.js",
-      "coordinates": {
-        "lat": 50.1105,
-        "lon": 8.6842
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/2023-01-24_Frankfurt-Altstadt_07.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:2023-01-24_Frankfurt-Altstadt_07.jpg",
-        "author": "Maksym Kozlenko",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:2023-01-24 Frankfurt-Altstadt 07.jpg",
-      "dimensions": {
-        "width": 4032,
-        "height": 3024
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-maintal",
-      "name": "Maintal",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "de-hessen",
-      "sourceFile": "seo-pages/places/germany/maintal.js",
-      "coordinates": {
-        "lat": 50.1508,
-        "lon": 8.8331
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "license-not-allowed:Attribution",
-      "details": [
-        "File:Maintal Rathaus 20101028.jpg",
-        "File:Maintal Katholische Kirche St. Bonifatius 20101028.jpg",
-        "File:Maintal Hochstadt Hauptstrasse 20101028.jpg",
-        "File:Maintal Hochstadt altes Fachwerkhaus 20101028.jpg",
-        "File:Maintal-Hochstadt Historisches Rathaus 20101028.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -10.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -11.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -12.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -13.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -18.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -19.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -2.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -20.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -21.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -22.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -27.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -28.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -29.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -3.jpg",
-        "File:2014-07-06 Ironman 2014 by Olaf Kosinsky -31.jpg"
-      ]
-    },
-    {
-      "id": "de-bergen",
-      "name": "Bergen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "de-niedersachsen",
-      "sourceFile": "seo-pages/places/germany/bergen.js",
-      "coordinates": {
-        "lat": 52.81028,
-        "lon": 9.96111
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Bergen_St_Lambert_4.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Bergen_St_Lambert_4.jpg",
-        "author": "Bermicourt",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Bergen St Lambert 4.jpg",
-      "dimensions": {
-        "width": 1200,
-        "height": 1600
-      },
-      "uncertain": null,
-      "details": "Bergen, Lower Saxony"
-    },
-    {
-      "id": "de-geestland",
-      "name": "Geestland",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "de-niedersachsen",
-      "sourceFile": "seo-pages/places/germany/geestland.js",
-      "coordinates": {
-        "lat": 53.6285,
-        "lon": 8.8455
-      },
-      "photo": null,
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Geestland in CUX.svg",
-      "dimensions": {
-        "width": 1771,
-        "height": 1870
-      },
-      "uncertain": "manual-review-rejected-non-destination-subject",
-      "details": "Geestland"
-    },
-    {
-      "id": "de-alfeld-leine",
-      "name": "Alfeld (Leine)",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/alfeld-leine.js",
-      "coordinates": {
-        "lat": 51.9857,
-        "lon": 9.8194
-      },
-      "photo": null,
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Alfeld Rathaus 1 2005.jpg",
-      "dimensions": {
-        "width": 2638,
-        "height": 2042
-      },
-      "uncertain": "manual-review-rejected-non-destination-subject",
-      "details": "Alfeld"
-    },
-    {
-      "id": "de-bad-belzig",
-      "name": "Bad Belzig",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-belzig.js",
-      "coordinates": {
-        "lat": 52.1369,
-        "lon": 12.587
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "license-not-allowed:FAL",
-      "details": [
-        "File:Belzig,Burg Eisenhardt der Bergfried (Butterturm).jpg",
-        "File:Belzig,St.Bricciuskirche.JPG",
-        "File:Bad Belzig Postmeilensäule.JPG",
-        "File:Bricciuskirche Bad Belzig Altar.jpg",
-        "File:Bricciuskirche Bad Belzig Decke Bemalung.jpg",
-        "File:Bricciuskirche Bad Belzig Altar Kanzel.jpg",
-        "File:Bricciuskirche Bad Belzig Epitaph.jpg",
-        "File:Bricciuskirche Bad Belzig Empore Bemalung.jpg",
-        "File:Bricciuskirche Bad Belzig Kanzel.jpg",
-        "File:Bricciuskirche Bad Belzig Orgel.jpg",
-        "File:Belzig Burg Eisenhardt - panoramio - Gottfried Hoffmann -….jpg",
-        "File:Belzig Burg Eisenhardt - panoramio - Gottfried Hoffmann -… (1).jpg",
-        "File:Belzig Burg Eisenhardt - panoramio - Gottfried Hoffmann -… (2).jpg",
-        "File:Burg Eisenhardt, Belzig - geo.hlipp.de - 19453.jpg",
-        "File:Burg Eisenhardt, Belzig - geo.hlipp.de - 19937.jpg",
-        "File:15.JH. Burg Eisenhardt, Belzig - geo.hlipp.de - 19938.jpg",
-        "File:Bad Belzig - Bahnhofstrasse - geo.hlipp.de - 36439.jpg",
-        "File:Bad Belzig - Nach Coswig 7 Stunden (Bad Belzig - 7 Hours to Coswig) - geo.hlipp.de - 36441.jpg",
-        "File:Burg Eisenhardt - Torhaus (Eisenhardt Castle - Gatehouse) - geo.hlipp.de - 36442.jpg",
-        "File:Burg Eisenhardt - Innenhof (Eisenhardt Castle - Inner Courtyard) - geo.hlipp.de - 36443.jpg"
-      ]
-    },
-    {
-      "id": "de-bielefeld",
-      "name": "Bielefeld",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bielefeld.js",
-      "coordinates": {
-        "lat": 52.02,
-        "lon": 8.53
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Restaurant_%27Zum_Raben%27_Bielefeld_-_panoramio.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Restaurant_'Zum_Raben'_Bielefeld_-_panoramio.jpg",
-        "author": "INDALOMANIA",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Restaurant 'Zum Raben' Bielefeld - panoramio.jpg",
-      "dimensions": {
-        "width": 3648,
-        "height": 2432
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-bitterfeld-wolfen",
-      "name": "Bitterfeld-Wolfen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bitterfeld-wolfen.js",
-      "coordinates": {
-        "lat": 51.6236,
-        "lon": 12.33
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Rathaus_Bitterfeld-Wolfen.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Rathaus_Bitterfeld-Wolfen.jpg",
-        "author": "Bitterfeld-Wolfen",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Rathaus Bitterfeld-Wolfen.jpg",
-      "dimensions": {
-        "width": 4288,
-        "height": 2848
-      },
-      "uncertain": null,
-      "details": "Bitterfeld-Wolfen"
-    },
-    {
-      "id": "de-bleicherode",
-      "name": "Bleicherode",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bleicherode.js",
-      "coordinates": {
-        "lat": 51.4392,
-        "lon": 10.5688
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Kirche_Bleicherode.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Kirche_Bleicherode.JPG",
-        "author": "Michael Sander",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Kirche Bleicherode.JPG",
-      "dimensions": {
-        "width": 1920,
-        "height": 2560
-      },
-      "uncertain": null,
-      "details": "Bleicherode"
-    },
-    {
-      "id": "de-bochum",
-      "name": "Bochum",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bochum.js",
-      "coordinates": {
-        "lat": 51.4818,
-        "lon": 7.2162
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Bergbaumuseum_Bochum_bei_Nacht.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Bergbaumuseum_Bochum_bei_Nacht.JPG",
-        "author": "Zergy79",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Bergbaumuseum Bochum bei Nacht.JPG",
-      "dimensions": {
-        "width": 4288,
-        "height": 2848
-      },
-      "uncertain": null,
-      "details": "Bochum"
-    },
-    {
-      "id": "de-celle",
-      "name": "Celle",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/celle.js",
-      "coordinates": {
-        "lat": 52.623,
-        "lon": 10.0805
-      },
-      "photo": null,
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Schlosscelle.jpg",
-      "dimensions": {
-        "width": 1221,
-        "height": 877
-      },
-      "uncertain": "manual-review-rejected-non-destination-subject",
-      "details": "Celle"
-    },
-    {
-      "id": "de-chemnitz",
-      "name": "Chemnitz",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/chemnitz.js",
-      "coordinates": {
-        "lat": 50.8322,
-        "lon": 12.9252
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Schlo%C3%9Fkirche_am_Schlo%C3%9Fteich.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Schloßkirche_am_Schloßteich.jpg",
-        "author": "Kora27",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Schloßkirche am Schloßteich.jpg",
-      "dimensions": {
-        "width": 3888,
-        "height": 2592
-      },
-      "uncertain": null,
-      "details": "Chemnitz"
-    },
-    {
-      "id": "de-cloppenburg",
-      "name": "Cloppenburg",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/cloppenburg.js",
-      "coordinates": {
-        "lat": 52.847,
-        "lon": 8.045
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Remains_of_the_Cloppenburg_Castle_%281%29.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Remains_of_the_Cloppenburg_Castle_(1).jpg",
-        "author": "Krzysztof Golik",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Remains of the Cloppenburg Castle (1).jpg",
-      "dimensions": {
-        "width": 8005,
-        "height": 3071
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-garbsen",
-      "name": "Garbsen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/garbsen.js",
-      "coordinates": {
-        "lat": 52.425,
-        "lon": 9.598
-      },
-      "photo": null,
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Schnee - 2005.JPG",
-      "dimensions": {
-        "width": 2048,
-        "height": 1536
-      },
-      "uncertain": "manual-review-rejected-non-destination-subject",
-      "details": null
     }
   ],
   "manualReviewRejectedIds": [
@@ -665,6 +545,9 @@
     "de-geestland",
     "de-alfeld-leine",
     "de-celle",
-    "de-garbsen"
+    "de-garbsen",
+    "de-kz-gedenkstaette-dachau",
+    "de-maintal",
+    "de-bad-belzig"
   ]
 }
