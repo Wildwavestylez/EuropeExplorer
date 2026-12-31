@@ -1,11 +1,13 @@
 {
   "mode": "dry-run",
-  "batch": "Germany photo repair expanded",
+  "batch": "Germany photos slice 1/3",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
-  "previousDryRunWorkflowRun": 52955306779,
+  "previousDryRunWorkflowRun": 52960490905,
   "completedApplyWorkflowRun": 52958025096,
   "completedApplyCommit": "2d41bb441",
   "applyAfterReview": true,
-  "scriptRevision": "24cd681058c37d4129f4e709570d7cf87dc5d68e"
+  "scriptRevision": "872d66fae1e9fed47743c397a90a9e8fc33b2042",
+  "batchOffset": 0,
+  "batchSize": 30
 }
