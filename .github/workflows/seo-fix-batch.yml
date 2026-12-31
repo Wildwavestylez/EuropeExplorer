@@ -10,7 +10,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: seo-fix-batch-\${{ github.ref }}
+  group: seo-fix-batch-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   photo-repair:
@@ -30,12 +30,12 @@ jobs:
           if [ "$MODE" != "dry-run" ] && [ "$MODE" != "apply" ]; then echo "Invalid batch mode: $MODE"; exit 1; fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
       - name: Discover and verify Germany photo candidates
-        run: node scripts/seo-fix-batch.mjs \${{ steps.mode.outputs.mode == 'apply' && '--apply' || '--dry-run' }}
+        run: node scripts/seo-fix-batch.mjs ${{ steps.mode.outputs.mode == 'apply' && '--apply' || '--dry-run' }}
       - name: Upload full decision report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: seo-fix-batch-germany-\${{ steps.mode.outputs.mode }}
+          name: seo-fix-batch-germany-${{ steps.mode.outputs.mode }}
           path: artifacts/seo-fix-batch-de-report.json
           if-no-files-found: warn
           retention-days: 30
@@ -44,6 +44,7 @@ jobs:
         run: |
           npm ci
           npm run geography:photos:generate
+          npm run build:ci
           node scripts/seo-audit.mjs
       - name: Commit verified source photos, index and audit
         if: steps.mode.outputs.mode == 'apply'
