@@ -131,6 +131,9 @@ async function main(){
   const reviewed=JSON.parse(fs.readFileSync(REPORT,'utf8'));
   const keys=x=>x.map(t=>t.id+'|'+t.type).sort();
   if(!Array.isArray(reviewed.items)||reviewed.items.length<1||reviewed.items.length>batchSize)throw Error('Reviewed report batch item count invalid');
+  const currentMissing=allTargets.filter(x=>x.type==='photo-missing-registry').length,currentDuplicatePhotos=allTargets.filter(x=>x.type==='duplicate-photo').length,currentSlice=allTargets.slice(batchOffset,batchOffset+batchSize),key=x=>x.id+'|'+x.type;
+  if(reviewed.auditCounts?.missing!==currentMissing||reviewed.auditCounts?.duplicatePhoto!==currentDuplicatePhotos)throw Error('Reviewed dry-run report is stale: audit counts no longer match current SEO_AUDIT.md. Run a fresh dry-run.');
+  if(currentSlice.length!==reviewed.items.length||currentSlice.map(key).sort().join('\\n')!==reviewed.items.map(key).sort().join('\\n'))throw Error('Reviewed dry-run report does not match the current offset/size target slice. Run a fresh dry-run.');
   for(const item of reviewed.items||[]){const d=registry.destinations.find(x=>x.id===item.id);if(!d||d.country_code!==countryCode||d.source_file!==item.sourceFile||!allTargets.some(t=>t.id===item.id&&t.type===item.type))throw Error('Reviewed dry-run item no longer matches current '+countryName+' audit/registry: '+item.id);}
   report.items=reviewed.items;report.auditCounts=reviewed.auditCounts;report.summary={...reviewed.summary,applied:0};report.mode='apply';report.manualReviewRejectedIds=[...reviewedRejectIds];
   for(const item of report.items){if(reviewedRejectIds.has(item.id)&&item.photo){item.photo=null;item.uncertain='manual-review-rejected-non-destination-subject';report.summary.found=Math.max(0,report.summary.found-1);report.summary.uncertain++;}}

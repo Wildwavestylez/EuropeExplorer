@@ -1,15 +1,15 @@
 {
-  "mode": "apply",
+  "mode": "dry-run",
   "batch": "Italy photo slice offset 0: manual review rejects non-destination images for Giugliano and Imperia",
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 15,
   "expectedMissing": 56,
   "expectedDuplicatePhotos": 0,
-  "previousDryRunWorkflowRun": 53024315442,
+  "previousDryRunWorkflowRun": null,
   "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Apply Italy slice offset 15 using successful dry-run #53024315442. Manually reject it-sarre: Commons candidate title indicates a falling-roof-slate warning/safety image, not a destination photo. Keep all uncertain targets unchanged.",
+  "runNote": "Fresh Italy slice offset 15 dry-run against latest audit (46 photo findings). Reject it-sarre manually: candidate appears to be a falling-roof-slate warning image, not a destination photo. Do not apply until audit counts and exact target slice match.",
   "reviewedRejectIds": [
     "it-sarre"
   ]
