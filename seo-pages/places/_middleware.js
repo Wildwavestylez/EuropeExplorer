@@ -48,8 +48,10 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const sourceRegionLink=sourceRegionAnchors[1]?.[1]||"";
  const registeredRegion=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
  const countryCode=String(destination.country_code||destination.id?.split("-")[0]||"").toUpperCase();
- const regionEvidence=[destination.editorial_notes||"",...(destination.aliases||[]),sourceCrumb,html].join(" ").normalize("NFKD").replace(/\p{Diacritic}/gu,"").toLowerCase();
- const regionalCandidates=[...(regionRegistry.regions||[]),...registry.destinations.filter(r=>r.type==="region"&&r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route)];
+ const pageMeta=(html.match(/<meta\s+name=["']description["']\s+content=["']([^"']+)["']/i)||[])[1]||"";
+ const pageKicker=(html.match(/<p[^>]*class=["'][^"']*\bkicker\b[^"']*["'][^>]*>([\s\S]*?)<\/p>/i)||[])[1]||"";
+ const regionEvidence=[destination.editorial_notes||"",...(destination.aliases||[]),sourceCrumb,pageMeta,pageKicker].join(" ").replace(/<[^>]*>/g," ").normalize("NFKD").replace(/\p{Diacritic}/gu,"").toLowerCase();
+ const regionalCandidates=[...(regionRegistry.regions||[]),...registry.destinations.filter(r=>r.type==="region"&&r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route)].filter(r=>String(r.id||"").split("-")[0].toUpperCase()===countryCode||r.country_codes?.includes(countryCode)||String(r.country_code||"").toUpperCase()===countryCode);
  const inferredRegion=regionalCandidates.filter(r=>r.id!==destination.id&&r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&(!r.country_codes?.length||r.country_codes.includes(countryCode))&&(!r.country_code||String(r.country_code).toUpperCase()===countryCode)).map(r=>{
   const labels=[r.name,...Object.values(r.localized_names||{}),...(r.aliases||[])].filter(Boolean).map(label=>({label,key:String(label).normalize("NFKD").replace(/\p{Diacritic}/gu,"").toLowerCase()})).filter(x=>x.key.length>=4&&regionEvidence.includes(x.key));
   return labels.length?{region:r,score:Math.max(...labels.map(x=>x.key.length))}:null;
