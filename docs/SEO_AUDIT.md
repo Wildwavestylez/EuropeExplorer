@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 91 |
+| photo-missing-registry | 76 |
 | duplicate-intro | 14 |
 | duplicate-photo | 2 |
 
@@ -37,14 +37,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-toscana | 2 |
 | IT/it-valle-daosta | 1 |
 | IT/— | 7 |
-| SI/Posavska | 2 |
-| SI/si-gorenjska | 2 |
-| SI/si-goriska | 1 |
-| SI/si-jugovzhodna-slovenija | 2 |
-| SI/si-primorsko-notranjska | 2 |
-| SI/si-savinjska | 1 |
-| SI/si-zasavska | 2 |
-| SI/— | 3 |
 | SK/Prešovský kraj | 3 |
 | SK/Trenčianský kraj | 4 |
 
@@ -191,45 +183,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-toscana — Toscana** [*] photo-missing-registry
 - **it-fara-in-sabina — Fara in Sabina** [*] photo-missing-registry
 - **it-campania — Campania** [*] photo-missing-registry
-
-### SI/Posavska
-
-- **si-krsko — Krško** [*] photo-missing-registry
-- **si-brezice — Brežice** [*] photo-missing-registry
-
-### SI/si-gorenjska
-
-- **si-kranj — Kranj** [*] photo-missing-registry
-- **si-jesenice — Jesenice** [*] photo-missing-registry
-
-### SI/si-goriska
-
-- **si-nova-gorica — Nova Gorica** [*] photo-missing-registry
-
-### SI/si-jugovzhodna-slovenija
-
-- **si-novo-mesto — Novo mesto** [*] photo-missing-registry
-- **si-kocevje — Kočevje** [*] photo-missing-registry
-
-### SI/si-primorsko-notranjska
-
-- **si-postojna — Postojna** [*] photo-missing-registry
-- **si-ilirska-bistrica — Ilirska Bistrica** [*] photo-missing-registry
-
-### SI/si-savinjska
-
-- **si-celje — Celje** [*] photo-missing-registry
-
-### SI/si-zasavska
-
-- **si-trbovlje — Trbovlje** [*] photo-missing-registry
-- **si-zagorje-ob-savi — Zagorje ob Savi** [*] photo-missing-registry
-
-### SI/—
-
-- **si-jugovzhodna-slovenija — Jugovzhodna Slovenija** [*] photo-missing-registry
-- **si-primorsko-notranjska — Primorsko-notranjska** [*] photo-missing-registry
-- **si-obalno-kraska — Obalno-kraška** [*] photo-missing-registry
 
 ### SK/Prešovský kraj
 
