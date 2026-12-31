@@ -1,8 +1,8 @@
-// Dormant affiliate/hotel integration. Keep both flags OFF until partner contracts,
+// Text-only disclosure may be visible; partner scripts and Stay22 remain OFF until contracts,
 // consent UI and destination-level review are approved. No partner URLs, scripts,
 // widgets, cookies, analytics or outbound links are emitted while disabled.
 export const AFFILIATE_FEATURES = Object.freeze({
-  disclosure: false,
+  disclosure: true,
   partnerScripts: false,
   stay22HotelCta: false
 });

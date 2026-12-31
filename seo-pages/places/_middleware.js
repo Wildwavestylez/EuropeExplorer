@@ -1,6 +1,7 @@
 import registry from "../../data/geography/registry.json" with { type: "json" };
+import regionRegistry from "../../data/geography/regions.json" with { type: "json" };
 import {destinationDiscoveryHtml} from "../_lib/destination-discovery.js";
-import {localClusterDiscoveryHtml,localLandmarkDiscoveryHtml} from "../_lib/local-cluster-discovery.js";\nimport {stay22HotelCtaHtml,affiliateDisclosureHtml} from "../_lib/affiliate-dormant.js";
+import {localClusterDiscoveryHtml,localLandmarkDiscoveryHtml} from "../_lib/local-cluster-discovery.js";\nimport {stay22HotelCtaHtml,affiliateDisclosureHtml,partnerScriptsAllowed} from "../_lib/affiliate-dormant.js";
 
 // Normalize legacy landing-page colors to the Czech reference palette centrally.
 function normalizeLandingPalette(html){
@@ -28,20 +29,46 @@ function repairBreadcrumbJsonLd(html){
   return '<script type="application/ld+json">'+JSON.stringify(data).replace(/</g,'\\u003c')+'</script>';
  });
 }
+
+function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));}
+function applySEOIdentityAndBreadcrumbs(html,lang,destination){
+ const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+ const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+ const canonicalTitle=(title?.[1]||h1?.[1]||destination.name).replace(/<[^>]*>/g," ").replace(/\s*\|\s*Europe Explorer\s*$/i,"").trim();
+ const cleanH1=canonicalTitle||destination.localized_names?.[lang]||destination.name;
+ if(h1)html=html.replace(h1[0],h1[0].replace(h1[1],escapeHtml(cleanH1)));
+ if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
+ const localized=destination.localized_names?.[lang]||destination.name;
+ const region=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
+ const countryLabels={cs:"Evropa",de:"Europa",en:"Europe",es:"Europa",fr:"Europe",it:"Europa",nl:"Europa"};
+ const crumb='<nav class="ee-breadcrumbs" aria-label="Breadcrumb"><a href="/'+lang+'/">'+countryLabels[lang]+'</a> '+(region?'<span aria-hidden="true">›</span> <a href="/'+lang+escapeHtml(region.route)+'">'+escapeHtml(region.localized_names?.[lang]||region.name)+'</a> ':'')+'<span aria-hidden="true">›</span> <span aria-current="page">'+escapeHtml(localized)+'</span></nav>';
+ const css='<style>.ee-breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px clamp(22px,5.5vw,90px);font:11px system-ui,sans-serif;color:#9aabb7;background:#101c2b}.ee-breadcrumbs a{color:#e5a45f;text-decoration:none}.ee-breadcrumbs a:hover{text-decoration:underline}</style>';
+ if(!html.includes('class="ee-breadcrumbs"')){html=html.replace(/<main\b[^>]*>/i,m=>m+css+crumb);html=html.replace(/<\/main>/i,crumb+'</main>');}
+ html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
+ return html;
+}
+function blockUnconsentedPartnerScripts(html){
+ if(partnerScriptsAllowed(false))return html;
+ return html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,script=>/stay22|affiliate|partner-widget/i.test(script)?'':script);
+}
+
 function htmlResponse(body,response){const headers=new Headers(response.headers);headers.delete("content-length");headers.delete("content-encoding");headers.delete("etag");return new Response(body,{status:response.status,statusText:response.statusText,headers});}
 export async function onRequest(context){
  const response=await context.next(),type=response.headers.get("content-type")||"";
  if(!response.ok||!type.includes("text/html"))return response;
  const match=new URL(context.request.url).pathname.match(/^\/([a-z]{2})(\/places\/.*)$/);if(!match)return response;
- const [,lang,route]=match,destination=registry.destinations.find(item=>item.route===route&&item.record_status==="active");
- if(!destination||!destination.supported_languages.includes(lang))return response;
- let html=repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text()));if(!html.includes("</main>"))return htmlResponse(html,response);
+ const [,lang,route]=match;
+ const destination=registry.destinations.find(item=>item.route===route&&item.record_status==="active");
+ const regionalHub=(regionRegistry.regions||[]).find(item=>item.route===route&&item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status));
+ const page=destination||regionalHub;
+ if(!page||!page.supported_languages?.includes(lang))return response;
+ let html=blockUnconsentedPartnerScripts(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page));if(!html.includes("</main>"))return htmlResponse(html,response);
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
- const sections=[];\n // Dormant central hotel CTA: insertion point is between the editorial fact section and Nearest 8.\n // Feature flag OFF means this currently emits no HTML, outbound link, widget or tracking.\n const dormantHotelCta=stay22HotelCtaHtml(lang,destination);\n const dormantDisclosure=affiliateDisclosureHtml(lang);
+ const sections=[];\n // Dormant central hotel CTA: insertion point is between the editorial fact section and Nearest 8.\n // Feature flag OFF means this currently emits no HTML, outbound link, widget or tracking.\n const dormantHotelCta=destination?stay22HotelCtaHtml(lang,destination):"";\n const dormantDisclosure=affiliateDisclosureHtml(lang);
  const localSections=[];
- if(!hasLocalLandmarks){
+ if(destination&&!hasLocalLandmarks){
   let landmarkSection=await localLandmarkDiscoveryHtml(lang,destination.id);
   if(destination.discovery_scope==="local_cluster"&&destination.local_discovery_mode==="nearest_eight"){
    const parent=registry.destinations.find(item=>item.id===destination.parent_id&&item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&item.route&&item.supported_languages.includes(lang));
@@ -58,15 +85,16 @@ export async function onRequest(context){
   }
   if(landmarkSection)localSections.push(landmarkSection);
  }
- if(!hasLocalCluster){const areaSection=localClusterDiscoveryHtml(lang,destination.id);if(areaSection)localSections.push(areaSection);}
+ if(destination&&!hasLocalCluster){const areaSection=localClusterDiscoveryHtml(lang,destination.id);if(areaSection)localSections.push(areaSection);}
  if(localSections.length){
   const globalSectionIndex=html.search(/<section\b[^>]*\bid="destination-discovery"/);
   if(globalSectionIndex>=0)html=html.slice(0,globalSectionIndex)+dormantHotelCta+dormantDisclosure+localSections.join("")+html.slice(globalSectionIndex);
   else sections.push(dormantHotelCta,dormantDisclosure,...localSections);
  }
- if(!hasGlobal&&destination.discovery_scope!=="local_cluster"){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
+ if(destination&&!hasGlobal&&destination.discovery_scope!=="local_cluster"){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
  // Local-cluster pages must never inherit an SSR/global Nearest Eight section.
- if(destination.discovery_scope==="local_cluster")html=html.replace(/<section\b[^>]*\bid="destination-discovery"[^>]*>([\s\S]*?)<\/section>/g,(section,inner)=>inner.includes('class="destination-discovery-card"')?'':section);
+ if(destination&&destination.discovery_scope==="local_cluster")html=html.replace(/<section\b[^>]*\bid="destination-discovery"[^>]*>([\s\S]*?)<\/section>/g,(section,inner)=>inner.includes('class="destination-discovery-card"')?'':section);
+if(dormantDisclosure&&!html.includes("affiliate-disclosure")){if(/<footer\\b[^>]*>/i.test(html))html=html.replace(/<footer\\b[^>]*>/i,match=>match+dormantDisclosure);else html=html.replace(/<\\/main>/i,dormantDisclosure+"</main>");}
  if(!sections.length)return htmlResponse(html,response);
  html=html.replace("</main>",sections.join("")+"</main>");return htmlResponse(html,response);
 }

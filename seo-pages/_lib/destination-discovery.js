@@ -24,6 +24,7 @@ const COPY={
  it:{heading:"Continua a esplorare l’Europa",intro:"Le altre otto destinazioni più vicine in base alla distanza reale, anche oltre i confini nazionali.",distance:"circa",current:"Pagina attuale"},
  nl:{heading:"Ontdek verder in Europa",intro:"De acht dichtstbijzijnde andere bestemmingen op basis van de werkelijke afstand, ook over landsgrenzen heen.",distance:"ca.",current:"Huidige pagina"}
 };
+const regionalHubIds=new Set((regionRegistry.regions||[]).filter(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)).map(r=>r.id));
 const TYPE={
  cs:{city:"město",landmark:"památka",historic_area:"historická oblast",neighbourhood:"čtvrť",destination_cluster:"oblast",region:"region",natural_place:"přírodní místo",museum:"muzeum",other:"místo"},
  de:{city:"Stadt",landmark:"Sehenswürdigkeit",historic_area:"historisches Viertel",neighbourhood:"Stadtviertel",destination_cluster:"Gebiet",region:"Region",natural_place:"Naturort",museum:"Museum",other:"Ort"},
@@ -39,12 +40,12 @@ export async function destinationDiscoveryHtml(lang,id){
  const t=COPY[lang];
  if(!t)return"";
  const source=destinationRegistry.destinations.find(item=>item.id===id);
- if(source?.discovery_scope==="local_cluster")return"";
- const eligibleDestinations=(destinationRegistry.destinations||[]).filter(item=>item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&item.discovery_scope!=="local_cluster"&&item.source_file&&item.route&&item.coordinates&&item.supported_languages?.includes(lang));
+ if(source?.discovery_scope==="local_cluster"||regionalHubIds.has(id))return"";
+ const eligibleDestinations=(destinationRegistry.destinations||[]).filter(item=>item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&!regionalHubIds.has(item.id)&&item.discovery_scope!=="local_cluster"&&item.source_file&&item.route&&item.coordinates&&item.supported_languages?.includes(lang));
  const distanceKm=(a,b)=>{const rad=value=>value*Math.PI/180;const dLat=rad(b.lat-a.lat),dLon=rad(b.lon-a.lon);const h=Math.sin(dLat/2)**2+Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(dLon/2)**2;return 6371*2*Math.atan2(Math.sqrt(h),Math.sqrt(1-h));};
  const stored=LOCAL_RELATIONS[id]?.[lang]||(await getDestinationRelations(id))?.[lang]||[];
  const links=source?.coordinates?(stored.length?stored:eligibleDestinations.filter(item=>item.id!==id).map(item=>({...item,distance_km:Math.round(distanceKm(source.coordinates,item.coordinates))})).sort((a,b)=>distanceKm(source.coordinates,a.coordinates)-distanceKm(source.coordinates,b.coordinates)||a.id.localeCompare(b.id)).slice(0,8).map(item=>({id:item.id,name:item.localized_names?.[lang]||item.name,route:item.route,type:item.type,distance_km:item.distance_km}))):[];
- const activeDestinationIds=new Set((destinationRegistry.destinations||[]).filter(item=>item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&item.source_file&&item.supported_languages?.includes(lang)).map(item=>item.id));
+ const activeDestinationIds=new Set((destinationRegistry.destinations||[]).filter(item=>item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&!regionalHubIds.has(item.id)&&item.source_file&&item.supported_languages?.includes(lang)).map(item=>item.id));
  const validLinks=Array.isArray(links)?links.filter(item=>activeDestinationIds.has(item.id)&&item.route):[];
  if(validLinks.length!==8)return "";
  const region=(regionRegistry.regions||[]).find(item=>item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status)&&item.source_file&&item.route&&item.supported_languages?.includes(lang)&&item.destination_ids?.includes(id));
