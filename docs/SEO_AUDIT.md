@@ -4,14 +4,14 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T11:56:12.713Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T11:56:13.203Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
 | photo-missing-registry | 195 |
-| duplicate-intro | 96 |
+| duplicate-intro | 103 |
 | duplicate-photo | 4 |
 
 ## Findings by country / area
@@ -27,7 +27,7 @@ Generated: 2026-12-31T11:56:12.713Z | Registry active published/source_implement
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 1 |
-| DE/— | 91 |
+| DE/— | 98 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -131,6 +131,13 @@ Generated: 2026-12-31T11:56:12.713Z | Registry active published/source_implement
 - **de-friesoythe — Friesoythe** [*] photo-missing-registry
 - **de-fuerstenwalde-spree — Fürstenwalde/Spree** [*] photo-missing-registry
 - **de-garbsen — Garbsen** [*] photo-missing-registry
+- **de-goeppingen — Göppingen** [cs] duplicate-intro — matches de-filderstadt/cs
+- **de-goeppingen — Göppingen** [de] duplicate-intro — matches de-filderstadt/de
+- **de-goeppingen — Göppingen** [en] duplicate-intro — matches de-filderstadt/en
+- **de-goeppingen — Göppingen** [es] duplicate-intro — matches de-filderstadt/es
+- **de-goeppingen — Göppingen** [fr] duplicate-intro — matches de-filderstadt/fr
+- **de-goeppingen — Göppingen** [it] duplicate-intro — matches de-filderstadt/it
+- **de-goeppingen — Göppingen** [nl] duplicate-intro — matches de-filderstadt/nl
 - **de-gotha — Gotha** [*] photo-missing-registry
 - **de-hagen — Hagen** [*] photo-missing-registry
 - **de-hameln — Hameln** [*] photo-missing-registry
