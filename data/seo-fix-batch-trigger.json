@@ -1,6 +1,6 @@
 {
   "mode": "dry-run",
-  "batch": "Germany photo audit slice offset 55 size 15",
+  "batch": "Germany photo audit slice offset 70 size 15",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
   "previousDryRunWorkflowRun": null,
@@ -8,7 +8,7 @@
   "completedApplyCommit": null,
   "applyAfterReview": true,
   "scriptRevision": "3bd2a09265542ba552cd19416e851abc72b01b22",
-  "batchOffset": 55,
+  "batchOffset": 70,
   "batchSize": 15,
-  "runNote": "Dry-run candidate selection for Germany photo audit offset 55, size 15; no source changes applied."
+  "runNote": "Dry-run candidate selection for Germany photo audit offset 70, size 15; no source changes applied."
 }
