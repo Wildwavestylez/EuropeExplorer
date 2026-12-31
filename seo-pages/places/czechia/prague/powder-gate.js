@@ -8,7 +8,7 @@ const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY={cs:'Česko',de:'Tschechien',en:'Czechia',es:'Chequia',fr:'Tchéquie',it:'Cechia',nl:'Tsjechië'}
 const CITY={cs:'Praha',de:'Prag',en:'Prague',es:'Praga',fr:'Prague',it:'Praga',nl:'Praag'}
 const NAME={"cs":"Prašná brána","de":"Pulverturm","en":"Powder Gate Tower","es":"Torre de la Pólvora","fr":"Tour de la Poudrière","it":"Torre delle Polveri","nl":"Kruittoren"}
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Prague_07-2016_Powder_Tower_from_Republic_Square.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Prague_07-2016_Powder_Tower_from_Republic_Square.jpg',author:'A.Savin',license:'Free Art License 1.3 (FAL 1.3)',licenseUrl:'https://artlibre.org/licence/lal/en/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Powder_Tower,_Prague.jpg?width=1280',filePage:'https://commons.wikimedia.org/wiki/File:Powder_Tower,_Prague.jpg',author:'Yair Haklai',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const T={
   "cs": {
     "locale": "cs_CZ",
