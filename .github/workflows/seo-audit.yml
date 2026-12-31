@@ -19,6 +19,8 @@ jobs:
         run: node scripts/geography/generate-static-seo.mjs
       - name: Run active SEO page audit
         run: node scripts/seo-audit.mjs
+      - name: Run all-active-page Plzen template conformance audit
+        run: node scripts/seo-template-audit.mjs
       - name: Commit generated audit report to main
         env:
           GH_TOKEN: ${{ github.token }}
