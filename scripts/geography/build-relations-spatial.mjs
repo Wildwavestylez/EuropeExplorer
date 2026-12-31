@@ -75,6 +75,7 @@ export async function buildRelationsFromSpatialShards({
   };
   const diagnostics = {
     source_count: active.length,
+    regional_hub_exclusions: regionalHubIds.size,
     loaded_cell_count: 0,
     unique_cell_file_count: 0,
     loaded_destination_count: 0
