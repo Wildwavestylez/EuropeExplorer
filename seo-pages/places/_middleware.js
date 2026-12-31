@@ -36,7 +36,7 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
  const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
  const cleanH1=destination.localized_names?.[lang]||destination.name;
- if(h1){const opening=h1[0].match(/^<h1\\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
+ if(h1){const opening=h1[0].match(/^<h1\\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
  if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
  const localized=destination.localized_names?.[lang]||destination.name;
  const region=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
@@ -45,10 +45,10 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const css='<style>.ee-breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px clamp(22px,5.5vw,90px);font:11px system-ui,sans-serif;color:#9aabb7;background:#101c2b}.ee-breadcrumbs a{color:#e5a45f;text-decoration:none}.ee-breadcrumbs a:hover{text-decoration:underline}</style>';
  // Reference-template pages may already render a localized breadcrumb in the hero.
  // Keep it as the single upper trail; middleware still appends the standard lower trail.
- const hasPageBreadcrumb=/<nav\\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow)[^"']*["'])[^>]*>/i.test(html);
+ const hasPageBreadcrumb=/<nav\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow)[^"']*["'])[^>]*>/i.test(html);
  const hasMiddlewareBreadcrumb=html.includes('class="ee-breadcrumbs"');
  if(!hasPageBreadcrumb&&!hasMiddlewareBreadcrumb)html=html.replace(/<main\\b[^>]*>/i,m=>m+css+crumb);
- html=html.replace(/<\\/main>/i,crumb+'</main>');
+ html=html.replace(/<\/main>/i,crumb+'</main>');
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
 }
