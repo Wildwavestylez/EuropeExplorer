@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "hr-tucepi",
+      "name": "Tučepi",
+      "route": "/places/croatia/tucepi",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.2678,
+        "lon": 17.058
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tučepi",
+        "de": "Tučepi",
+        "en": "Tučepi",
+        "es": "Tučepi",
+        "fr": "Tučepi",
+        "it": "Tučepi",
+        "nl": "Tučepi"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
