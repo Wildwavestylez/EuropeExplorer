@@ -28,8 +28,13 @@ const sharedSignature = crypto.createHash('sha256').update([
   fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/destination-discovery.js'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/local-cluster-discovery.js'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/country-guide-renderer.js'), 'utf8'),
-  fs.readFileSync(path.join(ROOT, 'data/geography/regions.json'), 'utf8')
+  fs.readFileSync(path.join(ROOT, 'data/geography/regions.json'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'data/geography/breadcrumb-areas.json'), 'utf8')
 ].join('\\n')).digest('hex')
+if (previousCache.shared_signature !== sharedSignature) {
+  console.log('Incremental static SEO disabled: shared render signature changed or missing; refreshing the complete HTML baseline.')
+  incrementalMode = false
+}
 fs.mkdirSync(CACHE_PAGES, { recursive: true })
 const PUBLIC = path.join(ROOT, 'public')
 const ORIGIN = 'https://europe-explorer.org'
@@ -54,7 +59,8 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
     'seo-pages/_lib/destination-discovery.js',
     'seo-pages/_lib/local-cluster-discovery.js',
     'seo-pages/_lib/country-guide-renderer.js',
-    'data/geography/regions.json'
+    'data/geography/regions.json',
+    'data/geography/breadcrumb-areas.json'
   ])
   if (changedFiles.some(file => sharedRenderDependencies.has(file))) {
     console.log('Incremental render disabled: shared HTML dependency changed; refreshing full static SEO baseline.')
@@ -373,7 +379,7 @@ for (const [cacheKey, entry] of Object.entries(previousCache.entries || {})) {
   fs.rmSync(cachedPath, { force: true })
   fs.rmSync(publicPath, { force: true })
 }
-fs.writeFileSync(CACHE_MANIFEST, JSON.stringify({ schema_version: 1, entries: cacheEntries }, null, 2) + '\n')
+fs.writeFileSync(CACHE_MANIFEST, JSON.stringify({ schema_version: 2, shared_signature: sharedSignature, entries: cacheEntries }, null, 2) + '\n')
 fs.writeFileSync(path.join(PUBLIC, '_routes.json'), JSON.stringify(routes, null, 2) + '\n')
 if (validationErrors.length) {
   const byKind = {}
