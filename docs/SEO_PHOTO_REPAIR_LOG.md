@@ -39,3 +39,12 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - No duplicate-photo finding was changed. Kufstein and Korbach remain untouched.
 - Decision report artifact: workflow run #53042739456, artifact #18360734758.
 - Status at review: decisions recorded; apply pending.
+
+
+## Germany batch 1 — apply workflow #53043570679
+
+- Dry-run #53042739456 reviewed 15 targets: 8 safe Wikimedia candidates applied; 7 uncertain/rejected candidates left unchanged and recorded above.
+- Apply report confirms `targets: 15`, `found: 8`, `uncertain: 7`, `applied: 8`; report committed by bot as `c8ed483a4131f11aaf41e097d369ee229a9a35d3`.
+- Applied destinations: Frankfurt Altstadt, Bergen, Bielefeld, Bitterfeld-Wolfen, Bleicherode, Bochum, Chemnitz and Cloppenburg.
+- The first audit/Validate pair #53043570697 / #53043570713 ran against trigger commit `f0c623ce`, before the bot's source-photo commit. A fresh audit against `c8ed483a` is required before closing this batch; expected photo-missing count is 59 (Germany 37), pending confirmation.
+- Duplicate-photo findings (Kufstein and Korbach) remain untouched.
