@@ -185,6 +185,11 @@ function enforceDisclosureAndLanguagePlacement(html,lang,destination){
  }
  return html;
 }
+function enforcePlzenLanguageLinkCss(html){
+ const css='<style id="ee-plzen-language-link-standard">header.top nav.langs a:link,header.top nav.langs a:visited,header nav.ee-language-switcher a:link,header nav.ee-language-switcher a:visited,header nav.languages a:link,header nav.languages a:visited,header nav[aria-label="Language"] a:link,header nav[aria-label="Language"] a:visited,header nav[aria-label="Languages"] a:link,header nav[aria-label="Languages"] a:visited{color:#81919d!important;text-decoration:none!important;border-bottom:0!important;box-shadow:none!important;font:10px "DM Mono",monospace!important;padding:7px 8px!important;border-radius:4px!important;background:transparent!important}header.top nav.langs a:hover,header.top nav.langs a:focus-visible,header.top nav.langs a.active,header.top nav.langs a[aria-current="page"],header nav.ee-language-switcher a:hover,header nav.ee-language-switcher a:focus-visible,header nav.ee-language-switcher a[aria-current="page"],header nav.languages a:hover,header nav.languages a:focus-visible,header nav.languages a.active,header nav.languages a[aria-current="page"],header nav[aria-label="Language"] a:hover,header nav[aria-label="Language"] a:focus-visible,header nav[aria-label="Language"] a.active,header nav[aria-label="Language"] a[aria-current="page"],header nav[aria-label="Languages"] a:hover,header nav[aria-label="Languages"] a:focus-visible,header nav[aria-label="Languages"] a.active,header nav[aria-label="Languages"] a[aria-current="page"]{color:#f2a65a!important;text-decoration:none!important;border-bottom:0!important;box-shadow:none!important;background:#263647!important;outline-color:#f2a65a!important}</style>';
+ if(html.includes('id="ee-plzen-language-link-standard"'))return html;
+ return html.replace(/<\\/head>/i,css+'</head>');
+}
 function removeDuplicateEditorialHeadings(html){
  return html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,main=>{
   const seen=new Set();let discoverySeen=false;
@@ -225,6 +230,7 @@ export async function onRequest(context){
  html=stripDestinationCharacterizingPlaces(html);
  html=blockUnconsentedPartnerScripts(html);
  html=enforceDisclosureAndLanguagePlacement(html,lang,page);
+ html=enforcePlzenLanguageLinkCss(html);
  html=stripLegacyPlaceCardGrids(html);if(!html.includes("</main>"))return htmlResponse(html,response);
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
