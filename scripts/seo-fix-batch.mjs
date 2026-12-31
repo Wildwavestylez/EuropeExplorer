@@ -9,9 +9,11 @@ const blocked=/\b(map|karte|plan|plano|logo|logotype|icon|flag|coat of arms|wapp
 const headers={'User-Agent':'EuropeExplorer-SEOFixBatch/1.0 (https://europe-explorer.org)','Accept':'application/json'};
 const norm=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const clean=s=>String(s||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').trim();
+let lastApiRequestAt=0;
 async function api(url){
  if(apiCache[url])return apiCache[url];
  for(let attempt=0;attempt<8;attempt++){
+  const pause=Math.max(0,1200-(Date.now()-lastApiRequestAt));if(pause)await new Promise(resolve=>setTimeout(resolve,pause));lastApiRequestAt=Date.now();
   const r=await fetch(url,{headers});
   if(r.ok){const data=await r.json();apiCache[url]=data;fs.mkdirSync(path.dirname(CACHE),{recursive:true});fs.writeFileSync(CACHE,JSON.stringify(apiCache));return data;}
   if((r.status===429||r.status===503)&&attempt<7){
