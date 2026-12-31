@@ -2625,7 +2625,7 @@ První společně potvrzené destinace v pořadí výroby:
 2601. Metković – významné město župy, říční centrum u Neretvy s přírodním zázemím a přístupem k deltě — HOTOVO
 2602. Čakovec – správní centrum župy, historické město s hradem Zrinski a kulturním centrem — HOTOVO
 2603. Prelog – významné město župy, centrum u Drávy s přehradou, rekreací a přírodním okolím — HOTOVO
-2604. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti
+2604. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti — HOTOVO
 2605. Rovinj – ikonické istrijské letovisko s benátským starým městem, přístavem, ostrovy a plážemi
 2606. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty
 2607. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem
