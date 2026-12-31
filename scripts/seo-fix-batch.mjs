@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ROOT=process.cwd(), AUDIT=path.join(ROOT,'docs/SEO_AUDIT.md'), REG=path.join(ROOT,'data/geography/registry.json'), INDEX=path.join(ROOT,'data/geography/destination-photos.json'), REPORT=path.join(ROOT,'artifacts/seo-fix-batch-de-report.json');
+const ROOT=process.cwd(), trigger=JSON.parse(fs.readFileSync(path.join(ROOT,'data/seo-fix-batch-trigger.json'),'utf8')), reviewedRejectIds=new Set(trigger.reviewedRejectIds||[]), AUDIT=path.join(ROOT,'docs/SEO_AUDIT.md'), REG=path.join(ROOT,'data/geography/registry.json'), INDEX=path.join(ROOT,'data/geography/destination-photos.json'), REPORT=path.join(ROOT,'artifacts/seo-fix-batch-de-report.json');
 const mode=process.argv.includes('--apply')||process.argv.includes('--apply-report')?'apply':'dry-run', countryCode=String(process.env.SEO_FIX_COUNTRY||'DE').toUpperCase(), countrySlug=countryCode.toLowerCase(), countryName=({DE:'Germany',IT:'Italy',CH:'Switzerland',CZ:'Czechia',SI:'Slovenia',HR:'Croatia'})[countryCode]||countryCode, radius=2000, wikiRadius=15000, minWidth=1200, minHeight=700, batchSize=Number(process.env.SEO_FIX_BATCH_SIZE||15), batchOffset=Number(process.env.SEO_FIX_BATCH_OFFSET||0), CACHE=path.join(ROOT,'artifacts/seo-fix-batch-api-cache.json');
 const apiCache=fs.existsSync(CACHE)?JSON.parse(fs.readFileSync(CACHE,'utf8')):{};
 const allowed=/^(CC0(?: 1\.0)?|Public domain(?: dedication)?|CC BY(?: 3\.0| 4\.0)?|CC BY-SA(?: 3\.0| 4\.0)?)$/i;
@@ -147,7 +147,7 @@ async function main(){
 }
 const used=new Set(Object.values(index.photos||{}).map(x=>x.src));
  for(const t of targets){const d=registry.destinations.find(x=>x.id===t.id);let r=null;try{for(const lang of ['de','cs','en']){r=await pageImage(d,lang);if(r?.photo)break;await new Promise(ok=>setTimeout(ok,150));}if(!r?.photo)r=await geoSearch(d);}catch(e){r={uncertain:'api-error:'+e.message};}
-  if(r?.photo){const dup=index.photos?.[t.duplicateOf]?.src;if(dup&&r.photo.src===dup)r={uncertain:'image-is-duplicate-of-'+t.duplicateOf};else if(used.has(r.photo.src))r={uncertain:'image-already-used-by-another-destination'};}
+  if(r?.photo&&reviewedRejectIds.has(t.id))r={uncertain:'manual-review-rejected-non-destination-subject'};if(r?.photo){const dup=index.photos?.[t.duplicateOf]?.src;if(dup&&r.photo.src===dup)r={uncertain:'image-is-duplicate-of-'+t.duplicateOf};else if(used.has(r.photo.src))r={uncertain:'image-already-used-by-another-destination'};}
   const item={...t,sourceFile:d.source_file,coordinates:d.coordinates,photo:r?.photo||null,source:r?.source||null,fileTitle:r?.title||null,dimensions:r?.dimensions||null,uncertain:r?.uncertain||r?.issues?.join(';')||null,details:r?.candidateTitles||r?.nearbyTitles||r?.pageTitle||null};if(item.photo){report.summary.found++;used.add(item.photo.src);}else report.summary.uncertain++;report.items.push(item);await new Promise(ok=>setTimeout(ok,250));
  }
  fs.mkdirSync(path.dirname(REPORT),{recursive:true});fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');

@@ -1,13 +1,17 @@
 {
-  "mode": "apply",
-  "batch": "Italy photo apply slice offset 0 size 15; apply reviewed Wikimedia-safe candidates only",
+  "mode": "dry-run",
+  "batch": "Italy photo slice offset 0: manual review rejects non-destination images for Giugliano and Imperia",
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 0,
   "expectedMissing": 56,
   "expectedDuplicatePhotos": 0,
-  "previousDryRunWorkflowRun": 53020337625,
+  "previousDryRunWorkflowRun": null,
   "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Apply only 12 reviewed safe candidates from successful IT dry-run #53020337625; 3 uncertain remain untouched."
+  "runNote": "Rerun dry-run with manual safety override: reject bakery/auto subject images as not sufficiently destination-representative; apply only remaining verified safe city/location photos.",
+  "reviewedRejectIds": [
+    "it-giugliano-in-campania",
+    "it-imperia"
+  ]
 }
