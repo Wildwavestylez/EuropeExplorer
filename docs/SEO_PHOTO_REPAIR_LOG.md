@@ -80,13 +80,13 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - Final fresh audit #53048347460: photo-missing-registry 45 → 39; German photo-missing 23 → 17. The two duplicate-photo findings remain unchanged (including Korbach).
 - Validate #53048347441 completed SUCCESS. Cloudflare deployment for the latest audit refresh commit `93118404d327cdc0e4555e7d3c0c3d39159d2091` completed SUCCESS with both canonical aliases.
 
-## Germany batch 4 — final 15-target recheck (dry-run #53049539873)
+## Germany batch 4 — final 17-target reconciliation (dry-run #53053728928)
 
-- Fresh audit snapshot: 17 German photo-missing findings; 1 German duplicate-photo finding. The bounded slice contained 15 targets.
-- Dry-run report: 15 targets, 0 safe candidates, 15 uncertain/rejected, 0 applied. Existing manual rejections and ambiguous candidates remained unchanged; no licence, author, subject-match or score-margin issue was overridden.
-- The 15 reviewed IDs were KZ-Gedenkstätte Dachau, Maintal, Geestland, Alfeld (Leine), Bad Belzig, Celle, Garbsen, Moormerland, Nienburg/Weser, Nordhausen, Remscheid, Storkow (Mark), Warendorf, Witten and Wittmund. The remaining two German findings, Witzenhausen and Elmshorn, were already rejected and recorded in batch 3.
-- Dry-run artifact: #18365550433. No apply was run because there were no safe candidates. German photo-missing count remains 17; global photo-missing remains 39; duplicate-photo findings remain 2.
-- Validate #53049539908 and SEO audit #53049539971 completed SUCCESS. Cloudflare deployment for `a8454ea2` completed SUCCESS with both canonical aliases.
+- The refreshed audit contained exactly 17 German photo-missing targets. All 17 had already been rejected or left uncertain in earlier documented Wikimedia reviews; no previously rejected candidate was reconsidered for application.
+- Dry-run report: 17 targets, 0 safe candidates, 17 uncertain/rejected, 0 applied. Reasons retained in artifact #18366398723 include insufficient candidate margin, disallowed Attribution/FAL licences, and prior manual non-destination-subject rejections. No apply was run.
+- Target IDs: KZ-Gedenkstätte Dachau, Maintal, Geestland, Alfeld (Leine), Bad Belzig, Celle, Garbsen, Moormerland, Nienburg/Weser, Nordhausen, Remscheid, Storkow (Mark), Warendorf, Witten, Wittmund, Witzenhausen and Elmshorn.
+- German photo-missing count remains 17; global photo-missing remains 32 after Italy and Slovakia repairs. Duplicate-photo findings are now 0 after the Kufstein/Korbach corrections.
+- Validate #53053728911 and SEO audit #53053728980 completed SUCCESS on trigger commit 5257be28. Cloudflare deployment a59f2f8c completed SUCCESS with both canonical aliases. No design or checker changes.
 
 ## Italy remaining batch — apply #53051186425, HTTPS/index correction
 
@@ -104,10 +104,20 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - Applied: Stará Ľubovňa (Miro Svorc, CC BY-SA 3.0; castle/monument), Stropkov (Ing.Mgr.Jozef Kotulič, CC BY-SA 4.0; SNP square), Svidník (Szodorai Imre [Hun], CC BY 3.0; image caption identifies Svidník), Bojnice (Noemi Alzayadi, CC BY-SA 4.0; Bojnice Castle), Prievidza (Doronenko, CC BY-SA 4.0; St Bartholomew church).
 - Left unchanged: Myjava (Commons metadata did not provide a distinct creator name; the uploader/file name was not accepted as author) and Partizánske (candidate depicts a cemetery, not a representative destination view).
 - Apply report confirms 7 targets, 5 found/applied, 2 uncertain left unchanged. Initial apply attempt failed only at `git add seo-pages/places/undefined` because the workflow country-slug map omitted SK. Added the explicit `SK:'slovakia'` mapping in workflow commit `89d966ea561efe2181aaf2ccf7bdf2f8f45220ec`; checker and selection criteria unchanged. Successful apply bot commit: `6d387fbca9e3c58305e570f3f469126a23923d51`.
-- Slovakia photo-missing count is expected to fall 7 → 2; total photo-missing 37 → 32. Fresh audit and production validation are pending after the final deduplication corrections below.
+- Slovakia photo-missing count fell 7 → 2; total photo-missing after Slovakia fell 37 → 32. Validate #53052921100 completed SUCCESS. Fresh audit after the final deduplication corrections confirmed 32 photo-missing findings and 0 duplicate-photo findings.
 
 ## Duplicate-photo corrections — Kufstein and Frankenberg (Eder)
 
 - Kufstein had been using `Kitzbuehel07.JPG`, which Commons identifies as the historic town centre of Kitzbühel; the Kitzbühel page correctly retains it. Replaced only Kufstein with `Kufstein Altstadt 1.jpg` (old town of Kufstein), author Zairon, CC BY-SA 4.0, 4,536×2,885. Commons: https://commons.wikimedia.org/wiki/File:Kufstein_Altstadt_1.jpg.
 - Korbach correctly uses `Korbach_St.Killian_von_Südosten.jpg` (St Kilian in Korbach), author An-d, CC BY-SA 3.0. Frankenberg (Eder) had the wrong Korbach image URL while its file-page metadata already named the correct `Rathaus_Frankenberg_vom_Untermarkt.jpg`; corrected its image URL to that town hall image, author Stefan Flöper, CC BY-SA 4.0, 1,920×2,560. Commons: https://commons.wikimedia.org/wiki/File:Rathaus_Frankenberg_vom_Untermarkt.jpg.
 - Updated both SEO source pages and `data/geography/destination-photos.json`. The index now has no duplicate source URLs across all entries; Kufstein and Korbach findings are expected to clear on the fresh audit. No other photos or design files changed.
+
+
+## Final photo-repair checkpoint — 2027-01-01
+
+- Photo-missing registry findings: 67 baseline → 32 current. Breakdown: Germany 17, Italy 13, Slovakia 2. Two duplicate-photo findings were both resolved; current duplicate-photo count is 0.
+- Germany batch 4 was a 17-target dry-run-only reconciliation: 0 safe, 17 uncertain/rejected, 0 applied. All prior rejections remain documented; no checker weakening or new photo acceptance.
+- Italy 15-target batch applied 2 safe photos; 13 remain uncertain/rejected. Slovakia 7-target batch applied 5 safe photos; 2 remain uncertain/rejected.
+- Kufstein now has its own verified old-town photo (Zairon, CC BY-SA 4.0); Frankenberg (Eder) now has its own town-hall photo (Stefan Flöper, CC BY-SA 4.0); Korbach retains its correct St Kilian image.
+- Latest Germany reconciliation Validate #53053728911 and SEO audit #53053728980: SUCCESS. Cloudflare deployment a59f2f8c: SUCCESS with https://europe-explorer.org and https://www.europe-explorer.org.
+- No design, template or Plzeň visual-standard changes. Validation and photo-index checkers were not weakened.
