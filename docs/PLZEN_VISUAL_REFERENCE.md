@@ -337,3 +337,6 @@ Implementation note (2026-12-31): shared middleware recognizes source breadcrumb
 - Preserve the standard lower breadcrumbs/footer trail.
 - The space between the “Did you know?” panel and Nearest 8 remains reserved for the dormant Stay22 CTA; affiliate feature flag stays OFF, so no visible CTA/widget is rendered.
 - Shared middleware applies the cleanup to all active destination pages and seven locales. Audit rendered output in multiple countries/locales and assert one Plzeň-standard upper breadcrumb, no Europe-prefix middle row, and intact lower breadcrumb.
+
+
+CI trigger note (2026-12-31): middleware regex literals corrected in commit `40e59d9` after static SEO render reported `Invalid regular expression flags`. This note is a small main-branch trigger commit; follow-up CI must confirm one Plzeň-style upper breadcrumb, no Europe-prefix upper/middle row, lower breadcrumb intact, and production deploy SUCCESS. Do not weaken audit checks to make the run pass.
