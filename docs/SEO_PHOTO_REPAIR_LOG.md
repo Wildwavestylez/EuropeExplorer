@@ -87,3 +87,13 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - The 15 reviewed IDs were KZ-Gedenkstätte Dachau, Maintal, Geestland, Alfeld (Leine), Bad Belzig, Celle, Garbsen, Moormerland, Nienburg/Weser, Nordhausen, Remscheid, Storkow (Mark), Warendorf, Witten and Wittmund. The remaining two German findings, Witzenhausen and Elmshorn, were already rejected and recorded in batch 3.
 - Dry-run artifact: #18365550433. No apply was run because there were no safe candidates. German photo-missing count remains 17; global photo-missing remains 39; duplicate-photo findings remain 2.
 - Validate #53049539908 and SEO audit #53049539971 completed SUCCESS. Cloudflare deployment for `a8454ea2` completed SUCCESS with both canonical aliases.
+
+## Italy remaining batch — apply #53051186425, HTTPS/index correction
+
+- Fresh dry-run #53050378242 reviewed 15 Italian targets against the audit snapshot of 39 photo-missing findings and 2 duplicate-photo findings. It found two safe candidates and left 13 uncertain/rejected.
+- Approved Montevarchi: `File:Panoramamontevarchi.jpg`, a panorama explicitly described as Montevarchi from Cecchettino Hill, author Elio Rossi, CC BY-SA 3.0, 3072×2304. Commons file page: https://commons.wikimedia.org/wiki/File:Panoramamontevarchi.jpg.
+- Approved Toscana regional hub: `File:Moonfeld_toscana.jpg`, a field of poppies explicitly described as being in Toscana, author Jürgen Kofler, CC BY-SA 3.0, 1600×1200. Commons file page: https://commons.wikimedia.org/wiki/File:Moonfeld_toscana.jpg.
+- Left unchanged: Giulianova, Imperia, Porto Sant’Elpidio, Friuli-Venezia Giulia, Codroipo, Fara in Sabina and Campania (candidate-score margin too small); Venafro (CC BY 2.0 outside the allowlist); Giugliano in Campania, Firenze, Sarre, Pordenone and Forlì (candidate subject did not establish the destination match).
+- Apply report confirms 15 targets, 2 found, 13 uncertain and 2 applied. Apply bot commit: `c7d1a950bde1cce08a63594060b4e80d2f4b82fd`.
+- The first generated photo index did not include the two new entries because their metadata URLs used HTTP. Both page metadata URLs were normalized to HTTPS and the exact records were synchronized into `data/geography/destination-photos.json` in commit `747149cca7e666c21a319322cc97f91fa8d47384`. The strict checker was not changed.
+- Expected photo-missing count after the index correction: 39 → 37; Italy 15 → 13. Both duplicate-photo findings remain untouched. Fresh audit, Validate and Cloudflare canonical deployment are pending for the corrected index commit.
