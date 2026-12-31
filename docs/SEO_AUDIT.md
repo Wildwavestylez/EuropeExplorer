@@ -4,7 +4,7 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T12:24:44.503Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T12:26:19.508Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
@@ -12,7 +12,7 @@ Generated: 2026-12-31T12:24:44.503Z | Registry active published/source_implement
 |---|---:|
 | photo-missing-registry | 195 |
 | duplicate-intro | 88 |
-| upper-breadcrumb-count | 11 |
+| upper-breadcrumb-count | 55 |
 | duplicate-photo | 4 |
 
 ## Findings by country / area
@@ -35,7 +35,7 @@ Generated: 2026-12-31T12:24:44.503Z | Registry active published/source_implement
 | HR/hr-krapinsko-zagorska-zupanija | 2 |
 | HR/— | 9 |
 | IT/it-abruzzo | 4 |
-| IT/it-calabria | 13 |
+| IT/it-calabria | 53 |
 | IT/it-campania | 3 |
 | IT/it-emilia-romagna | 1 |
 | IT/it-lazio | 1 |
@@ -48,7 +48,7 @@ Generated: 2026-12-31T12:24:44.503Z | Registry active published/source_implement
 | IT/it-toscana | 14 |
 | IT/it-trentino-alto-adige | 32 |
 | IT/it-valle-daosta | 2 |
-| IT/— | 66 |
+| IT/— | 70 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -237,19 +237,59 @@ Generated: 2026-12-31T12:24:44.503Z | Registry active published/source_implement
 
 ### IT/it-calabria
 
-- **it-catanzaro — Catanzaro** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
-- **it-lamezia-terme — Lamezia Terme** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
-- **it-cosenza — Cosenza** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
-- **it-corigliano-rossano — Corigliano-Rossano** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
-- **it-crotone — Crotone** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
-- **it-isola-di-capo-rizzuto — Isola di Capo Rizzuto** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
+- **it-catanzaro — Catanzaro** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-catanzaro — Catanzaro** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-catanzaro — Catanzaro** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-catanzaro — Catanzaro** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-catanzaro — Catanzaro** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-lamezia-terme — Lamezia Terme** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-lamezia-terme — Lamezia Terme** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-lamezia-terme — Lamezia Terme** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-lamezia-terme — Lamezia Terme** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-lamezia-terme — Lamezia Terme** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-cosenza — Cosenza** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-cosenza — Cosenza** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-cosenza — Cosenza** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-cosenza — Cosenza** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-cosenza — Cosenza** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-corigliano-rossano — Corigliano-Rossano** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-corigliano-rossano — Corigliano-Rossano** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-corigliano-rossano — Corigliano-Rossano** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-corigliano-rossano — Corigliano-Rossano** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-corigliano-rossano — Corigliano-Rossano** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-crotone — Crotone** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-crotone — Crotone** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-crotone — Crotone** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-crotone — Crotone** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-crotone — Crotone** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-isola-di-capo-rizzuto — Isola di Capo Rizzuto** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-isola-di-capo-rizzuto — Isola di Capo Rizzuto** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-isola-di-capo-rizzuto — Isola di Capo Rizzuto** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-isola-di-capo-rizzuto — Isola di Capo Rizzuto** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-isola-di-capo-rizzuto — Isola di Capo Rizzuto** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
 - **it-isola-di-capo-rizzuto — Isola di Capo Rizzuto** [nl] duplicate-intro — matches it-isola-di-capo-rizzuto/cs
-- **it-reggio-calabria — Reggio Calabria** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
+- **it-reggio-calabria — Reggio Calabria** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-reggio-calabria — Reggio Calabria** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-reggio-calabria — Reggio Calabria** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-reggio-calabria — Reggio Calabria** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-reggio-calabria — Reggio Calabria** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
 - **it-reggio-calabria — Reggio Calabria** [nl] duplicate-intro — matches it-reggio-calabria/cs
-- **it-gioia-tauro — Gioia Tauro** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
-- **it-vibo-valentia — Vibo Valentia** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
+- **it-gioia-tauro — Gioia Tauro** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-gioia-tauro — Gioia Tauro** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-gioia-tauro — Gioia Tauro** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-gioia-tauro — Gioia Tauro** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-gioia-tauro — Gioia Tauro** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-vibo-valentia — Vibo Valentia** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-vibo-valentia — Vibo Valentia** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-vibo-valentia — Vibo Valentia** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-vibo-valentia — Vibo Valentia** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-vibo-valentia — Vibo Valentia** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
 - **it-vibo-valentia — Vibo Valentia** [nl] duplicate-intro — matches it-vibo-valentia/cs
-- **it-tropea — Tropea** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
+- **it-tropea — Tropea** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-tropea — Tropea** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-tropea — Tropea** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-tropea — Tropea** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-tropea — Tropea** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
 
 ### IT/it-campania
 
@@ -426,7 +466,11 @@ Generated: 2026-12-31T12:24:44.503Z | Registry active published/source_implement
 - **it-chieti — Chieti** [*] photo-missing-registry
 - **it-lanciano — Lanciano** [*] photo-missing-registry
 - **it-campania — Campania** [*] photo-missing-registry
-- **it-calabria — Calabria** [de] upper-breadcrumb-count — expected exactly one before H1, found 2
+- **it-calabria — Calabria** [cs] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-calabria — Calabria** [es] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-calabria — Calabria** [fr] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-calabria — Calabria** [it] upper-breadcrumb-count — expected exactly one before H1, found 0
+- **it-calabria — Calabria** [nl] upper-breadcrumb-count — expected exactly one before H1, found 0
 
 ### SI/Posavska
 
