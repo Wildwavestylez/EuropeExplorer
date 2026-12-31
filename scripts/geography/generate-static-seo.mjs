@@ -19,6 +19,7 @@ const CACHE_PAGES = path.join(CACHE_ROOT, 'pages')
 const CACHE_MANIFEST = path.join(CACHE_ROOT, 'manifest.json')
 const previousCache = fs.existsSync(CACHE_MANIFEST) ? JSON.parse(fs.readFileSync(CACHE_MANIFEST, 'utf8')) : { entries: {} }
 const cacheEntries = {}
+let renderErrorStackLogged = false
 const sharedSignature = crypto.createHash('sha256').update([
   fs.readFileSync(path.join(ROOT, 'scripts/geography/generate-static-seo.mjs'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'scripts/geography/static-seo-targets.mjs'), 'utf8'),
@@ -359,6 +360,7 @@ for (const destination of renderTargets) {
     fs.writeFileSync(cacheOutput, html, 'utf8')
     generated++
    } catch (error) {
+    if (!renderErrorStackLogged) { console.error(error.stack || error.message); renderErrorStackLogged = true }
     validationErrors.push(destination.id + ' [' + lang + ']: render failed: ' + error.message)
    }
   }
