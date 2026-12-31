@@ -119,7 +119,10 @@ const localMembers = registry.destinations.filter(destination =>
 
 test("local-cluster destinations are excluded from global relation shards and use local navigation", async () => {
   assert.ok(localMembers.some(member => member.id === "it-rome-trastevere"));
-  assert.ok(localMembers.some(member => member.id === "de-festung-marienberg"));
+  assert.ok(localMembers.some(member => member.id === "at-belvedere"));
+  const pausedLocalMember = registry.destinations.find(destination => destination.id === "de-festung-marienberg");
+  assert.equal(pausedLocalMember?.record_status, "paused", "deactivated local landmark remains in registry but is paused");
+  assert.ok(!localMembers.some(member => member.id === "de-festung-marienberg"), "paused local landmark must not enter active local navigation");
   for (const member of localMembers) {
     const parent=registry.destinations.find(destination=>destination.id===member.parent_id);
     assert.ok(parent,member.id+" parent exists");
