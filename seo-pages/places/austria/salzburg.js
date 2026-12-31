@@ -112,7 +112,7 @@ export async function onRequestGet({ params }) {
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join("\n");
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join("");
   const jsonLd = [
-    { "@context":"https://schema.org", "@type":"City", name:"Salzburg", alternateName:["Salzburgo","Salzbourg","Salisburgo","Salcburk"], containedInPlace:{ "@type":"AdministrativeArea", name:"Salzburg, Austria" }, description:t.description, url:canonical },
+    { "@context":"https://schema.org", "@type":"City", name:CITY[lang], alternateName:["Salzburgo","Salzbourg","Salisburgo","Salcburk"], containedInPlace:{ "@type":"AdministrativeArea", name:"Salzburg, Austria" }, description:t.description, url:canonical },
     { "@context":"https://schema.org", "@type":"BreadcrumbList", itemListElement:[
       { "@type":"ListItem", position:1, name:COUNTRY[lang], item:SITE + "/" + lang + "/places/austria" },
       { "@type":"ListItem", position:2, name:REGION[lang], item:SITE + "/" + lang + "/places/austria/salzburg-region" },
