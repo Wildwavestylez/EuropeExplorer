@@ -4,7 +4,7 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T10:38:38.795Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T10:40:51.218Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
@@ -13,7 +13,6 @@ Generated: 2026-12-31T10:38:38.795Z | Registry active published/source_implement
 | photo-missing-registry | 199 |
 | duplicate-intro | 110 |
 | nearest8-missing | 98 |
-| html-h1-title-mismatch | 21 |
 | duplicate-photo | 5 |
 
 ## Findings by country / area
@@ -21,7 +20,7 @@ Generated: 2026-12-31T10:38:38.795Z | Registry active published/source_implement
 | Country / area | Findings |
 |---|---:|
 | AT/— | 1 |
-| CH/— | 61 |
+| CH/— | 40 |
 | CZ/cz-prague | 9 |
 | DE/de-bayreuth | 1 |
 | DE/de-coburg | 1 |
@@ -70,47 +69,26 @@ Generated: 2026-12-31T10:38:38.795Z | Registry active published/source_implement
 
 ### CH/—
 
-- **ch-kanton-geneve — Kanton Genève** [cs] html-h1-title-mismatch
 - **ch-kanton-geneve — Kanton Genève** [cs] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [de] html-h1-title-mismatch
 - **ch-kanton-geneve — Kanton Genève** [de] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [en] html-h1-title-mismatch
 - **ch-kanton-geneve — Kanton Genève** [en] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [es] html-h1-title-mismatch
 - **ch-kanton-geneve — Kanton Genève** [es] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [fr] html-h1-title-mismatch
 - **ch-kanton-geneve — Kanton Genève** [fr] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [it] html-h1-title-mismatch
 - **ch-kanton-geneve — Kanton Genève** [it] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [nl] html-h1-title-mismatch
 - **ch-kanton-geneve — Kanton Genève** [nl] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [cs] html-h1-title-mismatch
 - **ch-kanton-jura — Kanton Jura** [cs] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [de] html-h1-title-mismatch
 - **ch-kanton-jura — Kanton Jura** [de] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [en] html-h1-title-mismatch
 - **ch-kanton-jura — Kanton Jura** [en] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [es] html-h1-title-mismatch
 - **ch-kanton-jura — Kanton Jura** [es] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [fr] html-h1-title-mismatch
 - **ch-kanton-jura — Kanton Jura** [fr] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [it] html-h1-title-mismatch
 - **ch-kanton-jura — Kanton Jura** [it] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [nl] html-h1-title-mismatch
 - **ch-kanton-jura — Kanton Jura** [nl] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [cs] html-h1-title-mismatch
 - **ch-kanton-neuchatel — Kanton Neuchâtel** [cs] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [de] html-h1-title-mismatch
 - **ch-kanton-neuchatel — Kanton Neuchâtel** [de] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [en] html-h1-title-mismatch
 - **ch-kanton-neuchatel — Kanton Neuchâtel** [en] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [es] html-h1-title-mismatch
 - **ch-kanton-neuchatel — Kanton Neuchâtel** [es] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [fr] html-h1-title-mismatch
 - **ch-kanton-neuchatel — Kanton Neuchâtel** [fr] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [it] html-h1-title-mismatch
 - **ch-kanton-neuchatel — Kanton Neuchâtel** [it] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [nl] html-h1-title-mismatch
 - **ch-kanton-neuchatel — Kanton Neuchâtel** [nl] nearest8-missing
 - **ch-kanton-thurgau — Kanton Thurgau** [cs] nearest8-missing
 - **ch-kanton-thurgau — Kanton Thurgau** [de] nearest8-missing
