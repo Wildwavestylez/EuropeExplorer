@@ -15,6 +15,7 @@ function cssFromFile(file,seen=new Set()){
  const imports=[...css.matchAll(/@import\s+(?:url\()?["']([^"']+\.css(?:\?[^"']*)?)["']\)?/gi)].map(m=>m[1]).filter(u=>!/^https?:\/\//i.test(u));
  return css+'\n'+imports.map(u=>cssFromFile(path.resolve(path.dirname(file),u.split('?')[0]),seen)).join('\n');
 }
+// Inspect the actual built dist HTML and resolve its linked local CSS/imports; do not score unreferenced bundles.
 function cssForRenderedPage(html,file){
  const inline=[...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)].map(m=>m[1]).join('\n');
  const linked=[...html.matchAll(/<link\b[^>]*rel=["'][^"']*stylesheet[^"']*["'][^>]*href=["']([^"']+)["'][^>]*>|<link\b[^>]*href=["']([^"']+)["'][^>]*rel=["'][^"']*stylesheet[^"']*["'][^>]*>/gi)].map(m=>m[1]||m[2]);
