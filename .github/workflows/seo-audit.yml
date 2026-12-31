@@ -23,12 +23,24 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$(git status --porcelain -- docs/SEO_AUDIT.md)" ]; then
-            echo "Audit report unchanged."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/SEO_AUDIT.md
-          git commit -m "docs: refresh active SEO audit report"
-          git push origin main
+          git config user.email "41898282+Wildwavestylez@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            cp docs/SEO_AUDIT.md "$RUNNER_TEMP/seo-audit-report.md"
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$RUNNER_TEMP/seo-audit-report.md" docs/SEO_AUDIT.md
+            git add docs/SEO_AUDIT.md
+            if git diff --cached --quiet; then
+              echo "Audit report is already current on main."
+              exit 0
+            fi
+            git commit -m "docs: refresh active SEO audit report"
+            if git push origin HEAD:main; then
+              echo "Audit report committed to latest main."
+              exit 0
+            fi
+            echo "Report commit raced with main update; retrying attempt $attempt."
+          done
+          echo "::error::Unable to commit refreshed audit report after three attempts."
+          exit 1

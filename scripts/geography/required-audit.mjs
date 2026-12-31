@@ -6,13 +6,15 @@ const root = process.cwd()
 const read = file => JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))
 const registry = read('data/geography/registry.json')
 const regions = read('data/geography/regions.json').regions
-const regionalHubIds = new Set(regions.filter(r=>r.record_status==='active'&&['source_implemented','published'].includes(r.publication_status)).map(r=>r.id))
+const activeRegionalHubIds = regions.filter(r=>r.record_status==='active'&&['source_implemented','published'].includes(r.publication_status)).map(r=>r.id)
+const regionalHubIds = new Set(activeRegionalHubIds)
 const publicDestinations = registry.destinations.filter(d => d.record_status === 'active' && ['source_implemented','published'].includes(d.publication_status))
 const eligible = publicDestinations.filter(d => d.type !== 'region' && !regionalHubIds.has(d.id))
 const mapDestinations = eligible
 const ids = new Set(eligible.map(d => d.id))
 const routes = new Set(eligible.map(d => d.route))
 const errors = []
+if (regionalHubIds.size !== activeRegionalHubIds.length) errors.push('Active regional hub registry contains duplicate IDs.')
 const sitemap = fs.readFileSync(path.join(root,'public/sitemap.xml'),'utf8')
 const sitemapUrls = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]))
 const mapManifest = read('public/data/seo-map/manifest.json')
