@@ -4,13 +4,12 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T10:29:31.122Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T10:31:20.961Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
-| missing-language | 336 |
 | photo-missing-registry | 199 |
 | duplicate-intro | 110 |
 | nearest8-missing | 98 |
@@ -32,14 +31,14 @@ Generated: 2026-12-31T10:29:31.122Z | Registry active published/source_implement
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 1 |
-| DE/— | 130 |
+| DE/— | 123 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
 | HR/hr-krapinsko-zagorska-zupanija | 2 |
 | HR/— | 9 |
 | IT/it-abruzzo | 4 |
-| IT/it-calabria | 24 |
+| IT/it-calabria | 3 |
 | IT/it-campania | 3 |
 | IT/it-emilia-romagna | 1 |
 | IT/it-lazio | 1 |
@@ -61,11 +60,8 @@ Generated: 2026-12-31T10:29:31.122Z | Registry active published/source_implement
 | SI/si-savinjska | 1 |
 | SI/si-zasavska | 2 |
 | SI/— | 17 |
-| SK/Banskobystrický kraj | 84 |
-| SK/Košický kraj | 14 |
-| SK/Prešovský kraj | 101 |
-| SK/Trenčianský kraj | 46 |
-| SK/Žilinský kraj | 70 |
+| SK/Prešovský kraj | 3 |
+| SK/Trenčianský kraj | 4 |
 | SK/— | 7 |
 
 ## Page-level findings
@@ -261,13 +257,6 @@ Generated: 2026-12-31T10:29:31.122Z | Registry active published/source_implement
 - **de-meppen — Meppen** [*] photo-missing-registry
 - **de-meschede — Meschede** [*] photo-missing-registry
 - **de-moormerland — Moormerland** [*] photo-missing-registry
-- **de-nagold — Nagold** [cs] missing-language
-- **de-nagold — Nagold** [de] missing-language
-- **de-nagold — Nagold** [en] missing-language
-- **de-nagold — Nagold** [es] missing-language
-- **de-nagold — Nagold** [fr] missing-language
-- **de-nagold — Nagold** [it] missing-language
-- **de-nagold — Nagold** [nl] missing-language
 - **de-nagold — Nagold** [de] duplicate-intro — matches de-nagold/cs
 - **de-nagold — Nagold** [en] duplicate-intro — matches de-nagold/cs
 - **de-nagold — Nagold** [es] duplicate-intro — matches de-nagold/cs
@@ -359,27 +348,6 @@ Generated: 2026-12-31T10:29:31.122Z | Registry active published/source_implement
 
 ### IT/it-calabria
 
-- **it-cosenza — Cosenza** [cs] missing-language
-- **it-cosenza — Cosenza** [de] missing-language
-- **it-cosenza — Cosenza** [en] missing-language
-- **it-cosenza — Cosenza** [es] missing-language
-- **it-cosenza — Cosenza** [fr] missing-language
-- **it-cosenza — Cosenza** [it] missing-language
-- **it-cosenza — Cosenza** [nl] missing-language
-- **it-corigliano-rossano — Corigliano-Rossano** [cs] missing-language
-- **it-corigliano-rossano — Corigliano-Rossano** [de] missing-language
-- **it-corigliano-rossano — Corigliano-Rossano** [en] missing-language
-- **it-corigliano-rossano — Corigliano-Rossano** [es] missing-language
-- **it-corigliano-rossano — Corigliano-Rossano** [fr] missing-language
-- **it-corigliano-rossano — Corigliano-Rossano** [it] missing-language
-- **it-corigliano-rossano — Corigliano-Rossano** [nl] missing-language
-- **it-crotone — Crotone** [cs] missing-language
-- **it-crotone — Crotone** [de] missing-language
-- **it-crotone — Crotone** [en] missing-language
-- **it-crotone — Crotone** [es] missing-language
-- **it-crotone — Crotone** [fr] missing-language
-- **it-crotone — Crotone** [it] missing-language
-- **it-crotone — Crotone** [nl] missing-language
 - **it-isola-di-capo-rizzuto — Isola di Capo Rizzuto** [nl] duplicate-intro — matches it-isola-di-capo-rizzuto/cs
 - **it-reggio-calabria — Reggio Calabria** [nl] duplicate-intro — matches it-reggio-calabria/cs
 - **it-vibo-valentia — Vibo Valentia** [nl] duplicate-intro — matches it-vibo-valentia/cs
@@ -641,335 +609,18 @@ Generated: 2026-12-31T10:29:31.122Z | Registry active published/source_implement
 - **si-obalno-kraska — Obalno-kraška** [nl] nearest8-missing
 - **si-obalno-kraska — Obalno-kraška** [*] photo-missing-registry
 
-### SK/Banskobystrický kraj
-
-- **sk-banska-stiavnica — Banská Štiavnica** [cs] missing-language
-- **sk-banska-stiavnica — Banská Štiavnica** [de] missing-language
-- **sk-banska-stiavnica — Banská Štiavnica** [en] missing-language
-- **sk-banska-stiavnica — Banská Štiavnica** [es] missing-language
-- **sk-banska-stiavnica — Banská Štiavnica** [fr] missing-language
-- **sk-banska-stiavnica — Banská Štiavnica** [it] missing-language
-- **sk-banska-stiavnica — Banská Štiavnica** [nl] missing-language
-- **sk-brezno — Brezno** [cs] missing-language
-- **sk-brezno — Brezno** [de] missing-language
-- **sk-brezno — Brezno** [en] missing-language
-- **sk-brezno — Brezno** [es] missing-language
-- **sk-brezno — Brezno** [fr] missing-language
-- **sk-brezno — Brezno** [it] missing-language
-- **sk-brezno — Brezno** [nl] missing-language
-- **sk-detva — Detva** [cs] missing-language
-- **sk-detva — Detva** [de] missing-language
-- **sk-detva — Detva** [en] missing-language
-- **sk-detva — Detva** [es] missing-language
-- **sk-detva — Detva** [fr] missing-language
-- **sk-detva — Detva** [it] missing-language
-- **sk-detva — Detva** [nl] missing-language
-- **sk-krupina — Krupina** [cs] missing-language
-- **sk-krupina — Krupina** [de] missing-language
-- **sk-krupina — Krupina** [en] missing-language
-- **sk-krupina — Krupina** [es] missing-language
-- **sk-krupina — Krupina** [fr] missing-language
-- **sk-krupina — Krupina** [it] missing-language
-- **sk-krupina — Krupina** [nl] missing-language
-- **sk-lucenec — Lučenec** [cs] missing-language
-- **sk-lucenec — Lučenec** [de] missing-language
-- **sk-lucenec — Lučenec** [en] missing-language
-- **sk-lucenec — Lučenec** [es] missing-language
-- **sk-lucenec — Lučenec** [fr] missing-language
-- **sk-lucenec — Lučenec** [it] missing-language
-- **sk-lucenec — Lučenec** [nl] missing-language
-- **sk-poltar — Poltár** [cs] missing-language
-- **sk-poltar — Poltár** [de] missing-language
-- **sk-poltar — Poltár** [en] missing-language
-- **sk-poltar — Poltár** [es] missing-language
-- **sk-poltar — Poltár** [fr] missing-language
-- **sk-poltar — Poltár** [it] missing-language
-- **sk-poltar — Poltár** [nl] missing-language
-- **sk-revuca — Revúca** [cs] missing-language
-- **sk-revuca — Revúca** [de] missing-language
-- **sk-revuca — Revúca** [en] missing-language
-- **sk-revuca — Revúca** [es] missing-language
-- **sk-revuca — Revúca** [fr] missing-language
-- **sk-revuca — Revúca** [it] missing-language
-- **sk-revuca — Revúca** [nl] missing-language
-- **sk-rimavska-sobota — Rimavská Sobota** [cs] missing-language
-- **sk-rimavska-sobota — Rimavská Sobota** [de] missing-language
-- **sk-rimavska-sobota — Rimavská Sobota** [en] missing-language
-- **sk-rimavska-sobota — Rimavská Sobota** [es] missing-language
-- **sk-rimavska-sobota — Rimavská Sobota** [fr] missing-language
-- **sk-rimavska-sobota — Rimavská Sobota** [it] missing-language
-- **sk-rimavska-sobota — Rimavská Sobota** [nl] missing-language
-- **sk-velky-krtis — Veľký Krtíš** [cs] missing-language
-- **sk-velky-krtis — Veľký Krtíš** [de] missing-language
-- **sk-velky-krtis — Veľký Krtíš** [en] missing-language
-- **sk-velky-krtis — Veľký Krtíš** [es] missing-language
-- **sk-velky-krtis — Veľký Krtíš** [fr] missing-language
-- **sk-velky-krtis — Veľký Krtíš** [it] missing-language
-- **sk-velky-krtis — Veľký Krtíš** [nl] missing-language
-- **sk-zarnovica — Žarnovica** [cs] missing-language
-- **sk-zarnovica — Žarnovica** [de] missing-language
-- **sk-zarnovica — Žarnovica** [en] missing-language
-- **sk-zarnovica — Žarnovica** [es] missing-language
-- **sk-zarnovica — Žarnovica** [fr] missing-language
-- **sk-zarnovica — Žarnovica** [it] missing-language
-- **sk-zarnovica — Žarnovica** [nl] missing-language
-- **sk-ziar-nad-hronom — Žiar nad Hronom** [cs] missing-language
-- **sk-ziar-nad-hronom — Žiar nad Hronom** [de] missing-language
-- **sk-ziar-nad-hronom — Žiar nad Hronom** [en] missing-language
-- **sk-ziar-nad-hronom — Žiar nad Hronom** [es] missing-language
-- **sk-ziar-nad-hronom — Žiar nad Hronom** [fr] missing-language
-- **sk-ziar-nad-hronom — Žiar nad Hronom** [it] missing-language
-- **sk-ziar-nad-hronom — Žiar nad Hronom** [nl] missing-language
-- **sk-zvolen — Zvolen** [cs] missing-language
-- **sk-zvolen — Zvolen** [de] missing-language
-- **sk-zvolen — Zvolen** [en] missing-language
-- **sk-zvolen — Zvolen** [es] missing-language
-- **sk-zvolen — Zvolen** [fr] missing-language
-- **sk-zvolen — Zvolen** [it] missing-language
-- **sk-zvolen — Zvolen** [nl] missing-language
-
-### SK/Košický kraj
-
-- **sk-spisska-nova-ves — Spišská Nová Ves** [cs] missing-language
-- **sk-spisska-nova-ves — Spišská Nová Ves** [de] missing-language
-- **sk-spisska-nova-ves — Spišská Nová Ves** [en] missing-language
-- **sk-spisska-nova-ves — Spišská Nová Ves** [es] missing-language
-- **sk-spisska-nova-ves — Spišská Nová Ves** [fr] missing-language
-- **sk-spisska-nova-ves — Spišská Nová Ves** [it] missing-language
-- **sk-spisska-nova-ves — Spišská Nová Ves** [nl] missing-language
-- **sk-trebisov — Trebišov** [cs] missing-language
-- **sk-trebisov — Trebišov** [de] missing-language
-- **sk-trebisov — Trebišov** [en] missing-language
-- **sk-trebisov — Trebišov** [es] missing-language
-- **sk-trebisov — Trebišov** [fr] missing-language
-- **sk-trebisov — Trebišov** [it] missing-language
-- **sk-trebisov — Trebišov** [nl] missing-language
-
 ### SK/Prešovský kraj
 
-- **sk-bardejov — Bardejov** [cs] missing-language
-- **sk-bardejov — Bardejov** [de] missing-language
-- **sk-bardejov — Bardejov** [en] missing-language
-- **sk-bardejov — Bardejov** [es] missing-language
-- **sk-bardejov — Bardejov** [fr] missing-language
-- **sk-bardejov — Bardejov** [it] missing-language
-- **sk-bardejov — Bardejov** [nl] missing-language
-- **sk-humenne — Humenné** [cs] missing-language
-- **sk-humenne — Humenné** [de] missing-language
-- **sk-humenne — Humenné** [en] missing-language
-- **sk-humenne — Humenné** [es] missing-language
-- **sk-humenne — Humenné** [fr] missing-language
-- **sk-humenne — Humenné** [it] missing-language
-- **sk-humenne — Humenné** [nl] missing-language
-- **sk-kezmarok — Kežmarok** [cs] missing-language
-- **sk-kezmarok — Kežmarok** [de] missing-language
-- **sk-kezmarok — Kežmarok** [en] missing-language
-- **sk-kezmarok — Kežmarok** [es] missing-language
-- **sk-kezmarok — Kežmarok** [fr] missing-language
-- **sk-kezmarok — Kežmarok** [it] missing-language
-- **sk-kezmarok — Kežmarok** [nl] missing-language
-- **sk-levoca — Levoča** [cs] missing-language
-- **sk-levoca — Levoča** [de] missing-language
-- **sk-levoca — Levoča** [en] missing-language
-- **sk-levoca — Levoča** [es] missing-language
-- **sk-levoca — Levoča** [fr] missing-language
-- **sk-levoca — Levoča** [it] missing-language
-- **sk-levoca — Levoča** [nl] missing-language
-- **sk-medzilaborce — Medzilaborce** [cs] missing-language
-- **sk-medzilaborce — Medzilaborce** [de] missing-language
-- **sk-medzilaborce — Medzilaborce** [en] missing-language
-- **sk-medzilaborce — Medzilaborce** [es] missing-language
-- **sk-medzilaborce — Medzilaborce** [fr] missing-language
-- **sk-medzilaborce — Medzilaborce** [it] missing-language
-- **sk-medzilaborce — Medzilaborce** [nl] missing-language
-- **sk-poprad — Poprad** [cs] missing-language
-- **sk-poprad — Poprad** [de] missing-language
-- **sk-poprad — Poprad** [en] missing-language
-- **sk-poprad — Poprad** [es] missing-language
-- **sk-poprad — Poprad** [fr] missing-language
-- **sk-poprad — Poprad** [it] missing-language
-- **sk-poprad — Poprad** [nl] missing-language
-- **sk-presov — Prešov** [cs] missing-language
-- **sk-presov — Prešov** [de] missing-language
-- **sk-presov — Prešov** [en] missing-language
-- **sk-presov — Prešov** [es] missing-language
-- **sk-presov — Prešov** [fr] missing-language
-- **sk-presov — Prešov** [it] missing-language
-- **sk-presov — Prešov** [nl] missing-language
-- **sk-sabinov — Sabinov** [cs] missing-language
-- **sk-sabinov — Sabinov** [de] missing-language
-- **sk-sabinov — Sabinov** [en] missing-language
-- **sk-sabinov — Sabinov** [es] missing-language
-- **sk-sabinov — Sabinov** [fr] missing-language
-- **sk-sabinov — Sabinov** [it] missing-language
-- **sk-sabinov — Sabinov** [nl] missing-language
-- **sk-snina — Snina** [cs] missing-language
-- **sk-snina — Snina** [de] missing-language
-- **sk-snina — Snina** [en] missing-language
-- **sk-snina — Snina** [es] missing-language
-- **sk-snina — Snina** [fr] missing-language
-- **sk-snina — Snina** [it] missing-language
-- **sk-snina — Snina** [nl] missing-language
-- **sk-stara-lubovna — Stará Ľubovňa** [cs] missing-language
-- **sk-stara-lubovna — Stará Ľubovňa** [de] missing-language
-- **sk-stara-lubovna — Stará Ľubovňa** [en] missing-language
-- **sk-stara-lubovna — Stará Ľubovňa** [es] missing-language
-- **sk-stara-lubovna — Stará Ľubovňa** [fr] missing-language
-- **sk-stara-lubovna — Stará Ľubovňa** [it] missing-language
-- **sk-stara-lubovna — Stará Ľubovňa** [nl] missing-language
 - **sk-stara-lubovna — Stará Ľubovňa** [*] photo-missing-registry
-- **sk-stropkov — Stropkov** [cs] missing-language
-- **sk-stropkov — Stropkov** [de] missing-language
-- **sk-stropkov — Stropkov** [en] missing-language
-- **sk-stropkov — Stropkov** [es] missing-language
-- **sk-stropkov — Stropkov** [fr] missing-language
-- **sk-stropkov — Stropkov** [it] missing-language
-- **sk-stropkov — Stropkov** [nl] missing-language
 - **sk-stropkov — Stropkov** [*] photo-missing-registry
-- **sk-svidnik — Svidník** [cs] missing-language
-- **sk-svidnik — Svidník** [de] missing-language
-- **sk-svidnik — Svidník** [en] missing-language
-- **sk-svidnik — Svidník** [es] missing-language
-- **sk-svidnik — Svidník** [fr] missing-language
-- **sk-svidnik — Svidník** [it] missing-language
-- **sk-svidnik — Svidník** [nl] missing-language
 - **sk-svidnik — Svidník** [*] photo-missing-registry
-- **sk-vranov-nad-toplou — Vranov nad Topľou** [cs] missing-language
-- **sk-vranov-nad-toplou — Vranov nad Topľou** [de] missing-language
-- **sk-vranov-nad-toplou — Vranov nad Topľou** [en] missing-language
-- **sk-vranov-nad-toplou — Vranov nad Topľou** [es] missing-language
-- **sk-vranov-nad-toplou — Vranov nad Topľou** [fr] missing-language
-- **sk-vranov-nad-toplou — Vranov nad Topľou** [it] missing-language
-- **sk-vranov-nad-toplou — Vranov nad Topľou** [nl] missing-language
-- **sk-vysoke-tatry — Vysoké Tatry** [cs] missing-language
-- **sk-vysoke-tatry — Vysoké Tatry** [de] missing-language
-- **sk-vysoke-tatry — Vysoké Tatry** [en] missing-language
-- **sk-vysoke-tatry — Vysoké Tatry** [es] missing-language
-- **sk-vysoke-tatry — Vysoké Tatry** [fr] missing-language
-- **sk-vysoke-tatry — Vysoké Tatry** [it] missing-language
-- **sk-vysoke-tatry — Vysoké Tatry** [nl] missing-language
 
 ### SK/Trenčianský kraj
 
-- **sk-bojnice — Bojnice** [cs] missing-language
-- **sk-bojnice — Bojnice** [de] missing-language
-- **sk-bojnice — Bojnice** [en] missing-language
-- **sk-bojnice — Bojnice** [es] missing-language
-- **sk-bojnice — Bojnice** [fr] missing-language
-- **sk-bojnice — Bojnice** [it] missing-language
-- **sk-bojnice — Bojnice** [nl] missing-language
 - **sk-bojnice — Bojnice** [*] photo-missing-registry
-- **sk-dubnica-nad-vahom — Dubnica nad Váhom** [cs] missing-language
-- **sk-dubnica-nad-vahom — Dubnica nad Váhom** [de] missing-language
-- **sk-dubnica-nad-vahom — Dubnica nad Váhom** [en] missing-language
-- **sk-dubnica-nad-vahom — Dubnica nad Váhom** [es] missing-language
-- **sk-dubnica-nad-vahom — Dubnica nad Váhom** [fr] missing-language
-- **sk-dubnica-nad-vahom — Dubnica nad Váhom** [it] missing-language
-- **sk-dubnica-nad-vahom — Dubnica nad Váhom** [nl] missing-language
-- **sk-myjava — Myjava** [cs] missing-language
-- **sk-myjava — Myjava** [de] missing-language
-- **sk-myjava — Myjava** [en] missing-language
-- **sk-myjava — Myjava** [es] missing-language
-- **sk-myjava — Myjava** [fr] missing-language
-- **sk-myjava — Myjava** [it] missing-language
-- **sk-myjava — Myjava** [nl] missing-language
 - **sk-myjava — Myjava** [*] photo-missing-registry
-- **sk-partizanske — Partizánske** [cs] missing-language
-- **sk-partizanske — Partizánske** [de] missing-language
-- **sk-partizanske — Partizánske** [en] missing-language
-- **sk-partizanske — Partizánske** [es] missing-language
-- **sk-partizanske — Partizánske** [fr] missing-language
-- **sk-partizanske — Partizánske** [it] missing-language
-- **sk-partizanske — Partizánske** [nl] missing-language
 - **sk-partizanske — Partizánske** [*] photo-missing-registry
-- **sk-prievidza — Prievidza** [cs] missing-language
-- **sk-prievidza — Prievidza** [de] missing-language
-- **sk-prievidza — Prievidza** [en] missing-language
-- **sk-prievidza — Prievidza** [es] missing-language
-- **sk-prievidza — Prievidza** [fr] missing-language
-- **sk-prievidza — Prievidza** [it] missing-language
-- **sk-prievidza — Prievidza** [nl] missing-language
 - **sk-prievidza — Prievidza** [*] photo-missing-registry
-- **sk-puchov — Púchov** [cs] missing-language
-- **sk-puchov — Púchov** [de] missing-language
-- **sk-puchov — Púchov** [en] missing-language
-- **sk-puchov — Púchov** [es] missing-language
-- **sk-puchov — Púchov** [fr] missing-language
-- **sk-puchov — Púchov** [it] missing-language
-- **sk-puchov — Púchov** [nl] missing-language
-
-### SK/Žilinský kraj
-
-- **sk-cadca — Čadca** [cs] missing-language
-- **sk-cadca — Čadca** [de] missing-language
-- **sk-cadca — Čadca** [en] missing-language
-- **sk-cadca — Čadca** [es] missing-language
-- **sk-cadca — Čadca** [fr] missing-language
-- **sk-cadca — Čadca** [it] missing-language
-- **sk-cadca — Čadca** [nl] missing-language
-- **sk-dolny-kubin — Dolný Kubín** [cs] missing-language
-- **sk-dolny-kubin — Dolný Kubín** [de] missing-language
-- **sk-dolny-kubin — Dolný Kubín** [en] missing-language
-- **sk-dolny-kubin — Dolný Kubín** [es] missing-language
-- **sk-dolny-kubin — Dolný Kubín** [fr] missing-language
-- **sk-dolny-kubin — Dolný Kubín** [it] missing-language
-- **sk-dolny-kubin — Dolný Kubín** [nl] missing-language
-- **sk-kysucke-nove-mesto — Kysucké Nové Mesto** [cs] missing-language
-- **sk-kysucke-nove-mesto — Kysucké Nové Mesto** [de] missing-language
-- **sk-kysucke-nove-mesto — Kysucké Nové Mesto** [en] missing-language
-- **sk-kysucke-nove-mesto — Kysucké Nové Mesto** [es] missing-language
-- **sk-kysucke-nove-mesto — Kysucké Nové Mesto** [fr] missing-language
-- **sk-kysucke-nove-mesto — Kysucké Nové Mesto** [it] missing-language
-- **sk-kysucke-nove-mesto — Kysucké Nové Mesto** [nl] missing-language
-- **sk-liptovsky-mikulas — Liptovský Mikuláš** [cs] missing-language
-- **sk-liptovsky-mikulas — Liptovský Mikuláš** [de] missing-language
-- **sk-liptovsky-mikulas — Liptovský Mikuláš** [en] missing-language
-- **sk-liptovsky-mikulas — Liptovský Mikuláš** [es] missing-language
-- **sk-liptovsky-mikulas — Liptovský Mikuláš** [fr] missing-language
-- **sk-liptovsky-mikulas — Liptovský Mikuláš** [it] missing-language
-- **sk-liptovsky-mikulas — Liptovský Mikuláš** [nl] missing-language
-- **sk-martin — Martin** [cs] missing-language
-- **sk-martin — Martin** [de] missing-language
-- **sk-martin — Martin** [en] missing-language
-- **sk-martin — Martin** [es] missing-language
-- **sk-martin — Martin** [fr] missing-language
-- **sk-martin — Martin** [it] missing-language
-- **sk-martin — Martin** [nl] missing-language
-- **sk-namestovo — Námestovo** [cs] missing-language
-- **sk-namestovo — Námestovo** [de] missing-language
-- **sk-namestovo — Námestovo** [en] missing-language
-- **sk-namestovo — Námestovo** [es] missing-language
-- **sk-namestovo — Námestovo** [fr] missing-language
-- **sk-namestovo — Námestovo** [it] missing-language
-- **sk-namestovo — Námestovo** [nl] missing-language
-- **sk-ruzomberok — Ružomberok** [cs] missing-language
-- **sk-ruzomberok — Ružomberok** [de] missing-language
-- **sk-ruzomberok — Ružomberok** [en] missing-language
-- **sk-ruzomberok — Ružomberok** [es] missing-language
-- **sk-ruzomberok — Ružomberok** [fr] missing-language
-- **sk-ruzomberok — Ružomberok** [it] missing-language
-- **sk-ruzomberok — Ružomberok** [nl] missing-language
-- **sk-trstena — Trstená** [cs] missing-language
-- **sk-trstena — Trstená** [de] missing-language
-- **sk-trstena — Trstená** [en] missing-language
-- **sk-trstena — Trstená** [es] missing-language
-- **sk-trstena — Trstená** [fr] missing-language
-- **sk-trstena — Trstená** [it] missing-language
-- **sk-trstena — Trstená** [nl] missing-language
-- **sk-turcianske-teplice — Turčianske Teplice** [cs] missing-language
-- **sk-turcianske-teplice — Turčianske Teplice** [de] missing-language
-- **sk-turcianske-teplice — Turčianske Teplice** [en] missing-language
-- **sk-turcianske-teplice — Turčianske Teplice** [es] missing-language
-- **sk-turcianske-teplice — Turčianske Teplice** [fr] missing-language
-- **sk-turcianske-teplice — Turčianske Teplice** [it] missing-language
-- **sk-turcianske-teplice — Turčianske Teplice** [nl] missing-language
-- **sk-tvrdosin — Tvrdošín** [cs] missing-language
-- **sk-tvrdosin — Tvrdošín** [de] missing-language
-- **sk-tvrdosin — Tvrdošín** [en] missing-language
-- **sk-tvrdosin — Tvrdošín** [es] missing-language
-- **sk-tvrdosin — Tvrdošín** [fr] missing-language
-- **sk-tvrdosin — Tvrdošín** [it] missing-language
-- **sk-tvrdosin — Tvrdošín** [nl] missing-language
 
 ### SK/—
 
