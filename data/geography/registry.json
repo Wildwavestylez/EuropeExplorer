@@ -1,5 +1,5 @@
 {
-  "registry_version": 1939,
+  "registry_version": 1940,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102866,6 +102866,67 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
       },
       "editorial_notes": "Historické pobřežní městečko na malém ostrůvku v laguně u Zadaru; antická Aenona, pozůstatky římského chrámu, raně středověké centrum chorvatského státu, kostel sv. Kříže z 9. století (turistický přídomek „nejmenší katedrála světa“ není oficiální titul), kostel sv. Mikuláše a legenda o korunovacích králů. Tradiční soliny s produkcí soli starou přes 1500 let, písečné pláže včetně Queen’s Beach, laguna a léčivé peloidní bahno. Reprezentativní bod starého města 44.2418,15.1832, zoom 16. Hlavní foto kamenný most a městská brána, autor Andrzej Harassek, Wikimedia Commons, CC BY-SA 3.0. Zdroje Zadar Region Tourist Board, Nin Tourist Board/Croatia.hr a Wikimedia Commons."
+    },
+    {
+      "id": "hr-vir",
+      "name": "Vir",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/vir",
+      "source_file": "seo-pages/places/croatia/vir.js",
+      "coordinates": {
+        "lat": 44.299,
+        "lon": 15.085
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vir",
+        "de": "Vir",
+        "en": "Vir",
+        "es": "Vir",
+        "fr": "Vir",
+        "it": "Vir",
+        "nl": "Vir"
+      },
+      "aliases": [
+        "Vir Croatia",
+        "Vir island",
+        "Otok Vir",
+        "Vir near Zadar"
+      ],
+      "sources": [
+        "https://visitvir.hr/en/get-to-know/about-vir",
+        "https://visitvir.hr/en/get-to-know/history-of-vir",
+        "https://visitvir.hr/en/dicover/sights",
+        "https://vir.hr/o-viru-1/op%C4%87i-podaci/povijest",
+        "https://vir.hr/o-viru-1/op%C4%87i-podaci/znamenitosti-vira",
+        "https://www.zadar.hr/en/destinations/nin-riviera/vir",
+        "https://commons.wikimedia.org/wiki/File:Kastelina_fortress_and_Velebit_mountain_range_from_Vir.jpg"
+      ],
+      "official_sources": [
+        "https://visitvir.hr/en/get-to-know/about-vir",
+        "https://visitvir.hr/en/get-to-know/history-of-vir",
+        "https://visitvir.hr/en/dicover/sights",
+        "https://vir.hr/o-viru-1/op%C4%87i-podaci/povijest",
+        "https://vir.hr/o-viru-1/op%C4%87i-podaci/znamenitosti-vira",
+        "https://www.zadar.hr/en/destinations/nin-riviera/vir"
+      ],
+      "editorial_notes": "Samostatná globální SEO destinace – ostrovní letovisko Vir v Zadarské župě, propojené mostem s pevninou. První písemná zmínka o ostrově v listině krále Petra Krešimira IV. z roku 1069; římská Via Communis spojovala oblast s Ninem, archeologické stopy Liburnů od 9. století př. n. l. Hlavní historická dominanta: benátská pevnost Kaštelina z počátku 16. století jako útočiště před osmanskými nájezdy; maják Villa Lanterna z roku 1881; kostel sv. Jana Křtitele z 13./14. století; současný kostel sv. Jiří z roku 1845; v Smratině archeologický nález dvou kostelů v jednom (6. a 12. století). 89 rodin ostrov společně vykoupilo v roce 1908, výroční připomínka 13. srpna. Mapový bod reprezentuje centrum Vira: 44.2990,15.0850, zoom 15. Hero foto: Kastelina fortress and Velebit mountain range from Vir.jpg, Cro-Cop, Wikimedia Commons, CC BY 4.0. Zdroje: oficiální turistický portál Vir, Vir Tourist Board, Zadar region tourist board a Wikimedia Commons."
     }
   ],
   "version": 1751
