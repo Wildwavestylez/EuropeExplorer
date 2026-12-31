@@ -1,5 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/1/13/St._Petri-Kirche_in_Westerstede_%282022%29.jpg",filePage:"https://commons.wikimedia.org/wiki/File:St._Petri-Kirche_in_Westerstede_(2022).jpg",author:"JoachimKohler-HB",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE='https://europe-explorer.org', SLUG='/places/germany/westerstede', DESTINATION_ID='de-westerstede'
 const CENTER={lat:'53.2569',lon:'7.9278',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
