@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
-  "batch": "Slovakia remaining 7 photo-missing targets",
-  "countryCode": "SK",
-  "batchSize": 7,
+  "mode": "dry-run",
+  "batch": "Germany batch 4 — final 17 audit findings, all previously reviewed/rejected",
+  "countryCode": "DE",
+  "batchSize": 17,
   "batchOffset": 0,
-  "expectedMissing": 37,
-  "expectedDuplicatePhotos": 2,
-  "applyAfterReview": true,
+  "expectedMissing": 17,
+  "expectedDuplicatePhotos": 0,
+  "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Manual review of dry-run #53052170415: approve five exact, named Wikimedia destination photos with allowed licenses and explicit authors: Stará Ľubovňa (Miro Svorc, CC BY-SA 3.0, castle/monument); Stropkov (Ing.Mgr.Jozef Kotulič, CC BY-SA 4.0, SNP square in Stropkov); Svidník (Szodorai Imre [Hun], CC BY 3.0, image explicitly labelled Svidník); Bojnice (Noemi Alzayadi, CC BY-SA 4.0, Bojnice Castle); Prievidza (Doronenko, CC BY-SA 4.0, St Bartholomew church in Prievidza). Leave Myjava unchanged because Commons file lacks a distinct creator name (Mestomyjava.jpg only) despite uploader; leave Partizánske unchanged because the only candidate depicts a cemetery, not a representative destination view. Apply only the five approved photos; do not touch duplicate-photo findings.",
+  "runNote": "Final Germany reconciliation against the current audit: exactly 17 photo-missing targets remain. Every one of these IDs was already rejected or left uncertain in earlier documented Wikimedia reviews (Dachau, Maintal, Geestland, Alfeld, Bad Belzig, Celle, Garbsen, Moormerland, Nienburg/Weser, Nordhausen, Remscheid, Storkow, Warendorf, Witten, Wittmund, Witzenhausen and Elmshorn). Run a dry-run only to produce a complete 17-target evidence record; keep every ID in reviewedRejectIds so no candidate can be approved/applied. This is explicitly a no-rediscovery/no-apply reconciliation: previously rejected/uncertain candidates are only recorded, no new photo is accepted. Duplicate findings are now zero and must remain zero.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -39,37 +39,79 @@
     "de-witzenhausen",
     "de-elmshorn",
     "sk-myjava",
-    "sk-partizanske"
+    "sk-partizanske",
+    "de-nienburg-weser",
+    "de-warendorf"
   ],
   "targetSnapshot": [
     {
-      "id": "sk-stara-lubovna",
+      "id": "de-kz-gedenkstaette-dachau",
       "type": "photo-missing-registry"
     },
     {
-      "id": "sk-stropkov",
+      "id": "de-maintal",
       "type": "photo-missing-registry"
     },
     {
-      "id": "sk-svidnik",
+      "id": "de-geestland",
       "type": "photo-missing-registry"
     },
     {
-      "id": "sk-bojnice",
+      "id": "de-alfeld-leine",
       "type": "photo-missing-registry"
     },
     {
-      "id": "sk-myjava",
+      "id": "de-bad-belzig",
       "type": "photo-missing-registry"
     },
     {
-      "id": "sk-partizanske",
+      "id": "de-celle",
       "type": "photo-missing-registry"
     },
     {
-      "id": "sk-prievidza",
+      "id": "de-garbsen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-moormerland",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-nienburg-weser",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-nordhausen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-remscheid",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-storkow-mark",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-warendorf",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-witten",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-wittmund",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-witzenhausen",
+      "type": "photo-missing-registry"
+    },
+    {
+      "id": "de-elmshorn",
       "type": "photo-missing-registry"
     }
   ],
-  "previousDryRunWorkflowRun": 53052170415
+  "previousDryRunWorkflowRun": null
 }
