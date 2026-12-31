@@ -1,6 +1,6 @@
 {
   "mode": "dry-run",
-  "batch": "Italy photo repair – refreshed stable snapshot, safe targets only",
+  "batch": "Italy photo repair – refreshed snapshot excluding all prior manual rejections",
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 0,
@@ -9,25 +9,20 @@
   "previousDryRunWorkflowRun": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Fresh audit-derived snapshot. Excludes manually rejected/uncertain destination IDs: it-sarre, it-pordenone, it-forli, it-fara-in-sabina, it-campania. First dry-run slice offset 0, size 15. No apply until manual review.",
+  "runNote": "Fresh audit-derived snapshot. Excludes manually rejected/uncertain targets from prior review: it-sarre, it-pordenone, it-forli, it-fara-in-sabina, it-campania, it-giugliano-in-campania, it-imperia, it-firenze. First dry-run slice offset 0, size 15. No apply until report review.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
     "it-forli",
     "it-fara-in-sabina",
-    "it-campania"
+    "it-campania",
+    "it-giugliano-in-campania",
+    "it-imperia",
+    "it-firenze"
   ],
   "targetSnapshot": [
     {
       "id": "it-giulianova",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-giugliano-in-campania",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-imperia",
       "type": "photo-missing-registry"
     },
     {
@@ -36,10 +31,6 @@
     },
     {
       "id": "it-venafro",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-firenze",
       "type": "photo-missing-registry"
     },
     {
