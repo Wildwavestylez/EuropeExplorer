@@ -37,8 +37,8 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
  const canonicalTitle=(title?.[1]||h1?.[1]||destination.name).replace(/<[^>]*>/g," ").replace(/\s*\|\s*Europe Explorer\s*$/i,"").trim();
  const cleanH1=canonicalTitle||destination.localized_names?.[lang]||destination.name;
- if(h1)html=html.replace(h1[0],h1[0].replace(h1[1],escapeHtml(cleanH1)));
- if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
+ if(h1)html=html.replace(h1[0],h1[0].replace(h1[1],escapeHtml(cleanH1)));else html=html.replace(/<main\\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
+ if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
  const localized=destination.localized_names?.[lang]||destination.name;
  const region=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
  const countryLabels={cs:"Evropa",de:"Europa",en:"Europe",es:"Europa",fr:"Europe",it:"Europa",nl:"Europa"};
