@@ -128,7 +128,7 @@ export async function onRequest(context){
  const regionalHub=(regionRegistry.regions||[]).find(item=>item.route===route&&item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status));
  const page=destination||regionalHub;
  if(!page||!page.supported_languages?.includes(lang))return response;
- let html=enforceDisclosureAndLanguagePlacement(blockUnconsentedPartnerScripts(stripDestinationCharacterizingPlaces(stripInactiveDestinationLinks(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page)))));if(!html.includes("</main>"))return htmlResponse(html,response);
+ let html=enforceDisclosureAndLanguagePlacement(blockUnconsentedPartnerScripts(stripDestinationCharacterizingPlaces(stripInactiveDestinationLinks(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page)))),lang,page);if(!html.includes("</main>"))return htmlResponse(html,response);
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
