@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-mali-losinj",
+      "name": "Mali Lošinj",
+      "localized_names": {
+        "cs": "Mali Lošinj",
+        "de": "Mali Lošinj",
+        "en": "Mali Lošinj",
+        "es": "Mali Lošinj",
+        "fr": "Mali Lošinj",
+        "it": "Mali Lošinj",
+        "nl": "Mali Lošinj"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.53,
+        "lon": 14.468
+      },
+      "route": "/places/croatia/mali-losinj",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-senj",
       "name": "Senj",
       "localized_names": {
