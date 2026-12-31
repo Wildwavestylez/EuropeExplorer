@@ -43,18 +43,20 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const countryLabels={cs:"Evropa",de:"Europa",en:"Europe",es:"Europa",fr:"Europe",it:"Europa",nl:"Europa"};
  const crumb='<nav class="ee-breadcrumbs" aria-label="Breadcrumb"><a href="/'+lang+'/">'+countryLabels[lang]+'</a> '+(region?'<span aria-hidden="true">›</span> <a href="/'+lang+escapeHtml(region.route)+'">'+escapeHtml(region.localized_names?.[lang]||region.name)+'</a> ':'')+'<span aria-hidden="true">›</span> <span aria-current="page">'+escapeHtml(localized)+'</span></nav>';
  const css='<style>.ee-breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px clamp(22px,5.5vw,90px);font:11px system-ui,sans-serif;color:#9aabb7;background:#101c2b}.ee-breadcrumbs a{color:#e5a45f;text-decoration:none}.ee-breadcrumbs a:hover{text-decoration:underline}</style>';
- // Plzeň standard uses the localized uppercase country/region/place breadcrumb from page source.
- // Remove only redundant "Europe > region/place" rows (top or in the story); keep the page-standard crumb and footer trail.
+ // Remove the redundant generated "Europe > region/place" row and any page-source middle trail.
+ // Preserve the single Plzeň-standard upper crumb already rendered by the page, plus lower breadcrumbs.
  html=html.replace(/<nav\\b[^>]*class=["'][^"']*ee-breadcrumbs[^"']*["'][^>]*>[\\s\\S]*?<\\/nav>/gi,'');
  html=html.replace(/<nav\\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow|crumb)[^"']*["'])[^>]*>[\\s\\S]*?<\\/nav>/gi,(nav)=>{
    const text=nav.replace(/<[^>]*>/g,' ').replace(/&gt;/g,'›').replace(/&amp;/g,'&').replace(/\\s+/g,' ').trim();
    return /(?:Europe|Europa|Evropa)\\s*›/i.test(text)?'':nav;
  });
- // If the page has no Plzeň-style upper breadcrumb, insert one; otherwise keep its existing row.
+ // Some destination modules use a plain text breadcrumb wrapper between story and Nearest 8.
+ html=html.replace(/<(?:div|p|section)[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\\s\\S]*?(?:Europe|Europa|Evropa)\\s*›[\\s\\S]*?<\\/(?:div|p|section)>/gi,'');
+ html=html.replace(/<(?:div|p)[^>]*>\\s*(?:Europe|Europa|Evropa)\\s*›[^<]*<\\/(?:div|p)>/gi,'');
+ // Keep source's Plzeň-standard upper crumb; inject only if none remains.
  const hasPageBreadcrumb=/<nav\\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow|crumb)[^"']*["'])[^>]*>/i.test(html);
  if(!hasPageBreadcrumb)html=html.replace(/<main\\b[^>]*>/i,m=>m+css+crumb);
- // Remove any middle story breadcrumb before Nearest 8, including non-nav wrappers.
- html=html.replace(/<(?:div|p|section)[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[^<]*(?:Europe|Europa|Evropa)\\s*›[^<]*<\\/(?:div|p|section)>/gi,'');
+ // Dormant Stay22 CTA remains the reserved slot between "Did you know?" and Nearest 8.
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
 }
