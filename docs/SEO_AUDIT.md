@@ -11,7 +11,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | Type | Count |
 |---|---:|
 | photo-missing-registry | 134 |
-| duplicate-intro | 88 |
+| duplicate-intro | 86 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -32,7 +32,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | HR/hr-krapinsko-zagorska-zupanija | 2 |
 | HR/— | 9 |
 | IT/it-abruzzo | 4 |
-| IT/it-calabria | 3 |
+| IT/it-calabria | 1 |
 | IT/it-campania | 3 |
 | IT/it-lazio | 1 |
 | IT/it-liguria | 4 |
@@ -180,8 +180,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 ### IT/it-calabria
 
-- **it-isola-di-capo-rizzuto — Isola di Capo Rizzuto** [nl] duplicate-intro — matches it-isola-di-capo-rizzuto/cs
-- **it-reggio-calabria — Reggio Calabria** [nl] duplicate-intro — matches it-reggio-calabria/cs
 - **it-vibo-valentia — Vibo Valentia** [nl] duplicate-intro — matches it-vibo-valentia/cs
 
 ### IT/it-campania
