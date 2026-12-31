@@ -316,3 +316,12 @@ Destination pages may later include a shared, localized accommodation-search CTA
 4. When implemented, test representative city, region, and attraction pages in all seven locales and on desktop/mobile; confirm the map CTA remains primary and the affiliate CTA does not break layout or SEO.
 
 Do not claim hotel search, Stay22 integration, affiliate tracking, or commission functionality is live until implemented and verified.
+
+
+## 18. Single upper breadcrumb rule — shared middleware
+
+- The hero must show exactly one visible upper breadcrumb row, localized as Europe/country → region → current destination, consistent with the Plzeň reference.
+- Some page source files already render the hero breadcrumb themselves (often `.eyebrow` or `aria-label="Breadcrumb"`). Shared `seo-pages/places/_middleware.js` must detect and reuse that existing row rather than inject another top row.
+- Pages without a source-level breadcrumb receive the shared middleware breadcrumb at the top. Do not remove or suppress the standard lower breadcrumb trail added by middleware.
+- Avoid duplicate upper rows such as a sentence-case localized trail followed by a second uppercase country/region/destination trail. This is a shared rendering rule for all active destination and regional pages and all seven locales, not a per-page patch.
+- Validation should include rendered examples from several countries and locales and assert exactly one breadcrumb navigation before the H1/hero content, while confirming the lower breadcrumb still exists.
