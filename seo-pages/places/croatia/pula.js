@@ -5,7 +5,7 @@ const SLUG='/places/croatia/pula'
 const DESTINATION_ID='hr-pula'
 const CENTER={lat:'44.8738',lon:'13.8413',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Pula_Arena.jpg?width=1280',filePage:'https://commons.wikimedia.org/wiki/File:Pula_Arena.jpg',author:'Wikimedia Commons contributor',license:'Wikimedia Commons',licenseUrl:'https://commons.wikimedia.org/wiki/File:Pula_Arena.jpg'}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Pula%20Arena%2C%20Croatia.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Pula%20Arena%2C%20Croatia.jpg","author":"Viktar Palstsiuk","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":3000,"height":4000}
 const T={
   "cs": {
     "country": "Chorvatsko",

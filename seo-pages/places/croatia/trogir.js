@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/croatia/trogir',DESTINATION_ID='hr-trogir',CENTER={lat:'43.5164',lon:'16.2502',zoom:'16'},SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Trogir_Old_Town_%28Croatia%29.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Trogir_Old_Town_(Croatia).jpg',author:'Wikimedia Commons contributors',license:'See individual file license',licenseUrl:'https://commons.wikimedia.org/wiki/Category:Trogir'}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Trogir%20(2).jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Trogir%20(2).jpg","author":"Marko Jukić -Majkl","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":2048,"height":1536}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=HR&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
