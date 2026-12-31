@@ -19,7 +19,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- docs/SEO_AUDIT.md; then
+          if [ -z "$(git status --porcelain -- docs/SEO_AUDIT.md)" ]; then
             echo "Audit report unchanged."
             exit 0
           fi
