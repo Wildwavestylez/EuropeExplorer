@@ -67,7 +67,7 @@ async function pageImage(d,lang){
   const titleRelated=exact||names.some(n=>titleNorm.includes(n)&&(titleNorm.includes('(')||/district|county|kreis|landkreis|gemeinde|city|town/.test(titleNorm)));
   const qidMatches=Boolean(qid&&(d.wikidata_qid||d.wikidata||d.wikidata_id)&&qid===String(d.wikidata_qid||d.wikidata||d.wikidata_id).replace('https://www.wikidata.org/wiki/',''));const coordinateRelated=distance<=wikiRadius;
   if(!((titleRelated&&coordinateRelated)||qidMatches))continue;
-  const f=p.thumbnail.source.match(/\\/commons\\/thumb\\/[^/]+\\/[^/]+\\/([^/]+)\\//)?.[1]||p.thumbnail.source.match(/\\/commons\\/([^/]+)$/)?.[1];if(!f)continue;
+  const parts=new URL(p.thumbnail.source).pathname.split('/').filter(Boolean),thumbAt=parts.indexOf('thumb'),f=thumbAt>=0?parts[thumbAt+3]:parts.at(-1);if(!f)continue;
   const file='File:'+decodeURIComponent(f).replace(/_/g,' '),r=await commonsInfo(file,d,'wikipedia-pageimage:'+lang,false);
   if(r.photo){r.pageTitle=p.title;r.wikiMatch=qidMatches?'wikidata-qid-same-place':exact?'exact-place-title-within-15km':'place-title-variant-within-15km';r.wikidataQid=qid;r.distanceMeters=Number.isFinite(distance)?Math.round(distance):null;return r;}
  }
