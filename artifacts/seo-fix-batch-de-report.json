@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:05:23.211Z",
+  "generatedAt": "2026-12-31T15:13:46.596Z",
   "mode": "apply",
   "scope": "Germany photo audit in bounded 30-target slices; current audit-derived target scope",
   "criteria": {
@@ -31,318 +31,429 @@
     ]
   },
   "auditCounts": {
-    "missing": 8,
-    "duplicatePhoto": 2,
+    "missing": 15,
+    "duplicatePhoto": 0,
     "expectedMissing": 87,
     "expectedDuplicate": 3,
     "mismatch": true
   },
   "batch": {
-    "offset": 0,
-    "size": 10,
-    "total": 82,
+    "offset": 10,
+    "size": 15,
+    "total": 75,
     "hasNext": true
   },
   "summary": {
-    "targets": 10,
-    "found": 8,
-    "uncertain": 2,
-    "applied": 8
+    "targets": 15,
+    "found": 15,
+    "uncertain": 0,
+    "applied": 15
   },
   "items": [
     {
-      "id": "de-markgraefliches-opernhaus-bayreuth",
-      "name": "Markgräfliches Opernhaus Bayreuth",
-      "type": "duplicate-photo",
-      "duplicateOf": "de-bayreuth",
-      "area": "de-bayreuth",
-      "sourceFile": "seo-pages/places/germany/markgraefliches-opernhaus-bayreuth.js",
-      "coordinates": {
-        "lat": 49.944267,
-        "lon": 11.578863
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Markgr%C3%A4fliches_Opernhaus_Bayreuth_001.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Markgräfliches_Opernhaus_Bayreuth_001.jpg",
-        "author": "DALIBRI",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Markgräfliches Opernhaus Bayreuth 001.jpg",
-      "dimensions": {
-        "width": 6000,
-        "height": 4000
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-kz-gedenkstaette-dachau",
-      "name": "KZ-Gedenkstätte Dachau",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "de-dachau",
-      "sourceFile": "seo-pages/places/germany/kz-gedenkstaette-dachau.js",
-      "coordinates": {
-        "lat": 48.2678,
-        "lon": 11.4677
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
-      "details": [
-        "File:Dachau-WM.jpg",
-        "File:2444 - KZ Dachau - Appellplatz.JPG",
-        "File:2460 - KZ Dachau - Schubraum.JPG",
-        "File:2464 - KZ Dachau - Das Häftlingsbad.JPG",
-        "File:Dachau - Appellplatz.png",
-        "File:16JUN2005 Munich 089.jpg",
-        "File:D-BY-Dachau - KZ-Gedenkstätte Dachau 3149.JPG",
-        "File:Monumento en Dachau.jpg",
-        "File:Ehemalige Häftlingsbaracken 5.jpg",
-        "File:KZ Dachau - 01.JPG",
-        "File:KZ-Gedenkstätte Dachau, Jourhaus, Innenseite, 6.jpeg",
-        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (2).jpg",
-        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (3).jpg",
-        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (4).jpg",
-        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (7).jpg",
-        "File:Dachau Cells - panoramio.jpg",
-        "File:Jourhaus - panoramio.jpg",
-        "File:Schubraum, KZ-Dachau (\"Shunt Room\") - geo.hlipp.de - 22272.jpg",
-        "File:Dachau concentration camp memorial buildings and location 08.jpg",
-        "File:Dachau concentration camp memorial buildings and location 07.jpg"
-      ]
-    },
-    {
-      "id": "de-passau-dom-st-stephan",
-      "name": "Passau – Dom St. Stephan",
-      "type": "duplicate-photo",
-      "duplicateOf": "de-passau",
-      "area": "de-passau",
-      "sourceFile": "seo-pages/places/germany/passau-dom-st-stephan.js",
-      "coordinates": {
-        "lat": 48.57478,
-        "lon": 13.46335
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Passauer_Dom.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Passauer_Dom.jpg",
-        "author": "Aconcagua",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:Passauer Dom.jpg",
-      "dimensions": {
-        "width": 2440,
-        "height": 1764
-      },
-      "uncertain": null,
-      "details": "Dom St. Stephan"
-    },
-    {
-      "id": "de-alfeld-leine",
-      "name": "Alfeld (Leine)",
+      "id": "de-cuxhaven",
+      "name": "Cuxhaven",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/alfeld-leine.js",
+      "sourceFile": "seo-pages/places/germany/cuxhaven.js",
       "coordinates": {
-        "lat": 51.9857,
-        "lon": 9.8194
+        "lat": 53.8617,
+        "lon": 8.6947
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Alfeld_Rathaus_1_2005.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Alfeld_Rathaus_1_2005.jpg",
-        "author": "Alfeld Rathaus 1 2005.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:Alfeld Rathaus 1 2005.jpg",
-      "dimensions": {
-        "width": 2638,
-        "height": 2042
-      },
-      "uncertain": null,
-      "details": "Alfeld"
-    },
-    {
-      "id": "de-bad-belzig",
-      "name": "Bad Belzig",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-belzig.js",
-      "coordinates": {
-        "lat": 52.1369,
-        "lon": 12.587
-      },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "license-not-allowed:FAL",
-      "details": [
-        "File:Belzig,Burg Eisenhardt der Bergfried (Butterturm).jpg",
-        "File:Belzig,St.Bricciuskirche.JPG",
-        "File:Bad Belzig Postmeilensäule.JPG",
-        "File:Bricciuskirche Bad Belzig Altar.jpg",
-        "File:Bricciuskirche Bad Belzig Decke Bemalung.jpg",
-        "File:Bricciuskirche Bad Belzig Altar Kanzel.jpg",
-        "File:Bricciuskirche Bad Belzig Epitaph.jpg",
-        "File:Bricciuskirche Bad Belzig Empore Bemalung.jpg",
-        "File:Bricciuskirche Bad Belzig Kanzel.jpg",
-        "File:Bricciuskirche Bad Belzig Orgel.jpg",
-        "File:Belzig Burg Eisenhardt - panoramio - Gottfried Hoffmann -….jpg",
-        "File:Belzig Burg Eisenhardt - panoramio - Gottfried Hoffmann -… (1).jpg",
-        "File:Belzig Burg Eisenhardt - panoramio - Gottfried Hoffmann -… (2).jpg",
-        "File:Burg Eisenhardt, Belzig - geo.hlipp.de - 19453.jpg",
-        "File:Burg Eisenhardt, Belzig - geo.hlipp.de - 19937.jpg",
-        "File:15.JH. Burg Eisenhardt, Belzig - geo.hlipp.de - 19938.jpg",
-        "File:Bad Belzig - Bahnhofstrasse - geo.hlipp.de - 36439.jpg",
-        "File:Bad Belzig - Nach Coswig 7 Stunden (Bad Belzig - 7 Hours to Coswig) - geo.hlipp.de - 36441.jpg",
-        "File:Burg Eisenhardt - Torhaus (Eisenhardt Castle - Gatehouse) - geo.hlipp.de - 36442.jpg",
-        "File:Burg Eisenhardt - Innenhof (Eisenhardt Castle - Inner Courtyard) - geo.hlipp.de - 36443.jpg"
-      ]
-    },
-    {
-      "id": "de-bad-bentheim",
-      "name": "Bad Bentheim",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-bentheim.js",
-      "coordinates": {
-        "lat": 52.3025,
-        "lon": 7.157
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Kanon_Kasteel_Bentheim.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Kanon_Kasteel_Bentheim.JPG",
-        "author": "Tubantia",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Kanon Kasteel Bentheim.JPG",
-      "dimensions": {
-        "width": 2576,
-        "height": 1952
-      },
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-bad-harzburg",
-      "name": "Bad Harzburg",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-harzburg.js",
-      "coordinates": {
-        "lat": 51.8827,
-        "lon": 10.5595
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/HarzburgKlBurgberg.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:HarzburgKlBurgberg.jpg",
-        "author": "Kassandro",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Kugelbake2010.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Kugelbake2010.jpg",
+        "author": "Unukorno",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "source": "wikipedia-pageimage:en",
-      "fileTitle": "File:HarzburgKlBurgberg.jpg",
+      "fileTitle": "File:Kugelbake2010.jpg",
       "dimensions": {
-        "width": 2640,
-        "height": 1760
+        "width": 4316,
+        "height": 2877
       },
       "uncertain": null,
-      "details": "Bad Harzburg"
+      "details": "Cuxhaven"
     },
     {
-      "id": "de-bad-liebenstein",
-      "name": "Bad Liebenstein",
+      "id": "de-delmenhorst",
+      "name": "Delmenhorst",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-liebenstein.js",
+      "sourceFile": "seo-pages/places/germany/delmenhorst.js",
       "coordinates": {
-        "lat": 50.8158,
-        "lon": 10.3515
+        "lat": 53.0511,
+        "lon": 8.6309
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bad_Liebenstein_Friedenskirche_Orgel_%2803%29.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Bad_Liebenstein_Friedenskirche_Orgel_(03).JPG",
-        "author": "Hans-Jörg Gemeinholzer",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Westdelme%2C_Delmenhorst_1334.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Westdelme,_Delmenhorst_1334.jpg",
+        "author": "Gerd Fahrenhorst",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
       },
       "source": "commons-scored-geosearch",
-      "fileTitle": "File:Bad Liebenstein Friedenskirche Orgel (03).JPG",
+      "fileTitle": "File:Westdelme, Delmenhorst 1334.jpg",
       "dimensions": {
-        "width": 3024,
-        "height": 4032
+        "width": 4896,
+        "height": 3672
       },
       "uncertain": null,
       "details": null
     },
     {
-      "id": "de-bad-pyrmont",
-      "name": "Bad Pyrmont",
+      "id": "de-diepholz",
+      "name": "Diepholz",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-pyrmont.js",
+      "sourceFile": "seo-pages/places/germany/diepholz.js",
       "coordinates": {
-        "lat": 51.9853,
-        "lon": 9.252
+        "lat": 52.604,
+        "lon": 8.372
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Brunnenplatz_mit_Brunnenhaus%2C_Bad_Pyrmont.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Brunnenplatz_mit_Brunnenhaus,_Bad_Pyrmont.jpg",
-        "author": "W. Bulach",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/AOK-Geb%C3%A4ude_in_Diepholz_0326.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:AOK-Gebäude_in_Diepholz_0326.jpg",
+        "author": "Gerd Fahrenhorst",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:AOK-Gebäude in Diepholz 0326.jpg",
+      "dimensions": {
+        "width": 4553,
+        "height": 3067
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-dingolfing",
+      "name": "Dingolfing",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/dingolfing.js",
+      "coordinates": {
+        "lat": 48.6312,
+        "lon": 12.4965
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Dingolfing_-_Marienpl_m_Mariens%C3%A4ule_v_SO.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Dingolfing_-_Marienpl_m_Mariensäule_v_SO.JPG",
+        "author": "Flodur63",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Dingolfing - Marienpl m Mariensäule v SO.JPG",
+      "dimensions": {
+        "width": 4000,
+        "height": 3000
+      },
+      "uncertain": null,
+      "details": "Dingolfing"
+    },
+    {
+      "id": "de-dortmund",
+      "name": "Dortmund",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/dortmund.js",
+      "coordinates": {
+        "lat": 51.5136,
+        "lon": 7.4653
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Dortmund_-_Altes_Stadthaus%2C_Dortmund_-_20180305155944.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Dortmund_-_Altes_Stadthaus,_Dortmund_-_20180305155944.jpg",
+        "author": "Alexandra Fakiri",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "source": "wikipedia-pageimage:cs",
-      "fileTitle": "File:Brunnenplatz mit Brunnenhaus, Bad Pyrmont.jpg",
+      "fileTitle": "File:Dortmund - Altes Stadthaus, Dortmund - 20180305155944.jpg",
       "dimensions": {
-        "width": 5472,
-        "height": 3648
+        "width": 6016,
+        "height": 4000
       },
       "uncertain": null,
-      "details": "Bad Pyrmont"
+      "details": "Dortmund"
     },
     {
-      "id": "de-bad-zwischenahn",
-      "name": "Bad Zwischenahn",
+      "id": "de-eisenach",
+      "name": "Eisenach",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-zwischenahn.js",
+      "sourceFile": "seo-pages/places/germany/eisenach.js",
       "coordinates": {
-        "lat": 53.1833,
-        "lon": 8.0167
+        "lat": 50.9747,
+        "lon": 10.3161
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/ZwischenahnerMeer.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:ZwischenahnerMeer.jpg",
-        "author": "SebMe",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Eisenach_von_G%C3%B6pelskuppe.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Eisenach_von_Göpelskuppe.jpg",
+        "author": "Westerdam",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Eisenach von Göpelskuppe.jpg",
+      "dimensions": {
+        "width": 5616,
+        "height": 3744
+      },
+      "uncertain": null,
+      "details": "Eisenach"
+    },
+    {
+      "id": "de-emden",
+      "name": "Emden",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/emden.js",
+      "coordinates": {
+        "lat": 53.3667,
+        "lon": 7.2059
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Emden_city_hall.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Emden_city_hall.jpg",
+        "author": "Tim Rademacher",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Emden city hall.jpg",
+      "dimensions": {
+        "width": 1890,
+        "height": 2519
+      },
+      "uncertain": null,
+      "details": "Emden"
+    },
+    {
+      "id": "de-eschwege",
+      "name": "Eschwege",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/eschwege.js",
+      "coordinates": {
+        "lat": 51.1881,
+        "lon": 10.0539
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lagerhaus_in_der_Schildgasse_-_Eschwege_-_panoramio.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Lagerhaus_in_der_Schildgasse_-_Eschwege_-_panoramio.jpg",
+        "author": "Gunther Falchner",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       },
-      "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:ZwischenahnerMeer.jpg",
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Lagerhaus in der Schildgasse - Eschwege - panoramio.jpg",
       "dimensions": {
-        "width": 3264,
-        "height": 1840
+        "width": 2832,
+        "height": 2429
       },
       "uncertain": null,
-      "details": "Zwischenahner Meer"
+      "details": null
+    },
+    {
+      "id": "de-frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/frankfurt-am-main.js",
+      "coordinates": {
+        "lat": 50.1106,
+        "lon": 8.6821
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Frankfurt_am_Main%2C_Skyline_von_der_Alten_Br%C3%BCcke.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Skyline_von_der_Alten_Brücke.jpg",
+        "author": "Dr. Thomas Liptak",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Frankfurt am Main, Skyline von der Alten Brücke.jpg",
+      "dimensions": {
+        "width": 6000,
+        "height": 3375
+      },
+      "uncertain": null,
+      "details": "Frankfurt nad Mohanem"
+    },
+    {
+      "id": "de-friesoythe",
+      "name": "Friesoythe",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/friesoythe.js",
+      "coordinates": {
+        "lat": 53.02,
+        "lon": 7.855
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Friesoythe_Kirche.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Friesoythe_Kirche.JPG",
+        "author": "T. E. Ryen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Friesoythe Kirche.JPG",
+      "dimensions": {
+        "width": 3000,
+        "height": 4000
+      },
+      "uncertain": null,
+      "details": "Friesoythe"
+    },
+    {
+      "id": "de-fuerstenwalde-spree",
+      "name": "Fürstenwalde/Spree",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/fuerstenwalde-spree.js",
+      "coordinates": {
+        "lat": 52.3583,
+        "lon": 14.0639
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Am_Bahnhof_%28Nordseite%29%2C_F%C3%BCrstenwalde_%28Spree%29%2C_Deutschland_-_panoramio.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Am_Bahnhof_(Nordseite),_Fürstenwalde_(Spree),_Deutschland_-_panoramio.jpg",
+        "author": "Peter Dargatz",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Am Bahnhof (Nordseite), Fürstenwalde (Spree), Deutschland - panoramio.jpg",
+      "dimensions": {
+        "width": 2816,
+        "height": 1773
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-garbsen",
+      "name": "Garbsen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/garbsen.js",
+      "coordinates": {
+        "lat": 52.425,
+        "lon": 9.598
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Schnee_-_2005.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Schnee_-_2005.JPG",
+        "author": "Ingo Rickmann  Ricki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Schnee - 2005.JPG",
+      "dimensions": {
+        "width": 2048,
+        "height": 1536
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-gotha",
+      "name": "Gotha",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/gotha.js",
+      "coordinates": {
+        "lat": 50.9481,
+        "lon": 10.7017
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Gotha_Rathaus_%2B_oberer_Hauptmarkt_PICT1184.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Gotha_Rathaus_+_oberer_Hauptmarkt_PICT1184.JPG",
+        "author": "Marco Andreas ( MarcoA )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Gotha Rathaus + oberer Hauptmarkt PICT1184.JPG",
+      "dimensions": {
+        "width": 2560,
+        "height": 1920
+      },
+      "uncertain": null,
+      "details": "Gotha"
+    },
+    {
+      "id": "de-hagen",
+      "name": "Hagen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hagen.js",
+      "coordinates": {
+        "lat": 51.3584,
+        "lon": 7.4738
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hagen_Rathausplatz.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hagen_Rathausplatz.jpg",
+        "author": "Klaus Ehlers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Hagen Rathausplatz.jpg",
+      "dimensions": {
+        "width": 1500,
+        "height": 1050
+      },
+      "uncertain": null,
+      "details": "Hagen"
+    },
+    {
+      "id": "de-hamm",
+      "name": "Hamm",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hamm.js",
+      "coordinates": {
+        "lat": 51.6803,
+        "lon": 7.8209
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hamm_Luftbild_Innenstadt_2007.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hamm_Luftbild_Innenstadt_2007.jpg",
+        "author": "Reckmann",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Hamm Luftbild Innenstadt 2007.jpg",
+      "dimensions": {
+        "width": 2000,
+        "height": 1165
+      },
+      "uncertain": null,
+      "details": "Hamm"
     }
   ]
 }

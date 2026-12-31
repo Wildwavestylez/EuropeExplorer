@@ -1,5 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/d1/Westdelme%2C_Delmenhorst_1334.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Westdelme,_Delmenhorst_1334.jpg",author:"Gerd Fahrenhorst",license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by/4.0"};
 const SITE='https://europe-explorer.org', SLUG='/places/germany/delmenhorst', DESTINATION_ID='de-delmenhorst'
 const CENTER={lat:'53.0511',lon:'8.6309',zoom:'15'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'

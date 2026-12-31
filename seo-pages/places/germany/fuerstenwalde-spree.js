@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/fuerstenwalde-spree', DESTINATION_ID='de-fuerstenwalde-spree'
 const CENTER={lat:'52.3583',lon:'14.0639',zoom:'17'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Dom_in_Fuerstenwalde_%28Spree%29.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Dom_in_Fuerstenwalde_%28Spree%29.jpg',author:'A.Savin',license:'Free Art License',licenseUrl:'https://artlibre.org/licence/lal/en/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/a/a8/Am_Bahnhof_%28Nordseite%29%2C_F%C3%BCrstenwalde_%28Spree%29%2C_Deutschland_-_panoramio.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Am_Bahnhof_(Nordseite),_Fürstenwalde_(Spree),_Deutschland_-_panoramio.jpg",author:"Peter Dargatz",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

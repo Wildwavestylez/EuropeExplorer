@@ -5,7 +5,7 @@ const SLUG='/places/germany/cuxhaven'
 const DESTINATION_ID='de-cuxhaven'
 const CENTER={lat:'53.8617',lon:'8.6947',zoom:'14'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Kugelbake_Cuxhaven.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/Category:Kugelbake_(Cuxhaven)',author:'Wikimedia Commons contributors',license:'see file page',licenseUrl:'https://commons.wikimedia.org/wiki/Category:Kugelbake_(Cuxhaven)'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/e/ea/Kugelbake2010.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Kugelbake2010.jpg",author:"Unukorno",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/niedersachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

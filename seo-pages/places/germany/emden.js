@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/emden', DESTINATION_ID='de-emden'
 const CENTER={lat:'53.3667',lon:'7.2059',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Ratsdelft%2C%20Rathaus%20und%20Museumskreuzer%20%22Georg%20Breusing%22%20%28Emden%2C%202023%29.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Ratsdelft,_Rathaus_und_Museumskreuzer_%22Georg_Breusing%22_(Emden,_2023).jpg',author:'JoachimKohler-HB',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const IMAGE="https://upload.wikimedia.org/wikipedia/commons/5/5c/Emden_city_hall.jpg"
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/5/5c/Emden_city_hall.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Emden_city_hall.jpg",author:"Tim Rademacher",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
