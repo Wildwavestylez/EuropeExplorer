@@ -1,5 +1,5 @@
 {
-  "registry_version": 1951,
+  "registry_version": 1952,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -103642,6 +103642,72 @@
       "updated_at": "2026-12-31",
       "version": 1,
       "editorial_notes": "Cavtat on the Rat peninsula in Konavle south of Dubrovnik; representative old-town/harbour centre 42.5809,18.2187, zoom 16. Ancient Epidaurum was a Roman settlement; local tradition links residents displaced in the 7th century with early Dubrovnik. Medieval/Renaissance centre includes Rector's Palace and Baltazar Bogišić collection, St Nicholas church, Franciscan monastery and Our Lady of the Snow church, Vlaho Bukovac birth house and Račić family mausoleum designed by Ivan Meštrović and completed in 1922. Waterfront promenade and sheltered bay define the present resort. Hero photo Cavtat.jpg by Kulmalukko, Wikimedia Commons, CC BY 4.0. Sources: Konavle Tourist Board official site and galleries; Visit Dubrovnik culture; Visit Croatia Cavtat destination page."
+    },
+    {
+      "id": "hr-ston",
+      "name": "Ston",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/ston",
+      "source_file": "seo-pages/places/croatia/ston.js",
+      "coordinates": {
+        "lat": 42.8397,
+        "lon": 17.6964
+      },
+      "parent_id": "hr-south-dalmatia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ston",
+        "de": "Ston",
+        "en": "Ston",
+        "es": "Ston",
+        "fr": "Ston",
+        "it": "Ston",
+        "nl": "Ston"
+      },
+      "aliases": [
+        "Ston",
+        "Ston Croatia",
+        "Ston Pelješac",
+        "Ston walls",
+        "Mali Ston"
+      ],
+      "sources": [
+        "https://www.ston.hr/?u=ston/eng/st/43/43",
+        "https://www.ston.hr/?u=mali-ston-bay/en/st/463/231",
+        "https://whc.unesco.org/en/tentativelists/160",
+        "https://www.solanaston.hr/en/the-history"
+      ],
+      "official_sources": [
+        "https://www.ston.hr/?u=ston/eng/st/43/43",
+        "https://www.ston.hr/?u=mali-ston-bay/en/st/463/231",
+        "https://www.solanaston.hr/en/the-history"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/City_walls_with_the_town_and_the_salt_mines_in_the_background%2C_Ston%2C_Croatia_%28PPL3-Altered%29_julesvernex2.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:City_walls_with_the_town_and_the_salt_mines_in_the_background,_Ston,_Croatia_(PPL3-Altered)_julesvernex2.jpg",
+        "author": "Jules Verne Times Two",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "created_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "version": 1,
+      "editorial_notes": "Ston historical centre map point 42.8397,17.6964 zoom 16. Dubrovnik Republic acquired Ston/Pelješac in 1333; walls and planned towns protected isthmus and profitable salt pans, UNESCO tentative list describes historic planning complex; surviving wall system about 5.5 km; salt production remains traditional; Mali Ston Bay renowned European flat oyster/mussel farming. Hero photo shows the Ston walls, town and salt pans; author Jules Verne Times Two, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 1751
