@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 37 |
+| photo-missing-registry | 32 |
 | duplicate-photo | 2 |
 
 ## Findings by country / area
@@ -30,8 +30,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-toscana | 1 |
 | IT/it-valle-daosta | 1 |
 | IT/— | 6 |
-| SK/Prešovský kraj | 3 |
-| SK/Trenčianský kraj | 4 |
+| SK/Trenčianský kraj | 2 |
 
 ## Page-level findings
 
@@ -106,18 +105,10 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-fara-in-sabina — Fara in Sabina** [*] photo-missing-registry
 - **it-campania — Campania** [*] photo-missing-registry
 
-### SK/Prešovský kraj
-
-- **sk-stara-lubovna — Stará Ľubovňa** [*] photo-missing-registry
-- **sk-stropkov — Stropkov** [*] photo-missing-registry
-- **sk-svidnik — Svidník** [*] photo-missing-registry
-
 ### SK/Trenčianský kraj
 
-- **sk-bojnice — Bojnice** [*] photo-missing-registry
 - **sk-myjava — Myjava** [*] photo-missing-registry
 - **sk-partizanske — Partizánske** [*] photo-missing-registry
-- **sk-prievidza — Prievidza** [*] photo-missing-registry
 
 ## Audit limitations
 
