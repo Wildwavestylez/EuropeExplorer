@@ -10,7 +10,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 124 |
+| photo-missing-registry | 114 |
 | duplicate-intro | 85 |
 | duplicate-photo | 2 |
 
@@ -36,10 +36,10 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-liguria | 1 |
 | IT/it-marche | 1 |
 | IT/it-molise | 1 |
-| IT/it-toscana | 14 |
-| IT/it-trentino-alto-adige | 32 |
+| IT/it-toscana | 9 |
+| IT/it-trentino-alto-adige | 28 |
 | IT/it-valle-daosta | 1 |
-| IT/— | 60 |
+| IT/— | 59 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -200,11 +200,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-livorno — Livorno** [*] photo-missing-registry
 - **it-piombino — Piombino** [*] photo-missing-registry
 - **it-lucca — Lucca** [*] photo-missing-registry
-- **it-viareggio — Viareggio** [*] photo-missing-registry
-- **it-massa — Massa** [*] photo-missing-registry
-- **it-carrara — Carrara** [*] photo-missing-registry
-- **it-pisa — Pisa** [*] photo-missing-registry
-- **it-montemurlo — Montemurlo** [*] photo-missing-registry
 
 ### IT/it-trentino-alto-adige
 
@@ -215,7 +210,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-bolzano — Bolzano** [fr] duplicate-intro — matches it-trentino-alto-adige/fr
 - **it-bolzano — Bolzano** [it] duplicate-intro — matches it-trentino-alto-adige/it
 - **it-bolzano — Bolzano** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
-- **it-bolzano — Bolzano** [*] photo-missing-registry
 - **it-merano — Merano** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
 - **it-merano — Merano** [de] duplicate-intro — matches it-trentino-alto-adige/de
 - **it-merano — Merano** [en] duplicate-intro — matches it-trentino-alto-adige/en
@@ -223,7 +217,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-merano — Merano** [fr] duplicate-intro — matches it-trentino-alto-adige/fr
 - **it-merano — Merano** [it] duplicate-intro — matches it-trentino-alto-adige/it
 - **it-merano — Merano** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
-- **it-merano — Merano** [*] photo-missing-registry
 - **it-trento — Trento** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
 - **it-trento — Trento** [de] duplicate-intro — matches it-trentino-alto-adige/de
 - **it-trento — Trento** [en] duplicate-intro — matches it-trentino-alto-adige/en
@@ -231,7 +224,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-trento — Trento** [fr] duplicate-intro — matches it-trentino-alto-adige/fr
 - **it-trento — Trento** [it] duplicate-intro — matches it-trentino-alto-adige/it
 - **it-trento — Trento** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
-- **it-trento — Trento** [*] photo-missing-registry
 - **it-rovereto — Rovereto** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
 - **it-rovereto — Rovereto** [de] duplicate-intro — matches it-trentino-alto-adige/de
 - **it-rovereto — Rovereto** [en] duplicate-intro — matches it-trentino-alto-adige/en
@@ -239,7 +231,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 - **it-rovereto — Rovereto** [fr] duplicate-intro — matches it-trentino-alto-adige/fr
 - **it-rovereto — Rovereto** [it] duplicate-intro — matches it-trentino-alto-adige/it
 - **it-rovereto — Rovereto** [nl] duplicate-intro — matches it-trentino-alto-adige/nl
-- **it-rovereto — Rovereto** [*] photo-missing-registry
 
 ### IT/it-valle-daosta
 
@@ -247,7 +238,6 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 ### IT/—
 
-- **it-lissone — Lissone** [*] photo-missing-registry
 - **it-trentino-alto-adige — Trentino-Alto Adige/Südtirol** [*] photo-missing-registry
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [cs] duplicate-intro — matches it-trentino-alto-adige/cs
 - **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [de] duplicate-intro — matches it-trentino-alto-adige/de
