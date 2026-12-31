@@ -1,0 +1,490 @@
+{
+  "generatedAt": "2026-12-31T19:25:16.164Z",
+  "mode": "apply",
+  "scope": "Italy photo audit in bounded 15-target slices; current audit-derived target scope",
+  "criteria": {
+    "wikiPageimagePriority": [
+      "de",
+      "cs",
+      "en"
+    ],
+    "redirectMustResolveToExactRegistryNameOrAlias": true,
+    "commonsGeosearchRadiusMeters": 2000,
+    "filenameMustContainPlaceName": true,
+    "licenses": [
+      "CC0",
+      "Public domain",
+      "CC BY",
+      "CC BY-SA"
+    ],
+    "minimum": {
+      "width": 1200,
+      "height": 700
+    },
+    "excludedFilenameTypes": [
+      "maps",
+      "logos",
+      "icons",
+      "plans",
+      "diagrams",
+      "schematics"
+    ]
+  },
+  "auditCounts": {
+    "missing": 47,
+    "duplicatePhoto": 0,
+    "mismatch": false
+  },
+  "batch": {
+    "offset": 15,
+    "size": 15,
+    "total": 46,
+    "hasNext": true
+  },
+  "summary": {
+    "targets": 15,
+    "found": 11,
+    "uncertain": 4,
+    "applied": 11
+  },
+  "items": [
+    {
+      "id": "it-viareggio",
+      "name": "Viareggio",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/viareggio.js",
+      "coordinates": {
+        "lat": 43.8669,
+        "lon": 10.2485
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/55049_Viareggio%2C_Province_of_Lucca%2C_Italy_-_panoramio_%283%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:55049_Viareggio,_Province_of_Lucca,_Italy_-_panoramio_(3).jpg",
+        "author": "bogdan1971",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:55049 Viareggio, Province of Lucca, Italy - panoramio (3).jpg",
+      "dimensions": {
+        "width": 3264,
+        "height": 2448
+      },
+      "uncertain": null,
+      "details": "Viareggio"
+    },
+    {
+      "id": "it-massa",
+      "name": "Massa",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/massa.js",
+      "coordinates": {
+        "lat": 44.0354,
+        "lon": 10.1394
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Massa_-_Comune_di_Massa_-_2023-09-10_12-05-50_005.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Massa_-_Comune_di_Massa_-_2023-09-10_12-05-50_005.jpg",
+        "author": "Sgado walter",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Massa - Comune di Massa - 2023-09-10 12-05-50 005.jpg",
+      "dimensions": {
+        "width": 7104,
+        "height": 4741
+      },
+      "uncertain": null,
+      "details": "Massa"
+    },
+    {
+      "id": "it-carrara",
+      "name": "Carrara",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/carrara.js",
+      "coordinates": {
+        "lat": 44.0793,
+        "lon": 10.0979
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Carrara%2C_veduta_verso_il_centro_storico%2C_avenza_e_il_mare_da_via_salita_sponda_04.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Carrara,_veduta_verso_il_centro_storico,_avenza_e_il_mare_da_via_salita_sponda_04.jpg",
+        "author": "Sailko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Carrara, veduta verso il centro storico, avenza e il mare da via salita sponda 04.jpg",
+      "dimensions": {
+        "width": 4480,
+        "height": 6720
+      },
+      "uncertain": null,
+      "details": "Carrara"
+    },
+    {
+      "id": "it-pisa",
+      "name": "Pisa",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/pisa.js",
+      "coordinates": {
+        "lat": 43.723,
+        "lon": 10.3932
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pisa_Cathedral_and_Pisa_Tower%2C_Campo_dei_Miracoli_%28Field_of_Miracles%29%2C_Pisa%2C_Italy.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Pisa_Cathedral_and_Pisa_Tower,_Campo_dei_Miracoli_(Field_of_Miracles),_Pisa,_Italy.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Pisa Cathedral and Pisa Tower, Campo dei Miracoli (Field of Miracles), Pisa, Italy.jpg",
+      "dimensions": {
+        "width": 3072,
+        "height": 2048
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "it-montemurlo",
+      "name": "Montemurlo",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-toscana",
+      "sourceFile": "seo-pages/places/italy/montemurlo.js",
+      "coordinates": {
+        "lat": 43.9278,
+        "lon": 11.0372
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Montemurlo-Veduta_1.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Montemurlo-Veduta_1.jpg",
+        "author": "Massimilianogalardi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Montemurlo-Veduta 1.jpg",
+      "dimensions": {
+        "width": 3648,
+        "height": 2736
+      },
+      "uncertain": null,
+      "details": "Montemurlo"
+    },
+    {
+      "id": "it-bolzano",
+      "name": "Bolzano",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-trentino-alto-adige",
+      "sourceFile": "seo-pages/places/italy/bolzano.js",
+      "coordinates": {
+        "lat": 46.4983,
+        "lon": 11.3548
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Bozen-Bolzano_from_the_Oswaldpromenade.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Bozen-Bolzano_from_the_Oswaldpromenade.jpg",
+        "author": "Bartleby08",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Bozen-Bolzano from the Oswaldpromenade.jpg",
+      "dimensions": {
+        "width": 3648,
+        "height": 2736
+      },
+      "uncertain": null,
+      "details": "Bolzano"
+    },
+    {
+      "id": "it-merano",
+      "name": "Merano",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-trentino-alto-adige",
+      "sourceFile": "seo-pages/places/italy/merano.js",
+      "coordinates": {
+        "lat": 46.6705,
+        "lon": 11.1594
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Meran%2C_Panorama_%28Blick_vom_Pulverturm%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Meran,_Panorama_(Blick_vom_Pulverturm).jpg",
+        "author": "Rolf Kranz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:en",
+      "fileTitle": "File:Meran, Panorama (Blick vom Pulverturm).jpg",
+      "dimensions": {
+        "width": 10000,
+        "height": 4170
+      },
+      "uncertain": null,
+      "details": "Merano"
+    },
+    {
+      "id": "it-trento",
+      "name": "Trento",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-trentino-alto-adige",
+      "sourceFile": "seo-pages/places/italy/trento.js",
+      "coordinates": {
+        "lat": 46.0667,
+        "lon": 11.1211
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Trento_visione_d%27insieme_6.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Trento_visione_d'insieme_6.jpg",
+        "author": "BelPatty86",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:de",
+      "fileTitle": "File:Trento visione d'insieme 6.jpg",
+      "dimensions": {
+        "width": 4608,
+        "height": 3456
+      },
+      "uncertain": null,
+      "details": "Trient"
+    },
+    {
+      "id": "it-rovereto",
+      "name": "Rovereto",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-trentino-alto-adige",
+      "sourceFile": "seo-pages/places/italy/rovereto.js",
+      "coordinates": {
+        "lat": 45.8875,
+        "lon": 11.0455
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/0_Castello_di_Rovereto_-_Torrente_Leno.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:0_Castello_di_Rovereto_-_Torrente_Leno.jpg",
+        "author": "Lungoleno",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:0 Castello di Rovereto - Torrente Leno.jpg",
+      "dimensions": {
+        "width": 3882,
+        "height": 3717
+      },
+      "uncertain": null,
+      "details": "Rovereto"
+    },
+    {
+      "id": "it-sarre",
+      "name": "Sarre",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "it-valle-daosta",
+      "sourceFile": "seo-pages/places/italy/sarre.js",
+      "coordinates": {
+        "lat": 45.7409,
+        "lon": 7.2574
+      },
+      "photo": null,
+      "source": "commons-scored-geosearch",
+      "fileTitle": "File:Sarre - pericolo caduta lose.jpg",
+      "dimensions": {
+        "width": 3120,
+        "height": 4160
+      },
+      "uncertain": "manual-review-rejected-non-destination-subject",
+      "details": null
+    },
+    {
+      "id": "it-lissone",
+      "name": "Lissone",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/lissone.js",
+      "coordinates": {
+        "lat": 45.612,
+        "lon": 9.2415
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Chiesa_Prepositurale_di_Lissone_2.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Chiesa_Prepositurale_di_Lissone_2.jpg",
+        "author": "Francescogb",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Chiesa Prepositurale di Lissone 2.jpg",
+      "dimensions": {
+        "width": 4416,
+        "height": 3312
+      },
+      "uncertain": null,
+      "details": "Lissone"
+    },
+    {
+      "id": "it-trentino-alto-adige",
+      "name": "Trentino-Alto Adige/Südtirol",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/trentino-alto-adige.js",
+      "coordinates": {
+        "lat": 46.0679,
+        "lon": 11.1211
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Trento-fontana dell'aquila 1.jpg",
+        "File:Trento-fontana dell'aquila 2.jpg",
+        "File:Trento-fontana dell'aquila 3.jpg",
+        "File:Giusy Ferreri 2.jpg",
+        "File:Trento-Casa Gerloni.jpg",
+        "File:Trento-panoramica piazza del Duomo.jpg",
+        "File:Trento-fontana dell'aquila 4.jpg",
+        "File:Trento-statue on top of the fountain of Neptune-side.jpg",
+        "File:Trento-statue on top of the fountain of Neptune-front.jpg",
+        "File:Trento-Torre civica.jpg",
+        "File:Trento-Torre Civica-Palazzo Pretorio.jpg",
+        "File:Trento-Piazza del Duomo.jpg",
+        "File:Trento-Torre Mozza 1.jpg",
+        "File:Trento-Torre Mozza 2.jpg",
+        "File:Trento-Torre Mozza 3.jpg",
+        "File:Trento-Palazzo Malfatti Marzani-mascaron 1.jpg",
+        "File:Trento-Palazzo Malfatti Marzani-mascaron 2.jpg",
+        "File:Trento-Palazzo Malfatti Marzani-mascaron 3.jpg",
+        "File:Trento-Palazzo Malfatti Marzani-mascaron 4.jpg",
+        "File:Trento-Palazzo Malfatti Marzani-mascaron 5.jpg"
+      ]
+    },
+    {
+      "id": "it-friuli-venezia-giulia",
+      "name": "Friuli-Venezia Giulia",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/friuli-venezia-giulia.js",
+      "coordinates": {
+        "lat": 46.07,
+        "lon": 13.2
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Stadio Friuli, Udine - panoramio.jpg",
+        "File:Stadio Friuli, Udine - panoramio - Iwonka rd.jpg",
+        "File:Stadio Friuli, Udine - panoramio - Iwonka rd (1).jpg",
+        "File:Slovenia 2 (36005241453).jpg",
+        "File:Physcia adscendens 169621546.jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-15-Migliorato-NR (54141930355).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-3 (54140617082).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-5-Migliorato-NR (54141929970).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-8-Migliorato-NR (54140618052).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-28-Migliorato-NR (54141797004).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-57-Migliorato-NR (54141798449).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-66-Migliorato-NR (54141474711).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-69-Migliorato-NR (54141932700).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-70-Migliorato-NR (54141753253).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-104-Migliorato-NR (54141475631).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-73-Migliorato-NR (54141933165).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-143-Migliorato-NR (54141477181).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-212-Migliorato-NR (54140622957).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-216-Migliorato-NR (54141755598).jpg",
+        "File:Autumn Nations Series '24- Italia vs Argentina-223-Migliorato-NR (54141756403).jpg"
+      ]
+    },
+    {
+      "id": "it-udine",
+      "name": "Udine",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/udine.js",
+      "coordinates": {
+        "lat": 46.062,
+        "lon": 13.2346
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Udine-PiazzaLiberta.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Udine-PiazzaLiberta.jpg",
+        "author": "Della Longa Marcello",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "wikipedia-pageimage:cs",
+      "fileTitle": "File:Udine-PiazzaLiberta.jpg",
+      "dimensions": {
+        "width": 2288,
+        "height": 1712
+      },
+      "uncertain": null,
+      "details": "Udine"
+    },
+    {
+      "id": "it-codroipo",
+      "name": "Codroipo",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/codroipo.js",
+      "coordinates": {
+        "lat": 45.9635,
+        "lon": 12.9797
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "best-candidate-margin-too-small",
+      "details": [
+        "File:Goricizza nevicata 2009 - panoramio.jpg",
+        "File:Goricizza nevicata 2009 - panoramio (1).jpg",
+        "File:Goricizza nevicata 2009 - panoramio (2).jpg",
+        "File:Goricizza nevicata 2009 - panoramio (3).jpg",
+        "File:Bisturi Swann Morton model 3.jpg",
+        "File:Bisturi righello.jpg",
+        "File:Treno storico a Codroipo.jpg",
+        "File:Vista stazione dal binario 2.jpg",
+        "File:I-UD-Tagliamento.JPG",
+        "File:Gianna codroipo2.jpg",
+        "File:Map of comune of Codroipo (province of Udine, region Friuli-Venezia Giulia, Italy).svg",
+        "File:Codroipo, Province of Udine, Italy - panoramio.jpg",
+        "File:Dal ingrès principâl.jpg",
+        "File:Italien. Stellungen am Tagliamento bei Codroipo 22.-4.18. (BildID 15617669).jpg",
+        "File:Codroipo, balaustra con puttini in un giardino, 1850-1950 ca.jpg",
+        "File:Villa Manin Passariano (185619361).jpeg",
+        "File:Villa Manin Passariano (185619367).jpeg",
+        "File:Ponte della Delizia - vista da imbocco est 2021.12.04b.jpg",
+        "File:Ponte della Delizia - 1920 - costruzione ponte stradale calcestruzzo.png",
+        "File:Codroipo-Stemma.svg"
+      ]
+    }
+  ],
+  "manualReviewRejectedIds": [
+    "it-sarre"
+  ]
+}

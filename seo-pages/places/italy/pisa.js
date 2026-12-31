@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/1/1e/Pisa_Cathedral_and_Pisa_Tower%2C_Campo_dei_Miracoli_%28Field_of_Miracles%29%2C_Pisa%2C_Italy.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Pisa_Cathedral_and_Pisa_Tower,_Campo_dei_Miracoli_(Field_of_Miracles),_Pisa,_Italy.jpg",author:"Vyacheslav Argenberg",license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by/4.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/pisa',ID='it-pisa',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'43.7230',lon:'10.3932',zoom:'15'}
 const path=l=>'/'+l+SLUG, hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')
 const N={cs:'Pisa',de:'Pisa',en:'Pisa',es:'Pisa',fr:'Pise',it:'Pisa',nl:'Pisa'}

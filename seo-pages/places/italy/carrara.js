@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/b6/Carrara%2C_veduta_verso_il_centro_storico%2C_avenza_e_il_mare_da_via_salita_sponda_04.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Carrara,_veduta_verso_il_centro_storico,_avenza_e_il_mare_da_via_salita_sponda_04.jpg",author:"Sailko",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/carrara',ID='it-carrara',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'44.0793',lon:'10.0979',zoom:'14'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')

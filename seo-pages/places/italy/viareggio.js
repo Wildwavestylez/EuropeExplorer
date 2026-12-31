@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/1/1f/55049_Viareggio%2C_Province_of_Lucca%2C_Italy_-_panoramio_%283%29.jpg",filePage:"https://commons.wikimedia.org/wiki/File:55049_Viareggio,_Province_of_Lucca,_Italy_-_panoramio_(3).jpg",author:"bogdan1971",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/viareggio',ID='it-viareggio',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'43.8669',lon:'10.2485',zoom:'14'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')

@@ -1,4 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/df/Massa_-_Comune_di_Massa_-_2023-09-10_12-05-50_005.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Massa_-_Comune_di_Massa_-_2023-09-10_12-05-50_005.jpg",author:"Sgado walter",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/italy/massa',ID='it-massa',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'44.0354',lon:'10.1394',zoom:'14'}
 const path=lang=>'/'+lang+SLUG
 const hreflang=()=>LOCALES.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+SITE+path(l)+'">').join('')
