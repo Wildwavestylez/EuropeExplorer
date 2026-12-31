@@ -62,14 +62,19 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const approvedBreadcrumbCss='';
  html=html.replace(/<\/head>/i,approvedBreadcrumbCss+'</head>');
  // Approved Plzeň breadcrumb: use existing .crumb/.eyebrow styling, no injected CSS band.
- const h1Index=html.search(/<h1\b/i);
+ const h1Index=html.search(/<h1\\b/i);
  if(h1Index>=0){
   const before=html.slice(0,h1Index),after=html.slice(h1Index);
-  const cleaned=before.replace(/<nav\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\s\S]*?<\/nav>/gi,'')
-   .replace(/<(?:div|p|section)\b[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?<\/(?:div|p|section)>/gi,'')
-   .replace(/<(?:div|p)\b[^>]*>\s*(?:Europe|Europa|Evropa)\s*›[^<]*<\/(?:div|p)>/gi,'');
-  html=cleaned+crumb+after;
- }else html=html.replace(/<main\b[^>]*>/i,m=>m+crumb);
+  const cleaned=before.replace(/<nav\\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\\s\\S]*?<\\/nav>/gi,'')
+   .replace(/<(?:div|p|section)\\b[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\\s\\S]*?<\\/(?:div|p|section)>/gi,'')
+   .replace(/<(?:div|p)\\b[^>]*>\\s*(?:Europe|Europa|Evropa)\\s*›[^<]*<\\/(?:div|p)>/gi,'');
+  html=cleaned+after;
+  // Match Plzeň's original hero order: breadcrumb wrapper directly before hero-grid,
+  // not nested inside the copy column before the kicker/H1.
+  if(/<div\\b[^>]*class=["'][^"']*\\bhero-grid\\b[^"']*["'][^>]*>/i.test(html))
+   html=html.replace(/(<div\\b[^>]*class=["'][^"']*\\bhero-grid\\b[^"']*["'][^>]*>)/i,crumb+'$1');
+  else html=html.replace(/<h1\\b/i,crumb+'<h1');
+ }else html=html.replace(/<main\\b[^>]*>/i,m=>m+crumb);
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
 }
