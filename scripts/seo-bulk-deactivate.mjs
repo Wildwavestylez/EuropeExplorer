@@ -141,3 +141,32 @@ function classify(item, records, nameIndex, aliasIndex, slugIndex, titleIndex, s
   return attempts.length?{category:"ambiguous",record:null,evidence:[],candidates:dedupe(attempts)}:{category:"unmatched",record:null,evidence:[],candidates:[]};
 }
 
+
+const candidateText=fs.readFileSync(path.join(ROOT,CANDIDATES),"utf8");
+const registry=readJson(path.join(ROOT,REGISTRY)),records=registry.destinations||[];
+const sequenceText=fs.existsSync(path.join(ROOT,SEQUENCE))?fs.readFileSync(path.join(ROOT,SEQUENCE),"utf8"):"";
+const seq=sequenceEntries(sequenceText),{entries,unique}=extractCandidates(candidateText);
+const duplicateCounts=new Map();for(const c of entries)duplicateCounts.set(c.value,(duplicateCounts.get(c.value)||0)+1);
+const dupNames=[...duplicateCounts].filter(([,n])=>n>1);
+if(unique.length!==605||entries.length!==606||dupNames.length!==1||dupNames[0][0]!=="Štrbské pleso"||dupNames[0][1]!==2){
+  console.error("Candidate-list guard failed: expected 606 entries, 605 unique, and only Štrbské pleso duplicated exactly once.");
+  console.error(JSON.stringify({entries:entries.length,unique:unique.length,duplicates:dupNames}));
+  process.exit(2);
+}
+const nameIndex=new Map(),aliasIndex=new Map(),slugIndex=new Map();
+for(const r of records){
+  addIndex(nameIndex,r.name,r);
+  for(const a of [...(r.aliases||[]),...Object.values(r.localized_names||{})])addIndex(aliasIndex,a,r);
+  for(const v of [r.id,r.route,(r.source_file||"").replace(/^seo-pages\\/places\\//,"").replace(/\\.js$/,"")])addIndex(slugIndex,slugify(v),r);
+}
+const titleIndex=sourceTitleIndex(records);
+const results=unique.map(item=>({candidate:item.value,section:item.section,country_filter:item.country,...classify(item,records,nameIndex,aliasIndex,slugIndex,titleIndex,seq,item.country)}));
+const categories=["exact","alias","slug","source-title","sequence-number","country-prefix","unmatched","ambiguous"];
+const counts=Object.fromEntries(categories.map(k=>[k,results.filter(x=>x.category===k).length]));
+const unresolved=results.filter(x=>["unmatched","ambiguous"].includes(x.category));
+const report={generatedAt:new Date().toISOString(),source:{candidates:CANDIDATES,registry:REGISTRY,sequence:SEQUENCE,source_pages:"seo-pages/places"},totals:{entries:entries.length,unique:unique.length,duplicateEntries:entries.length-unique.length,registryRecords:records.length},counts,mapped:results.filter(x=>x.record).map(x=>({candidate:x.candidate,category:x.category,id:x.record.id,name:x.record.name,country_code:x.record.country_code,record_status:x.record.record_status,evidence:x.evidence})),unresolved,safety:"DRY RUN ONLY. No registry status or generated files changed. No apply mode exists in this script."};
+fs.mkdirSync(path.join(ROOT,OUTPUT_DIR),{recursive:true});
+fs.writeFileSync(path.join(ROOT,OUTPUT_JSON),JSON.stringify(report,null,2)+"\\n");
+const log=["SEO bulk deactivation candidate mapping — DRY RUN ONLY",`Entries: ${entries.length}; unique: ${unique.length}; duplicate entries: ${entries.length-unique.length}`,...categories.map(k=>`${k}: ${counts[k]}`),"","UNMATCHED:",...unresolved.filter(x=>x.category==="unmatched").map(x=>"- "+x.candidate+" ["+(x.country_filter||"country not specified")+"; "+(x.section||"section n/a")+"]"),"","AMBIGUOUS:",...unresolved.filter(x=>x.category==="ambiguous").map(x=>"- "+x.candidate+" => "+x.candidates.map(c=>c.id+" ("+c.name+", "+c.country_code+")").join("; ")),"","No deactivation performed."].join("\\n");
+fs.writeFileSync(path.join(ROOT,OUTPUT_LOG),log+"\\n");
+console.log(log);console.log("JSON artifact: "+OUTPUT_JSON);console.log("Log artifact: "+OUTPUT_LOG);
