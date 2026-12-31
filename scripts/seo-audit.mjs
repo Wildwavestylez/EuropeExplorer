@@ -16,12 +16,12 @@ for(const d of active){
  if(!fs.existsSync(sourcePath)){add(d,'*','technical','Missing source file '+d.source_file);continue}
  const src=fs.readFileSync(sourcePath,'utf8');
 
- const present=new Set(langs.filter(l=>[l+': {',l+':{',l+': [',l+':[','"'+l+'": {','"'+l+'":{','"'+l+'": [','"'+l+'":[',"'"+l+"': {","'"+l+"':{","'"+l+"': [","'"+l+"':["].some(key=>src.includes(key))));
- for(const l of langs)if(!present.has(l))add(d,l,'missing-language');
+ // Language coverage is verified from rendered output, not source syntax: one JS file may emit all seven locale pages via LANGS, COPY, T, or shared base objects.
  for(const l of langs){
   const htmlPath=path.join(ROOT,'.cache/static-seo/pages',l,d.route.replace(/^\//,''),'index.html');
   if(fs.existsSync(htmlPath)){
    const html=fs.readFileSync(htmlPath,'utf8');
+   if(!html.includes('<html lang="'+l+'"')&&!html.includes("<html lang='"+l+"'"))add(d,l,'missing-language','rendered locale HTML missing or wrong lang attribute');
    const h1html=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
    const titlehtml=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1];
    if(!h1html)add(d,l,'missing-h1');
@@ -34,7 +34,7 @@ for(const d of active){
    if(hero&&!/\balt=["'][^"']+?["']/i.test(hero[0]))add(d,l,'html-photo-alt-missing');
    const intro=html.match(/<p[^>]*class=["'][^"']*(?:lead|intro)[^"']*["'][^>]*>([\s\S]*?)<\/p>/i)?.[1];
    if(intro){const h=hash(intro);if(intros.has(h))add(d,l,'duplicate-intro','matches '+intros.get(h));else intros.set(h,d.id+'/'+l);}
-  }else add(d,l,'html-not-rendered');
+  }else {add(d,l,'missing-language','rendered locale HTML not found');add(d,l,'html-not-rendered');}
  }
  if(!d.route||!d.source_file)add(d,'*','registry-route-source-missing');
  if(!d.supported_languages||langs.some(l=>!d.supported_languages.includes(l)))add(d,'*','registry-languages-incomplete');
