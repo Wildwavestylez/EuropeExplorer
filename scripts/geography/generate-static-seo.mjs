@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
 const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
 const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
+const activeRegionalHubIds = new Set(regionRegistry.regions.filter(region => region.record_status === 'active' && ['source_implemented', 'published'].includes(region.publication_status)).map(region => region.id))
 import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, LOCALES } from './static-seo-targets.mjs'
 
 // CACHE BASELINE REPAIR: this shared generator change intentionally disables incremental mode once,
@@ -135,6 +136,7 @@ const relationAssets = {
         && item.record_status === 'active'
         && ['source_implemented', 'published'].includes(item.publication_status)
         && item.type !== 'region'
+        && !activeRegionalHubIds.has(item.id)
         && item.discovery_scope !== 'local_cluster')
       if (!origin?.coordinates) return new Response('Not found', { status: 404 })
       const radians = value => value * Math.PI / 180
@@ -147,6 +149,7 @@ const relationAssets = {
       const nearest = registry.destinations
         .filter(item => item.id !== origin.id && item.record_status === 'active'
           && ['source_implemented', 'published'].includes(item.publication_status)
+          && !activeRegionalHubIds.has(item.id)
           && item.discovery_scope !== 'local_cluster' && item.coordinates
           && item.route && item.name)
         .map(item => ({ item, distance_km: Math.round(distanceKm(origin.coordinates, item.coordinates)) }))
