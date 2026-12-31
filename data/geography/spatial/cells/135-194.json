@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-rabac",
+      "name": "Rabac",
+      "route": "/places/croatia/rabac",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.0805,
+        "lon": 14.1484
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rabac",
+        "de": "Rabac",
+        "en": "Rabac",
+        "es": "Rabac",
+        "fr": "Rabac",
+        "it": "Rabac",
+        "nl": "Rabac"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-rijeka",
       "name": "Rijeka",
       "route": "/places/croatia/rijeka",
