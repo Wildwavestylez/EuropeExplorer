@@ -1,5 +1,5 @@
 {
-  "registry_version": 1929,
+  "registry_version": 1930,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102369,6 +102369,58 @@
         "https://commons.wikimedia.org/wiki/File:Novigrad_(Istria).jpg"
       ],
       "editorial_notes": "Historické město na západním pobřeží Istrie, původně na malém ostrově později spojeném s pevninou. Staré jádro obklopují části benátských hradeb z 13. století, dochovala se mořská lodžie, rybářský přístav Mandrač a historické kamenné domy. Bazilika sv. Pelagia a sv. Maxima má raně křesťanské počátky a pod presbytářem vzácnou raně románskou kryptu, jedinečnou v Istrii. Samostatná zvonice byla vystavěna roku 1883 a na vrcholu má sochu sv. Pelagia. Lapidarium vystavuje kamenné památky z mnoha staletí. Reprezentativní bod historického centra: 45.3165,13.5585, zoom 16. Hero fotografie Novigrad (Istria).jpg, Petar Milošević, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Colours of Istria, Istria Culture, Istria Tourist Board, Novigrad cultural and historical guide 2024, Wikimedia Commons."
+    },
+    {
+      "id": "hr-vrsar",
+      "name": "Vrsar",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/vrsar",
+      "source_file": "seo-pages/places/croatia/vrsar.js",
+      "coordinates": {
+        "lat": 45.149,
+        "lon": 13.605
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vrsar",
+        "de": "Vrsar",
+        "en": "Vrsar",
+        "es": "Vrsar",
+        "fr": "Vrsar",
+        "it": "Vrsar",
+        "nl": "Vrsar"
+      },
+      "aliases": [
+        "Vrsar",
+        "Orsera",
+        "Vrsar Istria",
+        "Vrsar Croatia"
+      ],
+      "sources": [
+        "https://infovrsar.com/en/welcome-to-vrsar/",
+        "https://infovrsar.com/en/experience/history-culture/old-town/historic-centre/",
+        "https://www.istra.hr/en/destinations/cities-and-towns/vrsar-orsera",
+        "https://www.istra.hr/en/destinations/vrsar/do-not-miss/culture/romantic-views",
+        "https://www.istra.hr/en/destinations/vrsar/do-not-miss/culture/churches/1256",
+        "https://commons.wikimedia.org/wiki/File:Vrsar_panorama.jpg"
+      ],
+      "editorial_notes": "Samostatná historická a pobřežní destinace Vrsar/Orsera na západě Istrie, u vstupu do Limského zálivu. Staré jádro leží na kopci cca 54 m nad mořem, jeho klikaté středověké uličky sledují terén. U přístavu románská bazilika Panny Marie od Moře, počátky v raném středověku, současná podoba převážně 12. století. Výhledy na přístav, ostrovy a Limský záliv. Souřadnice centra 45.1490,13.6050 zoom 16. Hero photo Vrsar panorama.jpg by Streamer86, Wikimedia Commons CC BY-SA 3.0; source and license page cited in PHOTO."
     }
   ],
   "version": 1751
