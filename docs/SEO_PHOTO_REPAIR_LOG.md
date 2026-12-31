@@ -48,3 +48,12 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - Applied destinations: Frankfurt Altstadt, Bergen, Bielefeld, Bitterfeld-Wolfen, Bleicherode, Bochum, Chemnitz and Cloppenburg.
 - The first audit/Validate pair #53043570697 / #53043570713 ran against trigger commit `f0c623ce`, before the bot's source-photo commit. A fresh audit against `c8ed483a` is required before closing this batch; expected photo-missing count is 59 (Germany 37), pending confirmation.
 - Duplicate-photo findings (Kufstein and Korbach) remain untouched.
+
+
+## Germany batch 1 — closed after fresh audit and production validation
+
+- Apply workflow #53043570679 succeeded and its report confirmed 8 photos applied across 15 reviewed targets; 7 candidates were left unchanged and are documented above.
+- Fresh SEO audit #53044187203 on commit ba47a6eb completed PASS. Audit result: photo-missing-registry 67 → 59; Germany 45 → 37. The two duplicate-photo findings remain unchanged.
+- Validate #53044187295 on ba47a6eb completed PASS. Its production deploy step succeeded; Cloudflare deployment f4a94350 for ba47a6eb is SUCCESS and has both aliases https://europe-explorer.org and https://www.europe-explorer.org.
+- Bot refresh commit 73cf58ab subsequently refreshed the same audit report; it did not alter the photo repair set.
+- Batch 1 closed. Batch 2 is based on the fresh audit, excludes all previously rejected targets and duplicate-photo findings.
