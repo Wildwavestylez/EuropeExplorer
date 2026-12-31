@@ -102,7 +102,7 @@ function verify(){
  const notPaused=ids.filter(id=>byId.get(id)?.record_status!=="paused");
  if(notPaused.length)throw Error("Mapped IDs not paused: "+notPaused.join(", "));
  const sitemap=fs.readFileSync(path.join(ROOT,"public/sitemap.xml"),"utf8");
- for(const id of ids){const d=byId.get(id);if(sitemap.includes(d.route))throw Error("Paused route remains in sitemap: "+id);}
+ for(const id of ids){const d=byId.get(id);for(const locale of LOCALES){const loc="https://europe-explorer.org/"+locale+d.route;if(sitemap.includes("<loc>"+loc+"</loc>"))throw Error("Paused route remains in sitemap: "+id+" ["+locale+"]");}}
  const manifest=readJson(path.join(ROOT,"public/data/seo-map/manifest.json"));
  const mapFiles=(manifest.cells||[]).map(c=>path.join(ROOT,c.file.replace(/^\\//,"public/")));
  for(const file of mapFiles){const shard=readJson(file);for(const d of shard.destinations||[])if(ids.includes(d.id))throw Error("Paused destination remains in SEO map: "+d.id);}
