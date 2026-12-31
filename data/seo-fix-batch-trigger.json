@@ -1,14 +1,14 @@
 {
   "mode": "dry-run",
-  "batch": "Germany missing-photo repair — batch 4; final 15 unreviewed",
-  "countryCode": "DE",
+  "batch": "Italy missing-photo repair — remaining 15 targets",
+  "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 0,
-  "expectedMissing": 17,
-  "expectedDuplicatePhotos": 1,
+  "expectedMissing": 39,
+  "expectedDuplicatePhotos": 2,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Dry-run only against the latest refreshed audit. Germany has 17 photo-missing targets total; this first batch reviews 15, with the remaining two to be run as a separate final batch. Previously reviewed candidates stay excluded by reviewedRejectIds; duplicate-photo Korbach is not in this target list and must remain untouched. Approve only exact place matches with allowed Wikimedia license and explicit creator metadata.",
+  "runNote": "Dry-run only against the latest refreshed audit. Review the 15 remaining Italian photo-missing targets in the exact stable snapshot. Preserve all prior manual rejections in reviewedRejectIds; never apply a previously rejected candidate unless a new candidate independently passes exact destination, explicit creator, allowed Wikimedia license, dimensions and manual subject review. Do not touch duplicate-photo findings.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -41,63 +41,63 @@
   ],
   "targetSnapshot": [
     {
-      "id": "de-kz-gedenkstaette-dachau",
+      "id": "it-giulianova",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-maintal",
+      "id": "it-giugliano-in-campania",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-geestland",
+      "id": "it-imperia",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-alfeld-leine",
+      "id": "it-porto-sant-elpidio",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-bad-belzig",
+      "id": "it-venafro",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-celle",
+      "id": "it-firenze",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-garbsen",
+      "id": "it-montevarchi",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-moormerland",
+      "id": "it-sarre",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-nienburg-weser",
+      "id": "it-friuli-venezia-giulia",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-nordhausen",
+      "id": "it-codroipo",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-remscheid",
+      "id": "it-pordenone",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-storkow-mark",
+      "id": "it-forli",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-warendorf",
+      "id": "it-toscana",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-witten",
+      "id": "it-fara-in-sabina",
       "type": "photo-missing-registry"
     },
     {
-      "id": "de-wittmund",
+      "id": "it-campania",
       "type": "photo-missing-registry"
     }
   ],
