@@ -4,14 +4,14 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T13:14:50.479Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T13:27:05.538Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
 | breadcrumbs-missing-html | 924 |
-| photo-missing-registry | 195 |
+| photo-missing-registry | 191 |
 | duplicate-intro | 88 |
 | breadcrumbs-visible-missing | 55 |
 | upper-breadcrumb-count | 55 |
@@ -33,7 +33,7 @@ Generated: 2026-12-31T13:14:50.479Z | Registry active published/source_implement
 | DE/de-hessen | 22 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 8 |
-| DE/— | 524 |
+| DE/— | 520 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -377,7 +377,6 @@ Generated: 2026-12-31T13:14:50.479Z | Registry active published/source_implement
 - **de-guestrow — Güstrow** [it] breadcrumbs-missing-html
 - **de-guestrow — Güstrow** [nl] breadcrumbs-missing-html
 - **de-hagen — Hagen** [*] photo-missing-registry
-- **de-hameln — Hameln** [*] photo-missing-registry
 - **de-hamm — Hamm** [*] photo-missing-registry
 - **de-hannover — Hannover** [*] photo-missing-registry
 - **de-herne — Herne** [*] photo-missing-registry
@@ -429,7 +428,6 @@ Generated: 2026-12-31T13:14:50.479Z | Registry active published/source_implement
 - **de-ludwigslust — Ludwigslust** [it] breadcrumbs-missing-html
 - **de-ludwigslust — Ludwigslust** [nl] breadcrumbs-missing-html
 - **de-luebbenau-spreewald — Lübbenau/Spreewald** [*] photo-missing-registry
-- **de-luedenscheid — Lüdenscheid** [*] photo-missing-registry
 - **de-luenen — Lünen** [*] photo-missing-registry
 - **de-magdeburg — Magdeburg** [*] photo-missing-registry
 - **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [cs] breadcrumbs-missing-html
@@ -456,7 +454,6 @@ Generated: 2026-12-31T13:14:50.479Z | Registry active published/source_implement
 - **de-merseburg — Merseburg** [fr] breadcrumbs-missing-html
 - **de-merseburg — Merseburg** [it] breadcrumbs-missing-html
 - **de-merseburg — Merseburg** [nl] breadcrumbs-missing-html
-- **de-meschede — Meschede** [*] photo-missing-registry
 - **de-michelstadt — Michelstadt** [cs] breadcrumbs-missing-html
 - **de-michelstadt — Michelstadt** [de] breadcrumbs-missing-html
 - **de-michelstadt — Michelstadt** [en] breadcrumbs-missing-html
@@ -495,7 +492,6 @@ Generated: 2026-12-31T13:14:50.479Z | Registry active published/source_implement
 - **de-nienburg-weser — Nienburg/Weser** [it] breadcrumbs-missing-html
 - **de-nienburg-weser — Nienburg/Weser** [nl] breadcrumbs-missing-html
 - **de-nienburg-weser — Nienburg/Weser** [*] photo-missing-registry
-- **de-norden — Norden** [*] photo-missing-registry
 - **de-nordhausen — Nordhausen** [*] photo-missing-registry
 - **de-nordhorn — Nordhorn** [*] photo-missing-registry
 - **de-ochsenfurt — Ochsenfurt** [*] photo-missing-registry
