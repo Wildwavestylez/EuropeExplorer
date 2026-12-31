@@ -1,5 +1,5 @@
 {
-  "registry_version": 1937,
+  "registry_version": 1938,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102753,6 +102753,56 @@
         "https://commons.wikimedia.org/wiki/File:Rab_old_town.jpg"
       ],
       "editorial_notes": "Rab, historické město na stejnojmenném ostrově v Kvarneru. Staré město stojí na úzkém poloostrově a jeho siluetu tvoří čtyři výrazné zvonice; kamenné uličky, městské náměstí a přístavní promenáda odrážejí středověké a benátské dědictví. Významné památky: katedrála Nanebevzetí Panny Marie, kostel sv. Justiny, městská lodžie a park Komrčar za historickým jádrem. Souřadnice centra 44.7560,14.7600. Zdrojové turistické informace: Rab Tourist Board; hero image a licenci ověřit v stránce Wikimedia Commons."
+    },
+    {
+      "id": "hr-novalja",
+      "name": "Novalja",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/novalja",
+      "source_file": "seo-pages/places/croatia/novalja.js",
+      "coordinates": {
+        "lat": 44.5565,
+        "lon": 14.8828
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Novalja",
+        "de": "Novalja",
+        "en": "Novalja",
+        "es": "Novalja",
+        "fr": "Novalja",
+        "it": "Novalja",
+        "nl": "Novalja"
+      },
+      "aliases": [
+        "Novalja",
+        "Novalja Croatia",
+        "Novalja Pag",
+        "Novalja island of Pag"
+      ],
+      "sources": [
+        "https://visitnovalja.hr/",
+        "https://www.novalja.hr/",
+        "https://visitnovalja.hr/wp-content/uploads/2023/05/Plaze-mapa.pdf",
+        "https://commons.wikimedia.org/wiki/File:Novalja_Hafen.jpg"
+      ],
+      "editorial_notes": "Novalja, přístavní město na severozápadě ostrova Pag v Lika-Senj County. Pobřežní promenáda a přístav tvoří centrum města; okolí zahrnuje zátoky, pláže Straško a Zrće a archeologické naleziště Caska s pozůstatky římského sídla Cissa. Pag má charakteristickou suchou, kamenitou krajinu s kontrastem chráněných zátok a holých svahů. Reprezentativní mapový bod přístavu Novalja 44.5565,14.8828, zoom 16. Hero fotografie Novalja Hafen.jpg, autor Palauenc05, Wikimedia Commons CC BY-SA 4.0. Zdroje: Turistička zajednica Grada Novalje, Grad Novalja, Wikimedia Commons."
     }
   ],
   "version": 1751
