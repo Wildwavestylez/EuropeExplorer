@@ -24,10 +24,21 @@ function normalize(value = "") {
 function slugify(value = "") { return normalize(value).replace(/\s+/g, "-"); }
 function readJson(file) { return JSON.parse(fs.readFileSync(file, "utf8")); }
 function extractCandidates(markdown) {
-  const values = markdown.split(/\r?\n/)
-    .filter(line => /^\s*-\s+/.test(line))
-    .map(line => line.replace(/^\s*-\s+/, "").trim()).filter(Boolean);
-  return { entries: values, unique: [...new Set(values)] };
+  let section = "", country = null;
+  const countryHints = [
+    [/\b(?:česko|česká republika|czechia)\b/i,"CZ"],[/\b(?:slovensko|slovenská republika|slovakia)\b/i,"SK"],
+    [/\b(?:rakousko|österreich|austria)\b/i,"AT"],[/\b(?:německo|deutschland|germany)\b/i,"DE"],
+    [/\b(?:švýcarsko|schweiz|switzerland)\b/i,"CH"],[/\b(?:italie|italia|italy)\b/i,"IT"]
+  ];
+  const entries = [];
+  for (const line of markdown.split(/\r?\n/)) {
+    if (/^\s*#+\s+/.test(line)) {
+      section = line.replace(/^\s*#+\s+/,"").trim(); country = null;
+      for (const [re,code] of countryHints) if (re.test(section)) { country=code; break; }
+    }
+    if (/^\s*-\s+/.test(line)) entries.push({value:line.replace(/^\s*-\s+/,"").trim(),country,section});
+  }
+  return { entries, unique: [...new Map(entries.map(x=>[x.value,x])).values()] };
 }
 function candidateCore(raw) {
   return raw.replace(/^\[SEO\s+\d+\]\s*/i, "")
@@ -47,97 +58,93 @@ function sequenceEntries(markdown) {
   return map;
 }
 function dedupe(records) { return [...new Map(records.map(r => [r.id, r])).values()]; }
-function classify(candidate, records, nameIndex, aliasIndex, seqMap) {
-  const core = candidateCore(candidate), n = normalize(core), attempts = [];
-  const exact = dedupe(nameIndex.get(n) || []);
-  if (exact.length === 1) return { category:"exact", record:exact[0], evidence:["normalized registry name"], candidates:[] };
-  if (exact.length > 1) attempts.push(...exact.map(r=>({id:r.id,name:r.name,reason:"duplicate normalized registry name"})));
-
-  const alias = dedupe(aliasIndex.get(n) || []);
-  if (alias.length === 1) return { category:"alias", record:alias[0], evidence:["registry alias/localized name"], candidates:[] };
-  if (alias.length > 1) attempts.push(...alias.map(r=>({id:r.id,name:r.name,reason:"alias/localized name collision"})));
-
-  const slugMatches = records.filter(r => {
-    const routeSlug=(r.route||"").split("/").filter(Boolean).at(-1);
-    const fileSlug=(r.source_file||"").replace(/^seo-pages\/places\//,"").replace(/\.js$/,"").split("/").at(-1);
-    return [routeSlug,fileSlug,r.id].some(v=>normalize(v).replace(/\s+/g,"-")===slugify(core));
+function countryFilter(records, country) {
+  return country ? records.filter(r=>r.country_code===country) : records;
+}
+function addIndex(index, key, record) {
+  key=normalize(key); if(!key)return;
+  if(!index.has(key))index.set(key,[]);index.get(key).push(record);
+}
+function getMatches(index, key, records, country) {
+  return dedupe(countryFilter(index.get(normalize(key))||[],country));
+}
+function sequenceEntries(markdown) {
+  const map = new Map(), sections = new Map(); let section="";
+  for(const line of markdown.split(/\r?\n/)){
+    if(/^\s*#{1,4}\s+/.test(line))section=line.replace(/^\s*#{1,4}\s+/,"").trim();
+    const m=line.match(/^\s*(\d+)\.\s+(.+?)\s*$/);
+    if(m){map.set(Number(m[1]),m[2].replace(/\s+[—–-]\s*(?:HOTOVO|PSČ|BLOCKED).*$/i,"").trim());sections.set(Number(m[1]),section);}
+  }
+  return {map,sections};
+}
+function stripGenericWords(value) {
+  return normalize(value).replace(/^(?:(?:hrad|zamek|zámek|kostel|klaster|klášter|basilika|bazilika|hradby|jeskyne|jeskyně|zricenina|zřícenina|hradni|hradní|schloss|burg|kirche|kloster|ruine|castle|church|monastery|fortress|abbey|cave|lake|mountain|national park|museum|palace|monument|historic|historical|hrad|zámek)\s+)+/i,"").trim();
+}
+function scanFiles(dir, callback) {
+  if(!fs.existsSync(dir))return;
+  for(const ent of fs.readdirSync(dir,{withFileTypes:true})){
+    const full=path.join(dir,ent.name);
+    if(ent.isDirectory())scanFiles(full,callback);
+    else if(/\.(?:js|json|xml|html|md)$/i.test(ent.name))callback(full);
+  }
+}
+function sourceTitleIndex(records) {
+  const index=new Map(), idBySource=new Map(records.map(r=>[r.source_file,r]));
+  scanFiles(path.join(ROOT,"seo-pages/places"),file=>{
+    const rec=idBySource.get(path.relative(ROOT,file)); if(!rec)return;
+    const txt=fs.readFileSync(file,"utf8");
+    const strings=[rec.name,...Object.values(rec.localized_names||{}),...(rec.aliases||[])];
+    for(const m of txt.matchAll(/(?:h1|title|name|headline)\s*[:=]\s*["'`][^"'`]{2,250}["'`]/gi)){
+      strings.push(m[0].replace(/^.*?[:=]\s*["'`]/,"").replace(/["'`]$/,""));
+    }
+    for(const v of strings)addIndex(index,v,rec);
   });
-  const slug=dedupe(slugMatches);
-  if (slug.length===1) return {category:"slug",record:slug[0],evidence:["registry route/source_file/id slug"],candidates:[]};
-  if (slug.length>1) attempts.push(...slug.map(r=>({id:r.id,name:r.name,reason:"slug collision"})));
-
+  return index;
+}
+function metadataIndex(records) {
+  const index=new Map();
+  for(const r of records){
+    for(const v of [r.name,r.id,r.route,(r.source_file||"").replace(/^seo-pages\/places\//,"").replace(/\.js$/,""),...Object.values(r.localized_names||{}),...(r.aliases||[])])addIndex(index,v,r);
+  }
+  // Photo/map manifests often key entries by registry id or route; index all
+  // literal strings but only accept them when they independently resolve to a registry record.
+  for(const file of ["data/geography/destination-photos.json","data/geography/seo-map.json","sitemap.xml","sitemap-index.xml"]){
+    const full=path.join(ROOT,file); if(!fs.existsSync(full))continue;
+    const text=fs.readFileSync(full,"utf8");
+    for(const r of records)if(text.includes(r.id)||text.includes(r.route))addIndex(index,r.name,r);
+  }
+  return index;
+}
+function classify(item, records, nameIndex, aliasIndex, slugIndex, titleIndex, seq, country) {
+  const candidate=item.value, core=candidateCore(candidate), attempts=[];
+  const scope=countryFilter(records,country), n=normalize(core), slug=slugify(core);
+  const resolve=(matches,category,evidence)=>{
+    matches=dedupe(countryFilter(matches,country));
+    if(matches.length===1)return {category,record:matches[0],evidence:[evidence],candidates:[]};
+    if(matches.length>1)attempts.push(...matches.map(r=>({id:r.id,name:r.name,country_code:r.country_code,reason:category+" collision"})));
+  };
+  let result=resolve(nameIndex.get(n)||[],"exact","normalized registry name");if(result)return result;
+  result=resolve(aliasIndex.get(n)||[],"alias","registry aliases/localized names");if(result)return result;
+  result=resolve(slugIndex.get(slug)||[],"slug","slugified candidate against registry id/route/source_file");if(result)return result;
+  result=resolve(titleIndex.get(n)||[],"source-title","SEO source H1/title/name fields");if(result)return result;
+  // SEO number is authoritative only as a lookup into the sequence; the resulting
+  // sequence title must then independently identify a registry record.
   const seoNo=explicitSeoNumber(candidate);
-  if (seoNo!==null && seqMap.has(seoNo)) {
-    const seqName=normalize(candidateCore(seqMap.get(seoNo)));
-    const seqMatches=records.filter(r=>normalize(r.name)===seqName ||
-      normalize(r.created_from||"").includes("seo sequence") && normalize(r.created_from||"").includes("item "+seoNo));
-    const seq=dedupe(seqMatches);
-    if(seq.length===1)return {category:"context",record:seq[0],evidence:["explicit SEO number plus sequence/created_from"],candidates:[]};
-    if(seq.length>1)attempts.push(...seq.map(r=>({id:r.id,name:r.name,reason:"sequence context collision"})));
+  if(seoNo!==null&&seq.map.has(seoNo)){
+    const seqName=seq.map.get(seoNo), key=normalize(seqName);
+    let seqMatches=dedupe([...(nameIndex.get(key)||[]),...(aliasIndex.get(key)||[]),...(slugIndex.get(slugify(seqName))||[])]);
+    seqMatches=countryFilter(seqMatches,country);
+    if(seqMatches.length===1)return {category:"sequence-number",record:seqMatches[0],evidence:[`[SEO ${seoNo}] → SEO_SEQUENCE title → registry name/alias/slug`],candidates:[]};
+    if(seqMatches.length>1)attempts.push(...seqMatches.map(r=>({id:r.id,name:r.name,country_code:r.country_code,reason:"sequence number/title collision"})));
   }
-
-  // Explicit contextual hints in candidate prose can identify a parent or
-  // region, but broad geographic proximity is never guessed.
-  const text=normalize(candidate);
-  const contextual=dedupe(records.filter(r=>{
-    const parent=normalize(r.parent_id||""), region=normalize(r.region||r.region_name||""), route=normalize(r.route||"");
-    return (parent && text.includes(parent)) || (region && text.includes(region)) || (route && text.includes(route));
-  }));
-  if(contextual.length===1)return {category:"context",record:contextual[0],evidence:["explicit parent/region/route hint"],candidates:[]};
-  if(contextual.length>1)attempts.push(...contextual.slice(0,30).map(r=>({id:r.id,name:r.name,reason:"multiple contextual matches"})));
-
-  // Candidate Markdown currently has no structured coordinates. This branch
-  // only supports an explicit future lat/lon annotation, not inference.
-  const coord=candidate.match(/(?:lat|lon|coordinates)\s*[:=]\s*(-?\d+(?:\.\d+)?)\s*[,;/ ]\s*(-?\d+(?:\.\d+)?)/i);
-  if(coord){
-    const lat=Number(coord[1]),lon=Number(coord[2]);
-    const near=records.filter(r=>r.coordinates&&Math.hypot(r.coordinates.lat-lat,(r.coordinates.lon-lon)*Math.cos(lat*Math.PI/180))<0.02);
-    const nearby=dedupe(near);
-    if(nearby.length===1)return {category:"context",record:nearby[0],evidence:["explicit candidate coordinates uniquely match"],candidates:[]};
-    if(nearby.length>1)attempts.push(...nearby.map(r=>({id:r.id,name:r.name,reason:"coordinate match ambiguous"})));
+  // Controlled prefix stripping and token containment, country-scoped and only
+  // when the stripped core equals one registry name/alias/slug exactly.
+  const stripped=stripGenericWords(core), strippedSlug=slugify(stripped);
+  if(stripped&&stripped!==n){
+    const candidates=dedupe([...scope].filter(r=>[r.name,...Object.values(r.localized_names||{}),...(r.aliases||[]),r.id,r.route,r.source_file].some(v=>normalize(v)===stripped||slugify(v)===strippedSlug)));
+    if(candidates.length===1)return {category:"country-prefix",record:candidates[0],evidence:["generic landmark prefix removed; exact remaining name in country scope"],candidates:[]};
+    if(candidates.length>1)attempts.push(...candidates.map(r=>({id:r.id,name:r.name,country_code:r.country_code,reason:"country-scoped prefix match collision"})));
   }
-  return attempts.length ? {category:"ambiguous",record:null,evidence:[],candidates:attempts} : {category:"unmatched",record:null,evidence:[],candidates:[]};
+  return attempts.length?{category:"ambiguous",record:null,evidence:[],candidates:dedupe(attempts)}:{category:"unmatched",record:null,evidence:[],candidates:[]};
 }
 
-const candidateText=fs.readFileSync(path.join(ROOT,CANDIDATES),"utf8");
-const registry=readJson(path.join(ROOT,REGISTRY)),records=registry.destinations||[];
-const sequenceText=fs.existsSync(path.join(ROOT,SEQUENCE))?fs.readFileSync(path.join(ROOT,SEQUENCE),"utf8"):"";
-const seqMap=sequenceEntries(sequenceText),{entries,unique}=extractCandidates(candidateText);
-const duplicateCounts=new Map();for(const c of entries)duplicateCounts.set(c,(duplicateCounts.get(c)||0)+1);
-const dupNames=[...duplicateCounts].filter(([,n])=>n>1);
-if(unique.length!==605||entries.length!==606||dupNames.length!==1||dupNames[0][0]!=="Štrbské pleso"||dupNames[0][1]!==2){
-  console.error("Candidate-list guard failed: expected 606 entries, 605 unique, and only Štrbské pleso duplicated exactly once.");
-  console.error(JSON.stringify({entries:entries.length,unique:unique.length,duplicates:dupNames}));
-  process.exit(2);
-}
-const nameIndex=new Map(),aliasIndex=new Map();
-for(const r of records){
-  const n=normalize(r.name||"");if(n){if(!nameIndex.has(n))nameIndex.set(n,[]);nameIndex.get(n).push(r);}
-  for(const a of [...(r.aliases||[]),...Object.values(r.localized_names||{})]){
-    const k=normalize(a);if(!k||k===n)continue;if(!aliasIndex.has(k))aliasIndex.set(k,[]);aliasIndex.get(k).push(r);
-  }
-}
-const results=unique.map(candidate=>({candidate,...classify(candidate,records,nameIndex,aliasIndex,seqMap)}));
-const categories=["exact","alias","slug","context","unmatched","ambiguous"];
-const counts=Object.fromEntries(categories.map(k=>[k,results.filter(x=>x.category===k).length]));
-const unresolved=results.filter(x=>["unmatched","ambiguous"].includes(x.category));
-const report={
-  generatedAt:new Date().toISOString(),
-  source:{candidates:CANDIDATES,registry:REGISTRY,sequence:SEQUENCE},
-  totals:{entries:entries.length,unique:unique.length,duplicateEntries:entries.length-unique.length,registryRecords:records.length},
-  counts,
-  mapped:results.filter(x=>x.record).map(x=>({candidate:x.candidate,category:x.category,id:x.record.id,name:x.record.name,country_code:x.record.country_code,record_status:x.record.record_status,evidence:x.evidence})),
-  unresolved,
-  safety:"DRY RUN ONLY. No registry status or generated files changed. No apply mode exists in this script."
-};
-fs.mkdirSync(path.join(ROOT,OUTPUT_DIR),{recursive:true});
-fs.writeFileSync(path.join(ROOT,OUTPUT_JSON),JSON.stringify(report,null,2)+"\n");
-const log=[
-"SEO bulk deactivation candidate mapping — DRY RUN ONLY",
-`Entries: ${entries.length}; unique: ${unique.length}; duplicate entries: ${entries.length-unique.length}`,
-...categories.map(k=>`${k}: ${counts[k]}`),"","UNMATCHED:",
-...unresolved.filter(x=>x.category==="unmatched").map(x=>"- "+x.candidate),"","AMBIGUOUS:",
-...unresolved.filter(x=>x.category==="ambiguous").map(x=>"- "+x.candidate+" => "+x.candidates.map(c=>c.id+" ("+c.name+")").join("; ")),"","No deactivation performed."
-].join("\n");
-fs.writeFileSync(path.join(ROOT,OUTPUT_LOG),log+"\n");
-console.log(log);console.log("JSON artifact: "+OUTPUT_JSON);console.log("Log artifact: "+OUTPUT_LOG);
