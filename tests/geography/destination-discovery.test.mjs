@@ -353,24 +353,13 @@ test("Bratislava is a global city hub with a separate localized index of its imp
 });
 
 
-test("Kremnica renders seven localized pages and joins the generated global nearest-eight network",async()=>{
+test("Kremnica remains a paused candidate and is excluded from the active global nearest-eight network",async()=>{
  const city=registry.destinations.find(d=>d.id==="sk-kremnica");
- assert.ok(city,"Kremnica is registered");
+ assert.ok(city,"Kremnica source record remains registered");
+ assert.equal(city.record_status,"paused");
  assert.equal(city.discovery_scope,"global");
- assert.equal(city.parent_id,null);
  assert.equal(city.deployment_verified,true);
  const peers=await getDestinationRelations(city.id);
- assert.ok(peers,"Kremnica generated relation shard loads");
- for(const lang of locales){
-  assert.equal(peers[lang]?.length,8,lang+" Kremnica has eight nearest destinations");
-  const response=await kremnicaRoute.onRequestGet({params:{lang}});
-  assert.equal(response.status,200,lang);
-  const html=await response.text();
-  const failures=inspectDestinationHtml(html,{locale:lang,slug:city.route,name:"Kremnica",lat:"48.705468",lon:"18.916020",mapLat:"48.705468",mapLon:"18.916020",entityType:"City"});
-  assert.deepEqual(failures,[],lang+" Kremnica page contract: "+failures.join(", "));
-  assert.ok(html.includes("Ladislav Luppa")&&html.includes("CC BY-SA 4.0"),lang+" credited hero photograph");
-  assert.ok(html.includes('id="destination-discovery"'),lang+" global discovery section");
-  assert.ok(html.includes('/'+lang+'/places/slovakia/banska-bystrica-region'),lang+" regional breadcrumb");
-  for(const peer of peers[lang])assert.ok(html.includes('href="/'+lang+peer.route+'"'),lang+" nearest destination "+peer.id);
- }
+ assert.ok(!peers,"paused Kremnica must not retain an active nearest-eight shard");
 });
+
