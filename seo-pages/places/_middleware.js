@@ -1,6 +1,6 @@
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import {destinationDiscoveryHtml} from "../_lib/destination-discovery.js";
-import {localClusterDiscoveryHtml,localLandmarkDiscoveryHtml} from "../_lib/local-cluster-discovery.js";
+import {localClusterDiscoveryHtml,localLandmarkDiscoveryHtml} from "../_lib/local-cluster-discovery.js";\nimport {stay22HotelCtaHtml,affiliateDisclosureHtml} from "../_lib/affiliate-dormant.js";
 
 // Normalize legacy landing-page colors to the Czech reference palette centrally.
 function normalizeLandingPalette(html){
@@ -39,7 +39,7 @@ export async function onRequest(context){
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
- const sections=[];
+ const sections=[];\n // Dormant central hotel CTA: insertion point is between the editorial fact section and Nearest 8.\n // Feature flag OFF means this currently emits no HTML, outbound link, widget or tracking.\n const dormantHotelCta=stay22HotelCtaHtml(lang,destination);\n const dormantDisclosure=affiliateDisclosureHtml(lang);
  const localSections=[];
  if(!hasLocalLandmarks){
   let landmarkSection=await localLandmarkDiscoveryHtml(lang,destination.id);
@@ -61,8 +61,8 @@ export async function onRequest(context){
  if(!hasLocalCluster){const areaSection=localClusterDiscoveryHtml(lang,destination.id);if(areaSection)localSections.push(areaSection);}
  if(localSections.length){
   const globalSectionIndex=html.search(/<section\b[^>]*\bid="destination-discovery"/);
-  if(globalSectionIndex>=0)html=html.slice(0,globalSectionIndex)+localSections.join("")+html.slice(globalSectionIndex);
-  else sections.push(...localSections);
+  if(globalSectionIndex>=0)html=html.slice(0,globalSectionIndex)+dormantHotelCta+dormantDisclosure+localSections.join("")+html.slice(globalSectionIndex);
+  else sections.push(dormantHotelCta,dormantDisclosure,...localSections);
  }
  if(!hasGlobal&&destination.discovery_scope!=="local_cluster"){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
  // Local-cluster pages must never inherit an SSR/global Nearest Eight section.
