@@ -58,6 +58,19 @@ function apply(){
  fs.writeFileSync(path.join(ROOT,"artifacts/seo-bulk-deactivate-apply-plan.json"),JSON.stringify(plan,null,2)+"\n");
  console.log("Apply registry PASS: "+ids.length+" mapped candidates / "+new Set(ids).size+" unique IDs; "+changed.length+" newly paused; "+alreadyPaused.length+" already paused before apply. Registry version "+plan.registryVersionBefore+" → "+plan.registryVersionAfter+". Page source files untouched.");
 }
+function cleanupStaleRelationImports(){
+ const registry=readJson(REGISTRY_PATH),paused=new Set(registry.destinations.filter(x=>x.record_status==="paused").map(x=>x.id));
+ const roots=[path.join(ROOT,"seo-pages/_lib"),path.join(ROOT,"scripts/geography")];
+ const files=[];function walk(dir){if(!fs.existsSync(dir))return;for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const full=path.join(dir,entry.name);if(entry.isDirectory())walk(full);else if(entry.isFile()&&full.endsWith(".js"))files.push(full);}}
+ for(const dir of roots)walk(dir);
+ let removedImports=0,removedEntries=0,edited=[];
+ for(const file of files){let source=fs.readFileSync(file,"utf8"),original=source;const importPattern=/^import\s+(\w+)\s+from\s+["'](?:\.\.\/)+data\/geography\/relations\/([a-z0-9-]+)\.json["']\s+with\s+\{\s*type:\s*["']json["']\s*\};?\s*$/gm;const stale=[];
+  source=source.replace(importPattern,(line,variable,id)=>{const shard=path.join(ROOT,"data/geography/relations",id+".json");if(!fs.existsSync(shard)||paused.has(id)){stale.push({variable,id});removedImports++;return "";}return line;});
+  for(const item of stale){const entryPattern=new RegExp("^\\s*['\\"]?"+item.id+"['\\"]?\\s*:\\s*"+item.variable+"\\.locales\\s*,?\\s*$","gm");source=source.replace(entryPattern,()=>{removedEntries++;return "";});}
+  if(source!==original){fs.writeFileSync(file,source);edited.push(path.relative(ROOT,file));}
+ }
+ console.log("Stale relation import cleanup: removed "+removedImports+" imports and "+removedEntries+" matching map entries from "+edited.length+" files; retained all existing active shard imports. Files: "+edited.join(", "));
+}
 function preparePrerender(){
  const registry=readJson(REGISTRY_PATH),regions=readJson(path.join(ROOT,"data/geography/regions.json"));
  const targets=resolveStaticSeoTargets(registry,regions,ROOT);
