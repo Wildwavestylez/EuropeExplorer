@@ -64,7 +64,8 @@ export async function buildRelationsFromSpatialShards({
     throw new Error("loadCell must be a function.");
   }
 
-  const active = registry.destinations.filter(eligible);
+  // This file is selected for full geography regeneration when regional exclusion changes.
+const active = registry.destinations.filter(eligible);
 if (active.some(destination => regionalHubIds.has(destination.id))) {
   throw new Error('Regional hub pages must never be global Nearest Eight sources.');
 }
