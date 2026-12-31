@@ -52,6 +52,16 @@ function blockUnconsentedPartnerScripts(html){
  return html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,script=>/stay22|affiliate|partner-widget/i.test(script)?'':script);
 }
 
+
+function stripInactiveDestinationLinks(html){
+ const pausedRoutes=new Set(registry.destinations.filter(d=>d.record_status!=="active"&&d.route).map(d=>d.route.replace(/\/$/,'')));
+ return html.replace(/<a\b([^>]*?)href=(["'])(\/[a-z]{2}\/places\/[^"']+|https?:\/\/europe-explorer\.org\/[a-z]{2}\/places\/[^"']+)\2([^>]*)>([\s\S]*?)<\/a>/gi,(tag,before,quote,href,after,inner)=>{
+  const match=href.match(/^(?:https?:\/\/europe-explorer\.org)?\/[a-z]{2}(\/places\/[^?#]*)\/?$/i);
+  if(match&&pausedRoutes.has(match[1].replace(/\/$/,'')))return inner;
+  return tag;
+ });
+}
+
 function htmlResponse(body,response){const headers=new Headers(response.headers);headers.delete("content-length");headers.delete("content-encoding");headers.delete("etag");return new Response(body,{status:response.status,statusText:response.statusText,headers});}
 export async function onRequest(context){
  const response=await context.next(),type=response.headers.get("content-type")||"";
@@ -62,7 +72,7 @@ export async function onRequest(context){
  const regionalHub=(regionRegistry.regions||[]).find(item=>item.route===route&&item.record_status==="active"&&["source_implemented","published"].includes(item.publication_status));
  const page=destination||regionalHub;
  if(!page||!page.supported_languages?.includes(lang))return response;
- let html=blockUnconsentedPartnerScripts(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page));if(!html.includes("</main>"))return htmlResponse(html,response);
+ let html=blockUnconsentedPartnerScripts(stripInactiveDestinationLinks(applySEOIdentityAndBreadcrumbs(repairBreadcrumbJsonLd(normalizeLandingPalette(await response.text())),lang,page)));if(!html.includes("</main>"))return htmlResponse(html,response);
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');

@@ -193,6 +193,16 @@ function normalizeSEOIdentity(html,destination,lang){
  return html;
 }
 
+
+function stripInactiveDestinationLinks(html){
+ const pausedRoutes=new Set(registry.destinations.filter(d=>d.record_status!=="active"&&d.route).map(d=>d.route.replace(/\/$/,'')));
+ return html.replace(/<a\b([^>]*?)href=(["'])(\/[a-z]{2}\/places\/[^"']+|https?:\/\/europe-explorer\.org\/[a-z]{2}\/places\/[^"']+)\2([^>]*)>([\s\S]*?)<\/a>/gi,(tag,before,quote,href,after,inner)=>{
+  const match=href.match(/^(?:https?:\/\/europe-explorer\.org)?\/[a-z]{2}(\/places\/[^?#]*)\/?$/i);
+  if(match&&pausedRoutes.has(match[1].replace(/\/$/,'')))return inner;
+  return tag;
+ });
+}
+
 function validateHtml(html, destination, lang, route) {
   const errors = []
   const canonical = ORIGIN + '/' + lang + route
@@ -336,7 +346,7 @@ for (const destination of renderTargets) {
     })
 
     const renderedHtml = await response.text()
-    const html = normalizeSEOIdentity(normalizeRegionalGuideLinks(renderedHtml, regionRegistry, lang), destination, lang)
+    const html = stripInactiveDestinationLinks(normalizeSEOIdentity(normalizeRegionalGuideLinks(renderedHtml, regionRegistry, lang), destination, lang))
     for (const error of validateHtml(html, destination, lang, destination.route)) {
       validationErrors.push(destination.id + ' [' + lang + ']: ' + error)
     }
