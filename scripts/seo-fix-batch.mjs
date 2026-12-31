@@ -8,7 +8,19 @@ const blocked=/\b(map|karte|plan|plano|logo|logotype|icon|flag|coat of arms|wapp
 const headers={'User-Agent':'EuropeExplorer-SEOFixBatch/1.0 (https://europe-explorer.org)','Accept':'application/json'};
 const norm=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const clean=s=>String(s||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').trim();
-async function api(url){const r=await fetch(url,{headers});if(!r.ok)throw Error('API HTTP '+r.status);return r.json();}
+async function api(url){
+ for(let attempt=0;attempt<5;attempt++){
+  const r=await fetch(url,{headers});
+  if(r.ok)return r.json();
+  if((r.status===429||r.status===503)&&attempt<4){
+   const retry=Number(r.headers.get('retry-after')||0),wait=retry>0?retry*1000:20000*(attempt+1);
+   console.warn('Wikimedia throttled (HTTP '+r.status+'); retry in '+Math.round(wait/1000)+'s, attempt '+(attempt+2)+'/5');
+   await new Promise(resolve=>setTimeout(resolve,wait));continue;
+  }
+  throw Error('API HTTP '+r.status);
+ }
+ throw Error('Wikimedia retry limit exceeded');
+}
 function targetsFromAudit(audit){let section=null;const out=[];for(const line of audit.split(/\r?\n/)){const h=line.match(/^### DE\/(.*)$/);if(h){section=h[1];continue;}if(/^### /.test(line)){section=null;continue;}const m=line.match(/^\- \*\*(de-[^ ]+) — ([^*]+)\*\* \[\*\] (photo-missing-registry|duplicate-photo)(?: — (de-[^\s]+))?/);if(section!==null&&m)out.push({id:m[1],name:m[2].trim(),type:m[3],duplicateOf:m[4]||null,area:section});}return out.filter(t=>t.type==='duplicate-photo'||t.area==='—'||t.area==='de-dachau');}
 function nameMatch(title,d){const t=norm(title),names=[d.name,...(d.aliases||[]),...Object.values(d.localized_names||{})].map(norm).filter(x=>x.length>3);return names.some(n=>t.includes(n));}
 function licenseInfo(ext){const label=clean(ext.LicenseShortName?.value||ext.License?.value||'').replace(/\s+/g,' ').trim(),url=clean(ext.LicenseUrl?.value||'');const labelOK=allowed.test(label)||/public domain/i.test(label);const urlOK=/creativecommons\.org\/(publicdomain\/zero\/1\.0|licenses\/(by|by-sa)\/(3\.0|4\.0)|publicdomain\/mark\/1\.0)/i.test(url);return {label,url,ok:labelOK&&urlOK};}
@@ -38,7 +50,7 @@ async function main(){
  const used=new Set(Object.values(index.photos||{}).map(x=>x.src));
  for(const t of targets){const d=registry.destinations.find(x=>x.id===t.id);let r=null;try{for(const lang of ['de','cs','en']){r=await pageImage(d,lang);if(r?.photo)break;await new Promise(ok=>setTimeout(ok,150));}if(!r?.photo)r=await geoSearch(d);}catch(e){r={uncertain:'api-error:'+e.message};}
   if(r?.photo){const dup=index.photos?.[t.duplicateOf]?.src;if(dup&&r.photo.src===dup)r={uncertain:'image-is-duplicate-of-'+t.duplicateOf};else if(used.has(r.photo.src))r={uncertain:'image-already-used-by-another-destination'};}
-  const item={...t,sourceFile:d.source_file,coordinates:d.coordinates,photo:r?.photo||null,source:r?.source||null,fileTitle:r?.title||null,dimensions:r?.dimensions||null,uncertain:r?.uncertain||r?.issues?.join(';')||null,details:r?.candidateTitles||r?.nearbyTitles||r?.pageTitle||null};if(item.photo){report.summary.found++;used.add(item.photo.src);}else report.summary.uncertain++;report.items.push(item);await new Promise(ok=>setTimeout(ok,100));
+  const item={...t,sourceFile:d.source_file,coordinates:d.coordinates,photo:r?.photo||null,source:r?.source||null,fileTitle:r?.title||null,dimensions:r?.dimensions||null,uncertain:r?.uncertain||r?.issues?.join(';')||null,details:r?.candidateTitles||r?.nearbyTitles||r?.pageTitle||null};if(item.photo){report.summary.found++;used.add(item.photo.src);}else report.summary.uncertain++;report.items.push(item);await new Promise(ok=>setTimeout(ok,250));
  }
  fs.mkdirSync(path.dirname(REPORT),{recursive:true});fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');
  console.log('German photo batch summary:',JSON.stringify(report.summary));console.log('Audit count check:',JSON.stringify(report.auditCounts));console.log('Verified candidates:');for(const i of report.items.filter(x=>x.photo))console.log('- '+i.id+' | '+i.name+' | '+i.source+' | '+i.fileTitle+' | '+i.photo.license+' | '+i.photo.author);console.log('Uncertain candidates:');for(const i of report.items.filter(x=>x.uncertain))console.log('- '+i.id+' | '+i.name+' | '+i.type+' | '+i.uncertain+(i.details?' | '+JSON.stringify(i.details):''));
