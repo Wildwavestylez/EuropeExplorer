@@ -7,7 +7,7 @@ const CENTER={lat:'46.4367',lon:'14.0528',zoom:'14'}
 const COUNTRY_PATH='/places/slovenia'
 const REGION_PATH='/places/slovenia/gorenjska'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Jesenice_Slovenia.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Jesenice_Slovenia.jpg',author:'Wikimedia Commons contributors',license:'See file page',licenseUrl:'https://commons.wikimedia.org/wiki/File:Jesenice_Slovenia.jpg'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Jesenice%20and%20Sava%20Dolinka%20valley%2C%20view%20from%20Mali%20vrh.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Jesenice%20and%20Sava%20Dolinka%20valley%2C%20view%20from%20Mali%20vrh.jpg',author:"Ajznponar",license:"CC0 1.0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

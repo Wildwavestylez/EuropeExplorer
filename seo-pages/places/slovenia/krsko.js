@@ -5,6 +5,7 @@ const SLUG='/places/slovenia/krsko'
 const DESTINATION_ID='si-krsko'
 const CENTER={lat:'45.9590',lon:'15.4920',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Kr%C5%A1ko%20iz%20gradu.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Kr%C5%A1ko%20iz%20gradu.jpg',author:"Janezdrilc",license:"Public domain dedication",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}
 const REGION_PATH='/places/slovenia/posavska'
 const COUNTRY_PATH='/places/slovenia'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

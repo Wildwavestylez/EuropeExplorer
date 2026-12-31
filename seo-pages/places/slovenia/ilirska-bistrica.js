@@ -7,6 +7,7 @@ const CENTER={lat:'45.5672',lon:'14.2408',zoom:'16'}
 const COUNTRY_PATH='/places/slovenia'
 const REGION_PATH='/places/slovenia/primorsko-notranjska'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ilirska%20Bistrica.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Ilirska%20Bistrica.jpg',author:"Stemby71",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

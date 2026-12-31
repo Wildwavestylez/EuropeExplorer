@@ -7,6 +7,7 @@ const CENTER={lat:'45.8038',lon:'15.1693',zoom:'16'}
 const COUNTRY_PATH='/places/slovenia'
 const REGION_PATH='/places/slovenia/jugovzhodna-slovenija'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Novo%20mesto%20Panorama.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Novo%20mesto%20Panorama.jpg',author:"Andrejj - Andrej Jakobčič",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

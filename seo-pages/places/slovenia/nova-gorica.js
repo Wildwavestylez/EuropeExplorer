@@ -7,7 +7,7 @@ const CENTER={lat:'45.9560',lon:'13.6480',zoom:'15'}
 const COUNTRY_PATH='/places/slovenia'
 const REGION_PATH='/places/slovenia/gorenjska'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Nova_Gorica.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Nova_Gorica.jpg',author:'Wikimedia Commons contributors',license:'See file page',licenseUrl:'https://commons.wikimedia.org/wiki/File:Nova Gorica_old_town.jpg'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Nova%20Gorica.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Nova%20Gorica.jpg',author:"Eleassar",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

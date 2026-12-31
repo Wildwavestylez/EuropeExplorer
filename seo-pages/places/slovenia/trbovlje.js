@@ -2,6 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/slovenia/trbovlje', DESTINATION_ID='si-trbovlje'
 const CENTER={lat:'46.1551',lon:'15.0534',zoom:'15'},SUPPORTED=['cs','de','en','es','fr','it','nl']
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Trbovlje.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Trbovlje.jpg',author:"Viktar Palstsiuk",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION_PATH='/places/slovenia/zasavska',COUNTRY_PATH='/places/slovenia'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

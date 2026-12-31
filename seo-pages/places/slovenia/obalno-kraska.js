@@ -6,6 +6,7 @@ const SLUG='/places/slovenia/obalno-kraska'
 const REGION_ID='si-obalno-kraska'
 const CENTER={lat:45.55,lon:13.95,zoom:8}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Izola%202021.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:View%20of%20Izola%202021.jpg',author:"Robert Keresztesy",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION=regionRegistry.regions.find(region=>region.id===REGION_ID)
 const LANGS={
   "cs": {

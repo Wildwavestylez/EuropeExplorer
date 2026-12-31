@@ -7,7 +7,7 @@ const CENTER={lat:'46.2389',lon:'14.3556',zoom:'15'}
 const COUNTRY_PATH='/places/slovenia'
 const REGION_PATH='/places/slovenia/gorenjska'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Kranj_old_town.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Kranj_old_town.jpg',author:'Wikimedia Commons contributors',license:'See file page',licenseUrl:'https://commons.wikimedia.org/wiki/File:Kranj_old_town.jpg'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Mestna%20hi%C5%A1a.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Mestna%20hi%C5%A1a.jpg',author:"Muzealka1973",license:"CC0 1.0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

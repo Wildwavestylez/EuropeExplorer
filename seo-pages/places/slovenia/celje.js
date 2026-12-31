@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/slovenia/celje', DESTINATION_ID='si-celje'
 const CENTER={lat:'46.2309',lon:'15.2608',zoom:'16'},SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Celje_Castle.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Celje_Castle.jpg',author:'Wikimedia Commons contributors',license:'Creative Commons (verify on file page)',licenseUrl:'https://creativecommons.org/licenses/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Celje%2C%20Republika%20Slovenija.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Celje%2C%20Republika%20Slovenija.jpg',author:"August Dominus",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
 const COUNTRY_PATH='/places/slovenia',REGION_PATH='/places/slovenia/savinjska'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const T={

@@ -7,6 +7,7 @@ const CENTER={lat:'45.9033',lon:'15.5911',zoom:'16'}
 const COUNTRY_PATH='/places/slovenia'
 const REGION_PATH='/places/slovenia/posavska'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Bre%C5%BEice%20Town%20Hall%2003.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Bre%C5%BEice%20Town%20Hall%2003.jpg',author:"Janezdrilc",license:"CC0 1.0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

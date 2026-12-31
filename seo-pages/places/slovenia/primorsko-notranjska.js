@@ -1,5 +1,6 @@
 import regionRegistry from '../../../data/geography/regions.json' with { type: 'json' }
 const SITE='https://europe-explorer.org',SLUG='/places/slovenia/primorsko-notranjska',REGION_ID='si-primorsko-notranjska',CENTER={lat:45.68,lon:14.25,zoom:9},SUPPORTED=['cs','de','en','es','fr','it','nl'];
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Postojna%20Caves.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Postojna%20Caves.jpg',author:"Sheeba Samuel",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION=regionRegistry.regions.find(region=>region.id===REGION_ID)
 const LANGS={
   "cs": {

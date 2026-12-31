@@ -1,4 +1,5 @@
 const SITE='https://europe-explorer.org',SLUG='/places/slovenia/jugovzhodna-slovenija',CENTER={lat:45.75,lon:15.05,zoom:9},SUPPORTED=['cs','de','en','es','fr','it','nl'];
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/SusicaDolToplice.JPG?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:SusicaDolToplice.JPG',author:"Sl-Ziga",license:"Public domain dedication",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}
 const T={
   "cs": {
     "name": "Jugovzhodna Slovenija",

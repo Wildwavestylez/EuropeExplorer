@@ -2,6 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/slovenia/zagorje-ob-savi', DESTINATION_ID='si-zagorje-ob-savi'
 const CENTER={lat:'46.13417',lon:'14.99417',zoom:'16'},SUPPORTED=['cs','de','en','es','fr','it','nl']
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Mo%C5%A1enik%20Zagorje%20ob%20Savi%20Slovenia%201.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Mo%C5%A1enik%20Zagorje%20ob%20Savi%20Slovenia%201.jpg',author:"Doremo",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
 const REGION_PATH='/places/slovenia/zasavska',COUNTRY_PATH='/places/slovenia'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=SI&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
