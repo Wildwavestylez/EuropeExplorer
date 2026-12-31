@@ -4,14 +4,14 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T11:56:13.203Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T11:56:19.385Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
 | photo-missing-registry | 195 |
-| duplicate-intro | 103 |
+| duplicate-intro | 88 |
 | duplicate-photo | 4 |
 
 ## Findings by country / area
@@ -27,7 +27,7 @@ Generated: 2026-12-31T11:56:13.203Z | Registry active published/source_implement
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 1 |
-| DE/— | 98 |
+| DE/— | 83 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -131,13 +131,6 @@ Generated: 2026-12-31T11:56:13.203Z | Registry active published/source_implement
 - **de-friesoythe — Friesoythe** [*] photo-missing-registry
 - **de-fuerstenwalde-spree — Fürstenwalde/Spree** [*] photo-missing-registry
 - **de-garbsen — Garbsen** [*] photo-missing-registry
-- **de-goeppingen — Göppingen** [cs] duplicate-intro — matches de-filderstadt/cs
-- **de-goeppingen — Göppingen** [de] duplicate-intro — matches de-filderstadt/de
-- **de-goeppingen — Göppingen** [en] duplicate-intro — matches de-filderstadt/en
-- **de-goeppingen — Göppingen** [es] duplicate-intro — matches de-filderstadt/es
-- **de-goeppingen — Göppingen** [fr] duplicate-intro — matches de-filderstadt/fr
-- **de-goeppingen — Göppingen** [it] duplicate-intro — matches de-filderstadt/it
-- **de-goeppingen — Göppingen** [nl] duplicate-intro — matches de-filderstadt/nl
 - **de-gotha — Gotha** [*] photo-missing-registry
 - **de-hagen — Hagen** [*] photo-missing-registry
 - **de-hameln — Hameln** [*] photo-missing-registry
@@ -151,8 +144,6 @@ Generated: 2026-12-31T11:56:13.203Z | Registry active published/source_implement
 - **de-iserlohn — Iserlohn** [*] photo-missing-registry
 - **de-jever — Jever** [*] photo-missing-registry
 - **de-kerpen — Kerpen** [*] photo-missing-registry
-- **de-koethen-anhalt — Köthen (Anhalt)** [es] duplicate-intro — matches de-berlin/es
-- **de-koethen-anhalt — Köthen (Anhalt)** [nl] duplicate-intro — matches de-berlin/nl
 - **de-korbach — Korbach** [*] duplicate-photo — de-frankenberg-eder
 - **de-krefeld — Krefeld** [*] photo-missing-registry
 - **de-kreuztal — Kreuztal** [*] photo-missing-registry
@@ -167,12 +158,6 @@ Generated: 2026-12-31T11:56:13.203Z | Registry active published/source_implement
 - **de-meppen — Meppen** [*] photo-missing-registry
 - **de-meschede — Meschede** [*] photo-missing-registry
 - **de-moormerland — Moormerland** [*] photo-missing-registry
-- **de-nagold — Nagold** [de] duplicate-intro — matches de-nagold/cs
-- **de-nagold — Nagold** [en] duplicate-intro — matches de-nagold/cs
-- **de-nagold — Nagold** [es] duplicate-intro — matches de-nagold/cs
-- **de-nagold — Nagold** [fr] duplicate-intro — matches de-nagold/cs
-- **de-nagold — Nagold** [it] duplicate-intro — matches de-nagold/cs
-- **de-nagold — Nagold** [nl] duplicate-intro — matches de-nagold/cs
 - **de-neckarsulm — Neckarsulm** [*] photo-missing-registry
 - **de-nienburg-weser — Nienburg/Weser** [*] photo-missing-registry
 - **de-norden — Norden** [*] photo-missing-registry
