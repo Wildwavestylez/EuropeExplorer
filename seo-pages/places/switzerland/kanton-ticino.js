@@ -25,7 +25,7 @@ const LANGS = {
     "scope": "Ticino má rozlohu přibližně 864 km², pět okresů a 80 obcí. Na konci roku 2025 zde žilo 300 097 obyvatel. Nejvyšším bodem je Monte Tamaro s výškou 991 metrů.",
     "cta": "Prozkoumat kanton na mapě",
     "heading": "Čtyři tváře kantonu Ticino",
-    "intro": "Od kantonálního centra přes jezerní pobřeží až po venkovské sady a historická sídla",
+    "intro": "Od Lugana a Locarna přes Bellinzonu až k jižním alpským údolím a jezerním promenádám",
     "areas": [
       [
         "Bellinzona – kantonální centrum",
@@ -106,7 +106,7 @@ const LANGS = {
     "scope": "Ticino tiene unos 864 km², cinco distritos y 80 municipios. A finales de 2025 contaba con 300.097 habitantes. Su punto más alto es Monte Tamaro, con 991 metros.",
     "cta": "Explorar el cantón en el mapa",
     "heading": "Cuatro paisajes de Ticino",
-    "intro": "Del centro cantonal a la orilla del lago, los huertos y los lugares históricos",
+    "intro": "De Lugano y Locarno a los castillos de Bellinzona y los valles alpinos del sur",
     "areas": [
       [
         "Bellinzona – centro cantonal",
@@ -133,7 +133,7 @@ const LANGS = {
     "scope": "La Ticino couvre environ 864 km², compte cinq districts et 80 communes. Elle comptait 300 097 habitants fin 2025. Son point culminant est le Monte Tamaro, à 991 mètres.",
     "cta": "Explorer le canton sur la carte",
     "heading": "Quatre visages de la Ticino",
-    "intro": "Du centre cantonal aux rives, vergers et sites historiques",
+    "intro": "De Lugano et Locarno aux châteaux de Bellinzone et aux vallées alpines du sud",
     "areas": [
       [
         "Bellinzona – centre cantonal",
@@ -160,7 +160,7 @@ const LANGS = {
     "scope": "La Ticino si estende per circa 864 km², comprende cinque distretti e 80 comuni. Alla fine del 2025 contava 300.097 abitanti. Il punto più alto è l’Monte Tamaro, a 991 metri.",
     "cta": "Esplora il cantone sulla mappa",
     "heading": "Quattro paesaggi della Ticino",
-    "intro": "Dal centro cantonale alle rive, ai frutteti e ai luoghi storici",
+    "intro": "Dalle piazze di Lugano e Locarno ai castelli di Bellinzona e alle valli alpine",
     "areas": [
       [
         "Bellinzona – centro cantonale",
@@ -187,7 +187,7 @@ const LANGS = {
     "scope": "Ticino beslaat ongeveer 864 km² en telt vijf districten en 80 gemeenten. Eind 2025 woonden er 300.097 mensen. Het hoogste punt is de Monte Tamaro op 991 meter.",
     "cta": "Ontdek het kanton op de kaart",
     "heading": "Vier kanten van Ticino",
-    "intro": "Van het kantonale centrum naar oevers, boomgaarden en historische plekken",
+    "intro": "Van de boulevards van Lugano en Locarno naar de kastelen van Bellinzona en de zuidelijke Alpenvalleien",
     "areas": [
       [
         "Bellinzona – kantonaal centrum",
