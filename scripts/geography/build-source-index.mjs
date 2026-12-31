@@ -2,10 +2,12 @@ import {haversineKm} from "./distance.mjs";
 import {validateRegistry} from "./validate-registry.mjs";
 import {getSpatialCellId, getSpatialCellLowerBoundKm} from "./spatial-shards.mjs";
 
+const regionalHubIds = new Set(readJson("data/geography/regions.json").regions.filter(r => r.record_status === "active" && ["source_implemented", "published"].includes(r.publication_status)).map(r => r.id));
 const eligible = destination =>
   destination.record_status === "active"
   && ["source_implemented", "published"].includes(destination.publication_status)
   && destination.type !== "region"
+  && !regionalHubIds.has(destination.id)
   && destination.discovery_scope !== "local_cluster";
 
 const stableJson = value => JSON.stringify(value, null, 2) + "\n";

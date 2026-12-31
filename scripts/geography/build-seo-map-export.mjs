@@ -13,6 +13,8 @@ const OUTPUT_DIR = path.join(ROOT, "public/data/seo-map");
 const MANIFEST_PATH = path.join(OUTPUT_DIR, "manifest.json");
 const MAP_COUNTRIES_PATH = path.join(ROOT, "data/geography/map-country-codes.json");
 const readJson = file => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
+const regionalHubIds = new Set(readJson("data/geography/regions.json").regions.filter(r => r.record_status === "active" && ["source_implemented", "published"].includes(r.publication_status)).map(r => r.id));
+
 const stableJson = value => JSON.stringify(value, null, 2) + "\n";
 
 // The map visualizes active SEO destinations with an implemented or published
@@ -20,7 +22,8 @@ const stableJson = value => JSON.stringify(value, null, 2) + "\n";
 function isPublicDestination(destination) {
   return destination.record_status === "active"
     && ["source_implemented", "published"].includes(destination.publication_status)
-    && destination.type !== "region";
+    && destination.type !== "region"
+    && !regionalHubIds.has(destination.id);
 }
 
 export function buildSeoMapExport(registry) {
