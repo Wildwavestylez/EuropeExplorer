@@ -72,7 +72,30 @@ const counts={};for(const f of findings)counts[f.type]=(counts[f.type]||0)+1;
 const byCountry={};for(const f of findings){const k=f.country+'/'+f.area;(byCountry[k]??={});byCountry[k][f.type]=(byCountry[k][f.type]||0)+1}
 const groups={};for(const f of findings){const k=f.country+'/'+f.area;(groups[k]??=[]).push(f)}
 const regionalMapCount=[...mapIds].filter(id=>regionalById.has(id)).length;const regionalOwnShardCount=regionalHubs.filter(r=>fs.existsSync(path.join(ROOT,'data/geography/relations',r.id+'.json'))||fs.existsSync(path.join(ROOT,'data/geography/local-relations',r.id+'.json'))).length;
-const report=['# SEO audit Europe Explorer','','## Regional hub isolation','',`Active regional hubs checked: ${regionalHubs.length} | Map points found: ${regionalMapCount} | Own Nearest 8 shards found: ${regionalOwnShardCount} | Incoming Nearest 8 references found: ${regionalIncomingRefs}`,'','`Generated: ${new Date().toISOString()} | Registry active published/source_implemented pages: ${active.length} | Expected locale pages: ${active.length*langs.length}`,'','## Findings by type','', '| Type | Count |','|---|---:|',...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`| ${k} | ${v} |`),'','## Findings by country / area','', '| Country / area | Findings |','|---|---:|',...Object.entries(groups).sort().map(([k,v])=>`| ${k} | ${v.length} |`),'','## Page-level findings',''];
+const report=[
+ '# SEO audit Europe Explorer',
+ '',
+ '## Regional hub isolation',
+ '',
+ 'Active regional hubs checked: '+regionalHubs.length+' | Map points found: '+regionalMapCount+' | Own Nearest 8 shards found: '+regionalOwnShardCount+' | Incoming Nearest 8 references found: '+regionalIncomingRefs,
+ '',
+ 'Generated: '+new Date().toISOString()+' | Registry active published/source_implemented pages: '+active.length+' | Expected locale pages: '+(active.length*langs.length),
+ '',
+ '## Findings by type',
+ '',
+ '| Type | Count |',
+ '|---|---:|',
+ ...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>'| '+k+' | '+v+' |'),
+ '',
+ '## Findings by country / area',
+ '',
+ '| Country / area | Findings |',
+ '|---|---:|',
+ ...Object.entries(groups).sort().map(([k,v])=>'| '+k+' | '+v.length+' |'),
+ '',
+ '## Page-level findings',
+ ''
+];
 for(const [k,items] of Object.entries(groups).sort())report.push('### '+k,'',...items.map(f=>`- **${f.id} — ${f.name}** [${f.lang}] ${f.type}${f.detail?' — '+f.detail:''}`),'');
 report.push('## Audit limitations','','This static audit parses source locale objects and the checked-in static SEO cache. It flags photo URL presence and reuse, but does not perform live HTTP image checks or subjective image-content relevance classification. Visible breadcrumb markup is heuristically detected; page source/template confirmation remains a separate review. Sitemap route parity is compared by CI sitemap checker, not by this report.','');
 fs.writeFileSync(path.join(ROOT,'docs/SEO_AUDIT.md'),report.join('\n'));

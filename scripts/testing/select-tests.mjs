@@ -238,6 +238,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       'scripts/geography/generate-relations.mjs',
       'scripts/geography/find-nearest-spatial.mjs',
       'scripts/geography/plan-incremental-update.mjs',
+      'scripts/geography/build-relations-spatial.mjs',
       'scripts/geography/required-audit.mjs',
     ].includes(file)) {
       runSpatial = true
