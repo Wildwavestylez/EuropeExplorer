@@ -1,5 +1,5 @@
 {
-  "registry_version": 1933,
+  "registry_version": 1934,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102568,6 +102568,50 @@
         "Porto Albona"
       ],
       "editorial_notes": "Rabac, eastern Istrian coast below Labin; former small fishing village, first hotel Quarnero opened 1889, tourism expanded postwar/1950s-60s; pebble coves and waterfront promenade, Kvarner Gulf views and island Cres; pair coast with hilltop medieval Labin. Source official Labin-Rabac tourism board and Istria Tourist Board."
+    },
+    {
+      "id": "hr-crikvenica",
+      "name": "Crikvenica",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/crikvenica",
+      "source_file": "seo-pages/places/croatia/crikvenica.js",
+      "coordinates": {
+        "lat": 45.17,
+        "lon": 14.69
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Crikvenica",
+        "de": "Crikvenica",
+        "en": "Crikvenica",
+        "es": "Crikvenica",
+        "fr": "Crikvenica",
+        "it": "Crikvenica",
+        "nl": "Crikvenica"
+      },
+      "aliases": [
+        "Crikvenica",
+        "Crikvenica Croatia",
+        "Crikvenica Kvarner",
+        "Crikvenica Riviera"
+      ],
+      "editorial_notes": "Kvarner coastal town at Dubračina mouth; Frankopan prince Nikola IV donated Pauline monastery on 14 Aug 1412 (oldest written name mention); first public bathing establishment 1888, Therapia hotel 1895, Miramare 1906; long pebble/sandy beaches, promenade, aquarium 150+ species, Fishermen's Week, Vinodol green hinterland. Sources official Crikvenica tourism board history and Visit Croatia."
     }
   ],
   "version": 1751

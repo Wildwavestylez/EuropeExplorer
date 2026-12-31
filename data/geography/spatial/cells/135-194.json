@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "hr-crikvenica",
+      "name": "Crikvenica",
+      "route": "/places/croatia/crikvenica",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.17,
+        "lon": 14.69
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Crikvenica",
+        "de": "Crikvenica",
+        "en": "Crikvenica",
+        "es": "Crikvenica",
+        "fr": "Crikvenica",
+        "it": "Crikvenica",
+        "nl": "Crikvenica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-opatija",
       "name": "Opatija",
       "route": "/places/croatia/opatija",
