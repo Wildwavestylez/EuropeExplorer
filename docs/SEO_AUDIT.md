@@ -4,7 +4,7 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T10:47:20.937Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
@@ -12,7 +12,7 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 |---|---:|
 | photo-missing-registry | 199 |
 | duplicate-intro | 110 |
-| nearest8-missing | 98 |
+| nearest8-missing | 7 |
 | duplicate-photo | 5 |
 
 ## Findings by country / area
@@ -20,7 +20,7 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 | Country / area | Findings |
 |---|---:|
 | AT/— | 1 |
-| CH/— | 40 |
+| CH/— | 5 |
 | CZ/cz-prague | 9 |
 | DE/de-bayreuth | 1 |
 | DE/de-coburg | 1 |
@@ -29,7 +29,7 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 | DE/de-hessen | 1 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 1 |
-| DE/— | 123 |
+| DE/— | 109 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -49,7 +49,7 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 | IT/it-toscana | 14 |
 | IT/it-trentino-alto-adige | 32 |
 | IT/it-valle-daosta | 2 |
-| IT/— | 93 |
+| IT/— | 65 |
 | SI/Posavska | 2 |
 | SI/si-gorenjska | 2 |
 | SI/si-goriska | 1 |
@@ -57,7 +57,7 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 | SI/si-primorsko-notranjska | 2 |
 | SI/si-savinjska | 1 |
 | SI/si-zasavska | 2 |
-| SI/— | 17 |
+| SI/— | 3 |
 | SK/Prešovský kraj | 3 |
 | SK/Trenčianský kraj | 4 |
 
@@ -69,45 +69,10 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 
 ### CH/—
 
-- **ch-kanton-geneve — Kanton Genève** [cs] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [de] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [en] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [es] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [fr] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [it] nearest8-missing
-- **ch-kanton-geneve — Kanton Genève** [nl] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [cs] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [de] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [en] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [es] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [fr] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [it] nearest8-missing
-- **ch-kanton-jura — Kanton Jura** [nl] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [cs] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [de] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [en] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [es] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [fr] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [it] nearest8-missing
-- **ch-kanton-neuchatel — Kanton Neuchâtel** [nl] nearest8-missing
-- **ch-kanton-thurgau — Kanton Thurgau** [cs] nearest8-missing
-- **ch-kanton-thurgau — Kanton Thurgau** [de] nearest8-missing
-- **ch-kanton-thurgau — Kanton Thurgau** [en] nearest8-missing
-- **ch-kanton-thurgau — Kanton Thurgau** [es] nearest8-missing
-- **ch-kanton-thurgau — Kanton Thurgau** [fr] nearest8-missing
-- **ch-kanton-thurgau — Kanton Thurgau** [it] nearest8-missing
-- **ch-kanton-thurgau — Kanton Thurgau** [nl] nearest8-missing
-- **ch-kanton-ticino — Kanton Ticino** [cs] nearest8-missing
 - **ch-kanton-ticino — Kanton Ticino** [cs] duplicate-intro — matches ch-kanton-thurgau/cs
-- **ch-kanton-ticino — Kanton Ticino** [de] nearest8-missing
-- **ch-kanton-ticino — Kanton Ticino** [en] nearest8-missing
-- **ch-kanton-ticino — Kanton Ticino** [es] nearest8-missing
 - **ch-kanton-ticino — Kanton Ticino** [es] duplicate-intro — matches ch-kanton-thurgau/es
-- **ch-kanton-ticino — Kanton Ticino** [fr] nearest8-missing
 - **ch-kanton-ticino — Kanton Ticino** [fr] duplicate-intro — matches ch-kanton-thurgau/fr
-- **ch-kanton-ticino — Kanton Ticino** [it] nearest8-missing
 - **ch-kanton-ticino — Kanton Ticino** [it] duplicate-intro — matches ch-kanton-thurgau/it
-- **ch-kanton-ticino — Kanton Ticino** [nl] nearest8-missing
 - **ch-kanton-ticino — Kanton Ticino** [nl] duplicate-intro — matches ch-kanton-thurgau/nl
 
 ### CZ/cz-prague
@@ -221,13 +186,6 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 - **de-luedenscheid — Lüdenscheid** [*] photo-missing-registry
 - **de-luenen — Lünen** [*] photo-missing-registry
 - **de-magdeburg — Magdeburg** [*] photo-missing-registry
-- **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [cs] nearest8-missing
-- **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [de] nearest8-missing
-- **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [en] nearest8-missing
-- **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [es] nearest8-missing
-- **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [fr] nearest8-missing
-- **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [it] nearest8-missing
-- **de-mecklenburg-vorpommern — Mecklenburg-Vorpommern** [nl] nearest8-missing
 - **de-meiningen — Meiningen** [*] photo-missing-registry
 - **de-meissen — Meißen** [*] photo-missing-registry
 - **de-meppen — Meppen** [*] photo-missing-registry
@@ -268,13 +226,6 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 - **de-wittingen — Wittingen** [*] photo-missing-registry
 - **de-wittmund — Wittmund** [*] photo-missing-registry
 - **de-witzenhausen — Witzenhausen** [*] photo-missing-registry
-- **de-schleswig-holstein — Schleswig-Holstein** [cs] nearest8-missing
-- **de-schleswig-holstein — Schleswig-Holstein** [de] nearest8-missing
-- **de-schleswig-holstein — Schleswig-Holstein** [en] nearest8-missing
-- **de-schleswig-holstein — Schleswig-Holstein** [es] nearest8-missing
-- **de-schleswig-holstein — Schleswig-Holstein** [fr] nearest8-missing
-- **de-schleswig-holstein — Schleswig-Holstein** [it] nearest8-missing
-- **de-schleswig-holstein — Schleswig-Holstein** [nl] nearest8-missing
 - **de-elmshorn — Elmshorn** [*] photo-missing-registry
 
 ### HR/hr-central-croatia-slavonia
@@ -497,40 +448,12 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 - **it-toscana — Toscana** [it] duplicate-intro — matches it-veneto/it
 - **it-toscana — Toscana** [nl] duplicate-intro — matches it-veneto/nl
 - **it-toscana — Toscana** [*] photo-missing-registry
-- **it-lazio — Lazio** [cs] nearest8-missing
-- **it-lazio — Lazio** [de] nearest8-missing
-- **it-lazio — Lazio** [en] nearest8-missing
-- **it-lazio — Lazio** [es] nearest8-missing
-- **it-lazio — Lazio** [fr] nearest8-missing
-- **it-lazio — Lazio** [it] nearest8-missing
-- **it-lazio — Lazio** [nl] nearest8-missing
 - **it-aprilia — Aprilia** [*] photo-missing-registry
 - **it-fara-in-sabina — Fara in Sabina** [*] photo-missing-registry
 - **it-tarquinia — Tarquinia** [*] photo-missing-registry
-- **it-abruzzo — Abruzzo** [cs] nearest8-missing
-- **it-abruzzo — Abruzzo** [de] nearest8-missing
-- **it-abruzzo — Abruzzo** [en] nearest8-missing
-- **it-abruzzo — Abruzzo** [es] nearest8-missing
-- **it-abruzzo — Abruzzo** [fr] nearest8-missing
-- **it-abruzzo — Abruzzo** [it] nearest8-missing
-- **it-abruzzo — Abruzzo** [nl] nearest8-missing
 - **it-chieti — Chieti** [*] photo-missing-registry
 - **it-lanciano — Lanciano** [*] photo-missing-registry
 - **it-campania — Campania** [*] photo-missing-registry
-- **it-sicilia — Sicilia** [cs] nearest8-missing
-- **it-sicilia — Sicilia** [de] nearest8-missing
-- **it-sicilia — Sicilia** [en] nearest8-missing
-- **it-sicilia — Sicilia** [es] nearest8-missing
-- **it-sicilia — Sicilia** [fr] nearest8-missing
-- **it-sicilia — Sicilia** [it] nearest8-missing
-- **it-sicilia — Sicilia** [nl] nearest8-missing
-- **it-sardegna — Sardegna** [cs] nearest8-missing
-- **it-sardegna — Sardegna** [de] nearest8-missing
-- **it-sardegna — Sardegna** [en] nearest8-missing
-- **it-sardegna — Sardegna** [es] nearest8-missing
-- **it-sardegna — Sardegna** [fr] nearest8-missing
-- **it-sardegna — Sardegna** [it] nearest8-missing
-- **it-sardegna — Sardegna** [nl] nearest8-missing
 
 ### SI/Posavska
 
@@ -568,21 +491,7 @@ Generated: 2026-12-31T10:45:01.471Z | Registry active published/source_implement
 ### SI/—
 
 - **si-jugovzhodna-slovenija — Jugovzhodna Slovenija** [*] photo-missing-registry
-- **si-primorsko-notranjska — Primorsko-notranjska** [cs] nearest8-missing
-- **si-primorsko-notranjska — Primorsko-notranjska** [de] nearest8-missing
-- **si-primorsko-notranjska — Primorsko-notranjska** [en] nearest8-missing
-- **si-primorsko-notranjska — Primorsko-notranjska** [es] nearest8-missing
-- **si-primorsko-notranjska — Primorsko-notranjska** [fr] nearest8-missing
-- **si-primorsko-notranjska — Primorsko-notranjska** [it] nearest8-missing
-- **si-primorsko-notranjska — Primorsko-notranjska** [nl] nearest8-missing
 - **si-primorsko-notranjska — Primorsko-notranjska** [*] photo-missing-registry
-- **si-obalno-kraska — Obalno-kraška** [cs] nearest8-missing
-- **si-obalno-kraska — Obalno-kraška** [de] nearest8-missing
-- **si-obalno-kraska — Obalno-kraška** [en] nearest8-missing
-- **si-obalno-kraska — Obalno-kraška** [es] nearest8-missing
-- **si-obalno-kraska — Obalno-kraška** [fr] nearest8-missing
-- **si-obalno-kraska — Obalno-kraška** [it] nearest8-missing
-- **si-obalno-kraska — Obalno-kraška** [nl] nearest8-missing
 - **si-obalno-kraska — Obalno-kraška** [*] photo-missing-registry
 
 ### SK/Prešovský kraj
