@@ -4,14 +4,14 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T16:03:23.200Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T16:05:37.792Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
 | breadcrumbs-missing-html | 924 |
-| photo-missing-registry | 166 |
+| photo-missing-registry | 153 |
 | duplicate-intro | 88 |
 | breadcrumbs-visible-missing | 55 |
 | upper-breadcrumb-count | 55 |
@@ -32,7 +32,7 @@ Generated: 2026-12-31T16:03:23.200Z | Registry active published/source_implement
 | DE/de-hessen | 22 |
 | DE/de-niedersachsen | 2 |
 | DE/de-passau | 7 |
-| DE/— | 495 |
+| DE/— | 482 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -464,8 +464,6 @@ Generated: 2026-12-31T16:03:23.200Z | Registry active published/source_implement
 - **de-nienburg-weser — Nienburg/Weser** [*] photo-missing-registry
 - **de-nordhausen — Nordhausen** [*] photo-missing-registry
 - **de-nordhorn — Nordhorn** [*] photo-missing-registry
-- **de-offenburg — Offenburg** [*] photo-missing-registry
-- **de-olpe — Olpe** [*] photo-missing-registry
 - **de-paderborn — Paderborn** [cs] breadcrumbs-missing-html
 - **de-paderborn — Paderborn** [de] breadcrumbs-missing-html
 - **de-paderborn — Paderborn** [en] breadcrumbs-missing-html
@@ -473,7 +471,6 @@ Generated: 2026-12-31T16:03:23.200Z | Registry active published/source_implement
 - **de-paderborn — Paderborn** [fr] breadcrumbs-missing-html
 - **de-paderborn — Paderborn** [it] breadcrumbs-missing-html
 - **de-paderborn — Paderborn** [nl] breadcrumbs-missing-html
-- **de-papenburg — Papenburg** [*] photo-missing-registry
 - **de-parchim — Parchim** [cs] breadcrumbs-missing-html
 - **de-parchim — Parchim** [de] breadcrumbs-missing-html
 - **de-parchim — Parchim** [en] breadcrumbs-missing-html
@@ -488,7 +485,6 @@ Generated: 2026-12-31T16:03:23.200Z | Registry active published/source_implement
 - **de-pirna — Pirna** [fr] breadcrumbs-missing-html
 - **de-pirna — Pirna** [it] breadcrumbs-missing-html
 - **de-pirna — Pirna** [nl] breadcrumbs-missing-html
-- **de-pirna — Pirna** [*] photo-missing-registry
 - **de-plauen — Plauen** [cs] breadcrumbs-missing-html
 - **de-plauen — Plauen** [de] breadcrumbs-missing-html
 - **de-plauen — Plauen** [en] breadcrumbs-missing-html
@@ -496,7 +492,6 @@ Generated: 2026-12-31T16:03:23.200Z | Registry active published/source_implement
 - **de-plauen — Plauen** [fr] breadcrumbs-missing-html
 - **de-plauen — Plauen** [it] breadcrumbs-missing-html
 - **de-plauen — Plauen** [nl] breadcrumbs-missing-html
-- **de-poessneck — Pößneck** [*] photo-missing-registry
 - **de-querfurt — Querfurt** [cs] breadcrumbs-missing-html
 - **de-querfurt — Querfurt** [de] breadcrumbs-missing-html
 - **de-querfurt — Querfurt** [en] breadcrumbs-missing-html
@@ -512,11 +507,6 @@ Generated: 2026-12-31T16:03:23.200Z | Registry active published/source_implement
 - **de-rastatt — Rastatt** [it] breadcrumbs-missing-html
 - **de-rastatt — Rastatt** [nl] breadcrumbs-missing-html
 - **de-remscheid — Remscheid** [*] photo-missing-registry
-- **de-ruhla — Ruhla** [*] photo-missing-registry
-- **de-seevetal — Seevetal** [*] photo-missing-registry
-- **de-soest — Soest** [*] photo-missing-registry
-- **de-stadtoldendorf — Stadtoldendorf** [*] photo-missing-registry
-- **de-stadtroda — Stadtroda** [*] photo-missing-registry
 - **de-storkow-mark — Storkow (Mark)** [*] photo-missing-registry
 - **de-stralsund — Stralsund** [cs] breadcrumbs-missing-html
 - **de-stralsund — Stralsund** [de] breadcrumbs-missing-html
@@ -532,7 +522,6 @@ Generated: 2026-12-31T16:03:23.200Z | Registry active published/source_implement
 - **de-strausberg — Strausberg** [fr] breadcrumbs-missing-html
 - **de-strausberg — Strausberg** [it] breadcrumbs-missing-html
 - **de-strausberg — Strausberg** [nl] breadcrumbs-missing-html
-- **de-syke — Syke** [*] photo-missing-registry
 - **de-torgau — Torgau** [cs] breadcrumbs-missing-html
 - **de-torgau — Torgau** [de] breadcrumbs-missing-html
 - **de-torgau — Torgau** [en] breadcrumbs-missing-html
@@ -540,8 +529,6 @@ Generated: 2026-12-31T16:03:23.200Z | Registry active published/source_implement
 - **de-torgau — Torgau** [fr] breadcrumbs-missing-html
 - **de-torgau — Torgau** [it] breadcrumbs-missing-html
 - **de-torgau — Torgau** [nl] breadcrumbs-missing-html
-- **de-uelzen — Uelzen** [*] photo-missing-registry
-- **de-unna — Unna** [*] photo-missing-registry
 - **de-varel — Varel** [*] photo-missing-registry
 - **de-waren-mueritz — Waren (Müritz)** [cs] breadcrumbs-missing-html
 - **de-waren-mueritz — Waren (Müritz)** [de] breadcrumbs-missing-html
