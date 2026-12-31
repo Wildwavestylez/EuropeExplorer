@@ -31,8 +31,15 @@ async function geoSearch(d){const c=d.coordinates||{};if(!Number.isFinite(Number
 function photoSpan(src){const m=/\bPHOTO\s*=\s*\{/.exec(src);if(!m)return null;let start=src.indexOf('{',m.index),depth=0,q=null,e=false,end=-1;for(let i=start;i<src.length;i++){const c=src[i];if(q){if(e)e=false;else if(c==='\\')e=true;else if(c===q)q=null;continue;}if(c==='"'||c==="'")q=c;else if(c==='{')depth++;else if(c==='}'&&--depth===0){end=i+1;break;}}return end>0?{start,end}:null;}
 function patchSource(src,photo){
  const value='{src:'+JSON.stringify(photo.src)+',filePage:'+JSON.stringify(photo.filePage)+',author:'+JSON.stringify(photo.author)+',license:'+JSON.stringify(photo.license)+',licenseUrl:'+JSON.stringify(photo.licenseUrl)+'}',span=photoSpan(src);
- if(span)src=src.slice(0,span.start)+value+src.slice(span.end);
- else{
+ if(span){
+  const assignment=/,\s*PHOTO\s*=\s*\{/.exec(src);
+  if(assignment&&assignment.index<span.start){
+   const objectStart=src.indexOf('{',assignment.index),objectSpan=photoSpan(src.slice(assignment.index));
+   const objectEnd=objectSpan?assignment.index+objectSpan.end:-1;
+   if(objectEnd>0)src=src.slice(0,assignment.index)+'; const PHOTO='+value+src.slice(objectEnd);
+   else src=src.slice(0,span.start)+value+src.slice(span.end);
+  }else src=src.slice(0,span.start)+value+src.slice(span.end);
+ }else{
   const commented=/\/\*\s*PHOTO[\s\S]*?\*\//.exec(src);
   if(commented)src=src.replace(commented[0],'const PHOTO='+value+';');
   else{const at=src.search(/\bconst\s+/);if(at<0)src='const PHOTO='+value+';\n'+src;else src=src.slice(0,at)+'const PHOTO='+value+';\n'+src.slice(at);}
