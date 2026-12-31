@@ -86,8 +86,10 @@ function preparePrerender(){
   for(const lang of LOCALES){
    const relative=path.join(lang,destination.route.slice(1),"index.html");
    const publicFile=path.join(ROOT,"public",relative),cacheFile=path.join(CACHE_PAGES,relative);
-   if(!fs.existsSync(publicFile))throw Error("Incremental prerender baseline missing public HTML: "+publicFile+"; refusing full rebuild/fallback.");
-   fs.mkdirSync(path.dirname(cacheFile),{recursive:true});fs.copyFileSync(publicFile,cacheFile);
+   const baselineExists=fs.existsSync(publicFile);
+   if(!baselineExists&&!renderIds.includes(destination.id))throw Error("Incremental prerender baseline missing for unaffected page: "+publicFile+"; refusing full rebuild/fallback.");
+   if(baselineExists){fs.mkdirSync(path.dirname(cacheFile),{recursive:true});fs.copyFileSync(publicFile,cacheFile);}
+   else signature="missing-baseline-force-render-"+signature;
    entries[destination.id+"|"+lang]={signature,path:path.relative(CACHE_ROOT,cacheFile)};
   }
  }
