@@ -1,5 +1,5 @@
 {
-  "registry_version": 1949,
+  "registry_version": 1950,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -103506,6 +103506,75 @@
       "updated_at": "2026-12-31",
       "version": 1,
       "editorial_notes": "Korčula Town is a fortified medieval stone town on a small peninsula on the eastern side of Korčula Island, at a strategic narrow channel. Walls, towers and bastions protect its harbour. The old town has a distinctive herringbone street plan, angled lanes that shelter from wind and improve ventilation. St Mark's Cathedral is a Gothic-Renaissance landmark shaped by local stonemasons and Italian masters; also Town Museum, palaces, former episcopal treasury, Moreška sword dance and waterfront. Marco Polo birthplace is a local tradition, not presented as settled fact. Map centre 42.9609,17.1355 zoom 16 focused on old town, St Mark's Cathedral and harbour. Hero photo X02.31 Korčula Stadt.jpg by Falk2, Wikimedia Commons, CC BY-SA 4.0. Editorial facts from Korčula Tourist Board and official island tourism portal."
+    },
+    {
+      "id": "hr-orebic",
+      "name": "Orebić",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/orebic",
+      "source_file": "seo-pages/places/croatia/orebic.js",
+      "coordinates": {
+        "lat": 42.9728,
+        "lon": 17.175
+      },
+      "parent_id": "hr-south-dalmatia",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Orebić",
+        "de": "Orebić",
+        "en": "Orebić",
+        "es": "Orebić",
+        "fr": "Orebić",
+        "it": "Orebić",
+        "nl": "Orebić"
+      },
+      "aliases": [
+        "Orebic",
+        "Orebić Croatia",
+        "Sabbioncello",
+        "Orebić Pelješac"
+      ],
+      "sources": [
+        "https://visitorebic-croatia.hr/destinations/orebic/",
+        "https://visitorebic-croatia.hr/geographical-location/",
+        "https://visitorebic-croatia.hr/culture-and-history/history-of-orebic/",
+        "https://visitorebic-croatia.hr/culture-and-history/orebic-maritime-museum/",
+        "https://visitorebic-croatia.hr/culture-and-history/cultural-sights/franciscan-monastery/",
+        "https://commons.wikimedia.org/wiki/File:D414_Orebi%C4%87.JPG"
+      ],
+      "official_sources": [
+        "https://visitorebic-croatia.hr/destinations/orebic/",
+        "https://visitorebic-croatia.hr/geographical-location/",
+        "https://visitorebic-croatia.hr/culture-and-history/history-of-orebic/",
+        "https://visitorebic-croatia.hr/culture-and-history/orebic-maritime-museum/",
+        "https://visitorebic-croatia.hr/culture-and-history/cultural-sights/franciscan-monastery/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/D414_Orebi%C4%87.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:D414_Orebi%C4%87.JPG",
+        "author": "Rl91",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "created_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "version": 1,
+      "editorial_notes": "Orebić is a port town on southwest Pelješac, opposite Korčula, beneath Mount Sveti Ilija (961 m). Maritime history dates from the 17th century as a significant centre of the Republic of Ragusa; town was named after the Orebić family. Maritime Museum preserves local seafaring history, sailing vessels, navigation, captain families and shipyard; local maritime society operated up to 33 ocean-going sailing ships in 19th century. Franciscan monastery and Church of Our Lady of the Angels, built on hill in 15th century, features votive ship paintings and scenic viewpoint. Beach Trstenica, ferry to Korčula, walking trails and Pelješac wine. Map centre 42.9728,17.175 zoom 16 focused on harbour/shoreline. Hero photo D414 Orebić.JPG by Rl91, Wikimedia Commons, CC BY-SA 3.0."
     }
   ],
   "version": 1751
