@@ -85,7 +85,7 @@ const report=[
  '',
  'Active regional hubs checked: '+regionalHubs.length+' | Map points found: '+regionalMapCount+' | Own Nearest 8 shards found: '+regionalOwnShardCount+' | Incoming Nearest 8 references found: '+regionalIncomingRefs,
  '',
- 'Generated: '+new Date().toISOString()+' | Registry active published/source_implemented pages: '+active.length+' | Expected locale pages: '+(active.length*langs.length),
+ 'Generated: '+new Date().toISOString().slice(0,10)+' | Registry active published/source_implemented pages: '+active.length+' | Expected locale pages: '+(active.length*langs.length),
  '',
  '## Findings by type',
  '',
