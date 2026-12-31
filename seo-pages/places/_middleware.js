@@ -68,8 +68,8 @@ function stripDestinationCharacterizingPlaces(html){
   /Lugares que caracterizan/i,/Les lieux qui définissent/i,/I luoghi simbolo di/i,
   /Plekken die .* kenmerken/i
  ];
- return html.replace(/<section\\b[^>]*>[\\s\\S]*?<\\/section>/gi,section=>{
-  const heading=section.match(/<h[2-4]\\b[^>]*>([\\s\\S]*?)<\\/h[2-4]>/i)?.[1]||"";
+ return html.replace(/<section\b[^>]*>[\s\S]*?<\/section>/gi,section=>{
+  const heading=section.match(/<h[2-4]\b[^>]*>([\s\S]*?)<\/h[2-4]>/i)?.[1]||"";
   const text=heading.replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").trim();
   return headingPatterns.some(pattern=>pattern.test(text))?"":section;
  });
