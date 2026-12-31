@@ -2637,7 +2637,7 @@ První společně potvrzené destinace v pořadí výroby:
 2613. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací — HOTOVO
 2614. Krk – ostrovní turistické centrum s historickým městem, plážemi, přístavy a propojením mostem s pevninou — HOTOVO
 2615. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní — HOTOVO
-2616. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi
+2616. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi — HOTOVO
 2617. Novalja – známé letovisko na ostrově Pag s plážemi, zátokami a živou letní scénou
 2618. Nin – historické pobřežní městečko u Zadaru s lagunou, písečnými plážemi a léčivým bahnem
 2619. Vir – oblíbené ostrovní letovisko u Zadaru s plážemi, zátokami a rekreačními apartmány
