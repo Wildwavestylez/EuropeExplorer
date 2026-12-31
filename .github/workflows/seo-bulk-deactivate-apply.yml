@@ -1,0 +1,86 @@
+name: SEO bulk deactivation apply (guarded)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/seo-bulk-deactivate.apply"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seo-bulk-deactivate-apply
+  cancel-in-progress: false
+
+jobs:
+  apply-reviewed-deactivations:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout triggering main commit
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Recompute dry-run and enforce reviewed totals
+        run: node scripts/seo-bulk-deactivate.mjs
+      - name: Snapshot and pause exactly the 600 reviewed registry IDs
+        run: node scripts/seo-bulk-deactivate-apply.mjs --apply
+      - name: Regenerate active spatial and source indexes
+        run: |
+          npm run geography:spatial:build
+          npm run geography:source-index:build
+      - name: Rebuild global Nearest 8 graph and local relations
+        run: |
+          npm run geography:generate
+          npm run geography:local:generate
+          node scripts/geography/copy-relations-to-public.mjs
+      - name: Regenerate public registry indexes, map and sitemap
+        run: |
+          npm run geography:photos:generate
+          npm run geography:seo-map:build
+          npm run sitemap:generate
+      - name: Prepare strict incremental prerender cache
+        id: prerender
+        run: node scripts/seo-bulk-deactivate-apply.mjs --prepare-prerender
+      - name: Prerender only active destinations with changed Nearest 8
+        env:
+          EE_STATIC_SEO_INCREMENTAL: "true"
+          EE_STATIC_SEO_TARGET_IDS: ${{ steps.prerender.outputs.ids }}
+        run: node scripts/geography/generate-static-seo.mjs
+      - name: Run existing strict registration and generated-index checks
+        run: |
+          npm run geography:registration:check
+          npm run geography:photos:check
+          npm run geography:spatial:check
+          npm run geography:source-index:check
+          npm run geography:seo-map:check
+          npm run sitemap:check
+      - name: Verify all 600 paused IDs excluded and report file counts
+        run: node scripts/seo-bulk-deactivate-apply.mjs --verify
+      - name: Refuse source-page deletions
+        run: |
+          if git status --short | grep -E '^ D seo-pages/places/|^D  seo-pages/places/'; then
+            echo "Landing-page source deletion detected; refusing commit."
+            exit 1
+          fi
+      - name: Commit generated registry/index/prerender updates to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo "No generated changes to commit; refusing empty apply."
+            exit 1
+          fi
+          git commit -m "Apply reviewed reversible SEO destination deactivations"
+          git push origin main
