@@ -8,10 +8,25 @@ const add=(d,lang,type,detail='')=>findings.push({id:d.id,name:d.name,lang,type,
 const norm=s=>String(s||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const darkPalette=new Set(['#101c2b','#142334','#172b3e','#142437','#263647','#293b4c','#2b4052','#34495a','#40576a','#20394d']);
 const surfaces=['body','.shell','.hero','.hero-grid','.hero-photo','.hero-media','.story','.fact','.map-note','.related-card','.related-item','.related','.content'];
+function cssFromFile(file,seen=new Set()){
+ if(!file||!fs.existsSync(file)||seen.has(file))return '';
+ seen.add(file);
+ const css=fs.readFileSync(file,'utf8');
+ const imports=[...css.matchAll(/@import\s+(?:url\()?["']([^"']+\.css(?:\?[^"']*)?)["']\)?/gi)].map(m=>m[1]).filter(u=>!/^https?:\/\//i.test(u));
+ return css+'\n'+imports.map(u=>cssFromFile(path.resolve(path.dirname(file),u.split('?')[0]),seen)).join('\n');
+}
+function cssForRenderedPage(html,file){
+ const inline=[...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)].map(m=>m[1]).join('\n');
+ const linked=[...html.matchAll(/<link\b[^>]*rel=["'][^"']*stylesheet[^"']*["'][^>]*href=["']([^"']+)["'][^>]*>|<link\b[^>]*href=["']([^"']+)["'][^>]*rel=["'][^"']*stylesheet[^"']*["'][^>]*>/gi)].map(m=>m[1]||m[2]);
+ const external=linked.filter(u=>!/^https?:\/\//i.test(u)).map(u=>u.replace(/^\//,'')).map(u=>[path.join(ROOT,'dist',u),path.join(ROOT,'public',u),path.join(path.dirname(file),u)].find(fs.existsSync)).filter(Boolean);
+ return inline+'\n'+external.map(f=>cssFromFile(f)).join('\n');
+}
 for(const d of active)for(const lang of LANGS){
- const file=path.join(ROOT,'.cache/static-seo/pages',lang,d.route.replace(/^\//,''),'index.html');
+ const relative=path.join(lang,d.route.replace(/^\//,''),'index.html');
+ const distFile=path.join(ROOT,'dist',relative),cacheFile=path.join(ROOT,'.cache/static-seo/pages',relative);
+ const file=fs.existsSync(distFile)?distFile:cacheFile;
  if(!fs.existsSync(file)){add(d,lang,'missing-rendered-html');continue}
- const html=fs.readFileSync(file,'utf8'),css=[...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)].map(x=>x[1]).join('\n');
+ const html=fs.readFileSync(file,'utf8'),css=cssForRenderedPage(html,file);
  // Surface-color test: only background declarations on actual Plzen-like page surfaces matter.
  const rules=[...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)],surfaceBg=[];
  for(const rule of rules){const selectors=rule[1].split(',').map(x=>x.trim());if(!selectors.some(sel=>surfaces.includes(sel)))continue;
