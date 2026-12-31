@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "hr-omis",
+      "name": "Omiš",
+      "route": "/places/croatia/omis",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.4448,
+        "lon": 16.6932
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Omiš",
+        "de": "Omiš",
+        "en": "Omiš",
+        "es": "Omiš",
+        "fr": "Omiš",
+        "it": "Omiš",
+        "nl": "Omiš"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-split",
       "name": "Split",
       "route": "/places/croatia/split",
