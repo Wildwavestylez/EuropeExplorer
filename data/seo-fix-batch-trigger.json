@@ -4,12 +4,12 @@
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 15,
-  "expectedMissing": 56,
+  "expectedMissing": 35,
   "expectedDuplicatePhotos": 0,
   "previousDryRunWorkflowRun": null,
   "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Fresh Italy slice offset 15 dry-run against latest audit (46 photo findings). Reject it-sarre manually: candidate appears to be a falling-roof-slate warning image, not a destination photo. Do not apply until audit counts and exact target slice match.",
+  "runNote": "Fresh Italy slice offset 15 after completed SEO audit #53025734252 (35 photo findings). Reject it-sarre manually: candidate appears to be a falling-roof-slate warning image, not a destination photo. Apply only after successful dry-run and exact audit/offset match.",
   "reviewedRejectIds": [
     "it-sarre"
   ]
