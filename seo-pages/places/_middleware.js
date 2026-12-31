@@ -70,7 +70,7 @@ function stripLegacyPlaceCardGrids(html){
    let depth=0,end=-1,token;
    while((token=tokens.exec(main))){
     if(token[0].startsWith("</"))depth--;
-    else if(!/\\/\\s*>$/.test(token[0]))depth++;
+    else if(!token[0].trimEnd().endsWith("/>"))depth++;
     if(depth===0){end=tokens.lastIndex;break;}
    }
    if(end<0)break;
