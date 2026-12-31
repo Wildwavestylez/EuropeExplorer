@@ -1,15 +1,15 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Italy photo repair – refreshed snapshot excluding all prior manual rejections",
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 0,
   "expectedMissing": 22,
   "expectedDuplicatePhotos": 0,
-  "previousDryRunWorkflowRun": 0,
-  "applyAfterReview": false,
+  "previousDryRunWorkflowRun": 53030532471,
+  "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Fresh audit-derived snapshot. Excludes manually rejected/uncertain targets from prior review: it-sarre, it-pordenone, it-forli, it-fara-in-sabina, it-campania, it-giugliano-in-campania, it-imperia, it-firenze. First dry-run slice offset 0, size 15. No apply until report review.",
+  "runNote": "Apply only 9 verified safe candidates from dry-run #53030532471: Empoli, Arezzo, Montevarchi, Grosseto, Follonica, Livorno, Piombino, Lucca and Toscana. Leave Giulianova, Porto Sant’Elpidio, Venafro, Friuli-Venezia Giulia and Codroipo unchanged due to uncertain location/candidate margin or disallowed license.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -18,7 +18,12 @@
     "it-campania",
     "it-giugliano-in-campania",
     "it-imperia",
-    "it-firenze"
+    "it-firenze",
+    "it-giulianova",
+    "it-porto-sant-elpidio",
+    "it-venafro",
+    "it-friuli-venezia-giulia",
+    "it-codroipo"
   ],
   "targetSnapshot": [
     {
