@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/8/80/Sous-Turm_Aurich_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled","filePage":"https://commons.wikimedia.org/wiki/File:Sous-Turm_Aurich_1.jpg","author":"Gerd Fahrenhorst","license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0"};
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/8/80/Sous-Turm_Aurich_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",filePage:"https://commons.wikimedia.org/wiki/File:Sous-Turm_Aurich_1.jpg",author:"Gerd Fahrenhorst",license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by/4.0"};
 const SITE='https://europe-explorer.org', SLUG='/places/germany/aurich', DESTINATION_ID='de-aurich'
 const CENTER={lat:'53.4698',lon:'7.4820',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
