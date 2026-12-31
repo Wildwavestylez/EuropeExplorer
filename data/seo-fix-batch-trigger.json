@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
-  "batch": "Germany second-pass reviewed dry-run offset 10 size 15 after template audit and successful validation/deploy",
+  "mode": "apply",
+  "batch": "Germany second-pass reviewed photo apply offset 10 size 15",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 3,
-  "previousDryRunWorkflowRun": 52960490905,
+  "previousDryRunWorkflowRun": 52984548227,
   "completedApplyWorkflowRun": null,
   "completedApplyCommit": null,
-  "applyAfterReview": false,
+  "applyAfterReview": true,
   "scriptRevision": "3bd2a09265542ba552cd19416e851abc72b01b22",
   "batchOffset": 10,
   "batchSize": 15,
-  "runNote": "Run a dry-run only for Germany SEO photo targets offset 10 size 15; inspect artifact candidate scores, Commons license/author/size and uncertainty; do not apply without reviewing report."
+  "runNote": "Apply the previously reviewed dry-run artifact for offset 10, size 15. Strict validation remains active; uncertain candidates stay unchanged."
 }
