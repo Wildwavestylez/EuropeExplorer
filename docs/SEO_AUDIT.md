@@ -1,6 +1,6 @@
 # SEO audit Europe Explorer
 
-Generated: 2026-12-31T09:53:52.063Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
