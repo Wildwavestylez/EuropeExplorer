@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-nin",
+      "name": "Nin",
+      "route": "/places/croatia/nin",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.2418,
+        "lon": 15.1832
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nin",
+        "de": "Nin",
+        "en": "Nin",
+        "es": "Nin",
+        "fr": "Nin",
+        "it": "Nin",
+        "nl": "Nin"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-plitvicka-jezera",
       "name": "Plitvice Lakes",
       "route": "/places/croatia/plitvicka-jezera",

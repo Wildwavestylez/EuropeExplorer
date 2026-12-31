@@ -1,5 +1,5 @@
 {
-  "registry_version": 1938,
+  "registry_version": 1939,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102803,6 +102803,69 @@
         "https://commons.wikimedia.org/wiki/File:Novalja_Hafen.jpg"
       ],
       "editorial_notes": "Novalja, přístavní město na severozápadě ostrova Pag v Lika-Senj County. Pobřežní promenáda a přístav tvoří centrum města; okolí zahrnuje zátoky, pláže Straško a Zrće a archeologické naleziště Caska s pozůstatky římského sídla Cissa. Pag má charakteristickou suchou, kamenitou krajinu s kontrastem chráněných zátok a holých svahů. Reprezentativní mapový bod přístavu Novalja 44.5565,14.8828, zoom 16. Hero fotografie Novalja Hafen.jpg, autor Palauenc05, Wikimedia Commons CC BY-SA 4.0. Zdroje: Turistička zajednica Grada Novalje, Grad Novalja, Wikimedia Commons."
+    },
+    {
+      "id": "hr-nin",
+      "name": "Nin",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/nin",
+      "source_file": "seo-pages/places/croatia/nin.js",
+      "coordinates": {
+        "lat": 44.2418,
+        "lon": 15.1832
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nin",
+        "de": "Nin",
+        "en": "Nin",
+        "es": "Nin",
+        "fr": "Nin",
+        "it": "Nin",
+        "nl": "Nin"
+      },
+      "aliases": [
+        "Nin Croatia",
+        "Nin near Zadar",
+        "Aenona",
+        "Nin Riviera"
+      ],
+      "sources": [
+        "https://www.zadar.hr/en/destinations/nin-riviera/nin",
+        "https://www.zadar.hr/en/destinations/nin-riviera",
+        "https://www.zadar.hr/en/experience/explore/guide-to-salt-pans-in-nin",
+        "https://visitomisalj.croatia.hr/en-gb/special-projects/eden/the-town-of-nin",
+        "https://commons.wikimedia.org/wiki/File:Nin_-_kamienny_most_i_brama_miejska_-_stone_bridge_and_city_gate_-_panoramio.jpg"
+      ],
+      "official_sources": [
+        "https://www.zadar.hr/en/destinations/nin-riviera/nin",
+        "https://www.zadar.hr/en/destinations/nin-riviera",
+        "https://www.zadar.hr/en/experience/explore/guide-to-salt-pans-in-nin"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nin%20-%20kamienny%20most%20i%20brama%20miejska%20-%20stone%20bridge%20and%20city%20gate%20-%20panoramio.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Nin_-_kamienny_most_i_brama_miejska_-_stone_bridge_and_city_gate_-_panoramio.jpg",
+        "author": "Andrzej Harassek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "editorial_notes": "Historické pobřežní městečko na malém ostrůvku v laguně u Zadaru; antická Aenona, pozůstatky římského chrámu, raně středověké centrum chorvatského státu, kostel sv. Kříže z 9. století (turistický přídomek „nejmenší katedrála světa“ není oficiální titul), kostel sv. Mikuláše a legenda o korunovacích králů. Tradiční soliny s produkcí soli starou přes 1500 let, písečné pláže včetně Queen’s Beach, laguna a léčivé peloidní bahno. Reprezentativní bod starého města 44.2418,15.1832, zoom 16. Hlavní foto kamenný most a městská brána, autor Andrzej Harassek, Wikimedia Commons, CC BY-SA 3.0. Zdroje Zadar Region Tourist Board, Nin Tourist Board/Croatia.hr a Wikimedia Commons."
     }
   ],
   "version": 1751
