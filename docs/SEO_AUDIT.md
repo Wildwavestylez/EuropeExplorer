@@ -4,18 +4,18 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T14:05:55.863Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T14:29:30.432Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
 | breadcrumbs-missing-html | 924 |
-| photo-missing-registry | 191 |
+| photo-missing-registry | 186 |
 | duplicate-intro | 88 |
 | breadcrumbs-visible-missing | 55 |
 | upper-breadcrumb-count | 55 |
-| duplicate-photo | 4 |
+| duplicate-photo | 2 |
 
 ## Findings by country / area
 
@@ -27,13 +27,12 @@ Generated: 2026-12-31T14:05:55.863Z | Registry active published/source_implement
 | CH/— | 19 |
 | CZ/cz-prague | 2 |
 | DE/Schleswig-Holstein | 28 |
-| DE/de-bayreuth | 1 |
 | DE/de-dachau | 1 |
 | DE/de-frankfurt-am-main | 1 |
 | DE/de-hessen | 22 |
 | DE/de-niedersachsen | 2 |
-| DE/de-passau | 8 |
-| DE/— | 520 |
+| DE/de-passau | 7 |
+| DE/— | 515 |
 | HR/hr-central-croatia-slavonia | 10 |
 | HR/hr-central-dalmatia | 1 |
 | HR/hr-istria | 1 |
@@ -154,10 +153,6 @@ Generated: 2026-12-31T14:05:55.863Z | Registry active published/source_implement
 - **de-schleswig — Schleswig** [it] breadcrumbs-missing-html
 - **de-schleswig — Schleswig** [nl] breadcrumbs-missing-html
 
-### DE/de-bayreuth
-
-- **de-markgraefliches-opernhaus-bayreuth — Markgräfliches Opernhaus Bayreuth** [*] duplicate-photo — de-bayreuth
-
 ### DE/de-dachau
 
 - **de-kz-gedenkstaette-dachau — KZ-Gedenkstätte Dachau** [*] photo-missing-registry
@@ -198,7 +193,6 @@ Generated: 2026-12-31T14:05:55.863Z | Registry active published/source_implement
 
 ### DE/de-passau
 
-- **de-passau-dom-st-stephan — Passau – Dom St. Stephan** [*] duplicate-photo — de-passau
 - **de-passau-veste-oberhaus — Passau – Veste Oberhaus** [cs] breadcrumbs-missing-html
 - **de-passau-veste-oberhaus — Passau – Veste Oberhaus** [de] breadcrumbs-missing-html
 - **de-passau-veste-oberhaus — Passau – Veste Oberhaus** [en] breadcrumbs-missing-html
@@ -239,7 +233,6 @@ Generated: 2026-12-31T14:05:55.863Z | Registry active published/source_implement
 - **de-auerbach-vogtl — Auerbach/Vogtl.** [it] breadcrumbs-missing-html
 - **de-auerbach-vogtl — Auerbach/Vogtl.** [nl] breadcrumbs-missing-html
 - **de-bad-belzig — Bad Belzig** [*] photo-missing-registry
-- **de-bad-bentheim — Bad Bentheim** [*] photo-missing-registry
 - **de-bad-doberan — Bad Doberan** [cs] breadcrumbs-missing-html
 - **de-bad-doberan — Bad Doberan** [de] breadcrumbs-missing-html
 - **de-bad-doberan — Bad Doberan** [en] breadcrumbs-missing-html
@@ -247,10 +240,6 @@ Generated: 2026-12-31T14:05:55.863Z | Registry active published/source_implement
 - **de-bad-doberan — Bad Doberan** [fr] breadcrumbs-missing-html
 - **de-bad-doberan — Bad Doberan** [it] breadcrumbs-missing-html
 - **de-bad-doberan — Bad Doberan** [nl] breadcrumbs-missing-html
-- **de-bad-harzburg — Bad Harzburg** [*] photo-missing-registry
-- **de-bad-liebenstein — Bad Liebenstein** [*] photo-missing-registry
-- **de-bad-pyrmont — Bad Pyrmont** [*] photo-missing-registry
-- **de-bad-zwischenahn — Bad Zwischenahn** [*] photo-missing-registry
 - **de-bautzen — Bautzen** [cs] breadcrumbs-missing-html
 - **de-bautzen — Bautzen** [de] breadcrumbs-missing-html
 - **de-bautzen — Bautzen** [en] breadcrumbs-missing-html
