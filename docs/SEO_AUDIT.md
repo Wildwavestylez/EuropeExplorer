@@ -1,56 +1,58 @@
 # SEO audit Europe Explorer
 
-Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31T10:11:51.474Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
-| missing-language | 9758 |
+| missing-language | 9842 |
 | photo-alt-missing | 1299 |
 | html-h1-title-mismatch | 720 |
 | title-h1-mismatch | 700 |
+| technical | 540 |
 | photo-missing-registry | 199 |
 | breadcrumbs-visible-missing | 39 |
-| technical | 8 |
 | nearest8-missing | 7 |
 | missing-title | 7 |
 | duplicate-intro | 7 |
 | duplicate-photo | 5 |
+| regional-nearest8-source | 4 |
 
 ## Findings by country / area
 
 | Country / area | Findings |
 |---|---:|
 | AT/Burgenland | 32 |
-| AT/Kärnten | 71 |
-| AT/Lower Austria | 127 |
+| AT/Kärnten | 78 |
+| AT/Lower Austria | 134 |
 | AT/Oberösterreich | 56 |
 | AT/Salzburg | 15 |
 | AT/Steiermark | 103 |
 | AT/at-salzburg | 8 |
 | AT/at-vienna | 32 |
-| AT/— | 343 |
+| AT/— | 350 |
 | CH/Kanton Bern | 8 |
 | CH/ch-kanton-geneve | 8 |
 | CH/ch-kanton-jura | 8 |
 | CH/ch-solothurn | 8 |
 | CH/ch-zermatt | 8 |
-| CH/— | 310 |
-| CZ/Jižní Morava | 248 |
-| CZ/Jižní Čechy | 260 |
-| CZ/Severní Morava a Slezsko | 182 |
-| CZ/Severní Čechy | 289 |
-| CZ/Střední Morava | 214 |
-| CZ/Středočeský kraj | 234 |
-| CZ/Vysočina | 142 |
-| CZ/Východní Čechy | 211 |
-| CZ/Západní Čechy | 243 |
-| CZ/cz-prague | 155 |
-| CZ/— | 239 |
+| CH/— | 316 |
+| CZ/Jižní Morava | 311 |
+| CZ/Jižní Čechy | 344 |
+| CZ/Severní Morava a Slezsko | 196 |
+| CZ/Severní Čechy | 338 |
+| CZ/Střední Morava | 228 |
+| CZ/Středočeský kraj | 276 |
+| CZ/Vysočina | 156 |
+| CZ/Východní Čechy | 246 |
+| CZ/Západní Čechy | 320 |
+| CZ/cz-prague | 183 |
+| CZ/České Švýcarsko | 1 |
+| CZ/— | 294 |
 | DE/Rheinland-Pfalz | 8 |
 | DE/Schleswig-Holstein | 64 |
-| DE/Severní Porýní-Vestfálsko | 36 |
+| DE/Severní Porýní-Vestfálsko | 42 |
 | DE/de-bamberg | 24 |
 | DE/de-bayreuth | 9 |
 | DE/de-berchtesgaden | 8 |
@@ -59,7 +61,7 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 | DE/de-frankfurt-am-main | 8 |
 | DE/de-freising | 8 |
 | DE/de-fuessen | 8 |
-| DE/de-hessen | 166 |
+| DE/de-hessen | 180 |
 | DE/de-mittelfranken | 8 |
 | DE/de-munich | 8 |
 | DE/de-niederbayern | 8 |
@@ -73,8 +75,8 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 | DE/de-sachsen-anhalt | 16 |
 | DE/de-thueringen | 16 |
 | DE/de-unterfranken | 16 |
-| DE/— | 4522 |
-| HR/hr-central-croatia-slavonia | 102 |
+| DE/— | 4574 |
+| HR/hr-central-croatia-slavonia | 109 |
 | HR/hr-central-dalmatia | 72 |
 | HR/hr-istria | 40 |
 | HR/hr-krapinsko-zagorska-zupanija | 16 |
@@ -84,8 +86,10 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 | HR/hr-south-dalmatia | 40 |
 | HR/hr-zagrebacka-zupanija | 16 |
 | HR/— | 248 |
+| IT/Abruzzo | 1 |
+| IT/Lazio | 1 |
 | IT/Sardegna | 32 |
-| IT/Sicilia | 32 |
+| IT/Sicilia | 33 |
 | IT/it-abruzzo | 48 |
 | IT/it-ancona | 8 |
 | IT/it-basilicata | 24 |
@@ -101,7 +105,7 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 | IT/it-puglia | 72 |
 | IT/it-ravenna | 8 |
 | IT/it-reggio-emilia | 8 |
-| IT/it-rome | 71 |
+| IT/it-rome | 78 |
 | IT/it-sardegna | 48 |
 | IT/it-sicilia | 112 |
 | IT/it-torino | 8 |
@@ -109,7 +113,7 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 | IT/it-trentino-alto-adige | 32 |
 | IT/it-umbria | 32 |
 | IT/it-valle-daosta | 16 |
-| IT/— | 875 |
+| IT/— | 889 |
 | LI/— | 16 |
 | MT/mt-malta | 32 |
 | MT/— | 8 |
@@ -128,7 +132,7 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 | SI/— | 40 |
 | SK/Banskobystrický kraj | 104 |
 | SK/Bratislavský kraj | 39 |
-| SK/Košický kraj | 70 |
+| SK/Košický kraj | 84 |
 | SK/Nitriansky kraj | 72 |
 | SK/Prešovský kraj | 120 |
 | SK/Trenčianský kraj | 102 |
@@ -188,6 +192,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **at-feldkirchen-in-kaernten — Feldkirchen in Kärnten** [it] missing-language
 - **at-feldkirchen-in-kaernten — Feldkirchen in Kärnten** [nl] missing-language
 - **at-feldkirchen-in-kaernten — Feldkirchen in Kärnten** [*] photo-alt-missing
+- **at-hermagor-pressegger-see — Hermagor-Pressegger See** [cs] missing-language
+- **at-hermagor-pressegger-see — Hermagor-Pressegger See** [de] missing-language
+- **at-hermagor-pressegger-see — Hermagor-Pressegger See** [en] missing-language
+- **at-hermagor-pressegger-see — Hermagor-Pressegger See** [es] missing-language
+- **at-hermagor-pressegger-see — Hermagor-Pressegger See** [fr] missing-language
+- **at-hermagor-pressegger-see — Hermagor-Pressegger See** [it] missing-language
+- **at-hermagor-pressegger-see — Hermagor-Pressegger See** [nl] missing-language
 - **at-hermagor-pressegger-see — Hermagor-Pressegger See** [cs] title-h1-mismatch — Hermagor-Pressegger See – historické město a jezero v Korutanech | Europe Explorer <> Město v údolí Gail mezi jezerem a horskými průsmyky
 - **at-hermagor-pressegger-see — Hermagor-Pressegger See** [cs] html-h1-title-mismatch
 - **at-hermagor-pressegger-see — Hermagor-Pressegger See** [de] title-h1-mismatch — Hermagor-Pressegger See – Gailtal, See und Alpen | Europe Explorer <> Eine Stadt zwischen Gailtal, See und Alpenpässen
@@ -254,6 +265,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### AT/Lower Austria
 
+- **at-amstetten — Amstetten** [cs] missing-language
+- **at-amstetten — Amstetten** [de] missing-language
+- **at-amstetten — Amstetten** [en] missing-language
+- **at-amstetten — Amstetten** [es] missing-language
+- **at-amstetten — Amstetten** [fr] missing-language
+- **at-amstetten — Amstetten** [it] missing-language
+- **at-amstetten — Amstetten** [nl] missing-language
 - **at-amstetten — Amstetten** [cs] title-h1-mismatch — Amstetten – železniční srdce Mostviertelu | Europe Explorer <> Regionální centrum Mostviertelu na křižovatce železnic
 - **at-amstetten — Amstetten** [cs] html-h1-title-mismatch
 - **at-amstetten — Amstetten** [de] title-h1-mismatch — Amstetten – Eisenbahnknoten im Mostviertel | Europe Explorer <> Regionales Zentrum des Mostviertels am Eisenbahnknoten
@@ -341,21 +359,21 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **at-krems-an-der-donau — Krems an der Donau** [it] missing-language
 - **at-krems-an-der-donau — Krems an der Donau** [nl] missing-language
 - **at-krems-an-der-donau — Krems an der Donau** [*] photo-alt-missing
-- **at-lilienfeld — Lilienfeld** [cs] missing-language
-- **at-lilienfeld — Lilienfeld** [de] missing-language
-- **at-lilienfeld — Lilienfeld** [en] missing-language
-- **at-lilienfeld — Lilienfeld** [es] missing-language
-- **at-lilienfeld — Lilienfeld** [fr] missing-language
-- **at-lilienfeld — Lilienfeld** [it] missing-language
-- **at-lilienfeld — Lilienfeld** [nl] missing-language
+- **at-lilienfeld — Lilienfeld** [cs] technical — Could not parse locale block
+- **at-lilienfeld — Lilienfeld** [de] technical — Could not parse locale block
+- **at-lilienfeld — Lilienfeld** [en] technical — Could not parse locale block
+- **at-lilienfeld — Lilienfeld** [es] technical — Could not parse locale block
+- **at-lilienfeld — Lilienfeld** [fr] technical — Could not parse locale block
+- **at-lilienfeld — Lilienfeld** [it] technical — Could not parse locale block
+- **at-lilienfeld — Lilienfeld** [nl] technical — Could not parse locale block
 - **at-lilienfeld — Lilienfeld** [*] photo-alt-missing
-- **at-melk — Melk** [cs] missing-language
-- **at-melk — Melk** [de] missing-language
-- **at-melk — Melk** [en] missing-language
-- **at-melk — Melk** [es] missing-language
-- **at-melk — Melk** [fr] missing-language
-- **at-melk — Melk** [it] missing-language
-- **at-melk — Melk** [nl] missing-language
+- **at-melk — Melk** [cs] technical — Could not parse locale block
+- **at-melk — Melk** [de] technical — Could not parse locale block
+- **at-melk — Melk** [en] technical — Could not parse locale block
+- **at-melk — Melk** [es] technical — Could not parse locale block
+- **at-melk — Melk** [fr] technical — Could not parse locale block
+- **at-melk — Melk** [it] technical — Could not parse locale block
+- **at-melk — Melk** [nl] technical — Could not parse locale block
 - **at-melk — Melk** [*] photo-alt-missing
 - **at-neunkirchen — Neunkirchen** [cs] missing-language
 - **at-neunkirchen — Neunkirchen** [de] missing-language
@@ -567,67 +585,67 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### AT/at-salzburg
 
-- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [cs] missing-language
-- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [de] missing-language
-- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [en] missing-language
-- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [es] missing-language
-- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [fr] missing-language
-- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [it] missing-language
-- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [nl] missing-language
+- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [cs] technical — Could not parse locale block
+- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [de] technical — Could not parse locale block
+- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [en] technical — Could not parse locale block
+- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [es] technical — Could not parse locale block
+- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [fr] technical — Could not parse locale block
+- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [it] technical — Could not parse locale block
+- **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [nl] technical — Could not parse locale block
 - **at-seekirchen-am-wallersee — Seekirchen am Wallersee** [*] photo-alt-missing
 
 ### AT/at-vienna
 
-- **at-belvedere — Belvedere** [cs] missing-language
-- **at-belvedere — Belvedere** [de] missing-language
-- **at-belvedere — Belvedere** [en] missing-language
-- **at-belvedere — Belvedere** [es] missing-language
-- **at-belvedere — Belvedere** [fr] missing-language
-- **at-belvedere — Belvedere** [it] missing-language
-- **at-belvedere — Belvedere** [nl] missing-language
+- **at-belvedere — Belvedere** [cs] technical — Could not parse locale block
+- **at-belvedere — Belvedere** [de] technical — Could not parse locale block
+- **at-belvedere — Belvedere** [en] technical — Could not parse locale block
+- **at-belvedere — Belvedere** [es] technical — Could not parse locale block
+- **at-belvedere — Belvedere** [fr] technical — Could not parse locale block
+- **at-belvedere — Belvedere** [it] technical — Could not parse locale block
+- **at-belvedere — Belvedere** [nl] technical — Could not parse locale block
 - **at-belvedere — Belvedere** [*] photo-alt-missing
-- **at-hofburg — Hofburg** [cs] missing-language
-- **at-hofburg — Hofburg** [de] missing-language
-- **at-hofburg — Hofburg** [en] missing-language
-- **at-hofburg — Hofburg** [es] missing-language
-- **at-hofburg — Hofburg** [fr] missing-language
-- **at-hofburg — Hofburg** [it] missing-language
-- **at-hofburg — Hofburg** [nl] missing-language
+- **at-hofburg — Hofburg** [cs] technical — Could not parse locale block
+- **at-hofburg — Hofburg** [de] technical — Could not parse locale block
+- **at-hofburg — Hofburg** [en] technical — Could not parse locale block
+- **at-hofburg — Hofburg** [es] technical — Could not parse locale block
+- **at-hofburg — Hofburg** [fr] technical — Could not parse locale block
+- **at-hofburg — Hofburg** [it] technical — Could not parse locale block
+- **at-hofburg — Hofburg** [nl] technical — Could not parse locale block
 - **at-hofburg — Hofburg** [*] photo-alt-missing
-- **at-schoenbrunn — Schönbrunn Palace** [cs] missing-language
-- **at-schoenbrunn — Schönbrunn Palace** [de] missing-language
-- **at-schoenbrunn — Schönbrunn Palace** [en] missing-language
-- **at-schoenbrunn — Schönbrunn Palace** [es] missing-language
-- **at-schoenbrunn — Schönbrunn Palace** [fr] missing-language
-- **at-schoenbrunn — Schönbrunn Palace** [it] missing-language
-- **at-schoenbrunn — Schönbrunn Palace** [nl] missing-language
+- **at-schoenbrunn — Schönbrunn Palace** [cs] technical — Could not parse locale block
+- **at-schoenbrunn — Schönbrunn Palace** [de] technical — Could not parse locale block
+- **at-schoenbrunn — Schönbrunn Palace** [en] technical — Could not parse locale block
+- **at-schoenbrunn — Schönbrunn Palace** [es] technical — Could not parse locale block
+- **at-schoenbrunn — Schönbrunn Palace** [fr] technical — Could not parse locale block
+- **at-schoenbrunn — Schönbrunn Palace** [it] technical — Could not parse locale block
+- **at-schoenbrunn — Schönbrunn Palace** [nl] technical — Could not parse locale block
 - **at-schoenbrunn — Schönbrunn Palace** [*] photo-alt-missing
-- **at-stephansdom — St. Stephen’s Cathedral** [cs] missing-language
-- **at-stephansdom — St. Stephen’s Cathedral** [de] missing-language
-- **at-stephansdom — St. Stephen’s Cathedral** [en] missing-language
-- **at-stephansdom — St. Stephen’s Cathedral** [es] missing-language
-- **at-stephansdom — St. Stephen’s Cathedral** [fr] missing-language
-- **at-stephansdom — St. Stephen’s Cathedral** [it] missing-language
-- **at-stephansdom — St. Stephen’s Cathedral** [nl] missing-language
+- **at-stephansdom — St. Stephen’s Cathedral** [cs] technical — Could not parse locale block
+- **at-stephansdom — St. Stephen’s Cathedral** [de] technical — Could not parse locale block
+- **at-stephansdom — St. Stephen’s Cathedral** [en] technical — Could not parse locale block
+- **at-stephansdom — St. Stephen’s Cathedral** [es] technical — Could not parse locale block
+- **at-stephansdom — St. Stephen’s Cathedral** [fr] technical — Could not parse locale block
+- **at-stephansdom — St. Stephen’s Cathedral** [it] technical — Could not parse locale block
+- **at-stephansdom — St. Stephen’s Cathedral** [nl] technical — Could not parse locale block
 - **at-stephansdom — St. Stephen’s Cathedral** [*] photo-alt-missing
 
 ### AT/—
 
-- **at-bludenz — Bludenz** [cs] missing-language
-- **at-bludenz — Bludenz** [de] missing-language
-- **at-bludenz — Bludenz** [en] missing-language
-- **at-bludenz — Bludenz** [es] missing-language
-- **at-bludenz — Bludenz** [fr] missing-language
-- **at-bludenz — Bludenz** [it] missing-language
-- **at-bludenz — Bludenz** [nl] missing-language
+- **at-bludenz — Bludenz** [cs] technical — Could not parse locale block
+- **at-bludenz — Bludenz** [de] technical — Could not parse locale block
+- **at-bludenz — Bludenz** [en] technical — Could not parse locale block
+- **at-bludenz — Bludenz** [es] technical — Could not parse locale block
+- **at-bludenz — Bludenz** [fr] technical — Could not parse locale block
+- **at-bludenz — Bludenz** [it] technical — Could not parse locale block
+- **at-bludenz — Bludenz** [nl] technical — Could not parse locale block
 - **at-bludenz — Bludenz** [*] photo-alt-missing
-- **at-bregenz — Bregenz** [cs] missing-language
-- **at-bregenz — Bregenz** [de] missing-language
-- **at-bregenz — Bregenz** [en] missing-language
-- **at-bregenz — Bregenz** [es] missing-language
-- **at-bregenz — Bregenz** [fr] missing-language
-- **at-bregenz — Bregenz** [it] missing-language
-- **at-bregenz — Bregenz** [nl] missing-language
+- **at-bregenz — Bregenz** [cs] technical — Could not parse locale block
+- **at-bregenz — Bregenz** [de] technical — Could not parse locale block
+- **at-bregenz — Bregenz** [en] technical — Could not parse locale block
+- **at-bregenz — Bregenz** [es] technical — Could not parse locale block
+- **at-bregenz — Bregenz** [fr] technical — Could not parse locale block
+- **at-bregenz — Bregenz** [it] technical — Could not parse locale block
+- **at-bregenz — Bregenz** [nl] technical — Could not parse locale block
 - **at-bregenz — Bregenz** [*] photo-alt-missing
 - **at-deutschlandsberg — Deutschlandsberg** [cs] missing-language
 - **at-deutschlandsberg — Deutschlandsberg** [de] missing-language
@@ -685,13 +703,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **at-guessing — Güssing** [it] missing-language
 - **at-guessing — Güssing** [nl] missing-language
 - **at-guessing — Güssing** [*] photo-alt-missing
-- **at-hallein — Hallein** [cs] missing-language
-- **at-hallein — Hallein** [de] missing-language
-- **at-hallein — Hallein** [en] missing-language
-- **at-hallein — Hallein** [es] missing-language
-- **at-hallein — Hallein** [fr] missing-language
-- **at-hallein — Hallein** [it] missing-language
-- **at-hallein — Hallein** [nl] missing-language
+- **at-hallein — Hallein** [cs] technical — Could not parse locale block
+- **at-hallein — Hallein** [de] technical — Could not parse locale block
+- **at-hallein — Hallein** [en] technical — Could not parse locale block
+- **at-hallein — Hallein** [es] technical — Could not parse locale block
+- **at-hallein — Hallein** [fr] technical — Could not parse locale block
+- **at-hallein — Hallein** [it] technical — Could not parse locale block
+- **at-hallein — Hallein** [nl] technical — Could not parse locale block
 - **at-hallein — Hallein** [*] photo-alt-missing
 - **at-hartberg — Hartberg** [cs] missing-language
 - **at-hartberg — Hartberg** [de] missing-language
@@ -701,21 +719,21 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **at-hartberg — Hartberg** [it] missing-language
 - **at-hartberg — Hartberg** [nl] missing-language
 - **at-hartberg — Hartberg** [*] photo-alt-missing
-- **at-imst — Imst** [cs] missing-language
-- **at-imst — Imst** [de] missing-language
-- **at-imst — Imst** [en] missing-language
-- **at-imst — Imst** [es] missing-language
-- **at-imst — Imst** [fr] missing-language
-- **at-imst — Imst** [it] missing-language
-- **at-imst — Imst** [nl] missing-language
+- **at-imst — Imst** [cs] technical — Could not parse locale block
+- **at-imst — Imst** [de] technical — Could not parse locale block
+- **at-imst — Imst** [en] technical — Could not parse locale block
+- **at-imst — Imst** [es] technical — Could not parse locale block
+- **at-imst — Imst** [fr] technical — Could not parse locale block
+- **at-imst — Imst** [it] technical — Could not parse locale block
+- **at-imst — Imst** [nl] technical — Could not parse locale block
 - **at-imst — Imst** [*] photo-alt-missing
-- **at-innsbruck — Innsbruck** [cs] missing-language
-- **at-innsbruck — Innsbruck** [de] missing-language
-- **at-innsbruck — Innsbruck** [en] missing-language
-- **at-innsbruck — Innsbruck** [es] missing-language
-- **at-innsbruck — Innsbruck** [fr] missing-language
-- **at-innsbruck — Innsbruck** [it] missing-language
-- **at-innsbruck — Innsbruck** [nl] missing-language
+- **at-innsbruck — Innsbruck** [cs] technical — Could not parse locale block
+- **at-innsbruck — Innsbruck** [de] technical — Could not parse locale block
+- **at-innsbruck — Innsbruck** [en] technical — Could not parse locale block
+- **at-innsbruck — Innsbruck** [es] technical — Could not parse locale block
+- **at-innsbruck — Innsbruck** [fr] technical — Could not parse locale block
+- **at-innsbruck — Innsbruck** [it] technical — Could not parse locale block
+- **at-innsbruck — Innsbruck** [nl] technical — Could not parse locale block
 - **at-innsbruck — Innsbruck** [*] photo-alt-missing
 - **at-jennersdorf — Jennersdorf** [cs] missing-language
 - **at-jennersdorf — Jennersdorf** [de] missing-language
@@ -733,21 +751,21 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **at-kirchdorf-an-der-krems — Kirchdorf an der Krems** [it] missing-language
 - **at-kirchdorf-an-der-krems — Kirchdorf an der Krems** [nl] missing-language
 - **at-kirchdorf-an-der-krems — Kirchdorf an der Krems** [*] photo-alt-missing
-- **at-kitzbuehel — Kitzbühel** [cs] missing-language
-- **at-kitzbuehel — Kitzbühel** [de] missing-language
-- **at-kitzbuehel — Kitzbühel** [en] missing-language
-- **at-kitzbuehel — Kitzbühel** [es] missing-language
-- **at-kitzbuehel — Kitzbühel** [fr] missing-language
-- **at-kitzbuehel — Kitzbühel** [it] missing-language
-- **at-kitzbuehel — Kitzbühel** [nl] missing-language
+- **at-kitzbuehel — Kitzbühel** [cs] technical — Could not parse locale block
+- **at-kitzbuehel — Kitzbühel** [de] technical — Could not parse locale block
+- **at-kitzbuehel — Kitzbühel** [en] technical — Could not parse locale block
+- **at-kitzbuehel — Kitzbühel** [es] technical — Could not parse locale block
+- **at-kitzbuehel — Kitzbühel** [fr] technical — Could not parse locale block
+- **at-kitzbuehel — Kitzbühel** [it] technical — Could not parse locale block
+- **at-kitzbuehel — Kitzbühel** [nl] technical — Could not parse locale block
 - **at-kitzbuehel — Kitzbühel** [*] photo-alt-missing
-- **at-kufstein — Kufstein** [cs] missing-language
-- **at-kufstein — Kufstein** [de] missing-language
-- **at-kufstein — Kufstein** [en] missing-language
-- **at-kufstein — Kufstein** [es] missing-language
-- **at-kufstein — Kufstein** [fr] missing-language
-- **at-kufstein — Kufstein** [it] missing-language
-- **at-kufstein — Kufstein** [nl] missing-language
+- **at-kufstein — Kufstein** [cs] technical — Could not parse locale block
+- **at-kufstein — Kufstein** [de] technical — Could not parse locale block
+- **at-kufstein — Kufstein** [en] technical — Could not parse locale block
+- **at-kufstein — Kufstein** [es] technical — Could not parse locale block
+- **at-kufstein — Kufstein** [fr] technical — Could not parse locale block
+- **at-kufstein — Kufstein** [it] technical — Could not parse locale block
+- **at-kufstein — Kufstein** [nl] technical — Could not parse locale block
 - **at-kufstein — Kufstein** [*] photo-alt-missing
 - **at-kufstein — Kufstein** [*] duplicate-photo — at-kitzbuehel
 - **at-landeck — Landeck** [cs] missing-language
@@ -774,13 +792,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **at-loretto — Loretto** [it] missing-language
 - **at-loretto — Loretto** [nl] missing-language
 - **at-loretto — Loretto** [*] photo-alt-missing
-- **at-mistelbach — Mistelbach** [cs] missing-language
-- **at-mistelbach — Mistelbach** [de] missing-language
-- **at-mistelbach — Mistelbach** [en] missing-language
-- **at-mistelbach — Mistelbach** [es] missing-language
-- **at-mistelbach — Mistelbach** [fr] missing-language
-- **at-mistelbach — Mistelbach** [it] missing-language
-- **at-mistelbach — Mistelbach** [nl] missing-language
+- **at-mistelbach — Mistelbach** [cs] technical — Could not parse locale block
+- **at-mistelbach — Mistelbach** [de] technical — Could not parse locale block
+- **at-mistelbach — Mistelbach** [en] technical — Could not parse locale block
+- **at-mistelbach — Mistelbach** [es] technical — Could not parse locale block
+- **at-mistelbach — Mistelbach** [fr] technical — Could not parse locale block
+- **at-mistelbach — Mistelbach** [it] technical — Could not parse locale block
+- **at-mistelbach — Mistelbach** [nl] technical — Could not parse locale block
 - **at-mistelbach — Mistelbach** [*] photo-alt-missing
 - **at-moedling — Mödling** [cs] missing-language
 - **at-moedling — Mödling** [de] missing-language
@@ -790,6 +808,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **at-moedling — Mödling** [it] missing-language
 - **at-moedling — Mödling** [nl] missing-language
 - **at-moedling — Mödling** [*] photo-alt-missing
+- **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [cs] missing-language
+- **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [de] missing-language
+- **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [en] missing-language
+- **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [es] missing-language
+- **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [fr] missing-language
+- **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [it] missing-language
+- **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [nl] missing-language
 - **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [cs] title-h1-mismatch — Muckenkogel a Hinteralm – horské louky nad Lilienfeldem | Europe Explorer <> Dva panoramatické vrcholy nad Lilienfeldem
 - **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [cs] html-h1-title-mismatch
 - **at-muckenkogel-hinteralm — Muckenkogel a Hinteralm** [de] title-h1-mismatch — Muckenkogel und Hinteralm – Almen über Lilienfeld | Europe Explorer <> Zwei aussichtsreiche Gipfel über Lilienfeld
@@ -877,21 +902,21 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **at-schwaz — Schwaz** [it] missing-language
 - **at-schwaz — Schwaz** [nl] missing-language
 - **at-schwaz — Schwaz** [*] photo-alt-missing
-- **at-st-johann-im-pongau — St. Johann im Pongau** [cs] missing-language
-- **at-st-johann-im-pongau — St. Johann im Pongau** [de] missing-language
-- **at-st-johann-im-pongau — St. Johann im Pongau** [en] missing-language
-- **at-st-johann-im-pongau — St. Johann im Pongau** [es] missing-language
-- **at-st-johann-im-pongau — St. Johann im Pongau** [fr] missing-language
-- **at-st-johann-im-pongau — St. Johann im Pongau** [it] missing-language
-- **at-st-johann-im-pongau — St. Johann im Pongau** [nl] missing-language
+- **at-st-johann-im-pongau — St. Johann im Pongau** [cs] technical — Could not parse locale block
+- **at-st-johann-im-pongau — St. Johann im Pongau** [de] technical — Could not parse locale block
+- **at-st-johann-im-pongau — St. Johann im Pongau** [en] technical — Could not parse locale block
+- **at-st-johann-im-pongau — St. Johann im Pongau** [es] technical — Could not parse locale block
+- **at-st-johann-im-pongau — St. Johann im Pongau** [fr] technical — Could not parse locale block
+- **at-st-johann-im-pongau — St. Johann im Pongau** [it] technical — Could not parse locale block
+- **at-st-johann-im-pongau — St. Johann im Pongau** [nl] technical — Could not parse locale block
 - **at-st-johann-im-pongau — St. Johann im Pongau** [*] photo-alt-missing
-- **at-tamsweg — Tamsweg** [cs] missing-language
-- **at-tamsweg — Tamsweg** [de] missing-language
-- **at-tamsweg — Tamsweg** [en] missing-language
-- **at-tamsweg — Tamsweg** [es] missing-language
-- **at-tamsweg — Tamsweg** [fr] missing-language
-- **at-tamsweg — Tamsweg** [it] missing-language
-- **at-tamsweg — Tamsweg** [nl] missing-language
+- **at-tamsweg — Tamsweg** [cs] technical — Could not parse locale block
+- **at-tamsweg — Tamsweg** [de] technical — Could not parse locale block
+- **at-tamsweg — Tamsweg** [en] technical — Could not parse locale block
+- **at-tamsweg — Tamsweg** [es] technical — Could not parse locale block
+- **at-tamsweg — Tamsweg** [fr] technical — Could not parse locale block
+- **at-tamsweg — Tamsweg** [it] technical — Could not parse locale block
+- **at-tamsweg — Tamsweg** [nl] technical — Could not parse locale block
 - **at-tamsweg — Tamsweg** [*] photo-alt-missing
 - **at-tulln-an-der-donau — Tulln an der Donau** [cs] missing-language
 - **at-tulln-an-der-donau — Tulln an der Donau** [de] missing-language
@@ -940,13 +965,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **at-wiener-neustadt — Wiener Neustadt** [it] missing-language
 - **at-wiener-neustadt — Wiener Neustadt** [nl] missing-language
 - **at-wiener-neustadt — Wiener Neustadt** [*] photo-alt-missing
-- **at-zell-am-see — Zell am See** [cs] missing-language
-- **at-zell-am-see — Zell am See** [de] missing-language
-- **at-zell-am-see — Zell am See** [en] missing-language
-- **at-zell-am-see — Zell am See** [es] missing-language
-- **at-zell-am-see — Zell am See** [fr] missing-language
-- **at-zell-am-see — Zell am See** [it] missing-language
-- **at-zell-am-see — Zell am See** [nl] missing-language
+- **at-zell-am-see — Zell am See** [cs] technical — Could not parse locale block
+- **at-zell-am-see — Zell am See** [de] technical — Could not parse locale block
+- **at-zell-am-see — Zell am See** [en] technical — Could not parse locale block
+- **at-zell-am-see — Zell am See** [es] technical — Could not parse locale block
+- **at-zell-am-see — Zell am See** [fr] technical — Could not parse locale block
+- **at-zell-am-see — Zell am See** [it] technical — Could not parse locale block
+- **at-zell-am-see — Zell am See** [nl] technical — Could not parse locale block
 - **at-zell-am-see — Zell am See** [*] photo-alt-missing
 - **at-zwettl — Zwettl** [cs] missing-language
 - **at-zwettl — Zwettl** [de] missing-language
@@ -1054,6 +1079,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **ch-ascona — Ascona** [it] missing-language
 - **ch-ascona — Ascona** [nl] missing-language
 - **ch-ascona — Ascona** [*] photo-alt-missing
+- **ch-basel — Basel** [cs] missing-language
+- **ch-basel — Basel** [de] missing-language
+- **ch-basel — Basel** [en] missing-language
+- **ch-basel — Basel** [es] missing-language
+- **ch-basel — Basel** [fr] missing-language
+- **ch-basel — Basel** [it] missing-language
+- **ch-basel — Basel** [nl] missing-language
 - **ch-basel — Basel** [cs] title-h1-mismatch — Basilej – město Rýna, humanismu a umění na trojmezí | Europe Explorer <> Město na Rýnu, kde se potkává Švýcarsko, Francie a Německo
 - **ch-basel — Basel** [cs] html-h1-title-mismatch
 - **ch-basel — Basel** [de] title-h1-mismatch — Basel – Stadt am Rhein, Humanismus und Kunst im Dreiländereck | Europe Explorer <> Eine Stadt am Rhein zwischen der Schweiz, Frankreich und Deutschland
@@ -1066,7 +1098,6 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **ch-basel — Basel** [fr] html-h1-title-mismatch
 - **ch-basel — Basel** [it] title-h1-mismatch — Basilea – città del Reno, umanesimo e arte al confine di tre paesi | Europe Explorer <> Una città sul Reno tra Svizzera, Francia e Germania
 - **ch-basel — Basel** [it] html-h1-title-mismatch
-- **ch-basel — Basel** [nl] technical — Could not parse locale block
 - **ch-basel — Basel** [*] photo-alt-missing
 - **ch-bellinzona — Bellinzona** [cs] missing-language
 - **ch-bellinzona — Bellinzona** [de] missing-language
@@ -1196,13 +1227,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **ch-lugano — Lugano** [it] missing-language
 - **ch-lugano — Lugano** [nl] missing-language
 - **ch-lugano — Lugano** [*] photo-alt-missing
-- **ch-luzern — Luzern** [cs] missing-language
-- **ch-luzern — Luzern** [de] missing-language
-- **ch-luzern — Luzern** [en] missing-language
-- **ch-luzern — Luzern** [es] missing-language
-- **ch-luzern — Luzern** [fr] missing-language
-- **ch-luzern — Luzern** [it] missing-language
-- **ch-luzern — Luzern** [nl] missing-language
+- **ch-luzern — Luzern** [cs] technical — Could not parse locale block
+- **ch-luzern — Luzern** [de] technical — Could not parse locale block
+- **ch-luzern — Luzern** [en] technical — Could not parse locale block
+- **ch-luzern — Luzern** [es] technical — Could not parse locale block
+- **ch-luzern — Luzern** [fr] technical — Could not parse locale block
+- **ch-luzern — Luzern** [it] technical — Could not parse locale block
+- **ch-luzern — Luzern** [nl] technical — Could not parse locale block
 - **ch-luzern — Luzern** [*] photo-alt-missing
 - **ch-martigny — Martigny** [cs] missing-language
 - **ch-martigny — Martigny** [de] missing-language
@@ -1268,13 +1299,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **ch-solothurn — Solothurn** [it] missing-language
 - **ch-solothurn — Solothurn** [nl] missing-language
 - **ch-solothurn — Solothurn** [*] photo-alt-missing
-- **ch-st-gallen — St. Gallen** [cs] missing-language
-- **ch-st-gallen — St. Gallen** [de] missing-language
-- **ch-st-gallen — St. Gallen** [en] missing-language
-- **ch-st-gallen — St. Gallen** [es] missing-language
-- **ch-st-gallen — St. Gallen** [fr] missing-language
-- **ch-st-gallen — St. Gallen** [it] missing-language
-- **ch-st-gallen — St. Gallen** [nl] missing-language
+- **ch-st-gallen — St. Gallen** [cs] technical — Could not parse locale block
+- **ch-st-gallen — St. Gallen** [de] technical — Could not parse locale block
+- **ch-st-gallen — St. Gallen** [en] technical — Could not parse locale block
+- **ch-st-gallen — St. Gallen** [es] technical — Could not parse locale block
+- **ch-st-gallen — St. Gallen** [fr] technical — Could not parse locale block
+- **ch-st-gallen — St. Gallen** [it] technical — Could not parse locale block
+- **ch-st-gallen — St. Gallen** [nl] technical — Could not parse locale block
 - **ch-st-gallen — St. Gallen** [*] photo-alt-missing
 - **ch-stans — Stans** [cs] missing-language
 - **ch-stans — Stans** [de] missing-language
@@ -1343,6 +1374,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-blansko — Blansko** [it] missing-language
 - **cz-blansko — Blansko** [nl] missing-language
 - **cz-blansko — Blansko** [*] photo-alt-missing
+- **cz-boskovice — Boskovice** [cs] missing-language
+- **cz-boskovice — Boskovice** [de] missing-language
+- **cz-boskovice — Boskovice** [en] missing-language
+- **cz-boskovice — Boskovice** [es] missing-language
+- **cz-boskovice — Boskovice** [fr] missing-language
+- **cz-boskovice — Boskovice** [it] missing-language
+- **cz-boskovice — Boskovice** [nl] missing-language
 - **cz-boskovice — Boskovice** [cs] title-h1-mismatch — Boskovice – židovské město, hrad a empírový zámek | Europe Explorer <> Město, kde se potkává židovské dědictví a šlechtická architektura
 - **cz-boskovice — Boskovice** [cs] html-h1-title-mismatch
 - **cz-boskovice — Boskovice** [de] title-h1-mismatch — Boskovice – jüdisches Viertel, Burg und Empire-Schloss | Europe Explorer <> Eine Stadt zwischen jüdischem Erbe und adeliger Architektur
@@ -1366,6 +1404,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-breclav — Břeclav** [it] missing-language
 - **cz-breclav — Břeclav** [nl] missing-language
 - **cz-breclav — Břeclav** [*] photo-alt-missing
+- **cz-brno — Brno** [cs] missing-language
+- **cz-brno — Brno** [de] missing-language
+- **cz-brno — Brno** [en] missing-language
+- **cz-brno — Brno** [es] missing-language
+- **cz-brno — Brno** [fr] missing-language
+- **cz-brno — Brno** [it] missing-language
+- **cz-brno — Brno** [nl] missing-language
 - **cz-brno — Brno** [cs] title-h1-mismatch — Brno – památky, historie a zajímavá místa | Europe Explorer <> Moravská metropole s příběhem, který změnil její dějiny
 - **cz-brno — Brno** [cs] html-h1-title-mismatch
 - **cz-brno — Brno** [de] title-h1-mismatch — Brünn – Sehenswürdigkeiten, Geschichte und Altstadt | Europe Explorer <> Mährische Metropole mit einer Geschichte voller Wendungen
@@ -1397,6 +1442,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-hodonin — Hodonín** [it] missing-language
 - **cz-hodonin — Hodonín** [nl] missing-language
 - **cz-hodonin — Hodonín** [*] photo-alt-missing
+- **cz-hustopece — Hustopeče** [cs] missing-language
+- **cz-hustopece — Hustopeče** [de] missing-language
+- **cz-hustopece — Hustopeče** [en] missing-language
+- **cz-hustopece — Hustopeče** [es] missing-language
+- **cz-hustopece — Hustopeče** [fr] missing-language
+- **cz-hustopece — Hustopeče** [it] missing-language
+- **cz-hustopece — Hustopeče** [nl] missing-language
 - **cz-hustopece — Hustopeče** [cs] title-h1-mismatch — Hustopeče – město vína, mandloní a jižní Moravy | Europe Explorer <> Město, kde se potkává víno, historie a rozkvetlé mandloně
 - **cz-hustopece — Hustopeče** [cs] html-h1-title-mismatch
 - **cz-hustopece — Hustopeče** [de] title-h1-mismatch — Hustopeče – Wein, Mandelhaine und Südmähren | Europe Explorer <> Eine Stadt zwischen Wein, Geschichte und Mandelblüte
@@ -1412,6 +1464,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-hustopece — Hustopeče** [nl] title-h1-mismatch — Hustopeče – wijngaarden, amandelboomgaarden en Zuid-Moravië | Europe Explorer <> Een stad waar wijn, geschiedenis en amandelbloesem samenkomen
 - **cz-hustopece — Hustopeče** [nl] html-h1-title-mismatch
 - **cz-hustopece — Hustopeče** [*] photo-alt-missing
+- **cz-ivancice — Ivančice** [cs] missing-language
+- **cz-ivancice — Ivančice** [de] missing-language
+- **cz-ivancice — Ivančice** [en] missing-language
+- **cz-ivancice — Ivančice** [es] missing-language
+- **cz-ivancice — Ivančice** [fr] missing-language
+- **cz-ivancice — Ivančice** [it] missing-language
+- **cz-ivancice — Ivančice** [nl] missing-language
 - **cz-ivancice — Ivančice** [cs] title-h1-mismatch — Ivančice – město Alfonse Muchy, Jana Blahoslava a chřestu | Europe Explorer <> Město, kde se potkává Muchovo umění s příběhem Bible kralické
 - **cz-ivancice — Ivančice** [cs] html-h1-title-mismatch
 - **cz-ivancice — Ivančice** [de] title-h1-mismatch — Ivančice – Heimat von Alfons Mucha und Zentrum der Brüderunität | Europe Explorer <> Eine Stadt zwischen Jugendstilkunst und der Geschichte der Kralitzer Bibel
@@ -1483,6 +1542,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-rosice — Rosice** [it] missing-language
 - **cz-rosice — Rosice** [nl] missing-language
 - **cz-rosice — Rosice** [*] photo-alt-missing
+- **cz-slapanice — Šlapanice** [cs] missing-language
+- **cz-slapanice — Šlapanice** [de] missing-language
+- **cz-slapanice — Šlapanice** [en] missing-language
+- **cz-slapanice — Šlapanice** [es] missing-language
+- **cz-slapanice — Šlapanice** [fr] missing-language
+- **cz-slapanice — Šlapanice** [it] missing-language
+- **cz-slapanice — Šlapanice** [nl] missing-language
 - **cz-slapanice — Šlapanice** [cs] missing-title
 - **cz-slapanice — Šlapanice** [cs] html-h1-title-mismatch
 - **cz-slapanice — Šlapanice** [de] missing-title
@@ -1498,6 +1564,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-slapanice — Šlapanice** [nl] missing-title
 - **cz-slapanice — Šlapanice** [nl] html-h1-title-mismatch
 - **cz-slapanice — Šlapanice** [*] photo-alt-missing
+- **cz-slavkov-u-brna — Slavkov u Brna** [cs] missing-language
+- **cz-slavkov-u-brna — Slavkov u Brna** [de] missing-language
+- **cz-slavkov-u-brna — Slavkov u Brna** [en] missing-language
+- **cz-slavkov-u-brna — Slavkov u Brna** [es] missing-language
+- **cz-slavkov-u-brna — Slavkov u Brna** [fr] missing-language
+- **cz-slavkov-u-brna — Slavkov u Brna** [it] missing-language
+- **cz-slavkov-u-brna — Slavkov u Brna** [nl] missing-language
 - **cz-slavkov-u-brna — Slavkov u Brna** [cs] title-h1-mismatch — Slavkov u Brna – barokní zámek, zámecký park a historické město | Europe Explorer <> Město, kde se barokní elegance potkává s moravskou historií
 - **cz-slavkov-u-brna — Slavkov u Brna** [cs] html-h1-title-mismatch
 - **cz-slavkov-u-brna — Slavkov u Brna** [de] title-h1-mismatch — Slavkov u Brna – Barockschloss, Schlosspark und historische Stadt | Europe Explorer <> Eine Stadt zwischen barocker Eleganz und mährischer Geschichte
@@ -1513,6 +1586,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-slavkov-u-brna — Slavkov u Brna** [nl] title-h1-mismatch — Slavkov u Brna – barok kasteel, historisch park en Moravische stad | Europe Explorer <> Een Moravische stad vol barokke elegantie en geschiedenis
 - **cz-slavkov-u-brna — Slavkov u Brna** [nl] html-h1-title-mismatch
 - **cz-slavkov-u-brna — Slavkov u Brna** [*] photo-alt-missing
+- **cz-spilberk — Špilberk** [cs] missing-language
+- **cz-spilberk — Špilberk** [de] missing-language
+- **cz-spilberk — Špilberk** [en] missing-language
+- **cz-spilberk — Špilberk** [es] missing-language
+- **cz-spilberk — Špilberk** [fr] missing-language
+- **cz-spilberk — Špilberk** [it] missing-language
+- **cz-spilberk — Špilberk** [nl] missing-language
 - **cz-spilberk — Špilberk** [cs] html-h1-title-mismatch
 - **cz-spilberk — Špilberk** [de] html-h1-title-mismatch
 - **cz-spilberk — Špilberk** [en] html-h1-title-mismatch
@@ -1537,6 +1617,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-veseli-nad-moravou — Veselí nad Moravou** [it] missing-language
 - **cz-veseli-nad-moravou — Veselí nad Moravou** [nl] missing-language
 - **cz-veseli-nad-moravou — Veselí nad Moravou** [*] photo-alt-missing
+- **cz-vyskov — Vyškov** [cs] missing-language
+- **cz-vyskov — Vyškov** [de] missing-language
+- **cz-vyskov — Vyškov** [en] missing-language
+- **cz-vyskov — Vyškov** [es] missing-language
+- **cz-vyskov — Vyškov** [fr] missing-language
+- **cz-vyskov — Vyškov** [it] missing-language
+- **cz-vyskov — Vyškov** [nl] missing-language
 - **cz-vyskov — Vyškov** [cs] title-h1-mismatch — Vyškov – historické biskupské město na Hané | Europe Explorer <> Biskupské město, kde se historie potkává s Hanou
 - **cz-vyskov — Vyškov** [cs] html-h1-title-mismatch
 - **cz-vyskov — Vyškov** [de] title-h1-mismatch — Vyškov – historische Bischofsstadt an der Haná | Europe Explorer <> Eine Bischofsstadt zwischen Geschichte und Haná
@@ -1552,6 +1639,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-vyskov — Vyškov** [nl] title-h1-mismatch — Vyškov – historische bisschopsstad in de regio Haná | Europe Explorer <> Een bisschopsstad tussen geschiedenis en de regio Haná
 - **cz-vyskov — Vyškov** [nl] html-h1-title-mismatch
 - **cz-vyskov — Vyškov** [*] photo-alt-missing
+- **cz-zidlochovice — Židlochovice** [cs] missing-language
+- **cz-zidlochovice — Židlochovice** [de] missing-language
+- **cz-zidlochovice — Židlochovice** [en] missing-language
+- **cz-zidlochovice — Židlochovice** [es] missing-language
+- **cz-zidlochovice — Židlochovice** [fr] missing-language
+- **cz-zidlochovice — Židlochovice** [it] missing-language
+- **cz-zidlochovice — Židlochovice** [nl] missing-language
 - **cz-zidlochovice — Židlochovice** [cs] title-h1-mismatch — Židlochovice – zámek, zámecký park a barokní dědictví | Europe Explorer <> Zámecké město na soutoku historie a moravské krajiny
 - **cz-zidlochovice — Židlochovice** [cs] html-h1-title-mismatch
 - **cz-zidlochovice — Židlochovice** [de] title-h1-mismatch — Židlochovice – Jagdschloss, Schlosspark und Barock | Europe Explorer <> Eine Schlossstadt zwischen Geschichte und südmährischer Landschaft
@@ -1594,6 +1688,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-blatna — Blatná** [it] missing-language
 - **cz-blatna — Blatná** [nl] missing-language
 - **cz-blatna — Blatná** [*] photo-alt-missing
+- **cz-ceske-budejovice — České Budějovice** [cs] missing-language
+- **cz-ceske-budejovice — České Budějovice** [de] missing-language
+- **cz-ceske-budejovice — České Budějovice** [en] missing-language
+- **cz-ceske-budejovice — České Budějovice** [es] missing-language
+- **cz-ceske-budejovice — České Budějovice** [fr] missing-language
+- **cz-ceske-budejovice — České Budějovice** [it] missing-language
+- **cz-ceske-budejovice — České Budějovice** [nl] missing-language
 - **cz-ceske-budejovice — České Budějovice** [cs] title-h1-mismatch — České Budějovice – královské město Černé věže a Samsonovy kašny | Europe Explorer <> Královské město, kde se potkává středověký plán s barokní elegancí
 - **cz-ceske-budejovice — České Budějovice** [cs] html-h1-title-mismatch
 - **cz-ceske-budejovice — České Budějovice** [de] title-h1-mismatch — Budweis – Königsstadt mit Schwarzem Turm und Samsonbrunnen | Europe Explorer <> Eine Königsstadt zwischen mittelalterlichem Stadtplan und barocker Eleganz
@@ -1609,6 +1710,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-ceske-budejovice — České Budějovice** [nl] title-h1-mismatch — České Budějovice – koningsstad met de Zwarte Toren en Samsonfontein | Europe Explorer <> Een koningsstad waar middeleeuwse stadsplanning en barokke elegantie samenkomen
 - **cz-ceske-budejovice — České Budějovice** [nl] html-h1-title-mismatch
 - **cz-ceske-budejovice — České Budějovice** [*] photo-alt-missing
+- **cz-cesky-krumlov — Český Krumlov** [cs] missing-language
+- **cz-cesky-krumlov — Český Krumlov** [de] missing-language
+- **cz-cesky-krumlov — Český Krumlov** [en] missing-language
+- **cz-cesky-krumlov — Český Krumlov** [es] missing-language
+- **cz-cesky-krumlov — Český Krumlov** [fr] missing-language
+- **cz-cesky-krumlov — Český Krumlov** [it] missing-language
+- **cz-cesky-krumlov — Český Krumlov** [nl] missing-language
 - **cz-cesky-krumlov — Český Krumlov** [cs] title-h1-mismatch — Český Krumlov – město Rožmberků v meandru Vltavy | Europe Explorer <> Město, kde se gotický hrad proměnil v renesanční a barokní rezidenci
 - **cz-cesky-krumlov — Český Krumlov** [cs] html-h1-title-mismatch
 - **cz-cesky-krumlov — Český Krumlov** [de] title-h1-mismatch — Český Krumlov – Stadt der Rosenberger in der Moldauschleife | Europe Explorer <> Wo aus einer gotischen Burg eine Renaissance- und Barockresidenz wurde
@@ -1632,6 +1740,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-dacice — Dačice** [it] missing-language
 - **cz-dacice — Dačice** [nl] missing-language
 - **cz-dacice — Dačice** [*] photo-alt-missing
+- **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [cs] missing-language
+- **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [de] missing-language
+- **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [en] missing-language
+- **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [es] missing-language
+- **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [fr] missing-language
+- **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [it] missing-language
+- **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [nl] missing-language
 - **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [cs] title-h1-mismatch — Zámek Hluboká nad Vltavou – příběh novogotické perly inspirované Windsorem | Europe Explorer <> Romantická novogotika nad Vltavou
 - **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [cs] html-h1-title-mismatch
 - **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [de] title-h1-mismatch — Schloss Hluboká – die neugotische Perle nach dem Vorbild von Windsor | Europe Explorer <> Romantische Neugotik über der Moldau
@@ -1647,6 +1762,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [nl] title-h1-mismatch — Kasteel Hluboká – het neogotische juweel geïnspireerd op Windsor | Europe Explorer <> Romantische neogotiek boven de Moldau
 - **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [nl] html-h1-title-mismatch
 - **cz-hluboka-nad-vltavou — Hluboká nad Vltavou** [*] photo-alt-missing
+- **cz-holasovice — Holašovice** [cs] missing-language
+- **cz-holasovice — Holašovice** [de] missing-language
+- **cz-holasovice — Holašovice** [en] missing-language
+- **cz-holasovice — Holašovice** [es] missing-language
+- **cz-holasovice — Holašovice** [fr] missing-language
+- **cz-holasovice — Holašovice** [it] missing-language
+- **cz-holasovice — Holašovice** [nl] missing-language
 - **cz-holasovice — Holašovice** [cs] title-h1-mismatch — Holašovice – selské baroko a vesnice UNESCO v jižních Čechách | Europe Explorer <> Vesnice, kde se baroko zabydlelo na selských štítech
 - **cz-holasovice — Holašovice** [cs] html-h1-title-mismatch
 - **cz-holasovice — Holašovice** [de] title-h1-mismatch — Holašovice – südböhmischer Bauernbarock und UNESCO-Dorf | Europe Explorer <> Wo der Barock auf den Giebeln der Bauernhöfe heimisch wurde
@@ -1662,6 +1784,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-holasovice — Holašovice** [nl] title-h1-mismatch — Holašovice – Zuid-Boheemse volksbarok en UNESCO-dorp | Europe Explorer <> Waar barok een plek kreeg op de geveltoppen van boerderijen
 - **cz-holasovice — Holašovice** [nl] html-h1-title-mismatch
 - **cz-holasovice — Holašovice** [*] photo-alt-missing
+- **cz-jindrichuv-hradec — Jindřichův Hradec** [cs] missing-language
+- **cz-jindrichuv-hradec — Jindřichův Hradec** [de] missing-language
+- **cz-jindrichuv-hradec — Jindřichův Hradec** [en] missing-language
+- **cz-jindrichuv-hradec — Jindřichův Hradec** [es] missing-language
+- **cz-jindrichuv-hradec — Jindřichův Hradec** [fr] missing-language
+- **cz-jindrichuv-hradec — Jindřichův Hradec** [it] missing-language
+- **cz-jindrichuv-hradec — Jindřichův Hradec** [nl] missing-language
 - **cz-jindrichuv-hradec — Jindřichův Hradec** [cs] title-h1-mismatch — Jindřichův Hradec – renesanční město nad rybníkem Vajgar | Europe Explorer <> Renesanční město, které se zrcadlí ve Vajgaru
 - **cz-jindrichuv-hradec — Jindřichův Hradec** [cs] html-h1-title-mismatch
 - **cz-jindrichuv-hradec — Jindřichův Hradec** [de] title-h1-mismatch — Jindřichův Hradec – Renaissance-Stadt am Vajgar-Teich | Europe Explorer <> Eine Renaissance-Stadt im Spiegel des Vajgar
@@ -1685,6 +1814,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-kaplice — Kaplice** [it] missing-language
 - **cz-kaplice — Kaplice** [nl] missing-language
 - **cz-kaplice — Kaplice** [*] photo-alt-missing
+- **cz-milevsko — Milevsko** [cs] missing-language
+- **cz-milevsko — Milevsko** [de] missing-language
+- **cz-milevsko — Milevsko** [en] missing-language
+- **cz-milevsko — Milevsko** [es] missing-language
+- **cz-milevsko — Milevsko** [fr] missing-language
+- **cz-milevsko — Milevsko** [it] missing-language
+- **cz-milevsko — Milevsko** [nl] missing-language
 - **cz-milevsko — Milevsko** [cs] title-h1-mismatch — Milevsko – románský klášter, Jarlochova kronika a slavné maškary | Europe Explorer <> Město, kde se středověké dějiny potkávají s živou tradicí
 - **cz-milevsko — Milevsko** [cs] html-h1-title-mismatch
 - **cz-milevsko — Milevsko** [de] title-h1-mismatch — Milevsko – romanisches Kloster, Jarlochs Chronik und Maskenumzug | Europe Explorer <> Eine Stadt zwischen mittelalterlicher Geschichte und lebendiger Tradition
@@ -1700,6 +1836,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-milevsko — Milevsko** [nl] title-h1-mismatch — Milevsko – romaans klooster, kroniek van Jarloch en carnaval | Europe Explorer <> Een stad waar middeleeuwse geschiedenis en levende traditie samenkomen
 - **cz-milevsko — Milevsko** [nl] html-h1-title-mismatch
 - **cz-milevsko — Milevsko** [*] photo-alt-missing
+- **cz-pisek — Písek** [cs] missing-language
+- **cz-pisek — Písek** [de] missing-language
+- **cz-pisek — Písek** [en] missing-language
+- **cz-pisek — Písek** [es] missing-language
+- **cz-pisek — Písek** [fr] missing-language
+- **cz-pisek — Písek** [it] missing-language
+- **cz-pisek — Písek** [nl] missing-language
 - **cz-pisek — Písek** [cs] title-h1-mismatch — Písek – královské město zlata, Otavy a prvního elektrického osvětlení | Europe Explorer <> Královské město na zlatonosné Otavě
 - **cz-pisek — Písek** [cs] html-h1-title-mismatch
 - **cz-pisek — Písek** [de] title-h1-mismatch — Písek – Königsstadt an der Otava, Gold und frühes elektrisches Licht | Europe Explorer <> Königsstadt am goldführenden Fluss Otava
@@ -1715,6 +1858,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-pisek — Písek** [nl] title-h1-mismatch — Písek – koningsstad van goud, de Otava en vroege elektrische straatverlichting | Europe Explorer <> Een koningsstad aan de goudhoudende Otava
 - **cz-pisek — Písek** [nl] html-h1-title-mismatch
 - **cz-pisek — Písek** [*] photo-alt-missing
+- **cz-prachatice — Prachatice** [cs] missing-language
+- **cz-prachatice — Prachatice** [de] missing-language
+- **cz-prachatice — Prachatice** [en] missing-language
+- **cz-prachatice — Prachatice** [es] missing-language
+- **cz-prachatice — Prachatice** [fr] missing-language
+- **cz-prachatice — Prachatice** [it] missing-language
+- **cz-prachatice — Prachatice** [nl] missing-language
 - **cz-prachatice — Prachatice** [cs] title-h1-mismatch — Prachatice – renesanční město na Zlaté stezce | Europe Explorer <> Renesanční perla na cestě přes Šumavu
 - **cz-prachatice — Prachatice** [cs] html-h1-title-mismatch
 - **cz-prachatice — Prachatice** [de] title-h1-mismatch — Prachatice – Renaissance-Stadt am Goldenen Steig | Europe Explorer <> Renaissancejuwel am Goldenen Steig
@@ -1746,6 +1896,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-sobeslav — Soběslav** [it] missing-language
 - **cz-sobeslav — Soběslav** [nl] missing-language
 - **cz-sobeslav — Soběslav** [*] photo-alt-missing
+- **cz-strakonice — Strakonice** [cs] missing-language
+- **cz-strakonice — Strakonice** [de] missing-language
+- **cz-strakonice — Strakonice** [en] missing-language
+- **cz-strakonice — Strakonice** [es] missing-language
+- **cz-strakonice — Strakonice** [fr] missing-language
+- **cz-strakonice — Strakonice** [it] missing-language
+- **cz-strakonice — Strakonice** [nl] missing-language
 - **cz-strakonice — Strakonice** [cs] title-h1-mismatch — Strakonice – hrad maltézských rytířů a město dudácké tradice | Europe Explorer <> Město, kde se potkává hrad, řeky a dudácká tradice
 - **cz-strakonice — Strakonice** [cs] html-h1-title-mismatch
 - **cz-strakonice — Strakonice** [de] title-h1-mismatch — Strakonice – die Burg des Malteserordens und die Tradition der Dudelsäcke | Europe Explorer <> Eine Stadt zwischen Burg, Flüssen und Dudelsacktradition
@@ -1761,6 +1918,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-strakonice — Strakonice** [nl] title-h1-mismatch — Strakonice – het kasteel van de Maltezer Orde en de doedelzaktraditie | Europe Explorer <> Een stad van kastelen, rivieren en doedelzakken
 - **cz-strakonice — Strakonice** [nl] html-h1-title-mismatch
 - **cz-strakonice — Strakonice** [*] photo-alt-missing
+- **cz-tabor — Tábor** [cs] missing-language
+- **cz-tabor — Tábor** [de] missing-language
+- **cz-tabor — Tábor** [en] missing-language
+- **cz-tabor — Tábor** [es] missing-language
+- **cz-tabor — Tábor** [fr] missing-language
+- **cz-tabor — Tábor** [it] missing-language
+- **cz-tabor — Tábor** [nl] missing-language
 - **cz-tabor — Tábor** [cs] title-h1-mismatch — Tábor – husitské město s příběhem, který formoval české dějiny | Europe Explorer <> Husitské město na skalním ostrohu nad Lužnicí
 - **cz-tabor — Tábor** [cs] html-h1-title-mismatch
 - **cz-tabor — Tábor** [de] title-h1-mismatch — Tábor – Hussitenstadt mit bewegter Geschichte | Europe Explorer <> Eine Hussitenstadt über dem Tal der Lužnice
@@ -1776,6 +1940,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-tabor — Tábor** [nl] title-h1-mismatch — Tábor – Hussietenstad boven het dal van de Lužnice | Europe Explorer <> Een Hussietenvesting boven het dal van de Lužnice
 - **cz-tabor — Tábor** [nl] html-h1-title-mismatch
 - **cz-tabor — Tábor** [*] photo-alt-missing
+- **cz-trebon — Třeboň** [cs] missing-language
+- **cz-trebon — Třeboň** [de] missing-language
+- **cz-trebon — Třeboň** [en] missing-language
+- **cz-trebon — Třeboň** [es] missing-language
+- **cz-trebon — Třeboň** [fr] missing-language
+- **cz-trebon — Třeboň** [it] missing-language
+- **cz-trebon — Třeboň** [nl] missing-language
 - **cz-trebon — Třeboň** [cs] title-h1-mismatch — Třeboň – renesanční město v krajině jihočeských rybníků | Europe Explorer <> Město, které po staletí utvářela voda
 - **cz-trebon — Třeboň** [cs] html-h1-title-mismatch
 - **cz-trebon — Třeboň** [de] title-h1-mismatch — Třeboň – Renaissance-Stadt in der südböhmischen Teichlandschaft | Europe Explorer <> Eine Stadt, die seit Jahrhunderten vom Wasser geprägt wird
@@ -1815,6 +1986,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-veseli-nad-luznici — Veselí nad Lužnicí** [it] missing-language
 - **cz-veseli-nad-luznici — Veselí nad Lužnicí** [nl] missing-language
 - **cz-veseli-nad-luznici — Veselí nad Lužnicí** [*] photo-alt-missing
+- **cz-vimperk — Vimperk** [cs] missing-language
+- **cz-vimperk — Vimperk** [de] missing-language
+- **cz-vimperk — Vimperk** [en] missing-language
+- **cz-vimperk — Vimperk** [es] missing-language
+- **cz-vimperk — Vimperk** [fr] missing-language
+- **cz-vimperk — Vimperk** [it] missing-language
+- **cz-vimperk — Vimperk** [nl] missing-language
 - **cz-vimperk — Vimperk** [cs] title-h1-mismatch — Vimperk – strážní hrad nad Zlatou stezkou a brána Šumavy | Europe Explorer <> Město pod hradem, kde se potkávala Šumava se Zlatou stezkou
 - **cz-vimperk — Vimperk** [cs] html-h1-title-mismatch
 - **cz-vimperk — Vimperk** [de] title-h1-mismatch — Winterberg – Schloss über dem Goldenen Steig und Tor zum Böhmerwald | Europe Explorer <> Eine Stadt unter der Burg am historischen Goldenen Steig
@@ -1945,6 +2123,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-krnov — Krnov** [it] missing-language
 - **cz-krnov — Krnov** [nl] missing-language
 - **cz-krnov — Krnov** [*] photo-alt-missing
+- **cz-novy-jicin — Nový Jičín** [cs] missing-language
+- **cz-novy-jicin — Nový Jičín** [de] missing-language
+- **cz-novy-jicin — Nový Jičín** [en] missing-language
+- **cz-novy-jicin — Nový Jičín** [es] missing-language
+- **cz-novy-jicin — Nový Jičín** [fr] missing-language
+- **cz-novy-jicin — Nový Jičín** [it] missing-language
+- **cz-novy-jicin — Nový Jičín** [nl] missing-language
 - **cz-novy-jicin — Nový Jičín** [cs] title-h1-mismatch — Nový Jičín – město klobouků a podloubí | Europe Explorer <> Město klobouků, kde podloubí obepíná celé náměstí
 - **cz-novy-jicin — Nový Jičín** [cs] html-h1-title-mismatch
 - **cz-novy-jicin — Nový Jičín** [de] title-h1-mismatch — Nový Jičín – die Stadt der Hüte und Arkaden | Europe Explorer <> Eine Stadt der Hüte mit Arkaden rund um den ganzen Platz
@@ -1984,6 +2169,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-orlova — Orlová** [it] missing-language
 - **cz-orlova — Orlová** [nl] missing-language
 - **cz-orlova — Orlová** [*] photo-alt-missing
+- **cz-ostrava — Ostrava** [cs] missing-language
+- **cz-ostrava — Ostrava** [de] missing-language
+- **cz-ostrava — Ostrava** [en] missing-language
+- **cz-ostrava — Ostrava** [es] missing-language
+- **cz-ostrava — Ostrava** [fr] missing-language
+- **cz-ostrava — Ostrava** [it] missing-language
+- **cz-ostrava — Ostrava** [nl] missing-language
 - **cz-ostrava — Ostrava** [cs] title-h1-mismatch — Ostrava – industriální dědictví, hornická historie a nové městské příběhy | Europe Explorer <> Město, které proměnilo průmyslovou minulost v novou energii
 - **cz-ostrava — Ostrava** [cs] html-h1-title-mismatch
 - **cz-ostrava — Ostrava** [de] title-h1-mismatch — Ostrava – Industriekultur, Bergbaugeschichte und neue Stadtgeschichten | Europe Explorer <> Eine Stadt, die ihr industrielles Erbe neu belebt
@@ -2034,6 +2226,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-bilina — Bílina** [it] missing-language
 - **cz-bilina — Bílina** [nl] missing-language
 - **cz-bilina — Bílina** [*] photo-alt-missing
+- **cz-ceska-lipa — Česká Lípa** [cs] missing-language
+- **cz-ceska-lipa — Česká Lípa** [de] missing-language
+- **cz-ceska-lipa — Česká Lípa** [en] missing-language
+- **cz-ceska-lipa — Česká Lípa** [es] missing-language
+- **cz-ceska-lipa — Česká Lípa** [fr] missing-language
+- **cz-ceska-lipa — Česká Lípa** [it] missing-language
+- **cz-ceska-lipa — Česká Lípa** [nl] missing-language
 - **cz-ceska-lipa — Česká Lípa** [cs] title-h1-mismatch — Česká Lípa – město hradu Lipý, Valdštejna a starých řemesel | Europe Explorer <> Město, kde se středověký hrad potkává s Valdštejnovým odkazem
 - **cz-ceska-lipa — Česká Lípa** [cs] html-h1-title-mismatch
 - **cz-ceska-lipa — Česká Lípa** [de] title-h1-mismatch — Česká Lípa – Burg Lipý, Wallenstein und die Geschichte des Handwerks | Europe Explorer <> Eine Stadt zwischen mittelalterlicher Burg und Wallensteins Erbe
@@ -2089,6 +2288,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-harrachov — Harrachov** [it] missing-language
 - **cz-harrachov — Harrachov** [nl] missing-language
 - **cz-harrachov — Harrachov** [*] photo-alt-missing
+- **cz-hrensko — Hřensko** [cs] missing-language
+- **cz-hrensko — Hřensko** [de] missing-language
+- **cz-hrensko — Hřensko** [en] missing-language
+- **cz-hrensko — Hřensko** [es] missing-language
+- **cz-hrensko — Hřensko** [fr] missing-language
+- **cz-hrensko — Hřensko** [it] missing-language
+- **cz-hrensko — Hřensko** [nl] missing-language
 - **cz-hrensko — Hřensko** [cs] title-h1-mismatch — Hřensko – obec na soutoku Labe a Kamenice, brána do Českého Švýcarska | Europe Explorer <> Tam, kde se Kamenice vlévá do Labe pod pískovcovými stěnami
 - **cz-hrensko — Hřensko** [cs] html-h1-title-mismatch
 - **cz-hrensko — Hřensko** [de] title-h1-mismatch — Hřensko – am Zusammenfluss von Elbe und Kamnitz, Tor zur Böhmischen Schweiz | Europe Explorer <> Wo die Kamnitz unter hohen Sandsteinwänden in die Elbe mündet
@@ -2136,6 +2342,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-klasterec-nad-ohri — Klášterec nad Ohří** [it] missing-language
 - **cz-klasterec-nad-ohri — Klášterec nad Ohří** [nl] missing-language
 - **cz-klasterec-nad-ohri — Klášterec nad Ohří** [*] photo-alt-missing
+- **cz-liberec — Liberec** [cs] missing-language
+- **cz-liberec — Liberec** [de] missing-language
+- **cz-liberec — Liberec** [en] missing-language
+- **cz-liberec — Liberec** [es] missing-language
+- **cz-liberec — Liberec** [fr] missing-language
+- **cz-liberec — Liberec** [it] missing-language
+- **cz-liberec — Liberec** [nl] missing-language
 - **cz-liberec — Liberec** [cs] title-h1-mismatch — Liberec – město pod Ještědem s novorenesanční radnicí | Europe Explorer <> Město, nad kterým bdí Ještěd a jeho odvážná silueta
 - **cz-liberec — Liberec** [cs] html-h1-title-mismatch
 - **cz-liberec — Liberec** [de] title-h1-mismatch — Liberec (Reichenberg) – Stadt am Jeschken mit prächtigem Rathaus | Europe Explorer <> Eine Stadt im Schatten des Jeschken und seiner kühnen Silhouette
@@ -2175,6 +2388,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-louny — Louny** [it] missing-language
 - **cz-louny — Louny** [nl] missing-language
 - **cz-louny — Louny** [*] photo-alt-missing
+- **cz-lovosice — Lovosice** [cs] missing-language
+- **cz-lovosice — Lovosice** [de] missing-language
+- **cz-lovosice — Lovosice** [en] missing-language
+- **cz-lovosice — Lovosice** [es] missing-language
+- **cz-lovosice — Lovosice** [fr] missing-language
+- **cz-lovosice — Lovosice** [it] missing-language
+- **cz-lovosice — Lovosice** [nl] missing-language
 - **cz-lovosice — Lovosice** [cs] title-h1-mismatch — Lovosice – město na Labi pod vrchem Lovoš | Europe Explorer <> Město mezi Labem, Lovošem a branou do Českého středohoří
 - **cz-lovosice — Lovosice** [cs] html-h1-title-mismatch
 - **cz-lovosice — Lovosice** [de] title-h1-mismatch — Lovosice – die Elbestadt am Fuß des Lovoš | Europe Explorer <> Zwischen Elbe, Lovoš und dem Tor zum Böhmischen Mittelgebirge
@@ -2206,6 +2426,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-novy-bor — Nový Bor** [it] missing-language
 - **cz-novy-bor — Nový Bor** [nl] missing-language
 - **cz-novy-bor — Nový Bor** [*] photo-alt-missing
+- **cz-podborany — Podbořany** [cs] missing-language
+- **cz-podborany — Podbořany** [de] missing-language
+- **cz-podborany — Podbořany** [en] missing-language
+- **cz-podborany — Podbořany** [es] missing-language
+- **cz-podborany — Podbořany** [fr] missing-language
+- **cz-podborany — Podbořany** [it] missing-language
+- **cz-podborany — Podbořany** [nl] missing-language
 - **cz-podborany — Podbořany** [cs] title-h1-mismatch — Podbořany – město obchodních cest, barokních památek a vrchu Rubín | Europe Explorer <> Město na staré cestě do Saska
 - **cz-podborany — Podbořany** [cs] html-h1-title-mismatch
 - **cz-podborany — Podbořany** [de] title-h1-mismatch — Podbořany (Podersam) – Handelsgeschichte, Barock und der Berg Rubín | Europe Explorer <> Eine Stadt an der alten Handelsstraße nach Sachsen
@@ -2237,6 +2464,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-rumburk — Rumburk** [it] missing-language
 - **cz-rumburk — Rumburk** [nl] missing-language
 - **cz-rumburk — Rumburk** [*] photo-alt-missing
+- **cz-semily — Semily** [cs] missing-language
+- **cz-semily — Semily** [de] missing-language
+- **cz-semily — Semily** [en] missing-language
+- **cz-semily — Semily** [es] missing-language
+- **cz-semily — Semily** [fr] missing-language
+- **cz-semily — Semily** [it] missing-language
+- **cz-semily — Semily** [nl] missing-language
 - **cz-semily — Semily** [cs] title-h1-mismatch — Semily – město na Jizeře, Jílovecké roubenky a kraj Riegra | Europe Explorer <> Město mezi hlubokým údolím Jizery a podhorskou krajinou
 - **cz-semily — Semily** [cs] html-h1-title-mismatch
 - **cz-semily — Semily** [de] title-h1-mismatch — Semily – die Stadt an der Iser, historische Blockhäuser und Riegers Heimat | Europe Explorer <> Eine Stadt zwischen dem tiefen Isertal und dem böhmischen Vorgebirge
@@ -2276,6 +2510,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-turnov — Turnov** [it] missing-language
 - **cz-turnov — Turnov** [nl] missing-language
 - **cz-turnov — Turnov** [*] photo-alt-missing
+- **cz-usti-nad-labem — Ústí nad Labem** [cs] missing-language
+- **cz-usti-nad-labem — Ústí nad Labem** [de] missing-language
+- **cz-usti-nad-labem — Ústí nad Labem** [en] missing-language
+- **cz-usti-nad-labem — Ústí nad Labem** [es] missing-language
+- **cz-usti-nad-labem — Ústí nad Labem** [fr] missing-language
+- **cz-usti-nad-labem — Ústí nad Labem** [it] missing-language
+- **cz-usti-nad-labem — Ústí nad Labem** [nl] missing-language
 - **cz-usti-nad-labem — Ústí nad Labem** [cs] title-h1-mismatch — Ústí nad Labem – hrad Střekov, Labské údolí a příběh průmyslového města | Europe Explorer <> Město, kde se Labe prodírá Českým středohořím
 - **cz-usti-nad-labem — Ústí nad Labem** [cs] html-h1-title-mismatch
 - **cz-usti-nad-labem — Ústí nad Labem** [de] title-h1-mismatch — Ústí nad Labem – Burg Střekov, Elbtal und die Geschichte einer Industriestadt | Europe Explorer <> Eine Stadt, in der sich die Elbe durch das Böhmische Mittelgebirge windet
@@ -2334,6 +2575,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-holesov — Holešov** [it] missing-language
 - **cz-holesov — Holešov** [nl] missing-language
 - **cz-holesov — Holešov** [*] photo-alt-missing
+- **cz-hranice — Hranice** [cs] missing-language
+- **cz-hranice — Hranice** [de] missing-language
+- **cz-hranice — Hranice** [en] missing-language
+- **cz-hranice — Hranice** [es] missing-language
+- **cz-hranice — Hranice** [fr] missing-language
+- **cz-hranice — Hranice** [it] missing-language
+- **cz-hranice — Hranice** [nl] missing-language
 - **cz-hranice — Hranice** [cs] title-h1-mismatch — Hranice – historické město v Moravské bráně | Europe Explorer <> Historické město na cestě Moravskou branou
 - **cz-hranice — Hranice** [cs] html-h1-title-mismatch
 - **cz-hranice — Hranice** [de] title-h1-mismatch — Hranice – historische Stadt an der Mährischen Pforte | Europe Explorer <> Eine historische Stadt an der Mährischen Pforte
@@ -2421,6 +2669,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-prerov — Přerov** [it] missing-language
 - **cz-prerov — Přerov** [nl] missing-language
 - **cz-prerov — Přerov** [*] photo-alt-missing
+- **cz-prostejov — Prostějov** [cs] missing-language
+- **cz-prostejov — Prostějov** [de] missing-language
+- **cz-prostejov — Prostějov** [en] missing-language
+- **cz-prostejov — Prostějov** [es] missing-language
+- **cz-prostejov — Prostějov** [fr] missing-language
+- **cz-prostejov — Prostějov** [it] missing-language
+- **cz-prostejov — Prostějov** [nl] missing-language
 - **cz-prostejov — Prostějov** [cs] title-h1-mismatch — Prostějov – hanácké město renesančních domů a radniční věže | Europe Explorer <> Hanácké město, kde se renesanční dědictví potkává s odvážnou radnicí
 - **cz-prostejov — Prostějov** [cs] html-h1-title-mismatch
 - **cz-prostejov — Prostějov** [de] title-h1-mismatch — Prostějov – Hanna-Stadt mit Renaissance-Erbe und markantem Rathausturm | Europe Explorer <> Eine Stadt in der Hanna-Ebene zwischen Renaissance und Moderne
@@ -2535,6 +2790,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### CZ/Středočeský kraj
 
+- **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [cs] missing-language
+- **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [de] missing-language
+- **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [en] missing-language
+- **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [es] missing-language
+- **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [fr] missing-language
+- **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [it] missing-language
+- **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [nl] missing-language
 - **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [cs] title-h1-mismatch — Brandýs nad Labem-Stará Boleslav – dva historické světy na Labi | Europe Explorer <> Dvě historická města, jedno souměstí na Labi
 - **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [cs] html-h1-title-mismatch
 - **cz-brandys-nad-labem-stara-boleslav — Brandýs nad Labem-Stará Boleslav** [de] title-h1-mismatch — Brandýs nad Labem-Stará Boleslav – zwei historische Städte an der Elbe | Europe Explorer <> Zwei historische Städte, eine Doppelstadt an der Elbe
@@ -2574,6 +2836,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-cernosice — Černošice** [it] missing-language
 - **cz-cernosice — Černošice** [nl] missing-language
 - **cz-cernosice — Černošice** [*] photo-alt-missing
+- **cz-cesky-brod — Český Brod** [cs] missing-language
+- **cz-cesky-brod — Český Brod** [de] missing-language
+- **cz-cesky-brod — Český Brod** [en] missing-language
+- **cz-cesky-brod — Český Brod** [es] missing-language
+- **cz-cesky-brod — Český Brod** [fr] missing-language
+- **cz-cesky-brod — Český Brod** [it] missing-language
+- **cz-cesky-brod — Český Brod** [nl] missing-language
 - **cz-cesky-brod — Český Brod** [cs] title-h1-mismatch — Český Brod – gotické město, kostel sv. Gotharda a středověké podzemí | Europe Explorer <> Starobylý Brod na cestě mezi Prahou a východem
 - **cz-cesky-brod — Český Brod** [cs] html-h1-title-mismatch
 - **cz-cesky-brod — Český Brod** [de] title-h1-mismatch — Böhmisch Brod – gotische Stadt, St.-Gotthard-Kirche und mittelalterliches Erbe | Europe Explorer <> Eine alte Stadt an der Handelsstraße östlich von Prag
@@ -2597,6 +2866,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-dobris — Dobříš** [it] missing-language
 - **cz-dobris — Dobříš** [nl] missing-language
 - **cz-dobris — Dobříš** [*] photo-alt-missing
+- **cz-horovice — Hořovice** [cs] missing-language
+- **cz-horovice — Hořovice** [de] missing-language
+- **cz-horovice — Hořovice** [en] missing-language
+- **cz-horovice — Hořovice** [es] missing-language
+- **cz-horovice — Hořovice** [fr] missing-language
+- **cz-horovice — Hořovice** [it] missing-language
+- **cz-horovice — Hořovice** [nl] missing-language
 - **cz-horovice — Hořovice** [cs] title-h1-mismatch — Hořovice – město dvou zámků na prahu Brd | Europe Explorer <> Město dvou zámků na prahu Brd
 - **cz-horovice — Hořovice** [cs] html-h1-title-mismatch
 - **cz-horovice — Hořovice** [de] title-h1-mismatch — Hořovice – die Stadt der zwei Schlösser am Rand des Brdy-Gebirges | Europe Explorer <> Zwei Schlösser vor der Kulisse des Brdy-Gebirges
@@ -2636,6 +2912,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-kralupy-nad-vltavou — Kralupy nad Vltavou** [it] missing-language
 - **cz-kralupy-nad-vltavou — Kralupy nad Vltavou** [nl] missing-language
 - **cz-kralupy-nad-vltavou — Kralupy nad Vltavou** [*] photo-alt-missing
+- **cz-kutna-hora — Kutná Hora** [cs] missing-language
+- **cz-kutna-hora — Kutná Hora** [de] missing-language
+- **cz-kutna-hora — Kutná Hora** [en] missing-language
+- **cz-kutna-hora — Kutná Hora** [es] missing-language
+- **cz-kutna-hora — Kutná Hora** [fr] missing-language
+- **cz-kutna-hora — Kutná Hora** [it] missing-language
+- **cz-kutna-hora — Kutná Hora** [nl] missing-language
 - **cz-kutna-hora — Kutná Hora** [cs] title-h1-mismatch — Kutná Hora – stříbrné královské město a památka UNESCO | Europe Explorer <> Královské město, jehož bohatství vyrostlo ze stříbra
 - **cz-kutna-hora — Kutná Hora** [cs] html-h1-title-mismatch
 - **cz-kutna-hora — Kutná Hora** [de] title-h1-mismatch — Kutná Hora – die Silberstadt und UNESCO-Welterbe | Europe Explorer <> Eine Königsstadt, deren Reichtum aus Silber entstand
@@ -2683,6 +2966,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-mnichovo-hradiste — Mnichovo Hradiště** [it] missing-language
 - **cz-mnichovo-hradiste — Mnichovo Hradiště** [nl] missing-language
 - **cz-mnichovo-hradiste — Mnichovo Hradiště** [*] photo-alt-missing
+- **cz-neratovice — Neratovice** [cs] missing-language
+- **cz-neratovice — Neratovice** [de] missing-language
+- **cz-neratovice — Neratovice** [en] missing-language
+- **cz-neratovice — Neratovice** [es] missing-language
+- **cz-neratovice — Neratovice** [fr] missing-language
+- **cz-neratovice — Neratovice** [it] missing-language
+- **cz-neratovice — Neratovice** [nl] missing-language
 - **cz-neratovice — Neratovice** [cs] title-h1-mismatch — Neratovice – město na Labi s příběhem Lobkovic a Františka Palackého | Europe Explorer <> Město na Labi, kde se potkává průmysl s historií
 - **cz-neratovice — Neratovice** [cs] html-h1-title-mismatch
 - **cz-neratovice — Neratovice** [de] title-h1-mismatch — Neratovice – Elbestadt mit Schloss Lobkovice und der Geschichte von František Palacký | Europe Explorer <> Eine Stadt an der Elbe zwischen Industrie und Geschichte
@@ -2746,6 +3036,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-slany — Slaný** [it] missing-language
 - **cz-slany — Slaný** [nl] missing-language
 - **cz-slany — Slaný** [*] photo-alt-missing
+- **cz-vlasim — Vlašim** [cs] missing-language
+- **cz-vlasim — Vlašim** [de] missing-language
+- **cz-vlasim — Vlašim** [en] missing-language
+- **cz-vlasim — Vlašim** [es] missing-language
+- **cz-vlasim — Vlašim** [fr] missing-language
+- **cz-vlasim — Vlašim** [it] missing-language
+- **cz-vlasim — Vlašim** [nl] missing-language
 - **cz-vlasim — Vlašim** [cs] title-h1-mismatch — Vlašim – romantický zámek, zámecký park a srdce Podblanicka | Europe Explorer <> Město, kde se historie otevírá do romantického parku
 - **cz-vlasim — Vlašim** [cs] html-h1-title-mismatch
 - **cz-vlasim — Vlašim** [de] title-h1-mismatch — Vlašim – Schloss, romantischer Park und das Herz der Region Podblanicko | Europe Explorer <> Eine Stadt, in der Geschichte in eine romantische Parklandschaft führt
@@ -2852,6 +3149,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-pelhrimov — Pelhřimov** [it] missing-language
 - **cz-pelhrimov — Pelhřimov** [nl] missing-language
 - **cz-pelhrimov — Pelhřimov** [*] photo-alt-missing
+- **cz-svetla-nad-sazavou — Světlá nad Sázavou** [cs] missing-language
+- **cz-svetla-nad-sazavou — Světlá nad Sázavou** [de] missing-language
+- **cz-svetla-nad-sazavou — Světlá nad Sázavou** [en] missing-language
+- **cz-svetla-nad-sazavou — Světlá nad Sázavou** [es] missing-language
+- **cz-svetla-nad-sazavou — Světlá nad Sázavou** [fr] missing-language
+- **cz-svetla-nad-sazavou — Světlá nad Sázavou** [it] missing-language
+- **cz-svetla-nad-sazavou — Světlá nad Sázavou** [nl] missing-language
 - **cz-svetla-nad-sazavou — Světlá nad Sázavou** [cs] title-h1-mismatch — Světlá nad Sázavou – zámek, sklářství a město kamene | Europe Explorer <> Město, kde se příběh šlechtického sídla potkává se sklem a kamenem
 - **cz-svetla-nad-sazavou — Světlá nad Sázavou** [cs] html-h1-title-mismatch
 - **cz-svetla-nad-sazavou — Světlá nad Sázavou** [de] title-h1-mismatch — Světlá nad Sázavou – Schloss, Glas und Stein an der Sázava | Europe Explorer <> Eine Stadt zwischen Adelssitz, Glaskunst und Steinhandwerk
@@ -2875,6 +3179,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-telc — Telč** [it] missing-language
 - **cz-telc — Telč** [nl] missing-language
 - **cz-telc — Telč** [*] photo-alt-missing
+- **cz-trebic — Třebíč** [cs] missing-language
+- **cz-trebic — Třebíč** [de] missing-language
+- **cz-trebic — Třebíč** [en] missing-language
+- **cz-trebic — Třebíč** [es] missing-language
+- **cz-trebic — Třebíč** [fr] missing-language
+- **cz-trebic — Třebíč** [it] missing-language
+- **cz-trebic — Třebíč** [nl] missing-language
 - **cz-trebic — Třebíč** [cs] title-h1-mismatch — Třebíč – UNESCO, židovská čtvrť a bazilika sv. Prokopa | Europe Explorer <> Město, kde se dvě historické kultury otiskly do jedné krajiny
 - **cz-trebic — Třebíč** [cs] html-h1-title-mismatch
 - **cz-trebic — Třebíč** [de] title-h1-mismatch — Třebíč – UNESCO, jüdisches Viertel und St.-Prokop-Basilika | Europe Explorer <> Eine Stadt, in der zwei Kulturen ihre Spuren hinterließen
@@ -2917,6 +3228,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### CZ/Východní Čechy
 
+- **cz-ceska-trebova — Česká Třebová** [cs] missing-language
+- **cz-ceska-trebova — Česká Třebová** [de] missing-language
+- **cz-ceska-trebova — Česká Třebová** [en] missing-language
+- **cz-ceska-trebova — Česká Třebová** [es] missing-language
+- **cz-ceska-trebova — Česká Třebová** [fr] missing-language
+- **cz-ceska-trebova — Česká Třebová** [it] missing-language
+- **cz-ceska-trebova — Česká Třebová** [nl] missing-language
 - **cz-ceska-trebova — Česká Třebová** [cs] title-h1-mismatch — Česká Třebová – románská rotunda a město železničních příběhů | Europe Explorer <> Město, kde se středověká památka potkává s železniční historií
 - **cz-ceska-trebova — Česká Třebová** [cs] html-h1-title-mismatch
 - **cz-ceska-trebova — Česká Třebová** [de] title-h1-mismatch — Česká Třebová – romanische Rotunde und Eisenbahngeschichte | Europe Explorer <> Wo ein mittelalterliches Denkmal auf die Eisenbahngeschichte trifft
@@ -2972,6 +3290,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-holice — Holice** [it] missing-language
 - **cz-holice — Holice** [nl] missing-language
 - **cz-holice — Holice** [*] photo-alt-missing
+- **cz-hradec-kralove — Hradec Králové** [cs] missing-language
+- **cz-hradec-kralove — Hradec Králové** [de] missing-language
+- **cz-hradec-kralove — Hradec Králové** [en] missing-language
+- **cz-hradec-kralove — Hradec Králové** [es] missing-language
+- **cz-hradec-kralove — Hradec Králové** [fr] missing-language
+- **cz-hradec-kralove — Hradec Králové** [it] missing-language
+- **cz-hradec-kralove — Hradec Králové** [nl] missing-language
 - **cz-hradec-kralove — Hradec Králové** [cs] title-h1-mismatch — Hradec Králové – Salon republiky na soutoku Labe a Orlice | Europe Explorer <> Město královen, bílé věže a odvážné moderní architektury
 - **cz-hradec-kralove — Hradec Králové** [cs] html-h1-title-mismatch
 - **cz-hradec-kralove — Hradec Králové** [de] title-h1-mismatch — Hradec Králové – Königgrätz, die Stadt der Königinnen und des modernen Städtebaus | Europe Explorer <> Königinnenstadt zwischen gotischen Türmen und moderner Architektur
@@ -2995,6 +3320,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-jaromer — Jaroměř** [it] missing-language
 - **cz-jaromer — Jaroměř** [nl] missing-language
 - **cz-jaromer — Jaroměř** [*] photo-alt-missing
+- **cz-jicin — Jičín** [cs] missing-language
+- **cz-jicin — Jičín** [de] missing-language
+- **cz-jicin — Jičín** [en] missing-language
+- **cz-jicin — Jičín** [es] missing-language
+- **cz-jicin — Jičín** [fr] missing-language
+- **cz-jicin — Jičín** [it] missing-language
+- **cz-jicin — Jičín** [nl] missing-language
 - **cz-jicin — Jičín** [cs] title-h1-mismatch — Jičín – Valdická brána, Valdštejnovo náměstí a město Albrechta z Valdštejna | Europe Explorer <> Město, které mělo být srdcem Valdštejnova vévodství
 - **cz-jicin — Jičín** [cs] html-h1-title-mismatch
 - **cz-jicin — Jičín** [de] title-h1-mismatch — Jičín – Valditzer Tor, Wallensteinplatz und die Stadt Wallensteins | Europe Explorer <> Eine Stadt, die das Herz von Wallensteins Herzogtum werden sollte
@@ -3018,6 +3350,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-kostelec-nad-orlici — Kostelec nad Orlicí** [it] missing-language
 - **cz-kostelec-nad-orlici — Kostelec nad Orlicí** [nl] missing-language
 - **cz-kostelec-nad-orlici — Kostelec nad Orlicí** [*] photo-alt-missing
+- **cz-kraliky — Králíky** [cs] missing-language
+- **cz-kraliky — Králíky** [de] missing-language
+- **cz-kraliky — Králíky** [en] missing-language
+- **cz-kraliky — Králíky** [es] missing-language
+- **cz-kraliky — Králíky** [fr] missing-language
+- **cz-kraliky — Králíky** [it] missing-language
+- **cz-kraliky — Králíky** [nl] missing-language
 - **cz-kraliky — Králíky** [cs] title-h1-mismatch — Králíky – město pod Horou Matky Boží a branou do Králicka | Europe Explorer <> Pohraniční město pod barokní poutní horou
 - **cz-kraliky — Králíky** [cs] html-h1-title-mismatch
 - **cz-kraliky — Králíky** [de] title-h1-mismatch — Grulich (Králíky) – Wallfahrtsberg und Geschichte des Adlergebirges | Europe Explorer <> Eine Grenzstadt unter einem barocken Wallfahrtsberg
@@ -3041,6 +3380,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-litomysl — Litomyšl** [it] missing-language
 - **cz-litomysl — Litomyšl** [nl] missing-language
 - **cz-litomysl — Litomyšl** [*] photo-alt-missing
+- **cz-nachod — Náchod** [cs] missing-language
+- **cz-nachod — Náchod** [de] missing-language
+- **cz-nachod — Náchod** [en] missing-language
+- **cz-nachod — Náchod** [es] missing-language
+- **cz-nachod — Náchod** [fr] missing-language
+- **cz-nachod — Náchod** [it] missing-language
+- **cz-nachod — Náchod** [nl] missing-language
 - **cz-nachod — Náchod** [cs] title-h1-mismatch — Náchod – zámek nad městem, česko-polská hranice a příběh Josefa Škvoreckého | Europe Explorer <> Město na hranici, nad kterým bdí renesanční zámek
 - **cz-nachod — Náchod** [cs] html-h1-title-mismatch
 - **cz-nachod — Náchod** [de] title-h1-mismatch — Nachod – Schloss über der Altstadt, Grenze zu Polen und die Geschichte Josef Škvoreckýs | Europe Explorer <> Eine Grenzstadt unter dem Blick eines Renaissance-Schlosses
@@ -3147,6 +3493,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-cheb — Cheb** [it] missing-language
 - **cz-cheb — Cheb** [nl] missing-language
 - **cz-cheb — Cheb** [*] photo-alt-missing
+- **cz-domazlice — Domažlice** [cs] missing-language
+- **cz-domazlice — Domažlice** [de] missing-language
+- **cz-domazlice — Domažlice** [en] missing-language
+- **cz-domazlice — Domažlice** [es] missing-language
+- **cz-domazlice — Domažlice** [fr] missing-language
+- **cz-domazlice — Domažlice** [it] missing-language
+- **cz-domazlice — Domažlice** [nl] missing-language
 - **cz-domazlice — Domažlice** [cs] title-h1-mismatch — Domažlice – šikmá věž, Chodsko a příběh českého pohraničí | Europe Explorer <> Město, kde se středověká hranice proměnila v živou kulturu
 - **cz-domazlice — Domažlice** [cs] html-h1-title-mismatch
 - **cz-domazlice — Domažlice** [de] title-h1-mismatch — Taus (Domažlice) – schiefer Turm und lebendige Kultur des Chodenlandes | Europe Explorer <> Eine Stadt, in der mittelalterlicher Grenzschutz zur lebendigen Kultur wurde
@@ -3178,6 +3531,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-horsovsky-tyn — Horšovský Týn** [it] missing-language
 - **cz-horsovsky-tyn — Horšovský Týn** [nl] missing-language
 - **cz-horsovsky-tyn — Horšovský Týn** [*] photo-alt-missing
+- **cz-karlovy-vary — Karlovy Vary** [cs] missing-language
+- **cz-karlovy-vary — Karlovy Vary** [de] missing-language
+- **cz-karlovy-vary — Karlovy Vary** [en] missing-language
+- **cz-karlovy-vary — Karlovy Vary** [es] missing-language
+- **cz-karlovy-vary — Karlovy Vary** [fr] missing-language
+- **cz-karlovy-vary — Karlovy Vary** [it] missing-language
+- **cz-karlovy-vary — Karlovy Vary** [nl] missing-language
 - **cz-karlovy-vary — Karlovy Vary** [cs] title-h1-mismatch — Karlovy Vary – lázeňské město, kolonády a minerální prameny | Europe Explorer <> Město, kde se architektura potkává s léčivými prameny
 - **cz-karlovy-vary — Karlovy Vary** [cs] html-h1-title-mismatch
 - **cz-karlovy-vary — Karlovy Vary** [de] title-h1-mismatch — Karlsbad – Kurstadt, Kolonnaden und Mineralquellen | Europe Explorer <> Wo Architektur auf heilende Quellen trifft
@@ -3225,6 +3585,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-kraslice — Kraslice** [it] missing-language
 - **cz-kraslice — Kraslice** [nl] missing-language
 - **cz-kraslice — Kraslice** [*] photo-alt-missing
+- **cz-marianske-lazne — Mariánské Lázně** [cs] missing-language
+- **cz-marianske-lazne — Mariánské Lázně** [de] missing-language
+- **cz-marianske-lazne — Mariánské Lázně** [en] missing-language
+- **cz-marianske-lazne — Mariánské Lázně** [es] missing-language
+- **cz-marianske-lazne — Mariánské Lázně** [fr] missing-language
+- **cz-marianske-lazne — Mariánské Lázně** [it] missing-language
+- **cz-marianske-lazne — Mariánské Lázně** [nl] missing-language
 - **cz-marianske-lazne — Mariánské Lázně** [cs] title-h1-mismatch — Mariánské Lázně – město pramenů, parků a velkolepých kolonád | Europe Explorer <> Město, které vyrostlo z mokřadů v lázeňskou perlu
 - **cz-marianske-lazne — Mariánské Lázně** [cs] html-h1-title-mismatch
 - **cz-marianske-lazne — Mariánské Lázně** [de] title-h1-mismatch — Marienbad – Quellen, Parkanlagen und prachtvolle Kolonnaden | Europe Explorer <> Wie aus einem sumpfigen Tal ein eleganter Kurort wurde
@@ -3248,6 +3615,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-ostrov — Ostrov** [it] missing-language
 - **cz-ostrov — Ostrov** [nl] missing-language
 - **cz-ostrov — Ostrov** [*] photo-alt-missing
+- **cz-plasy — Plasy** [cs] missing-language
+- **cz-plasy — Plasy** [de] missing-language
+- **cz-plasy — Plasy** [en] missing-language
+- **cz-plasy — Plasy** [es] missing-language
+- **cz-plasy — Plasy** [fr] missing-language
+- **cz-plasy — Plasy** [it] missing-language
+- **cz-plasy — Plasy** [nl] missing-language
 - **cz-plasy — Plasy** [cs] title-h1-mismatch — Plasy – cisterciácký klášter postavený na vodě | Europe Explorer <> Klášter, který musí zůstat ve vodě
 - **cz-plasy — Plasy** [cs] html-h1-title-mismatch
 - **cz-plasy — Plasy** [de] title-h1-mismatch — Plasy – das auf Eichenpfählen im Wasser errichtete Zisterzienserkloster | Europe Explorer <> Ein Kloster, das im Wasser stehen muss
@@ -3263,6 +3637,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-plasy — Plasy** [nl] title-h1-mismatch — Plasy – het cisterciënzerklooster op eiken palen onder water | Europe Explorer <> Het klooster dat in het water moet blijven staan
 - **cz-plasy — Plasy** [nl] html-h1-title-mismatch
 - **cz-plasy — Plasy** [*] photo-alt-missing
+- **cz-plzen — Plzeň** [cs] missing-language
+- **cz-plzen — Plzeň** [de] missing-language
+- **cz-plzen — Plzeň** [en] missing-language
+- **cz-plzen — Plzeň** [es] missing-language
+- **cz-plzen — Plzeň** [fr] missing-language
+- **cz-plzen — Plzeň** [it] missing-language
+- **cz-plzen — Plzeň** [nl] missing-language
 - **cz-plzen — Plzeň** [cs] html-h1-title-mismatch
 - **cz-plzen — Plzeň** [de] title-h1-mismatch — Pilsen – historische Altstadt und Heimat des Pilsner Biers | Europe Explorer <> Eine Stadt an vier Flüssen mit weltweiter Geschichte
 - **cz-plzen — Plzeň** [de] html-h1-title-mismatch
@@ -3276,6 +3657,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-plzen — Plzeň** [nl] title-h1-mismatch — Plzeň (Pilsen) – historische stad in West-Bohemen en bakermat van pils | Europe Explorer <> Plzeň – koningsstad aan vier rivieren en bakermat van pils
 - **cz-plzen — Plzeň** [nl] html-h1-title-mismatch
 - **cz-plzen — Plzeň** [*] photo-alt-missing
+- **cz-prestice — Přeštice** [cs] missing-language
+- **cz-prestice — Přeštice** [de] missing-language
+- **cz-prestice — Přeštice** [en] missing-language
+- **cz-prestice — Přeštice** [es] missing-language
+- **cz-prestice — Přeštice** [fr] missing-language
+- **cz-prestice — Přeštice** [it] missing-language
+- **cz-prestice — Přeštice** [nl] missing-language
 - **cz-prestice — Přeštice** [cs] title-h1-mismatch — Přeštice – monumentální barokní chrám Nanebevzetí Panny Marie | Europe Explorer <> Město, nad kterým se zvedá monumentální barokní chrám
 - **cz-prestice — Přeštice** [cs] html-h1-title-mismatch
 - **cz-prestice — Přeštice** [de] title-h1-mismatch — Přeštice – monumentale Barockkirche Mariä Himmelfahrt | Europe Explorer <> Eine Stadt im Schatten einer monumentalen Barockkirche
@@ -3291,6 +3679,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-prestice — Přeštice** [nl] title-h1-mismatch — Přeštice – de monumentale barokke Maria-Hemelvaartkerk | Europe Explorer <> Een stad met een monumentale barokkerk aan de horizon
 - **cz-prestice — Přeštice** [nl] html-h1-title-mismatch
 - **cz-prestice — Přeštice** [*] photo-alt-missing
+- **cz-rokycany — Rokycany** [cs] missing-language
+- **cz-rokycany — Rokycany** [de] missing-language
+- **cz-rokycany — Rokycany** [en] missing-language
+- **cz-rokycany — Rokycany** [es] missing-language
+- **cz-rokycany — Rokycany** [fr] missing-language
+- **cz-rokycany — Rokycany** [it] missing-language
+- **cz-rokycany — Rokycany** [nl] missing-language
 - **cz-rokycany — Rokycany** [cs] title-h1-mismatch — Rokycany – královské město s Muchovým obrazem a gotickým srdcem | Europe Explorer <> Královské město, kde se historie ukrývá i v radniční síni
 - **cz-rokycany — Rokycany** [cs] html-h1-title-mismatch
 - **cz-rokycany — Rokycany** [de] title-h1-mismatch — Rokycany – Königsstadt mit einem Mucha-Gemälde und historischem Stadtkern | Europe Explorer <> Eine Königsstadt mit einem Kunstschatz im Rathaus
@@ -3306,6 +3701,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-rokycany — Rokycany** [nl] title-h1-mismatch — Rokycany – koningsstad met een meesterwerk van Mucha en een middeleeuws hart | Europe Explorer <> Een koningsstad met een kunstschat in het stadhuis
 - **cz-rokycany — Rokycany** [nl] html-h1-title-mismatch
 - **cz-rokycany — Rokycany** [*] photo-alt-missing
+- **cz-sokolov — Sokolov** [cs] missing-language
+- **cz-sokolov — Sokolov** [de] missing-language
+- **cz-sokolov — Sokolov** [en] missing-language
+- **cz-sokolov — Sokolov** [es] missing-language
+- **cz-sokolov — Sokolov** [fr] missing-language
+- **cz-sokolov — Sokolov** [it] missing-language
+- **cz-sokolov — Sokolov** [nl] missing-language
 - **cz-sokolov — Sokolov** [cs] title-h1-mismatch — Sokolov – zámek, hornická historie a příběh sokolníka | Europe Explorer <> Město, kde se potkává šlechtická minulost s příběhem uhlí
 - **cz-sokolov — Sokolov** [cs] html-h1-title-mismatch
 - **cz-sokolov — Sokolov** [de] title-h1-mismatch — Sokolov – Schloss, Bergbaugeschichte und die Legende des Falkners | Europe Explorer <> Eine Stadt zwischen adeliger Vergangenheit und Kohlegeschichte
@@ -3329,6 +3731,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-stribro — Stříbro** [it] missing-language
 - **cz-stribro — Stříbro** [nl] missing-language
 - **cz-stribro — Stříbro** [*] photo-alt-missing
+- **cz-susice — Sušice** [cs] missing-language
+- **cz-susice — Sušice** [de] missing-language
+- **cz-susice — Sušice** [en] missing-language
+- **cz-susice — Sušice** [es] missing-language
+- **cz-susice — Sušice** [fr] missing-language
+- **cz-susice — Sušice** [it] missing-language
+- **cz-susice — Sušice** [nl] missing-language
 - **cz-susice — Sušice** [cs] title-h1-mismatch — Sušice – brána Šumavy, Andělíček a město sirek | Europe Explorer <> Brána Šumavy nad zlatonosnou Otavou
 - **cz-susice — Sušice** [cs] html-h1-title-mismatch
 - **cz-susice — Sušice** [de] title-h1-mismatch — Sušice – Tor zum Böhmerwald, Schutzengelkapelle und Streichholzgeschichte | Europe Explorer <> Das Tor zum Böhmerwald über dem goldführenden Fluss Otava
@@ -3344,6 +3753,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-susice — Sušice** [nl] title-h1-mismatch — Sušice – poort naar het Šumava-gebergte, de Beschermengelkapel en lucifererfgoed | Europe Explorer <> De poort naar Šumava boven de goudhoudende Otava
 - **cz-susice — Sušice** [nl] html-h1-title-mismatch
 - **cz-susice — Sušice** [*] photo-alt-missing
+- **cz-tachov — Tachov** [cs] missing-language
+- **cz-tachov — Tachov** [de] missing-language
+- **cz-tachov — Tachov** [en] missing-language
+- **cz-tachov — Tachov** [es] missing-language
+- **cz-tachov — Tachov** [fr] missing-language
+- **cz-tachov — Tachov** [it] missing-language
+- **cz-tachov — Tachov** [nl] missing-language
 - **cz-tachov — Tachov** [cs] title-h1-mismatch — Tachov – královské město s gotickými hradbami a jízdárnou Světce | Europe Explorer <> Královské město, které si uchovalo středověké hradby
 - **cz-tachov — Tachov** [cs] html-h1-title-mismatch
 - **cz-tachov — Tachov** [de] title-h1-mismatch — Tachov – Königsstadt mit mittelalterlicher Stadtmauer und Reithalle Světce | Europe Explorer <> Eine Königsstadt mit erhaltenen mittelalterlichen Mauern
@@ -3359,6 +3775,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-tachov — Tachov** [nl] title-h1-mismatch — Tachov – koningsstad met middeleeuwse stadsmuren en de manege van Světce | Europe Explorer <> Een koningsstad die haar middeleeuwse muren behield
 - **cz-tachov — Tachov** [nl] html-h1-title-mismatch
 - **cz-tachov — Tachov** [*] photo-alt-missing
+- **cz-zelezna-ruda — Železná Ruda** [cs] missing-language
+- **cz-zelezna-ruda — Železná Ruda** [de] missing-language
+- **cz-zelezna-ruda — Železná Ruda** [en] missing-language
+- **cz-zelezna-ruda — Železná Ruda** [es] missing-language
+- **cz-zelezna-ruda — Železná Ruda** [fr] missing-language
+- **cz-zelezna-ruda — Železná Ruda** [it] missing-language
+- **cz-zelezna-ruda — Železná Ruda** [nl] missing-language
 - **cz-zelezna-ruda — Železná Ruda** [cs] title-h1-mismatch — Železná Ruda – horské město železa, skla a šumavské železnice | Europe Explorer <> Město, kde se železná ruda proměnila ve sklo a hory otevřela železnice
 - **cz-zelezna-ruda — Železná Ruda** [cs] html-h1-title-mismatch
 - **cz-zelezna-ruda — Železná Ruda** [de] title-h1-mismatch — Železná Ruda – Bergstadt zwischen Eisen, Glas und Böhmerwaldbahn | Europe Explorer <> Wo aus Eisenerz Glas wurde und die Eisenbahn den Böhmerwald öffnete
@@ -3377,6 +3800,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### CZ/cz-prague
 
+- **cz-prague-castle — Pražský hrad** [cs] missing-language
+- **cz-prague-castle — Pražský hrad** [de] missing-language
+- **cz-prague-castle — Pražský hrad** [en] missing-language
+- **cz-prague-castle — Pražský hrad** [es] missing-language
+- **cz-prague-castle — Pražský hrad** [fr] missing-language
+- **cz-prague-castle — Pražský hrad** [it] missing-language
+- **cz-prague-castle — Pražský hrad** [nl] missing-language
 - **cz-prague-castle — Pražský hrad** [cs] title-h1-mismatch — Pražský hrad – tisíc let českých dějin nad Vltavou | Europe Explorer <> Tisíc let moci, víry a české státnosti
 - **cz-prague-castle — Pražský hrad** [cs] html-h1-title-mismatch
 - **cz-prague-castle — Pražský hrad** [cs] nearest8-missing
@@ -3431,6 +3861,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-prague-national-museum — National Museum** [it] missing-language
 - **cz-prague-national-museum — National Museum** [nl] missing-language
 - **cz-prague-national-museum — National Museum** [*] photo-alt-missing
+- **cz-prague-national-theatre — Národní divadlo** [cs] missing-language
+- **cz-prague-national-theatre — Národní divadlo** [de] missing-language
+- **cz-prague-national-theatre — Národní divadlo** [en] missing-language
+- **cz-prague-national-theatre — Národní divadlo** [es] missing-language
+- **cz-prague-national-theatre — Národní divadlo** [fr] missing-language
+- **cz-prague-national-theatre — Národní divadlo** [it] missing-language
+- **cz-prague-national-theatre — Národní divadlo** [nl] missing-language
 - **cz-prague-national-theatre — Národní divadlo** [cs] title-h1-mismatch — Národní divadlo v Praze – Josef Zítek, požár a znovuzrození | Europe Explorer <> Zlatá kaplička na břehu Vltavy
 - **cz-prague-national-theatre — Národní divadlo** [cs] html-h1-title-mismatch
 - **cz-prague-national-theatre — Národní divadlo** [de] title-h1-mismatch — Nationaltheater Prag – Josef Zítek, Brand und Wiederaufbau | Europe Explorer <> Das goldene Theater an der Moldau
@@ -3454,6 +3891,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-prague-obecni-dum — Municipal House** [it] missing-language
 - **cz-prague-obecni-dum — Municipal House** [nl] missing-language
 - **cz-prague-obecni-dum — Municipal House** [*] photo-alt-missing
+- **cz-prague-old-town — Staroměstské náměstí** [cs] missing-language
+- **cz-prague-old-town — Staroměstské náměstí** [de] missing-language
+- **cz-prague-old-town — Staroměstské náměstí** [en] missing-language
+- **cz-prague-old-town — Staroměstské náměstí** [es] missing-language
+- **cz-prague-old-town — Staroměstské náměstí** [fr] missing-language
+- **cz-prague-old-town — Staroměstské náměstí** [it] missing-language
+- **cz-prague-old-town — Staroměstské náměstí** [nl] missing-language
 - **cz-prague-old-town — Staroměstské náměstí** [cs] title-h1-mismatch — Staroměstské náměstí a orloj – historie srdce Prahy | Europe Explorer <> Historické srdce Prahy
 - **cz-prague-old-town — Staroměstské náměstí** [cs] html-h1-title-mismatch
 - **cz-prague-old-town — Staroměstské náměstí** [de] title-h1-mismatch — Altstädter Ring und Astronomische Uhr – das historische Herz Prags | Europe Explorer <> Das historische Herz von Prag
@@ -3517,6 +3961,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-prague-vysehrad — Vyšehrad** [it] missing-language
 - **cz-prague-vysehrad — Vyšehrad** [nl] missing-language
 - **cz-prague-vysehrad — Vyšehrad** [*] photo-alt-missing
+- **cz-prague-wenceslas-square — Václavské náměstí** [cs] missing-language
+- **cz-prague-wenceslas-square — Václavské náměstí** [de] missing-language
+- **cz-prague-wenceslas-square — Václavské náměstí** [en] missing-language
+- **cz-prague-wenceslas-square — Václavské náměstí** [es] missing-language
+- **cz-prague-wenceslas-square — Václavské náměstí** [fr] missing-language
+- **cz-prague-wenceslas-square — Václavské náměstí** [it] missing-language
+- **cz-prague-wenceslas-square — Václavské náměstí** [nl] missing-language
 - **cz-prague-wenceslas-square — Václavské náměstí** [cs] title-h1-mismatch — Václavské náměstí a svatý Václav – symbol českých dějin | Europe Explorer <> Místo, kde se potkává česká historie a současnost
 - **cz-prague-wenceslas-square — Václavské náměstí** [cs] html-h1-title-mismatch
 - **cz-prague-wenceslas-square — Václavské náměstí** [de] title-h1-mismatch — Wenzelsplatz und der heilige Wenzel – ein Symbol der tschechischen Geschichte | Europe Explorer <> Wo tschechische Geschichte und Gegenwart zusammentreffen
@@ -3533,8 +3984,19 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-prague-wenceslas-square — Václavské náměstí** [nl] html-h1-title-mismatch
 - **cz-prague-wenceslas-square — Václavské náměstí** [*] photo-alt-missing
 
+### CZ/České Švýcarsko
+
+- **cz-ceske-svycarsko — České Švýcarsko** [*] regional-nearest8-source — Regional hub source contains Nearest 8 integration
+
 ### CZ/—
 
+- **cz-benesov — Benešov** [cs] missing-language
+- **cz-benesov — Benešov** [de] missing-language
+- **cz-benesov — Benešov** [en] missing-language
+- **cz-benesov — Benešov** [es] missing-language
+- **cz-benesov — Benešov** [fr] missing-language
+- **cz-benesov — Benešov** [it] missing-language
+- **cz-benesov — Benešov** [nl] missing-language
 - **cz-benesov — Benešov** [cs] title-h1-mismatch — Benešov – historické město na Karlově a brána ke Konopišti | Europe Explorer <> Město, kde se středověký Karlov potkává s příběhem Konopiště
 - **cz-benesov — Benešov** [cs] html-h1-title-mismatch
 - **cz-benesov — Benešov** [de] title-h1-mismatch — Benešov – historische Stadt auf dem Karlov und Tor zu Konopiště | Europe Explorer <> Eine Stadt, in der mittelalterlicher Ursprung auf die Geschichte von Konopiště trifft
@@ -3574,6 +4036,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-broumov — Broumov** [it] missing-language
 - **cz-broumov — Broumov** [nl] missing-language
 - **cz-broumov — Broumov** [*] photo-alt-missing
+- **cz-frantiskovy-lazne — Františkovy Lázně** [cs] missing-language
+- **cz-frantiskovy-lazne — Františkovy Lázně** [de] missing-language
+- **cz-frantiskovy-lazne — Františkovy Lázně** [en] missing-language
+- **cz-frantiskovy-lazne — Františkovy Lázně** [es] missing-language
+- **cz-frantiskovy-lazne — Františkovy Lázně** [fr] missing-language
+- **cz-frantiskovy-lazne — Františkovy Lázně** [it] missing-language
+- **cz-frantiskovy-lazne — Františkovy Lázně** [nl] missing-language
 - **cz-frantiskovy-lazne — Františkovy Lázně** [cs] title-h1-mismatch — Františkovy Lázně – klasicistní elegance a prameny | Europe Explorer <> Město, které vyrostlo kolem minerálních pramenů
 - **cz-frantiskovy-lazne — Františkovy Lázně** [cs] html-h1-title-mismatch
 - **cz-frantiskovy-lazne — Františkovy Lázně** [de] title-h1-mismatch — Franzensbad – klassizistische Eleganz und Mineralquellen | Europe Explorer <> Eine Stadt, die rund um Mineralquellen entstand
@@ -3605,6 +4074,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-karlstejn — Hrad Karlštejn** [it] missing-language
 - **cz-karlstejn — Hrad Karlštejn** [nl] missing-language
 - **cz-karlstejn — Hrad Karlštejn** [*] photo-alt-missing
+- **cz-konice — Konice** [cs] missing-language
+- **cz-konice — Konice** [de] missing-language
+- **cz-konice — Konice** [en] missing-language
+- **cz-konice — Konice** [es] missing-language
+- **cz-konice — Konice** [fr] missing-language
+- **cz-konice — Konice** [it] missing-language
+- **cz-konice — Konice** [nl] missing-language
 - **cz-konice — Konice** [cs] title-h1-mismatch — Konice – barokní zámek, kostel a příběh staré obchodní cesty | Europe Explorer <> Město Drahanské vrchoviny s barokním srdcem
 - **cz-konice — Konice** [cs] html-h1-title-mismatch
 - **cz-konice — Konice** [de] title-h1-mismatch — Konice – Barockschloss, Kirche und alte Handelswege | Europe Explorer <> Eine Stadt im Drahany-Bergland mit barockem Mittelpunkt
@@ -3676,6 +4152,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-novy-bydzov — Nový Bydžov** [it] missing-language
 - **cz-novy-bydzov — Nový Bydžov** [nl] missing-language
 - **cz-novy-bydzov — Nový Bydžov** [*] photo-alt-missing
+- **cz-nyrany — Nýřany** [cs] missing-language
+- **cz-nyrany — Nýřany** [de] missing-language
+- **cz-nyrany — Nýřany** [en] missing-language
+- **cz-nyrany — Nýřany** [es] missing-language
+- **cz-nyrany — Nýřany** [fr] missing-language
+- **cz-nyrany — Nýřany** [it] missing-language
+- **cz-nyrany — Nýřany** [nl] missing-language
 - **cz-nyrany — Nýřany** [cs] title-h1-mismatch — Nýřany – město s hornickou minulostí nedaleko Plzně | Europe Explorer <> Město, jehož příběh napsalo uhlí
 - **cz-nyrany — Nýřany** [cs] html-h1-title-mismatch
 - **cz-nyrany — Nýřany** [de] title-h1-mismatch — Nýřany – Bergbaugeschichte nahe Pilsen | Europe Explorer <> Eine Stadt, deren Geschichte die Kohle schrieb
@@ -3699,6 +4182,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-policka — Polička** [it] missing-language
 - **cz-policka — Polička** [nl] missing-language
 - **cz-policka — Polička** [*] photo-alt-missing
+- **cz-prague — Praha** [cs] missing-language
+- **cz-prague — Praha** [de] missing-language
+- **cz-prague — Praha** [en] missing-language
+- **cz-prague — Praha** [es] missing-language
+- **cz-prague — Praha** [fr] missing-language
+- **cz-prague — Praha** [it] missing-language
+- **cz-prague — Praha** [nl] missing-language
 - **cz-prague — Praha** [cs] title-h1-mismatch — Praha – město věží, mostů a tisíciletých příběhů | Europe Explorer <> Metropole, jejíž příběh se odvíjí na obou březích Vltavy
 - **cz-prague — Praha** [cs] html-h1-title-mismatch
 - **cz-prague — Praha** [de] title-h1-mismatch — Prag – Stadt der Türme, Brücken und tausendjährigen Geschichten | Europe Explorer <> Eine Hauptstadt, deren Geschichte sich an beiden Ufern der Moldau entfaltet
@@ -3722,6 +4212,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-pribram — Příbram** [it] missing-language
 - **cz-pribram — Příbram** [nl] missing-language
 - **cz-pribram — Příbram** [*] photo-alt-missing
+- **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [cs] missing-language
+- **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [de] missing-language
+- **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [en] missing-language
+- **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [es] missing-language
+- **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [fr] missing-language
+- **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [it] missing-language
+- **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [nl] missing-language
 - **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [cs] title-h1-mismatch — Rožmitál pod Třemšínem – zámek, Johanka z Rožmitálu a odkaz Jakuba Jana Ryby | Europe Explorer <> Město pod Brdy, kde se potkává šlechtická historie s hudebním odkazem
 - **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [cs] html-h1-title-mismatch
 - **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [de] title-h1-mismatch — Rožmitál pod Třemšínem – Schloss, Königin Johanna und das musikalische Erbe Jakub Jan Rybas | Europe Explorer <> Eine Stadt am Brdy-Gebirge zwischen Adelsgeschichte und Musik
@@ -3737,6 +4234,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [nl] title-h1-mismatch — Rožmitál pod Třemšínem – renaissancekasteel, een Boheemse koningin en Jakub Jan Ryba | Europe Explorer <> Een stad aan de voet van het Brdygebergte, tussen adellijke geschiedenis en muziek
 - **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [nl] html-h1-title-mismatch
 - **cz-rozmital-pod-tremsinem — Rožmitál pod Třemšínem** [*] photo-alt-missing
+- **cz-stod — Stod** [cs] missing-language
+- **cz-stod — Stod** [de] missing-language
+- **cz-stod — Stod** [en] missing-language
+- **cz-stod — Stod** [es] missing-language
+- **cz-stod — Stod** [fr] missing-language
+- **cz-stod — Stod** [it] missing-language
+- **cz-stod — Stod** [nl] missing-language
 - **cz-stod — Stod** [cs] title-h1-mismatch — Stod – město na Radbuze s příběhem chotěšovského kláštera | Europe Explorer <> Město na Radbuze, jehož příběh psal klášter i obchodní cesta
 - **cz-stod — Stod** [cs] html-h1-title-mismatch
 - **cz-stod — Stod** [de] title-h1-mismatch — Stod – die Stadt an der Radbuza und ihre Klostergeschichte | Europe Explorer <> Eine Stadt am Fluss mit einer Geschichte zwischen Kloster und Handelsweg
@@ -3760,6 +4264,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-teplice — Teplice** [it] missing-language
 - **cz-teplice — Teplice** [nl] missing-language
 - **cz-teplice — Teplice** [*] photo-alt-missing
+- **cz-vrchlabi — Vrchlabí** [cs] missing-language
+- **cz-vrchlabi — Vrchlabí** [de] missing-language
+- **cz-vrchlabi — Vrchlabí** [en] missing-language
+- **cz-vrchlabi — Vrchlabí** [es] missing-language
+- **cz-vrchlabi — Vrchlabí** [fr] missing-language
+- **cz-vrchlabi — Vrchlabí** [it] missing-language
+- **cz-vrchlabi — Vrchlabí** [nl] missing-language
 - **cz-vrchlabi — Vrchlabí** [cs] title-h1-mismatch — Vrchlabí – renesanční brána do Krkonoš | Europe Explorer <> Město, kde se historie Krkonoš potkává s renesanční odvahou
 - **cz-vrchlabi — Vrchlabí** [cs] html-h1-title-mismatch
 - **cz-vrchlabi — Vrchlabí** [de] title-h1-mismatch — Vrchlabí – das Renaissance-Tor zum Riesengebirge | Europe Explorer <> Eine Stadt, in der Riesengebirgsgeschichte auf Renaissance trifft
@@ -3772,7 +4283,6 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **cz-vrchlabi — Vrchlabí** [fr] html-h1-title-mismatch
 - **cz-vrchlabi — Vrchlabí** [it] title-h1-mismatch — Vrchlabí – la porta rinascimentale dei Monti dei Giganti | Europe Explorer <> Dove la storia delle montagne incontra l’ambizione rinascimentale
 - **cz-vrchlabi — Vrchlabí** [it] html-h1-title-mismatch
-- **cz-vrchlabi — Vrchlabí** [nl] technical — Could not parse locale block
 - **cz-vrchlabi — Vrchlabí** [*] photo-alt-missing
 
 ### DE/Rheinland-Pfalz
@@ -3871,6 +4381,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-koeln — Köln** [it] missing-language
 - **de-koeln — Köln** [nl] missing-language
 - **de-koeln — Köln** [*] photo-alt-missing
+- **de-leverkusen — Leverkusen** [cs] missing-language
+- **de-leverkusen — Leverkusen** [de] missing-language
+- **de-leverkusen — Leverkusen** [en] missing-language
+- **de-leverkusen — Leverkusen** [es] missing-language
+- **de-leverkusen — Leverkusen** [fr] missing-language
+- **de-leverkusen — Leverkusen** [it] missing-language
+- **de-leverkusen — Leverkusen** [nl] missing-language
 - **de-leverkusen — Leverkusen** [cs] title-h1-mismatch — Leverkusen – zámek Morsbroich, zahrady a průmyslový příběh Rýna | Europe Explorer <> Rýnské město mezi průmyslem, uměním a zelení
 - **de-leverkusen — Leverkusen** [cs] html-h1-title-mismatch
 - **de-leverkusen — Leverkusen** [cs] breadcrumbs-visible-missing
@@ -3889,7 +4406,6 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-leverkusen — Leverkusen** [it] title-h1-mismatch — Leverkusen – castello di Morsbroich, giardini e storia industriale del Reno | Europe Explorer <> Una città renana tra industria, arte e verde
 - **de-leverkusen — Leverkusen** [it] html-h1-title-mismatch
 - **de-leverkusen — Leverkusen** [it] breadcrumbs-visible-missing
-- **de-leverkusen — Leverkusen** [nl] technical — Could not parse locale block
 - **de-leverkusen — Leverkusen** [*] photo-alt-missing
 
 ### DE/de-bamberg
@@ -4056,6 +4572,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-eschborn — Eschborn** [it] missing-language
 - **de-eschborn — Eschborn** [nl] missing-language
 - **de-eschborn — Eschborn** [*] photo-alt-missing
+- **de-giessen — Gießen** [cs] missing-language
+- **de-giessen — Gießen** [de] missing-language
+- **de-giessen — Gießen** [en] missing-language
+- **de-giessen — Gießen** [es] missing-language
+- **de-giessen — Gießen** [fr] missing-language
+- **de-giessen — Gießen** [it] missing-language
+- **de-giessen — Gießen** [nl] missing-language
 - **de-giessen — Gießen** [cs] title-h1-mismatch — Gießen – univerzitní město Lahny, vědy a zelených zákoutí | Europe Explorer <> Univerzitní město, kde se věda potkává s řekou a historií
 - **de-giessen — Gießen** [cs] html-h1-title-mismatch
 - **de-giessen — Gießen** [de] title-h1-mismatch — Gießen – Universitätsstadt an der Lahn, Wissenschaft und grüne Orte | Europe Explorer <> Eine Universitätsstadt, in der Wissenschaft, Fluss und Geschichte zusammenkommen
@@ -4127,6 +4650,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-offenbach-am-main — Offenbach am Main** [it] missing-language
 - **de-offenbach-am-main — Offenbach am Main** [nl] missing-language
 - **de-offenbach-am-main — Offenbach am Main** [*] photo-alt-missing
+- **de-pohlheim — Pohlheim** [cs] missing-language
+- **de-pohlheim — Pohlheim** [de] missing-language
+- **de-pohlheim — Pohlheim** [en] missing-language
+- **de-pohlheim — Pohlheim** [es] missing-language
+- **de-pohlheim — Pohlheim** [fr] missing-language
+- **de-pohlheim — Pohlheim** [it] missing-language
+- **de-pohlheim — Pohlheim** [nl] missing-language
 - **de-pohlheim — Pohlheim** [cs] title-h1-mismatch — Pohlheim – město šesti částí na stopách římského Limesu | Europe Explorer <> Šest historických míst, římská hranice a zelené okolí Gießenu
 - **de-pohlheim — Pohlheim** [cs] html-h1-title-mismatch
 - **de-pohlheim — Pohlheim** [de] title-h1-mismatch — Pohlheim – sechs Ortsteile auf den Spuren des römischen Limes | Europe Explorer <> Sechs historische Orte, die römische Grenze und das grüne Umland von Gießen
@@ -4169,13 +4699,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### DE/de-mittelfranken
 
-- **de-furth — Fürth** [cs] missing-language
-- **de-furth — Fürth** [de] missing-language
-- **de-furth — Fürth** [en] missing-language
-- **de-furth — Fürth** [es] missing-language
-- **de-furth — Fürth** [fr] missing-language
-- **de-furth — Fürth** [it] missing-language
-- **de-furth — Fürth** [nl] missing-language
+- **de-furth — Fürth** [cs] technical — Could not parse locale block
+- **de-furth — Fürth** [de] technical — Could not parse locale block
+- **de-furth — Fürth** [en] technical — Could not parse locale block
+- **de-furth — Fürth** [es] technical — Could not parse locale block
+- **de-furth — Fürth** [fr] technical — Could not parse locale block
+- **de-furth — Fürth** [it] technical — Could not parse locale block
+- **de-furth — Fürth** [nl] technical — Could not parse locale block
 - **de-furth — Fürth** [*] photo-alt-missing
 
 ### DE/de-munich
@@ -4458,13 +4988,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-betzdorf — Betzdorf** [it] missing-language
 - **de-betzdorf — Betzdorf** [nl] missing-language
 - **de-betzdorf — Betzdorf** [*] photo-alt-missing
-- **de-boppard — Boppard** [cs] missing-language
-- **de-boppard — Boppard** [de] missing-language
-- **de-boppard — Boppard** [en] missing-language
-- **de-boppard — Boppard** [es] missing-language
-- **de-boppard — Boppard** [fr] missing-language
-- **de-boppard — Boppard** [it] missing-language
-- **de-boppard — Boppard** [nl] missing-language
+- **de-boppard — Boppard** [cs] technical — Could not parse locale block
+- **de-boppard — Boppard** [de] technical — Could not parse locale block
+- **de-boppard — Boppard** [en] technical — Could not parse locale block
+- **de-boppard — Boppard** [es] technical — Could not parse locale block
+- **de-boppard — Boppard** [fr] technical — Could not parse locale block
+- **de-boppard — Boppard** [it] technical — Could not parse locale block
+- **de-boppard — Boppard** [nl] technical — Could not parse locale block
 - **de-boppard — Boppard** [*] photo-alt-missing
 - **de-dahn — Dahn** [cs] missing-language
 - **de-dahn — Dahn** [de] missing-language
@@ -5065,13 +5595,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-bad-krozingen — Bad Krozingen** [it] missing-language
 - **de-bad-krozingen — Bad Krozingen** [nl] missing-language
 - **de-bad-krozingen — Bad Krozingen** [*] photo-alt-missing
-- **de-bad-liebenstein — Bad Liebenstein** [cs] missing-language
-- **de-bad-liebenstein — Bad Liebenstein** [de] missing-language
-- **de-bad-liebenstein — Bad Liebenstein** [en] missing-language
-- **de-bad-liebenstein — Bad Liebenstein** [es] missing-language
-- **de-bad-liebenstein — Bad Liebenstein** [fr] missing-language
-- **de-bad-liebenstein — Bad Liebenstein** [it] missing-language
-- **de-bad-liebenstein — Bad Liebenstein** [nl] missing-language
+- **de-bad-liebenstein — Bad Liebenstein** [cs] technical — Could not parse locale block
+- **de-bad-liebenstein — Bad Liebenstein** [de] technical — Could not parse locale block
+- **de-bad-liebenstein — Bad Liebenstein** [en] technical — Could not parse locale block
+- **de-bad-liebenstein — Bad Liebenstein** [es] technical — Could not parse locale block
+- **de-bad-liebenstein — Bad Liebenstein** [fr] technical — Could not parse locale block
+- **de-bad-liebenstein — Bad Liebenstein** [it] technical — Could not parse locale block
+- **de-bad-liebenstein — Bad Liebenstein** [nl] technical — Could not parse locale block
 - **de-bad-liebenstein — Bad Liebenstein** [*] photo-missing-registry
 - **de-bad-mergentheim — Bad Mergentheim** [cs] missing-language
 - **de-bad-mergentheim — Bad Mergentheim** [de] missing-language
@@ -5129,13 +5659,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-bad-saeckingen — Bad Säckingen** [it] missing-language
 - **de-bad-saeckingen — Bad Säckingen** [nl] missing-language
 - **de-bad-saeckingen — Bad Säckingen** [*] photo-alt-missing
-- **de-bad-salzungen — Bad Salzungen** [cs] missing-language
-- **de-bad-salzungen — Bad Salzungen** [de] missing-language
-- **de-bad-salzungen — Bad Salzungen** [en] missing-language
-- **de-bad-salzungen — Bad Salzungen** [es] missing-language
-- **de-bad-salzungen — Bad Salzungen** [fr] missing-language
-- **de-bad-salzungen — Bad Salzungen** [it] missing-language
-- **de-bad-salzungen — Bad Salzungen** [nl] missing-language
+- **de-bad-salzungen — Bad Salzungen** [cs] technical — Could not parse locale block
+- **de-bad-salzungen — Bad Salzungen** [de] technical — Could not parse locale block
+- **de-bad-salzungen — Bad Salzungen** [en] technical — Could not parse locale block
+- **de-bad-salzungen — Bad Salzungen** [es] technical — Could not parse locale block
+- **de-bad-salzungen — Bad Salzungen** [fr] technical — Could not parse locale block
+- **de-bad-salzungen — Bad Salzungen** [it] technical — Could not parse locale block
+- **de-bad-salzungen — Bad Salzungen** [nl] technical — Could not parse locale block
 - **de-bad-salzungen — Bad Salzungen** [*] photo-missing-registry
 - **de-bad-saulgau — Bad Saulgau** [cs] missing-language
 - **de-bad-saulgau — Bad Saulgau** [de] missing-language
@@ -5185,6 +5715,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-balingen — Balingen** [it] missing-language
 - **de-balingen — Balingen** [nl] missing-language
 - **de-balingen — Balingen** [*] photo-alt-missing
+- **de-baunatal — Baunatal** [cs] missing-language
+- **de-baunatal — Baunatal** [de] missing-language
+- **de-baunatal — Baunatal** [en] missing-language
+- **de-baunatal — Baunatal** [es] missing-language
+- **de-baunatal — Baunatal** [fr] missing-language
+- **de-baunatal — Baunatal** [it] missing-language
+- **de-baunatal — Baunatal** [nl] missing-language
 - **de-baunatal — Baunatal** [cs] title-h1-mismatch — Baunatal – město Volkswagenu, zelených parků a starých vesnic | Europe Explorer <> Mladé město, kde průmyslová současnost vyrůstá ze starých vesnic
 - **de-baunatal — Baunatal** [cs] html-h1-title-mismatch
 - **de-baunatal — Baunatal** [de] title-h1-mismatch — Baunatal – Volkswagenstadt, grüne Parks und alte Dorfkerne | Europe Explorer <> Eine junge Stadt, deren industrielle Gegenwart auf alten Dörfern aufbaut
@@ -5256,6 +5793,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-bergheim — Bergheim** [it] missing-language
 - **de-bergheim — Bergheim** [nl] missing-language
 - **de-bergheim — Bergheim** [*] photo-alt-missing
+- **de-bergisch-gladbach — Bergisch Gladbach** [cs] missing-language
+- **de-bergisch-gladbach — Bergisch Gladbach** [de] missing-language
+- **de-bergisch-gladbach — Bergisch Gladbach** [en] missing-language
+- **de-bergisch-gladbach — Bergisch Gladbach** [es] missing-language
+- **de-bergisch-gladbach — Bergisch Gladbach** [fr] missing-language
+- **de-bergisch-gladbach — Bergisch Gladbach** [it] missing-language
+- **de-bergisch-gladbach — Bergisch Gladbach** [nl] missing-language
 - **de-bergisch-gladbach — Bergisch Gladbach** [cs] title-h1-mismatch — Bergisch Gladbach – barokní zámek Bensberg a papírenské dědictví | Europe Explorer <> Město mezi barokním zámkem, papírenskou historií a zeleným Bergisches Land
 - **de-bergisch-gladbach — Bergisch Gladbach** [cs] html-h1-title-mismatch
 - **de-bergisch-gladbach — Bergisch Gladbach** [cs] breadcrumbs-visible-missing
@@ -5274,7 +5818,6 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-bergisch-gladbach — Bergisch Gladbach** [it] title-h1-mismatch — Bergisch Gladbach – palazzo barocco di Bensberg e tradizione cartaria | Europe Explorer <> Tra palazzo barocco, storia della carta e paesaggi verdi del Bergisches Land
 - **de-bergisch-gladbach — Bergisch Gladbach** [it] html-h1-title-mismatch
 - **de-bergisch-gladbach — Bergisch Gladbach** [it] breadcrumbs-visible-missing
-- **de-bergisch-gladbach — Bergisch Gladbach** [nl] technical — Could not parse locale block
 - **de-bergisch-gladbach — Bergisch Gladbach** [*] photo-alt-missing
 - **de-berlin — Berlin** [cs] missing-language
 - **de-berlin — Berlin** [de] missing-language
@@ -5356,6 +5899,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-birkenfeld — Birkenfeld** [it] missing-language
 - **de-birkenfeld — Birkenfeld** [nl] missing-language
 - **de-birkenfeld — Birkenfeld** [*] photo-alt-missing
+- **de-bitburg — Bitburg** [cs] missing-language
+- **de-bitburg — Bitburg** [de] missing-language
+- **de-bitburg — Bitburg** [en] missing-language
+- **de-bitburg — Bitburg** [es] missing-language
+- **de-bitburg — Bitburg** [fr] missing-language
+- **de-bitburg — Bitburg** [it] missing-language
+- **de-bitburg — Bitburg** [nl] missing-language
 - **de-bitburg — Bitburg** [cs] title-h1-mismatch — Bitburg – římské Beda, hradby a srdce Eifelu | Europe Explorer <> Město, jehož římské hradby přežily dvě tisíciletí proměn
 - **de-bitburg — Bitburg** [cs] html-h1-title-mismatch
 - **de-bitburg — Bitburg** [de] title-h1-mismatch — Bitburg – das römische Beda, Stadtmauer und Eifelzentrum | Europe Explorer <> Eine Stadt, deren römische Mauern zwei Jahrtausende überdauerten
@@ -5371,6 +5921,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-bitburg — Bitburg** [nl] title-h1-mismatch — Bitburg – Romeins Beda, oude stadsmuren en het hart van de Eifel | Europe Explorer <> Een stad waarvan de Romeinse muren twee millennia verandering doorstonden
 - **de-bitburg — Bitburg** [nl] html-h1-title-mismatch
 - **de-bitburg — Bitburg** [*] photo-alt-missing
+- **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [cs] missing-language
+- **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [de] missing-language
+- **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [en] missing-language
+- **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [es] missing-language
+- **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [fr] missing-language
+- **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [it] missing-language
+- **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [nl] missing-language
 - **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [cs] title-h1-mismatch — Bitterfeld-Wolfen – průmyslová historie a nová jezerní krajina Goitzsche | Europe Explorer <> Sasko-Anhaltsko · zelené průmyslové město u jezera
 - **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [cs] html-h1-title-mismatch
 - **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [de] title-h1-mismatch — Bitterfeld-Wolfen – Industriegeschichte und neue Seenlandschaft Goitzsche | Europe Explorer <> Sachsen-Anhalt · grüne Industriestadt am See
@@ -5383,7 +5940,6 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [fr] html-h1-title-mismatch
 - **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [it] title-h1-mismatch — Bitterfeld-Wolfen – storia industriale e nuova regione lacustre di Goitzsche | Europe Explorer <> Sassonia-Anhalt · città industriale verde sul lago
 - **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [it] html-h1-title-mismatch
-- **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [nl] technical — Could not parse locale block
 - **de-bitterfeld-wolfen — Bitterfeld-Wolfen** [*] photo-missing-registry
 - **de-blaustein — Blaustein** [cs] missing-language
 - **de-blaustein — Blaustein** [de] missing-language
@@ -5401,13 +5957,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-bleckede — Bleckede** [it] missing-language
 - **de-bleckede — Bleckede** [nl] missing-language
 - **de-bleckede — Bleckede** [*] photo-alt-missing
-- **de-bleicherode — Bleicherode** [cs] missing-language
-- **de-bleicherode — Bleicherode** [de] missing-language
-- **de-bleicherode — Bleicherode** [en] missing-language
-- **de-bleicherode — Bleicherode** [es] missing-language
-- **de-bleicherode — Bleicherode** [fr] missing-language
-- **de-bleicherode — Bleicherode** [it] missing-language
-- **de-bleicherode — Bleicherode** [nl] missing-language
+- **de-bleicherode — Bleicherode** [cs] technical — Could not parse locale block
+- **de-bleicherode — Bleicherode** [de] technical — Could not parse locale block
+- **de-bleicherode — Bleicherode** [en] technical — Could not parse locale block
+- **de-bleicherode — Bleicherode** [es] technical — Could not parse locale block
+- **de-bleicherode — Bleicherode** [fr] technical — Could not parse locale block
+- **de-bleicherode — Bleicherode** [it] technical — Could not parse locale block
+- **de-bleicherode — Bleicherode** [nl] technical — Could not parse locale block
 - **de-bleicherode — Bleicherode** [*] photo-missing-registry
 - **de-bocholt — Bocholt** [cs] missing-language
 - **de-bocholt — Bocholt** [de] missing-language
@@ -5505,13 +6061,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-buchen-odenwald — Buchen (Odenwald)** [it] missing-language
 - **de-buchen-odenwald — Buchen (Odenwald)** [nl] missing-language
 - **de-buchen-odenwald — Buchen (Odenwald)** [*] photo-alt-missing
-- **de-burg-bei-magdeburg — Burg bei Magdeburg** [cs] missing-language
-- **de-burg-bei-magdeburg — Burg bei Magdeburg** [de] missing-language
-- **de-burg-bei-magdeburg — Burg bei Magdeburg** [en] missing-language
-- **de-burg-bei-magdeburg — Burg bei Magdeburg** [es] missing-language
-- **de-burg-bei-magdeburg — Burg bei Magdeburg** [fr] missing-language
-- **de-burg-bei-magdeburg — Burg bei Magdeburg** [it] missing-language
-- **de-burg-bei-magdeburg — Burg bei Magdeburg** [nl] missing-language
+- **de-burg-bei-magdeburg — Burg bei Magdeburg** [cs] technical — Could not parse locale block
+- **de-burg-bei-magdeburg — Burg bei Magdeburg** [de] technical — Could not parse locale block
+- **de-burg-bei-magdeburg — Burg bei Magdeburg** [en] technical — Could not parse locale block
+- **de-burg-bei-magdeburg — Burg bei Magdeburg** [es] technical — Could not parse locale block
+- **de-burg-bei-magdeburg — Burg bei Magdeburg** [fr] technical — Could not parse locale block
+- **de-burg-bei-magdeburg — Burg bei Magdeburg** [it] technical — Could not parse locale block
+- **de-burg-bei-magdeburg — Burg bei Magdeburg** [nl] technical — Could not parse locale block
 - **de-burg-bei-magdeburg — Burg bei Magdeburg** [*] photo-alt-missing
 - **de-buxtehude — Buxtehude** [cs] missing-language
 - **de-buxtehude — Buxtehude** [de] missing-language
@@ -5577,13 +6133,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-cloppenburg — Cloppenburg** [it] missing-language
 - **de-cloppenburg — Cloppenburg** [nl] missing-language
 - **de-cloppenburg — Cloppenburg** [*] photo-missing-registry
-- **de-cochem — Cochem** [cs] missing-language
-- **de-cochem — Cochem** [de] missing-language
-- **de-cochem — Cochem** [en] missing-language
-- **de-cochem — Cochem** [es] missing-language
-- **de-cochem — Cochem** [fr] missing-language
-- **de-cochem — Cochem** [it] missing-language
-- **de-cochem — Cochem** [nl] missing-language
+- **de-cochem — Cochem** [cs] technical — Could not parse locale block
+- **de-cochem — Cochem** [de] technical — Could not parse locale block
+- **de-cochem — Cochem** [en] technical — Could not parse locale block
+- **de-cochem — Cochem** [es] technical — Could not parse locale block
+- **de-cochem — Cochem** [fr] technical — Could not parse locale block
+- **de-cochem — Cochem** [it] technical — Could not parse locale block
+- **de-cochem — Cochem** [nl] technical — Could not parse locale block
 - **de-cochem — Cochem** [*] photo-alt-missing
 - **de-coesfeld — Coesfeld** [cs] missing-language
 - **de-coesfeld — Coesfeld** [de] missing-language
@@ -5881,13 +6437,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-eisenberg — Eisenberg** [it] missing-language
 - **de-eisenberg — Eisenberg** [nl] missing-language
 - **de-eisenberg — Eisenberg** [*] photo-alt-missing
-- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [cs] missing-language
-- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [de] missing-language
-- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [en] missing-language
-- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [es] missing-language
-- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [fr] missing-language
-- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [it] missing-language
-- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [nl] missing-language
+- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [cs] technical — Could not parse locale block
+- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [de] technical — Could not parse locale block
+- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [en] technical — Could not parse locale block
+- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [es] technical — Could not parse locale block
+- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [fr] technical — Could not parse locale block
+- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [it] technical — Could not parse locale block
+- **de-eisenberg-pfalz — Eisenberg (Pfalz)** [nl] technical — Could not parse locale block
 - **de-eisenberg-pfalz — Eisenberg (Pfalz)** [*] photo-alt-missing
 - **de-eisenhuettenstadt — Eisenhüttenstadt** [cs] missing-language
 - **de-eisenhuettenstadt — Eisenhüttenstadt** [de] missing-language
@@ -5993,13 +6549,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-euskirchen — Euskirchen** [it] missing-language
 - **de-euskirchen — Euskirchen** [nl] missing-language
 - **de-euskirchen — Euskirchen** [*] photo-alt-missing
-- **de-falkensee — Falkensee** [cs] missing-language
-- **de-falkensee — Falkensee** [de] missing-language
-- **de-falkensee — Falkensee** [en] missing-language
-- **de-falkensee — Falkensee** [es] missing-language
-- **de-falkensee — Falkensee** [fr] missing-language
-- **de-falkensee — Falkensee** [it] missing-language
-- **de-falkensee — Falkensee** [nl] missing-language
+- **de-falkensee — Falkensee** [cs] technical — Could not parse locale block
+- **de-falkensee — Falkensee** [de] technical — Could not parse locale block
+- **de-falkensee — Falkensee** [en] technical — Could not parse locale block
+- **de-falkensee — Falkensee** [es] technical — Could not parse locale block
+- **de-falkensee — Falkensee** [fr] technical — Could not parse locale block
+- **de-falkensee — Falkensee** [it] technical — Could not parse locale block
+- **de-falkensee — Falkensee** [nl] technical — Could not parse locale block
 - **de-falkensee — Falkensee** [*] photo-alt-missing
 - **de-filderstadt — Filderstadt** [cs] missing-language
 - **de-filderstadt — Filderstadt** [de] missing-language
@@ -6297,13 +6853,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-goslar — Goslar** [it] missing-language
 - **de-goslar — Goslar** [nl] missing-language
 - **de-goslar — Goslar** [*] photo-alt-missing
-- **de-gotha — Gotha** [cs] missing-language
-- **de-gotha — Gotha** [de] missing-language
-- **de-gotha — Gotha** [en] missing-language
-- **de-gotha — Gotha** [es] missing-language
-- **de-gotha — Gotha** [fr] missing-language
-- **de-gotha — Gotha** [it] missing-language
-- **de-gotha — Gotha** [nl] missing-language
+- **de-gotha — Gotha** [cs] technical — Could not parse locale block
+- **de-gotha — Gotha** [de] technical — Could not parse locale block
+- **de-gotha — Gotha** [en] technical — Could not parse locale block
+- **de-gotha — Gotha** [es] technical — Could not parse locale block
+- **de-gotha — Gotha** [fr] technical — Could not parse locale block
+- **de-gotha — Gotha** [it] technical — Could not parse locale block
+- **de-gotha — Gotha** [nl] technical — Could not parse locale block
 - **de-gotha — Gotha** [*] photo-missing-registry
 - **de-graefenhainichen — Gräfenhainichen** [cs] missing-language
 - **de-graefenhainichen — Gräfenhainichen** [de] missing-language
@@ -6433,13 +6989,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-halberstadt — Halberstadt** [it] missing-language
 - **de-halberstadt — Halberstadt** [nl] missing-language
 - **de-halberstadt — Halberstadt** [*] photo-alt-missing
-- **de-haldensleben — Haldensleben** [cs] missing-language
-- **de-haldensleben — Haldensleben** [de] missing-language
-- **de-haldensleben — Haldensleben** [en] missing-language
-- **de-haldensleben — Haldensleben** [es] missing-language
-- **de-haldensleben — Haldensleben** [fr] missing-language
-- **de-haldensleben — Haldensleben** [it] missing-language
-- **de-haldensleben — Haldensleben** [nl] missing-language
+- **de-haldensleben — Haldensleben** [cs] technical — Could not parse locale block
+- **de-haldensleben — Haldensleben** [de] technical — Could not parse locale block
+- **de-haldensleben — Haldensleben** [en] technical — Could not parse locale block
+- **de-haldensleben — Haldensleben** [es] technical — Could not parse locale block
+- **de-haldensleben — Haldensleben** [fr] technical — Could not parse locale block
+- **de-haldensleben — Haldensleben** [it] technical — Could not parse locale block
+- **de-haldensleben — Haldensleben** [nl] technical — Could not parse locale block
 - **de-haldensleben — Haldensleben** [*] photo-alt-missing
 - **de-halle-saale — Halle (Saale)** [cs] missing-language
 - **de-halle-saale — Halle (Saale)** [de] missing-language
@@ -6473,6 +7029,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-hammelburg — Hammelburg** [it] missing-language
 - **de-hammelburg — Hammelburg** [nl] missing-language
 - **de-hammelburg — Hammelburg** [*] photo-alt-missing
+- **de-hann-muenden — Hann. Münden** [cs] missing-language
+- **de-hann-muenden — Hann. Münden** [de] missing-language
+- **de-hann-muenden — Hann. Münden** [en] missing-language
+- **de-hann-muenden — Hann. Münden** [es] missing-language
+- **de-hann-muenden — Hann. Münden** [fr] missing-language
+- **de-hann-muenden — Hann. Münden** [it] missing-language
+- **de-hann-muenden — Hann. Münden** [nl] missing-language
 - **de-hann-muenden — Hann. Münden** [cs] duplicate-intro — matches cz-plzen/cs
 - **de-hann-muenden — Hann. Münden** [cs] html-h1-title-mismatch
 - **de-hann-muenden — Hann. Münden** [cs] breadcrumbs-visible-missing
@@ -6660,13 +7223,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-hoyerswerda — Hoyerswerda** [it] missing-language
 - **de-hoyerswerda — Hoyerswerda** [nl] missing-language
 - **de-hoyerswerda — Hoyerswerda** [*] photo-alt-missing
-- **de-idar-oberstein — Idar-Oberstein** [cs] missing-language
-- **de-idar-oberstein — Idar-Oberstein** [de] missing-language
-- **de-idar-oberstein — Idar-Oberstein** [en] missing-language
-- **de-idar-oberstein — Idar-Oberstein** [es] missing-language
-- **de-idar-oberstein — Idar-Oberstein** [fr] missing-language
-- **de-idar-oberstein — Idar-Oberstein** [it] missing-language
-- **de-idar-oberstein — Idar-Oberstein** [nl] missing-language
+- **de-idar-oberstein — Idar-Oberstein** [cs] technical — Could not parse locale block
+- **de-idar-oberstein — Idar-Oberstein** [de] technical — Could not parse locale block
+- **de-idar-oberstein — Idar-Oberstein** [en] technical — Could not parse locale block
+- **de-idar-oberstein — Idar-Oberstein** [es] technical — Could not parse locale block
+- **de-idar-oberstein — Idar-Oberstein** [fr] technical — Could not parse locale block
+- **de-idar-oberstein — Idar-Oberstein** [it] technical — Could not parse locale block
+- **de-idar-oberstein — Idar-Oberstein** [nl] technical — Could not parse locale block
 - **de-idar-oberstein — Idar-Oberstein** [*] photo-alt-missing
 - **de-illertissen — Illertissen** [cs] missing-language
 - **de-illertissen — Illertissen** [de] missing-language
@@ -6788,6 +7351,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-kassel — Kassel** [it] missing-language
 - **de-kassel — Kassel** [nl] missing-language
 - **de-kassel — Kassel** [*] photo-alt-missing
+- **de-kelheim — Kelheim** [cs] missing-language
+- **de-kelheim — Kelheim** [de] missing-language
+- **de-kelheim — Kelheim** [en] missing-language
+- **de-kelheim — Kelheim** [es] missing-language
+- **de-kelheim — Kelheim** [fr] missing-language
+- **de-kelheim — Kelheim** [it] missing-language
+- **de-kelheim — Kelheim** [nl] missing-language
 - **de-kelheim — Kelheim** [cs] title-h1-mismatch — Kelheim – historické město na soutoku Dunaje a Altmühlu | Europe Explorer <> Wittelsbašské město mezi dvěma řekami a památníkem na kopci
 - **de-kelheim — Kelheim** [cs] html-h1-title-mismatch
 - **de-kelheim — Kelheim** [cs] breadcrumbs-visible-missing
@@ -6818,13 +7388,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-kerpen — Kerpen** [it] missing-language
 - **de-kerpen — Kerpen** [nl] missing-language
 - **de-kerpen — Kerpen** [*] photo-missing-registry
-- **de-kirchheimbolanden — Kirchheimbolanden** [cs] missing-language
-- **de-kirchheimbolanden — Kirchheimbolanden** [de] missing-language
-- **de-kirchheimbolanden — Kirchheimbolanden** [en] missing-language
-- **de-kirchheimbolanden — Kirchheimbolanden** [es] missing-language
-- **de-kirchheimbolanden — Kirchheimbolanden** [fr] missing-language
-- **de-kirchheimbolanden — Kirchheimbolanden** [it] missing-language
-- **de-kirchheimbolanden — Kirchheimbolanden** [nl] missing-language
+- **de-kirchheimbolanden — Kirchheimbolanden** [cs] technical — Could not parse locale block
+- **de-kirchheimbolanden — Kirchheimbolanden** [de] technical — Could not parse locale block
+- **de-kirchheimbolanden — Kirchheimbolanden** [en] technical — Could not parse locale block
+- **de-kirchheimbolanden — Kirchheimbolanden** [es] technical — Could not parse locale block
+- **de-kirchheimbolanden — Kirchheimbolanden** [fr] technical — Could not parse locale block
+- **de-kirchheimbolanden — Kirchheimbolanden** [it] technical — Could not parse locale block
+- **de-kirchheimbolanden — Kirchheimbolanden** [nl] technical — Could not parse locale block
 - **de-kirchheimbolanden — Kirchheimbolanden** [*] photo-alt-missing
 - **de-kirn — Kirn** [cs] missing-language
 - **de-kirn — Kirn** [de] missing-language
@@ -7707,13 +8277,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-oranienburg — Oranienburg** [it] missing-language
 - **de-oranienburg — Oranienburg** [nl] missing-language
 - **de-oranienburg — Oranienburg** [*] photo-alt-missing
-- **de-oschersleben — Oschersleben (Bode)** [cs] missing-language
-- **de-oschersleben — Oschersleben (Bode)** [de] missing-language
-- **de-oschersleben — Oschersleben (Bode)** [en] missing-language
-- **de-oschersleben — Oschersleben (Bode)** [es] missing-language
-- **de-oschersleben — Oschersleben (Bode)** [fr] missing-language
-- **de-oschersleben — Oschersleben (Bode)** [it] missing-language
-- **de-oschersleben — Oschersleben (Bode)** [nl] missing-language
+- **de-oschersleben — Oschersleben (Bode)** [cs] technical — Could not parse locale block
+- **de-oschersleben — Oschersleben (Bode)** [de] technical — Could not parse locale block
+- **de-oschersleben — Oschersleben (Bode)** [en] technical — Could not parse locale block
+- **de-oschersleben — Oschersleben (Bode)** [es] technical — Could not parse locale block
+- **de-oschersleben — Oschersleben (Bode)** [fr] technical — Could not parse locale block
+- **de-oschersleben — Oschersleben (Bode)** [it] technical — Could not parse locale block
+- **de-oschersleben — Oschersleben (Bode)** [nl] technical — Could not parse locale block
 - **de-oschersleben — Oschersleben (Bode)** [*] photo-alt-missing
 - **de-osnabrueck — Osnabrück** [cs] missing-language
 - **de-osnabrueck — Osnabrück** [de] missing-language
@@ -7851,13 +8421,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-prenzlau — Prenzlau** [it] missing-language
 - **de-prenzlau — Prenzlau** [nl] missing-language
 - **de-prenzlau — Prenzlau** [*] photo-alt-missing
-- **de-pruem — Prüm** [cs] missing-language
-- **de-pruem — Prüm** [de] missing-language
-- **de-pruem — Prüm** [en] missing-language
-- **de-pruem — Prüm** [es] missing-language
-- **de-pruem — Prüm** [fr] missing-language
-- **de-pruem — Prüm** [it] missing-language
-- **de-pruem — Prüm** [nl] missing-language
+- **de-pruem — Prüm** [cs] technical — Could not parse locale block
+- **de-pruem — Prüm** [de] technical — Could not parse locale block
+- **de-pruem — Prüm** [en] technical — Could not parse locale block
+- **de-pruem — Prüm** [es] technical — Could not parse locale block
+- **de-pruem — Prüm** [fr] technical — Could not parse locale block
+- **de-pruem — Prüm** [it] technical — Could not parse locale block
+- **de-pruem — Prüm** [nl] technical — Could not parse locale block
 - **de-pruem — Prüm** [*] photo-alt-missing
 - **de-querfurt — Querfurt** [cs] missing-language
 - **de-querfurt — Querfurt** [de] missing-language
@@ -7907,6 +8477,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-recklinghausen — Recklinghausen** [it] missing-language
 - **de-recklinghausen — Recklinghausen** [nl] missing-language
 - **de-recklinghausen — Recklinghausen** [*] photo-alt-missing
+- **de-regen — Regen** [cs] missing-language
+- **de-regen — Regen** [de] missing-language
+- **de-regen — Regen** [en] missing-language
+- **de-regen — Regen** [es] missing-language
+- **de-regen — Regen** [fr] missing-language
+- **de-regen — Regen** [it] missing-language
+- **de-regen — Regen** [nl] missing-language
 - **de-regen — Regen** [cs] html-h1-title-mismatch
 - **de-regen — Regen** [de] title-h1-mismatch — Regen – historische Kreisstadt am Schwarzen Regen im Bayerischen Wald | Europe Explorer <> Regen – eine Stadt zwischen Fluss und Waldlandschaft
 - **de-regen — Regen** [de] html-h1-title-mismatch
@@ -7917,7 +8494,6 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-regen — Regen** [fr] html-h1-title-mismatch
 - **de-regen — Regen** [it] title-h1-mismatch — Regen – città storica della Foresta Bavarese sul fiume Schwarzer Regen | Europe Explorer <> Regen – una città tra fiume e foresta
 - **de-regen — Regen** [it] html-h1-title-mismatch
-- **de-regen — Regen** [nl] technical — Could not parse locale block
 - **de-regen — Regen** [*] photo-alt-missing
 - **de-remagen — Remagen** [cs] missing-language
 - **de-remagen — Remagen** [de] missing-language
@@ -8031,13 +8607,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-rudolstadt — Rudolstadt** [it] missing-language
 - **de-rudolstadt — Rudolstadt** [nl] missing-language
 - **de-rudolstadt — Rudolstadt** [*] photo-alt-missing
-- **de-ruhla — Ruhla** [cs] missing-language
-- **de-ruhla — Ruhla** [de] missing-language
-- **de-ruhla — Ruhla** [en] missing-language
-- **de-ruhla — Ruhla** [es] missing-language
-- **de-ruhla — Ruhla** [fr] missing-language
-- **de-ruhla — Ruhla** [it] missing-language
-- **de-ruhla — Ruhla** [nl] missing-language
+- **de-ruhla — Ruhla** [cs] technical — Could not parse locale block
+- **de-ruhla — Ruhla** [de] technical — Could not parse locale block
+- **de-ruhla — Ruhla** [en] technical — Could not parse locale block
+- **de-ruhla — Ruhla** [es] technical — Could not parse locale block
+- **de-ruhla — Ruhla** [fr] technical — Could not parse locale block
+- **de-ruhla — Ruhla** [it] technical — Could not parse locale block
+- **de-ruhla — Ruhla** [nl] technical — Could not parse locale block
 - **de-ruhla — Ruhla** [*] photo-missing-registry
 - **de-saalfeld-saale — Saalfeld/Saale** [cs] missing-language
 - **de-saalfeld-saale — Saalfeld/Saale** [de] missing-language
@@ -8151,6 +8727,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-schwabach — Schwabach** [it] missing-language
 - **de-schwabach — Schwabach** [nl] missing-language
 - **de-schwabach — Schwabach** [*] photo-alt-missing
+- **de-schwabisch-gmuend — Schwäbisch Gmünd** [cs] missing-language
+- **de-schwabisch-gmuend — Schwäbisch Gmünd** [de] missing-language
+- **de-schwabisch-gmuend — Schwäbisch Gmünd** [en] missing-language
+- **de-schwabisch-gmuend — Schwäbisch Gmünd** [es] missing-language
+- **de-schwabisch-gmuend — Schwäbisch Gmünd** [fr] missing-language
+- **de-schwabisch-gmuend — Schwäbisch Gmünd** [it] missing-language
+- **de-schwabisch-gmuend — Schwäbisch Gmünd** [nl] missing-language
 - **de-schwabisch-gmuend — Schwäbisch Gmünd** [cs] title-h1-mismatch — Schwäbisch Gmünd – středověké město Parlerů a gotického Münsteru | Europe Explorer <> Bádensko-Württembersko · středověké město Štaufů a Parlerů
 - **de-schwabisch-gmuend — Schwäbisch Gmünd** [cs] html-h1-title-mismatch
 - **de-schwabisch-gmuend — Schwäbisch Gmünd** [cs] breadcrumbs-visible-missing
@@ -8169,7 +8752,6 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-schwabisch-gmuend — Schwäbisch Gmünd** [it] title-h1-mismatch — Schwäbisch Gmünd – gotico dei Parler e città imperiale medievale | Europe Explorer <> Baden-Württemberg · città degli Staufer e capolavoro dei Parler
 - **de-schwabisch-gmuend — Schwäbisch Gmünd** [it] html-h1-title-mismatch
 - **de-schwabisch-gmuend — Schwäbisch Gmünd** [it] breadcrumbs-visible-missing
-- **de-schwabisch-gmuend — Schwäbisch Gmünd** [nl] technical — Could not parse locale block
 - **de-schwabisch-gmuend — Schwäbisch Gmünd** [*] photo-alt-missing
 - **de-schwabisch-hall — Schwäbisch Hall** [cs] missing-language
 - **de-schwabisch-hall — Schwäbisch Hall** [de] missing-language
@@ -8867,13 +9449,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-wittingen — Wittingen** [it] missing-language
 - **de-wittingen — Wittingen** [nl] missing-language
 - **de-wittingen — Wittingen** [*] photo-missing-registry
-- **de-wittlich — Wittlich** [cs] missing-language
-- **de-wittlich — Wittlich** [de] missing-language
-- **de-wittlich — Wittlich** [en] missing-language
-- **de-wittlich — Wittlich** [es] missing-language
-- **de-wittlich — Wittlich** [fr] missing-language
-- **de-wittlich — Wittlich** [it] missing-language
-- **de-wittlich — Wittlich** [nl] missing-language
+- **de-wittlich — Wittlich** [cs] technical — Could not parse locale block
+- **de-wittlich — Wittlich** [de] technical — Could not parse locale block
+- **de-wittlich — Wittlich** [en] technical — Could not parse locale block
+- **de-wittlich — Wittlich** [es] technical — Could not parse locale block
+- **de-wittlich — Wittlich** [fr] technical — Could not parse locale block
+- **de-wittlich — Wittlich** [it] technical — Could not parse locale block
+- **de-wittlich — Wittlich** [nl] technical — Could not parse locale block
 - **de-wittlich — Wittlich** [*] photo-alt-missing
 - **de-wittmund — Wittmund** [cs] missing-language
 - **de-wittmund — Wittmund** [de] missing-language
@@ -8955,13 +9537,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **de-zeitz — Zeitz** [it] missing-language
 - **de-zeitz — Zeitz** [nl] missing-language
 - **de-zeitz — Zeitz** [*] photo-alt-missing
-- **de-zell-mosel — Zell (Mosel)** [cs] missing-language
-- **de-zell-mosel — Zell (Mosel)** [de] missing-language
-- **de-zell-mosel — Zell (Mosel)** [en] missing-language
-- **de-zell-mosel — Zell (Mosel)** [es] missing-language
-- **de-zell-mosel — Zell (Mosel)** [fr] missing-language
-- **de-zell-mosel — Zell (Mosel)** [it] missing-language
-- **de-zell-mosel — Zell (Mosel)** [nl] missing-language
+- **de-zell-mosel — Zell (Mosel)** [cs] technical — Could not parse locale block
+- **de-zell-mosel — Zell (Mosel)** [de] technical — Could not parse locale block
+- **de-zell-mosel — Zell (Mosel)** [en] technical — Could not parse locale block
+- **de-zell-mosel — Zell (Mosel)** [es] technical — Could not parse locale block
+- **de-zell-mosel — Zell (Mosel)** [fr] technical — Could not parse locale block
+- **de-zell-mosel — Zell (Mosel)** [it] technical — Could not parse locale block
+- **de-zell-mosel — Zell (Mosel)** [nl] technical — Could not parse locale block
 - **de-zell-mosel — Zell (Mosel)** [*] photo-alt-missing
 - **de-zeulenroda-triebes — Zeulenroda-Triebes** [cs] missing-language
 - **de-zeulenroda-triebes — Zeulenroda-Triebes** [de] missing-language
@@ -9334,6 +9916,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **hr-cakovec — Čakovec** [it] missing-language
 - **hr-cakovec — Čakovec** [nl] missing-language
 - **hr-cakovec — Čakovec** [*] photo-alt-missing
+- **hr-prelog — Prelog** [cs] missing-language
+- **hr-prelog — Prelog** [de] missing-language
+- **hr-prelog — Prelog** [en] missing-language
+- **hr-prelog — Prelog** [es] missing-language
+- **hr-prelog — Prelog** [fr] missing-language
+- **hr-prelog — Prelog** [it] missing-language
+- **hr-prelog — Prelog** [nl] missing-language
 - **hr-prelog — Prelog** [cs] title-h1-mismatch — Prelog – historické město na Drávě a chorvatské „malé moře“ | Europe Explorer <> Prelog – město, kde se Dráva mění v širokou vodní krajinu
 - **hr-prelog — Prelog** [cs] html-h1-title-mismatch
 - **hr-prelog — Prelog** [cs] breadcrumbs-visible-missing
@@ -9888,6 +10477,14 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **hr-primosten — Primošten** [nl] missing-language
 - **hr-primosten — Primošten** [*] photo-alt-missing
 
+### IT/Abruzzo
+
+- **it-abruzzo — Abruzzo** [*] regional-nearest8-source — Regional hub source contains Nearest 8 integration
+
+### IT/Lazio
+
+- **it-lazio — Lazio** [*] regional-nearest8-source — Regional hub source contains Nearest 8 integration
+
 ### IT/Sardegna
 
 - **it-cagliari — Cagliari** [cs] missing-language
@@ -9957,6 +10554,7 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **it-acireale — Acireale** [it] missing-language
 - **it-acireale — Acireale** [nl] missing-language
 - **it-acireale — Acireale** [*] photo-alt-missing
+- **it-sicilia — Sicilia** [*] regional-nearest8-source — Regional hub source contains Nearest 8 integration
 
 ### IT/it-abruzzo
 
@@ -10661,14 +11259,21 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### IT/it-rome
 
-- **it-castel-sant-angelo — Andělský hrad** [cs] missing-language
-- **it-castel-sant-angelo — Andělský hrad** [de] missing-language
-- **it-castel-sant-angelo — Andělský hrad** [en] missing-language
-- **it-castel-sant-angelo — Andělský hrad** [es] missing-language
-- **it-castel-sant-angelo — Andělský hrad** [fr] missing-language
-- **it-castel-sant-angelo — Andělský hrad** [it] missing-language
-- **it-castel-sant-angelo — Andělský hrad** [nl] missing-language
+- **it-castel-sant-angelo — Andělský hrad** [cs] technical — Could not parse locale block
+- **it-castel-sant-angelo — Andělský hrad** [de] technical — Could not parse locale block
+- **it-castel-sant-angelo — Andělský hrad** [en] technical — Could not parse locale block
+- **it-castel-sant-angelo — Andělský hrad** [es] technical — Could not parse locale block
+- **it-castel-sant-angelo — Andělský hrad** [fr] technical — Could not parse locale block
+- **it-castel-sant-angelo — Andělský hrad** [it] technical — Could not parse locale block
+- **it-castel-sant-angelo — Andělský hrad** [nl] technical — Could not parse locale block
 - **it-castel-sant-angelo — Andělský hrad** [*] photo-alt-missing
+- **it-colosseum — Koloseum** [cs] missing-language
+- **it-colosseum — Koloseum** [de] missing-language
+- **it-colosseum — Koloseum** [en] missing-language
+- **it-colosseum — Koloseum** [es] missing-language
+- **it-colosseum — Koloseum** [fr] missing-language
+- **it-colosseum — Koloseum** [it] missing-language
+- **it-colosseum — Koloseum** [nl] missing-language
 - **it-colosseum — Koloseum** [cs] title-h1-mismatch — Koloseum v Římě – příběh Flaviovského amfiteátru | Europe Explorer <> Aréna, která se stala symbolem Říma
 - **it-colosseum — Koloseum** [cs] html-h1-title-mismatch
 - **it-colosseum — Koloseum** [de] title-h1-mismatch — Kolosseum in Rom – Geschichte des flavischen Amphitheaters | Europe Explorer <> Eine Arena wird zum Wahrzeichen Roms
@@ -10684,37 +11289,37 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **it-colosseum — Koloseum** [nl] title-h1-mismatch — Het Colosseum in Rome – geschiedenis van het Flavische amfitheater | Europe Explorer <> De arena die uitgroeide tot symbool van Rome
 - **it-colosseum — Koloseum** [nl] html-h1-title-mismatch
 - **it-colosseum — Koloseum** [*] photo-alt-missing
-- **it-pantheon — Pantheon** [cs] missing-language
-- **it-pantheon — Pantheon** [de] missing-language
-- **it-pantheon — Pantheon** [en] missing-language
-- **it-pantheon — Pantheon** [es] missing-language
-- **it-pantheon — Pantheon** [fr] missing-language
-- **it-pantheon — Pantheon** [it] missing-language
-- **it-pantheon — Pantheon** [nl] missing-language
+- **it-pantheon — Pantheon** [cs] technical — Could not parse locale block
+- **it-pantheon — Pantheon** [de] technical — Could not parse locale block
+- **it-pantheon — Pantheon** [en] technical — Could not parse locale block
+- **it-pantheon — Pantheon** [es] technical — Could not parse locale block
+- **it-pantheon — Pantheon** [fr] technical — Could not parse locale block
+- **it-pantheon — Pantheon** [it] technical — Could not parse locale block
+- **it-pantheon — Pantheon** [nl] technical — Could not parse locale block
 - **it-pantheon — Pantheon** [*] photo-alt-missing
-- **it-piazza-navona — Piazza Navona** [cs] missing-language
-- **it-piazza-navona — Piazza Navona** [de] missing-language
-- **it-piazza-navona — Piazza Navona** [en] missing-language
-- **it-piazza-navona — Piazza Navona** [es] missing-language
-- **it-piazza-navona — Piazza Navona** [fr] missing-language
-- **it-piazza-navona — Piazza Navona** [it] missing-language
-- **it-piazza-navona — Piazza Navona** [nl] missing-language
+- **it-piazza-navona — Piazza Navona** [cs] technical — Could not parse locale block
+- **it-piazza-navona — Piazza Navona** [de] technical — Could not parse locale block
+- **it-piazza-navona — Piazza Navona** [en] technical — Could not parse locale block
+- **it-piazza-navona — Piazza Navona** [es] technical — Could not parse locale block
+- **it-piazza-navona — Piazza Navona** [fr] technical — Could not parse locale block
+- **it-piazza-navona — Piazza Navona** [it] technical — Could not parse locale block
+- **it-piazza-navona — Piazza Navona** [nl] technical — Could not parse locale block
 - **it-piazza-navona — Piazza Navona** [*] photo-alt-missing
-- **it-roman-forum — Roman Forum** [cs] missing-language
-- **it-roman-forum — Roman Forum** [de] missing-language
-- **it-roman-forum — Roman Forum** [en] missing-language
-- **it-roman-forum — Roman Forum** [es] missing-language
-- **it-roman-forum — Roman Forum** [fr] missing-language
-- **it-roman-forum — Roman Forum** [it] missing-language
-- **it-roman-forum — Roman Forum** [nl] missing-language
+- **it-roman-forum — Roman Forum** [cs] technical — Could not parse locale block
+- **it-roman-forum — Roman Forum** [de] technical — Could not parse locale block
+- **it-roman-forum — Roman Forum** [en] technical — Could not parse locale block
+- **it-roman-forum — Roman Forum** [es] technical — Could not parse locale block
+- **it-roman-forum — Roman Forum** [fr] technical — Could not parse locale block
+- **it-roman-forum — Roman Forum** [it] technical — Could not parse locale block
+- **it-roman-forum — Roman Forum** [nl] technical — Could not parse locale block
 - **it-roman-forum — Roman Forum** [*] photo-alt-missing
-- **it-rome-trastevere — Trastevere** [cs] missing-language
-- **it-rome-trastevere — Trastevere** [de] missing-language
-- **it-rome-trastevere — Trastevere** [en] missing-language
-- **it-rome-trastevere — Trastevere** [es] missing-language
-- **it-rome-trastevere — Trastevere** [fr] missing-language
-- **it-rome-trastevere — Trastevere** [it] missing-language
-- **it-rome-trastevere — Trastevere** [nl] missing-language
+- **it-rome-trastevere — Trastevere** [cs] technical — Could not parse locale block
+- **it-rome-trastevere — Trastevere** [de] technical — Could not parse locale block
+- **it-rome-trastevere — Trastevere** [en] technical — Could not parse locale block
+- **it-rome-trastevere — Trastevere** [es] technical — Could not parse locale block
+- **it-rome-trastevere — Trastevere** [fr] technical — Could not parse locale block
+- **it-rome-trastevere — Trastevere** [it] technical — Could not parse locale block
+- **it-rome-trastevere — Trastevere** [nl] technical — Could not parse locale block
 - **it-rome-trastevere — Trastevere** [*] photo-alt-missing
 - **it-spanish-steps — Španělské schody** [cs] missing-language
 - **it-spanish-steps — Španělské schody** [de] missing-language
@@ -11156,6 +11761,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### IT/—
 
+- **it-albano-laziale — Albano Laziale** [cs] missing-language
+- **it-albano-laziale — Albano Laziale** [de] missing-language
+- **it-albano-laziale — Albano Laziale** [en] missing-language
+- **it-albano-laziale — Albano Laziale** [es] missing-language
+- **it-albano-laziale — Albano Laziale** [fr] missing-language
+- **it-albano-laziale — Albano Laziale** [it] missing-language
+- **it-albano-laziale — Albano Laziale** [nl] missing-language
 - **it-albano-laziale — Albano Laziale** [cs] title-h1-mismatch — Albano Laziale – římské Castra Albana a památky legie | Europe Explorer <> Město, v jehož ulicích dodnes žije římská legie
 - **it-albano-laziale — Albano Laziale** [cs] html-h1-title-mismatch
 - **it-albano-laziale — Albano Laziale** [de] title-h1-mismatch — Albano Laziale – Castra Albana und das Erbe der römischen Legion | Europe Explorer <> Eine Stadt, deren Straßen noch immer von einer römischen Legion erzählen
@@ -11187,13 +11799,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **it-bracciano — Bracciano** [it] missing-language
 - **it-bracciano — Bracciano** [nl] missing-language
 - **it-bracciano — Bracciano** [*] photo-alt-missing
-- **it-castel-gandolfo — Castel Gandolfo** [cs] missing-language
-- **it-castel-gandolfo — Castel Gandolfo** [de] missing-language
-- **it-castel-gandolfo — Castel Gandolfo** [en] missing-language
-- **it-castel-gandolfo — Castel Gandolfo** [es] missing-language
-- **it-castel-gandolfo — Castel Gandolfo** [fr] missing-language
-- **it-castel-gandolfo — Castel Gandolfo** [it] missing-language
-- **it-castel-gandolfo — Castel Gandolfo** [nl] missing-language
+- **it-castel-gandolfo — Castel Gandolfo** [cs] technical — Could not parse locale block
+- **it-castel-gandolfo — Castel Gandolfo** [de] technical — Could not parse locale block
+- **it-castel-gandolfo — Castel Gandolfo** [en] technical — Could not parse locale block
+- **it-castel-gandolfo — Castel Gandolfo** [es] technical — Could not parse locale block
+- **it-castel-gandolfo — Castel Gandolfo** [fr] technical — Could not parse locale block
+- **it-castel-gandolfo — Castel Gandolfo** [it] technical — Could not parse locale block
+- **it-castel-gandolfo — Castel Gandolfo** [nl] technical — Could not parse locale block
 - **it-castel-gandolfo — Castel Gandolfo** [*] photo-alt-missing
 - **it-cerveteri — Cerveteri** [cs] missing-language
 - **it-cerveteri — Cerveteri** [de] missing-language
@@ -11226,6 +11838,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **it-fiumicino — Fiumicino** [nl] title-h1-mismatch — Fiumicino – de oude haven van Rome en een levendige vissersstad | Europe Explorer <> Een kuststad waar de geschiedenis van Rome de zee ontmoet
 - **it-fiumicino — Fiumicino** [nl] html-h1-title-mismatch
 - **it-fiumicino — Fiumicino** [*] photo-alt-missing
+- **it-frascati — Frascati** [cs] missing-language
+- **it-frascati — Frascati** [de] missing-language
+- **it-frascati — Frascati** [en] missing-language
+- **it-frascati — Frascati** [es] missing-language
+- **it-frascati — Frascati** [fr] missing-language
+- **it-frascati — Frascati** [it] missing-language
+- **it-frascati — Frascati** [nl] missing-language
 - **it-frascati — Frascati** [cs] title-h1-mismatch — Frascati – Villa Aldobrandini a město vína v Castelli Romani | Europe Explorer <> Město renesančních vil, výhledů na Řím a vína z Albanských vrchů
 - **it-frascati — Frascati** [cs] html-h1-title-mismatch
 - **it-frascati — Frascati** [de] title-h1-mismatch — Frascati – Villa Aldobrandini und die Weinstadt der Castelli Romani | Europe Explorer <> Renaissancevillen, Rom-Panoramen und Wein an den Albaner Bergen
@@ -12034,13 +12653,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### LI/—
 
-- **li-burg-gutenberg — Burg Gutenberg** [cs] missing-language
-- **li-burg-gutenberg — Burg Gutenberg** [de] missing-language
-- **li-burg-gutenberg — Burg Gutenberg** [en] missing-language
-- **li-burg-gutenberg — Burg Gutenberg** [es] missing-language
-- **li-burg-gutenberg — Burg Gutenberg** [fr] missing-language
-- **li-burg-gutenberg — Burg Gutenberg** [it] missing-language
-- **li-burg-gutenberg — Burg Gutenberg** [nl] missing-language
+- **li-burg-gutenberg — Burg Gutenberg** [cs] technical — Could not parse locale block
+- **li-burg-gutenberg — Burg Gutenberg** [de] technical — Could not parse locale block
+- **li-burg-gutenberg — Burg Gutenberg** [en] technical — Could not parse locale block
+- **li-burg-gutenberg — Burg Gutenberg** [es] technical — Could not parse locale block
+- **li-burg-gutenberg — Burg Gutenberg** [fr] technical — Could not parse locale block
+- **li-burg-gutenberg — Burg Gutenberg** [it] technical — Could not parse locale block
+- **li-burg-gutenberg — Burg Gutenberg** [nl] technical — Could not parse locale block
 - **li-burg-gutenberg — Burg Gutenberg** [*] photo-alt-missing
 - **li-vaduz — Vaduz** [cs] missing-language
 - **li-vaduz — Vaduz** [de] missing-language
@@ -12354,13 +12973,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### SK/Banskobystrický kraj
 
-- **sk-banska-bystrica — Banská Bystrica** [cs] missing-language
-- **sk-banska-bystrica — Banská Bystrica** [de] missing-language
-- **sk-banska-bystrica — Banská Bystrica** [en] missing-language
-- **sk-banska-bystrica — Banská Bystrica** [es] missing-language
-- **sk-banska-bystrica — Banská Bystrica** [fr] missing-language
-- **sk-banska-bystrica — Banská Bystrica** [it] missing-language
-- **sk-banska-bystrica — Banská Bystrica** [nl] missing-language
+- **sk-banska-bystrica — Banská Bystrica** [cs] technical — Could not parse locale block
+- **sk-banska-bystrica — Banská Bystrica** [de] technical — Could not parse locale block
+- **sk-banska-bystrica — Banská Bystrica** [en] technical — Could not parse locale block
+- **sk-banska-bystrica — Banská Bystrica** [es] technical — Could not parse locale block
+- **sk-banska-bystrica — Banská Bystrica** [fr] technical — Could not parse locale block
+- **sk-banska-bystrica — Banská Bystrica** [it] technical — Could not parse locale block
+- **sk-banska-bystrica — Banská Bystrica** [nl] technical — Could not parse locale block
 - **sk-banska-bystrica — Banská Bystrica** [*] photo-alt-missing
 - **sk-banska-stiavnica — Banská Štiavnica** [cs] missing-language
 - **sk-banska-stiavnica — Banská Štiavnica** [de] missing-language
@@ -12461,13 +13080,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### SK/Bratislavský kraj
 
-- **sk-bratislava — Bratislava** [cs] missing-language
-- **sk-bratislava — Bratislava** [de] missing-language
-- **sk-bratislava — Bratislava** [en] missing-language
-- **sk-bratislava — Bratislava** [es] missing-language
-- **sk-bratislava — Bratislava** [fr] missing-language
-- **sk-bratislava — Bratislava** [it] missing-language
-- **sk-bratislava — Bratislava** [nl] missing-language
+- **sk-bratislava — Bratislava** [cs] technical — Could not parse locale block
+- **sk-bratislava — Bratislava** [de] technical — Could not parse locale block
+- **sk-bratislava — Bratislava** [en] technical — Could not parse locale block
+- **sk-bratislava — Bratislava** [es] technical — Could not parse locale block
+- **sk-bratislava — Bratislava** [fr] technical — Could not parse locale block
+- **sk-bratislava — Bratislava** [it] technical — Could not parse locale block
+- **sk-bratislava — Bratislava** [nl] technical — Could not parse locale block
 - **sk-bratislava — Bratislava** [*] photo-alt-missing
 - **sk-malacky — Malacky** [cs] title-h1-mismatch — Malacky – Pálffyovský kaštieľ a příběhy Záhoří | Europe Explorer <> Pálffyovské město na cestě krajinou Záhoří
 - **sk-malacky — Malacky** [cs] html-h1-title-mismatch
@@ -12484,21 +13103,21 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **sk-malacky — Malacky** [nl] title-h1-mismatch — Malacky – het Pálffy-landhuis en de verhalen van Záhorie | Europe Explorer <> Een stad van de familie Pálffy in het hart van Záhorie
 - **sk-malacky — Malacky** [nl] html-h1-title-mismatch
 - **sk-malacky — Malacky** [*] photo-alt-missing
-- **sk-pezinok — Pezinok** [cs] missing-language
-- **sk-pezinok — Pezinok** [de] missing-language
-- **sk-pezinok — Pezinok** [en] missing-language
-- **sk-pezinok — Pezinok** [es] missing-language
-- **sk-pezinok — Pezinok** [fr] missing-language
-- **sk-pezinok — Pezinok** [it] missing-language
-- **sk-pezinok — Pezinok** [nl] missing-language
+- **sk-pezinok — Pezinok** [cs] technical — Could not parse locale block
+- **sk-pezinok — Pezinok** [de] technical — Could not parse locale block
+- **sk-pezinok — Pezinok** [en] technical — Could not parse locale block
+- **sk-pezinok — Pezinok** [es] technical — Could not parse locale block
+- **sk-pezinok — Pezinok** [fr] technical — Could not parse locale block
+- **sk-pezinok — Pezinok** [it] technical — Could not parse locale block
+- **sk-pezinok — Pezinok** [nl] technical — Could not parse locale block
 - **sk-pezinok — Pezinok** [*] photo-alt-missing
-- **sk-senec — Senec** [cs] missing-language
-- **sk-senec — Senec** [de] missing-language
-- **sk-senec — Senec** [en] missing-language
-- **sk-senec — Senec** [es] missing-language
-- **sk-senec — Senec** [fr] missing-language
-- **sk-senec — Senec** [it] missing-language
-- **sk-senec — Senec** [nl] missing-language
+- **sk-senec — Senec** [cs] technical — Could not parse locale block
+- **sk-senec — Senec** [de] technical — Could not parse locale block
+- **sk-senec — Senec** [en] technical — Could not parse locale block
+- **sk-senec — Senec** [es] technical — Could not parse locale block
+- **sk-senec — Senec** [fr] technical — Could not parse locale block
+- **sk-senec — Senec** [it] technical — Could not parse locale block
+- **sk-senec — Senec** [nl] technical — Could not parse locale block
 - **sk-senec — Senec** [*] photo-alt-missing
 
 ### SK/Košický kraj
@@ -12511,13 +13130,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **sk-gelnica — Gelnica** [it] missing-language
 - **sk-gelnica — Gelnica** [nl] missing-language
 - **sk-gelnica — Gelnica** [*] photo-alt-missing
-- **sk-kosice — Košice** [cs] missing-language
-- **sk-kosice — Košice** [de] missing-language
-- **sk-kosice — Košice** [en] missing-language
-- **sk-kosice — Košice** [es] missing-language
-- **sk-kosice — Košice** [fr] missing-language
-- **sk-kosice — Košice** [it] missing-language
-- **sk-kosice — Košice** [nl] missing-language
+- **sk-kosice — Košice** [cs] technical — Could not parse locale block
+- **sk-kosice — Košice** [de] technical — Could not parse locale block
+- **sk-kosice — Košice** [en] technical — Could not parse locale block
+- **sk-kosice — Košice** [es] technical — Could not parse locale block
+- **sk-kosice — Košice** [fr] technical — Could not parse locale block
+- **sk-kosice — Košice** [it] technical — Could not parse locale block
+- **sk-kosice — Košice** [nl] technical — Could not parse locale block
 - **sk-kosice — Košice** [*] photo-alt-missing
 - **sk-michalovce — Michalovce** [cs] missing-language
 - **sk-michalovce — Michalovce** [de] missing-language
@@ -12527,6 +13146,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **sk-michalovce — Michalovce** [it] missing-language
 - **sk-michalovce — Michalovce** [nl] missing-language
 - **sk-michalovce — Michalovce** [*] photo-alt-missing
+- **sk-roznava — Rožňava** [cs] missing-language
+- **sk-roznava — Rožňava** [de] missing-language
+- **sk-roznava — Rožňava** [en] missing-language
+- **sk-roznava — Rožňava** [es] missing-language
+- **sk-roznava — Rožňava** [fr] missing-language
+- **sk-roznava — Rožňava** [it] missing-language
+- **sk-roznava — Rožňava** [nl] missing-language
 - **sk-roznava — Rožňava** [cs] title-h1-mismatch — Rožňava – hornické srdce Horního Gemeru | Europe Explorer <> Město, jehož příběh vyrostl z bohatství hor
 - **sk-roznava — Rožňava** [cs] html-h1-title-mismatch
 - **sk-roznava — Rožňava** [de] title-h1-mismatch — Rožňava – Bergbaustadt und historisches Herz des Oberen Gemer | Europe Explorer <> Eine Stadt, geprägt vom Reichtum der Berge
@@ -12542,6 +13168,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **sk-roznava — Rožňava** [nl] title-h1-mismatch — Rožňava – historische mijnstad in Opper-Gemer | Europe Explorer <> Een stad gevormd door de rijkdom van de bergen
 - **sk-roznava — Rožňava** [nl] html-h1-title-mismatch
 - **sk-roznava — Rožňava** [*] photo-alt-missing
+- **sk-sobrance — Sobrance** [cs] missing-language
+- **sk-sobrance — Sobrance** [de] missing-language
+- **sk-sobrance — Sobrance** [en] missing-language
+- **sk-sobrance — Sobrance** [es] missing-language
+- **sk-sobrance — Sobrance** [fr] missing-language
+- **sk-sobrance — Sobrance** [it] missing-language
+- **sk-sobrance — Sobrance** [nl] missing-language
 - **sk-sobrance — Sobrance** [cs] title-h1-mismatch — Sobrance – tržní město Dolního Zemplína | Europe Explorer <> Město na cestě mezi Zemplínem a Vihorlatem
 - **sk-sobrance — Sobrance** [cs] html-h1-title-mismatch
 - **sk-sobrance — Sobrance** [de] title-h1-mismatch — Sobrance – historische Marktstadt am Vihorlat | Europe Explorer <> Eine Stadt zwischen Zemplín und Vihorlat
@@ -12576,77 +13209,77 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### SK/Nitriansky kraj
 
-- **sk-komarno — Komárno** [cs] missing-language
-- **sk-komarno — Komárno** [de] missing-language
-- **sk-komarno — Komárno** [en] missing-language
-- **sk-komarno — Komárno** [es] missing-language
-- **sk-komarno — Komárno** [fr] missing-language
-- **sk-komarno — Komárno** [it] missing-language
-- **sk-komarno — Komárno** [nl] missing-language
+- **sk-komarno — Komárno** [cs] technical — Could not parse locale block
+- **sk-komarno — Komárno** [de] technical — Could not parse locale block
+- **sk-komarno — Komárno** [en] technical — Could not parse locale block
+- **sk-komarno — Komárno** [es] technical — Could not parse locale block
+- **sk-komarno — Komárno** [fr] technical — Could not parse locale block
+- **sk-komarno — Komárno** [it] technical — Could not parse locale block
+- **sk-komarno — Komárno** [nl] technical — Could not parse locale block
 - **sk-komarno — Komárno** [*] photo-alt-missing
-- **sk-levice — Levice** [cs] missing-language
-- **sk-levice — Levice** [de] missing-language
-- **sk-levice — Levice** [en] missing-language
-- **sk-levice — Levice** [es] missing-language
-- **sk-levice — Levice** [fr] missing-language
-- **sk-levice — Levice** [it] missing-language
-- **sk-levice — Levice** [nl] missing-language
+- **sk-levice — Levice** [cs] technical — Could not parse locale block
+- **sk-levice — Levice** [de] technical — Could not parse locale block
+- **sk-levice — Levice** [en] technical — Could not parse locale block
+- **sk-levice — Levice** [es] technical — Could not parse locale block
+- **sk-levice — Levice** [fr] technical — Could not parse locale block
+- **sk-levice — Levice** [it] technical — Could not parse locale block
+- **sk-levice — Levice** [nl] technical — Could not parse locale block
 - **sk-levice — Levice** [*] photo-alt-missing
-- **sk-nitra — Nitra** [cs] missing-language
-- **sk-nitra — Nitra** [de] missing-language
-- **sk-nitra — Nitra** [en] missing-language
-- **sk-nitra — Nitra** [es] missing-language
-- **sk-nitra — Nitra** [fr] missing-language
-- **sk-nitra — Nitra** [it] missing-language
-- **sk-nitra — Nitra** [nl] missing-language
+- **sk-nitra — Nitra** [cs] technical — Could not parse locale block
+- **sk-nitra — Nitra** [de] technical — Could not parse locale block
+- **sk-nitra — Nitra** [en] technical — Could not parse locale block
+- **sk-nitra — Nitra** [es] technical — Could not parse locale block
+- **sk-nitra — Nitra** [fr] technical — Could not parse locale block
+- **sk-nitra — Nitra** [it] technical — Could not parse locale block
+- **sk-nitra — Nitra** [nl] technical — Could not parse locale block
 - **sk-nitra — Nitra** [*] photo-alt-missing
-- **sk-nove-zamky — Nové Zámky** [cs] missing-language
-- **sk-nove-zamky — Nové Zámky** [de] missing-language
-- **sk-nove-zamky — Nové Zámky** [en] missing-language
-- **sk-nove-zamky — Nové Zámky** [es] missing-language
-- **sk-nove-zamky — Nové Zámky** [fr] missing-language
-- **sk-nove-zamky — Nové Zámky** [it] missing-language
-- **sk-nove-zamky — Nové Zámky** [nl] missing-language
+- **sk-nove-zamky — Nové Zámky** [cs] technical — Could not parse locale block
+- **sk-nove-zamky — Nové Zámky** [de] technical — Could not parse locale block
+- **sk-nove-zamky — Nové Zámky** [en] technical — Could not parse locale block
+- **sk-nove-zamky — Nové Zámky** [es] technical — Could not parse locale block
+- **sk-nove-zamky — Nové Zámky** [fr] technical — Could not parse locale block
+- **sk-nove-zamky — Nové Zámky** [it] technical — Could not parse locale block
+- **sk-nove-zamky — Nové Zámky** [nl] technical — Could not parse locale block
 - **sk-nove-zamky — Nové Zámky** [*] photo-alt-missing
-- **sk-sahy — Šahy** [cs] missing-language
-- **sk-sahy — Šahy** [de] missing-language
-- **sk-sahy — Šahy** [en] missing-language
-- **sk-sahy — Šahy** [es] missing-language
-- **sk-sahy — Šahy** [fr] missing-language
-- **sk-sahy — Šahy** [it] missing-language
-- **sk-sahy — Šahy** [nl] missing-language
+- **sk-sahy — Šahy** [cs] technical — Could not parse locale block
+- **sk-sahy — Šahy** [de] technical — Could not parse locale block
+- **sk-sahy — Šahy** [en] technical — Could not parse locale block
+- **sk-sahy — Šahy** [es] technical — Could not parse locale block
+- **sk-sahy — Šahy** [fr] technical — Could not parse locale block
+- **sk-sahy — Šahy** [it] technical — Could not parse locale block
+- **sk-sahy — Šahy** [nl] technical — Could not parse locale block
 - **sk-sahy — Šahy** [*] photo-alt-missing
-- **sk-sala — Šaľa** [cs] missing-language
-- **sk-sala — Šaľa** [de] missing-language
-- **sk-sala — Šaľa** [en] missing-language
-- **sk-sala — Šaľa** [es] missing-language
-- **sk-sala — Šaľa** [fr] missing-language
-- **sk-sala — Šaľa** [it] missing-language
-- **sk-sala — Šaľa** [nl] missing-language
+- **sk-sala — Šaľa** [cs] technical — Could not parse locale block
+- **sk-sala — Šaľa** [de] technical — Could not parse locale block
+- **sk-sala — Šaľa** [en] technical — Could not parse locale block
+- **sk-sala — Šaľa** [es] technical — Could not parse locale block
+- **sk-sala — Šaľa** [fr] technical — Could not parse locale block
+- **sk-sala — Šaľa** [it] technical — Could not parse locale block
+- **sk-sala — Šaľa** [nl] technical — Could not parse locale block
 - **sk-sala — Šaľa** [*] photo-alt-missing
-- **sk-surany — Šurany** [cs] missing-language
-- **sk-surany — Šurany** [de] missing-language
-- **sk-surany — Šurany** [en] missing-language
-- **sk-surany — Šurany** [es] missing-language
-- **sk-surany — Šurany** [fr] missing-language
-- **sk-surany — Šurany** [it] missing-language
-- **sk-surany — Šurany** [nl] missing-language
+- **sk-surany — Šurany** [cs] technical — Could not parse locale block
+- **sk-surany — Šurany** [de] technical — Could not parse locale block
+- **sk-surany — Šurany** [en] technical — Could not parse locale block
+- **sk-surany — Šurany** [es] technical — Could not parse locale block
+- **sk-surany — Šurany** [fr] technical — Could not parse locale block
+- **sk-surany — Šurany** [it] technical — Could not parse locale block
+- **sk-surany — Šurany** [nl] technical — Could not parse locale block
 - **sk-surany — Šurany** [*] photo-alt-missing
-- **sk-topolcany — Topoľčany** [cs] missing-language
-- **sk-topolcany — Topoľčany** [de] missing-language
-- **sk-topolcany — Topoľčany** [en] missing-language
-- **sk-topolcany — Topoľčany** [es] missing-language
-- **sk-topolcany — Topoľčany** [fr] missing-language
-- **sk-topolcany — Topoľčany** [it] missing-language
-- **sk-topolcany — Topoľčany** [nl] missing-language
+- **sk-topolcany — Topoľčany** [cs] technical — Could not parse locale block
+- **sk-topolcany — Topoľčany** [de] technical — Could not parse locale block
+- **sk-topolcany — Topoľčany** [en] technical — Could not parse locale block
+- **sk-topolcany — Topoľčany** [es] technical — Could not parse locale block
+- **sk-topolcany — Topoľčany** [fr] technical — Could not parse locale block
+- **sk-topolcany — Topoľčany** [it] technical — Could not parse locale block
+- **sk-topolcany — Topoľčany** [nl] technical — Could not parse locale block
 - **sk-topolcany — Topoľčany** [*] photo-alt-missing
-- **sk-zlate-moravce — Zlaté Moravce** [cs] missing-language
-- **sk-zlate-moravce — Zlaté Moravce** [de] missing-language
-- **sk-zlate-moravce — Zlaté Moravce** [en] missing-language
-- **sk-zlate-moravce — Zlaté Moravce** [es] missing-language
-- **sk-zlate-moravce — Zlaté Moravce** [fr] missing-language
-- **sk-zlate-moravce — Zlaté Moravce** [it] missing-language
-- **sk-zlate-moravce — Zlaté Moravce** [nl] missing-language
+- **sk-zlate-moravce — Zlaté Moravce** [cs] technical — Could not parse locale block
+- **sk-zlate-moravce — Zlaté Moravce** [de] technical — Could not parse locale block
+- **sk-zlate-moravce — Zlaté Moravce** [en] technical — Could not parse locale block
+- **sk-zlate-moravce — Zlaté Moravce** [es] technical — Could not parse locale block
+- **sk-zlate-moravce — Zlaté Moravce** [fr] technical — Could not parse locale block
+- **sk-zlate-moravce — Zlaté Moravce** [it] technical — Could not parse locale block
+- **sk-zlate-moravce — Zlaté Moravce** [nl] technical — Could not parse locale block
 - **sk-zlate-moravce — Zlaté Moravce** [*] photo-alt-missing
 
 ### SK/Prešovský kraj
@@ -12798,13 +13431,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **sk-dubnica-nad-vahom — Dubnica nad Váhom** [it] missing-language
 - **sk-dubnica-nad-vahom — Dubnica nad Váhom** [nl] missing-language
 - **sk-dubnica-nad-vahom — Dubnica nad Váhom** [*] photo-alt-missing
-- **sk-ilava — Ilava** [cs] missing-language
-- **sk-ilava — Ilava** [de] missing-language
-- **sk-ilava — Ilava** [en] missing-language
-- **sk-ilava — Ilava** [es] missing-language
-- **sk-ilava — Ilava** [fr] missing-language
-- **sk-ilava — Ilava** [it] missing-language
-- **sk-ilava — Ilava** [nl] missing-language
+- **sk-ilava — Ilava** [cs] technical — Could not parse locale block
+- **sk-ilava — Ilava** [de] technical — Could not parse locale block
+- **sk-ilava — Ilava** [en] technical — Could not parse locale block
+- **sk-ilava — Ilava** [es] technical — Could not parse locale block
+- **sk-ilava — Ilava** [fr] technical — Could not parse locale block
+- **sk-ilava — Ilava** [it] technical — Could not parse locale block
+- **sk-ilava — Ilava** [nl] technical — Could not parse locale block
 - **sk-ilava — Ilava** [*] photo-alt-missing
 - **sk-myjava — Myjava** [cs] missing-language
 - **sk-myjava — Myjava** [de] missing-language
@@ -12837,13 +13470,13 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **sk-partizanske — Partizánske** [it] missing-language
 - **sk-partizanske — Partizánske** [nl] missing-language
 - **sk-partizanske — Partizánske** [*] photo-missing-registry
-- **sk-povazska-bystrica — Považská Bystrica** [cs] missing-language
-- **sk-povazska-bystrica — Považská Bystrica** [de] missing-language
-- **sk-povazska-bystrica — Považská Bystrica** [en] missing-language
-- **sk-povazska-bystrica — Považská Bystrica** [es] missing-language
-- **sk-povazska-bystrica — Považská Bystrica** [fr] missing-language
-- **sk-povazska-bystrica — Považská Bystrica** [it] missing-language
-- **sk-povazska-bystrica — Považská Bystrica** [nl] missing-language
+- **sk-povazska-bystrica — Považská Bystrica** [cs] technical — Could not parse locale block
+- **sk-povazska-bystrica — Považská Bystrica** [de] technical — Could not parse locale block
+- **sk-povazska-bystrica — Považská Bystrica** [en] technical — Could not parse locale block
+- **sk-povazska-bystrica — Považská Bystrica** [es] technical — Could not parse locale block
+- **sk-povazska-bystrica — Považská Bystrica** [fr] technical — Could not parse locale block
+- **sk-povazska-bystrica — Považská Bystrica** [it] technical — Could not parse locale block
+- **sk-povazska-bystrica — Považská Bystrica** [nl] technical — Could not parse locale block
 - **sk-povazska-bystrica — Považská Bystrica** [*] photo-alt-missing
 - **sk-prievidza — Prievidza** [cs] missing-language
 - **sk-prievidza — Prievidza** [de] missing-language
@@ -12950,77 +13583,77 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **sk-bratislava-castle — Bratislavský hrad** [it] missing-language
 - **sk-bratislava-castle — Bratislavský hrad** [nl] missing-language
 - **sk-bratislava-castle — Bratislavský hrad** [*] photo-alt-missing
-- **sk-bratislava-devin — Hrad Devín** [cs] missing-language
-- **sk-bratislava-devin — Hrad Devín** [de] missing-language
-- **sk-bratislava-devin — Hrad Devín** [en] missing-language
-- **sk-bratislava-devin — Hrad Devín** [es] missing-language
-- **sk-bratislava-devin — Hrad Devín** [fr] missing-language
-- **sk-bratislava-devin — Hrad Devín** [it] missing-language
-- **sk-bratislava-devin — Hrad Devín** [nl] missing-language
+- **sk-bratislava-devin — Hrad Devín** [cs] technical — Could not parse locale block
+- **sk-bratislava-devin — Hrad Devín** [de] technical — Could not parse locale block
+- **sk-bratislava-devin — Hrad Devín** [en] technical — Could not parse locale block
+- **sk-bratislava-devin — Hrad Devín** [es] technical — Could not parse locale block
+- **sk-bratislava-devin — Hrad Devín** [fr] technical — Could not parse locale block
+- **sk-bratislava-devin — Hrad Devín** [it] technical — Could not parse locale block
+- **sk-bratislava-devin — Hrad Devín** [nl] technical — Could not parse locale block
 - **sk-bratislava-devin — Hrad Devín** [*] photo-alt-missing
-- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [cs] missing-language
-- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [de] missing-language
-- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [en] missing-language
-- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [es] missing-language
-- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [fr] missing-language
-- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [it] missing-language
-- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [nl] missing-language
+- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [cs] technical — Could not parse locale block
+- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [de] technical — Could not parse locale block
+- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [en] technical — Could not parse locale block
+- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [es] technical — Could not parse locale block
+- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [fr] technical — Could not parse locale block
+- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [it] technical — Could not parse locale block
+- **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [nl] technical — Could not parse locale block
 - **sk-bratislava-eurovea-waterfront — Nábrežie Eurovea** [*] photo-alt-missing
-- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [cs] missing-language
-- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [de] missing-language
-- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [en] missing-language
-- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [es] missing-language
-- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [fr] missing-language
-- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [it] missing-language
-- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [nl] missing-language
+- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [cs] technical — Could not parse locale block
+- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [de] technical — Could not parse locale block
+- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [en] technical — Could not parse locale block
+- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [es] technical — Could not parse locale block
+- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [fr] technical — Could not parse locale block
+- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [it] technical — Could not parse locale block
+- **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [nl] technical — Could not parse locale block
 - **sk-bratislava-grassalkovich-palace — Grasalkovičův palác** [*] photo-alt-missing
-- **sk-bratislava-modry-kostolik — Modrý kostolík** [cs] missing-language
-- **sk-bratislava-modry-kostolik — Modrý kostolík** [de] missing-language
-- **sk-bratislava-modry-kostolik — Modrý kostolík** [en] missing-language
-- **sk-bratislava-modry-kostolik — Modrý kostolík** [es] missing-language
-- **sk-bratislava-modry-kostolik — Modrý kostolík** [fr] missing-language
-- **sk-bratislava-modry-kostolik — Modrý kostolík** [it] missing-language
-- **sk-bratislava-modry-kostolik — Modrý kostolík** [nl] missing-language
+- **sk-bratislava-modry-kostolik — Modrý kostolík** [cs] technical — Could not parse locale block
+- **sk-bratislava-modry-kostolik — Modrý kostolík** [de] technical — Could not parse locale block
+- **sk-bratislava-modry-kostolik — Modrý kostolík** [en] technical — Could not parse locale block
+- **sk-bratislava-modry-kostolik — Modrý kostolík** [es] technical — Could not parse locale block
+- **sk-bratislava-modry-kostolik — Modrý kostolík** [fr] technical — Could not parse locale block
+- **sk-bratislava-modry-kostolik — Modrý kostolík** [it] technical — Could not parse locale block
+- **sk-bratislava-modry-kostolik — Modrý kostolík** [nl] technical — Could not parse locale block
 - **sk-bratislava-modry-kostolik — Modrý kostolík** [*] photo-alt-missing
-- **sk-bratislava-primatial-palace — Primaciální palác** [cs] missing-language
-- **sk-bratislava-primatial-palace — Primaciální palác** [de] missing-language
-- **sk-bratislava-primatial-palace — Primaciální palác** [en] missing-language
-- **sk-bratislava-primatial-palace — Primaciální palác** [es] missing-language
-- **sk-bratislava-primatial-palace — Primaciální palác** [fr] missing-language
-- **sk-bratislava-primatial-palace — Primaciální palác** [it] missing-language
-- **sk-bratislava-primatial-palace — Primaciální palác** [nl] missing-language
+- **sk-bratislava-primatial-palace — Primaciální palác** [cs] technical — Could not parse locale block
+- **sk-bratislava-primatial-palace — Primaciální palác** [de] technical — Could not parse locale block
+- **sk-bratislava-primatial-palace — Primaciální palác** [en] technical — Could not parse locale block
+- **sk-bratislava-primatial-palace — Primaciální palác** [es] technical — Could not parse locale block
+- **sk-bratislava-primatial-palace — Primaciální palác** [fr] technical — Could not parse locale block
+- **sk-bratislava-primatial-palace — Primaciální palác** [it] technical — Could not parse locale block
+- **sk-bratislava-primatial-palace — Primaciální palác** [nl] technical — Could not parse locale block
 - **sk-bratislava-primatial-palace — Primaciální palác** [*] photo-alt-missing
-- **sk-bratislava-slavin — Slavín** [cs] missing-language
-- **sk-bratislava-slavin — Slavín** [de] missing-language
-- **sk-bratislava-slavin — Slavín** [en] missing-language
-- **sk-bratislava-slavin — Slavín** [es] missing-language
-- **sk-bratislava-slavin — Slavín** [fr] missing-language
-- **sk-bratislava-slavin — Slavín** [it] missing-language
-- **sk-bratislava-slavin — Slavín** [nl] missing-language
+- **sk-bratislava-slavin — Slavín** [cs] technical — Could not parse locale block
+- **sk-bratislava-slavin — Slavín** [de] technical — Could not parse locale block
+- **sk-bratislava-slavin — Slavín** [en] technical — Could not parse locale block
+- **sk-bratislava-slavin — Slavín** [es] technical — Could not parse locale block
+- **sk-bratislava-slavin — Slavín** [fr] technical — Could not parse locale block
+- **sk-bratislava-slavin — Slavín** [it] technical — Could not parse locale block
+- **sk-bratislava-slavin — Slavín** [nl] technical — Could not parse locale block
 - **sk-bratislava-slavin — Slavín** [*] photo-alt-missing
-- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [cs] missing-language
-- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [de] missing-language
-- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [en] missing-language
-- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [es] missing-language
-- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [fr] missing-language
-- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [it] missing-language
-- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [nl] missing-language
+- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [cs] technical — Could not parse locale block
+- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [de] technical — Could not parse locale block
+- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [en] technical — Could not parse locale block
+- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [es] technical — Could not parse locale block
+- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [fr] technical — Could not parse locale block
+- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [it] technical — Could not parse locale block
+- **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [nl] technical — Could not parse locale block
 - **sk-bratislava-st-martins-cathedral — Dóm sv. Martina** [*] photo-alt-missing
-- **sk-bratislava-stara-radnica — Stará radnica** [cs] missing-language
-- **sk-bratislava-stara-radnica — Stará radnica** [de] missing-language
-- **sk-bratislava-stara-radnica — Stará radnica** [en] missing-language
-- **sk-bratislava-stara-radnica — Stará radnica** [es] missing-language
-- **sk-bratislava-stara-radnica — Stará radnica** [fr] missing-language
-- **sk-bratislava-stara-radnica — Stará radnica** [it] missing-language
-- **sk-bratislava-stara-radnica — Stará radnica** [nl] missing-language
+- **sk-bratislava-stara-radnica — Stará radnica** [cs] technical — Could not parse locale block
+- **sk-bratislava-stara-radnica — Stará radnica** [de] technical — Could not parse locale block
+- **sk-bratislava-stara-radnica — Stará radnica** [en] technical — Could not parse locale block
+- **sk-bratislava-stara-radnica — Stará radnica** [es] technical — Could not parse locale block
+- **sk-bratislava-stara-radnica — Stará radnica** [fr] technical — Could not parse locale block
+- **sk-bratislava-stara-radnica — Stará radnica** [it] technical — Could not parse locale block
+- **sk-bratislava-stara-radnica — Stará radnica** [nl] technical — Could not parse locale block
 - **sk-bratislava-stara-radnica — Stará radnica** [*] photo-alt-missing
-- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [cs] missing-language
-- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [de] missing-language
-- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [en] missing-language
-- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [es] missing-language
-- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [fr] missing-language
-- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [it] missing-language
-- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [nl] missing-language
+- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [cs] technical — Could not parse locale block
+- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [de] technical — Could not parse locale block
+- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [en] technical — Could not parse locale block
+- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [es] technical — Could not parse locale block
+- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [fr] technical — Could not parse locale block
+- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [it] technical — Could not parse locale block
+- **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [nl] technical — Could not parse locale block
 - **sk-bratislava-ufo — UFO – vyhlídková věž a restaurace** [*] photo-alt-missing
 
 ### SK/sk-moldava-nad-bodvou
@@ -13167,29 +13800,29 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 - **sk-dreveny-kostol-vsetkych-svatych — Dřevěný kostel Všech svatých** [it] missing-language
 - **sk-dreveny-kostol-vsetkych-svatych — Dřevěný kostel Všech svatých** [nl] missing-language
 - **sk-dreveny-kostol-vsetkych-svatych — Dřevěný kostel Všech svatých** [*] photo-alt-missing
-- **sk-dunajska-streda — Dunajská Streda** [cs] missing-language
-- **sk-dunajska-streda — Dunajská Streda** [de] missing-language
-- **sk-dunajska-streda — Dunajská Streda** [en] missing-language
-- **sk-dunajska-streda — Dunajská Streda** [es] missing-language
-- **sk-dunajska-streda — Dunajská Streda** [fr] missing-language
-- **sk-dunajska-streda — Dunajská Streda** [it] missing-language
-- **sk-dunajska-streda — Dunajská Streda** [nl] missing-language
+- **sk-dunajska-streda — Dunajská Streda** [cs] technical — Could not parse locale block
+- **sk-dunajska-streda — Dunajská Streda** [de] technical — Could not parse locale block
+- **sk-dunajska-streda — Dunajská Streda** [en] technical — Could not parse locale block
+- **sk-dunajska-streda — Dunajská Streda** [es] technical — Could not parse locale block
+- **sk-dunajska-streda — Dunajská Streda** [fr] technical — Could not parse locale block
+- **sk-dunajska-streda — Dunajská Streda** [it] technical — Could not parse locale block
+- **sk-dunajska-streda — Dunajská Streda** [nl] technical — Could not parse locale block
 - **sk-dunajska-streda — Dunajská Streda** [*] photo-alt-missing
-- **sk-galanta — Galanta** [cs] missing-language
-- **sk-galanta — Galanta** [de] missing-language
-- **sk-galanta — Galanta** [en] missing-language
-- **sk-galanta — Galanta** [es] missing-language
-- **sk-galanta — Galanta** [fr] missing-language
-- **sk-galanta — Galanta** [it] missing-language
-- **sk-galanta — Galanta** [nl] missing-language
+- **sk-galanta — Galanta** [cs] technical — Could not parse locale block
+- **sk-galanta — Galanta** [de] technical — Could not parse locale block
+- **sk-galanta — Galanta** [en] technical — Could not parse locale block
+- **sk-galanta — Galanta** [es] technical — Could not parse locale block
+- **sk-galanta — Galanta** [fr] technical — Could not parse locale block
+- **sk-galanta — Galanta** [it] technical — Could not parse locale block
+- **sk-galanta — Galanta** [nl] technical — Could not parse locale block
 - **sk-galanta — Galanta** [*] photo-alt-missing
-- **sk-hlohovec — Hlohovec** [cs] missing-language
-- **sk-hlohovec — Hlohovec** [de] missing-language
-- **sk-hlohovec — Hlohovec** [en] missing-language
-- **sk-hlohovec — Hlohovec** [es] missing-language
-- **sk-hlohovec — Hlohovec** [fr] missing-language
-- **sk-hlohovec — Hlohovec** [it] missing-language
-- **sk-hlohovec — Hlohovec** [nl] missing-language
+- **sk-hlohovec — Hlohovec** [cs] technical — Could not parse locale block
+- **sk-hlohovec — Hlohovec** [de] technical — Could not parse locale block
+- **sk-hlohovec — Hlohovec** [en] technical — Could not parse locale block
+- **sk-hlohovec — Hlohovec** [es] technical — Could not parse locale block
+- **sk-hlohovec — Hlohovec** [fr] technical — Could not parse locale block
+- **sk-hlohovec — Hlohovec** [it] technical — Could not parse locale block
+- **sk-hlohovec — Hlohovec** [nl] technical — Could not parse locale block
 - **sk-hlohovec — Hlohovec** [*] photo-alt-missing
 
 ### SM/—
@@ -13205,37 +13838,37 @@ Generated: 2026-12-31T09:57:06.453Z | Registry active published/source_implement
 
 ### VA/it-rome
 
-- **it-santa-maria-maggiore — Santa Maria Maggiore** [cs] missing-language
-- **it-santa-maria-maggiore — Santa Maria Maggiore** [de] missing-language
-- **it-santa-maria-maggiore — Santa Maria Maggiore** [en] missing-language
-- **it-santa-maria-maggiore — Santa Maria Maggiore** [es] missing-language
-- **it-santa-maria-maggiore — Santa Maria Maggiore** [fr] missing-language
-- **it-santa-maria-maggiore — Santa Maria Maggiore** [it] missing-language
-- **it-santa-maria-maggiore — Santa Maria Maggiore** [nl] missing-language
+- **it-santa-maria-maggiore — Santa Maria Maggiore** [cs] technical — Could not parse locale block
+- **it-santa-maria-maggiore — Santa Maria Maggiore** [de] technical — Could not parse locale block
+- **it-santa-maria-maggiore — Santa Maria Maggiore** [en] technical — Could not parse locale block
+- **it-santa-maria-maggiore — Santa Maria Maggiore** [es] technical — Could not parse locale block
+- **it-santa-maria-maggiore — Santa Maria Maggiore** [fr] technical — Could not parse locale block
+- **it-santa-maria-maggiore — Santa Maria Maggiore** [it] technical — Could not parse locale block
+- **it-santa-maria-maggiore — Santa Maria Maggiore** [nl] technical — Could not parse locale block
 - **it-santa-maria-maggiore — Santa Maria Maggiore** [*] photo-alt-missing
-- **it-sistine-chapel — Sixtinská kaple** [cs] missing-language
-- **it-sistine-chapel — Sixtinská kaple** [de] missing-language
-- **it-sistine-chapel — Sixtinská kaple** [en] missing-language
-- **it-sistine-chapel — Sixtinská kaple** [es] missing-language
-- **it-sistine-chapel — Sixtinská kaple** [fr] missing-language
-- **it-sistine-chapel — Sixtinská kaple** [it] missing-language
-- **it-sistine-chapel — Sixtinská kaple** [nl] missing-language
+- **it-sistine-chapel — Sixtinská kaple** [cs] technical — Could not parse locale block
+- **it-sistine-chapel — Sixtinská kaple** [de] technical — Could not parse locale block
+- **it-sistine-chapel — Sixtinská kaple** [en] technical — Could not parse locale block
+- **it-sistine-chapel — Sixtinská kaple** [es] technical — Could not parse locale block
+- **it-sistine-chapel — Sixtinská kaple** [fr] technical — Could not parse locale block
+- **it-sistine-chapel — Sixtinská kaple** [it] technical — Could not parse locale block
+- **it-sistine-chapel — Sixtinská kaple** [nl] technical — Could not parse locale block
 - **it-sistine-chapel — Sixtinská kaple** [*] photo-alt-missing
-- **it-st-peters-basilica — Bazilika svatého Petra** [cs] missing-language
-- **it-st-peters-basilica — Bazilika svatého Petra** [de] missing-language
-- **it-st-peters-basilica — Bazilika svatého Petra** [en] missing-language
-- **it-st-peters-basilica — Bazilika svatého Petra** [es] missing-language
-- **it-st-peters-basilica — Bazilika svatého Petra** [fr] missing-language
-- **it-st-peters-basilica — Bazilika svatého Petra** [it] missing-language
-- **it-st-peters-basilica — Bazilika svatého Petra** [nl] missing-language
+- **it-st-peters-basilica — Bazilika svatého Petra** [cs] technical — Could not parse locale block
+- **it-st-peters-basilica — Bazilika svatého Petra** [de] technical — Could not parse locale block
+- **it-st-peters-basilica — Bazilika svatého Petra** [en] technical — Could not parse locale block
+- **it-st-peters-basilica — Bazilika svatého Petra** [es] technical — Could not parse locale block
+- **it-st-peters-basilica — Bazilika svatého Petra** [fr] technical — Could not parse locale block
+- **it-st-peters-basilica — Bazilika svatého Petra** [it] technical — Could not parse locale block
+- **it-st-peters-basilica — Bazilika svatého Petra** [nl] technical — Could not parse locale block
 - **it-st-peters-basilica — Bazilika svatého Petra** [*] photo-alt-missing
-- **it-st-peters-square — Svatopetrské náměstí** [cs] missing-language
-- **it-st-peters-square — Svatopetrské náměstí** [de] missing-language
-- **it-st-peters-square — Svatopetrské náměstí** [en] missing-language
-- **it-st-peters-square — Svatopetrské náměstí** [es] missing-language
-- **it-st-peters-square — Svatopetrské náměstí** [fr] missing-language
-- **it-st-peters-square — Svatopetrské náměstí** [it] missing-language
-- **it-st-peters-square — Svatopetrské náměstí** [nl] missing-language
+- **it-st-peters-square — Svatopetrské náměstí** [cs] technical — Could not parse locale block
+- **it-st-peters-square — Svatopetrské náměstí** [de] technical — Could not parse locale block
+- **it-st-peters-square — Svatopetrské náměstí** [en] technical — Could not parse locale block
+- **it-st-peters-square — Svatopetrské náměstí** [es] technical — Could not parse locale block
+- **it-st-peters-square — Svatopetrské náměstí** [fr] technical — Could not parse locale block
+- **it-st-peters-square — Svatopetrské náměstí** [it] technical — Could not parse locale block
+- **it-st-peters-square — Svatopetrské náměstí** [nl] technical — Could not parse locale block
 - **it-st-peters-square — Svatopetrské náměstí** [*] photo-alt-missing
 - **it-vatican-museums — Vatikánská muzea** [cs] missing-language
 - **it-vatican-museums — Vatikánská muzea** [de] missing-language
