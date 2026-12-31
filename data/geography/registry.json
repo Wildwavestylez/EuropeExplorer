@@ -1,5 +1,5 @@
 {
-  "registry_version": 1940,
+  "registry_version": 1941,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102927,6 +102927,68 @@
         "https://www.zadar.hr/en/destinations/nin-riviera/vir"
       ],
       "editorial_notes": "Samostatná globální SEO destinace – ostrovní letovisko Vir v Zadarské župě, propojené mostem s pevninou. První písemná zmínka o ostrově v listině krále Petra Krešimira IV. z roku 1069; římská Via Communis spojovala oblast s Ninem, archeologické stopy Liburnů od 9. století př. n. l. Hlavní historická dominanta: benátská pevnost Kaštelina z počátku 16. století jako útočiště před osmanskými nájezdy; maják Villa Lanterna z roku 1881; kostel sv. Jana Křtitele z 13./14. století; současný kostel sv. Jiří z roku 1845; v Smratině archeologický nález dvou kostelů v jednom (6. a 12. století). 89 rodin ostrov společně vykoupilo v roce 1908, výroční připomínka 13. srpna. Mapový bod reprezentuje centrum Vira: 44.2990,15.0850, zoom 15. Hero foto: Kastelina fortress and Velebit mountain range from Vir.jpg, Cro-Cop, Wikimedia Commons, CC BY 4.0. Zdroje: oficiální turistický portál Vir, Vir Tourist Board, Zadar region tourist board a Wikimedia Commons."
+    },
+    {
+      "id": "hr-primosten",
+      "name": "Primošten",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/primosten",
+      "source_file": "seo-pages/places/croatia/primosten.js",
+      "coordinates": {
+        "lat": 43.5866,
+        "lon": 15.923
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Primošten",
+        "de": "Primošten",
+        "en": "Primošten",
+        "es": "Primošten",
+        "fr": "Primošten",
+        "it": "Primošten",
+        "nl": "Primošten"
+      },
+      "aliases": [
+        "Primosten",
+        "Primošten Croatia",
+        "Primošten near Šibenik",
+        "Primošten old town"
+      ],
+      "sources": [
+        "https://www.visitsibenik.hr/en/destinacije/primosten",
+        "https://whc.unesco.org/en/tentativelists/5102/",
+        "https://visitprimosten.com/wp-content/uploads/2026/04/brosure-HR_EN.pdf",
+        "https://commons.wikimedia.org/wiki/File:Primo%C5%A1ten_-_Croatia_-_panoramio.jpg"
+      ],
+      "official_sources": [
+        "https://www.visitsibenik.hr/en/destinacije/primosten",
+        "https://visitprimosten.com/wp-content/uploads/2026/04/brosure-HR_EN.pdf",
+        "https://whc.unesco.org/en/tentativelists/5102/"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Primo%C5%A1ten_-_Croatia_-_panoramio.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Primo%C5%A1ten_-_Croatia_-_panoramio.jpg",
+        "author": "Václav Oujezský",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "editorial_notes": "Historické dalmatské pobřežní městečko na poloostrově, původně ostrově propojeném s pevninou mostem; staré kamenné jádro a kostel sv. Jiří, rybářská tradice, pláže Raduča a okolní vinice Babić. Krajina Bucavac Veliki tvořená drobnými parcelami a suchými kamennými zídkami je na předběžném seznamu UNESCO. Reprezentativní mapový bod starého města 43.5866,15.9230, zoom 16. Zdroje: Visit Šibenik, Visit Primošten official guide, UNESCO Tentative List and Wikimedia Commons image."
     }
   ],
   "version": 1751

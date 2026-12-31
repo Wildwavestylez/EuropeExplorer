@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-primosten",
+      "name": "Primošten",
+      "route": "/places/croatia/primosten",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.5866,
+        "lon": 15.923
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Primošten",
+        "de": "Primošten",
+        "en": "Primošten",
+        "es": "Primošten",
+        "fr": "Primošten",
+        "it": "Primošten",
+        "nl": "Primošten"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-sibenik",
       "name": "Šibenik",
       "route": "/places/croatia/sibenik",
