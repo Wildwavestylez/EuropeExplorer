@@ -1,5 +1,5 @@
 {
-  "registry_version": 1924,
+  "registry_version": 1925,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-31",
   "supported_languages": [
@@ -102068,6 +102068,67 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "editorial_notes": "Samostatná městská SEO destinace: Prelog v jižní části Međimurje na Drávě a u nádrže Dubrava. První písemná zmínka 6. 12. 1264; tradiční historické obchodní sídlo spojené s přechodem přes Drávu a regionálními obchodními cestami. V centru barokní kostel sv. Jakuba, muzeum Croata Insulanus s regionálními a archeologickými sbírkami. Současný charakter tvoří také Jezero Dubrava, velká drávská nádrž přezdívaná místními „Priločko more“, Marina Prelog a sportovně-rekreační zóna s cyklistikou a vodními aktivitami. Mapový bod městského centra 46.3339,16.6179, zoom 16; global discovery scope. Hero fotografie Marina Prelog.jpg, Silverije, Wikimedia Commons, CC0 1.0. Zdroje: město Prelog, Visit Prelog, Visit Međimurje, turistická brožura TZ Prelog."
+    },
+    {
+      "id": "hr-grad-zagreb",
+      "name": "Grad Zagreb",
+      "country_code": "HR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/croatia/grad-zagreb",
+      "source_file": "seo-pages/places/croatia/grad-zagreb.js",
+      "coordinates": {
+        "lat": 45.8131,
+        "lon": 15.9775
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grad Zagreb",
+        "de": "Grad Zagreb",
+        "en": "Grad Zagreb",
+        "es": "Grad Zagreb",
+        "fr": "Grad Zagreb",
+        "it": "Grad Zagreb",
+        "nl": "Grad Zagreb"
+      },
+      "aliases": [
+        "Zagreb",
+        "City of Zagreb",
+        "Zagreb Croatia",
+        "Grad Zagreb Croatia"
+      ],
+      "sources": [
+        "https://www.infozagreb.hr/en/about-zagreb/basic-facts",
+        "https://www.infozagreb.hr/en/explore-zagreb/attractions/squares/ban-jelacic-square",
+        "https://www.visit-croatia.hr/en/destinations/inland-croatia/central-croatia/zagreb",
+        "https://commons.wikimedia.org/wiki/File:Katedrala_(Zagreb).jpg"
+      ],
+      "official_sources": [
+        "https://www.infozagreb.hr/en/about-zagreb/basic-facts",
+        "https://www.infozagreb.hr/en/explore-zagreb/attractions/squares/ban-jelacic-square"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Katedrala%20%28Zagreb%29.jpg?width=1280",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Katedrala_(Zagreb).jpg",
+        "author": "Croativ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "editorial_notes": "Independent City of Zagreb with county-level status, Croatia's capital and largest city. Seven-language SSR destination page; map focal point Ban Jelačić Square at 45.8131,15.9775, zoom 15. Historic Kaptol and Gradec/Upper Town, Gradec chartered as free royal town in 1242, Kaptol diocese established 1094, Stone Gate, St Mark's Square and church, Cathedral of the Assumption, Lower Town, Dolac market, museums, theatres, university and parks under Medvednica. Global Europe-wide Nearest 8 discovery. Hero image Katedrala (Zagreb).jpg, Croativ, Wikimedia Commons, CC BY-SA 4.0. Sources: Infozagreb basic facts and Ban Jelačić Square; Visit Croatia Zagreb; Wikimedia Commons image file."
     }
   ],
   "version": 1751

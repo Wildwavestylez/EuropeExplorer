@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "hr-grad-zagreb",
+      "name": "Grad Zagreb",
+      "localized_names": {
+        "cs": "Grad Zagreb",
+        "de": "Grad Zagreb",
+        "en": "Grad Zagreb",
+        "es": "Grad Zagreb",
+        "fr": "Grad Zagreb",
+        "it": "Grad Zagreb",
+        "nl": "Grad Zagreb"
+      },
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.8131,
+        "lon": 15.9775
+      },
+      "route": "/places/croatia/grad-zagreb",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "hr-karlovac",
       "name": "Karlovac",
       "localized_names": {
