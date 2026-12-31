@@ -2634,7 +2634,7 @@ První společně potvrzené destinace v pořadí výroby:
 2610. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou — HOTOVO
 2611. Medulin – jižní istrijské letovisko s písečnou pláží Bijeca, zátokami a blízkostí mysu Kamenjak — HOTOVO
 2612. Rabac – letovisko na východním pobřeží Istrie s tyrkysovými zátokami, plážemi a výhledy na ostrov Cres — HOTOVO
-2613. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací
+2613. Crikvenica – oblíbené kvarnerské letovisko s dlouhými plážemi, promenádou a rodinnou rekreací — HOTOVO
 2614. Krk – ostrovní turistické centrum s historickým městem, plážemi, přístavy a propojením mostem s pevninou
 2615. Mali Lošinj – ostrovní letovisko s přístavem, promenádou, plážemi a tradicí klimatických lázní
 2616. Rab – historické ostrovní město a letovisko s kamennými věžemi, starým centrem a písečnými plážemi
