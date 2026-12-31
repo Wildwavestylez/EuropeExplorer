@@ -1,0 +1,42 @@
+{
+  "cell_id": "132-197",
+  "bounds": {
+    "minLat": 42,
+    "maxLat": 43,
+    "minLon": 17,
+    "maxLon": 18
+  },
+  "destinations": [
+    {
+      "id": "hr-korcula",
+      "name": "Korčula",
+      "route": "/places/croatia/korcula",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.9609,
+        "lon": 17.1355
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Korčula",
+        "de": "Korčula",
+        "en": "Korčula",
+        "es": "Korčula",
+        "fr": "Korčula",
+        "it": "Korčula",
+        "nl": "Korčula"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
