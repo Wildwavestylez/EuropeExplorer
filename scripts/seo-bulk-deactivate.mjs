@@ -49,14 +49,7 @@ function explicitSeoNumber(raw) {
   const m = raw.match(/^\[SEO\s+(\d+)\]/i);
   return m ? Number(m[1]) : null;
 }
-function sequenceEntries(markdown) {
-  const map = new Map();
-  for (const line of markdown.split(/\r?\n/)) {
-    const m = line.match(/^\s*(\d+)\.\s+(.+?)\s*$/);
-    if (m) map.set(Number(m[1]), m[2].replace(/\s+[—–-]\s*(?:HOTOVO|PSČ|BLOCKED).*$/i, "").trim());
-  }
-  return map;
-}
+
 function dedupe(records) { return [...new Map(records.map(r => [r.id, r])).values()]; }
 function countryFilter(records, country) {
   return country ? records.filter(r=>r.country_code===country) : records;
