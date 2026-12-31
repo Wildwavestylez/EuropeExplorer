@@ -1,13 +1,13 @@
 {
-  "mode": "dry-run",
-  "batch": "Italy photo audit slice offset 0 size 15",
+  "mode": "apply",
+  "batch": "Italy photo apply slice offset 0 size 15; apply reviewed Wikimedia-safe candidates only",
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 0,
-  "expectedMissing": null,
-  "expectedDuplicatePhotos": null,
-  "previousDryRunWorkflowRun": null,
+  "expectedMissing": 56,
+  "expectedDuplicatePhotos": 0,
+  "previousDryRunWorkflowRun": 53020337625,
   "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Italy Commons candidate dry-run from current audit; apply only after reviewing safe candidate report."
+  "runNote": "Apply only 12 reviewed safe candidates from successful IT dry-run #53020337625; 3 uncertain remain untouched."
 }
