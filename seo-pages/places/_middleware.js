@@ -111,12 +111,14 @@ function enforceDisclosureAndLanguagePlacement(html,lang,destination){
 }
 function removeDuplicateEditorialHeadings(html){
  return html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/i,main=>{
-  const seen=new Set();
+  const seen=new Set();let discoverySeen=false;
+  const discoveryTitles=["continue exploring europe","pokračujte v objevování evropy","europa weiter entdecken","weiter europa entdecken","sigue descubriendo europa","continuez à découvrir l’europe","continua a scoprire l’europa","ontdek verder in europa"];
   return main.replace(/<h([2-4])\b([^>]*)>([\s\S]*?)<\/h\1>/gi,(heading,level,attrs,inner)=>{
    const key=inner.replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").replace(/&#39;/g,"'").replace(/&quot;/g,'"').normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
    if(!key)return heading;
-   if(seen.has(key))return "";
-   seen.add(key);return heading;
+   const isDiscovery=discoveryTitles.some(title=>key.includes(title));
+   if((isDiscovery&&discoverySeen)||seen.has(key))return "";
+   if(isDiscovery)discoverySeen=true;seen.add(key);return heading;
   });
  });
 }
