@@ -1,10 +1,11 @@
 {
   "mode": "dry-run",
-  "batch": "Germany photo repair",
+  "batch": "Germany photo repair expanded",
   "expectedMissing": 87,
   "expectedDuplicatePhotos": 4,
   "previousDryRunWorkflowRun": 52955306779,
   "completedApplyWorkflowRun": 52958025096,
   "completedApplyCommit": "2d41bb441",
-  "applyAfterReview": true
+  "applyAfterReview": true,
+  "scriptRevision": "e1f09c096ac92346a27df54fc754cd28d6129bcc"
 }
